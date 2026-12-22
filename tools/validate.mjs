@@ -29,6 +29,7 @@ for (const b of catalog?.books || []) {
   if (catalogSlugs.has(b.slug)) err(`katalog: slug ganda "${b.slug}"`);
   catalogSlugs.add(b.slug);
   if (b.read_url && !existsSync(join(root, b.read_url))) err(`katalog ${b.slug}: read_url tidak ada (${b.read_url})`);
+  if (b.read_label && b.read_label !== 'Baca') err(`katalog ${b.slug}: read_label harus "Baca" saja, bukan "${b.read_label}"`);
 }
 scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'content/site.json');
 

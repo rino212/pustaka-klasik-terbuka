@@ -87,7 +87,7 @@ const site = readJSON('content/site.json');
 const appBooks = catalog.map(b => ({
   title: b.title, original: b.original, author: b.author, collection: b.collection,
   category: b.category, status: b.status, minutes: b.minutes, color: b.color,
-  description: b.description, ...(b.read_url ? { readUrl: b.read_url, readLabel: b.read_label } : {})
+  description: b.description, ...(b.read_url ? { readUrl: b.read_url, readLabel: 'Baca' } : {})
 }));
 outputs.set('data/books.json', JSON.stringify(catalog.map(b => ({
   author: b.author, category: b.category, collection: b.collection, slug: b.slug,
@@ -361,7 +361,7 @@ for (const { data: book } of hadithBooks) {
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <p class="toc-lead">${esc(book.description)}</p>
-<ol class="toc">${tocItems}<li><span class="soon"><span class="num">${nextNum}</span><span class="t">Hadis berikutnya</span><span class="st">Dalam penyiapan</span></span></li></ol>
+<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || `${own.length} hadis selesai`)}</span></span></li>` : `<li><span class="soon"><span class="num">${nextNum}</span><span class="t">Hadis berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>`,
     iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
       iconBtn('info', 'Tentang kitab ini', 'data-panel-target="panel-info" aria-expanded="false"') +

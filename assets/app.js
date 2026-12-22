@@ -11,7 +11,7 @@ const books = [
     "color": "linear-gradient(150deg,#0f766e,#123f3a)",
     "description": "Sokrates membela hidup dan cara berpikirnya di hadapan pengadilan Athena.",
     "readUrl": "baca/apology.html",
-    "readLabel": "Baca Pembelaan Sokrates"
+    "readLabel": "Baca"
   },
   {
     "title": "Kriton",
@@ -24,7 +24,7 @@ const books = [
     "color": "linear-gradient(150deg,#7c3aed,#2e1065)",
     "description": "Sokrates di penjara menolak melarikan diri dan memeriksa arti keadilan, hukum, dan persahabatan.",
     "readUrl": "baca/crito.html",
-    "readLabel": "Baca Kriton"
+    "readLabel": "Baca"
   },
   {
     "title": "Phaidon",
@@ -32,12 +32,12 @@ const books = [
     "author": "Plato",
     "collection": "Klasik Dunia",
     "category": "Filsafat",
-    "status": "Bab 1–2 dapat dibaca",
+    "status": "Bab 1–3 dapat dibaca",
     "minutes": 180,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Hari terakhir Sokrates: jiwa, kematian, dan keberanian filsuf menghadapi akhir hidup.",
     "readUrl": "baca/phaedo.html",
-    "readLabel": "Baca Phaidon"
+    "readLabel": "Baca"
   },
   {
     "title": "Ketidakpatuhan Sipil",
@@ -94,7 +94,7 @@ const books = [
     "color": "linear-gradient(150deg,#b7791f,#6b4210)",
     "description": "Empat puluh dua hadis pokok dengan terjemahan dan syarah mendalam.",
     "readUrl": "baca/arbain-nawawiyah.html",
-    "readLabel": "Baca Al-Arba‘in an-Nawawiyah"
+    "readLabel": "Baca"
   },
   {
     "title": "Ta‘lim al-Muta‘allim",
