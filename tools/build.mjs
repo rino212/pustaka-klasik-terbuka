@@ -380,7 +380,7 @@ for (const { file, data: h } of hadiths) {
   const takhrijSources = Array.isArray(h.takhrij?.sources) && h.takhrij.sources.length
     ? h.takhrij.sources
     : [h.takhrij?.bukhari, h.takhrij?.muslim].filter(Boolean);
-  const nav = `<nav class="chapter-nav" aria-label="Navigasi hadis">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Hadis ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(h.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Al-Arba‘in an-Nawawiyah')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Hadis ${next.number} →</small>${esc(next.title_id)}</a>` : `<span class="next"><small>Hadis berikutnya</small>Dalam penyiapan</span>`}</nav>`;
+  const nav = `<nav class="chapter-nav" aria-label="Navigasi hadis">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Hadis ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(h.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Al-Arba‘in an-Nawawiyah')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Hadis ${next.number} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Hadis berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${h.page_slug}.html`, readerShell({
     title: `Hadis ${h.number} — ${h.title_id}`,
     description: h.meta_description,

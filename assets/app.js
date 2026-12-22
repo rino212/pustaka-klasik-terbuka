@@ -27,6 +27,19 @@ const books = [
     "readLabel": "Baca Kriton"
   },
   {
+    "title": "Phaidon",
+    "original": "Phaedo",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Bab 1–2 dapat dibaca",
+    "minutes": 180,
+    "color": "linear-gradient(150deg,#b45309,#451a03)",
+    "description": "Hari terakhir Sokrates: jiwa, kematian, dan keberanian filsuf menghadapi akhir hidup.",
+    "readUrl": "baca/phaedo.html",
+    "readLabel": "Baca Phaidon"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -76,10 +89,10 @@ const books = [
     "author": "Imam an-Nawawi",
     "collection": "Khazanah Islam",
     "category": "Hadis",
-    "status": "Hadis 1–30 dapat dibaca",
-    "minutes": 120,
+    "status": "Selesai — Hadis 1–42 dapat dibaca",
+    "minutes": 180,
     "color": "linear-gradient(150deg,#b7791f,#6b4210)",
-    "description": "Empat puluh hadis pokok dengan terjemahan dan syarah mendalam.",
+    "description": "Empat puluh dua hadis pokok dengan terjemahan dan syarah mendalam.",
     "readUrl": "baca/arbain-nawawiyah.html",
     "readLabel": "Baca Al-Arba‘in an-Nawawiyah"
   },

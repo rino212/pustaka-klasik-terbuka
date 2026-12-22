@@ -35,7 +35,8 @@
 - [x] Khazanah Islam: Hadis 12–14 *Al-Arba‘in an-Nawawiyah* disiapkan sebagai paket siap unggah
 - [x] Khazanah Islam: syarah mendalam Hadis 1–14 *Al-Arba‘in an-Nawawiyah* disiapkan; pola yang sama dipakai untuk hadis berikutnya
 - [x] Khazanah Islam: Hadis 15–20 *Al-Arba‘in an-Nawawiyah* dengan syarah mendalam disiapkan
-- [ ] Lanjutkan *Al-Arba‘in an-Nawawiyah* Hadis 21–23 dengan syarah mendalam
+- [x] Khazanah Islam: Hadis 31–42 *Al-Arba‘in an-Nawawiyah* dengan syarah mendalam disiapkan; kitab selesai 42 hadis
+- [x] Klasik Dunia: Bab 1–2 *Phaidon* Plato disiapkan sebagai kelanjutan trilogi Sokrates
 
 ## Fase 2 — Admin dan kontributor
 
