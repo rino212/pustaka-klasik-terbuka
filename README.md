@@ -5,7 +5,7 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 1. **Klasik Dunia** — filsafat, sastra, dan pemikiran dari sumber domain publik seperti Project Gutenberg.
 2. **Khazanah Islam** — matn dan kitab pilihan yang dirujuk dari perpustakaan digital seperti Maktabah Syamilah, kemudian diterjemahkan dan diaudit edisi serta haknya.
 
-> Status: fondasi dan GitHub Pages hidup di <https://rino212.github.io/pustaka-klasik-terbuka/>. Nama masih nama kerja. Bab 1–3 editorial *Pembelaan Sokrates* dan Hadis 1 *Al-Arba‘in an-Nawawiyah* sudah hidup dengan tampilan baca “seperti buku”. Fondasi admin/editor (sumber kebenaran `content/`, generator, validator, panel Decap CMS, OAuth Worker, aturan persetujuan) disiapkan dalam paket Pelajaran 05; login editor aktif setelah Rino mengonfigurasi OAuth Worker sesuai `docs/PANDUAN-ADMIN-EDITOR.md`.
+> Status: fondasi dan GitHub Pages hidup di <https://rino212.github.io/pustaka-klasik-terbuka/>. Nama masih nama kerja. Bab 1–4 editorial *Pembelaan Sokrates* dan Hadis 1 *Al-Arba‘in an-Nawawiyah* sudah hidup dengan tampilan baca “seperti buku”. Fondasi admin/editor (sumber kebenaran `content/`, generator, validator, panel Decap CMS, OAuth Worker, aturan persetujuan) disiapkan dalam paket Pelajaran 05; login editor aktif setelah Rino mengonfigurasi OAuth Worker sesuai `docs/PANDUAN-ADMIN-EDITOR.md`.
 
 ## Prinsip
 
@@ -26,6 +26,7 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 │   ├── apology-bab-1.html  # halaman pembaca Bab 1 Apology
 │   ├── apology-bab-2.html  # halaman pembaca Bab 2 Apology
 │   ├── apology-bab-3.html  # halaman pembaca Bab 3 Apology
+│   ├── apology-bab-4.html  # halaman pembaca Bab 4 Apology
 │   └── arbain-hadis-01.html # halaman pembaca Hadis 1 Al-Arba‘in
 ├── assets/
 │   ├── fonts/              # font Arab lokal Scheherazade New
@@ -42,7 +43,8 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 │   │       ├── book.json
 │   │       ├── bab-01.json
 │   │       ├── bab-02.json
-│   │       └── bab-03.json
+│   │       ├── bab-03.json
+│   │       └── bab-04.json
 │   └── khazanah-islam/
 │       └── arbain-nawawiyah/
 │           ├── book.json
@@ -53,6 +55,7 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
     ├── PELAJARAN-02-ARBAIN-HADIS-01.md
     ├── PELAJARAN-03-APOLOGY-BAB-2.md
     ├── PELAJARAN-04-APOLOGY-BAB-3.md
+    ├── PELAJARAN-06-APOLOGY-BAB-4.md
     ├── ROADMAP.md
     ├── STANDAR-KONTEN.md
     └── STANDAR-TAMPILAN-BACA.md
@@ -67,4 +70,4 @@ Buka `index.html` di browser, atau jalankan server statis sederhana dari folder 
 Situs diterbitkan dengan GitHub Pages dari branch `main`, folder root `/`:
 <https://rino212.github.io/pustaka-klasik-terbuka/>
 
-Panduan fondasi ada di `docs/PANDUAN-GITHUB.md`, panduan admin/editor di `docs/PANDUAN-ADMIN-EDITOR.md`, dan langkah Pelajaran 05 di `docs/PELAJARAN-05-FONDASI-ADMIN.md`. Isi yang dapat diedit berada di `content/`; halaman dihasilkan dengan `node tools/build.mjs` dan diperiksa dengan `node tools/validate.mjs`. Panduan mengunggah bacaan pertama ada di `docs/PELAJARAN-01-APOLOGY.md`, bacaan Khazanah Islam pertama di `docs/PELAJARAN-02-ARBAIN-HADIS-01.md`, Bab 2 *Apology* di `docs/PELAJARAN-03-APOLOGY-BAB-2.md`, dan Bab 3 *Apology* beserta redesign tampilan baca di `docs/PELAJARAN-04-APOLOGY-BAB-3.md`. Standar tampilan baca ada di `docs/STANDAR-TAMPILAN-BACA.md`: seperti membaca buku; segala hal selain teks bacaan berada di balik ikon yang diketuk untuk membuka.
+Panduan fondasi ada di `docs/PANDUAN-GITHUB.md`, panduan admin/editor di `docs/PANDUAN-ADMIN-EDITOR.md`, dan langkah Pelajaran 05 di `docs/PELAJARAN-05-FONDASI-ADMIN.md`. Isi yang dapat diedit berada di `content/`; halaman dihasilkan dengan `node tools/build.mjs` dan diperiksa dengan `node tools/validate.mjs`. Panduan mengunggah bacaan pertama ada di `docs/PELAJARAN-01-APOLOGY.md`, bacaan Khazanah Islam pertama di `docs/PELAJARAN-02-ARBAIN-HADIS-01.md`, Bab 2 *Apology* di `docs/PELAJARAN-03-APOLOGY-BAB-2.md`, dan Bab 3 *Apology* beserta redesign tampilan baca di `docs/PELAJARAN-04-APOLOGY-BAB-3.md`, dan Bab 4 *Apology* di `docs/PELAJARAN-06-APOLOGY-BAB-4.md`. Standar tampilan baca ada di `docs/STANDAR-TAMPILAN-BACA.md`: seperti membaca buku; segala hal selain teks bacaan berada di balik ikon yang diketuk untuk membuka.

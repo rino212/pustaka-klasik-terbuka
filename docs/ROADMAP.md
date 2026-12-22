@@ -17,6 +17,7 @@
 - [x] Klasik Dunia: *Apology* Plato, Bab 2 editorial dan daftar isi sudah hidup di GitHub Pages
 - [x] Redesign tampilan baca “seperti buku” (teks mengalir; selain teks di balik ikon) hidup
 - [x] Klasik Dunia: *Apology* Plato, Bab 3 editorial hidup
+- [x] Klasik Dunia: *Apology* Plato, Bab 4 editorial disiapkan (Pelajaran 06)
 - [ ] Selesaikan *Pembelaan Sokrates* bab demi bab sebelum berpindah buku
 
 ## Fase 2 — Admin dan kontributor
