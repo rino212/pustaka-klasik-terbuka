@@ -74,4 +74,6 @@
 - [x] Khazanah Islam: contoh pola *Shaid al-Khatir* Ibnu al-Jauzi Muqaddimah dan Khathirah 1–5 dengan syarah mendalam dan audit takhrij; pola disetujui, kelanjutan per 10 khathirah
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 6–15 dengan syarah mendalam dan audit takhrij
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 16–25 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–25; kelanjutan Khathirah 26 dari sekitar 373)
-- [x] Klasik Dunia: Bab 3–4 *Euthyphro* Plato (penutup dialog berikutnya)
+- [x] Klasik Dunia: Bab 3–4 *Euthyphro* Plato
+- [x] Klasik Dunia: Bab 5 penutup *Euthyphro* Plato (selesai lima bab editorial)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 26–45 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–45; kelanjutan Khathirah 46 dari sekitar 373)

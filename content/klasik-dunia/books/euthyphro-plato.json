@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1–4 dapat dibaca",
+  "status": "Selesai — Bab 1–5 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -78,6 +78,17 @@
       "status": "Dapat dibaca",
       "slug": "euthyphro-bab-04",
       "page_slug": "euthyphro-bab-4"
+    },
+    {
+      "number": 5,
+      "id": "euthyphro-bab-05",
+      "title_id": "Mulai Lagi dari Awal: Euthyphro Pergi Terburu-buru, Sokrates Tinggal Menghadapi Meletus",
+      "data": "bab-05.json",
+      "page": "../../../baca/euthyphro-bab-5.html",
+      "paragraph_count": 7,
+      "status": "Dapat dibaca",
+      "slug": "euthyphro-bab-05",
+      "page_slug": "euthyphro-bab-5"
     }
   ],
   "author_name": "Plato",
@@ -88,5 +99,8 @@
   "quality_status": "Draf terjemahan AI disunting Ren",
   "source_name": "Project Gutenberg eBook #1642",
   "source_url": "https://www.gutenberg.org/ebooks/1642",
-  "completed": false
+  "completed": true,
+  "completed_note": "Selesai dalam lima bab editorial proyek; draf terjemahan belum melalui editor manusia independen.",
+  "completed_toc_note": "Lima bab editorial",
+  "completed_nav_label": "Akhir Euthyphro"
 }
