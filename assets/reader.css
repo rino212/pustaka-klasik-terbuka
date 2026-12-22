@@ -56,6 +56,11 @@ body[data-mode="side"] .t-en .speaker{display:none}
 .hadith-translation{margin:0}
 body[data-mode="arab"] .hadith-translation{display:none}
 body[data-mode="id"] .hadith-arabic{display:none}
+/* Matn prosa (Ta'lim al-Muta'allim) */
+.matn-arabic{font-family:"Scheherazade New",serif;font-size:var(--arab-size);line-height:2.15;text-align:right;margin:0 0 1.4rem}
+.matn-translation{margin:0 0 1.4rem}
+body[data-mode="arab"] .matn-translation{display:none}
+body[data-mode="id"] .matn-arabic{display:none}
 /* Bilah ikon */
 .iconbar{position:fixed;left:50%;transform:translateX(-50%);bottom:max(1rem,env(safe-area-inset-bottom));z-index:50;
   display:flex;gap:.15rem;padding:.35rem;border-radius:999px;background:var(--bar);backdrop-filter:blur(14px);

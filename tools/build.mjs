@@ -416,6 +416,99 @@ ${nav}`,
   }));
 }
 
+// ---------- Matn Khazanah Islam (Ta'lim al-Muta'allim) ----------
+// Unit matn: content/khazanah-islam/matn/<book_slug>/*.json, diurutkan
+// berdasarkan fasal_number lalu unit_number. Metadata kitab tetap di
+// content/khazanah-islam/books/<book_slug>.json (field fasals untuk daftar isi).
+const matnRoot = 'content/khazanah-islam/matn';
+const matnUnits = (existsSync(join(root, matnRoot))
+  ? readdirSync(join(root, matnRoot), { withFileTypes: true }).filter(d => d.isDirectory())
+      .flatMap(d => listJSON(`${matnRoot}/${d.name}`))
+  : [])
+  .sort((a, b) => a.data.book_slug.localeCompare(b.data.book_slug)
+    || a.data.fasal_number - b.data.fasal_number || a.data.unit_number - b.data.unit_number);
+const matnParas = (text, cls, attrs = '') => String(text || '').split(/\n{2,}/).map(block =>
+  `<p class="${cls}" ${attrs}>${block.trim().split('\n').map(line => esc(line.trim())).join('<br>')}</p>`).join('\n');
+const unitLabel = (u) => u.fasal_number === 0 ? 'Muqaddimah' : `Fasal ${u.fasal_number}.${u.unit_number}`;
+for (const { data: book } of hadithBooks) {
+  const own = matnUnits.filter(u => u.data.book_slug === book.slug);
+  if (!own.length) continue;
+  const fasals = book.fasals || [];
+  const tocItems = fasals.map(f => {
+    const units = own.filter(u => u.data.fasal_number === f.number);
+    const head = f.number === 0 ? 'Muqaddimah' : `Fasal ${f.number} — ${f.title_id}`;
+    if (!units.length) return `<li><span class="soon"><span class="num">${f.number === 0 ? '۞' : f.number}</span><span class="t">${esc(head)}</span><span class="st">Dalam penyiapan</span></span></li>`;
+    return units.map(({ data: u }) =>
+      `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `Fasal ${u.fasal_number}.${u.unit_number} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
+  }).join('');
+  outputs.set(`baca/${book.slug}.html`, readerShell({
+    title: `${book.title_id} — Daftar Isi`,
+    description: `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`,
+    main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>
+<h1 class="chapter-title">${esc(book.title_id)}</h1>
+<div class="ornament" aria-hidden="true">❦</div>
+<p class="toc-lead">${esc(book.description)}</p>
+<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || 'Kitab selesai')}</span></span></li>` : ''}</ol>
+<div class="endmark" aria-hidden="true">· ❦ ·</div>`,
+    iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
+      iconBtn('info', 'Tentang kitab ini', 'data-panel-target="panel-info" aria-expanded="false"') +
+      iconBtn('theme', 'Mode gelap / terang', 'data-action="theme"'),
+    panels: panel('panel-info', 'Tentang kitab ini', 'Tentang kitab ini',
+      `<h3>Kolofon sumber</h3>${md(book.source_reference || `Teks sumber: ${book.source_name}.`)}<p><strong>Status:</strong> ${esc(book.status)}. <strong>Status kualitas:</strong> ${esc(book.quality_status)} <strong>Lisensi terjemahan:</strong> ${esc(book.translation_license)}</p>`)
+  }));
+}
+for (const { file, data: u } of matnUnits) {
+  const book = hadithBooks.find(b => b.data.slug === u.book_slug)?.data || {};
+  const siblings = matnUnits.filter(x => x.data.book_slug === u.book_slug).map(x => x.data);
+  const idx = siblings.findIndex(x => x.id === u.id);
+  const prev = siblings[idx - 1], next = siblings[idx + 1];
+  const explanation = (u.syarah?.phrase_sections || []).map(s =>
+    `<p class="arabic-phrase" lang="ar" dir="rtl">${esc(s.arabic_phrase)}</p><h3>${esc(s.heading)}</h3>${md(s.explanation)}`).join('');
+  const misconceptions = Array.isArray(u.syarah?.misconceptions)
+    ? `<ul>${u.syarah.misconceptions.map(m => `<li>${inline(m)}</li>`).join('')}</ul>`
+    : md(u.syarah?.misconceptions || '');
+  const audit = (u.quotation_audit || []).map(q =>
+    `<li><strong>${esc(q.type)}:</strong> ${inline(q.text_in_matn)} — atribusi dalam matn: ${inline(q.attribution_in_matn)}. Sumber: ${inline(q.source_found)}. Kedudukan: ${inline(q.grading_or_status)}. ${inline(q.wording_note || '')}</li>`).join('');
+  const nav = `<nav class="chapter-nav" aria-label="Navigasi unit">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← ${esc(unitLabel(prev))}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(u.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || u.book)}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>${esc(unitLabel(next))} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Fasal berikutnya</small>Dalam penyiapan</span>`}</nav>`;
+  outputs.set(`baca/${u.page_slug}.html`, readerShell({
+    title: `${unitLabel(u)} — ${u.title_id}`,
+    description: u.meta_description,
+    bodyAttrs: `data-mode="both" data-mode-key="${esc(u.mode_key || 'pkt-tal-mode')}"`,
+    main: `<p class="kicker">${esc(u.author_name)} · ${esc(book.title_id || u.book)} · ${esc(unitLabel(u))}</p>
+<h1 class="chapter-title">${esc(u.title_id)}</h1>
+<div class="ornament" aria-hidden="true">❦</div>
+<div class="text">
+<div id="matn-arabic">
+${matnParas(u.arabic_vocalized, 'matn-arabic', 'lang="ar" dir="rtl"')}
+</div>
+<div id="matn-translation">
+${matnParas(u.indonesian, 'matn-translation')}
+</div>
+</div>
+<div class="endmark" aria-hidden="true">· ❦ ·</div>
+${nav}`,
+    iconbar: standardBar(`${u.book_slug}.html`, `Daftar isi ${book.title_id || u.book}`, 'list', u.done_key,
+      { info: 'Pengantar dan transliterasi', notes: 'Syarah', source: 'Audit kutipan dan sumber' }),
+    panels:
+      panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
+        md(u.intro) + `<p class="panel-label">Transliterasi frasa penting</p><p><em>${esc(u.transliteration)}</em></p><div class="choice-row"><button class="choice" type="button" data-copy-target="matn-arabic">Salin teks Arab</button><button class="choice" type="button" data-copy-target="matn-translation">Salin terjemahan</button></div>`) +
+      displayPanel([['both', 'Arab + Indonesia'], ['id', 'Indonesia saja'], ['arab', 'Arab saja']]) +
+      panel('panel-notes', 'Syarah', 'Syarah',
+        `<h3>Makna global</h3>${md(u.syarah?.global_meaning || '')}` +
+        `<h3>Syarah per frasa</h3>` + explanation +
+        `<h3>Faedah dan pelajaran</h3><ul>${(u.syarah?.benefits || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>` +
+        `<h3>Penerapan untuk pelajar muda</h3><ul>${(u.syarah?.youth_application || u.lessons_for_youth || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>` +
+        `<h3>Kesalahpahaman yang perlu diluruskan</h3>${misconceptions}` +
+        `<h3>Rujukan syarah</h3><ul>${(u.syarah?.references || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul><p class="small">Syarah di halaman ini adalah tulisan baru proyek yang disusun dengan merujuk kitab-kitab tersebut, bukan salinan atau terjemahan syarah modern.</p>`) +
+      panel('panel-reflect', 'Untuk direnungkan', 'Untuk direnungkan',
+        `<ol>${(u.reflection_questions || []).map(q => `<li>${inline(q)}</li>`).join('')}</ol>`) +
+      panel('panel-source', 'Audit kutipan dan sumber', 'Audit kutipan dan sumber',
+        `<h3>Audit ayat, hadis, atsar, kisah, dan syair</h3><ul>${audit}</ul>` +
+        `<h3>Catatan sumber dan audit hak</h3><ul><li>${inline(u.source_audit?.text_basis || '')} ${(u.source_audit?.shamela_urls || []).map(x => `<a href="${esc(x)}">${esc(x)}</a>`).join(' · ')}</li><li>${esc(u.source_audit?.shamela_role || '')}</li><li>${esc(u.source_audit?.rights || '')}</li><li>${esc(u.source_audit?.original_writing || '')}</li><li><strong>Label kualitas:</strong> ${esc(u.quality_status)}</li><li><strong>Lisensi:</strong> ${esc(u.translation_license)}</li></ul>` +
+        `<p><strong>Data terstruktur:</strong> <a href="../${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
+  }));
+}
+
 // ---------- Halaman situs ----------
 for (const { data: pg } of listJSON('content/pages')) {
   if (pg.status !== 'Dapat dibaca') continue;

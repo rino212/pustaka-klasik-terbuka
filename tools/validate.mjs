@@ -1,5 +1,5 @@
 // Validator isi Pustaka Klasik Terbuka — tanpa dependensi eksternal.
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -85,6 +85,46 @@ for (const [file, h] of list('content/khazanah-islam/hadith')) {
   if (!existsSync(join(root, 'baca', `${h.page_slug}.html`))) err(`${file}: halaman hasil belum ada — jalankan generator`);
   scanPlaceholders(h, file);
 }
+// Unit matn Khazanah Islam (mis. Ta'lim al-Muta'allim)
+const matnRoot = 'content/khazanah-islam/matn';
+const matnFiles = existsSync(join(root, matnRoot))
+  ? readdirSync(join(root, matnRoot)).filter(d => statSync(join(root, matnRoot, d)).isDirectory())
+      .flatMap(d => list(`${matnRoot}/${d}`))
+  : [];
+const matnIds = new Set(); const matnKeys = new Set();
+for (const [file, u] of matnFiles) {
+  if (!u) continue;
+  req(u, ['id', 'slug', 'book', 'author', 'book_slug', 'fasal_title_arabic', 'fasal_title_id', 'title', 'title_id', 'author_name', 'collection', 'status', 'page_slug', 'intro', 'arabic_vocalized', 'transliteration', 'indonesian', 'syarah', 'lessons_for_youth', 'reflection_questions', 'quotation_audit', 'source_audit', 'quality_label', 'license', 'meta_description', 'source_name', 'source_url', 'rights_status', 'quality_status', 'translation_license', 'mode_key', 'done_key'], file);
+  if (!bookSlugs.has(u.book_slug)) err(`${file}: book_slug tidak dikenal "${u.book_slug}"`);
+  if (!Number.isInteger(u.fasal_number) || u.fasal_number < 0 || u.fasal_number > 13) err(`${file}: fasal_number harus 0-13`);
+  if (!Number.isInteger(u.unit_number) || u.unit_number < 1) err(`${file}: unit_number tidak valid`);
+  if (matnIds.has(u.id)) err(`${file}: ID unit ganda ${u.id}`); matnIds.add(u.id);
+  const key = `${u.book_slug}#${u.fasal_number}.${u.unit_number}`;
+  if (matnKeys.has(key)) err(`${file}: nomor unit ganda untuk kitab ini`); matnKeys.add(key);
+  if (!Array.isArray(u.reflection_questions) || u.reflection_questions.length !== 3) err(`${file}: reflection_questions harus tepat 3`);
+  if (!Array.isArray(u.lessons_for_youth) || u.lessons_for_youth.length < 3 || u.lessons_for_youth.length > 5) err(`${file}: lessons_for_youth harus 3-5 butir`);
+  const phrases = u.syarah?.phrase_sections || [];
+  if (phrases.length < 3 || phrases.length > 6) err(`${file}: syarah.phrase_sections harus 3-6 frasa`);
+  phrases.forEach((sec, i) => {
+    req(sec, ['arabic_phrase', 'heading', 'explanation'], `${file} syarah frasa ${i + 1}`);
+    if (sec.arabic_phrase && !String(u.arabic_vocalized || '').includes(sec.arabic_phrase)) err(`${file}: frasa syarah ${i + 1} tidak persis terdapat dalam teks Arab utama`);
+  });
+  if (!u.syarah?.global_meaning) err(`${file}: syarah.global_meaning kosong`);
+  if (!Array.isArray(u.syarah?.benefits) || u.syarah.benefits.length < 5 || u.syarah.benefits.length > 8) err(`${file}: syarah.benefits harus 5-8 butir`);
+  if (!Array.isArray(u.syarah?.youth_application) || !u.syarah.youth_application.length) err(`${file}: syarah.youth_application kosong`);
+  const misc = Array.isArray(u.syarah?.misconceptions) ? u.syarah.misconceptions.join(' ') : (u.syarah?.misconceptions || '');
+  if (!misc.trim()) err(`${file}: syarah.misconceptions kosong`);
+  if (!Array.isArray(u.syarah?.references) || u.syarah.references.length < 2) err(`${file}: syarah.references harus sekurang-kurangnya 2 rujukan`);
+  const syarahWords = [u.syarah?.global_meaning || '', ...phrases.map(sec => sec.explanation || ''), ...(u.syarah?.benefits || []), ...(u.syarah?.youth_application || []), misc]
+    .join(' ').trim().split(/\s+/).filter(Boolean).length;
+  if (syarahWords < 650) err(`${file}: syarah terlalu ringkas (${syarahWords} kata; minimum 650 kata)`);
+  if (!Array.isArray(u.quotation_audit)) err(`${file}: quotation_audit harus array`);
+  (u.quotation_audit || []).forEach((q, i) => req(q, ['type', 'text_in_matn', 'attribution_in_matn', 'source_found', 'grading_or_status', 'wording_note'], `${file} audit kutipan ${i + 1}`));
+  req(u.source_audit, ['text_basis', 'shamela_role', 'rights', 'original_writing'], `${file} source_audit`);
+  if (!Array.isArray(u.source_audit?.shamela_urls)) err(`${file}: source_audit.shamela_urls harus array (boleh kosong bila tidak ada edisi Syamilah, asal dinyatakan di shamela_role)`);
+  if (!existsSync(join(root, 'baca', `${u.page_slug}.html`))) err(`${file}: halaman hasil belum ada — jalankan generator`);
+  scanPlaceholders(u, file);
+}
 for (const [file, pg] of list('content/pages')) {
   if (!pg) continue;
   req(pg, ['slug', 'title', 'status', 'body'], file);
@@ -105,4 +145,4 @@ for (const dir of ['.', 'baca', 'halaman']) {
   }
 }
 if (errors.length) { console.error('Validasi GAGAL:\n' + errors.map(e => ' - ' + e).join('\n')); process.exit(1); }
-console.log('Validasi lulus: katalog, buku, bab, hadis, halaman, ID paragraf, dan tautan relatif.');
+console.log('Validasi lulus: katalog, buku, bab, hadis, unit matn, halaman, ID paragraf, dan tautan relatif.');

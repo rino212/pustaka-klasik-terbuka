@@ -32,7 +32,7 @@ const books = [
     "author": "Plato",
     "collection": "Klasik Dunia",
     "category": "Filsafat",
-    "status": "Bab 1–3 dapat dibaca",
+    "status": "Bab 1–4 dapat dibaca",
     "minutes": 180,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Hari terakhir Sokrates: jiwa, kematian, dan keberanian filsuf menghadapi akhir hidup.",
@@ -97,15 +97,17 @@ const books = [
     "readLabel": "Baca"
   },
   {
-    "title": "Ta‘lim al-Muta‘allim",
-    "original": "تعليم المتعلم",
-    "author": "Imam az-Zarnuji",
+    "title": "Ta‘lim al-Muta‘allim Thariq at-Ta‘allum",
+    "original": "تعليم المتعلم طريق التعلم",
+    "author": "Burhanuddin az-Zarnuji",
     "collection": "Khazanah Islam",
     "category": "Adab belajar",
-    "status": "Kurasi awal",
+    "status": "Muqaddimah dan Fasal 1 dapat dibaca",
     "minutes": 120,
     "color": "linear-gradient(150deg,#15803d,#14532d)",
-    "description": "Adab menuntut ilmu yang relevan untuk pelajar masa kini."
+    "description": "Adab menuntut ilmu untuk pelajar masa kini: hakikat ilmu, niat, guru, kesungguhan, dan tawakal, dengan syarah mendalam.",
+    "readUrl": "baca/talim-al-mutaallim.html",
+    "readLabel": "Baca"
   },
   {
     "title": "Al-Hikam",
