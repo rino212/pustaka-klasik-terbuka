@@ -31,7 +31,7 @@
 - [x] Klasik Dunia: Bab 1 *Kriton* Plato disiapkan sebagai kelanjutan *Pembelaan Sokrates*
 - [x] Klasik Dunia: Bab 2 *Kriton* Plato disiapkan
 - [x] Klasik Dunia: Bab 3 *Kriton* Plato disiapkan
-- [ ] Lanjutkan *Kriton* Bab 4 sampai selesai
+- [x] Klasik Dunia: Bab 4–5 *Kriton* Plato disiapkan; *Kriton* selesai dalam lima bab editorial
 - [x] Khazanah Islam: Hadis 12–14 *Al-Arba‘in an-Nawawiyah* disiapkan sebagai paket siap unggah
 - [x] Khazanah Islam: syarah mendalam Hadis 1–14 *Al-Arba‘in an-Nawawiyah* disiapkan; pola yang sama dipakai untuk hadis berikutnya
 - [x] Khazanah Islam: Hadis 15–20 *Al-Arba‘in an-Nawawiyah* dengan syarah mendalam disiapkan
@@ -59,3 +59,4 @@
 - [ ] Kurasi bertahap Khazanah Islam per disiplin
 - [ ] Jalur baca untuk pelajar dan pembaca muda
 - [ ] Pencarian isi, kutipan, dan audio
+- [x] Khazanah Islam: Hadis 21–30 *Al-Arba‘in an-Nawawiyah* dengan syarah mendalam disiapkan

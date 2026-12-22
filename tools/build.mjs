@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
@@ -92,6 +93,7 @@ outputs.set('data/books.json', JSON.stringify(catalog.map(b => ({
   author: b.author, category: b.category, collection: b.collection, slug: b.slug,
   source: b.source, status: b.status, title_id: b.title, title_original: b.original
 })), null, 2) + '\n');
+const catalogVersion = createHash('sha256').update(JSON.stringify(appBooks)).digest('hex').slice(0, 12);
 outputs.set('assets/app.js', `// Dihasilkan oleh tools/build.mjs dari content/catalog.json — jangan edit manual.
 const books = ${JSON.stringify(appBooks, null, 2)};
 
@@ -269,7 +271,7 @@ ${site.roadmap.map(r => `        <li><strong>${esc(r.title)}</strong><span>${inl
     <strong>Pustaka Klasik Terbuka</strong>
     <p>${esc(site.footer)} <a href="halaman/tentang-proyek.html">Tentang proyek</a></p>
   </footer>
-  <script src="assets/app.js"></script>
+  <script src="assets/app.js?v=${catalogVersion}"></script>
 </body>
 </html>
 `);

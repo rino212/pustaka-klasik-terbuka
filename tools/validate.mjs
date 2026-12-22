@@ -98,7 +98,7 @@ for (const dir of ['.', 'baca', 'halaman']) {
     for (const m of html.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)) {
       const href = m[1];
       if (/^(https?:|mailto:|data:)/.test(href)) continue;
-      const target = join(root, dir, href);
+      const target = join(root, dir, href.split('?')[0]);
       if (!existsSync(target)) err(`${dir}/${f}: tautan relatif tidak ada -> ${href}`);
     }
   }
