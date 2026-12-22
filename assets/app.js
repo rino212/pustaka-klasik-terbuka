@@ -53,6 +53,19 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "title": "Ion",
+    "original": "Ion",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Sedang diterjemahkan — Bab 1–2 dapat dibaca",
+    "minutes": 35,
+    "color": "linear-gradient(150deg,#0f766e,#042f2e)",
+    "description": "Ion sang rapsode hanya paham Homeros: apakah keahlian membaca puisi itu seni, atau ilham seperti batu magnet yang menarik rantai cincin?",
+    "readUrl": "baca/ion.html",
+    "readLabel": "Baca"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -141,8 +154,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–45 dapat dibaca",
-    "minutes": 270,
+    "status": "Muqaddimah dan Khathirah 1–65 dapat dibaca",
+    "minutes": 390,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
