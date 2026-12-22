@@ -62,7 +62,7 @@ for (const [file, ch] of list('content/klasik-dunia/chapters')) {
 const hadithKeys = new Set();
 for (const [file, h] of list('content/khazanah-islam/hadith')) {
   if (!h) continue;
-  req(h, ['slug', 'book_slug', 'number', 'title_id', 'author_name', 'collection', 'status', 'page_slug', 'intro', 'arabic_vocalized', 'transliteration', 'indonesian', 'explanation_sections', 'lessons_for_youth', 'reflection_questions', 'takhrij', 'source_audit', 'source_name', 'source_url', 'rights_status', 'quality_status', 'translation_license', 'done_key'], file);
+  req(h, ['slug', 'book_slug', 'number', 'title_id', 'author_name', 'collection', 'status', 'page_slug', 'intro', 'arabic_vocalized', 'transliteration', 'indonesian', 'explanation_sections', 'syarah', 'lessons_for_youth', 'reflection_questions', 'takhrij', 'source_audit', 'source_name', 'source_url', 'rights_status', 'quality_status', 'translation_license', 'done_key'], file);
   if (!bookSlugs.has(h.book_slug)) err(`${file}: book_slug tidak dikenal "${h.book_slug}"`);
   const key = `${h.book_slug}#${h.number}`;
   if (hadithKeys.has(key)) err(`${file}: nomor hadis ganda untuk kitab ini`); hadithKeys.add(key);
@@ -74,6 +74,13 @@ for (const [file, h] of list('content/khazanah-islam/hadith')) {
     req(sec, ['arabic_phrase', 'heading', 'explanation'], `${file} penjelasan ${i + 1}`);
     if (sec.arabic_phrase && !String(h.arabic_vocalized || '').includes(sec.arabic_phrase)) err(`${file}: frasa penjelasan ${i + 1} tidak persis terdapat dalam teks Arab utama`);
   });
+  if (!h.syarah?.global_meaning) err(`${file}: syarah.global_meaning kosong`);
+  if (!Array.isArray(h.syarah?.benefits) || h.syarah.benefits.length < 3) err(`${file}: syarah.benefits harus sekurang-kurangnya 3 butir`);
+  if (!h.syarah?.misconceptions) err(`${file}: syarah.misconceptions kosong`);
+  if (!Array.isArray(h.syarah?.references) || !h.syarah.references.length) err(`${file}: syarah.references kosong`);
+  const syarahWords = [h.syarah?.global_meaning || '', ...(h.explanation_sections || []).map(sec => sec.explanation || ''), ...(h.syarah?.benefits || []), ...(h.lessons_for_youth || []), h.syarah?.misconceptions || '']
+    .join(' ').trim().split(/\s+/).filter(Boolean).length;
+  if (syarahWords < 650) err(`${file}: syarah terlalu ringkas (${syarahWords} kata; minimum 650 kata)`);
   if (!existsSync(join(root, 'baca', `${h.page_slug}.html`))) err(`${file}: halaman hasil belum ada — jalankan generator`);
   scanPlaceholders(h, file);
 }

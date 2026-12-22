@@ -32,7 +32,8 @@
 - [x] Klasik Dunia: Bab 2 *Kriton* Plato disiapkan
 - [ ] Lanjutkan *Kriton* Bab 3 sampai selesai
 - [x] Khazanah Islam: Hadis 12–14 *Al-Arba‘in an-Nawawiyah* disiapkan sebagai paket siap unggah
-- [ ] Lanjutkan *Al-Arba‘in an-Nawawiyah* Hadis 15–17
+- [x] Khazanah Islam: syarah mendalam Hadis 1–14 *Al-Arba‘in an-Nawawiyah* disiapkan; pola yang sama dipakai untuk hadis berikutnya
+- [ ] Lanjutkan *Al-Arba‘in an-Nawawiyah* Hadis 15–17 dengan syarah mendalam
 
 ## Fase 2 — Admin dan kontributor
 

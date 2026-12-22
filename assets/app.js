@@ -79,7 +79,7 @@ const books = [
     "status": "Hadis 1–14 dapat dibaca",
     "minutes": 90,
     "color": "linear-gradient(150deg,#b7791f,#6b4210)",
-    "description": "Empat puluh hadis pokok dengan terjemahan dan penjelasan ringkas.",
+    "description": "Empat puluh hadis pokok dengan terjemahan dan syarah mendalam.",
     "readUrl": "baca/arbain-nawawiyah.html",
     "readLabel": "Baca Al-Arba‘in an-Nawawiyah"
   },
