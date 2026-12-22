@@ -1,0 +1,411 @@
+// Generator situs Pustaka Klasik Terbuka — tanpa dependensi eksternal.
+// Sumber kebenaran: content/. Hasil: index.html, baca/*.html, halaman/*.html,
+// assets/app.js (data katalog), data/books.json.
+// Pakai: node tools/build.mjs [--check]
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const check = process.argv.includes('--check');
+const outputs = new Map();
+const readJSON = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
+const listJSON = (dir) => existsSync(join(root, dir))
+  ? readdirSync(join(root, dir)).filter(f => f.endsWith('.json')).sort().map(f => ({ file: `${dir}/${f}`, data: readJSON(`${dir}/${f}`) }))
+  : [];
+export const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Markdown sangat terbatas untuk panel: **tebal**, *miring*, [teks](url), paragraf.
+export function md(s = '') {
+  return String(s).split(/\n{2,}/).map(block => {
+    let t = esc(block.trim());
+    t = t.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2">$1</a>');
+    t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    t = t.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+    return t ? `<p>${t}</p>` : '';
+  }).join('\n');
+}
+const inline = (s = '') => md(s).replace(/^<p>|<\/p>$/g, '');
+const roman = (n) => ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV','XXXV','XXXVI','XXXVII','XXXVIII','XXXIX','XL','XLI','XLII'][n - 1] || String(n);
+
+const ICONS = {
+  list: '<path d="M4 6h16M4 12h16M4 18h10"/>',
+  home: '<path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".6" fill="currentColor"/>',
+  display: '<path d="M5 19L12 5l7 14M7.6 14h8.8"/>',
+  notes: '<path d="M5 4h11l3 3v13H5z"/><path d="M9 9h6M9 13h6M9 17h4"/>',
+  reflect: '<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/>',
+  source: '<path d="M6 3v18M6 5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0M15 5c1-.5 2-.8 3-.8v13c-1 0-2 .3-3 .8"/>',
+  theme: '<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>',
+  done: '<path d="M4.5 12.5l5 5L19.5 6.5"/>'
+};
+const iconBtn = (icon, label, attrs = '') =>
+  `<button class="icon-btn" type="button" ${attrs} aria-label="${esc(label)}" title="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[icon]}</svg></button>`;
+const iconLink = (icon, label, href) =>
+  `<a class="icon-btn" href="${esc(href)}" aria-label="${esc(label)}" title="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[icon]}</svg></a>`;
+const panel = (id, label, title, body) =>
+  `<section class="panel" id="${id}" role="dialog" aria-modal="false" aria-label="${esc(label)}"><div class="grab" aria-hidden="true"></div><button class="close" type="button" aria-label="Tutup panel">×</button><h2>${esc(title)}</h2>${body}</section>`;
+const displayPanel = (modes) => panel('panel-display', 'Tampilan baca', 'Tampilan baca',
+  `<p class="panel-label">Bahasa</p><div class="choice-row">${modes.map(([m, l]) => `<button class="choice" type="button" data-set-mode="${m}" aria-pressed="false">${esc(l)}</button>`).join('')}</div>` +
+  `<p class="panel-label">Ukuran huruf · <span data-size-label>Sedang</span></p><div class="choice-row"><button class="choice" type="button" data-action="font-minus" aria-label="Perkecil huruf">A−</button><button class="choice" type="button" data-action="font-plus" aria-label="Perbesar huruf">A+</button></div>`);
+function readerShell({ title, description, bodyAttrs = '', main, iconbar, panels }) {
+  return `<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="${esc(description)}">
+<title>${esc(title)} | Pustaka Klasik Terbuka</title>
+<link rel="stylesheet" href="../assets/reader.css">
+</head>
+<body ${bodyAttrs}>
+<div class="progress" aria-hidden="true"></div>
+<main class="book">
+${main}
+</main>
+<nav class="iconbar" aria-label="Alat baca">${iconbar}</nav>
+<div class="backdrop" aria-hidden="true"></div>
+${panels}
+<script src="../assets/reader.js"></script>
+</body>
+</html>
+`;
+}
+const standardBar = (backHref, backLabel, backIcon, doneKey, labels = {}) =>
+  iconLink(backIcon, backLabel, backHref) +
+  iconBtn('info', labels.info || 'Pengantar', 'data-panel-target="panel-info" aria-expanded="false"') +
+  iconBtn('display', 'Bahasa dan ukuran huruf', 'data-panel-target="panel-display" aria-expanded="false"') +
+  iconBtn('notes', labels.notes || 'Catatan', 'data-panel-target="panel-notes" aria-expanded="false"') +
+  iconBtn('reflect', 'Untuk direnungkan', 'data-panel-target="panel-reflect" aria-expanded="false"') +
+  iconBtn('source', labels.source || 'Kolofon sumber', 'data-panel-target="panel-source" aria-expanded="false"') +
+  iconBtn('theme', 'Mode gelap / terang', 'data-action="theme"') +
+  iconBtn('done', 'Tandai selesai', `data-done-key="${esc(doneKey)}" aria-pressed="false"`);
+
+// ---------- Katalog + beranda ----------
+const catalog = readJSON('content/catalog.json').books;
+const site = readJSON('content/site.json');
+const appBooks = catalog.map(b => ({
+  title: b.title, original: b.original, author: b.author, collection: b.collection,
+  category: b.category, status: b.status, minutes: b.minutes, color: b.color,
+  description: b.description, ...(b.read_url ? { readUrl: b.read_url, readLabel: b.read_label } : {})
+}));
+outputs.set('data/books.json', JSON.stringify(catalog.map(b => ({
+  author: b.author, category: b.category, collection: b.collection, slug: b.slug,
+  source: b.source, status: b.status, title_id: b.title, title_original: b.original
+})), null, 2) + '\n');
+outputs.set('assets/app.js', `// Dihasilkan oleh tools/build.mjs dari content/catalog.json — jangan edit manual.
+const books = ${JSON.stringify(appBooks, null, 2)};
+
+const grid = document.querySelector('#bookGrid');
+const searchInput = document.querySelector('#searchInput');
+const emptyState = document.querySelector('#emptyState');
+const catalogCount = document.querySelector('#catalogCount');
+let activeCollection = 'Semua';
+
+function renderBooks() {
+  const query = searchInput.value.trim().toLowerCase();
+  const visible = books.filter(book => {
+    const matchesCollection = activeCollection === 'Semua' || book.collection === activeCollection;
+    const haystack = \`\${book.title} \${book.original} \${book.author} \${book.category} \${book.description}\`.toLowerCase();
+    return matchesCollection && haystack.includes(query);
+  });
+  grid.innerHTML = visible.map(book => \`
+    <article class="book-card">
+      <div class="cover" style="background:\${book.color}">
+        <small>\${book.collection}</small>
+        <strong>\${book.title}</strong>
+        <span>\${book.original}</span>
+      </div>
+      <div class="book-body">
+        <h3>\${book.title}</h3>
+        <div class="author">\${book.author}</div>
+        <p class="description">\${book.description}</p>
+        <div class="meta">
+          <span class="pill">\${book.category}</span>
+          <span class="pill">±\${book.minutes} menit</span>
+          <span class="pill status">\${book.status}</span>
+        </div>
+        \${book.readUrl ? \`<a class="read-button" href="\${book.readUrl}">\${book.readLabel || 'Baca'} →</a>\` : ''}
+      </div>
+    </article>\`).join('');
+  emptyState.hidden = visible.length !== 0;
+  catalogCount.textContent = \`\${visible.length} dari \${books.length} judul awal\`;
+}
+
+function setCollection(collection) {
+  activeCollection = collection;
+  document.querySelectorAll('.filter').forEach(button => {
+    button.classList.toggle('active', button.dataset.collection === collection);
+  });
+  renderBooks();
+}
+
+document.querySelectorAll('.filter').forEach(button => {
+  button.addEventListener('click', () => setCollection(button.dataset.collection));
+});
+document.querySelectorAll('[data-filter-collection]').forEach(button => {
+  button.addEventListener('click', () => {
+    setCollection(button.dataset.filterCollection);
+    document.querySelector('#katalog').scrollIntoView({behavior:'smooth'});
+  });
+});
+searchInput.addEventListener('input', renderBooks);
+
+const themeToggle = document.querySelector('#themeToggle');
+if (localStorage.getItem('pkt-theme') === 'dark') document.body.classList.add('dark');
+themeToggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+  localStorage.setItem('pkt-theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+});
+
+renderBooks();
+`);
+
+outputs.set('index.html', `<!doctype html>
+<!-- Dihasilkan oleh tools/build.mjs dari content/site.json + content/catalog.json — jangan edit manual. -->
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="${esc(site.meta_description)}">
+  <title>${esc(site.title)}</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#atas" aria-label="Pustaka Klasik Terbuka">
+      <span class="brand-mark" aria-hidden="true">۞</span>
+      <span><strong>Pustaka Klasik</strong><small>Terbuka</small></span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#koleksi">Koleksi</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#cara-kerja">Cara kerja</a>
+      <a href="#peta-jalan">Peta jalan</a>
+    </nav>
+    <button id="themeToggle" class="icon-button" type="button" aria-label="Ganti mode gelap">☾</button>
+  </header>
+
+  <main id="atas">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">${esc(site.hero_eyebrow)}</p>
+        <h1>${esc(site.hero_title)}</h1>
+        <p class="lead">${esc(site.hero_lead)}</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#katalog">Mulai menjelajah</a>
+          <a class="button ghost" href="#koleksi">Lihat dua koleksi</a>
+        </div>
+        <ul class="hero-points">
+${site.hero_points.map(p => `          <li>✓ ${esc(p)}</li>`).join('\n')}
+        </ul>
+      </div>
+      <div class="hero-books" aria-hidden="true">
+        <div class="floating-book book-a"><span>PLATO</span><strong>Pembelaan<br>Sokrates</strong><small>Filsafat</small></div>
+        <div class="floating-book book-b"><span>الإمام النووي</span><strong>Al-Arba‘in<br>an-Nawawiyah</strong><small>Hadis</small></div>
+        <div class="floating-book book-c"><span>MARY SHELLEY</span><strong>Frankenstein</strong><small>Novel klasik</small></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section id="koleksi" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Dua sayap, satu perpustakaan</p>
+        <h2>Berakar pada tradisi, terbuka pada dunia</h2>
+      </div>
+      <div class="collection-grid">
+${site.collections.map((c, i) => `        <article class="collection-card ${i === 0 ? 'world' : 'islam'}">
+          <span class="collection-icon">${esc(c.icon)}</span>
+          <h3>${esc(c.name)}</h3>
+          <p>${esc(c.description)}</p>
+          <button type="button" data-filter-collection="${esc(c.name)}">${esc(c.button)}</button>
+        </article>`).join('\n')}
+      </div>
+      <p class="note"><strong>Prinsip kami:</strong> ${esc(site.principle)}</p>
+    </section>
+
+    <section id="katalog" class="section catalog-section">
+      <div class="section-heading row">
+        <div>
+          <p class="eyebrow">Katalog awal</p>
+          <h2>Mulai dari yang paling mengundang</h2>
+        </div>
+        <p id="catalogCount" class="count"></p>
+      </div>
+      <div class="controls">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Cari judul, pengarang, atau tema…"></label>
+        <div class="filter-group" role="group" aria-label="Filter koleksi">
+          <button type="button" class="filter active" data-collection="Semua">Semua</button>
+          <button type="button" class="filter" data-collection="Klasik Dunia">Klasik Dunia</button>
+          <button type="button" class="filter" data-collection="Khazanah Islam">Khazanah Islam</button>
+        </div>
+      </div>
+      <div id="bookGrid" class="book-grid"></div>
+      <p id="emptyState" class="empty" hidden>Belum ada buku yang cocok. Coba kata kunci lain.</p>
+    </section>
+
+    <section id="cara-kerja" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Permanen sejak fondasi</p>
+        <h2>Bukan sekadar halaman web</h2>
+      </div>
+      <div class="steps">
+${site.steps.map((s, i) => `        <article><span>${i + 1}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></article>`).join('\n')}
+      </div>
+    </section>
+
+    <section id="peta-jalan" class="section roadmap">
+      <div>
+        <p class="eyebrow">Dibangun perlahan, tetapi nyata</p>
+        <h2>Peta jalan awal</h2>
+        <p>${esc(site.roadmap_lead)}</p>
+      </div>
+      <ol>
+${site.roadmap.map(r => `        <li><strong>${esc(r.title)}</strong><span>${inline(r.text)}</span></li>`).join('\n')}
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Pustaka Klasik Terbuka</strong>
+    <p>${esc(site.footer)} <a href="halaman/tentang-proyek.html">Tentang proyek</a></p>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+`);
+
+// ---------- Buku & bab Klasik Dunia ----------
+const classicBooks = listJSON('content/klasik-dunia/books');
+const chapters = listJSON('content/klasik-dunia/chapters')
+  .sort((a, b) => a.data.book_slug.localeCompare(b.data.book_slug) || a.data.number - b.data.number);
+for (const { data: book } of classicBooks) {
+  const own = chapters.filter(c => c.data.book_slug === book.slug);
+  if (!own.length || !book.toc_slug) continue;
+  const tocItems = own.map(({ data: ch }) =>
+    `<li><a href="${esc(ch.page_slug)}.html"><span class="num">${roman(ch.number)}</span><span class="t">${esc(ch.title_id)}</span><span class="st">${esc(ch.status)}</span></a></li>`).join('');
+  const nextNum = own.length + 1;
+  outputs.set(`baca/${book.toc_slug}.html`, readerShell({
+    title: `${book.title_id} — Daftar Isi`,
+    description: `Daftar isi ${book.title_id} karya ${book.author_name} dalam Bahasa Indonesia.`,
+    main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original)}</p>
+<h1 class="chapter-title">${esc(book.title_id)}</h1>
+<div class="ornament" aria-hidden="true">❦</div>
+<p class="toc-lead">${esc(book.toc_lead || book.description)}</p>
+<ol class="toc">${tocItems}<li><span class="soon"><span class="num">${roman(nextNum)}</span><span class="t">Bab berikutnya</span><span class="st">Dalam penyiapan</span></span></li></ol>
+<div class="endmark" aria-hidden="true">· ❦ ·</div>`,
+    iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
+      iconBtn('info', 'Tentang buku ini', 'data-panel-target="panel-info" aria-expanded="false"') +
+      iconBtn('theme', 'Mode gelap / terang', 'data-action="theme"'),
+    panels: panel('panel-info', 'Tentang buku ini', 'Tentang buku ini',
+      `<h3>Kolofon sumber</h3>${md(book.source?.note ? `Teks sumber: ${book.source_name}. ${book.source.note}` : `Teks sumber: ${book.source_name}.`)}<p><strong>Status kualitas:</strong> ${esc(book.quality_status)}. <strong>Lisensi terjemahan:</strong> ${esc(book.translation_license)}.</p>`)
+  }));
+}
+for (const { file, data: ch } of chapters) {
+  const book = classicBooks.find(b => b.data.slug === ch.book_slug)?.data || {};
+  const siblings = chapters.filter(c => c.data.book_slug === ch.book_slug).map(c => c.data);
+  const idx = siblings.findIndex(c => c.slug === ch.slug);
+  const prev = siblings[idx - 1], next = siblings[idx + 1];
+  let lastSpeaker = null;
+  const paras = ch.paragraphs.map((p, i) => {
+    const showSpeaker = p.speaker && p.speaker !== lastSpeaker;
+    if (p.speaker) lastSpeaker = p.speaker;
+    const sp = showSpeaker ? `<span class="speaker">${esc(p.speaker)}</span> — ` : '';
+    const cls = ['para', p.speaker ? 'dialogue' : '', p.speaker === 'Surat tuduhan' ? 'quote' : '', i === 0 && ch.number === 1 ? 'dropcap' : ''].filter(Boolean).join(' ');
+    const ref = p.id.replace(/^.*?(\d+\.\d+)$/, '$1');
+    return `<p class="${cls}" id="${esc(p.id)}" data-ref="${esc(ref)}"><span class="t-id">${sp}${esc(p.indonesian)}</span><span class="t-en" lang="en">${sp}${esc(p.english)}</span></p>`;
+  }).join('\n');
+  const nav = `<nav class="chapter-nav" aria-label="Navigasi bab">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Bab ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(book.toc_slug || '../index')}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Katalog')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Bab ${next.number} →</small>${esc(next.title_id)}</a>` : `<span class="next"><small>Bab berikutnya</small>Dalam penyiapan</span>`}</nav>`;
+  outputs.set(`baca/${ch.page_slug}.html`, readerShell({
+    title: `Bab ${ch.number} — ${ch.title_id}`,
+    description: ch.meta_description,
+    bodyAttrs: `data-mode="id" data-mode-key="${esc(ch.mode_key || 'pkt-' + ch.book_slug + '-mode')}"`,
+    main: `<p class="kicker">${esc(ch.author_name)} · ${esc(book.title_original || '')} · Bab ${ch.number}</p>
+<h1 class="chapter-title">${esc(ch.title_id)}</h1>
+<div class="ornament" aria-hidden="true">❦</div>
+<div class="text">
+${paras}
+</div>
+<div class="endmark" aria-hidden="true">· ❦ ·</div>
+${nav}`,
+    iconbar: standardBar(`${book.toc_slug}.html`, `Daftar isi ${book.title_id}`, 'list', ch.done_key || `pkt-${ch.slug}-done`,
+      { info: 'Pengantar bab', notes: 'Glosarium dan catatan penerjemah' }),
+    panels:
+      panel('panel-info', 'Sebelum membaca', 'Sebelum membaca', md(ch.intro)) +
+      displayPanel([['id', 'Bahasa Indonesia'], ['side', 'Berdampingan'], ['en', 'Teks Inggris']]) +
+      panel('panel-notes', 'Catatan', 'Catatan',
+        `<h3>Glosarium singkat</h3><div class="glossary">${(ch.glossary || []).map(g => `<article><h3>${esc(g.term)}</h3><p>${inline(g.definition)}</p></article>`).join('')}</div>` +
+        `<h3>Catatan penerjemah</h3><ul>${(ch.translator_notes || []).map(n => `<li>${inline(n)}</li>`).join('')}</ul>`) +
+      panel('panel-reflect', 'Untuk direnungkan', 'Untuk direnungkan',
+        `<ol>${(ch.reflection_questions || []).map(q => `<li>${inline(q)}</li>`).join('')}</ol>`) +
+      panel('panel-source', 'Kolofon sumber', 'Kolofon sumber',
+        md(ch.colophon) + `<p><strong>Data terstruktur:</strong> <a href="../${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
+  }));
+}
+
+// ---------- Hadis / matn Khazanah Islam ----------
+for (const { file, data: h } of listJSON('content/khazanah-islam/hadith')) {
+  const explanation = (h.explanation_sections || []).map(s =>
+    `${(s.arabic_phrase || s.arabic) ? `<p class="arabic-phrase" lang="ar" dir="rtl">${esc(s.arabic_phrase || s.arabic)}</p>` : ''}<h3>${esc(s.heading || s.title)}</h3>${md(s.explanation || s.body)}`).join('');
+  outputs.set(`baca/${h.page_slug}.html`, readerShell({
+    title: `Hadis ${h.number} — ${h.title_id}`,
+    description: h.meta_description,
+    bodyAttrs: `data-mode="both" data-mode-key="${esc(h.mode_key || 'pkt-arb-mode')}"`,
+    main: `<p class="kicker">${esc(h.author_name)} · Al-Arba‘in · Hadis ${h.number}</p>
+<h1 class="chapter-title">${esc(h.title_id)}</h1>
+<div class="ornament" aria-hidden="true">❦</div>
+<div class="text">
+<p class="hadith-arabic" id="hadith-arabic" lang="ar" dir="rtl">${esc(h.arabic_vocalized)}</p>
+<p class="hadith-translation" id="hadith-translation">${esc(h.indonesian)}</p>
+</div>
+<div class="endmark" aria-hidden="true">· ❦ ·</div>
+<nav class="chapter-nav" aria-label="Navigasi"><a href="../index.html#katalog"><small>← Katalog</small>Pustaka Klasik Terbuka</a><span class="next"><small>Hadis berikutnya</small>Dalam penyiapan</span></nav>`,
+    iconbar: standardBar('../index.html#katalog', 'Kembali ke katalog', 'home', h.done_key || `pkt-${h.slug}-done`,
+      { info: 'Pengantar dan transliterasi', notes: 'Penjelasan hadis', source: 'Takhrij dan sumber' }),
+    panels:
+      panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
+        md(h.intro) + `<p class="panel-label">Transliterasi</p><p><em>${esc(h.transliteration)}</em></p><div class="choice-row"><button class="choice" type="button" data-copy-target="hadith-arabic">Salin teks Arab</button><button class="choice" type="button" data-copy-target="hadith-translation">Salin terjemahan</button></div>`) +
+      displayPanel([['both', 'Arab + Indonesia'], ['id', 'Indonesia saja'], ['arab', 'Arab saja']]) +
+      panel('panel-notes', 'Penjelasan', 'Penjelasan',
+        explanation + `<h3>Untuk pelajar muda</h3><ul>${(h.lessons_for_youth || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>`) +
+      panel('panel-reflect', 'Untuk direnungkan', 'Untuk direnungkan',
+        `<ol>${(h.reflection_questions || []).map(q => `<li>${inline(q)}</li>`).join('')}</ol>`) +
+      panel('panel-source', 'Takhrij dan sumber', 'Takhrij dan sumber',
+        `<h3>Takhrij dan kedudukan hadis</h3><p>${esc(h.takhrij?.grading || '')}</p><ul><li>${inline(h.takhrij?.bukhari || '')}</li><li>${inline(h.takhrij?.muslim || '')}</li></ul><p class="small">${esc(h.takhrij?.numbering_note || '')}</p>` +
+        `<h3>Catatan sumber dan audit hak</h3><ul><li>${inline(h.source_audit?.text_basis || '')} ${(h.source_audit?.shamela_urls || []).map(u => `<a href="${esc(u)}">${esc(u)}</a>`).join(' · ')}</li><li>${esc(h.source_audit?.rights || '')}</li><li>${esc(h.source_audit?.original_writing || '')}</li><li><strong>Label kualitas:</strong> ${esc(h.quality_status)}</li><li><strong>Lisensi:</strong> ${esc(h.translation_license)}</li></ul>` +
+        `<p><strong>Data terstruktur:</strong> <a href="../${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
+  }));
+}
+
+// ---------- Halaman situs ----------
+for (const { data: pg } of listJSON('content/pages')) {
+  if (pg.status !== 'Dapat dibaca') continue;
+  outputs.set(`halaman/${pg.slug}.html`, readerShell({
+    title: pg.title, description: pg.meta_description || pg.title,
+    main: `<p class="kicker">Pustaka Klasik Terbuka</p>
+<h1 class="chapter-title">${esc(pg.title)}</h1>
+<div class="ornament" aria-hidden="true">❦</div>
+<div class="text">${md(pg.body)}</div>
+<div class="endmark" aria-hidden="true">· ❦ ·</div>`,
+    iconbar: iconLink('home', 'Kembali ke beranda', '../index.html') +
+      iconBtn('theme', 'Mode gelap / terang', 'data-action="theme"'),
+    panels: ''
+  }).replace('href="../assets/reader.css"', 'href="../assets/reader.css"'));
+}
+
+// ---------- Tulis / periksa ----------
+let stale = [];
+for (const [path, content] of outputs) {
+  const abs = join(root, path);
+  if (check) {
+    if (!existsSync(abs) || readFileSync(abs, 'utf8') !== content) stale.push(path);
+  } else {
+    mkdirSync(dirname(abs), { recursive: true });
+    writeFileSync(abs, content);
+  }
+}
+if (check && stale.length) {
+  console.error('Hasil generator belum mutakhir untuk:\n' + stale.map(s => ' - ' + s).join('\n'));
+  console.error('Jalankan: node tools/build.mjs');
+  process.exit(1);
+}
+console.log(check ? `Generator: ${outputs.size} file hasil mutakhir.` : `Generator: ${outputs.size} file ditulis dari content/.`);

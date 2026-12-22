@@ -1,0 +1,65 @@
+{
+  "title": "Pustaka Klasik Terbuka",
+  "meta_description": "Pustaka Klasik Terbuka — buku klasik dunia dan khazanah Islam dalam Bahasa Indonesia untuk pembaca muda.",
+  "hero_eyebrow": "Gratis • Terbuka • Untuk generasi muda",
+  "hero_title": "Buku besar dunia & khazanah Islam, akhirnya dekat denganmu.",
+  "hero_lead": "Kami menerjemahkan karya klasik pilihan ke Bahasa Indonesia yang jernih, menampilkan teks aslinya untuk diperiksa, dan menyimpannya secara terbuka agar ilmu tidak hilang.",
+  "hero_points": [
+    "Teks asli berdampingan",
+    "Label kualitas jujur",
+    "Bisa dikembangkan bersama"
+  ],
+  "collections": [
+    {
+      "name": "Klasik Dunia",
+      "icon": "◐",
+      "description": "Filsafat, sastra, dan pemikiran dari sumber domain publik seperti Project Gutenberg — diterjemahkan utuh dan dapat dibandingkan per paragraf.",
+      "button": "Lihat katalog dunia →"
+    },
+    {
+      "name": "Khazanah Islam",
+      "icon": "۞",
+      "description": "Matn dan kitab pilihan yang dirujuk dari perpustakaan digital seperti Maktabah Syamilah, lalu diterjemahkan, diberi syarah ringkas, dan diaudit edisi serta haknya.",
+      "button": "Lihat katalog Islam →"
+    }
+  ],
+  "principle": "tidak menyalin membabi buta. Setiap kitab dicatat sumber edisinya, status haknya, penerjemah/penyuntingnya, dan tingkat peninjauannya.",
+  "steps": [
+    {
+      "title": "GitHub sebagai gudang",
+      "text": "Teks, terjemahan, metadata, dan seluruh riwayat revisi tersimpan dalam repositori."
+    },
+    {
+      "title": "Admin menyetujui",
+      "text": "Kontributor mengusulkan lewat draf; editor memeriksa; admin menerbitkan."
+    },
+    {
+      "title": "Situs tanpa server rumah",
+      "text": "GitHub Pages menayangkan situs. Laptop boleh mati, pembaca tetap bisa datang."
+    },
+    {
+      "title": "Ekspor & cadangan",
+      "text": "Setiap buku kelak dapat diunduh sebagai HTML, EPUB, TXT, dan JSON untuk dibaca offline."
+    }
+  ],
+  "roadmap_lead": "Kita mulai dari fondasi yang benar, lalu menambah satu bab yang benar-benar selesai — bukan seribu judul yang kosong.",
+  "roadmap": [
+    {
+      "title": "Fondasi GitHub",
+      "text": "Repositori, GitHub Pages, struktur data, standar editorial."
+    },
+    {
+      "title": "Bab pertama",
+      "text": "*Apology* Plato dan satu matn Islam pendek sebagai uji dua koleksi."
+    },
+    {
+      "title": "Panel admin",
+      "text": "Login GitHub, draf kontributor, persetujuan editor, riwayat revisi."
+    },
+    {
+      "title": "Domain & PWA",
+      "text": "Alamat permanen, pasang di layar HP, baca offline."
+    }
+  ],
+  "footer": "Nama kerja • Dibangun terbuka di GitHub • Terjemahan dan status peninjauan dinyatakan apa adanya."
+}

@@ -1,17 +1,29 @@
-# Folder Konten
+# Isi Pustaka Klasik Terbuka (sumber kebenaran)
 
-Buku akan disimpan per koleksi dan per judul, misalnya:
+Seluruh isi yang dapat diedit tinggal di folder ini. Halaman HTML dihasilkan
+oleh `node tools/build.mjs`; jangan mengedit hasil HTML manual.
 
 ```text
 content/
+├── catalog.json                 # kartu katalog beranda
+├── site.json                    # teks beranda
+├── pages/                       # halaman situs (mis. tentang-proyek.json)
 ├── klasik-dunia/
-│   └── apology-plato/
-│       ├── book.json
-│       └── bab-01.json
+│   ├── books/                   # metadata buku Klasik Dunia
+│   └── chapters/                # bab dwibahasa per paragraf
 └── khazanah-islam/
-    └── arbain-nawawiyah/
-        ├── book.json
-        └── hadis-01.json
+    ├── books/                   # metadata kitab Khazanah Islam
+    └── hadith/                  # hadis/matn Arab + terjemahan + penjelasan
 ```
 
-Setiap paragraf mempunyai ID stabil, teks asli, terjemahan Indonesia, dan catatan bila perlu.
+Folder lama `klasik-dunia/apology-plato/` dan `khazanah-islam/arbain-nawawiyah/`
+hanya berisi penunjuk `moved_to`. Editor bekerja lewat panel `/admin/`
+(Decap CMS) atau mengedit JSON ini lalu menjalankan:
+
+```bash
+node tools/validate.mjs
+node tools/build.mjs
+```
+
+Setiap buku/bab/hadis wajib mencatat sumber edisi, status hak cipta, dan
+status kualitas/peninjauan. Lihat `docs/PANDUAN-ADMIN-EDITOR.md`.

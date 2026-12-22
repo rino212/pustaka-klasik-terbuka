@@ -1,0 +1,591 @@
+# Panel editor Pustaka Klasik Terbuka (Decap CMS).
+# base_url WAJIB diganti URL OAuth Worker milik Rino sebelum login dipakai.
+# Lihat docs/PANDUAN-ADMIN-EDITOR.md. Jangan menaruh secret di file ini.
+backend:
+  name: github
+  repo: rino212/pustaka-klasik-terbuka
+  branch: main
+  base_url: https://GANTI-DENGAN-URL-WORKER-ANDA.workers.dev
+  auth_endpoint: auth
+  open_authoring: false
+publish_mode: editorial_workflow
+locale: id
+media_folder: assets/media
+public_folder: /pustaka-klasik-terbuka/assets/media
+site_url: https://rino212.github.io/pustaka-klasik-terbuka/
+display_url: https://rino212.github.io/pustaka-klasik-terbuka/
+collections:
+- name: buku-klasik
+  label: Buku — Klasik Dunia
+  folder: content/klasik-dunia/books
+  create: true
+  extension: json
+  format: json
+  slug: '{{slug}}'
+  identifier_field: slug
+  summary: '{{title_id}} — {{status}}'
+  fields: &id001
+  - name: slug
+    label: Slug (ID buku, huruf kecil dan tanda hubung)
+    widget: string
+  - name: id
+    label: ID buku
+    widget: string
+    required: false
+  - name: title_id
+    label: Judul Bahasa Indonesia
+    widget: string
+  - name: title_original
+    label: Judul asli
+    widget: string
+    required: false
+  - name: title_arabic
+    label: Judul Arab
+    widget: string
+    required: false
+  - name: author_name
+    label: Penulis
+    widget: string
+  - name: author_life
+    label: Masa hidup penulis
+    widget: string
+    required: false
+  - name: author_death
+    label: Wafat penulis
+    widget: string
+    required: false
+  - name: collection
+    label: Koleksi
+    widget: select
+    options:
+    - Klasik Dunia
+    - Khazanah Islam
+  - name: category
+    label: Kategori
+    widget: string
+  - name: description
+    label: Deskripsi
+    widget: text
+  - name: status
+    label: Status buku
+    widget: string
+  - name: toc_slug
+    label: Slug daftar isi (mis. apology)
+    widget: string
+    required: false
+  - name: toc_lead
+    label: Pengantar daftar isi
+    widget: text
+    required: false
+  - name: source_name
+    label: Nama sumber edisi
+    widget: string
+  - name: source_url
+    label: URL sumber
+    widget: string
+    required: false
+  - name: rights_status
+    label: Status hak cipta
+    widget: text
+  - name: quality_status
+    label: Status kualitas / peninjauan
+    widget: text
+  - name: translation_license
+    label: Lisensi terjemahan
+    widget: string
+  - name: chapters
+    label: Daftar bab/hadis
+    widget: list
+    fields:
+    - name: number
+      label: Nomor
+      widget: number
+      required: false
+    - name: id
+      label: ID
+      widget: string
+      required: false
+    - name: slug
+      label: Slug bab/hadis
+      widget: string
+      required: false
+    - name: title_id
+      label: Judul
+      widget: string
+      required: false
+    - name: page_slug
+      label: Slug halaman
+      widget: string
+      required: false
+    - name: status
+      label: Status
+      widget: string
+      required: false
+    - name: paragraph_count
+      label: Jumlah paragraf
+      widget: number
+      required: false
+    required: false
+- name: bab-klasik
+  label: Bab — Klasik Dunia
+  folder: content/klasik-dunia/chapters
+  create: true
+  extension: json
+  format: json
+  slug: '{{slug}}'
+  identifier_field: slug
+  summary: Bab {{number}} — {{title_id}}
+  fields:
+  - name: slug
+    label: Slug bab (mis. apology-bab-04)
+    widget: string
+  - name: id
+    label: ID bab
+    widget: string
+    required: false
+  - name: book_slug
+    label: Slug buku induk
+    widget: string
+  - name: number
+    label: Nomor bab
+    widget: number
+  - name: title_id
+    label: Judul bab Bahasa Indonesia
+    widget: string
+  - name: title_original
+    label: Judul asli
+    widget: string
+    required: false
+  - name: author_name
+    label: Penulis
+    widget: string
+  - name: collection
+    label: Koleksi
+    widget: select
+    options:
+    - Klasik Dunia
+    - Khazanah Islam
+  - name: status
+    label: Status
+    widget: select
+    options:
+    - Draf
+    - Dalam penyiapan
+    - Dapat dibaca
+  - name: page_slug
+    label: Slug halaman (mis. apology-bab-4)
+    widget: string
+  - name: meta_description
+    label: Deskripsi halaman (SEO)
+    widget: text
+    required: false
+  - name: division_note
+    label: Catatan pembagian bab
+    widget: text
+    required: false
+  - name: intro
+    label: Pengantar bab (panel ikon info)
+    widget: text
+  - name: paragraphs
+    label: Paragraf dwibahasa
+    widget: list
+    fields:
+    - name: id
+      label: ID paragraf (mis. APO-4.01)
+      widget: string
+    - name: speaker
+      label: Pembicara (kosongkan bila narasi)
+      widget: string
+      required: false
+    - name: english
+      label: Teks asli (Inggris)
+      widget: text
+    - name: indonesian
+      label: Terjemahan Indonesia
+      widget: text
+    - name: notes
+      label: Catatan paragraf
+      widget: string
+      required: false
+    summary: '{{fields.id}} — {{fields.indonesian}}'
+  - name: glossary
+    label: Glosarium singkat
+    widget: list
+    fields:
+    - name: term
+      label: Istilah
+      widget: string
+    - name: definition
+      label: Penjelasan
+      widget: text
+    required: false
+  - name: reflection_questions
+    label: Pertanyaan untuk direnungkan
+    widget: list
+    required: false
+    field:
+      name: question
+      label: Pertanyaan
+      widget: string
+  - name: translator_notes
+    label: Catatan penerjemah
+    widget: list
+    required: false
+    field:
+      name: note
+      label: Catatan
+      widget: text
+  - name: colophon
+    label: Kolofon sumber
+    widget: text
+  - name: source_name
+    label: Nama sumber edisi
+    widget: string
+  - name: source_url
+    label: URL sumber
+    widget: string
+    required: false
+  - name: rights_status
+    label: Status hak cipta
+    widget: text
+  - name: quality_status
+    label: Status kualitas / peninjauan
+    widget: text
+  - name: translation_license
+    label: Lisensi terjemahan
+    widget: string
+- name: buku-islam
+  label: Buku — Khazanah Islam
+  folder: content/khazanah-islam/books
+  create: true
+  extension: json
+  format: json
+  slug: '{{slug}}'
+  identifier_field: slug
+  summary: '{{title_id}} — {{status}}'
+  fields: *id001
+- name: hadis
+  label: Hadis / Matn — Khazanah Islam
+  folder: content/khazanah-islam/hadith
+  create: true
+  extension: json
+  format: json
+  slug: '{{slug}}'
+  identifier_field: slug
+  summary: Hadis {{number}} — {{title_id}}
+  fields:
+  - name: slug
+    label: Slug hadis (mis. arbain-hadis-02)
+    widget: string
+  - name: id
+    label: ID hadis (mis. ARB-02)
+    widget: string
+    required: false
+  - name: book_slug
+    label: Slug kitab induk
+    widget: string
+  - name: number
+    label: Nomor hadis
+    widget: number
+  - name: title_id
+    label: Judul Bahasa Indonesia
+    widget: string
+  - name: title
+    label: Judul lengkap
+    widget: string
+    required: false
+  - name: author_name
+    label: Penyusun kitab
+    widget: string
+  - name: collection
+    label: Koleksi
+    widget: select
+    options:
+    - Khazanah Islam
+    - Klasik Dunia
+  - name: status
+    label: Status
+    widget: select
+    options:
+    - Draf
+    - Dalam penyiapan
+    - Dapat dibaca
+  - name: page_slug
+    label: Slug halaman
+    widget: string
+  - name: meta_description
+    label: Deskripsi halaman (SEO)
+    widget: text
+    required: false
+  - name: narrator
+    label: Perawi
+    widget: string
+    required: false
+  - name: intro
+    label: Pengantar (panel ikon info)
+    widget: text
+  - name: arabic_vocalized
+    label: Teks Arab berharakat
+    widget: text
+  - name: transliteration
+    label: Transliterasi
+    widget: text
+  - name: indonesian
+    label: Terjemahan Indonesia
+    widget: text
+  - name: explanation_sections
+    label: Penjelasan per frasa
+    widget: list
+    fields:
+    - name: arabic_phrase
+      label: Frasa Arab
+      widget: string
+      required: false
+    - name: heading
+      label: Judul penjelasan
+      widget: string
+    - name: explanation
+      label: Penjelasan
+      widget: text
+  - name: lessons_for_youth
+    label: Pelajaran untuk pelajar muda
+    widget: list
+    required: false
+    field:
+      name: lesson
+      label: Pelajaran
+      widget: text
+  - name: reflection_questions
+    label: Pertanyaan untuk direnungkan
+    widget: list
+    required: false
+    field:
+      name: question
+      label: Pertanyaan
+      widget: string
+  - name: takhrij
+    label: Takhrij dan kedudukan
+    widget: object
+    fields:
+    - name: grading
+      label: Kedudukan
+      widget: text
+    - name: bukhari
+      label: Riwayat Bukhari
+      widget: text
+      required: false
+    - name: muslim
+      label: Riwayat Muslim
+      widget: text
+      required: false
+    - name: numbering_note
+      label: Catatan penomoran
+      widget: text
+      required: false
+  - name: source_audit
+    label: Audit sumber dan hak
+    widget: object
+    fields:
+    - name: text_basis
+      label: Basis teks
+      widget: text
+    - name: shamela_urls
+      label: URL rujukan Syamilah
+      widget: list
+      required: false
+      field:
+        name: url
+        label: URL
+        widget: string
+    - name: shamela_role
+      label: Peran rujukan
+      widget: text
+      required: false
+    - name: rights
+      label: Audit hak
+      widget: text
+    - name: original_writing
+      label: Catatan tulisan baru
+      widget: text
+      required: false
+  - name: source_name
+    label: Nama sumber edisi
+    widget: string
+  - name: source_url
+    label: URL sumber
+    widget: string
+    required: false
+  - name: rights_status
+    label: Status hak cipta
+    widget: text
+  - name: quality_status
+    label: Status kualitas / peninjauan
+    widget: text
+  - name: translation_license
+    label: Lisensi terjemahan
+    widget: string
+- name: halaman
+  label: Halaman Situs
+  folder: content/pages
+  create: true
+  extension: json
+  format: json
+  slug: '{{slug}}'
+  identifier_field: slug
+  summary: '{{title}} — {{status}}'
+  fields:
+  - name: slug
+    label: Slug halaman
+    widget: string
+  - name: title
+    label: Judul halaman
+    widget: string
+  - name: status
+    label: Status
+    widget: select
+    options:
+    - Draf
+    - Dapat dibaca
+  - name: meta_description
+    label: Deskripsi halaman
+    widget: text
+    required: false
+  - name: body
+    label: Isi halaman
+    widget: text
+- name: katalog-beranda
+  label: Katalog & Beranda
+  files:
+  - name: katalog
+    label: Katalog Buku
+    file: content/catalog.json
+    fields:
+    - name: books
+      label: Buku katalog
+      widget: list
+      fields:
+      - name: slug
+        label: Slug
+        widget: string
+      - name: title
+        label: Judul Indonesia
+        widget: string
+      - name: original
+        label: Judul asli
+        widget: string
+        required: false
+      - name: author
+        label: Penulis
+        widget: string
+      - name: collection
+        label: Koleksi
+        widget: select
+        options:
+        - Klasik Dunia
+        - Khazanah Islam
+      - name: category
+        label: Kategori
+        widget: string
+      - name: status
+        label: Status
+        widget: string
+      - name: minutes
+        label: Perkiraan menit baca
+        widget: number
+      - name: color
+        label: Gradasi sampul (CSS)
+        widget: string
+        required: false
+      - name: description
+        label: Deskripsi
+        widget: text
+      - name: source
+        label: Sumber
+        widget: string
+      - name: rights_status
+        label: Status hak
+        widget: text
+      - name: quality_status
+        label: Status kualitas
+        widget: text
+      - name: read_url
+        label: URL baca (kosongkan bila belum ada)
+        widget: string
+        required: false
+      - name: read_label
+        label: Label tombol baca
+        widget: string
+        required: false
+      summary: '{{fields.title}} — {{fields.status}}'
+  - name: beranda
+    label: Teks Beranda
+    file: content/site.json
+    fields:
+    - name: title
+      label: Judul situs
+      widget: string
+    - name: meta_description
+      label: Deskripsi situs
+      widget: text
+    - name: hero_eyebrow
+      label: Eyebrow hero
+      widget: string
+    - name: hero_title
+      label: Judul hero
+      widget: text
+    - name: hero_lead
+      label: Lead hero
+      widget: text
+    - name: hero_points
+      label: Poin hero
+      widget: list
+      field:
+        name: point
+        label: Poin
+        widget: string
+    - name: collections
+      label: Dua koleksi
+      widget: list
+      fields:
+      - name: name
+        label: Nama
+        widget: string
+      - name: icon
+        label: Ikon
+        widget: string
+        required: false
+      - name: description
+        label: Deskripsi
+        widget: text
+      - name: button
+        label: Label tombol
+        widget: string
+    - name: principle
+      label: Prinsip kami
+      widget: text
+    - name: steps
+      label: Cara kerja
+      widget: list
+      fields:
+      - name: title
+        label: Judul
+        widget: string
+      - name: text
+        label: Teks
+        widget: text
+    - name: roadmap_lead
+      label: Pengantar peta jalan
+      widget: text
+    - name: roadmap
+      label: Peta jalan
+      widget: list
+      fields:
+      - name: title
+        label: Judul
+        widget: string
+      - name: text
+        label: Teks
+        widget: text
+    - name: footer
+      label: Footer
+      widget: text

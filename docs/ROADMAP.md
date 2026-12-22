@@ -15,16 +15,18 @@
 - [x] Glosarium dan catatan penerjemah pada halaman Bab 1 *Apology*
 - [x] Mode Arab + Indonesia / Indonesia saja / Arab saja dan font Arab lokal pada halaman Hadis 1 *Al-Arba‘in*
 - [x] Klasik Dunia: *Apology* Plato, Bab 2 editorial dan daftar isi sudah hidup di GitHub Pages
-- [ ] Redesign tampilan baca “seperti buku” (teks mengalir; selain teks di balik ikon) siap diunggah lewat Pelajaran 04 revisi
-- [ ] Klasik Dunia: *Apology* Plato, Bab 3 editorial siap diunggah lewat Pelajaran 04 revisi
+- [x] Redesign tampilan baca “seperti buku” (teks mengalir; selain teks di balik ikon) hidup
+- [x] Klasik Dunia: *Apology* Plato, Bab 3 editorial hidup
 - [ ] Selesaikan *Pembelaan Sokrates* bab demi bab sebelum berpindah buku
 
 ## Fase 2 — Admin dan kontributor
 
-- [ ] Panel admin berbasis Git
-- [ ] Login GitHub
-- [ ] Draf kontributor dan persetujuan editor
-- [ ] Riwayat revisi yang dapat dikembalikan
+- [x] Satu sumber kebenaran `content/` + generator + validator (Pelajaran 05)
+- [x] Panel admin Decap CMS dan OAuth Worker disiapkan (Pelajaran 05)
+- [ ] Login GitHub aktif setelah Rino mengonfigurasi OAuth Worker
+- [ ] Branch protection `main` dan editor undangan pertama teruji
+- [x] Draf kontributor dan persetujuan editor dirancang (editorial workflow + CODEOWNERS)
+- [x] Riwayat revisi Git yang dapat dikembalikan
 
 ## Fase 3 — Permanensi dan kenyamanan
 

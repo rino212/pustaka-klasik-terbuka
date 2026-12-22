@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Panel Editor — Pustaka Klasik Terbuka</title>
+  <style>
+    body{font-family:ui-sans-serif,system-ui,sans-serif;margin:0;background:#fbf5e9;color:#2b2620}
+    #setup-note{max-width:42rem;margin:2rem auto;padding:1.2rem 1.4rem;background:#fffdf7;border:1px solid #e3d5ba;border-radius:16px;line-height:1.65}
+    #setup-note h1{font-family:Georgia,serif;font-weight:500;margin:.2rem 0 .6rem}
+    code{background:#f4ead6;padding:.1rem .35rem;border-radius:6px}
+  </style>
+</head>
+<body>
+  <div id="setup-note" hidden>
+    <h1>Panel editor belum terhubung</h1>
+    <p>Login GitHub belum aktif karena <code>base_url</code> di <code>admin/config.yml</code>
+    masih berisi penanda <code>GANTI-DENGAN-URL-WORKER-ANDA</code>.</p>
+    <p>Ikuti <strong>docs/PANDUAN-ADMIN-EDITOR.md</strong>: buat OAuth Worker di Cloudflare,
+    buat GitHub OAuth App, lalu ganti <code>base_url</code> dengan URL Worker Anda.
+    Jangan mengirim client secret ke chat atau menaruhnya di repositori.</p>
+  </div>
+  <script>
+    // Pesan ramah bila OAuth belum dikonfigurasi; Decap tetap dimuat setelahnya.
+    fetch('config.yml').then(r => r.text()).then(t => {
+      if (t.includes('GANTI-DENGAN-URL-WORKER-ANDA')) document.getElementById('setup-note').hidden = false;
+    }).catch(() => {});
+  </script>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+</body>
+</html>
