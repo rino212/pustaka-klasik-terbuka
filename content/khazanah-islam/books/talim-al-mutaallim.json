@@ -4,7 +4,10 @@
   "author_name": "Burhanuddin az-Zarnuji",
   "category": "Adab belajar",
   "collection": "Khazanah Islam",
-  "completed": false,
+  "completed": true,
+  "completed_nav_label": "Akhir Ta‘lim al-Muta‘allim",
+  "completed_note": "Selesai muqaddimah dan 13 fasal; draf terjemahan dan syarah belum ditinjau ahli independen.",
+  "completed_toc_note": "Muqaddimah dan 13 fasal selesai",
   "description": "Kitab adab menuntut ilmu: muqaddimah dan tiga belas fasal tentang hakikat ilmu, niat, memilih guru, kesungguhan, tawakal, dan wara‘, dengan teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam untuk pembaca muda. Pemecahan fasal menjadi unit bacaan adalah keputusan editorial proyek; az-Zarnuji membagi kitabnya menjadi muqaddimah dan 13 fasal.",
   "fasals": [
     {
@@ -52,57 +55,57 @@
     {
       "id": "TAL-06",
       "number": 6,
-      "status": "Dalam penyiapan",
+      "status": "Dapat dibaca",
       "title_arabic": "فصل في بداية السبق وقدره وترتيبه",
       "title_id": "Memulai Pelajaran, Kadarnya, dan Urutannya"
     },
     {
       "id": "TAL-07",
       "number": 7,
-      "status": "Dalam penyiapan",
+      "status": "Dapat dibaca",
       "title_arabic": "فصل في التوكل",
       "title_id": "Tawakal"
     },
     {
       "id": "TAL-08",
       "number": 8,
-      "status": "Dalam penyiapan",
+      "status": "Dapat dibaca",
       "title_arabic": "فصل في وقت التحصيل",
       "title_id": "Waktu Memperoleh Ilmu"
     },
     {
       "id": "TAL-09",
       "number": 9,
-      "status": "Dalam penyiapan",
+      "status": "Dapat dibaca",
       "title_arabic": "فصل في الشفقة والنصيحة",
       "title_id": "Kasih Sayang dan Nasihat"
     },
     {
       "id": "TAL-10",
       "number": 10,
-      "status": "Dalam penyiapan",
+      "status": "Dapat dibaca",
       "title_arabic": "فصل في الاستفادة واقتباس الأدب",
       "title_id": "Mengambil Faedah dan Memetik Adab"
     },
     {
       "id": "TAL-11",
       "number": 11,
-      "status": "Dalam penyiapan",
+      "status": "Dapat dibaca",
       "title_arabic": "فصل في الورع في حالة التعلم",
       "title_id": "Wara‘ dalam Masa Belajar"
     },
     {
       "id": "TAL-12",
       "number": 12,
-      "status": "Dalam penyiapan",
+      "status": "Dapat dibaca",
       "title_arabic": "فصل فيما يورث الحفظ وفيما يورث النسيان",
       "title_id": "Hal yang Mewariskan Hafalan dan Hal yang Mewariskan Lupa"
     },
     {
       "id": "TAL-13",
       "number": 13,
-      "status": "Dalam penyiapan",
-      "title_arabic": "فصل فيما يجلب الرزق وما يمنعه وما يزيد في العمر وما ينقص",
+      "status": "Dapat dibaca",
+      "title_arabic": "فصل فيما يجلب الرزق وفيما يمنع وما يزيد في العمر وما ينقص",
       "title_id": "Hal yang Mendatangkan Rezeki dan yang Menghalanginya, serta yang Memanjangkan dan Memendekkan Umur"
     }
   ],
@@ -113,10 +116,10 @@
   "rights_audit": "Matn klasik Burhanuddin az-Zarnuji (tahun wafat diperselisihkan, sekitar akhir abad ke-6 sampai awal abad ke-7 H) dibedakan dari tahqiq, pengantar, catatan kaki, takhrij, dan syarah modern yang dapat mempunyai hak tersendiri. Terjemahan dan syarah proyek adalah tulisan baru; syarah dan terjemahan modern berhak cipta tidak disalin.",
   "rights_status": "Matn klasik; tahqiq/catatan kaki/syarah modern dicatat terpisah",
   "slug": "talim-al-mutaallim",
-  "source_name": "Ta‘lim al-Muta‘allim, edisi tahqiq Marwan Qabbani (al-Maktab al-Islami, Beirut, cetakan pertama 1401 H/1981 M), dibandingkan cetakan ad-Dar as-Sudaniyah lil-Kutub, Khartoum",
-  "source_reference": "Teks matn ditetapkan dari edisi tahqiq Marwan Qabbani (al-Maktab al-Islami, Beirut, cetakan pertama 1401 H/1981 M; teksnya diperiksa melalui transkripsi Arsyif al-Islam, islamarchive.cc/ketab_content/93084) dan dibandingkan dengan cetakan ad-Dar as-Sudaniyah lil-Kutub, Khartoum (teks lengkap di archive.org). Edisi tahqiq Shalah Muhammad al-Khaimi dan Nadzir Hamdan (Dar Ibn Katsir) belum dibuka teksnya dalam pemeriksaan ini. Perbedaan redaksi yang berarti dicatat pada audit kutipan dan catatan paket docs/TALIM-MUQADDIMAH-FASAL-01.md; bacaan tidak digabungkan diam-diam. Pemecahan fasal menjadi unit bacaan adalah keputusan editorial proyek. Rujukan bibliografis Syamilah yang dibuka: Kasyf azh-Zhunun (shamela.ws/book/2118/506), al-Budur al-Mudhiyyah (shamela.ws/book/819/662), dan Mu‘jam al-Mathbu‘at (shamela.ws/book/1242/975).",
+  "source_name": "Ta‘lim al-Muta‘allim, resensi cetakan ad-Dar as-Sudaniyah lil-Kutub (Khartoum) sebagaimana ditranskripsikan dalam paket, dibandingkan transkripsi edisi tahqiq Marwan Qabbani",
+  "source_reference": "Teks unit mengikuti resensi cetakan ad-Dar as-Sudaniyah lil-Kutub, Khartoum, sebagaimana ditranskripsikan dalam paket dan dibandingkan dengan transkripsi edisi tahqiq Marwan Qabbani (al-Maktab al-Islami, Beirut, cetakan pertama 1401 H/1981 M; islamarchive.cc/ketab_content/93084). Audit menemukan perbedaan redaksi berarti antara kedua resensi, terutama Fasal 11–13; perbedaan itu dicatat pada unit terkait dan bacaan tidak digabungkan diam-diam. Verifikasi visual penuh terhadap cetakan Sudaniyah dan edisi tahqiq Shalah Muhammad al-Khaimi dan Nadzir Hamdan (Dar Ibn Katsir) belum dilakukan. Pemecahan fasal menjadi unit bacaan adalah keputusan editorial proyek. Rujukan bibliografis Syamilah yang dibuka: Kasyf azh-Zhunun (shamela.ws/book/2118/506), al-Budur al-Mudhiyyah (shamela.ws/book/819/662), dan Mu‘jam al-Mathbu‘at (shamela.ws/book/1242/975).",
   "source_url": "https://archive.org/stream/talimul-mutaallim-syeikh-burhanuddin-az-zarnuji-al-hanafi/03-Ta%27limul%20Muta%27allim%20-%20Syeikh%20Burhanuddin%20az-Zarnuji%20-%20Cetakan%20Dar%20Soudania%20Lil%20Kutub_djvu.txt",
-  "status": "Muqaddimah dan Fasal 1–5 dapat dibaca",
+  "status": "Selesai — Muqaddimah dan Fasal 1–13 dapat dibaca",
   "title_arabic": "تعليم المتعلم طريق التعلم",
   "title_id": "Ta‘lim al-Muta‘allim Thariq at-Ta‘allum",
   "title_original": "تعليم المتعلم طريق التعلم",

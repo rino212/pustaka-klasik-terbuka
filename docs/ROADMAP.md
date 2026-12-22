@@ -41,7 +41,7 @@
 - [x] Klasik Dunia: Bab 4 *Phaidon* Plato disiapkan (argumen pengingatan kembali)
 - [x] Khazanah Islam: Muqaddimah dan Fasal 1 *Ta‘lim al-Muta‘allim* dengan syarah mendalam disiapkan
 - [x] Klasik Dunia: Bab 5–6 *Phaidon* Plato disiapkan (afinitas jiwa, keberatan harmoni dan jubah penenun, jangan misologi)
-- [x] Khazanah Islam: Fasal 2–5 *Ta‘lim al-Muta‘allim* dengan syarah mendalam dan audit takhrij disiapkan; Fasal 6–13 menyusul 2–3 fasal per paket
+- [x] Khazanah Islam: Fasal 2–5 *Ta‘lim al-Muta‘allim* dengan syarah mendalam dan audit takhrij disiapkan; Fasal 6–13 selesai
 
 ## Fase 2 — Admin dan kontributor
 
@@ -66,3 +66,5 @@
 - [ ] Jalur baca untuk pelajar dan pembaca muda
 - [ ] Pencarian isi, kutipan, dan audio
 - [x] Khazanah Islam: Hadis 21–30 *Al-Arba‘in an-Nawawiyah* dengan syarah mendalam disiapkan
+- [x] Klasik Dunia: Bab 7–9 *Phaidon* Plato disiapkan (bantahan harmoni, autobiografi intelektual dan sebab sejati, Forma sebagai sebab dan argumen akhir jiwa membawa hidup; mitos akhir belum masuk)
+- [x] Khazanah Islam: Fasal 6–13 *Ta‘lim al-Muta‘allim* selesai dengan syarah mendalam, audit takhrij, dan koreksi basis resensi Sudaniyah vs Qabbani
