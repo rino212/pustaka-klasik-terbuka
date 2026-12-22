@@ -71,4 +71,7 @@
 - [x] Klasik Dunia: Bab 10 penutup *Phaidon* Plato disiapkan (mitos bumi sejati, sungai-sungai Tartaros, cangkir racun, utang ayam kepada Asklepios); *Phaidon* selesai dalam sepuluh bab editorial, trilogi Sokrates tuntas
 - [x] Khazanah Islam: *Tsalatsat al-Ushul wa Adillatuha* selesai Muqaddimah dan Tiga Landasan dengan syarah mendalam, audit takhrij, dan pagar takfir/kekerasan
 - [x] Klasik Dunia: Bab 1–2 *Euthyphro* Plato disiapkan (serambi Raja Arkhon, dakwaan Meletus, anak menuntut ayah, definisi saleh pertama dan definisi dicintai semua dewa yang diperbaiki)
-- [x] Khazanah Islam: contoh pola *Shaid al-Khatir* Ibnu al-Jauzi Muqaddimah dan Khathirah 1–5 dengan syarah mendalam dan audit takhrij; kelanjutan sekitar 373 khathirah menunggu penilaian pola
+- [x] Khazanah Islam: contoh pola *Shaid al-Khatir* Ibnu al-Jauzi Muqaddimah dan Khathirah 1–5 dengan syarah mendalam dan audit takhrij; pola disetujui, kelanjutan per 10 khathirah
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 6–15 dengan syarah mendalam dan audit takhrij
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 16–25 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–25; kelanjutan Khathirah 26 dari sekitar 373)
+- [x] Klasik Dunia: Bab 3–4 *Euthyphro* Plato (penutup dialog berikutnya)
