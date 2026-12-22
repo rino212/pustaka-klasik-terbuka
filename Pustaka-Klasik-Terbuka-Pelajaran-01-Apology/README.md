@@ -1,0 +1,53 @@
+# Pustaka Klasik Terbuka
+
+Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
+
+1. **Klasik Dunia** — filsafat, sastra, dan pemikiran dari sumber domain publik seperti Project Gutenberg.
+2. **Khazanah Islam** — matn dan kitab pilihan yang dirujuk dari perpustakaan digital seperti Maktabah Syamilah, kemudian diterjemahkan dan diaudit edisi serta haknya.
+
+> Status: fondasi dan GitHub Pages sudah hidup di <https://rino212.github.io/pustaka-klasik-terbuka/>. Nama masih nama kerja. Bab 1 editorial *Pembelaan Sokrates* sudah siap dalam paket Pelajaran 01 untuk diunggah; sebelum unggahan itu dilakukan, bab tersebut belum diklaim sudah ada di GitHub.
+
+## Prinsip
+
+- Gratis dibaca dan mudah diakses dari mana pun.
+- Teks asli dapat diperiksa berdampingan dengan terjemahan.
+- Setiap judul mencatat sumber edisi, status hak, penerjemah/penyunting, dan tingkat peninjauan.
+- Kontributor bekerja melalui draf; editor memeriksa; admin menerbitkan.
+- Data disimpan terbuka dalam Git agar dapat dicadangkan, diekspor, dan diselamatkan.
+- Tidak menyalin basis data pihak lain membabi buta; hak pengarang, muhaqqiq, penerbit, dan penerjemah perantara diperiksa per judul.
+
+## Struktur
+
+```text
+.
+├── index.html              # halaman utama GitHub Pages
+├── baca/
+│   └── apology-bab-1.html  # halaman pembaca Bab 1 Apology
+├── assets/
+│   ├── styles.css
+│   └── app.js
+├── data/
+│   └── books.json          # katalog terstruktur untuk pengembangan berikutnya
+├── content/
+│   ├── README.md           # standar penyimpanan bab dan paragraf
+│   └── klasik-dunia/
+│       └── apology-plato/
+│           ├── book.json
+│           └── bab-01.json
+└── docs/
+    ├── PANDUAN-GITHUB.md
+    ├── PELAJARAN-01-APOLOGY.md
+    ├── ROADMAP.md
+    └── STANDAR-KONTEN.md
+```
+
+## Menjalankan secara lokal
+
+Buka `index.html` di browser, atau jalankan server statis sederhana dari folder ini.
+
+## Publikasi
+
+Situs diterbitkan dengan GitHub Pages dari branch `main`, folder root `/`:
+<https://rino212.github.io/pustaka-klasik-terbuka/>
+
+Panduan fondasi ada di `docs/PANDUAN-GITHUB.md`. Panduan mengunggah bacaan pertama ada di `docs/PELAJARAN-01-APOLOGY.md`.

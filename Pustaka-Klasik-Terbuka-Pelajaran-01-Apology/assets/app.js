@@ -1,0 +1,75 @@
+const books = [
+  {title:"Pembelaan Sokrates", original:"Apology", author:"Plato", collection:"Klasik Dunia", category:"Filsafat", status:"Bab 1 dapat dibaca", minutes:75, color:"linear-gradient(150deg,#0f766e,#123f3a)", description:"Sokrates membela hidup dan cara berpikirnya di hadapan pengadilan Athena.", readUrl:"baca/apology-bab-1.html", readLabel:"Baca Bab 1"},
+  {title:"Ketidakpatuhan Sipil", original:"Civil Disobedience", author:"Henry David Thoreau", collection:"Klasik Dunia", category:"Pemikiran", status:"Pilot", minutes:45, color:"linear-gradient(150deg,#ef765f,#8c3527)", description:"Kapan hati nurani boleh berkata tidak kepada negara?"},
+  {title:"Mesin Waktu", original:"The Time Machine", author:"H. G. Wells", collection:"Klasik Dunia", category:"Fiksi ilmiah", status:"Pilot", minutes:150, color:"linear-gradient(150deg,#3b82c4,#17365d)", description:"Perjalanan ke masa depan yang mengubah cara kita melihat manusia."},
+  {title:"Renungan", original:"Meditations", author:"Marcus Aurelius", collection:"Klasik Dunia", category:"Filsafat hidup", status:"Pilot", minutes:240, color:"linear-gradient(150deg,#7766c9,#342a68)", description:"Catatan pribadi seorang kaisar tentang tenang, adil, dan fana."},
+  {title:"Frankenstein", original:"Frankenstein", author:"Mary Shelley", collection:"Klasik Dunia", category:"Novel", status:"Pilot", minutes:480, color:"linear-gradient(150deg,#334155,#0f172a)", description:"Ambisi mencipta kehidupan — dan tanggung jawab yang ditinggalkan."},
+  {title:"Al-Arba‘in an-Nawawiyah", original:"الأربعون النووية", author:"Imam an-Nawawi", collection:"Khazanah Islam", category:"Hadis", status:"Kurasi awal", minutes:90, color:"linear-gradient(150deg,#b7791f,#6b4210)", description:"Empat puluh hadis pokok dengan terjemahan dan penjelasan ringkas."},
+  {title:"Ta‘lim al-Muta‘allim", original:"تعليم المتعلم", author:"Imam az-Zarnuji", collection:"Khazanah Islam", category:"Adab belajar", status:"Kurasi awal", minutes:120, color:"linear-gradient(150deg,#15803d,#14532d)", description:"Adab menuntut ilmu yang relevan untuk pelajar masa kini."},
+  {title:"Al-Hikam", original:"الحكم العطائية", author:"Ibn ‘Atha’illah as-Sakandari", collection:"Khazanah Islam", category:"Tasawuf", status:"Kurasi awal", minutes:180, color:"linear-gradient(150deg,#0e7490,#164e63)", description:"Hikmah pendek tentang hati, tawakal, dan perjalanan menuju Allah."},
+  {title:"Bidayatul Hidayah", original:"بداية الهداية", author:"Imam al-Ghazali", collection:"Khazanah Islam", category:"Akhlak", status:"Kurasi awal", minutes:150, color:"linear-gradient(150deg,#be6a15,#7c2d12)", description:"Panduan awal membersihkan amal dan adab keseharian."}
+];
+
+const grid = document.querySelector('#bookGrid');
+const searchInput = document.querySelector('#searchInput');
+const emptyState = document.querySelector('#emptyState');
+const catalogCount = document.querySelector('#catalogCount');
+let activeCollection = 'Semua';
+
+function renderBooks() {
+  const query = searchInput.value.trim().toLowerCase();
+  const visible = books.filter(book => {
+    const matchesCollection = activeCollection === 'Semua' || book.collection === activeCollection;
+    const haystack = `${book.title} ${book.original} ${book.author} ${book.category} ${book.description}`.toLowerCase();
+    return matchesCollection && haystack.includes(query);
+  });
+  grid.innerHTML = visible.map(book => `
+    <article class="book-card">
+      <div class="cover" style="background:${book.color}">
+        <small>${book.collection}</small>
+        <strong>${book.title}</strong>
+        <span>${book.original}</span>
+      </div>
+      <div class="book-body">
+        <h3>${book.title}</h3>
+        <div class="author">${book.author}</div>
+        <p class="description">${book.description}</p>
+        <div class="meta">
+          <span class="pill">${book.category}</span>
+          <span class="pill">±${book.minutes} menit</span>
+          <span class="pill status">${book.status}</span>
+        </div>
+        ${book.readUrl ? `<a class="read-button" href="${book.readUrl}">${book.readLabel || 'Baca'} →</a>` : ''}
+      </div>
+    </article>`).join('');
+  emptyState.hidden = visible.length !== 0;
+  catalogCount.textContent = `${visible.length} dari ${books.length} judul awal`;
+}
+
+function setCollection(collection) {
+  activeCollection = collection;
+  document.querySelectorAll('.filter').forEach(button => {
+    button.classList.toggle('active', button.dataset.collection === collection);
+  });
+  renderBooks();
+}
+
+document.querySelectorAll('.filter').forEach(button => {
+  button.addEventListener('click', () => setCollection(button.dataset.collection));
+});
+document.querySelectorAll('[data-filter-collection]').forEach(button => {
+  button.addEventListener('click', () => {
+    setCollection(button.dataset.filterCollection);
+    document.querySelector('#katalog').scrollIntoView({behavior:'smooth'});
+  });
+});
+searchInput.addEventListener('input', renderBooks);
+
+const themeToggle = document.querySelector('#themeToggle');
+if (localStorage.getItem('pkt-theme') === 'dark') document.body.classList.add('dark');
+themeToggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+  localStorage.setItem('pkt-theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+});
+
+renderBooks();
