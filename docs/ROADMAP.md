@@ -29,8 +29,10 @@
 - [x] Klasik Dunia: Bab 10 terakhir *Pembelaan Sokrates* disiapkan; buku selesai dalam sepuluh bab editorial
 - [x] Khazanah Islam: Hadis 9–11 *Al-Arba‘in an-Nawawiyah* disiapkan sebagai paket siap unggah
 - [x] Klasik Dunia: Bab 1 *Kriton* Plato disiapkan sebagai kelanjutan *Pembelaan Sokrates*
-- [ ] Lanjutkan *Kriton* Bab 2 sampai selesai
-- [ ] Lanjutkan *Al-Arba‘in an-Nawawiyah* Hadis 12–14
+- [x] Klasik Dunia: Bab 2 *Kriton* Plato disiapkan
+- [ ] Lanjutkan *Kriton* Bab 3 sampai selesai
+- [x] Khazanah Islam: Hadis 12–14 *Al-Arba‘in an-Nawawiyah* disiapkan sebagai paket siap unggah
+- [ ] Lanjutkan *Al-Arba‘in an-Nawawiyah* Hadis 15–17
 
 ## Fase 2 — Admin dan kontributor
 
