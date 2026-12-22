@@ -63,7 +63,7 @@ const books = [
     "author": "Imam an-Nawawi",
     "collection": "Khazanah Islam",
     "category": "Hadis",
-    "status": "Hadis 1–8 dapat dibaca",
+    "status": "Hadis 1–11 dapat dibaca",
     "minutes": 90,
     "color": "linear-gradient(150deg,#b7791f,#6b4210)",
     "description": "Empat puluh hadis pokok dengan terjemahan dan penjelasan ringkas.",
