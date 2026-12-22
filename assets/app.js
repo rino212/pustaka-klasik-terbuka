@@ -40,6 +40,19 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "title": "Euthyphro",
+    "original": "Euthyphro",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Bab 1–2 dapat dibaca",
+    "minutes": 25,
+    "color": "linear-gradient(150deg,#b45309,#451a03)",
+    "description": "Di serambi Raja Arkhon, Sokrates yang didakwa tidak saleh bertanya kepada Euthyphro yang menuntut ayahnya: apa sebenarnya kesalehan itu?",
+    "readUrl": "baca/euthyphro.html",
+    "readLabel": "Baca"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -120,6 +133,19 @@ const books = [
     "color": "linear-gradient(150deg,#0e7490,#164e63)",
     "description": "Tiga landasan dan dalilnya: mengenal Rabb, agama Islam, dan Nabi Muhammad ﷺ, dengan syarah mendalam.",
     "readUrl": "baca/tsalatsat-al-ushul.html",
+    "readLabel": "Baca"
+  },
+  {
+    "title": "Shaid al-Khatir",
+    "original": "صيد الخاطر",
+    "author": "Ibnu al-Jauzi",
+    "collection": "Khazanah Islam",
+    "category": "Tazkiyah/Renungan",
+    "status": "Muqaddimah dan Khathirah 1–5 dapat dibaca",
+    "minutes": 30,
+    "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
+    "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
+    "readUrl": "baca/shaid-al-khatir.html",
     "readLabel": "Baca"
   },
   {

@@ -96,7 +96,7 @@ for (const [file, u] of matnFiles) {
   if (!u) continue;
   req(u, ['id', 'slug', 'book', 'author', 'book_slug', 'fasal_title_arabic', 'fasal_title_id', 'title', 'title_id', 'author_name', 'collection', 'status', 'page_slug', 'intro', 'arabic_vocalized', 'transliteration', 'indonesian', 'syarah', 'lessons_for_youth', 'reflection_questions', 'quotation_audit', 'source_audit', 'quality_label', 'license', 'meta_description', 'source_name', 'source_url', 'rights_status', 'quality_status', 'translation_license', 'mode_key', 'done_key'], file);
   if (!bookSlugs.has(u.book_slug)) err(`${file}: book_slug tidak dikenal "${u.book_slug}"`);
-  if (!Number.isInteger(u.fasal_number) || u.fasal_number < 0 || u.fasal_number > 13) err(`${file}: fasal_number harus 0-13`);
+  if (!Number.isInteger(u.fasal_number) || u.fasal_number < 0) err(`${file}: fasal_number harus bilangan bulat >= 0`);
   if (!Number.isInteger(u.unit_number) || u.unit_number < 1) err(`${file}: unit_number tidak valid`);
   if (matnIds.has(u.id)) err(`${file}: ID unit ganda ${u.id}`); matnIds.add(u.id);
   const key = `${u.book_slug}#${u.fasal_number}.${u.unit_number}`;

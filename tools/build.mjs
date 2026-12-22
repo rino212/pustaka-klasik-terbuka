@@ -430,7 +430,9 @@ const matnUnits = (existsSync(join(root, matnRoot))
 const matnParas = (text, cls, attrs = '') => String(text || '').split(/\n{2,}/).map(block =>
   `<p class="${cls}" ${attrs}>${block.trim().split('\n').map(line => esc(line.trim())).join('<br>')}</p>`).join('\n');
 const sectionLabel = (book) => book?.section_label || 'Fasal';
-const unitLabel = (u, book) => u.fasal_number === 0 ? 'Muqaddimah' : `${sectionLabel(book)} ${u.fasal_number}.${u.unit_number}`;
+const unitLabel = (u, book) => u.fasal_number === 0 ? 'Muqaddimah'
+  : book?.unit_numbering === 'section' ? `${sectionLabel(book)} ${u.fasal_number}`
+  : `${sectionLabel(book)} ${u.fasal_number}.${u.unit_number}`;
 for (const { data: book } of hadithBooks) {
   const own = matnUnits.filter(u => u.data.book_slug === book.slug);
   if (!own.length) continue;
@@ -440,7 +442,7 @@ for (const { data: book } of hadithBooks) {
     const head = f.number === 0 ? 'Muqaddimah' : `${sectionLabel(book)} ${f.number} — ${f.title_id}`;
     if (!units.length) return `<li><span class="soon"><span class="num">${f.number === 0 ? '۞' : f.number}</span><span class="t">${esc(head)}</span><span class="st">Dalam penyiapan</span></span></li>`;
     return units.map(({ data: u }) =>
-      `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `${sectionLabel(book)} ${u.fasal_number}.${u.unit_number} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
+      `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : book.unit_numbering === 'section' ? u.fasal_number : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `${unitLabel(u, book)} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
   }).join('');
   outputs.set(`baca/${book.slug}.html`, readerShell({
     title: `${book.title_id} — Daftar Isi`,
@@ -449,7 +451,7 @@ for (const { data: book } of hadithBooks) {
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <p class="toc-lead">${esc(book.description)}</p>
-<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || 'Kitab selesai')}</span></span></li>` : ''}</ol>
+<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || 'Kitab selesai')}</span></span></li>` : `<li><span class="soon"><span class="num">…</span><span class="t">${esc(sectionLabel(book))} berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>`,
     iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
       iconBtn('info', 'Tentang kitab ini', 'data-panel-target="panel-info" aria-expanded="false"') +
