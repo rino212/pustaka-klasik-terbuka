@@ -5,7 +5,7 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 1. **Klasik Dunia** — filsafat, sastra, dan pemikiran dari sumber domain publik seperti Project Gutenberg.
 2. **Khazanah Islam** — matn dan kitab pilihan yang dirujuk dari perpustakaan digital seperti Maktabah Syamilah, kemudian diterjemahkan dan diaudit edisi serta haknya.
 
-> Status: fondasi dan GitHub Pages sudah hidup di <https://rino212.github.io/pustaka-klasik-terbuka/>. Nama masih nama kerja. Bab 1 editorial *Pembelaan Sokrates* sudah hidup di <https://rino212.github.io/pustaka-klasik-terbuka/baca/apology-bab-1.html> dan Hadis 1 *Al-Arba‘in an-Nawawiyah* tentang niat sudah hidup di <https://rino212.github.io/pustaka-klasik-terbuka/baca/arbain-hadis-01.html>. Bab 2 *Pembelaan Sokrates*, daftar isi buku, dan pola catatan bacaan terlipat sudah siap dalam paket Pelajaran 03 untuk diunggah; sebelum unggahan itu dilakukan, Bab 2 belum diklaim sudah hidup di GitHub.
+> Status: fondasi dan GitHub Pages sudah hidup di <https://rino212.github.io/pustaka-klasik-terbuka/>. Nama masih nama kerja. Bab 1–2 editorial *Pembelaan Sokrates* dan Hadis 1 *Al-Arba‘in an-Nawawiyah* tentang niat sudah hidup. Bab 3 *Pembelaan Sokrates* beserta redesign tampilan baca “seperti buku” (teks mengalir; segala hal selain teks di balik ikon) disiapkan dalam paket Pelajaran 04 revisi dan belum diklaim hidup sebelum diunggah.
 
 ## Prinsip
 
@@ -25,10 +25,13 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 │   ├── apology.html        # daftar isi Pembelaan Sokrates
 │   ├── apology-bab-1.html  # halaman pembaca Bab 1 Apology
 │   ├── apology-bab-2.html  # halaman pembaca Bab 2 Apology
+│   ├── apology-bab-3.html  # halaman pembaca Bab 3 Apology
 │   └── arbain-hadis-01.html # halaman pembaca Hadis 1 Al-Arba‘in
 ├── assets/
 │   ├── fonts/              # font Arab lokal Scheherazade New
 │   ├── styles.css
+│   ├── reader.css          # tampilan baca seperti buku
+│   ├── reader.js           # panel ikon pembaca
 │   └── app.js
 ├── data/
 │   └── books.json          # katalog terstruktur untuk pengembangan berikutnya
@@ -38,7 +41,8 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 │   │   └── apology-plato/
 │   │       ├── book.json
 │   │       ├── bab-01.json
-│   │       └── bab-02.json
+│   │       ├── bab-02.json
+│   │       └── bab-03.json
 │   └── khazanah-islam/
 │       └── arbain-nawawiyah/
 │           ├── book.json
@@ -48,6 +52,7 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
     ├── PELAJARAN-01-APOLOGY.md
     ├── PELAJARAN-02-ARBAIN-HADIS-01.md
     ├── PELAJARAN-03-APOLOGY-BAB-2.md
+    ├── PELAJARAN-04-APOLOGY-BAB-3.md
     ├── ROADMAP.md
     ├── STANDAR-KONTEN.md
     └── STANDAR-TAMPILAN-BACA.md
@@ -62,4 +67,4 @@ Buka `index.html` di browser, atau jalankan server statis sederhana dari folder 
 Situs diterbitkan dengan GitHub Pages dari branch `main`, folder root `/`:
 <https://rino212.github.io/pustaka-klasik-terbuka/>
 
-Panduan fondasi ada di `docs/PANDUAN-GITHUB.md`. Panduan mengunggah bacaan pertama ada di `docs/PELAJARAN-01-APOLOGY.md`, bacaan Khazanah Islam pertama di `docs/PELAJARAN-02-ARBAIN-HADIS-01.md`, dan Bab 2 *Apology* beserta pola catatan terlipat di `docs/PELAJARAN-03-APOLOGY-BAB-2.md`. Standar tampilan baca ada di `docs/STANDAR-TAMPILAN-BACA.md`: isi utama terbuka, bagian pendukung tertutup sebagai penanda ringkas.
+Panduan fondasi ada di `docs/PANDUAN-GITHUB.md`. Panduan mengunggah bacaan pertama ada di `docs/PELAJARAN-01-APOLOGY.md`, bacaan Khazanah Islam pertama di `docs/PELAJARAN-02-ARBAIN-HADIS-01.md`, Bab 2 *Apology* di `docs/PELAJARAN-03-APOLOGY-BAB-2.md`, dan Bab 3 *Apology* beserta redesign tampilan baca di `docs/PELAJARAN-04-APOLOGY-BAB-3.md`. Standar tampilan baca ada di `docs/STANDAR-TAMPILAN-BACA.md`: seperti membaca buku; segala hal selain teks bacaan berada di balik ikon yang diketuk untuk membuka.

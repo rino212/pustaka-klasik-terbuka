@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1–2 dapat dibaca",
+  "status": "Bab 1–3 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -51,6 +51,15 @@
       "data": "bab-02.json",
       "page": "../../../baca/apology-bab-2.html",
       "paragraph_count": 29,
+      "status": "Dapat dibaca"
+    },
+    {
+      "number": 3,
+      "id": "apology-bab-03",
+      "title_id": "Tidak Percaya Dewa atau Punya Dewa Baru?",
+      "data": "bab-03.json",
+      "page": "../../../baca/apology-bab-3.html",
+      "paragraph_count": 18,
       "status": "Siap diunggah"
     }
   ]

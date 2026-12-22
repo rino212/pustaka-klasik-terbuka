@@ -14,8 +14,9 @@
 - [x] Mode Indonesia / berdampingan / teks asli pada halaman Bab 1 *Apology*
 - [x] Glosarium dan catatan penerjemah pada halaman Bab 1 *Apology*
 - [x] Mode Arab + Indonesia / Indonesia saja / Arab saja dan font Arab lokal pada halaman Hadis 1 *Al-Arba‘in*
-- [ ] Klasik Dunia: *Apology* Plato, Bab 2 editorial dan daftar isi siap diunggah lewat Pelajaran 03
-- [ ] Pola catatan bacaan terlipat (glosarium, catatan, refleksi, kolofon) siap diunggah lewat Pelajaran 03
+- [x] Klasik Dunia: *Apology* Plato, Bab 2 editorial dan daftar isi sudah hidup di GitHub Pages
+- [ ] Redesign tampilan baca “seperti buku” (teks mengalir; selain teks di balik ikon) siap diunggah lewat Pelajaran 04 revisi
+- [ ] Klasik Dunia: *Apology* Plato, Bab 3 editorial siap diunggah lewat Pelajaran 04 revisi
 - [ ] Selesaikan *Pembelaan Sokrates* bab demi bab sebelum berpindah buku
 
 ## Fase 2 — Admin dan kontributor
