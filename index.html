@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pustaka Klasik Terbuka — buku klasik dunia dan khazanah Islam dalam Bahasa Indonesia untuk pembaca muda.">
+  <title>Pustaka Klasik Terbuka</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#atas" aria-label="Pustaka Klasik Terbuka">
+      <span class="brand-mark" aria-hidden="true">۞</span>
+      <span><strong>Pustaka Klasik</strong><small>Terbuka</small></span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#koleksi">Koleksi</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#cara-kerja">Cara kerja</a>
+      <a href="#peta-jalan">Peta jalan</a>
+    </nav>
+    <button id="themeToggle" class="icon-button" type="button" aria-label="Ganti mode gelap">☾</button>
+  </header>
+
+  <main id="atas">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Gratis • Terbuka • Untuk generasi muda</p>
+        <h1>Buku besar dunia &amp; khazanah Islam, akhirnya dekat denganmu.</h1>
+        <p class="lead">Kami menerjemahkan karya klasik pilihan ke Bahasa Indonesia yang jernih, menampilkan teks aslinya untuk diperiksa, dan menyimpannya secara terbuka agar ilmu tidak hilang.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#katalog">Mulai menjelajah</a>
+          <a class="button ghost" href="#koleksi">Lihat dua koleksi</a>
+        </div>
+        <ul class="hero-points">
+          <li>✓ Teks asli berdampingan</li>
+          <li>✓ Label kualitas jujur</li>
+          <li>✓ Bisa dikembangkan bersama</li>
+        </ul>
+      </div>
+      <div class="hero-books" aria-hidden="true">
+        <div class="floating-book book-a"><span>PLATO</span><strong>Pembelaan<br>Sokrates</strong><small>Filsafat</small></div>
+        <div class="floating-book book-b"><span>الإمام النووي</span><strong>Al-Arba‘in<br>an-Nawawiyah</strong><small>Hadis</small></div>
+        <div class="floating-book book-c"><span>MARY SHELLEY</span><strong>Frankenstein</strong><small>Novel klasik</small></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section id="koleksi" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Dua sayap, satu perpustakaan</p>
+        <h2>Berakar pada tradisi, terbuka pada dunia</h2>
+      </div>
+      <div class="collection-grid">
+        <article class="collection-card world">
+          <span class="collection-icon">◐</span>
+          <h3>Klasik Dunia</h3>
+          <p>Filsafat, sastra, dan pemikiran dari sumber domain publik seperti Project Gutenberg — diterjemahkan utuh dan dapat dibandingkan per paragraf.</p>
+          <button type="button" data-filter-collection="Klasik Dunia">Lihat katalog dunia →</button>
+        </article>
+        <article class="collection-card islam">
+          <span class="collection-icon">۞</span>
+          <h3>Khazanah Islam</h3>
+          <p>Matn dan kitab pilihan yang dirujuk dari perpustakaan digital seperti Maktabah Syamilah, lalu diterjemahkan, diberi syarah ringkas, dan diaudit edisi serta haknya.</p>
+          <button type="button" data-filter-collection="Khazanah Islam">Lihat katalog Islam →</button>
+        </article>
+      </div>
+      <p class="note"><strong>Prinsip kami:</strong> tidak menyalin membabi buta. Setiap kitab dicatat sumber edisinya, status haknya, penerjemah/penyuntingnya, dan tingkat peninjauannya.</p>
+    </section>
+
+    <section id="katalog" class="section catalog-section">
+      <div class="section-heading row">
+        <div>
+          <p class="eyebrow">Katalog awal</p>
+          <h2>Mulai dari yang paling mengundang</h2>
+        </div>
+        <p id="catalogCount" class="count"></p>
+      </div>
+      <div class="controls">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Cari judul, pengarang, atau tema…"></label>
+        <div class="filter-group" role="group" aria-label="Filter koleksi">
+          <button type="button" class="filter active" data-collection="Semua">Semua</button>
+          <button type="button" class="filter" data-collection="Klasik Dunia">Klasik Dunia</button>
+          <button type="button" class="filter" data-collection="Khazanah Islam">Khazanah Islam</button>
+        </div>
+      </div>
+      <div id="bookGrid" class="book-grid"></div>
+      <p id="emptyState" class="empty" hidden>Belum ada buku yang cocok. Coba kata kunci lain.</p>
+    </section>
+
+    <section id="cara-kerja" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Permanen sejak fondasi</p>
+        <h2>Bukan sekadar halaman web</h2>
+      </div>
+      <div class="steps">
+        <article><span>1</span><h3>GitHub sebagai gudang</h3><p>Teks, terjemahan, metadata, dan seluruh riwayat revisi tersimpan dalam repositori.</p></article>
+        <article><span>2</span><h3>Admin menyetujui</h3><p>Kontributor mengusulkan lewat draf; editor memeriksa; admin menerbitkan.</p></article>
+        <article><span>3</span><h3>Situs tanpa server rumah</h3><p>GitHub Pages menayangkan situs. Laptop boleh mati, pembaca tetap bisa datang.</p></article>
+        <article><span>4</span><h3>Ekspor &amp; cadangan</h3><p>Setiap buku kelak dapat diunduh sebagai HTML, EPUB, TXT, dan JSON untuk dibaca offline.</p></article>
+      </div>
+    </section>
+
+    <section id="peta-jalan" class="section roadmap">
+      <div>
+        <p class="eyebrow">Dibangun perlahan, tetapi nyata</p>
+        <h2>Peta jalan awal</h2>
+        <p>Kita mulai dari fondasi yang benar, lalu menambah satu bab yang benar-benar selesai — bukan seribu judul yang kosong.</p>
+      </div>
+      <ol>
+        <li><strong>Fondasi GitHub</strong><span>Repositori, GitHub Pages, struktur data, standar editorial.</span></li>
+        <li><strong>Bab pertama</strong><span><em>Apology</em> Plato dan satu matn Islam pendek sebagai uji dua koleksi.</span></li>
+        <li><strong>Panel admin</strong><span>Login GitHub, draf kontributor, persetujuan editor, riwayat revisi.</span></li>
+        <li><strong>Domain &amp; PWA</strong><span>Alamat permanen, pasang di layar HP, baca offline.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Pustaka Klasik Terbuka</strong>
+    <p>Nama kerja • Dibangun terbuka di GitHub • Terjemahan dan status peninjauan dinyatakan apa adanya.</p>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
