@@ -10,10 +10,13 @@
 ## Fase 1 — Dua bab pembuktian
 
 - [x] Klasik Dunia: *Apology* Plato, Bab 1 editorial sudah hidup di GitHub Pages
-- [ ] Khazanah Islam: Hadis 1 *Al-Arba‘in an-Nawawiyah* siap diunggah lewat Pelajaran 02
+- [x] Khazanah Islam: Hadis 1 *Al-Arba‘in an-Nawawiyah* sudah hidup di GitHub Pages
 - [x] Mode Indonesia / berdampingan / teks asli pada halaman Bab 1 *Apology*
 - [x] Glosarium dan catatan penerjemah pada halaman Bab 1 *Apology*
-- [x] Mode Arab + Indonesia / Indonesia saja / Arab saja dan font Arab lokal pada halaman Hadis 1 *Al-Arba‘in* (siap diunggah)
+- [x] Mode Arab + Indonesia / Indonesia saja / Arab saja dan font Arab lokal pada halaman Hadis 1 *Al-Arba‘in*
+- [ ] Klasik Dunia: *Apology* Plato, Bab 2 editorial dan daftar isi siap diunggah lewat Pelajaran 03
+- [ ] Pola catatan bacaan terlipat (glosarium, catatan, refleksi, kolofon) siap diunggah lewat Pelajaran 03
+- [ ] Selesaikan *Pembelaan Sokrates* bab demi bab sebelum berpindah buku
 
 ## Fase 2 — Admin dan kontributor
 

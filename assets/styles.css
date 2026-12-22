@@ -22,3 +22,25 @@ footer{text-align:center;padding:3rem 1rem;border-top:1px solid var(--line);colo
 .read-button:hover{background:var(--teal-dark)}
 @font-face{font-family:"Scheherazade New";src:url("fonts/ScheherazadeNew-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
 .arabic{font-family:"Scheherazade New",serif;direction:rtl;text-align:right}
+
+/* Pola catatan bacaan terlipat: isi utama terbuka, pendukung ringkas */
+.support-fold{margin:.65rem 0;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,color-mix(in srgb,var(--surface) 92%,var(--sage)),color-mix(in srgb,var(--surface) 88%,#f7e3b8));box-shadow:0 6px 20px rgba(42,64,54,.06);overflow:hidden}
+body.dark .support-fold{background:linear-gradient(120deg,color-mix(in srgb,var(--surface) 88%,var(--sage)),color-mix(in srgb,var(--surface) 92%,#6b4210))}
+.support-fold>summary{list-style:none;display:flex;align-items:center;gap:.75rem;min-height:54px;padding:.55rem .8rem;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.support-fold>summary::-webkit-details-marker{display:none}
+.support-fold>summary:hover{background:color-mix(in srgb,var(--sage) 35%,transparent)}
+.support-fold>summary:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.fold-icon{flex:0 0 auto;display:grid;place-items:center;width:2.15rem;height:2.15rem;border-radius:50%;color:#fff;background:linear-gradient(145deg,var(--teal),var(--gold));font-weight:900;box-shadow:0 6px 16px rgba(15,118,110,.22)}
+.fold-title{display:block;font-weight:950;line-height:1.15;color:var(--ink)}
+.fold-hint{display:block;font-size:.82rem;line-height:1.3;color:var(--muted);margin-top:.12rem}
+.fold-chevron{margin-left:auto;flex:0 0 auto;display:grid;place-items:center;width:1.8rem;height:1.8rem;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--teal);font-weight:900;transition:transform .25s ease}
+.support-fold[open] .fold-chevron{transform:rotate(180deg)}
+.support-fold .fold-body{padding:.2rem 1.1rem 1.1rem 3.65rem}
+.support-fold .fold-body p,.support-fold .fold-body li{color:var(--muted)}
+.support-fold .fold-body>:first-child{margin-top:.35rem}
+.chapter-nav{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;margin:1.4rem 0}
+.chapter-nav a{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--teal);text-decoration:none;font-weight:900;box-shadow:0 6px 18px rgba(42,64,54,.07)}
+.chapter-nav a.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+.speaker-chip{display:inline-block;margin:0 0 .8rem .45rem;font-size:.78rem;font-weight:950;letter-spacing:.08em;text-transform:uppercase;color:#6b4210;background:#f7e3b8;border-radius:999px;padding:.3rem .6rem}
+@media(max-width:560px){.support-fold .fold-body{padding-left:1rem}.fold-hint{font-size:.78rem}.chapter-nav a{flex:1 1 auto;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.fold-chevron{transition:none}}

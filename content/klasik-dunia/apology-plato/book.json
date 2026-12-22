@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1 dapat dibaca",
+  "status": "Bab 1–2 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -43,6 +43,15 @@
       "page": "../../../baca/apology-bab-1.html",
       "paragraph_count": 12,
       "status": "Dapat dibaca"
+    },
+    {
+      "number": 2,
+      "id": "apology-bab-02",
+      "title_id": "Meletus dan Tuduhan Merusak Pemuda",
+      "data": "bab-02.json",
+      "page": "../../../baca/apology-bab-2.html",
+      "paragraph_count": 29,
+      "status": "Siap diunggah"
     }
   ]
 }
