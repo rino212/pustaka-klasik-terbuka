@@ -18,6 +18,7 @@
 - [x] Redesign tampilan baca “seperti buku” (teks mengalir; selain teks di balik ikon) hidup
 - [x] Klasik Dunia: *Apology* Plato, Bab 3 editorial hidup
 - [x] Klasik Dunia: *Apology* Plato, Bab 4 editorial disiapkan (Pelajaran 06)
+- [x] Klasik Dunia: *Apology* Plato, Bab 5 editorial disiapkan (Pelajaran 07)
 - [ ] Selesaikan *Pembelaan Sokrates* bab demi bab sebelum berpindah buku
 
 ## Fase 2 — Admin dan kontributor
