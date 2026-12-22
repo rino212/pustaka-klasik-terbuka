@@ -14,6 +14,19 @@ const books = [
     "readLabel": "Baca Pembelaan Sokrates"
   },
   {
+    "title": "Kriton",
+    "original": "Crito",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Bab 1 dapat dibaca",
+    "minutes": 35,
+    "color": "linear-gradient(150deg,#7c3aed,#2e1065)",
+    "description": "Sokrates di penjara menolak melarikan diri dan memeriksa arti keadilan, hukum, dan persahabatan.",
+    "readUrl": "baca/crito.html",
+    "readLabel": "Baca Kriton"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
