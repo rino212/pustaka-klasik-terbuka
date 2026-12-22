@@ -354,7 +354,7 @@ for (const { data: book } of hadithBooks) {
   const nextNum = own.length + 1;
   outputs.set(`baca/${book.slug}.html`, readerShell({
     title: `${book.title_id} — Daftar Isi`,
-    description: `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan penjelasan ringkas.`,
+    description: `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`,
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
@@ -393,13 +393,18 @@ for (const { file, data: h } of hadiths) {
 <div class="endmark" aria-hidden="true">· ❦ ·</div>
 ${nav}`,
     iconbar: standardBar(`${h.book_slug}.html`, `Daftar isi ${book.title_id || 'Al-Arba‘in an-Nawawiyah'}`, 'list', h.done_key || `pkt-${h.slug}-done`,
-      { info: 'Pengantar dan transliterasi', notes: 'Penjelasan hadis', source: 'Takhrij dan sumber' }),
+      { info: 'Pengantar dan transliterasi', notes: 'Syarah hadis', source: 'Takhrij dan sumber' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
         md(h.intro) + `<p class="panel-label">Transliterasi</p><p><em>${esc(h.transliteration)}</em></p><div class="choice-row"><button class="choice" type="button" data-copy-target="hadith-arabic">Salin teks Arab</button><button class="choice" type="button" data-copy-target="hadith-translation">Salin terjemahan</button></div>`) +
       displayPanel([['both', 'Arab + Indonesia'], ['id', 'Indonesia saja'], ['arab', 'Arab saja']]) +
-      panel('panel-notes', 'Penjelasan', 'Penjelasan',
-        explanation + `<h3>Untuk pelajar muda</h3><ul>${(h.lessons_for_youth || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>`) +
+      panel('panel-notes', 'Syarah', 'Syarah',
+        (h.syarah?.global_meaning ? `<h3>Makna global</h3>${md(h.syarah.global_meaning)}` : '') +
+        `<h3>Syarah per frasa</h3>` + explanation +
+        (h.syarah?.benefits?.length ? `<h3>Faedah dan pelajaran</h3><ul>${h.syarah.benefits.map(l => `<li>${inline(l)}</li>`).join('')}</ul>` : '') +
+        `<h3>Penerapan untuk pelajar muda</h3><ul>${(h.lessons_for_youth || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>` +
+        (h.syarah?.misconceptions ? `<h3>Kesalahpahaman yang perlu diluruskan</h3>${md(h.syarah.misconceptions)}` : '') +
+        (h.syarah?.references?.length ? `<h3>Rujukan syarah</h3><ul>${h.syarah.references.map(l => `<li>${inline(l)}</li>`).join('')}</ul><p class="small">Syarah di halaman ini adalah tulisan baru proyek yang disusun dengan merujuk kitab-kitab tersebut, bukan salinan atau terjemahan syarah modern.</p>` : '')) +
       panel('panel-reflect', 'Untuk direnungkan', 'Untuk direnungkan',
         `<ol>${(h.reflection_questions || []).map(q => `<li>${inline(q)}</li>`).join('')}</ol>`) +
       panel('panel-source', 'Takhrij dan sumber', 'Takhrij dan sumber',
