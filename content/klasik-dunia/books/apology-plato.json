@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1–9 dapat dibaca",
+  "status": "Selesai — Bab 1–10 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -133,6 +133,17 @@
       "status": "Dapat dibaca",
       "slug": "apology-bab-09",
       "page_slug": "apology-bab-9"
+    },
+    {
+      "number": 10,
+      "id": "apology-bab-10",
+      "title_id": "Saat Keberangkatan Telah Tiba",
+      "data": "bab-10.json",
+      "page": "../../../baca/apology-bab-10.html",
+      "paragraph_count": 29,
+      "status": "Dapat dibaca",
+      "slug": "apology-bab-10",
+      "page_slug": "apology-bab-10"
     }
   ],
   "author_name": "Plato",
@@ -142,5 +153,7 @@
   "rights_status": "Audit awal",
   "quality_status": "Draf terjemahan AI disunting Ren",
   "source_name": "Project Gutenberg eBook #1656",
-  "source_url": "https://www.gutenberg.org/ebooks/1656"
+  "source_url": "https://www.gutenberg.org/ebooks/1656",
+  "completed": true,
+  "completed_note": "Selesai dalam sepuluh bab editorial proyek; draf terjemahan belum melalui editor manusia independen."
 }

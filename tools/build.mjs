@@ -291,7 +291,7 @@ for (const { data: book } of classicBooks) {
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <p class="toc-lead">${esc(book.toc_lead || book.description)}</p>
-<ol class="toc">${tocItems}<li><span class="soon"><span class="num">${roman(nextNum)}</span><span class="t">Bab berikutnya</span><span class="st">Dalam penyiapan</span></span></li></ol>
+<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">Sepuluh bab editorial</span></span></li>` : `<li><span class="soon"><span class="num">${roman(nextNum)}</span><span class="t">Bab berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>`,
     iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
       iconBtn('info', 'Tentang buku ini', 'data-panel-target="panel-info" aria-expanded="false"') +
@@ -314,7 +314,7 @@ for (const { file, data: ch } of chapters) {
     const ref = p.id.replace(/^.*?(\d+\.\d+)$/, '$1');
     return `<p class="${cls}" id="${esc(p.id)}" data-ref="${esc(ref)}"><span class="t-id">${sp}${esc(p.indonesian)}</span><span class="t-en" lang="en">${sp}${esc(p.english)}</span></p>`;
   }).join('\n');
-  const nav = `<nav class="chapter-nav" aria-label="Navigasi bab">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Bab ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(book.toc_slug || '../index')}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Katalog')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Bab ${next.number} →</small>${esc(next.title_id)}</a>` : `<span class="next"><small>Bab berikutnya</small>Dalam penyiapan</span>`}</nav>`;
+  const nav = `<nav class="chapter-nav" aria-label="Navigasi bab">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Bab ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(book.toc_slug || '../index')}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Katalog')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Bab ${next.number} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>Akhir Pembelaan Sokrates</span>` : `<span class="next"><small>Bab berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${ch.page_slug}.html`, readerShell({
     title: `Bab ${ch.number} — ${ch.title_id}`,
     description: ch.meta_description,

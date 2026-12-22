@@ -25,8 +25,9 @@
 - [x] Klasik Dunia: Bab 9 *Pembelaan Sokrates* disiapkan sebagai paket siap unggah
 - [x] Khazanah Islam: Hadis 2 *Al-Arba‘in an-Nawawiyah*, daftar isi Arba‘in, dan navigasi Hadis 1–2 disiapkan sebagai paket siap unggah
 - [x] Khazanah Islam: Hadis 3–5 *Al-Arba‘in an-Nawawiyah* disiapkan sebagai paket siap unggah
-- [ ] Lanjutkan *Al-Arba‘in an-Nawawiyah* Hadis 6–8 setelah paket Hadis 3–5 diterima
-- [ ] Selesaikan *Pembelaan Sokrates* bab demi bab sebelum berpindah buku
+- [x] Khazanah Islam: Hadis 6–8 *Al-Arba‘in an-Nawawiyah* disiapkan sebagai paket siap unggah
+- [x] Klasik Dunia: Bab 10 terakhir *Pembelaan Sokrates* disiapkan; buku selesai dalam sepuluh bab editorial
+- [ ] Lanjutkan *Al-Arba‘in an-Nawawiyah* Hadis 9–11
 
 ## Fase 2 — Admin dan kontributor
 
