@@ -18,3 +18,5 @@ footer{text-align:center;padding:3rem 1rem;border-top:1px solid var(--line);colo
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(max-width:900px){nav{display:none}.hero{grid-template-columns:1fr}.hero-books{min-height:430px}.collection-grid,.roadmap{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.section-heading.row{display:block}}
 @media(max-width:560px){.hero-books{min-height:390px}.floating-book{width:170px}.book-b{right:0}.book-c{left:22%}.steps{grid-template-columns:1fr}.roadmap li{grid-template-columns:1fr}.roadmap{border-radius:0}}
+.read-button{display:inline-block;margin-top:1rem;padding:.72rem 1rem;border-radius:999px;background:var(--teal);color:#fff;text-decoration:none;font-weight:900;box-shadow:0 10px 24px rgba(15,118,110,.24)}
+.read-button:hover{background:var(--teal-dark)}

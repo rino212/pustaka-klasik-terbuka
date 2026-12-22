@@ -5,7 +5,7 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 1. **Klasik Dunia** — filsafat, sastra, dan pemikiran dari sumber domain publik seperti Project Gutenberg.
 2. **Khazanah Islam** — matn dan kitab pilihan yang dirujuk dari perpustakaan digital seperti Maktabah Syamilah, kemudian diterjemahkan dan diaudit edisi serta haknya.
 
-> Status: fondasi awal. Nama masih nama kerja. Katalog saat ini adalah kurasi awal; status tiap judul dinyatakan pada kartu buku.
+> Status: fondasi dan GitHub Pages sudah hidup di <https://rino212.github.io/pustaka-klasik-terbuka/>. Nama masih nama kerja. Bab 1 editorial *Pembelaan Sokrates* sudah siap dalam paket Pelajaran 01 untuk diunggah; sebelum unggahan itu dilakukan, bab tersebut belum diklaim sudah ada di GitHub.
 
 ## Prinsip
 
@@ -21,15 +21,22 @@ Perpustakaan terbuka berbahasa Indonesia untuk pembaca muda, dengan dua koleksi:
 ```text
 .
 ├── index.html              # halaman utama GitHub Pages
+├── baca/
+│   └── apology-bab-1.html  # halaman pembaca Bab 1 Apology
 ├── assets/
 │   ├── styles.css
 │   └── app.js
 ├── data/
 │   └── books.json          # katalog terstruktur untuk pengembangan berikutnya
 ├── content/
-│   └── README.md           # standar penyimpanan bab dan paragraf
+│   ├── README.md           # standar penyimpanan bab dan paragraf
+│   └── klasik-dunia/
+│       └── apology-plato/
+│           ├── book.json
+│           └── bab-01.json
 └── docs/
     ├── PANDUAN-GITHUB.md
+    ├── PELAJARAN-01-APOLOGY.md
     ├── ROADMAP.md
     └── STANDAR-KONTEN.md
 ```
@@ -40,5 +47,7 @@ Buka `index.html` di browser, atau jalankan server statis sederhana dari folder 
 
 ## Publikasi
 
-Situs diterbitkan dengan GitHub Pages dari branch `main`, folder root `/`.
-Lihat `docs/PANDUAN-GITHUB.md`.
+Situs diterbitkan dengan GitHub Pages dari branch `main`, folder root `/`:
+<https://rino212.github.io/pustaka-klasik-terbuka/>
+
+Panduan fondasi ada di `docs/PANDUAN-GITHUB.md`. Panduan mengunggah bacaan pertama ada di `docs/PELAJARAN-01-APOLOGY.md`.

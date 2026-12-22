@@ -1,0 +1,48 @@
+{
+  "id": "apology-plato",
+  "slug": "apology-plato",
+  "title_id": "Pembelaan Sokrates",
+  "title_original": "Apology",
+  "author": {
+    "name": "Plato",
+    "life": "sekitar 428–348 SM"
+  },
+  "collection": "Klasik Dunia",
+  "category": "Filsafat",
+  "description": "Sokrates membela hidup dan cara berpikirnya di hadapan pengadilan Athena.",
+  "source": {
+    "name": "Project Gutenberg eBook #1656",
+    "url": "https://www.gutenberg.org/ebooks/1656",
+    "text_url": "https://www.gutenberg.org/cache/epub/1656/pg1656-images.html",
+    "source_translator": {
+      "name": "Benjamin Jowett",
+      "life": "1817–1893"
+    },
+    "note": "Teks Inggris yang ditampilkan berasal dari terjemahan Benjamin Jowett; terjemahan Indonesia dibuat dari teks tersebut."
+  },
+  "rights_audit": {
+    "status": "Audit awal",
+    "author_status": "Plato wafat pada abad ke-4 SM.",
+    "source_translator_status": "Benjamin Jowett wafat pada 1893.",
+    "indonesia_note": "Pengarang dan penerjemah sumber telah wafat lebih dari 70 tahun. Edisi, pengantar, catatan, dan unsur tambahan lain tidak ikut disalin; audit final tetap dicatat sebelum edisi dinyatakan matang.",
+    "gutenberg_note": "Project Gutenberg disebut secara faktual sebagai sumber teks; proyek ini tidak memakai nama Project Gutenberg sebagai nama proyek atau merek edisi."
+  },
+  "quality": {
+    "label": "Draf terjemahan AI disunting Ren",
+    "independent_human_editor_review": false,
+    "note": "Belum melalui editor manusia independen."
+  },
+  "translation_license": "Menunggu keputusan proyek",
+  "status": "Bab 1 dapat dibaca",
+  "chapters": [
+    {
+      "number": 1,
+      "id": "apology-bab-01",
+      "title_id": "Pembelaan terhadap Tuduhan Lama",
+      "data": "bab-01.json",
+      "page": "../../../baca/apology-bab-1.html",
+      "paragraph_count": 12,
+      "status": "Dapat dibaca"
+    }
+  ]
+}

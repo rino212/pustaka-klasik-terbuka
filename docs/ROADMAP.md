@@ -2,17 +2,17 @@
 
 ## Fase 0 — Fondasi
 
-- [ ] Repositori publik `pustaka-klasik-terbuka`
-- [ ] GitHub Pages hidup
-- [ ] Struktur data buku/bab/paragraf
-- [ ] Standar audit hak cipta dan label kualitas
+- [x] Repositori publik `pustaka-klasik-terbuka`
+- [x] GitHub Pages hidup di <https://rino212.github.io/pustaka-klasik-terbuka/>
+- [x] Struktur data buku/bab/paragraf
+- [x] Standar audit hak cipta dan label kualitas
 
 ## Fase 1 — Dua bab pembuktian
 
-- [ ] Klasik Dunia: *Apology* Plato, Bab 1 editorial
+- [x] Klasik Dunia: *Apology* Plato, Bab 1 editorial siap diunggah lewat Pelajaran 01
 - [ ] Khazanah Islam: satu matn pendek pilihan
-- [ ] Mode Indonesia / berdampingan / teks asli
-- [ ] Glosarium dan catatan penerjemah
+- [x] Mode Indonesia / berdampingan / teks asli pada halaman Bab 1 *Apology*
+- [x] Glosarium dan catatan penerjemah pada halaman Bab 1 *Apology*
 
 ## Fase 2 — Admin dan kontributor
 
