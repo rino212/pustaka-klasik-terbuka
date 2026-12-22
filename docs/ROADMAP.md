@@ -9,10 +9,11 @@
 
 ## Fase 1 — Dua bab pembuktian
 
-- [x] Klasik Dunia: *Apology* Plato, Bab 1 editorial siap diunggah lewat Pelajaran 01
-- [ ] Khazanah Islam: satu matn pendek pilihan
+- [x] Klasik Dunia: *Apology* Plato, Bab 1 editorial sudah hidup di GitHub Pages
+- [ ] Khazanah Islam: Hadis 1 *Al-Arba‘in an-Nawawiyah* siap diunggah lewat Pelajaran 02
 - [x] Mode Indonesia / berdampingan / teks asli pada halaman Bab 1 *Apology*
 - [x] Glosarium dan catatan penerjemah pada halaman Bab 1 *Apology*
+- [x] Mode Arab + Indonesia / Indonesia saja / Arab saja dan font Arab lokal pada halaman Hadis 1 *Al-Arba‘in* (siap diunggah)
 
 ## Fase 2 — Admin dan kontributor
 

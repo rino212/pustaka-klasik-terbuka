@@ -20,3 +20,5 @@ footer{text-align:center;padding:3rem 1rem;border-top:1px solid var(--line);colo
 @media(max-width:560px){.hero-books{min-height:390px}.floating-book{width:170px}.book-b{right:0}.book-c{left:22%}.steps{grid-template-columns:1fr}.roadmap li{grid-template-columns:1fr}.roadmap{border-radius:0}}
 .read-button{display:inline-block;margin-top:1rem;padding:.72rem 1rem;border-radius:999px;background:var(--teal);color:#fff;text-decoration:none;font-weight:900;box-shadow:0 10px 24px rgba(15,118,110,.24)}
 .read-button:hover{background:var(--teal-dark)}
+@font-face{font-family:"Scheherazade New";src:url("fonts/ScheherazadeNew-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+.arabic{font-family:"Scheherazade New",serif;direction:rtl;text-align:right}
