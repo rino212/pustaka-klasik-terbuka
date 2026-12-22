@@ -343,9 +343,42 @@ ${nav}`,
 }
 
 // ---------- Hadis / matn Khazanah Islam ----------
-for (const { file, data: h } of listJSON('content/khazanah-islam/hadith')) {
+const hadithBooks = listJSON('content/khazanah-islam/books');
+const hadiths = listJSON('content/khazanah-islam/hadith')
+  .sort((a, b) => a.data.book_slug.localeCompare(b.data.book_slug) || a.data.number - b.data.number);
+for (const { data: book } of hadithBooks) {
+  const own = hadiths.filter(h => h.data.book_slug === book.slug);
+  if (!own.length) continue;
+  const tocItems = own.map(({ data: h }) =>
+    `<li><a href="${esc(h.page_slug)}.html"><span class="num">${h.number}</span><span class="t">Hadis ${h.number} — ${esc(h.title_id)}</span><span class="st">${esc(h.status)}</span></a></li>`).join('');
+  const nextNum = own.length + 1;
+  outputs.set(`baca/${book.slug}.html`, readerShell({
+    title: `${book.title_id} — Daftar Isi`,
+    description: `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan penjelasan ringkas.`,
+    main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>
+<h1 class="chapter-title">${esc(book.title_id)}</h1>
+<div class="ornament" aria-hidden="true">❦</div>
+<p class="toc-lead">${esc(book.description)}</p>
+<ol class="toc">${tocItems}<li><span class="soon"><span class="num">${nextNum}</span><span class="t">Hadis berikutnya</span><span class="st">Dalam penyiapan</span></span></li></ol>
+<div class="endmark" aria-hidden="true">· ❦ ·</div>`,
+    iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
+      iconBtn('info', 'Tentang kitab ini', 'data-panel-target="panel-info" aria-expanded="false"') +
+      iconBtn('theme', 'Mode gelap / terang', 'data-action="theme"'),
+    panels: panel('panel-info', 'Tentang kitab ini', 'Tentang kitab ini',
+      `<h3>Kolofon sumber</h3>${md(book.source_reference || `Teks sumber: ${book.source_name}.`)}<p><strong>Status:</strong> ${esc(book.status)}. <strong>Status kualitas:</strong> ${esc(book.quality_status)} <strong>Lisensi terjemahan:</strong> ${esc(book.translation_license)}</p>`)
+  }));
+}
+for (const { file, data: h } of hadiths) {
+  const book = hadithBooks.find(b => b.data.slug === h.book_slug)?.data || {};
+  const siblings = hadiths.filter(x => x.data.book_slug === h.book_slug).map(x => x.data);
+  const idx = siblings.findIndex(x => x.slug === h.slug);
+  const prev = siblings[idx - 1], next = siblings[idx + 1];
   const explanation = (h.explanation_sections || []).map(s =>
     `${(s.arabic_phrase || s.arabic) ? `<p class="arabic-phrase" lang="ar" dir="rtl">${esc(s.arabic_phrase || s.arabic)}</p>` : ''}<h3>${esc(s.heading || s.title)}</h3>${md(s.explanation || s.body)}`).join('');
+  const takhrijSources = Array.isArray(h.takhrij?.sources) && h.takhrij.sources.length
+    ? h.takhrij.sources
+    : [h.takhrij?.bukhari, h.takhrij?.muslim].filter(Boolean);
+  const nav = `<nav class="chapter-nav" aria-label="Navigasi hadis">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Hadis ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(h.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Al-Arba‘in an-Nawawiyah')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Hadis ${next.number} →</small>${esc(next.title_id)}</a>` : `<span class="next"><small>Hadis berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${h.page_slug}.html`, readerShell({
     title: `Hadis ${h.number} — ${h.title_id}`,
     description: h.meta_description,
@@ -358,8 +391,8 @@ for (const { file, data: h } of listJSON('content/khazanah-islam/hadith')) {
 <p class="hadith-translation" id="hadith-translation">${esc(h.indonesian)}</p>
 </div>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>
-<nav class="chapter-nav" aria-label="Navigasi"><a href="../index.html#katalog"><small>← Katalog</small>Pustaka Klasik Terbuka</a><span class="next"><small>Hadis berikutnya</small>Dalam penyiapan</span></nav>`,
-    iconbar: standardBar('../index.html#katalog', 'Kembali ke katalog', 'home', h.done_key || `pkt-${h.slug}-done`,
+${nav}`,
+    iconbar: standardBar(`${h.book_slug}.html`, `Daftar isi ${book.title_id || 'Al-Arba‘in an-Nawawiyah'}`, 'list', h.done_key || `pkt-${h.slug}-done`,
       { info: 'Pengantar dan transliterasi', notes: 'Penjelasan hadis', source: 'Takhrij dan sumber' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
@@ -370,8 +403,8 @@ for (const { file, data: h } of listJSON('content/khazanah-islam/hadith')) {
       panel('panel-reflect', 'Untuk direnungkan', 'Untuk direnungkan',
         `<ol>${(h.reflection_questions || []).map(q => `<li>${inline(q)}</li>`).join('')}</ol>`) +
       panel('panel-source', 'Takhrij dan sumber', 'Takhrij dan sumber',
-        `<h3>Takhrij dan kedudukan hadis</h3><p>${esc(h.takhrij?.grading || '')}</p><ul><li>${inline(h.takhrij?.bukhari || '')}</li><li>${inline(h.takhrij?.muslim || '')}</li></ul><p class="small">${esc(h.takhrij?.numbering_note || '')}</p>` +
-        `<h3>Catatan sumber dan audit hak</h3><ul><li>${inline(h.source_audit?.text_basis || '')} ${(h.source_audit?.shamela_urls || []).map(u => `<a href="${esc(u)}">${esc(u)}</a>`).join(' · ')}</li><li>${esc(h.source_audit?.rights || '')}</li><li>${esc(h.source_audit?.original_writing || '')}</li><li><strong>Label kualitas:</strong> ${esc(h.quality_status)}</li><li><strong>Lisensi:</strong> ${esc(h.translation_license)}</li></ul>` +
+        `<h3>Takhrij dan kedudukan hadis</h3><p>${esc(h.takhrij?.grading || '')}</p><ul>${takhrijSources.map(src => `<li>${inline(src)}</li>`).join('')}</ul><p class="small">${esc(h.takhrij?.numbering_note || '')}</p>` +
+        `<h3>Catatan sumber dan audit hak</h3><ul><li>${inline(h.source_audit?.text_basis || '')} ${(h.source_audit?.shamela_urls || []).map(u => `<a href="${esc(u)}">${esc(u)}</a>`).join(' · ')}</li><li>${esc(h.source_audit?.shamela_role || '')}</li><li>${esc(h.source_audit?.rights || '')}</li><li>${esc(h.source_audit?.original_writing || '')}</li><li><strong>Label kualitas:</strong> ${esc(h.quality_status)}</li><li><strong>Lisensi:</strong> ${esc(h.translation_license)}</li></ul>` +
         `<p><strong>Data terstruktur:</strong> <a href="../${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
   }));
 }

@@ -6,15 +6,17 @@
   "author_death": "676 H/1277 M",
   "collection": "Khazanah Islam",
   "category": "Hadis",
-  "status": "Hadis 1 dapat dibaca",
+  "status": "Hadis 1–2 dapat dibaca",
   "description": "Empat puluh hadis pokok dengan teks Arab berharakat, terjemahan Indonesia, dan penjelasan ringkas untuk pembaca muda.",
   "source_reference": "Redaksi matn dibandingkan dengan edisi Al-Arba‘in an-Nawawiyah yang tersedia di Maktabah Syamilah; Syamilah dipakai sebagai rujukan pembandingan, bukan sumber salin massal.",
   "source_urls": [
     "https://shamela.ws/book/147927/5",
-    "https://shamela.ws/book/12836/12"
+    "https://shamela.ws/book/12836/12",
+    "https://shamela.ws/book/147927/6",
+    "https://shamela.ws/book/12836/14"
   ],
   "rights_audit": "Imam an-Nawawi wafat 676 H/1277 M. Matn klasik dibedakan dari tahqiq, catatan kaki, dan syarah modern yang dapat mempunyai hak tersendiri dan dicatat terpisah.",
-  "quality_label": "Draf disunting Ren, belum ditinjau ahli hadis independen.",
+  "quality_label": "Draf disunting Ren dan Muse, belum ditinjau ahli hadis independen.",
   "license": "Lisensi terjemahan dan penjelasan menunggu keputusan proyek.",
   "chapters": [
     {
@@ -24,6 +26,14 @@
       "title_id": "Amal Bergantung pada Niat",
       "page_slug": "arbain-hadis-01",
       "status": "Dapat dibaca"
+    },
+    {
+      "number": 2,
+      "id": "ARB-02",
+      "slug": "arbain-hadis-02",
+      "title_id": "Islam, Iman, dan Ihsan",
+      "page_slug": "arbain-hadis-02",
+      "status": "Dapat dibaca"
     }
   ],
   "id": "arbain-nawawiyah",
@@ -32,6 +42,6 @@
   "source_name": "Maktabah Syamilah (rujukan pembandingan edisi)",
   "source_url": "https://shamela.ws/book/147927/5",
   "rights_status": "Imam an-Nawawi wafat 676 H/1277 M. Matn klasik dibedakan dari tahqiq, catatan kaki, dan syarah modern yang dapat mempunyai hak tersendiri dan dicatat terpisah.",
-  "quality_status": "Draf disunting Ren, belum ditinjau ahli hadis independen.",
+  "quality_status": "Draf disunting Ren dan Muse, belum ditinjau ahli hadis independen.",
   "translation_license": "Lisensi terjemahan dan penjelasan menunggu keputusan proyek."
 }

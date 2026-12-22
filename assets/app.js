@@ -63,12 +63,12 @@ const books = [
     "author": "Imam an-Nawawi",
     "collection": "Khazanah Islam",
     "category": "Hadis",
-    "status": "Hadis 1 dapat dibaca",
+    "status": "Hadis 1–2 dapat dibaca",
     "minutes": 90,
     "color": "linear-gradient(150deg,#b7791f,#6b4210)",
     "description": "Empat puluh hadis pokok dengan terjemahan dan penjelasan ringkas.",
-    "readUrl": "baca/arbain-hadis-01.html",
-    "readLabel": "Baca Hadis 1"
+    "readUrl": "baca/arbain-nawawiyah.html",
+    "readLabel": "Baca Al-Arba‘in an-Nawawiyah"
   },
   {
     "title": "Ta‘lim al-Muta‘allim",

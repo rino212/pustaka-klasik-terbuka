@@ -59,10 +59,21 @@ for (const [file, ch] of list('content/klasik-dunia/chapters')) {
   if (!existsSync(join(root, 'baca', `${ch.page_slug}.html`))) err(`${file}: halaman hasil baca/${ch.page_slug}.html belum ada — jalankan generator`);
   scanPlaceholders(ch, file);
 }
+const hadithKeys = new Set();
 for (const [file, h] of list('content/khazanah-islam/hadith')) {
   if (!h) continue;
-  req(h, ['slug', 'book_slug', 'number', 'title_id', 'author_name', 'collection', 'status', 'page_slug', 'arabic_vocalized', 'transliteration', 'indonesian', 'explanation_sections', 'reflection_questions', 'takhrij', 'source_name', 'rights_status', 'quality_status', 'translation_license'], file);
+  req(h, ['slug', 'book_slug', 'number', 'title_id', 'author_name', 'collection', 'status', 'page_slug', 'intro', 'arabic_vocalized', 'transliteration', 'indonesian', 'explanation_sections', 'lessons_for_youth', 'reflection_questions', 'takhrij', 'source_audit', 'source_name', 'source_url', 'rights_status', 'quality_status', 'translation_license', 'done_key'], file);
   if (!bookSlugs.has(h.book_slug)) err(`${file}: book_slug tidak dikenal "${h.book_slug}"`);
+  const key = `${h.book_slug}#${h.number}`;
+  if (hadithKeys.has(key)) err(`${file}: nomor hadis ganda untuk kitab ini`); hadithKeys.add(key);
+  if (!h.takhrij?.grading) err(`${file}: takhrij.grading kosong`);
+  const takhrijSources = Array.isArray(h.takhrij?.sources) ? h.takhrij.sources.filter(Boolean) : [h.takhrij?.bukhari, h.takhrij?.muslim].filter(Boolean);
+  if (!takhrijSources.length) err(`${file}: takhrij harus memuat sources, atau field bukhari/muslim lama`);
+  if (!Array.isArray(h.source_audit?.shamela_urls) || !h.source_audit.shamela_urls.length) err(`${file}: source_audit.shamela_urls kosong`);
+  (h.explanation_sections || []).forEach((sec, i) => {
+    req(sec, ['arabic_phrase', 'heading', 'explanation'], `${file} penjelasan ${i + 1}`);
+    if (sec.arabic_phrase && !String(h.arabic_vocalized || '').includes(sec.arabic_phrase)) err(`${file}: frasa penjelasan ${i + 1} tidak persis terdapat dalam teks Arab utama`);
+  });
   if (!existsSync(join(root, 'baca', `${h.page_slug}.html`))) err(`${file}: halaman hasil belum ada — jalankan generator`);
   scanPlaceholders(h, file);
 }
