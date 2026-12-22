@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1 dapat dibaca",
+  "status": "Bab 1–2 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -45,6 +45,17 @@
       "status": "Dapat dibaca",
       "slug": "crito-bab-01",
       "page_slug": "crito-bab-1"
+    },
+    {
+      "number": 2,
+      "id": "crito-bab-02",
+      "title_id": "Uang, Thessaly, dan Hidup yang Baik",
+      "data": "bab-02.json",
+      "page": "../../../baca/crito-bab-2.html",
+      "paragraph_count": 23,
+      "status": "Dapat dibaca",
+      "slug": "crito-bab-02",
+      "page_slug": "crito-bab-2"
     }
   ],
   "author_name": "Plato",
