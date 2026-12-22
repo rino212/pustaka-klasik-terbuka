@@ -39,7 +39,9 @@
 - [x] Klasik Dunia: Bab 1–2 *Phaidon* Plato disiapkan sebagai kelanjutan trilogi Sokrates
 - [x] Klasik Dunia: Bab 3 *Phaidon* Plato disiapkan; tombol katalog cukup “Baca” dan daftar isi kitab selesai tanpa penanda berikutnya
 - [x] Klasik Dunia: Bab 4 *Phaidon* Plato disiapkan (argumen pengingatan kembali)
-- [x] Khazanah Islam: Muqaddimah dan Fasal 1 *Ta‘lim al-Muta‘allim* dengan syarah mendalam disiapkan; Fasal 2–13 menyusul 2–3 fasal per paket
+- [x] Khazanah Islam: Muqaddimah dan Fasal 1 *Ta‘lim al-Muta‘allim* dengan syarah mendalam disiapkan
+- [x] Klasik Dunia: Bab 5–6 *Phaidon* Plato disiapkan (afinitas jiwa, keberatan harmoni dan jubah penenun, jangan misologi)
+- [x] Khazanah Islam: Fasal 2–5 *Ta‘lim al-Muta‘allim* dengan syarah mendalam dan audit takhrij disiapkan; Fasal 6–13 menyusul 2–3 fasal per paket
 
 ## Fase 2 — Admin dan kontributor
 
