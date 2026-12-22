@@ -32,7 +32,7 @@ const books = [
     "author": "Plato",
     "collection": "Klasik Dunia",
     "category": "Filsafat",
-    "status": "Bab 1–9 dapat dibaca",
+    "status": "Selesai — Bab 1–10 dapat dibaca",
     "minutes": 180,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Hari terakhir Sokrates: jiwa, kematian, dan keberanian filsuf menghadapi akhir hidup.",
@@ -107,6 +107,19 @@ const books = [
     "color": "linear-gradient(150deg,#15803d,#14532d)",
     "description": "Adab menuntut ilmu untuk pelajar masa kini: hakikat ilmu, niat, guru, kesungguhan, dan tawakal, dengan syarah mendalam.",
     "readUrl": "baca/talim-al-mutaallim.html",
+    "readLabel": "Baca"
+  },
+  {
+    "title": "Tsalatsat al-Ushul wa Adillatuha",
+    "original": "ثلاثة الأصول وأدلتها",
+    "author": "Muhammad bin Abdul Wahhab",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Selesai — Muqaddimah dan Tiga Landasan dapat dibaca",
+    "minutes": 60,
+    "color": "linear-gradient(150deg,#0e7490,#164e63)",
+    "description": "Tiga landasan dan dalilnya: mengenal Rabb, agama Islam, dan Nabi Muhammad ﷺ, dengan syarah mendalam.",
+    "readUrl": "baca/tsalatsat-al-ushul.html",
     "readLabel": "Baca"
   },
   {

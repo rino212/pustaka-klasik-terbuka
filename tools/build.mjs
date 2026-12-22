@@ -429,17 +429,18 @@ const matnUnits = (existsSync(join(root, matnRoot))
     || a.data.fasal_number - b.data.fasal_number || a.data.unit_number - b.data.unit_number);
 const matnParas = (text, cls, attrs = '') => String(text || '').split(/\n{2,}/).map(block =>
   `<p class="${cls}" ${attrs}>${block.trim().split('\n').map(line => esc(line.trim())).join('<br>')}</p>`).join('\n');
-const unitLabel = (u) => u.fasal_number === 0 ? 'Muqaddimah' : `Fasal ${u.fasal_number}.${u.unit_number}`;
+const sectionLabel = (book) => book?.section_label || 'Fasal';
+const unitLabel = (u, book) => u.fasal_number === 0 ? 'Muqaddimah' : `${sectionLabel(book)} ${u.fasal_number}.${u.unit_number}`;
 for (const { data: book } of hadithBooks) {
   const own = matnUnits.filter(u => u.data.book_slug === book.slug);
   if (!own.length) continue;
   const fasals = book.fasals || [];
   const tocItems = fasals.map(f => {
     const units = own.filter(u => u.data.fasal_number === f.number);
-    const head = f.number === 0 ? 'Muqaddimah' : `Fasal ${f.number} — ${f.title_id}`;
+    const head = f.number === 0 ? 'Muqaddimah' : `${sectionLabel(book)} ${f.number} — ${f.title_id}`;
     if (!units.length) return `<li><span class="soon"><span class="num">${f.number === 0 ? '۞' : f.number}</span><span class="t">${esc(head)}</span><span class="st">Dalam penyiapan</span></span></li>`;
     return units.map(({ data: u }) =>
-      `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `Fasal ${u.fasal_number}.${u.unit_number} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
+      `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `${sectionLabel(book)} ${u.fasal_number}.${u.unit_number} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
   }).join('');
   outputs.set(`baca/${book.slug}.html`, readerShell({
     title: `${book.title_id} — Daftar Isi`,
@@ -469,12 +470,12 @@ for (const { file, data: u } of matnUnits) {
     : md(u.syarah?.misconceptions || '');
   const audit = (u.quotation_audit || []).map(q =>
     `<li><strong>${esc(q.type)}:</strong> ${inline(q.text_in_matn)} — atribusi dalam matn: ${inline(q.attribution_in_matn)}. Sumber: ${inline(q.source_found)}. Kedudukan: ${inline(q.grading_or_status)}. ${inline(q.wording_note || '')}</li>`).join('');
-  const nav = `<nav class="chapter-nav" aria-label="Navigasi unit">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← ${esc(unitLabel(prev))}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(u.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || u.book)}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>${esc(unitLabel(next))} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Fasal berikutnya</small>Dalam penyiapan</span>`}</nav>`;
+  const nav = `<nav class="chapter-nav" aria-label="Navigasi unit">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← ${esc(unitLabel(prev, book))}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(u.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || u.book)}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>${esc(unitLabel(next, book))} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>${esc(sectionLabel(book))} berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${u.page_slug}.html`, readerShell({
-    title: `${unitLabel(u)} — ${u.title_id}`,
+    title: `${unitLabel(u, book)} — ${u.title_id}`,
     description: u.meta_description,
     bodyAttrs: `data-mode="both" data-mode-key="${esc(u.mode_key || 'pkt-tal-mode')}"`,
-    main: `<p class="kicker">${esc(u.author_name)} · ${esc(book.title_id || u.book)} · ${esc(unitLabel(u))}</p>
+    main: `<p class="kicker">${esc(u.author_name)} · ${esc(book.title_id || u.book)} · ${esc(unitLabel(u, book))}</p>
 <h1 class="chapter-title">${esc(u.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <div class="text">

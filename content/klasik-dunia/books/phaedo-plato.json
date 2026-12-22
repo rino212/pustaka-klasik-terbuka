@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1–9 dapat dibaca",
+  "status": "Selesai — Bab 1–10 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -133,6 +133,17 @@
       "status": "Dapat dibaca",
       "slug": "phaedo-bab-09",
       "page_slug": "phaedo-bab-9"
+    },
+    {
+      "number": 10,
+      "id": "phaedo-bab-10",
+      "title_id": "Bumi Sejati dan Cangkir Racun: Perjalanan Terakhir Sokrates",
+      "data": "bab-10.json",
+      "page": "../../../baca/phaedo-bab-10.html",
+      "paragraph_count": 30,
+      "status": "Dapat dibaca",
+      "slug": "phaedo-bab-10",
+      "page_slug": "phaedo-bab-10"
     }
   ],
   "author_name": "Plato",
@@ -142,5 +153,9 @@
   "rights_status": "Audit awal",
   "quality_status": "Draf terjemahan AI disunting Ren",
   "source_name": "Project Gutenberg eBook #1658",
-  "source_url": "https://www.gutenberg.org/ebooks/1658"
+  "source_url": "https://www.gutenberg.org/ebooks/1658",
+  "completed": true,
+  "completed_note": "Selesai dalam sepuluh bab editorial proyek; draf terjemahan belum melalui editor manusia independen.",
+  "completed_toc_note": "Sepuluh bab editorial",
+  "completed_nav_label": "Akhir Phaidon"
 }

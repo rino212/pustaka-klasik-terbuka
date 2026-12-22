@@ -68,3 +68,5 @@
 - [x] Khazanah Islam: Hadis 21–30 *Al-Arba‘in an-Nawawiyah* dengan syarah mendalam disiapkan
 - [x] Klasik Dunia: Bab 7–9 *Phaidon* Plato disiapkan (bantahan harmoni, autobiografi intelektual dan sebab sejati, Forma sebagai sebab dan argumen akhir jiwa membawa hidup; mitos akhir belum masuk)
 - [x] Khazanah Islam: Fasal 6–13 *Ta‘lim al-Muta‘allim* selesai dengan syarah mendalam, audit takhrij, dan koreksi basis resensi Sudaniyah vs Qabbani
+- [x] Klasik Dunia: Bab 10 penutup *Phaidon* Plato disiapkan (mitos bumi sejati, sungai-sungai Tartaros, cangkir racun, utang ayam kepada Asklepios); *Phaidon* selesai dalam sepuluh bab editorial, trilogi Sokrates tuntas
+- [x] Khazanah Islam: *Tsalatsat al-Ushul wa Adillatuha* selesai Muqaddimah dan Tiga Landasan dengan syarah mendalam, audit takhrij, dan pagar takfir/kekerasan
