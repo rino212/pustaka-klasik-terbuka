@@ -6,7 +6,7 @@
   "author_death": "676 H/1277 M",
   "collection": "Khazanah Islam",
   "category": "Hadis",
-  "status": "Hadis 1–14 dapat dibaca",
+  "status": "Hadis 1–20 dapat dibaca",
   "description": "Empat puluh hadis pokok dengan teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam untuk pembaca muda.",
   "source_reference": "Redaksi matn dibandingkan dengan edisi Al-Arba‘in an-Nawawiyah yang tersedia di Maktabah Syamilah; Syamilah dipakai sebagai rujukan pembandingan, bukan sumber salin massal.",
   "source_urls": [
@@ -37,7 +37,13 @@
     "https://shamela.ws/book/147927/17",
     "https://shamela.ws/book/10443/315",
     "https://shamela.ws/book/147927/18",
-    "https://shamela.ws/book/4469/30"
+    "https://shamela.ws/book/4469/30",
+    "https://shamela.ws/book/147927/19",
+    "https://shamela.ws/book/147927/20",
+    "https://shamela.ws/book/147927/21",
+    "https://shamela.ws/book/147927/22",
+    "https://shamela.ws/book/147927/23",
+    "https://shamela.ws/book/147927/24"
   ],
   "rights_audit": "Imam an-Nawawi wafat 676 H/1277 M. Matn klasik dibedakan dari tahqiq, catatan kaki, dan syarah modern yang dapat mempunyai hak tersendiri dan dicatat terpisah.",
   "quality_label": "Draf disunting Ren dan Muse, belum ditinjau ahli hadis independen.",
@@ -154,6 +160,54 @@
       "title_id": "Kehormatan Darah Seorang Muslim",
       "page_slug": "arbain-hadis-14",
       "status": "Dapat dibaca"
+    },
+    {
+      "number": 15,
+      "id": "ARB-15",
+      "slug": "arbain-hadis-15",
+      "title_id": "Berkata Baik atau Diam, Muliakan Tetangga dan Tamu",
+      "page_slug": "arbain-hadis-15",
+      "status": "Dapat dibaca"
+    },
+    {
+      "number": 16,
+      "id": "ARB-16",
+      "slug": "arbain-hadis-16",
+      "title_id": "Jangan Marah",
+      "page_slug": "arbain-hadis-16",
+      "status": "Dapat dibaca"
+    },
+    {
+      "number": 17,
+      "id": "ARB-17",
+      "slug": "arbain-hadis-17",
+      "title_id": "Ihsan dalam Segala Hal",
+      "page_slug": "arbain-hadis-17",
+      "status": "Dapat dibaca"
+    },
+    {
+      "number": 18,
+      "id": "ARB-18",
+      "slug": "arbain-hadis-18",
+      "title_id": "Bertakwa, Ikuti Keburukan dengan Kebaikan, dan Berakhlak Mulia",
+      "page_slug": "arbain-hadis-18",
+      "status": "Dapat dibaca"
+    },
+    {
+      "number": 19,
+      "id": "ARB-19",
+      "slug": "arbain-hadis-19",
+      "title_id": "Jagalah Allah, Allah Menjagamu",
+      "page_slug": "arbain-hadis-19",
+      "status": "Dapat dibaca"
+    },
+    {
+      "number": 20,
+      "id": "ARB-20",
+      "slug": "arbain-hadis-20",
+      "title_id": "Malu adalah Penjaga Iman",
+      "page_slug": "arbain-hadis-20",
+      "status": "Dapat dibaca"
     }
   ],
   "id": "arbain-nawawiyah",
@@ -162,6 +216,7 @@
   "source_name": "Maktabah Syamilah (rujukan pembandingan edisi)",
   "source_url": "https://shamela.ws/book/147927/5",
   "rights_status": "Imam an-Nawawi wafat 676 H/1277 M. Matn klasik dibedakan dari tahqiq, catatan kaki, dan syarah modern yang dapat mempunyai hak tersendiri dan dicatat terpisah.",
-  "quality_status": "Hadis 1 draf awal disunting Ren; Hadis 2–14 dan syarah mendalam Hadis 1–14 adalah draf AI yang disunting Muse, belum ditinjau ahli hadis independen.",
-  "translation_license": "Lisensi terjemahan dan penjelasan menunggu keputusan proyek."
+  "quality_status": "Hadis 1 draf awal disunting Ren; Hadis 2–20 dan syarah mendalam Hadis 1–20 adalah draf AI yang disunting Muse, belum ditinjau ahli hadis independen.",
+  "translation_license": "Lisensi terjemahan dan penjelasan menunggu keputusan proyek.",
+  "total_hadith": 42
 }
