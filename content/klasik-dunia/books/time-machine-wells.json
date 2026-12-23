@@ -9,7 +9,7 @@
   },
   "collection": "Klasik Dunia",
   "category": "Fiksi ilmiah",
-  "description": "Seorang penemu tanpa nama mengklaim waktu hanyalah dimensi keempat, lalu melenyapkan model mesin waktunya di depan mata para tamu. Novel 1895 yang mempopulerkan istilah “mesin waktu” dan membuka jalan fiksi ilmiah modern.",
+  "description": "Seorang penemu tanpa nama mengklaim waktu hanyalah dimensi keempat, lalu melenyapkan model mesin waktunya di depan mata para tamu. Ia kembali dari tahun 802.701—dunia Eloi dan Morlock—dan dari pantai matahari merah puluhan juta tahun kemudian, lalu lenyap untuk kedua kalinya. Novel 1895 yang mempopulerkan istilah “mesin waktu” dan membuka jalan fiksi ilmiah modern, kini lengkap Bab 1–16 dan Epilog.",
   "source": {
     "name": "Project Gutenberg eBook #35",
     "url": "https://www.gutenberg.org/ebooks/35",
@@ -30,7 +30,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1–10 dapat dibaca",
+  "status": "Selesai — Bab 1–16 dan Epilog dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -141,15 +141,92 @@
       "status": "Dapat dibaca",
       "slug": "time-machine-bab-10",
       "page_slug": "time-machine-bab-10"
+    },
+    {
+      "number": 11,
+      "id": "time-machine-bab-11",
+      "title_id": "Istana Porselen Hijau: Museum yang Runtuh",
+      "data": "bab-11.json",
+      "page": "../../../baca/time-machine-bab-11.html",
+      "paragraph_count": 18,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-11",
+      "page_slug": "time-machine-bab-11"
+    },
+    {
+      "number": 12,
+      "id": "time-machine-bab-12",
+      "title_id": "Dalam Kegelapan: Api yang Lepas Kendali",
+      "data": "bab-12.json",
+      "page": "../../../baca/time-machine-bab-12.html",
+      "paragraph_count": 17,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-12",
+      "page_slug": "time-machine-bab-12"
+    },
+    {
+      "number": 13,
+      "id": "time-machine-bab-13",
+      "title_id": "Perangkap Sfinks Putih: Pintu Perunggu Terbuka",
+      "data": "bab-13.json",
+      "page": "../../../baca/time-machine-bab-13.html",
+      "paragraph_count": 13,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-13",
+      "page_slug": "time-machine-bab-13"
+    },
+    {
+      "number": 14,
+      "id": "time-machine-bab-14",
+      "title_id": "Penglihatan Lebih Jauh: Matahari Merah yang Diam",
+      "data": "bab-14.json",
+      "page": "../../../baca/time-machine-bab-14.html",
+      "paragraph_count": 13,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-14",
+      "page_slug": "time-machine-bab-14"
+    },
+    {
+      "number": 15,
+      "id": "time-machine-bab-15",
+      "title_id": "Kembalinya Sang Penjelajah Waktu: Laboratorium yang Sama",
+      "data": "bab-15.json",
+      "page": "../../../baca/time-machine-bab-15.html",
+      "paragraph_count": 5,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-15",
+      "page_slug": "time-machine-bab-15"
+    },
+    {
+      "number": 16,
+      "id": "time-machine-bab-16",
+      "title_id": "Sesudah Cerita: Bunga Putih dan Kepergian Kedua",
+      "data": "bab-16.json",
+      "page": "../../../baca/time-machine-bab-16.html",
+      "paragraph_count": 18,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-16",
+      "page_slug": "time-machine-bab-16"
+    },
+    {
+      "number": 17,
+      "id": "time-machine-bab-17",
+      "title_id": "Epilog: Dua Bunga Putih",
+      "data": "bab-17.json",
+      "page": "../../../baca/time-machine-bab-17.html",
+      "paragraph_count": 4,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-17",
+      "page_slug": "time-machine-bab-17"
     }
   ],
   "author_name": "H. G. Wells",
   "author_life": "1866–1946",
   "toc_slug": "time-machine",
-  "toc_lead": "Novel 1895 yang mempopulerkan istilah “mesin waktu”: seorang penemu tanpa nama berdebat bahwa waktu adalah dimensi keempat, melenyapkan model mesinnya di depan para tamu, lalu bersiap menjelajahi waktu dengan mesin besarnya.",
+  "toc_lead": "Novel 1895 yang mempopulerkan istilah “mesin waktu”: seorang penemu tanpa nama berdebat bahwa waktu adalah dimensi keempat, menjelajahi tahun 802.701 dan akhir bumi, lalu lenyap meninggalkan dua bunga putih. Lengkap Bab 1–16 dan Epilog.",
   "rights_status": "Audit awal",
   "quality_status": "Draf AI disunting Ren",
   "source_name": "Project Gutenberg eBook #35",
   "source_url": "https://www.gutenberg.org/ebooks/35",
-  "completed": false
+  "completed": true
 }
