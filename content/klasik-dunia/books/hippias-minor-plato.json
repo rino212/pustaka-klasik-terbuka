@@ -9,7 +9,7 @@
  },
  "collection": "Klasik Dunia",
  "category": "Filsafat",
- "description": "Hippias yang serbabisa dan tidak pernah terkalahkan membagi pahlawan Homeros: Akhilleus yang lurus dan benar, Odysseus yang licik dan palsu. Sokrates bertanya singkat—dan menunjukkan orang yang paling ahli justru paling mampu berdusta, sehingga yang benar dan yang palsu ternyata orang yang sama.",
+ "description": "Hippias yang serbabisa dan tidak pernah terkalahkan membagi pahlawan Homeros: Akhilleus yang lurus dan benar, Odysseus yang licik dan palsu. Sokrates menunjukkan orang yang paling ahli justru paling mampu berdusta, Akhilleus sendiri berjanji pulang dan berjanji tinggal, dan yang berbuat salah dengan sukarela ternyata—menurut argumen—lebih baik daripada yang tanpa sukarela.",
  "source": {
   "name": "Project Gutenberg eBook #1673",
   "url": "https://www.gutenberg.org/ebooks/1673",
@@ -33,7 +33,7 @@
   "note": "Belum melalui editor manusia independen."
  },
  "translation_license": "Menunggu keputusan proyek",
- "status": "Sedang berjalan — Bab 1–2 dapat dibaca",
+ "status": "Selesai — Bab 1–4 dapat dibaca",
  "chapters": [
   {
    "number": 1,
@@ -56,15 +56,37 @@
    "status": "Dapat dibaca",
    "slug": "hippias-minor-bab-02",
    "page_slug": "hippias-minor-bab-2"
+  },
+  {
+   "number": 3,
+   "id": "hippias-minor-bab-03",
+   "title_id": "Akhilleus yang Berjanji Pulang: Berdusta Sengaja atau Tanpa Sengaja?",
+   "data": "bab-03.json",
+   "page": "../../../baca/hippias-minor-bab-3.html",
+   "paragraph_count": 18,
+   "status": "Dapat dibaca",
+   "slug": "hippias-minor-bab-03",
+   "page_slug": "hippias-minor-bab-3"
+  },
+  {
+   "number": 4,
+   "id": "hippias-minor-bab-04",
+   "title_id": "Yang Sengaja Berbuat Salah Lebih Baik? Pelari, Pemanah, dan Jiwa yang Adil",
+   "data": "bab-04.json",
+   "page": "../../../baca/hippias-minor-bab-4.html",
+   "paragraph_count": 22,
+   "status": "Dapat dibaca",
+   "slug": "hippias-minor-bab-04",
+   "page_slug": "hippias-minor-bab-4"
   }
  ],
  "author_name": "Plato",
  "author_life": "sekitar 428–348 SM",
  "toc_slug": "hippias-minor",
- "toc_lead": "Dialog tentang berkata benar dan berdusta: Hippias membagi Akhilleus yang lurus melawan Odysseus yang licik, lalu Sokrates menunjukkan pendusta yang ahli adalah orang yang berpengetahuan—orang yang sama dengan yang berkata benar.",
+ "toc_lead": "Dialog tentang berkata benar dan berdusta: Hippias membagi Akhilleus yang lurus melawan Odysseus yang licik, lalu Sokrates menunjukkan pendusta yang ahli adalah orang yang berpengetahuan, Akhilleus berjanji pulang sekaligus berjanji tinggal, dan orang baik menurut argumen berbuat salah dengan sukarela—kesimpulan yang tidak dapat disetujui Sokrates sendiri.",
  "rights_status": "Audit awal",
  "quality_status": "Draf terjemahan AI disunting Ren",
  "source_name": "Project Gutenberg eBook #1673",
  "source_url": "https://www.gutenberg.org/ebooks/1673",
- "completed": false
+ "completed": true
 }

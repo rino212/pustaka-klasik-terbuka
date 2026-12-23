@@ -101,3 +101,5 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 186–195 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–195; kelanjutan Khathirah 196 dari sekitar 373)
 - [x] Klasik Dunia: Bab 1–2 *Hippias Minor* Plato (Hippias serbabisa memamerkan keahlian; Akhilleus yang lurus melawan Odysseus yang licik; pendusta yang ahli — orang yang sama paling mampu berkata benar dan berdusta; keaslian dialog diperdebatkan, dicatat jujur)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 196–205 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–205; kelanjutan Khathirah 206 dari sekitar 373)
+- [x] Klasik Dunia: Bab 3–4 penutup *Hippias Minor* Plato (Akhilleus berjanji pulang dan berjanji tinggal; yang berbuat salah dengan sukarela menurut argumen lebih baik; dialog selesai empat bab editorial, keaslian diperdebatkan dicatat jujur)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 206–215 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–215; kelanjutan Khathirah 216 dari sekitar 373)
