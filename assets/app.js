@@ -236,10 +236,10 @@ const books = [
     "author": "Imam al-Ghazali",
     "collection": "Khazanah Islam",
     "category": "Akhlak",
-    "status": "Muqaddimah dan Bab 1–5 dapat dibaca",
-    "minutes": 90,
+    "status": "Selesai — Muqaddimah dan Bab 1–43 dapat dibaca",
+    "minutes": 260,
     "color": "linear-gradient(150deg,#be6a15,#7c2d12)",
-    "description": "Panduan awal hidayah Imam al-Ghazali: niat menuntut ilmu dan adab ketaatan harian, dengan teks Arab berharakat, terjemahan, dan syarah mendalam—Muqaddimah dan Bab 1–5 dapat dibaca.",
+    "description": "Panduan awal hidayah Imam al-Ghazali yang lengkap: niat menuntut ilmu, adab ketaatan harian, menjauhi maksiat, dan adab bergaul, dengan teks Arab berharakat, terjemahan, dan syarah mendalam—Muqaddimah dan Bab 1–43 selesai.",
     "readUrl": "baca/bidayatul-hidayah-ghazali.html",
     "readLabel": "Baca"
   },
@@ -249,10 +249,10 @@ const books = [
     "author": "Marcus Aurelius",
     "collection": "Klasik Dunia",
     "category": "Filsafat hidup",
-    "status": "Buku I–VII dapat dibaca",
-    "minutes": 340,
+    "status": "Buku I–X dapat dibaca",
+    "minutes": 515,
     "color": "linear-gradient(150deg,#7766c9,#342a68)",
-    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–VII dapat dibaca.",
+    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–X dapat dibaca.",
     "readUrl": "baca/meditations.html",
     "readLabel": "Baca"
   }

@@ -124,3 +124,5 @@
 - [x] Klasik Dunia: Buku I–II *Renungan* Marcus Aurelius (Utang Budi; Di Pagi Hari; §1–17 tiap buku persis penomoran Long, tanpa pemecahan paragraf; sumber Project Gutenberg #15877 terjemahan George Long; pagar kesehatan jiwa dan pandangan kuno historis)
 - [x] Klasik Dunia: Buku VI–VII *Renungan* Marcus Aurelius (§1–59 dan §1–75 persis penomoran Long, Gutenberg #15877)
 - [x] Khazanah Islam: contoh pola *Bidayatul Hidayah* Imam al-Ghazali Muqaddimah dan Bab 1–5 dengan syarah mendalam dan audit takhrij (edisi Madbuli/Syamilah book/12718; kelanjutan adab tayamum)
+- [x] Khazanah Islam: Bab 6–43 penutup *Bidayatul Hidayah* Imam al-Ghazali dengan syarah mendalam dan audit takhrij jujur termasuk riwayat lemah/maudhu' (edisi Madbuli/Syamilah book/12718 sampai /46 cetak hlm. 70 salam penutup; Muqaddimah dan Bab 1–43 selesai) — buku selesai
+- [x] Klasik Dunia: Buku VIII–X *Renungan* Marcus Aurelius (§1–61, §1–42, §1–38 persis penomoran Long, Gutenberg #15877; Buku XI–XII menyusul)

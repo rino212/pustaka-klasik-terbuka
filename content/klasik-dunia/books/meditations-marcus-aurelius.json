@@ -9,7 +9,7 @@
   },
   "collection": "Klasik Dunia",
   "category": "Filsafat hidup",
-  "description": "Catatan pribadi seorang kaisar Romawi untuk dirinya sendiri: Buku I adalah daftar utang budi kepada kakek, ayah, ibu, para guru—Rusticus, Apollonius, Sextus—dan para dewa; Buku II dibuka dengan latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III menyuruh bergegas selagi pengertian jernih dan berdiri tegak tanpa ditegakkan orang lain; Buku IV mengajarkan mundur ke dalam jiwa sendiri di tengah alam semesta yang terus berubah; Buku V dibuka dengan bangun enggan untuk pekerjaan manusia dan pokok anggur yang berbuah tanpa penonton; Buku VI memperingatkan agar tidak dijadikan seorang Caesar dan menutup dengan kawanan serta lebah; Buku VII mengumpulkan kalimat pendek dan kutipan Plato serta Euripides, dari tidak malu dibantu sampai mata air kebaikan di dalam diri. Ditulis sebagian di perkemahan militer, diterjemahkan dari teks Inggris George Long (Project Gutenberg #15877) dengan penomoran paragraf asli tiap buku. Buku I–VII dapat dibaca; buku-buku berikutnya menyusul.",
+  "description": "Catatan pribadi seorang kaisar Romawi untuk dirinya sendiri: Buku I adalah daftar utang budi kepada kakek, ayah, ibu, para guru—Rusticus, Apollonius, Sextus—dan para dewa; Buku II dibuka dengan latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III menyuruh bergegas selagi pengertian jernih dan berdiri tegak tanpa ditegakkan orang lain; Buku IV mengajarkan mundur ke dalam jiwa sendiri di tengah alam semesta yang terus berubah; Buku V dibuka dengan bangun enggan untuk pekerjaan manusia dan pokok anggur yang berbuah tanpa penonton; Buku VI memperingatkan agar tidak dijadikan seorang Caesar dan menutup dengan kawanan serta lebah; Buku VII mengumpulkan kalimat pendek dan kutipan Plato serta Euripides, dari tidak malu dibantu sampai mata air kebaikan di dalam diri; Buku VIII menyuruh membuang pikiran tentang bagaimana tampak dan mengajar atau menahan manusia; Buku IX memandang satu jiwa berakal yang dibagikan dan membalik doa; Buku X menyuruh berhenti berbicara tentang manusia baik dan menjadi demikian. Ditulis sebagian di perkemahan militer, diterjemahkan dari teks Inggris George Long (Project Gutenberg #15877) dengan penomoran paragraf asli tiap buku. Buku I–X dapat dibaca; Buku XI–XII menyusul.",
   "source": {
     "name": "Project Gutenberg eBook #15877",
     "url": "https://www.gutenberg.org/ebooks/15877",
@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Buku I–VII dapat dibaca",
+  "status": "Buku I–X dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -111,12 +111,45 @@
       "status": "Dapat dibaca",
       "slug": "meditations-bab-07",
       "page_slug": "meditations-bab-7"
+    },
+    {
+      "number": 8,
+      "id": "meditations-bab-08",
+      "title_id": "Buku VIII: Ajarilah atau Tahanlah",
+      "data": "bab-08.json",
+      "page": "../../../baca/meditations-bab-8.html",
+      "paragraph_count": 61,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-08",
+      "page_slug": "meditations-bab-8"
+    },
+    {
+      "number": 9,
+      "id": "meditations-bab-09",
+      "title_id": "Buku IX: Satu Jiwa Berakal",
+      "data": "bab-09.json",
+      "page": "../../../baca/meditations-bab-9.html",
+      "paragraph_count": 42,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-09",
+      "page_slug": "meditations-bab-9"
+    },
+    {
+      "number": 10,
+      "id": "meditations-bab-10",
+      "title_id": "Buku X: Jadilah Demikian",
+      "data": "bab-10.json",
+      "page": "../../../baca/meditations-bab-10.html",
+      "paragraph_count": 38,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-10",
+      "page_slug": "meditations-bab-10"
     }
   ],
   "author_name": "Marcus Aurelius",
   "author_life": "121–180 M",
   "toc_slug": "meditations",
-  "toc_lead": "Catatan pribadi seorang kaisar untuk dirinya sendiri: Buku I daftar utang budi kepada keluarga, guru, dan para dewa; Buku II latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III bergegas dan berdiri tegak; Buku IV mundur ke dalam jiwa di tengah perubahan; Buku V bangun untuk pekerjaan manusia; Buku VI jangan menjadi Caesar; Buku VII mata air kebaikan di dalam diri. Penomoran paragraf asli dipertahankan di tiap buku.",
+  "toc_lead": "Catatan pribadi seorang kaisar untuk dirinya sendiri: Buku I daftar utang budi kepada keluarga, guru, dan para dewa; Buku II latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III bergegas dan berdiri tegak; Buku IV mundur ke dalam jiwa di tengah perubahan; Buku V bangun untuk pekerjaan manusia; Buku VI jangan menjadi Caesar; Buku VII mata air kebaikan di dalam diri; Buku VIII ajarilah atau tahanlah; Buku IX satu jiwa berakal; Buku X jadilah demikian. Penomoran paragraf asli dipertahankan di tiap buku.",
   "rights_status": "Audit awal",
   "quality_status": "Draf AI disunting Ren",
   "source_name": "Project Gutenberg eBook #15877",
