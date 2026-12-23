@@ -95,3 +95,5 @@
 - [x] Klasik Dunia: Bab 5 *Kharmides* Plato selesai (ilmu tentang ilmu tidak membedakan tabib sejati, mimpi Sokrates, ilmu tentang baik dan buruk, mantra setiap hari; lima bab editorial)
 - [x] Klasik Dunia: Bab 1–2 *Lysis* Plato (palaestra baru, cinta Hippothales kepada Lysis, jangan memuji kekasih sebelum menang; apakah sahabat yang mencintai atau yang dicintai)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 167–182 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–182; kelanjutan Khathirah 183 dari sekitar 373)
+- [x] Klasik Dunia: Bab 3–4 *Lysis* Plato (sejenis saling iri dan berlawanan mustahil; yang bukan baik bukan buruk, tubuh sakit dan obat, pencinta kebijaksanaan)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 183–185 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–185; kelanjutan Khathirah 186 dari sekitar 373)
