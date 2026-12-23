@@ -66,6 +66,19 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "title": "Lakhes",
+    "original": "Laches",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Sedang diterjemahkan — Bab 1–2 dapat dibaca",
+    "minutes": 45,
+    "color": "linear-gradient(150deg,#b45309,#451a03)",
+    "description": "Dua ayah meminta nasihat dua jenderal tentang pendidikan anak; Sokrates mengubahnya menjadi pertanyaan: apa itu keberanian?",
+    "readUrl": "baca/lakhes.html",
+    "readLabel": "Baca"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -154,8 +167,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–85 dapat dibaca",
-    "minutes": 390,
+    "status": "Muqaddimah dan Khathirah 1–105 dapat dibaca",
+    "minutes": 480,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
@@ -205,7 +218,6 @@ function renderBooks() {
         <strong>${book.title}</strong>
         <span class="original" dir="auto">${book.original}</span>
         <div class="cover-foot">
-          <span class="pill status">${book.status}</span>
           ${book.readUrl ? `<a class="read-button" href="${book.readUrl}">${book.readLabel || 'Baca'} →</a>` : ''}
         </div>
       </div>

@@ -36,9 +36,11 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
 {
   const buildSrc = readFileSync(join(root, 'tools/build.mjs'), 'utf8');
   if (buildSrc.includes('book-body')) err('tools/build.mjs: kartu katalog tidak boleh memakai book-body (kolom putih bawah)');
-  if (!buildSrc.includes('cover-foot')) err('tools/build.mjs: kartu katalog harus memakai cover-foot (status + tombol Baca di panel warna)');
+  if (!buildSrc.includes('cover-foot')) err('tools/build.mjs: kartu katalog harus memakai cover-foot (tombol Baca kanan bawah panel warna)');
+  if (buildSrc.includes('pill status') || buildSrc.includes('${book.status}')) err('tools/build.mjs: status tidak boleh tampil di kartu katalog (tetap di data/daftar isi)');
   const css = readFileSync(join(root, 'assets/styles.css'), 'utf8');
   if (css.includes('.book-body')) err('assets/styles.css: .book-body harus dihapus (kartu katalog satu panel)');
+  if (css.includes('.pill')) err('assets/styles.css: .pill status kartu harus dihapus');
 }
 
 const bookSlugs = new Set();

@@ -82,3 +82,6 @@
 - [x] Klasik Dunia: Bab 3 penutup *Ion* Plato (selesai tiga bab editorial)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 66–85 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–85; kelanjutan Khathirah 86 dari sekitar 373)
 - [x] Katalog: kartu ringkas satu panel warna, tanpa kolom putih/judul terulang, tombol “Baca” di kanan bawah panel
+- [x] Klasik Dunia: Bab 1–2 *Lakhes* Plato (pendidikan anak, dua jenderal, apa itu keberanian)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 86–105 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–105; kelanjutan Khathirah 106 dari sekitar 373)
+- [x] Katalog: pill status dihapus dari kartu; kartu hanya kategori, judul, judul asli/Arab, tombol “Baca” kanan bawah (status tetap di data dan daftar isi)

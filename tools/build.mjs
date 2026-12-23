@@ -117,7 +117,6 @@ function renderBooks() {
         <strong>\${book.title}</strong>
         <span class="original" dir="auto">\${book.original}</span>
         <div class="cover-foot">
-          <span class="pill status">\${book.status}</span>
           \${book.readUrl ? \`<a class="read-button" href="\${book.readUrl}">\${book.readLabel || 'Baca'} →</a>\` : ''}
         </div>
       </div>
