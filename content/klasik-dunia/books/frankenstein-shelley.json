@@ -27,7 +27,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Surat 1–4 dan Bab 1–8 dapat dibaca",
+  "status": "Surat 1–4 dan Bab 1–12 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -160,6 +160,50 @@
       "status": "Dapat dibaca",
       "slug": "frankenstein-bab-8",
       "page_slug": "frankenstein-bab-8"
+    },
+    {
+      "number": 9,
+      "id": "frankenstein-bab-9",
+      "title_id": "Bab 9: Penyesalan dan Perjalanan ke Chamounix",
+      "data": "bab-9.json",
+      "page": "../../../baca/frankenstein-bab-9.html",
+      "paragraph_count": 16,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-9",
+      "page_slug": "frankenstein-bab-9"
+    },
+    {
+      "number": 10,
+      "id": "frankenstein-bab-10",
+      "title_id": "Bab 10: Pertemuan di Gletser Montanvert",
+      "data": "bab-10.json",
+      "page": "../../../baca/frankenstein-bab-10.html",
+      "paragraph_count": 17,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-10",
+      "page_slug": "frankenstein-bab-10"
+    },
+    {
+      "number": 11,
+      "id": "frankenstein-bab-11",
+      "title_id": "Bab 11: Awal Kisah Makhluk Itu",
+      "data": "bab-11.json",
+      "page": "../../../baca/frankenstein-bab-11.html",
+      "paragraph_count": 19,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-11",
+      "page_slug": "frankenstein-bab-11"
+    },
+    {
+      "number": 12,
+      "id": "frankenstein-bab-12",
+      "title_id": "Bab 12: Belajar Bahasa di Gubuk",
+      "data": "bab-12.json",
+      "page": "../../../baca/frankenstein-bab-12.html",
+      "paragraph_count": 19,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-12",
+      "page_slug": "frankenstein-bab-12"
     }
   ],
   "author_name": "Mary Shelley",
@@ -171,5 +215,5 @@
   "source_name": "Project Gutenberg eBook #42324",
   "source_url": "https://www.gutenberg.org/ebooks/42324",
   "completed": false,
-  "next_label": "Bab 9"
+  "next_label": "Bab 13"
 }
