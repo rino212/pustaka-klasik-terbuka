@@ -152,6 +152,28 @@ themeToggle.addEventListener('click', () => {
 });
 
 renderBooks();
+
+// Penghitung kunjungan beranda (Abacus, tanpa akun) — bila gagal, tetap tersembunyi.
+(function () {
+  var el = document.getElementById('visitorCount');
+  if (!el || !window.fetch) return;
+  var counted = false;
+  try { counted = sessionStorage.getItem('pkt-visitor-counted') === '1'; } catch (e) {}
+  var action = counted ? 'get' : 'hit';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 4000) : null;
+  fetch('https://abacus.jasoncameron.dev/' + action + '/pustaka-klasik-terbuka/beranda',
+        { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+    .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+    .then(function (d) {
+      if (timer) clearTimeout(timer);
+      if (!d || typeof d.value !== 'number' || d.value < 1) return;
+      try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
+      el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
+      el.hidden = false;
+    })
+    .catch(function () { if (timer) clearTimeout(timer); });
+})();
 `);
 
 outputs.set('index.html', `<!doctype html>
@@ -262,6 +284,7 @@ ${site.roadmap.map(r => `        <li><strong>${esc(r.title)}</strong><span>${inl
   <footer>
     <strong>Pustaka Klasik Terbuka</strong>
     <p>${esc(site.footer)} <a href="halaman/tentang-proyek.html">Tentang proyek</a></p>
+    <p class="visitor-count" id="visitorCount" hidden></p>
   </footer>
   <script src="assets/app.js?v=${catalogVersion}"></script>
 </body>

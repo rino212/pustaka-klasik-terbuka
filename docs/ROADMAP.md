@@ -114,3 +114,6 @@
 - [x] Klasik Dunia: Bab 1–2 *Ketidakpatuhan Sipil* Henry David Thoreau (pemerintah terbaik yang paling sedikit memerintah; mayoritas bukan keadilan; hati nurani di atas hukum; perbudakan dan perang Meksiko; sumber Project Gutenberg #71; pagar nonkekerasan)
 - [x] Klasik Dunia: Bab 3–4 penutup *Ketidakpatuhan Sipil* Henry David Thoreau (jangan menjadi agen ketidakadilan; pajak kepala dan semalam di penjara Concord; negara dan individu; suara minoritas dan hati nurani; sumber Project Gutenberg #71 persis sampai kalimat terakhir esai; pagar nonkekerasan) — buku selesai
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 250–259 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–259; kelanjutan Khathirah 260 dari sekitar 373)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 260–269 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–269; kelanjutan Khathirah 270 dari sekitar 373)
+- [x] Klasik Dunia: Bab 1–2 *Mesin Waktu* H. G. Wells (Pengantar dimensi keempat; Mesin model lenyap; sumber Project Gutenberg #35)
+- [x] Situs: penghitung pengunjung kecil footer beranda (Abacus, sekali per sesi, fallback tersembunyi, privasi dicatat di Tentang Proyek)

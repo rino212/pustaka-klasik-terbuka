@@ -44,3 +44,6 @@ body.dark .support-fold{background:linear-gradient(120deg,color-mix(in srgb,var(
 .speaker-chip{display:inline-block;margin:0 0 .8rem .45rem;font-size:.78rem;font-weight:950;letter-spacing:.08em;text-transform:uppercase;color:#6b4210;background:#f7e3b8;border-radius:999px;padding:.3rem .6rem}
 @media(max-width:560px){.support-fold .fold-body{padding-left:1rem}.fold-hint{font-size:.78rem}.chapter-nav a{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.fold-chevron{transition:none}}
+
+/* Penghitung pengunjung footer beranda: kecil, abu-abu, tidak mencolok */
+.visitor-count{margin:.35rem 0 0;font-size:.78rem;color:var(--muted);opacity:.75}
