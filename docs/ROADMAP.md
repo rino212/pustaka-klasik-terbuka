@@ -87,3 +87,5 @@
 - [x] Katalog: pill status dihapus dari kartu; kartu hanya kategori, judul, judul asli/Arab, tombol “Baca” kanan bawah (status tetap di data dan daftar isi)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 106–125 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–125; kelanjutan Khathirah 126 dari sekitar 373)
 - [x] Klasik Dunia: Bab 3–4 penutup *Lakhes* Plato (dialog selesai empat bab editorial)
+- [x] Klasik Dunia: Bab 1–2 *Kharmides* Plato (pulang dari Potidaia, daun dan mantra Zamolxis, jiwa disembuhkan dulu; ketenangan dan rasa malu; rencana lima bab editorial)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 126–145 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–145; kelanjutan Khathirah 146 dari sekitar 373)

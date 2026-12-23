@@ -79,6 +79,19 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "title": "Kharmides",
+    "original": "Charmides",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Sedang diterjemahkan — Bab 1–2 dapat dibaca",
+    "minutes": 75,
+    "color": "linear-gradient(150deg,#155e75,#082f3a)",
+    "description": "Sakit kepala Kharmides membawa Sokrates pada daun, mantra kata-kata indah, dan pertanyaan: apa itu pengendalian diri?",
+    "readUrl": "baca/kharmides.html",
+    "readLabel": "Baca"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -167,8 +180,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–125 dapat dibaca",
-    "minutes": 571,
+    "status": "Muqaddimah dan Khathirah 1–145 dapat dibaca",
+    "minutes": 661,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
