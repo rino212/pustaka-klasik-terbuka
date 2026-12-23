@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Sedang berjalan — Bab 1–4 dapat dibaca",
+  "status": "Selesai — Bab 1–6 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -78,6 +78,28 @@
       "status": "Dapat dibaca",
       "slug": "hippias-major-bab-04",
       "page_slug": "hippias-major-bab-4"
+    },
+    {
+      "number": 5,
+      "id": "hippias-major-bab-05",
+      "title_id": "Sifat Bersama yang Mustahil? Satu Orang, Dua Orang, Ganjil dan Genap",
+      "data": "bab-05.json",
+      "page": "../../../baca/hippias-major-bab-5.html",
+      "paragraph_count": 24,
+      "status": "Dapat dibaca",
+      "slug": "hippias-major-bab-05",
+      "page_slug": "hippias-major-bab-5"
+    },
+    {
+      "number": 6,
+      "id": "hippias-major-bab-06",
+      "title_id": "Kenikmatan Terbaik Pun Runtuh: Sulitlah yang Indah",
+      "data": "bab-06.json",
+      "page": "../../../baca/hippias-major-bab-6.html",
+      "paragraph_count": 21,
+      "status": "Dapat dibaca",
+      "slug": "hippias-major-bab-06",
+      "page_slug": "hippias-major-bab-6"
     }
   ],
   "author_name": "Plato",
@@ -88,5 +110,5 @@
   "quality_status": "Draf AI disunting Ren",
   "source_name": "The Works of Plato, vol. 4 (1851), terjemahan George Burges",
   "source_url": "https://moderntranslationproject.com/plato/hippias-major/burges/text/",
-  "completed": false
+  "completed": true
 }

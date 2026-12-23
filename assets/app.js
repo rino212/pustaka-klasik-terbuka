@@ -106,7 +106,7 @@ const books = [
   },
   {
     "title": "Hippias Minor",
-    "original": "Lesser Hippias (Hippias Minor)",
+    "original": "Lesser Hippias",
     "author": "Plato",
     "collection": "Klasik Dunia",
     "category": "Filsafat",
@@ -119,11 +119,11 @@ const books = [
   },
   {
     "title": "Hippias Mayor",
-    "original": "Greater Hippias (Hippias Major)",
+    "original": "Greater Hippias",
     "author": "Plato",
     "collection": "Klasik Dunia",
     "category": "Filsafat",
-    "status": "Bab 1–4 dapat dibaca",
+    "status": "Selesai — Bab 1–6 dapat dibaca",
     "minutes": 90,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Hippias yang kaya dan pamer ditanya apa itu yang indah itu sendiri; gadis yang indah, emas, hidup kaya-sehat-dihormati, yang patut, yang berguna, dan yang menguntungkan runtuh satu demi satu.",
@@ -219,7 +219,7 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–235 dapat dibaca",
+    "status": "Muqaddimah dan Khathirah 1–245 dapat dibaca",
     "minutes": 995,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
@@ -268,7 +268,7 @@ function renderBooks() {
       <div class="cover" style="background:${book.color}">
         <small>${book.collection}</small>
         <strong>${book.title}</strong>
-        <span class="original" dir="auto">${book.original}</span>
+        <span class="original" dir="auto">${book.author} — ${book.original}</span>
         <div class="cover-foot">
           ${book.readUrl ? `<a class="read-button" href="${book.readUrl}">${book.readLabel || 'Baca'} →</a>` : ''}
         </div>

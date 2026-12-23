@@ -115,7 +115,7 @@ function renderBooks() {
       <div class="cover" style="background:\${book.color}">
         <small>\${book.collection}</small>
         <strong>\${book.title}</strong>
-        <span class="original" dir="auto">\${book.original}</span>
+        <span class="original" dir="auto">\${book.author} — \${book.original}</span>
         <div class="cover-foot">
           \${book.readUrl ? \`<a class="read-button" href="\${book.readUrl}">\${book.readLabel || 'Baca'} →</a>\` : ''}
         </div>

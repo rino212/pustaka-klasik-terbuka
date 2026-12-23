@@ -107,3 +107,6 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 216–225 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–225; kelanjutan Khathirah 226 dari sekitar 373)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 226–235 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–235; kelanjutan Khathirah 236 dari sekitar 373)
 - [x] Klasik Dunia: Bab 3–4 *Hippias Mayor* Plato (kaya, sehat, dan dihormati runtuh oleh para dewa dan pahlawan; yang patut hanya membuat tampak indah; yang berguna dan kuasa; yang menguntungkan menghasilkan yang baik sehingga yang indah bukan yang baik; yang indah sebagai kenikmatan penglihatan dan pendengaran menuntut sifat bersama; sumber George Burges 1851, bukan Jowett)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 236–245 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–245; kelanjutan Khathirah 246 dari sekitar 373)
+- [x] Klasik Dunia: Bab 5–6 penutup *Hippias Mayor* Plato (sifat bersama yang mustahil; kenikmatan terbaik pun runtuh; aporia "sulitlah yang indah"; sumber George Burges 1851, bukan Jowett) — buku selesai
+- [x] Katalog: subjudul kartu format pengarang — judul asli untuk semua buku (mis. Plato — Greater Hippias; Imam an-Nawawi — الأربعون النووية), kartu ringkas tanpa pill, tombol Baca kanan bawah, dikunci generator/validator
