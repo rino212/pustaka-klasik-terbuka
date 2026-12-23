@@ -105,6 +105,19 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "title": "Hippias Minor",
+    "original": "Lesser Hippias (Hippias Minor)",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Bab 1–2 dapat dibaca",
+    "minutes": 35,
+    "color": "linear-gradient(150deg,#0f766e,#042f2e)",
+    "description": "Hippias yang serbabisa membagi pahlawan Homeros: Akhilleus yang lurus dan benar, Odysseus yang licik dan palsu. Sokrates menunjukkan orang yang paling ahli justru paling mampu berdusta.",
+    "readUrl": "baca/hippias-minor.html",
+    "readLabel": "Baca"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -193,8 +206,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–195 dapat dibaca",
-    "minutes": 831,
+    "status": "Muqaddimah dan Khathirah 1–205 dapat dibaca",
+    "minutes": 873,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
