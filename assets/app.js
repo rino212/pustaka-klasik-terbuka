@@ -136,10 +136,12 @@ const books = [
     "author": "Henry David Thoreau",
     "collection": "Klasik Dunia",
     "category": "Pemikiran",
-    "status": "Pilot",
+    "status": "Berlangsung — Bab 1–2 dapat dibaca",
     "minutes": 45,
     "color": "linear-gradient(150deg,#ef765f,#8c3527)",
-    "description": "Kapan hati nurani boleh berkata tidak kepada negara?"
+    "description": "Kapan hati nurani boleh berkata tidak kepada negara?",
+    "readUrl": "baca/civil-disobedience.html",
+    "readLabel": "Baca"
   },
   {
     "title": "Mesin Waktu",
@@ -219,8 +221,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–245 dapat dibaca",
-    "minutes": 995,
+    "status": "Muqaddimah dan Khathirah 1–249 dapat dibaca",
+    "minutes": 1011,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
