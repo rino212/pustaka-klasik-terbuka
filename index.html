@@ -72,8 +72,8 @@
     <section id="katalog" class="section catalog-section">
       <div class="section-heading row">
         <div>
-          <p class="eyebrow">Katalog awal</p>
-          <h2>Mulai dari yang paling mengundang</h2>
+          <p class="eyebrow">Katalog</p>
+          <h2>Paling banyak dibaca</h2>
         </div>
         <p id="catalogCount" class="count"></p>
       </div>
@@ -85,8 +85,23 @@
           <button type="button" class="filter" data-collection="Khazanah Islam">Khazanah Islam</button>
         </div>
       </div>
-      <div id="bookGrid" class="book-grid"></div>
-      <p id="emptyState" class="empty" hidden>Belum ada buku yang cocok. Coba kata kunci lain.</p>
+      <div id="popularSection">
+        <p class="popular-note">Lima judul teratas tiap koleksi berdasarkan kunjungan halaman daftar isi tiap buku sejak penghitung per buku dipasang. Sebelum datanya terkumpul, urutan katalog yang tampil.</p>
+        <div id="popularWorldWrap" class="popular-wrap">
+          <h3 class="popular-heading">Klasik Dunia</h3>
+          <div id="popularWorld" class="book-grid"></div>
+        </div>
+        <div id="popularIslamWrap" class="popular-wrap">
+          <h3 class="popular-heading">Khazanah Islam</h3>
+          <div id="popularIslam" class="book-grid"></div>
+        </div>
+      </div>
+      <div id="daftar-judul" class="title-index">
+        <h3 id="titleListHeading" class="popular-heading">Daftar semua judul</h3>
+        <ol id="titleList" class="title-list"></ol>
+        <p id="emptyState" class="empty" hidden>Belum ada buku yang cocok. Coba kata kunci lain.</p>
+        <nav id="catalogPagination" class="pagination" aria-label="Halaman daftar judul"></nav>
+      </div>
     </section>
 
     <section id="cara-kerja" class="section">
@@ -121,6 +136,6 @@
     <p>Syamil Pustaka • Dibangun terbuka di GitHub • Terjemahan dan status peninjauan dinyatakan apa adanya. <a href="halaman/tentang-proyek.html">Tentang proyek</a></p>
     <p class="visitor-count" id="visitorCount" hidden></p>
   </footer>
-  <script src="assets/app.js?v=77ea43a4fa42"></script>
+  <script src="assets/app.js?v=ae823d8ccbc0"></script>
 </body>
 </html>

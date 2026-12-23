@@ -47,3 +47,26 @@ body.dark .support-fold{background:linear-gradient(120deg,color-mix(in srgb,var(
 
 /* Penghitung pengunjung footer beranda: kecil, abu-abu, tidak mencolok */
 .visitor-count{margin:.35rem 0 0;font-size:.78rem;color:var(--muted);opacity:.75}
+
+/* Katalog populer + daftar semua judul berpaginasi */
+.popular-note{color:var(--muted);font-size:.92rem;max-width:46rem;margin:-.6rem 0 1.4rem}
+.popular-wrap{margin-bottom:2.2rem}
+.popular-heading{font-family:Georgia,"Times New Roman",serif;font-size:1.55rem;margin:0 0 1rem}
+.title-index{margin-top:2.6rem;padding-top:2rem;border-top:1px solid var(--line)}
+.title-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.title-list li{border-bottom:1px solid var(--line)}
+.title-row{display:flex;align-items:center;gap:1rem;padding:.85rem .4rem;text-decoration:none;border-radius:12px}
+a.title-row:hover{background:color-mix(in srgb,var(--sage) 45%,transparent)}
+.title-num{flex:0 0 2rem;text-align:right;font-family:Georgia,serif;color:var(--gold);font-weight:900}
+.title-main{flex:1;min-width:0}
+.title-main strong{display:block;font-family:Georgia,serif;font-size:1.12rem;line-height:1.25}
+.title-main small{display:block;color:var(--muted);margin-top:.1rem}
+.title-collection{flex:0 0 auto;color:var(--muted);font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.title-arrow{flex:0 0 auto;color:var(--teal);font-weight:900}
+.title-soon{flex:0 0 auto;color:var(--muted);font-size:.85rem;font-style:italic}
+.pagination{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:center;margin-top:1.4rem}
+.page-button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:.6rem 1rem;font:inherit;font-weight:800;cursor:pointer}
+.page-button:hover:not(:disabled){border-color:var(--teal);color:var(--teal)}
+.page-button.active{background:var(--teal);border-color:var(--teal);color:#fff}
+.page-button:disabled{opacity:.45;cursor:default}
+@media(max-width:560px){.title-collection{display:none}.title-row{gap:.7rem}.title-num{flex-basis:1.5rem}}

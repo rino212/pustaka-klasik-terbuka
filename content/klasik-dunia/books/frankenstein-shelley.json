@@ -27,7 +27,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Surat 1–4 dapat dibaca",
+  "status": "Surat 1–4 dan Bab 1–4 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -72,6 +72,50 @@
       "status": "Dapat dibaca",
       "slug": "frankenstein-surat-4",
       "page_slug": "frankenstein-surat-4"
+    },
+    {
+      "number": 1,
+      "id": "frankenstein-bab-1",
+      "title_id": "Bab 1: Keluarga Frankenstein dan Elizabeth",
+      "data": "bab-1.json",
+      "page": "../../../baca/frankenstein-bab-1.html",
+      "paragraph_count": 11,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-1",
+      "page_slug": "frankenstein-bab-1"
+    },
+    {
+      "number": 2,
+      "id": "frankenstein-bab-2",
+      "title_id": "Bab 2: Agrippa, Batu Filsuf, dan Petir",
+      "data": "bab-2.json",
+      "page": "../../../baca/frankenstein-bab-2.html",
+      "paragraph_count": 16,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-2",
+      "page_slug": "frankenstein-bab-2"
+    },
+    {
+      "number": 3,
+      "id": "frankenstein-bab-3",
+      "title_id": "Bab 3: Ingolstadt — Krempe dan Waldman",
+      "data": "bab-3.json",
+      "page": "../../../baca/frankenstein-bab-3.html",
+      "paragraph_count": 21,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-3",
+      "page_slug": "frankenstein-bab-3"
+    },
+    {
+      "number": 4,
+      "id": "frankenstein-bab-4",
+      "title_id": "Bab 4: Rahasia Kehidupan",
+      "data": "bab-4.json",
+      "page": "../../../baca/frankenstein-bab-4.html",
+      "paragraph_count": 14,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-4",
+      "page_slug": "frankenstein-bab-4"
     }
   ],
   "author_name": "Mary Shelley",
@@ -82,5 +126,6 @@
   "quality_status": "Draf AI disunting Ren",
   "source_name": "Project Gutenberg eBook #42324",
   "source_url": "https://www.gutenberg.org/ebooks/42324",
-  "completed": false
+  "completed": false,
+  "next_label": "Bab 5"
 }

@@ -48,7 +48,7 @@ const panel = (id, label, title, body) =>
 const displayPanel = (modes) => panel('panel-display', 'Tampilan baca', 'Tampilan baca',
   `<p class="panel-label">Bahasa</p><div class="choice-row">${modes.map(([m, l]) => `<button class="choice" type="button" data-set-mode="${m}" aria-pressed="false">${esc(l)}</button>`).join('')}</div>` +
   `<p class="panel-label">Ukuran huruf · <span data-size-label>Sedang</span></p><div class="choice-row"><button class="choice" type="button" data-action="font-minus" aria-label="Perkecil huruf">A−</button><button class="choice" type="button" data-action="font-plus" aria-label="Perbesar huruf">A+</button></div>`);
-function readerShell({ title, description, bodyAttrs = '', main, iconbar, panels }) {
+function readerShell({ title, description, bodyAttrs = '', main, iconbar, panels, counterSlug = '' }) {
   return `<!doctype html>
 <html lang="id">
 <head>
@@ -58,7 +58,7 @@ function readerShell({ title, description, bodyAttrs = '', main, iconbar, panels
 <title>${esc(title)} | Pustaka Klasik Terbuka</title>
 <link rel="stylesheet" href="../assets/reader.css">
 </head>
-<body ${bodyAttrs}>
+<body ${bodyAttrs}${counterSlug ? ` data-book-slug="${esc(counterSlug)}"` : ''}>
 <div class="progress" aria-hidden="true"></div>
 <main class="book">
 ${main}
@@ -66,7 +66,7 @@ ${main}
 <nav class="iconbar" aria-label="Alat baca">${iconbar}</nav>
 <div class="backdrop" aria-hidden="true"></div>
 ${panels}
-<script src="../assets/reader.js"></script>
+<script src="../assets/reader.js"></script>${counterSlug ? '\n<script src="../assets/book-counter.js"></script>' : ''}
 </body>
 </html>
 `;
@@ -85,6 +85,7 @@ const standardBar = (backHref, backLabel, backIcon, doneKey, labels = {}) =>
 const catalog = readJSON('content/catalog.json').books;
 const site = readJSON('content/site.json');
 const appBooks = catalog.map(b => ({
+  slug: b.slug,
   title: b.title, original: b.original, author: b.author, collection: b.collection,
   category: b.category, status: b.status, minutes: b.minutes, color: b.color,
   description: b.description, ...(b.read_url ? { readUrl: b.read_url, readLabel: 'Baca' } : {})
@@ -93,46 +94,119 @@ outputs.set('data/books.json', JSON.stringify(catalog.map(b => ({
   author: b.author, category: b.category, collection: b.collection, slug: b.slug,
   source: b.source, status: b.status, title_id: b.title, title_original: b.original
 })), null, 2) + '\n');
+const catalogSlugFor = (pageSlug) => catalog.find(b => b.read_url === `baca/${pageSlug}.html`)?.slug || pageSlug;
 const catalogVersion = createHash('sha256').update(JSON.stringify(appBooks)).digest('hex').slice(0, 12);
 outputs.set('assets/app.js', `// Dihasilkan oleh tools/build.mjs dari content/catalog.json — jangan edit manual.
 const books = ${JSON.stringify(appBooks, null, 2)};
 
-const grid = document.querySelector('#bookGrid');
+const PAGE_SIZE = 15;
+const POPULAR_COUNT = 5;
 const searchInput = document.querySelector('#searchInput');
 const emptyState = document.querySelector('#emptyState');
 const catalogCount = document.querySelector('#catalogCount');
+const popularSection = document.querySelector('#popularSection');
+const popularWorld = document.querySelector('#popularWorld');
+const popularIslam = document.querySelector('#popularIslam');
+const popularWorldWrap = document.querySelector('#popularWorldWrap');
+const popularIslamWrap = document.querySelector('#popularIslamWrap');
+const titleList = document.querySelector('#titleList');
+const titleListHeading = document.querySelector('#titleListHeading');
+const pagination = document.querySelector('#catalogPagination');
 let activeCollection = 'Semua';
+let currentPage = 1;
+let visitCounts = null;
 
-function renderBooks() {
+function escHtml(value) {
+  return String(value == null ? '' : value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function cardHtml(book) {
+  return '<article class="book-card"><div class="cover" style="background:' + escHtml(book.color) + '">'
+    + '<small>' + escHtml(book.collection) + '</small>'
+    + '<strong>' + escHtml(book.title) + '</strong>'
+    + '<span class="original" dir="auto">' + escHtml(book.author) + ' — ' + escHtml(book.original) + '</span>'
+    + '<div class="cover-foot">'
+    + (book.readUrl ? '<a class="read-button" href="' + escHtml(book.readUrl) + '">' + escHtml(book.readLabel || 'Baca') + ' →</a>' : '')
+    + '</div></div></article>';
+}
+function popularFor(collection) {
+  return books
+    .map(function (book, index) { return { book: book, index: index }; })
+    .filter(function (entry) { return entry.book.collection === collection && entry.book.readUrl; })
+    .sort(function (a, b) {
+      var countA = visitCounts && typeof visitCounts[a.book.slug] === 'number' ? visitCounts[a.book.slug] : -1;
+      var countB = visitCounts && typeof visitCounts[b.book.slug] === 'number' ? visitCounts[b.book.slug] : -1;
+      return countB - countA || a.index - b.index;
+    })
+    .slice(0, POPULAR_COUNT)
+    .map(function (entry) { return entry.book; });
+}
+function filteredBooks() {
   const query = searchInput.value.trim().toLowerCase();
-  const visible = books.filter(book => {
+  return books.filter(book => {
     const matchesCollection = activeCollection === 'Semua' || book.collection === activeCollection;
-    const haystack = \`\${book.title} \${book.original} \${book.author} \${book.category} \${book.description}\`.toLowerCase();
+    const haystack = (book.title + ' ' + book.original + ' ' + book.author + ' ' + book.category + ' ' + book.description).toLowerCase();
     return matchesCollection && haystack.includes(query);
   });
-  grid.innerHTML = visible.map(book => \`
-    <article class="book-card">
-      <div class="cover" style="background:\${book.color}">
-        <small>\${book.collection}</small>
-        <strong>\${book.title}</strong>
-        <span class="original" dir="auto">\${book.author} — \${book.original}</span>
-        <div class="cover-foot">
-          \${book.readUrl ? \`<a class="read-button" href="\${book.readUrl}">\${book.readLabel || 'Baca'} →</a>\` : ''}
-        </div>
-      </div>
-    </article>\`).join('');
-  emptyState.hidden = visible.length !== 0;
-  catalogCount.textContent = \`\${visible.length} dari \${books.length} judul awal\`;
 }
-
+function renderPopular() {
+  const searching = searchInput.value.trim() !== '';
+  popularSection.hidden = searching;
+  popularWorldWrap.hidden = activeCollection === 'Khazanah Islam';
+  popularIslamWrap.hidden = activeCollection === 'Klasik Dunia';
+  popularWorld.innerHTML = popularFor('Klasik Dunia').map(cardHtml).join('');
+  popularIslam.innerHTML = popularFor('Khazanah Islam').map(cardHtml).join('');
+}
+function renderTitleList() {
+  const visible = filteredBooks();
+  const totalPages = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  if (currentPage < 1) currentPage = 1;
+  const start = (currentPage - 1) * PAGE_SIZE;
+  const pageBooks = visible.slice(start, start + PAGE_SIZE);
+  titleListHeading.textContent = searchInput.value.trim() ? 'Hasil pencarian' : 'Daftar semua judul';
+  titleList.innerHTML = pageBooks.map(function (book, i) {
+    const label = '<span class="title-num">' + (start + i + 1) + '</span>'
+      + '<span class="title-main"><strong>' + escHtml(book.title) + '</strong>'
+      + '<small dir="auto">' + escHtml(book.author) + ' — ' + escHtml(book.original) + '</small></span>'
+      + '<span class="title-collection">' + escHtml(book.collection) + '</span>';
+    return '<li>' + (book.readUrl
+      ? '<a class="title-row" href="' + escHtml(book.readUrl) + '">' + label + '<span class="title-arrow" aria-hidden="true">→</span></a>'
+      : '<span class="title-row is-soon">' + label + '<span class="title-soon">Dalam penyiapan</span></span>')
+      + '</li>';
+  }).join('');
+  emptyState.hidden = visible.length !== 0;
+  catalogCount.textContent = visible.length + ' dari ' + books.length + ' judul';
+  let buttons = '<button type="button" class="page-button" data-page="' + (currentPage - 1) + '"'
+    + (currentPage === 1 ? ' disabled' : '') + '>← Sebelumnya</button>';
+  for (let page = 1; page <= totalPages; page++) {
+    buttons += '<button type="button" class="page-button' + (page === currentPage ? ' active' : '')
+      + '" data-page="' + page + '" aria-label="Halaman ' + page + '"'
+      + (page === currentPage ? ' aria-current="page"' : '') + '>' + page + '</button>';
+  }
+  buttons += '<button type="button" class="page-button" data-page="' + (currentPage + 1) + '"'
+    + (currentPage === totalPages ? ' disabled' : '') + '>Berikutnya →</button>';
+  pagination.innerHTML = totalPages > 1 ? buttons : '';
+  pagination.hidden = totalPages <= 1;
+}
+function renderBooks() {
+  renderPopular();
+  renderTitleList();
+}
+pagination.addEventListener('click', function (event) {
+  const button = event.target.closest('[data-page]');
+  if (!button || button.disabled) return;
+  currentPage = Number(button.dataset.page);
+  renderTitleList();
+  document.querySelector('#daftar-judul').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
 function setCollection(collection) {
   activeCollection = collection;
+  currentPage = 1;
   document.querySelectorAll('.filter').forEach(button => {
     button.classList.toggle('active', button.dataset.collection === collection);
   });
   renderBooks();
 }
-
 document.querySelectorAll('.filter').forEach(button => {
   button.addEventListener('click', () => setCollection(button.dataset.collection));
 });
@@ -142,7 +216,7 @@ document.querySelectorAll('[data-filter-collection]').forEach(button => {
     document.querySelector('#katalog').scrollIntoView({behavior:'smooth'});
   });
 });
-searchInput.addEventListener('input', renderBooks);
+searchInput.addEventListener('input', function () { currentPage = 1; renderBooks(); });
 
 const themeToggle = document.querySelector('#themeToggle');
 if (localStorage.getItem('pkt-theme') === 'dark') document.body.classList.add('dark');
@@ -152,6 +226,38 @@ themeToggle.addEventListener('click', () => {
 });
 
 renderBooks();
+
+// Urutan "Paling banyak dibaca": kunjungan daftar isi per buku (Abacus).
+// Belum ada data / layanan gagal -> urutan katalog tetap tampil.
+(function () {
+  if (!window.fetch) return;
+  const readable = books.filter(book => book.readUrl);
+  const requests = readable.map(book => {
+    const ctrl = ('AbortController' in window) ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 3500) : null;
+    return fetch('https://abacus.jasoncameron.dev/get/pustaka-klasik-terbuka/buku-' + encodeURIComponent(book.slug),
+          { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (d) {
+        if (timer) clearTimeout(timer);
+        return { slug: book.slug, value: d && typeof d.value === 'number' ? d.value : null };
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        return { slug: book.slug, value: null };
+      });
+  });
+  Promise.all(requests).then(function (results) {
+    const counts = {};
+    let found = false;
+    results.forEach(function (result) {
+      if (typeof result.value === 'number') { counts[result.slug] = result.value; found = true; }
+    });
+    if (!found) return;
+    visitCounts = counts;
+    renderPopular();
+  });
+})();
 
 // Penghitung kunjungan beranda (Abacus, tanpa akun) — bila gagal, tetap tersembunyi.
 (function () {
@@ -171,6 +277,25 @@ renderBooks();
       try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
       el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
       el.hidden = false;
+    })
+    .catch(function () { if (timer) clearTimeout(timer); });
+})();
+`);
+
+outputs.set('assets/book-counter.js', `// Dihasilkan oleh tools/build.mjs — penghitung kunjungan daftar isi per buku (Abacus).
+(function () {
+  var slug = document.body.getAttribute('data-book-slug');
+  if (!slug || !window.fetch) return;
+  var key = 'pkt-book-counted-' + slug;
+  try { if (sessionStorage.getItem(key) === '1') return; } catch (e) {}
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 4000) : null;
+  fetch('https://abacus.jasoncameron.dev/hit/pustaka-klasik-terbuka/buku-' + encodeURIComponent(slug),
+        { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+    .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+    .then(function () {
+      if (timer) clearTimeout(timer);
+      try { sessionStorage.setItem(key, '1'); } catch (e) {}
     })
     .catch(function () { if (timer) clearTimeout(timer); });
 })();
@@ -242,8 +367,8 @@ ${site.collections.map((c, i) => `        <article class="collection-card ${i ==
     <section id="katalog" class="section catalog-section">
       <div class="section-heading row">
         <div>
-          <p class="eyebrow">Katalog awal</p>
-          <h2>Mulai dari yang paling mengundang</h2>
+          <p class="eyebrow">Katalog</p>
+          <h2>Paling banyak dibaca</h2>
         </div>
         <p id="catalogCount" class="count"></p>
       </div>
@@ -255,8 +380,23 @@ ${site.collections.map((c, i) => `        <article class="collection-card ${i ==
           <button type="button" class="filter" data-collection="Khazanah Islam">Khazanah Islam</button>
         </div>
       </div>
-      <div id="bookGrid" class="book-grid"></div>
-      <p id="emptyState" class="empty" hidden>Belum ada buku yang cocok. Coba kata kunci lain.</p>
+      <div id="popularSection">
+        <p class="popular-note">Lima judul teratas tiap koleksi berdasarkan kunjungan halaman daftar isi tiap buku sejak penghitung per buku dipasang. Sebelum datanya terkumpul, urutan katalog yang tampil.</p>
+        <div id="popularWorldWrap" class="popular-wrap">
+          <h3 class="popular-heading">Klasik Dunia</h3>
+          <div id="popularWorld" class="book-grid"></div>
+        </div>
+        <div id="popularIslamWrap" class="popular-wrap">
+          <h3 class="popular-heading">Khazanah Islam</h3>
+          <div id="popularIslam" class="book-grid"></div>
+        </div>
+      </div>
+      <div id="daftar-judul" class="title-index">
+        <h3 id="titleListHeading" class="popular-heading">Daftar semua judul</h3>
+        <ol id="titleList" class="title-list"></ol>
+        <p id="emptyState" class="empty" hidden>Belum ada buku yang cocok. Coba kata kunci lain.</p>
+        <nav id="catalogPagination" class="pagination" aria-label="Halaman daftar judul"></nav>
+      </div>
     </section>
 
     <section id="cara-kerja" class="section">
@@ -294,21 +434,22 @@ ${site.roadmap.map(r => `        <li><strong>${esc(r.title)}</strong><span>${inl
 // ---------- Buku & bab Klasik Dunia ----------
 const classicBooks = listJSON('content/klasik-dunia/books');
 const chapters = listJSON('content/klasik-dunia/chapters')
-  .sort((a, b) => a.data.book_slug.localeCompare(b.data.book_slug) || a.data.number - b.data.number);
+  .sort((a, b) => a.data.book_slug.localeCompare(b.data.book_slug) || (a.data.sort_order ?? a.data.number) - (b.data.sort_order ?? b.data.number));
 for (const { data: book } of classicBooks) {
   const own = chapters.filter(c => c.data.book_slug === book.slug);
   if (!own.length || !book.toc_slug) continue;
   const tocItems = own.map(({ data: ch }) =>
-    `<li><a href="${esc(ch.page_slug)}.html"><span class="num">${roman(ch.number)}</span><span class="t">${esc(ch.title_id)}</span><span class="st">${esc(ch.status)}</span></a></li>`).join('');
+    `<li><a href="${esc(ch.page_slug)}.html"><span class="num">${esc(ch.toc_label || roman(ch.number))}</span><span class="t">${esc(ch.title_id)}</span><span class="st">${esc(ch.status)}</span></a></li>`).join('');
   const nextNum = own.length + 1;
   outputs.set(`baca/${book.toc_slug}.html`, readerShell({
+    counterSlug: catalogSlugFor(book.toc_slug),
     title: `${book.title_id} — Daftar Isi`,
     description: `Daftar isi ${book.title_id} karya ${book.author_name} dalam Bahasa Indonesia.`,
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original)}</p>
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <p class="toc-lead">${esc(book.toc_lead || book.description)}</p>
-<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || `${own.length} bab editorial`)}</span></span></li>` : `<li><span class="soon"><span class="num">${roman(nextNum)}</span><span class="t">Bab berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
+<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || `${own.length} bab editorial`)}</span></span></li>` : `<li><span class="soon"><span class="num">${esc(book.next_label || roman(nextNum))}</span><span class="t">Bab berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>`,
     iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
       iconBtn('info', 'Tentang buku ini', 'data-panel-target="panel-info" aria-expanded="false"') +
@@ -333,10 +474,10 @@ for (const { file, data: ch } of chapters) {
   }).join('\n');
   const nav = `<nav class="chapter-nav" aria-label="Navigasi bab">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Bab ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(book.toc_slug || '../index')}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Katalog')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Bab ${next.number} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Bab berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${ch.page_slug}.html`, readerShell({
-    title: `Bab ${ch.number} — ${ch.title_id}`,
+    title: `${ch.kicker_label || 'Bab ' + ch.number} — ${ch.title_id}`,
     description: ch.meta_description,
     bodyAttrs: `data-mode="id" data-mode-key="${esc(ch.mode_key || 'pkt-' + ch.book_slug + '-mode')}"`,
-    main: `<p class="kicker">${esc(ch.author_name)} · ${esc(book.title_original || '')} · Bab ${ch.number}</p>
+    main: `<p class="kicker">${esc(ch.author_name)} · ${esc(book.title_original || '')} · ${esc(ch.kicker_label || 'Bab ' + ch.number)}</p>
 <h1 class="chapter-title">${esc(ch.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <div class="text">
@@ -370,6 +511,7 @@ for (const { data: book } of hadithBooks) {
     `<li><a href="${esc(h.page_slug)}.html"><span class="num">${h.number}</span><span class="t">Hadis ${h.number} — ${esc(h.title_id)}</span><span class="st">${esc(h.status)}</span></a></li>`).join('');
   const nextNum = own.length + 1;
   outputs.set(`baca/${book.slug}.html`, readerShell({
+    counterSlug: catalogSlugFor(book.slug),
     title: `${book.title_id} — Daftar Isi`,
     description: `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`,
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>
@@ -460,6 +602,7 @@ for (const { data: book } of hadithBooks) {
       `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : book.unit_numbering === 'section' ? u.fasal_number : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `${unitLabel(u, book)} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
   }).join('');
   outputs.set(`baca/${book.slug}.html`, readerShell({
+    counterSlug: catalogSlugFor(book.slug),
     title: `${book.title_id} — Daftar Isi`,
     description: `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`,
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>

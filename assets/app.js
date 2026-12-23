@@ -1,6 +1,7 @@
 // Dihasilkan oleh tools/build.mjs dari content/catalog.json — jangan edit manual.
 const books = [
   {
+    "slug": "apology-plato",
     "title": "Pembelaan Sokrates",
     "original": "Apology",
     "author": "Plato",
@@ -14,6 +15,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "crito-plato",
     "title": "Kriton",
     "original": "Crito",
     "author": "Plato",
@@ -27,6 +29,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "phaedo-plato",
     "title": "Phaidon",
     "original": "Phaedo",
     "author": "Plato",
@@ -40,6 +43,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "euthyphro-plato",
     "title": "Euthyphro",
     "original": "Euthyphro",
     "author": "Plato",
@@ -53,6 +57,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "ion-plato",
     "title": "Ion",
     "original": "Ion",
     "author": "Plato",
@@ -66,6 +71,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "laches-plato",
     "title": "Lakhes",
     "original": "Laches",
     "author": "Plato",
@@ -79,6 +85,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "charmides-plato",
     "title": "Kharmides",
     "original": "Charmides",
     "author": "Plato",
@@ -92,6 +99,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "lysis-plato",
     "title": "Lysis",
     "original": "Lysis",
     "author": "Plato",
@@ -105,6 +113,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "hippias-minor-plato",
     "title": "Hippias Minor",
     "original": "Lesser Hippias",
     "author": "Plato",
@@ -118,6 +127,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "hippias-major-plato",
     "title": "Hippias Mayor",
     "original": "Greater Hippias",
     "author": "Plato",
@@ -131,6 +141,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "civil-disobedience-thoreau",
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -144,6 +155,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "time-machine-wells",
     "title": "Mesin Waktu",
     "original": "The Time Machine",
     "author": "H. G. Wells",
@@ -157,12 +169,13 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "frankenstein-shelley",
     "title": "Frankenstein",
     "original": "Frankenstein",
     "author": "Mary Shelley",
     "collection": "Klasik Dunia",
     "category": "Novel",
-    "status": "Surat 1–4 dapat dibaca",
+    "status": "Surat 1–4 dan Bab 1–4 dapat dibaca",
     "minutes": 480,
     "color": "linear-gradient(150deg,#334155,#0f172a)",
     "description": "Ambisi mencipta kehidupan — dan tanggung jawab yang ditinggalkan.",
@@ -170,6 +183,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "arbain-nawawiyah",
     "title": "Al-Arba‘in an-Nawawiyah",
     "original": "الأربعون النووية",
     "author": "Imam an-Nawawi",
@@ -183,6 +197,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "talim-mutaallim-zarnuji",
     "title": "Ta‘lim al-Muta‘allim Thariq at-Ta‘allum",
     "original": "تعليم المتعلم طريق التعلم",
     "author": "Burhanuddin az-Zarnuji",
@@ -196,6 +211,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "tsalatsat-al-ushul",
     "title": "Tsalatsat al-Ushul wa Adillatuha",
     "original": "ثلاثة الأصول وأدلتها",
     "author": "Muhammad bin Abdul Wahhab",
@@ -209,6 +225,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "shaid-al-khatir",
     "title": "Shaid al-Khatir",
     "original": "صيد الخاطر",
     "author": "Ibnu al-Jauzi",
@@ -222,12 +239,13 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "al-hikam-ibn-athaillah",
     "title": "Al-Hikam",
     "original": "الحكم العطائية",
     "author": "Ibn ‘Atha’illah as-Sakandari",
     "collection": "Khazanah Islam",
     "category": "Tasawuf",
-    "status": "Contoh pola: Hikmah 1–5 dapat dibaca",
+    "status": "Hikmah 1–35 dapat dibaca",
     "minutes": 180,
     "color": "linear-gradient(150deg,#0e7490,#164e63)",
     "description": "Hikmah pendek tentang hati, tawakal, dan perjalanan menuju Allah.",
@@ -235,6 +253,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "bidayatul-hidayah-ghazali",
     "title": "Bidayatul Hidayah",
     "original": "بداية الهداية",
     "author": "Imam al-Ghazali",
@@ -248,6 +267,7 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "meditations-marcus-aurelius",
     "title": "Renungan",
     "original": "Meditations",
     "author": "Marcus Aurelius",
@@ -262,42 +282,114 @@ const books = [
   }
 ];
 
-const grid = document.querySelector('#bookGrid');
+const PAGE_SIZE = 15;
+const POPULAR_COUNT = 5;
 const searchInput = document.querySelector('#searchInput');
 const emptyState = document.querySelector('#emptyState');
 const catalogCount = document.querySelector('#catalogCount');
+const popularSection = document.querySelector('#popularSection');
+const popularWorld = document.querySelector('#popularWorld');
+const popularIslam = document.querySelector('#popularIslam');
+const popularWorldWrap = document.querySelector('#popularWorldWrap');
+const popularIslamWrap = document.querySelector('#popularIslamWrap');
+const titleList = document.querySelector('#titleList');
+const titleListHeading = document.querySelector('#titleListHeading');
+const pagination = document.querySelector('#catalogPagination');
 let activeCollection = 'Semua';
+let currentPage = 1;
+let visitCounts = null;
 
-function renderBooks() {
+function escHtml(value) {
+  return String(value == null ? '' : value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function cardHtml(book) {
+  return '<article class="book-card"><div class="cover" style="background:' + escHtml(book.color) + '">'
+    + '<small>' + escHtml(book.collection) + '</small>'
+    + '<strong>' + escHtml(book.title) + '</strong>'
+    + '<span class="original" dir="auto">' + escHtml(book.author) + ' — ' + escHtml(book.original) + '</span>'
+    + '<div class="cover-foot">'
+    + (book.readUrl ? '<a class="read-button" href="' + escHtml(book.readUrl) + '">' + escHtml(book.readLabel || 'Baca') + ' →</a>' : '')
+    + '</div></div></article>';
+}
+function popularFor(collection) {
+  return books
+    .map(function (book, index) { return { book: book, index: index }; })
+    .filter(function (entry) { return entry.book.collection === collection && entry.book.readUrl; })
+    .sort(function (a, b) {
+      var countA = visitCounts && typeof visitCounts[a.book.slug] === 'number' ? visitCounts[a.book.slug] : -1;
+      var countB = visitCounts && typeof visitCounts[b.book.slug] === 'number' ? visitCounts[b.book.slug] : -1;
+      return countB - countA || a.index - b.index;
+    })
+    .slice(0, POPULAR_COUNT)
+    .map(function (entry) { return entry.book; });
+}
+function filteredBooks() {
   const query = searchInput.value.trim().toLowerCase();
-  const visible = books.filter(book => {
+  return books.filter(book => {
     const matchesCollection = activeCollection === 'Semua' || book.collection === activeCollection;
-    const haystack = `${book.title} ${book.original} ${book.author} ${book.category} ${book.description}`.toLowerCase();
+    const haystack = (book.title + ' ' + book.original + ' ' + book.author + ' ' + book.category + ' ' + book.description).toLowerCase();
     return matchesCollection && haystack.includes(query);
   });
-  grid.innerHTML = visible.map(book => `
-    <article class="book-card">
-      <div class="cover" style="background:${book.color}">
-        <small>${book.collection}</small>
-        <strong>${book.title}</strong>
-        <span class="original" dir="auto">${book.author} — ${book.original}</span>
-        <div class="cover-foot">
-          ${book.readUrl ? `<a class="read-button" href="${book.readUrl}">${book.readLabel || 'Baca'} →</a>` : ''}
-        </div>
-      </div>
-    </article>`).join('');
-  emptyState.hidden = visible.length !== 0;
-  catalogCount.textContent = `${visible.length} dari ${books.length} judul awal`;
 }
-
+function renderPopular() {
+  const searching = searchInput.value.trim() !== '';
+  popularSection.hidden = searching;
+  popularWorldWrap.hidden = activeCollection === 'Khazanah Islam';
+  popularIslamWrap.hidden = activeCollection === 'Klasik Dunia';
+  popularWorld.innerHTML = popularFor('Klasik Dunia').map(cardHtml).join('');
+  popularIslam.innerHTML = popularFor('Khazanah Islam').map(cardHtml).join('');
+}
+function renderTitleList() {
+  const visible = filteredBooks();
+  const totalPages = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  if (currentPage < 1) currentPage = 1;
+  const start = (currentPage - 1) * PAGE_SIZE;
+  const pageBooks = visible.slice(start, start + PAGE_SIZE);
+  titleListHeading.textContent = searchInput.value.trim() ? 'Hasil pencarian' : 'Daftar semua judul';
+  titleList.innerHTML = pageBooks.map(function (book, i) {
+    const label = '<span class="title-num">' + (start + i + 1) + '</span>'
+      + '<span class="title-main"><strong>' + escHtml(book.title) + '</strong>'
+      + '<small dir="auto">' + escHtml(book.author) + ' — ' + escHtml(book.original) + '</small></span>'
+      + '<span class="title-collection">' + escHtml(book.collection) + '</span>';
+    return '<li>' + (book.readUrl
+      ? '<a class="title-row" href="' + escHtml(book.readUrl) + '">' + label + '<span class="title-arrow" aria-hidden="true">→</span></a>'
+      : '<span class="title-row is-soon">' + label + '<span class="title-soon">Dalam penyiapan</span></span>')
+      + '</li>';
+  }).join('');
+  emptyState.hidden = visible.length !== 0;
+  catalogCount.textContent = visible.length + ' dari ' + books.length + ' judul';
+  let buttons = '<button type="button" class="page-button" data-page="' + (currentPage - 1) + '"'
+    + (currentPage === 1 ? ' disabled' : '') + '>← Sebelumnya</button>';
+  for (let page = 1; page <= totalPages; page++) {
+    buttons += '<button type="button" class="page-button' + (page === currentPage ? ' active' : '')
+      + '" data-page="' + page + '" aria-label="Halaman ' + page + '"'
+      + (page === currentPage ? ' aria-current="page"' : '') + '>' + page + '</button>';
+  }
+  buttons += '<button type="button" class="page-button" data-page="' + (currentPage + 1) + '"'
+    + (currentPage === totalPages ? ' disabled' : '') + '>Berikutnya →</button>';
+  pagination.innerHTML = totalPages > 1 ? buttons : '';
+  pagination.hidden = totalPages <= 1;
+}
+function renderBooks() {
+  renderPopular();
+  renderTitleList();
+}
+pagination.addEventListener('click', function (event) {
+  const button = event.target.closest('[data-page]');
+  if (!button || button.disabled) return;
+  currentPage = Number(button.dataset.page);
+  renderTitleList();
+  document.querySelector('#daftar-judul').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
 function setCollection(collection) {
   activeCollection = collection;
+  currentPage = 1;
   document.querySelectorAll('.filter').forEach(button => {
     button.classList.toggle('active', button.dataset.collection === collection);
   });
   renderBooks();
 }
-
 document.querySelectorAll('.filter').forEach(button => {
   button.addEventListener('click', () => setCollection(button.dataset.collection));
 });
@@ -307,7 +399,7 @@ document.querySelectorAll('[data-filter-collection]').forEach(button => {
     document.querySelector('#katalog').scrollIntoView({behavior:'smooth'});
   });
 });
-searchInput.addEventListener('input', renderBooks);
+searchInput.addEventListener('input', function () { currentPage = 1; renderBooks(); });
 
 const themeToggle = document.querySelector('#themeToggle');
 if (localStorage.getItem('pkt-theme') === 'dark') document.body.classList.add('dark');
@@ -317,6 +409,38 @@ themeToggle.addEventListener('click', () => {
 });
 
 renderBooks();
+
+// Urutan "Paling banyak dibaca": kunjungan daftar isi per buku (Abacus).
+// Belum ada data / layanan gagal -> urutan katalog tetap tampil.
+(function () {
+  if (!window.fetch) return;
+  const readable = books.filter(book => book.readUrl);
+  const requests = readable.map(book => {
+    const ctrl = ('AbortController' in window) ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 3500) : null;
+    return fetch('https://abacus.jasoncameron.dev/get/pustaka-klasik-terbuka/buku-' + encodeURIComponent(book.slug),
+          { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (d) {
+        if (timer) clearTimeout(timer);
+        return { slug: book.slug, value: d && typeof d.value === 'number' ? d.value : null };
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        return { slug: book.slug, value: null };
+      });
+  });
+  Promise.all(requests).then(function (results) {
+    const counts = {};
+    let found = false;
+    results.forEach(function (result) {
+      if (typeof result.value === 'number') { counts[result.slug] = result.value; found = true; }
+    });
+    if (!found) return;
+    visitCounts = counts;
+    renderPopular();
+  });
+})();
 
 // Penghitung kunjungan beranda (Abacus, tanpa akun) — bila gagal, tetap tersembunyi.
 (function () {

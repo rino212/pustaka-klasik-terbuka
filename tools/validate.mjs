@@ -37,8 +37,15 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   const buildSrc = readFileSync(join(root, 'tools/build.mjs'), 'utf8');
   if (buildSrc.includes('book-body')) err('tools/build.mjs: kartu katalog tidak boleh memakai book-body (kolom putih bawah)');
   if (!buildSrc.includes('cover-foot')) err('tools/build.mjs: kartu katalog harus memakai cover-foot (tombol Baca kanan bawah panel warna)');
-  if (!buildSrc.includes('\\${book.author} — \\${book.original}')) err('tools/build.mjs: subjudul kartu harus format pengarang — judul asli untuk semua buku');
+  if (!buildSrc.includes("escHtml(book.author) + ' — ' + escHtml(book.original)")) err('tools/build.mjs: subjudul kartu harus format pengarang — judul asli untuk semua buku');
   if (buildSrc.includes('pill status') || buildSrc.includes('${book.status}')) err('tools/build.mjs: status tidak boleh tampil di kartu katalog (tetap di data/daftar isi)');
+  if (!buildSrc.includes('Paling banyak dibaca')) err('tools/build.mjs: beranda harus menampilkan bagian Paling banyak dibaca');
+  if (!buildSrc.includes('const PAGE_SIZE = 15')) err('tools/build.mjs: daftar semua judul harus 15 judul per halaman');
+  if (!buildSrc.includes('const POPULAR_COUNT = 5')) err('tools/build.mjs: populer harus 5 judul tiap koleksi');
+  if (!buildSrc.includes('book-counter.js')) err('tools/build.mjs: penghitung kunjungan per buku harus terpasang di daftar isi');
+  const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
+  if (adminCfg.includes('GANTI-DENGAN-URL-WORKER-ANDA')) err('admin/config.yml: base_url tidak boleh kembali ke penanda placeholder');
+  if (!adminCfg.includes('base_url: https://pustaka-klasik-terbuka-auth.rino-rinaldi2.workers.dev')) err('admin/config.yml: base_url harus Worker OAuth aktif');
   const css = readFileSync(join(root, 'assets/styles.css'), 'utf8');
   if (css.includes('.book-body')) err('assets/styles.css: .book-body harus dihapus (kartu katalog satu panel)');
   if (css.includes('.pill')) err('assets/styles.css: .pill status kartu harus dihapus');
@@ -59,14 +66,14 @@ for (const [file, ch] of list('content/klasik-dunia/chapters')) {
   if (!ch) continue;
   req(ch, ['slug', 'book_slug', 'number', 'title_id', 'author_name', 'collection', 'status', 'page_slug', 'intro', 'colophon', 'source_name', 'rights_status', 'quality_status', 'translation_license', 'paragraphs'], file);
   if (!bookSlugs.has(ch.book_slug)) err(`${file}: book_slug tidak dikenal "${ch.book_slug}"`);
-  const key = `${ch.book_slug}#${ch.number}`;
+  const key = `${ch.book_slug}#${ch.slug}`;
   if (chapterKeys.has(key)) err(`${file}: nomor bab ganda untuk buku ini`); chapterKeys.add(key);
   const ids = new Set();
   (ch.paragraphs || []).forEach((p, i) => {
     req(p, ['id', 'english', 'indonesian'], `${file} paragraf ${i + 1}`);
     if (ids.has(p.id)) err(`${file}: ID paragraf ganda ${p.id}`); ids.add(p.id);
     const m = String(p.id).match(/(\d+)\.(\d+)$/);
-    if (!m || Number(m[1]) !== ch.number || Number(m[2]) !== i + 1) err(`${file}: ID paragraf tidak berurutan pada posisi ${i + 1}: ${p.id}`);
+    if (!m || Number(m[1]) !== (ch.id_number ?? ch.number) || Number(m[2]) !== i + 1) err(`${file}: ID paragraf tidak berurutan pada posisi ${i + 1}: ${p.id}`);
   });
   if (!existsSync(join(root, 'baca', `${ch.page_slug}.html`))) err(`${file}: halaman hasil baca/${ch.page_slug}.html belum ada — jalankan generator`);
   scanPlaceholders(ch, file);
