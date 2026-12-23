@@ -79,3 +79,6 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 26–45 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–45; kelanjutan Khathirah 46 dari sekitar 373)
 - [x] Klasik Dunia: Bab 1–2 *Ion* Plato (rapsode Homeros, batu Herakleia, penyair terilhami bukan ahli segala seni)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 46–65 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–65; kelanjutan Khathirah 66 dari sekitar 373)
+- [x] Klasik Dunia: Bab 3 penutup *Ion* Plato (selesai tiga bab editorial)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 66–85 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–85; kelanjutan Khathirah 86 dari sekitar 373)
+- [x] Katalog: kartu ringkas satu panel warna, tanpa kolom putih/judul terulang, tombol “Baca” di kanan bawah panel

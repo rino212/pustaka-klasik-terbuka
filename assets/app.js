@@ -58,7 +58,7 @@ const books = [
     "author": "Plato",
     "collection": "Klasik Dunia",
     "category": "Filsafat",
-    "status": "Sedang diterjemahkan — Bab 1–2 dapat dibaca",
+    "status": "Selesai — Bab 1–3 dapat dibaca",
     "minutes": 35,
     "color": "linear-gradient(150deg,#0f766e,#042f2e)",
     "description": "Ion sang rapsode hanya paham Homeros: apakah keahlian membaca puisi itu seni, atau ilham seperti batu magnet yang menarik rantai cincin?",
@@ -154,7 +154,7 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–65 dapat dibaca",
+    "status": "Muqaddimah dan Khathirah 1–85 dapat dibaca",
     "minutes": 390,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
@@ -203,18 +203,11 @@ function renderBooks() {
       <div class="cover" style="background:${book.color}">
         <small>${book.collection}</small>
         <strong>${book.title}</strong>
-        <span>${book.original}</span>
-      </div>
-      <div class="book-body">
-        <h3>${book.title}</h3>
-        <div class="author">${book.author}</div>
-        <p class="description">${book.description}</p>
-        <div class="meta">
-          <span class="pill">${book.category}</span>
-          <span class="pill">±${book.minutes} menit</span>
+        <span class="original" dir="auto">${book.original}</span>
+        <div class="cover-foot">
           <span class="pill status">${book.status}</span>
+          ${book.readUrl ? `<a class="read-button" href="${book.readUrl}">${book.readLabel || 'Baca'} →</a>` : ''}
         </div>
-        ${book.readUrl ? `<a class="read-button" href="${book.readUrl}">${book.readLabel || 'Baca'} →</a>` : ''}
       </div>
     </article>`).join('');
   emptyState.hidden = visible.length !== 0;

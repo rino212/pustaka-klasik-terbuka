@@ -115,18 +115,11 @@ function renderBooks() {
       <div class="cover" style="background:\${book.color}">
         <small>\${book.collection}</small>
         <strong>\${book.title}</strong>
-        <span>\${book.original}</span>
-      </div>
-      <div class="book-body">
-        <h3>\${book.title}</h3>
-        <div class="author">\${book.author}</div>
-        <p class="description">\${book.description}</p>
-        <div class="meta">
-          <span class="pill">\${book.category}</span>
-          <span class="pill">±\${book.minutes} menit</span>
+        <span class="original" dir="auto">\${book.original}</span>
+        <div class="cover-foot">
           <span class="pill status">\${book.status}</span>
+          \${book.readUrl ? \`<a class="read-button" href="\${book.readUrl}">\${book.readLabel || 'Baca'} →</a>\` : ''}
         </div>
-        \${book.readUrl ? \`<a class="read-button" href="\${book.readUrl}">\${book.readLabel || 'Baca'} →</a>\` : ''}
       </div>
     </article>\`).join('');
   emptyState.hidden = visible.length !== 0;

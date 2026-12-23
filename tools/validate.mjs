@@ -32,6 +32,14 @@ for (const b of catalog?.books || []) {
   if (b.read_label && b.read_label !== 'Baca') err(`katalog ${b.slug}: read_label harus "Baca" saja, bukan "${b.read_label}"`);
 }
 scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'content/site.json');
+// Struktur kartu katalog ringkas: satu panel warna, tanpa kolom putih bawah / judul terulang.
+{
+  const buildSrc = readFileSync(join(root, 'tools/build.mjs'), 'utf8');
+  if (buildSrc.includes('book-body')) err('tools/build.mjs: kartu katalog tidak boleh memakai book-body (kolom putih bawah)');
+  if (!buildSrc.includes('cover-foot')) err('tools/build.mjs: kartu katalog harus memakai cover-foot (status + tombol Baca di panel warna)');
+  const css = readFileSync(join(root, 'assets/styles.css'), 'utf8');
+  if (css.includes('.book-body')) err('assets/styles.css: .book-body harus dihapus (kartu katalog satu panel)');
+}
 
 const bookSlugs = new Set();
 for (const dir of ['content/klasik-dunia/books', 'content/khazanah-islam/books']) {
