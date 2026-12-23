@@ -1,219 +1,263 @@
 {
-  "id": "frankenstein-shelley",
-  "slug": "frankenstein-shelley",
-  "title_id": "Frankenstein",
-  "title_original": "Frankenstein; or, The Modern Prometheus",
   "author": {
-    "name": "Mary Shelley",
-    "life": "1797–1851"
+    "life": "1797–1851",
+    "name": "Mary Shelley"
   },
-  "collection": "Klasik Dunia",
+  "author_life": "1797–1851",
+  "author_name": "Mary Shelley",
   "category": "Novel",
-  "description": "Surat-surat Kapten Walton dari Kutub Utara membuka kisah Victor Frankenstein: ambisi mencipta kehidupan—dan tanggung jawab yang ditinggalkan. Edisi 1831.",
-  "source": {
-    "name": "Project Gutenberg eBook #42324",
-    "url": "https://www.gutenberg.org/ebooks/42324",
-    "text_url": "https://www.gutenberg.org/cache/epub/42324/pg42324.txt",
-    "edition": "Edisi 1831 (Colburn and Bentley), direvisi penulis dengan pengantar baru 1831"
-  },
-  "rights_audit": {
-    "status": "Audit awal",
-    "author_status": "Mary Shelley wafat pada 1851.",
-    "indonesia_note": "Pengarang telah wafat lebih dari 70 tahun; pengantar 1831 adalah parateks penulis dan belum diterjemahkan sebagai isi."
-  },
-  "quality": {
-    "label": "Draf AI disunting Ren",
-    "independent_human_editor_review": false,
-    "note": "Belum melalui editor manusia independen."
-  },
-  "translation_license": "Menunggu keputusan proyek",
-  "status": "Surat 1–4 dan Bab 1–12 dapat dibaca",
   "chapters": [
     {
-      "number": 1,
-      "id": "frankenstein-surat-1",
-      "title_id": "Surat 1: Angin Utara dan Negeri Cahaya Abadi",
       "data": "surat-1.json",
-      "page": "../../../baca/frankenstein-surat-1.html",
-      "paragraph_count": 15,
-      "status": "Dapat dibaca",
-      "slug": "frankenstein-surat-1",
-      "page_slug": "frankenstein-surat-1"
-    },
-    {
-      "number": 2,
-      "id": "frankenstein-surat-2",
-      "title_id": "Surat 2: Kerinduan akan Seorang Sahabat",
-      "data": "surat-2.json",
-      "page": "../../../baca/frankenstein-surat-2.html",
-      "paragraph_count": 16,
-      "status": "Dapat dibaca",
-      "slug": "frankenstein-surat-2",
-      "page_slug": "frankenstein-surat-2"
-    },
-    {
-      "number": 3,
-      "id": "frankenstein-surat-3",
-      "title_id": "Surat 3: Berlayar ke Lintang Tinggi",
-      "data": "surat-3.json",
-      "page": "../../../baca/frankenstein-surat-3.html",
-      "paragraph_count": 8,
-      "status": "Dapat dibaca",
-      "slug": "frankenstein-surat-3",
-      "page_slug": "frankenstein-surat-3"
-    },
-    {
-      "number": 4,
-      "id": "frankenstein-surat-4",
-      "title_id": "Surat 4: Orang Asing di Atas Es",
-      "data": "surat-4.json",
-      "page": "../../../baca/frankenstein-surat-4.html",
-      "paragraph_count": 41,
-      "status": "Dapat dibaca",
-      "slug": "frankenstein-surat-4",
-      "page_slug": "frankenstein-surat-4"
-    },
-    {
+      "id": "frankenstein-surat-1",
       "number": 1,
-      "id": "frankenstein-bab-1",
-      "title_id": "Bab 1: Keluarga Frankenstein dan Elizabeth",
-      "data": "bab-1.json",
-      "page": "../../../baca/frankenstein-bab-1.html",
-      "paragraph_count": 11,
+      "page": "../../../baca/frankenstein-surat-1.html",
+      "page_slug": "frankenstein-surat-1",
+      "paragraph_count": 15,
+      "slug": "frankenstein-surat-1",
       "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-1",
-      "page_slug": "frankenstein-bab-1"
+      "title_id": "Surat 1: Angin Utara dan Negeri Cahaya Abadi"
     },
     {
+      "data": "surat-2.json",
+      "id": "frankenstein-surat-2",
       "number": 2,
-      "id": "frankenstein-bab-2",
-      "title_id": "Bab 2: Agrippa, Batu Filsuf, dan Petir",
-      "data": "bab-2.json",
-      "page": "../../../baca/frankenstein-bab-2.html",
+      "page": "../../../baca/frankenstein-surat-2.html",
+      "page_slug": "frankenstein-surat-2",
       "paragraph_count": 16,
+      "slug": "frankenstein-surat-2",
       "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-2",
-      "page_slug": "frankenstein-bab-2"
+      "title_id": "Surat 2: Kerinduan akan Seorang Sahabat"
     },
     {
+      "data": "surat-3.json",
+      "id": "frankenstein-surat-3",
       "number": 3,
-      "id": "frankenstein-bab-3",
-      "title_id": "Bab 3: Ingolstadt — Krempe dan Waldman",
-      "data": "bab-3.json",
-      "page": "../../../baca/frankenstein-bab-3.html",
-      "paragraph_count": 21,
+      "page": "../../../baca/frankenstein-surat-3.html",
+      "page_slug": "frankenstein-surat-3",
+      "paragraph_count": 8,
+      "slug": "frankenstein-surat-3",
       "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-3",
-      "page_slug": "frankenstein-bab-3"
+      "title_id": "Surat 3: Berlayar ke Lintang Tinggi"
     },
     {
+      "data": "surat-4.json",
+      "id": "frankenstein-surat-4",
       "number": 4,
-      "id": "frankenstein-bab-4",
-      "title_id": "Bab 4: Rahasia Kehidupan",
-      "data": "bab-4.json",
-      "page": "../../../baca/frankenstein-bab-4.html",
-      "paragraph_count": 14,
+      "page": "../../../baca/frankenstein-surat-4.html",
+      "page_slug": "frankenstein-surat-4",
+      "paragraph_count": 41,
+      "slug": "frankenstein-surat-4",
       "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-4",
-      "page_slug": "frankenstein-bab-4"
+      "title_id": "Surat 4: Orang Asing di Atas Es"
     },
     {
-      "number": 5,
-      "id": "frankenstein-bab-5",
-      "title_id": "Bab 5: Malam November — Makhluk Itu Hidup",
-      "data": "bab-5.json",
-      "page": "../../../baca/frankenstein-bab-5.html",
-      "paragraph_count": 27,
+      "data": "bab-1.json",
+      "id": "frankenstein-bab-1",
+      "number": 1,
+      "page": "../../../baca/frankenstein-bab-1.html",
+      "page_slug": "frankenstein-bab-1",
+      "paragraph_count": 11,
+      "slug": "frankenstein-bab-1",
       "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-5",
-      "page_slug": "frankenstein-bab-5"
+      "title_id": "Bab 1: Keluarga Frankenstein dan Elizabeth"
     },
     {
-      "number": 6,
-      "id": "frankenstein-bab-6",
-      "title_id": "Bab 6: Surat Elizabeth dan Justine",
-      "data": "bab-6.json",
-      "page": "../../../baca/frankenstein-bab-6.html",
-      "paragraph_count": 24,
-      "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-6",
-      "page_slug": "frankenstein-bab-6"
-    },
-    {
-      "number": 7,
-      "id": "frankenstein-bab-7",
-      "title_id": "Bab 7: William Dibunuh — Justine Dituduh",
-      "data": "bab-7.json",
-      "page": "../../../baca/frankenstein-bab-7.html",
-      "paragraph_count": 52,
-      "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-7",
-      "page_slug": "frankenstein-bab-7"
-    },
-    {
-      "number": 8,
-      "id": "frankenstein-bab-8",
-      "title_id": "Bab 8: Pengadilan Justine",
-      "data": "bab-8.json",
-      "page": "../../../baca/frankenstein-bab-8.html",
-      "paragraph_count": 33,
-      "status": "Dapat dibaca",
-      "slug": "frankenstein-bab-8",
-      "page_slug": "frankenstein-bab-8"
-    },
-    {
-      "number": 9,
-      "id": "frankenstein-bab-9",
-      "title_id": "Bab 9: Penyesalan dan Perjalanan ke Chamounix",
-      "data": "bab-9.json",
-      "page": "../../../baca/frankenstein-bab-9.html",
+      "data": "bab-2.json",
+      "id": "frankenstein-bab-2",
+      "number": 2,
+      "page": "../../../baca/frankenstein-bab-2.html",
+      "page_slug": "frankenstein-bab-2",
       "paragraph_count": 16,
+      "slug": "frankenstein-bab-2",
       "status": "Dapat dibaca",
+      "title_id": "Bab 2: Agrippa, Batu Filsuf, dan Petir"
+    },
+    {
+      "data": "bab-3.json",
+      "id": "frankenstein-bab-3",
+      "number": 3,
+      "page": "../../../baca/frankenstein-bab-3.html",
+      "page_slug": "frankenstein-bab-3",
+      "paragraph_count": 21,
+      "slug": "frankenstein-bab-3",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 3: Ingolstadt — Krempe dan Waldman"
+    },
+    {
+      "data": "bab-4.json",
+      "id": "frankenstein-bab-4",
+      "number": 4,
+      "page": "../../../baca/frankenstein-bab-4.html",
+      "page_slug": "frankenstein-bab-4",
+      "paragraph_count": 14,
+      "slug": "frankenstein-bab-4",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 4: Rahasia Kehidupan"
+    },
+    {
+      "data": "bab-5.json",
+      "id": "frankenstein-bab-5",
+      "number": 5,
+      "page": "../../../baca/frankenstein-bab-5.html",
+      "page_slug": "frankenstein-bab-5",
+      "paragraph_count": 27,
+      "slug": "frankenstein-bab-5",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 5: Malam November — Makhluk Itu Hidup"
+    },
+    {
+      "data": "bab-6.json",
+      "id": "frankenstein-bab-6",
+      "number": 6,
+      "page": "../../../baca/frankenstein-bab-6.html",
+      "page_slug": "frankenstein-bab-6",
+      "paragraph_count": 24,
+      "slug": "frankenstein-bab-6",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 6: Surat Elizabeth dan Justine"
+    },
+    {
+      "data": "bab-7.json",
+      "id": "frankenstein-bab-7",
+      "number": 7,
+      "page": "../../../baca/frankenstein-bab-7.html",
+      "page_slug": "frankenstein-bab-7",
+      "paragraph_count": 52,
+      "slug": "frankenstein-bab-7",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 7: William Dibunuh — Justine Dituduh"
+    },
+    {
+      "data": "bab-8.json",
+      "id": "frankenstein-bab-8",
+      "number": 8,
+      "page": "../../../baca/frankenstein-bab-8.html",
+      "page_slug": "frankenstein-bab-8",
+      "paragraph_count": 33,
+      "slug": "frankenstein-bab-8",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 8: Pengadilan Justine"
+    },
+    {
+      "data": "bab-9.json",
+      "id": "frankenstein-bab-9",
+      "number": 9,
+      "page": "../../../baca/frankenstein-bab-9.html",
+      "page_slug": "frankenstein-bab-9",
+      "paragraph_count": 16,
       "slug": "frankenstein-bab-9",
-      "page_slug": "frankenstein-bab-9"
+      "status": "Dapat dibaca",
+      "title_id": "Bab 9: Penyesalan dan Perjalanan ke Chamounix"
     },
     {
-      "number": 10,
-      "id": "frankenstein-bab-10",
-      "title_id": "Bab 10: Pertemuan di Gletser Montanvert",
       "data": "bab-10.json",
+      "id": "frankenstein-bab-10",
+      "number": 10,
       "page": "../../../baca/frankenstein-bab-10.html",
+      "page_slug": "frankenstein-bab-10",
       "paragraph_count": 17,
-      "status": "Dapat dibaca",
       "slug": "frankenstein-bab-10",
-      "page_slug": "frankenstein-bab-10"
+      "status": "Dapat dibaca",
+      "title_id": "Bab 10: Pertemuan di Gletser Montanvert"
     },
     {
-      "number": 11,
-      "id": "frankenstein-bab-11",
-      "title_id": "Bab 11: Awal Kisah Makhluk Itu",
       "data": "bab-11.json",
+      "id": "frankenstein-bab-11",
+      "number": 11,
       "page": "../../../baca/frankenstein-bab-11.html",
+      "page_slug": "frankenstein-bab-11",
       "paragraph_count": 19,
-      "status": "Dapat dibaca",
       "slug": "frankenstein-bab-11",
-      "page_slug": "frankenstein-bab-11"
+      "status": "Dapat dibaca",
+      "title_id": "Bab 11: Awal Kisah Makhluk Itu"
     },
     {
-      "number": 12,
-      "id": "frankenstein-bab-12",
-      "title_id": "Bab 12: Belajar Bahasa di Gubuk",
       "data": "bab-12.json",
+      "id": "frankenstein-bab-12",
+      "number": 12,
       "page": "../../../baca/frankenstein-bab-12.html",
+      "page_slug": "frankenstein-bab-12",
       "paragraph_count": 19,
-      "status": "Dapat dibaca",
       "slug": "frankenstein-bab-12",
-      "page_slug": "frankenstein-bab-12"
+      "status": "Dapat dibaca",
+      "title_id": "Bab 12: Belajar Bahasa di Gubuk"
+    },
+    {
+      "data": "bab-13.json",
+      "id": "frankenstein-bab-13",
+      "number": 13,
+      "page": "../../../baca/frankenstein-bab-13.html",
+      "page_slug": "frankenstein-bab-13",
+      "paragraph_count": 22,
+      "slug": "frankenstein-bab-13",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 13: Safie, Bahasa, dan Pengetahuan yang Menyakitkan"
+    },
+    {
+      "data": "bab-14.json",
+      "id": "frankenstein-bab-14",
+      "number": 14,
+      "page": "../../../baca/frankenstein-bab-14.html",
+      "page_slug": "frankenstein-bab-14",
+      "paragraph_count": 20,
+      "slug": "frankenstein-bab-14",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 14: Kisah Keluarga De Lacey dan Safie"
+    },
+    {
+      "data": "bab-15.json",
+      "id": "frankenstein-bab-15",
+      "number": 15,
+      "page": "../../../baca/frankenstein-bab-15.html",
+      "page_slug": "frankenstein-bab-15",
+      "paragraph_count": 38,
+      "slug": "frankenstein-bab-15",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 15: Tiga Buku dan Pertemuan dengan De Lacey"
+    },
+    {
+      "data": "bab-16.json",
+      "id": "frankenstein-bab-16",
+      "number": 16,
+      "page": "../../../baca/frankenstein-bab-16.html",
+      "page_slug": "frankenstein-bab-16",
+      "paragraph_count": 37,
+      "slug": "frankenstein-bab-16",
+      "status": "Dapat dibaca",
+      "title_id": "Bab 16: Dari Api Pondok ke Jenewa"
     }
   ],
-  "author_name": "Mary Shelley",
-  "author_life": "1797–1851",
-  "toc_slug": "frankenstein",
-  "toc_lead": "Novel epistoler: empat surat Kapten Robert Walton kepada saudarinya membuka jalan bagi pengakuan Victor Frankenstein.",
-  "rights_status": "Audit awal",
+  "collection": "Klasik Dunia",
+  "completed": false,
+  "description": "Surat-surat Kapten Walton dari Kutub Utara membuka kisah Victor Frankenstein: ambisi mencipta kehidupan—dan tanggung jawab yang ditinggalkan. Edisi 1831.",
+  "id": "frankenstein-shelley",
+  "next_label": "Bab 17",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren",
+    "note": "Belum melalui editor manusia independen."
+  },
   "quality_status": "Draf AI disunting Ren",
+  "rights_audit": {
+    "author_status": "Mary Shelley wafat pada 1851.",
+    "indonesia_note": "Pengarang telah wafat lebih dari 70 tahun; pengantar 1831 adalah parateks penulis dan belum diterjemahkan sebagai isi.",
+    "status": "Audit awal"
+  },
+  "rights_status": "Audit awal",
+  "slug": "frankenstein-shelley",
+  "source": {
+    "edition": "Edisi 1831 (Colburn and Bentley), direvisi penulis dengan pengantar baru 1831",
+    "name": "Project Gutenberg eBook #42324",
+    "text_url": "https://www.gutenberg.org/cache/epub/42324/pg42324.txt",
+    "url": "https://www.gutenberg.org/ebooks/42324"
+  },
   "source_name": "Project Gutenberg eBook #42324",
   "source_url": "https://www.gutenberg.org/ebooks/42324",
-  "completed": false,
-  "next_label": "Bab 13"
+  "status": "Surat 1–4 dan Bab 1–16 dapat dibaca",
+  "title_id": "Frankenstein",
+  "title_original": "Frankenstein; or, The Modern Prometheus",
+  "toc_lead": "Novel epistoler: empat surat Kapten Robert Walton kepada saudarinya membuka jalan bagi pengakuan Victor Frankenstein.",
+  "toc_slug": "frankenstein",
+  "translation_license": "Menunggu keputusan proyek"
 }
