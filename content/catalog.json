@@ -205,23 +205,6 @@
       "title": "Mesin Waktu"
     },
     {
-      "author": "Marcus Aurelius",
-      "category": "Filsafat hidup",
-      "collection": "Klasik Dunia",
-      "color": "linear-gradient(150deg,#7766c9,#342a68)",
-      "description": "Catatan pribadi seorang kaisar tentang tenang, adil, dan fana.",
-      "minutes": 240,
-      "original": "Meditations",
-      "quality_status": "Belum diterjemahkan",
-      "read_label": "",
-      "read_url": "",
-      "rights_status": "Menunggu audit",
-      "slug": "meditations-marcus-aurelius",
-      "source": "Project Gutenberg #15877, terjemahan George Long",
-      "status": "Pilot",
-      "title": "Renungan"
-    },
-    {
       "author": "Mary Shelley",
       "category": "Novel",
       "collection": "Klasik Dunia",
@@ -303,7 +286,7 @@
       "rights_status": "Matn klasik; tahqiq/catatan kaki/syarah modern dicatat terpisah",
       "slug": "shaid-al-khatir",
       "source": "Edisi Dar al-Qalam di Maktabah Syamilah sebagai acuan, dibandingkan cetakan lama dan tahqiq lain",
-      "status": "Muqaddimah dan Khathirah 1–329 dapat dibaca",
+      "status": "Muqaddimah dan Khathirah 1–349 dapat dibaca",
       "title": "Shaid al-Khatir"
     },
     {
@@ -339,6 +322,23 @@
       "source": "Rujukan edisi dan hak menunggu audit",
       "status": "Kurasi awal",
       "title": "Bidayatul Hidayah"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "category": "Filsafat hidup",
+      "collection": "Klasik Dunia",
+      "color": "linear-gradient(150deg,#7766c9,#342a68)",
+      "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–II dapat dibaca.",
+      "minutes": 240,
+      "original": "Meditations",
+      "quality_status": "Draf AI disunting Ren",
+      "read_label": "Baca",
+      "read_url": "baca/meditations.html",
+      "rights_status": "Audit awal",
+      "slug": "meditations-marcus-aurelius",
+      "source": "Project Gutenberg #15877, terjemahan George Long",
+      "status": "Buku I–II dapat dibaca",
+      "title": "Renungan"
     }
   ]
 }

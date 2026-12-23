@@ -157,17 +157,6 @@ const books = [
     "readLabel": "Baca"
   },
   {
-    "title": "Renungan",
-    "original": "Meditations",
-    "author": "Marcus Aurelius",
-    "collection": "Klasik Dunia",
-    "category": "Filsafat hidup",
-    "status": "Pilot",
-    "minutes": 240,
-    "color": "linear-gradient(150deg,#7766c9,#342a68)",
-    "description": "Catatan pribadi seorang kaisar tentang tenang, adil, dan fana."
-  },
-  {
     "title": "Frankenstein",
     "original": "Frankenstein",
     "author": "Mary Shelley",
@@ -223,7 +212,7 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–329 dapat dibaca",
+    "status": "Muqaddimah dan Khathirah 1–349 dapat dibaca",
     "minutes": 1120,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
@@ -251,6 +240,19 @@ const books = [
     "minutes": 150,
     "color": "linear-gradient(150deg,#be6a15,#7c2d12)",
     "description": "Panduan awal membersihkan amal dan adab keseharian."
+  },
+  {
+    "title": "Renungan",
+    "original": "Meditations",
+    "author": "Marcus Aurelius",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat hidup",
+    "status": "Buku I–II dapat dibaca",
+    "minutes": 240,
+    "color": "linear-gradient(150deg,#7766c9,#342a68)",
+    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–II dapat dibaca.",
+    "readUrl": "baca/meditations.html",
+    "readLabel": "Baca"
   }
 ];
 
