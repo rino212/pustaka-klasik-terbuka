@@ -30,7 +30,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Berlangsung — Bab 1–2 dapat dibaca",
+  "status": "Selesai — Bab 1–4 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -53,6 +53,28 @@
       "status": "Dapat dibaca",
       "slug": "civil-disobedience-bab-02",
       "page_slug": "civil-disobedience-bab-2"
+    },
+    {
+      "number": 3,
+      "id": "civil-disobedience-bab-03",
+      "title_id": "Jangan Menjadi Agen Ketidakadilan: Pajak Kepala dan Semalam di Penjara",
+      "data": "bab-03.json",
+      "page": "../../../baca/civil-disobedience-bab-3.html",
+      "paragraph_count": 24,
+      "status": "Dapat dibaca",
+      "slug": "civil-disobedience-bab-03",
+      "page_slug": "civil-disobedience-bab-3"
+    },
+    {
+      "number": 4,
+      "id": "civil-disobedience-bab-04",
+      "title_id": "Negara dan Individu: Suara Minoritas dan Hati Nurani",
+      "data": "bab-04.json",
+      "page": "../../../baca/civil-disobedience-bab-4.html",
+      "paragraph_count": 19,
+      "status": "Dapat dibaca",
+      "slug": "civil-disobedience-bab-04",
+      "page_slug": "civil-disobedience-bab-4"
     }
   ],
   "author_name": "Henry David Thoreau",
@@ -63,5 +85,5 @@
   "quality_status": "Draf AI disunting Ren",
   "source_name": "Project Gutenberg eBook #71",
   "source_url": "https://www.gutenberg.org/ebooks/71",
-  "completed": false
+  "completed": true
 }
