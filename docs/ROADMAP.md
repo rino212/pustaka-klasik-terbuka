@@ -116,4 +116,5 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 250–259 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–259; kelanjutan Khathirah 260 dari sekitar 373)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 260–269 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–269; kelanjutan Khathirah 270 dari sekitar 373)
 - [x] Klasik Dunia: Bab 1–2 *Mesin Waktu* H. G. Wells (Pengantar dimensi keempat; Mesin model lenyap; sumber Project Gutenberg #35)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 270–289 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–289; kelanjutan Khathirah 290 dari sekitar 373)
 - [x] Situs: penghitung pengunjung kecil footer beranda (Abacus, sekali per sesi, fallback tersembunyi, privasi dicatat di Tentang Proyek)

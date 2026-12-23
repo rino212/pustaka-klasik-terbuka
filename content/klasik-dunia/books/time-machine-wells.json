@@ -30,7 +30,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Bab 1–2 dapat dibaca",
+  "status": "Bab 1–6 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -53,6 +53,50 @@
       "status": "Dapat dibaca",
       "slug": "time-machine-bab-02",
       "page_slug": "time-machine-bab-2"
+    },
+    {
+      "number": 3,
+      "id": "time-machine-bab-03",
+      "title_id": "Kembali: Sang Penjelajah Waktu yang Berdebu dan Kelaparan",
+      "data": "bab-03.json",
+      "page": "../../../baca/time-machine-bab-3.html",
+      "paragraph_count": 17,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-03",
+      "page_slug": "time-machine-bab-3"
+    },
+    {
+      "number": 4,
+      "id": "time-machine-bab-04",
+      "title_id": "Menjelajahi Waktu: Terbang Melewati Hari dan Tahun",
+      "data": "bab-04.json",
+      "page": "../../../baca/time-machine-bab-4.html",
+      "paragraph_count": 19,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-04",
+      "page_slug": "time-machine-bab-4"
+    },
+    {
+      "number": 5,
+      "id": "time-machine-bab-05",
+      "title_id": "Di Zaman Keemasan: Manusia Kecil yang Rapuh",
+      "data": "bab-05.json",
+      "page": "../../../baca/time-machine-bab-5.html",
+      "paragraph_count": 16,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-05",
+      "page_slug": "time-machine-bab-5"
+    },
+    {
+      "number": 6,
+      "id": "time-machine-bab-06",
+      "title_id": "Matahari Terbenam Umat Manusia: Surga yang Melemahkan",
+      "data": "bab-06.json",
+      "page": "../../../baca/time-machine-bab-6.html",
+      "paragraph_count": 20,
+      "status": "Dapat dibaca",
+      "slug": "time-machine-bab-06",
+      "page_slug": "time-machine-bab-6"
     }
   ],
   "author_name": "H. G. Wells",
