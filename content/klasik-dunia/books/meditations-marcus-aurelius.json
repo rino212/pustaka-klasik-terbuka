@@ -9,7 +9,7 @@
   },
   "collection": "Klasik Dunia",
   "category": "Filsafat hidup",
-  "description": "Catatan pribadi seorang kaisar Romawi untuk dirinya sendiri: Buku I adalah daftar utang budi kepada kakek, ayah, ibu, para guru—Rusticus, Apollonius, Sextus—dan para dewa; Buku II dibuka dengan latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III menyuruh bergegas selagi pengertian jernih dan berdiri tegak tanpa ditegakkan orang lain; Buku IV mengajarkan mundur ke dalam jiwa sendiri di tengah alam semesta yang terus berubah; Buku V dibuka dengan bangun enggan untuk pekerjaan manusia dan pokok anggur yang berbuah tanpa penonton; Buku VI memperingatkan agar tidak dijadikan seorang Caesar dan menutup dengan kawanan serta lebah; Buku VII mengumpulkan kalimat pendek dan kutipan Plato serta Euripides, dari tidak malu dibantu sampai mata air kebaikan di dalam diri; Buku VIII menyuruh membuang pikiran tentang bagaimana tampak dan mengajar atau menahan manusia; Buku IX memandang satu jiwa berakal yang dibagikan dan membalik doa; Buku X menyuruh berhenti berbicara tentang manusia baik dan menjadi demikian. Ditulis sebagian di perkemahan militer, diterjemahkan dari teks Inggris George Long (Project Gutenberg #15877) dengan penomoran paragraf asli tiap buku. Buku I–X dapat dibaca; Buku XI–XII menyusul.",
+  "description": "Catatan pribadi seorang kaisar Romawi untuk dirinya sendiri: Buku I adalah daftar utang budi kepada kakek, ayah, ibu, para guru—Rusticus, Apollonius, Sextus—dan para dewa; Buku II dibuka dengan latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III menyuruh bergegas selagi pengertian jernih dan berdiri tegak tanpa ditegakkan orang lain; Buku IV mengajarkan mundur ke dalam jiwa sendiri di tengah alam semesta yang terus berubah; Buku V dibuka dengan bangun enggan untuk pekerjaan manusia dan pokok anggur yang berbuah tanpa penonton; Buku VI memperingatkan agar tidak dijadikan seorang Caesar dan menutup dengan kawanan serta lebah; Buku VII mengumpulkan kalimat pendek dan kutipan Plato serta Euripides, dari tidak malu dibantu sampai mata air kebaikan di dalam diri; Buku VIII menyuruh membuang pikiran tentang bagaimana tampak dan mengajar atau menahan manusia; Buku IX memandang satu jiwa berakal yang dibagikan dan membalik doa; Buku X menyuruh berhenti berbicara tentang manusia baik dan menjadi demikian. Ditulis sebagian di perkemahan militer, diterjemahkan dari teks Inggris George Long (Project Gutenberg #15877) dengan penomoran paragraf asli tiap buku. Buku I–XII dapat dibaca; Buku XI–XII menyusul.",
   "source": {
     "name": "Project Gutenberg eBook #15877",
     "url": "https://www.gutenberg.org/ebooks/15877",
@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Buku I–X dapat dibaca",
+  "status": "Selesai — Buku I–XII dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -144,6 +144,28 @@
       "status": "Dapat dibaca",
       "slug": "meditations-bab-10",
       "page_slug": "meditations-bab-10"
+    },
+    {
+      "number": 11,
+      "id": "meditations-bab-11",
+      "title_id": "Buku XI: Sembilan Aturan dari para Muses",
+      "data": "bab-11.json",
+      "page": "../../../baca/meditations-bab-11.html",
+      "paragraph_count": 39,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-11",
+      "page_slug": "meditations-bab-11"
+    },
+    {
+      "number": 12,
+      "id": "meditations-bab-12",
+      "title_id": "Buku XII: Berangkatlah dengan Puas",
+      "data": "bab-12.json",
+      "page": "../../../baca/meditations-bab-12.html",
+      "paragraph_count": 36,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-12",
+      "page_slug": "meditations-bab-12"
     }
   ],
   "author_name": "Marcus Aurelius",
@@ -154,5 +176,7 @@
   "quality_status": "Draf AI disunting Ren",
   "source_name": "Project Gutenberg eBook #15877",
   "source_url": "https://www.gutenberg.org/ebooks/15877",
-  "completed": false
+  "completed": true,
+  "completed_toc_note": "12 buku selesai",
+  "completed_nav_label": "Akhir Renungan"
 }

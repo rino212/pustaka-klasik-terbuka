@@ -162,10 +162,12 @@ const books = [
     "author": "Mary Shelley",
     "collection": "Klasik Dunia",
     "category": "Novel",
-    "status": "Pilot",
+    "status": "Surat 1–4 dapat dibaca",
     "minutes": 480,
     "color": "linear-gradient(150deg,#334155,#0f172a)",
-    "description": "Ambisi mencipta kehidupan — dan tanggung jawab yang ditinggalkan."
+    "description": "Ambisi mencipta kehidupan — dan tanggung jawab yang ditinggalkan.",
+    "readUrl": "baca/frankenstein.html",
+    "readLabel": "Baca"
   },
   {
     "title": "Al-Arba‘in an-Nawawiyah",
@@ -225,10 +227,12 @@ const books = [
     "author": "Ibn ‘Atha’illah as-Sakandari",
     "collection": "Khazanah Islam",
     "category": "Tasawuf",
-    "status": "Kurasi awal",
+    "status": "Contoh pola: Hikmah 1–5 dapat dibaca",
     "minutes": 180,
     "color": "linear-gradient(150deg,#0e7490,#164e63)",
-    "description": "Hikmah pendek tentang hati, tawakal, dan perjalanan menuju Allah."
+    "description": "Hikmah pendek tentang hati, tawakal, dan perjalanan menuju Allah.",
+    "readUrl": "baca/al-hikam-ibn-athaillah.html",
+    "readLabel": "Baca"
   },
   {
     "title": "Bidayatul Hidayah",
@@ -249,10 +253,10 @@ const books = [
     "author": "Marcus Aurelius",
     "collection": "Klasik Dunia",
     "category": "Filsafat hidup",
-    "status": "Buku I–X dapat dibaca",
+    "status": "Selesai — Buku I–XII dapat dibaca",
     "minutes": 515,
     "color": "linear-gradient(150deg,#7766c9,#342a68)",
-    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–X dapat dibaca.",
+    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–XII selesai.",
     "readUrl": "baca/meditations.html",
     "readLabel": "Baca"
   }
