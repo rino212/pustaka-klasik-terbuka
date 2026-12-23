@@ -33,7 +33,7 @@
   "note": "Belum melalui editor manusia independen."
  },
  "translation_license": "Menunggu keputusan proyek",
- "status": "Berlangsung — Bab 1–4 dapat dibaca",
+ "status": "Selesai — Bab 1–5 dapat dibaca",
  "chapters": [
   {
    "number": 1,
@@ -78,6 +78,17 @@
    "status": "Dapat dibaca",
    "slug": "charmides-bab-04",
    "page_slug": "charmides-bab-4"
+  },
+  {
+   "number": 5,
+   "id": "charmides-bab-05",
+   "title_id": "Ilmu tentang Baik dan Buruk: Mantra Setiap Hari, Sokrates Tidak Melawan",
+   "data": "bab-05.json",
+   "page": "../../../baca/charmides-bab-5.html",
+   "paragraph_count": 24,
+   "status": "Dapat dibaca",
+   "slug": "charmides-bab-05",
+   "page_slug": "charmides-bab-5"
   }
  ],
  "author_name": "Plato",
@@ -88,5 +99,7 @@
  "quality_status": "Draf terjemahan AI disunting Ren",
  "source_name": "Project Gutenberg eBook #1580",
  "source_url": "https://www.gutenberg.org/ebooks/1580",
- "completed": false
+ "completed": true,
+ "completed_toc_note": "Lima bab editorial selesai",
+ "completed_nav_label": "Akhir Kharmides"
 }

@@ -91,3 +91,5 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 126–145 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–145; kelanjutan Khathirah 146 dari sekitar 373)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 146–165 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–165; kelanjutan Khathirah 166 dari sekitar 373)
 - [x] Klasik Dunia: Bab 3–4 *Kharmides* Plato (mengurus urusan sendiri, Kritias mengambil alih, perbuatan baik; mengenal diri dan pengetahuan tentang pengetahuan; Bab 5 penutup berikutnya: manfaat ilmu tentang ilmu, ilmu baik dan buruk, mantra dan sakit kepala Kharmides)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 166 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–166; kelanjutan Khathirah 167 dari sekitar 373)
+- [x] Klasik Dunia: Bab 5 *Kharmides* Plato selesai (ilmu tentang ilmu tidak membedakan tabib sejati, mimpi Sokrates, ilmu tentang baik dan buruk, mantra setiap hari; lima bab editorial)
