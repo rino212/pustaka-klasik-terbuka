@@ -27,7 +27,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Surat 1–4 dan Bab 1–4 dapat dibaca",
+  "status": "Surat 1–4 dan Bab 1–8 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -116,6 +116,50 @@
       "status": "Dapat dibaca",
       "slug": "frankenstein-bab-4",
       "page_slug": "frankenstein-bab-4"
+    },
+    {
+      "number": 5,
+      "id": "frankenstein-bab-5",
+      "title_id": "Bab 5: Malam November — Makhluk Itu Hidup",
+      "data": "bab-5.json",
+      "page": "../../../baca/frankenstein-bab-5.html",
+      "paragraph_count": 27,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-5",
+      "page_slug": "frankenstein-bab-5"
+    },
+    {
+      "number": 6,
+      "id": "frankenstein-bab-6",
+      "title_id": "Bab 6: Surat Elizabeth dan Justine",
+      "data": "bab-6.json",
+      "page": "../../../baca/frankenstein-bab-6.html",
+      "paragraph_count": 24,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-6",
+      "page_slug": "frankenstein-bab-6"
+    },
+    {
+      "number": 7,
+      "id": "frankenstein-bab-7",
+      "title_id": "Bab 7: William Dibunuh — Justine Dituduh",
+      "data": "bab-7.json",
+      "page": "../../../baca/frankenstein-bab-7.html",
+      "paragraph_count": 52,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-7",
+      "page_slug": "frankenstein-bab-7"
+    },
+    {
+      "number": 8,
+      "id": "frankenstein-bab-8",
+      "title_id": "Bab 8: Pengadilan Justine",
+      "data": "bab-8.json",
+      "page": "../../../baca/frankenstein-bab-8.html",
+      "paragraph_count": 33,
+      "status": "Dapat dibaca",
+      "slug": "frankenstein-bab-8",
+      "page_slug": "frankenstein-bab-8"
     }
   ],
   "author_name": "Mary Shelley",
@@ -127,5 +171,5 @@
   "source_name": "Project Gutenberg eBook #42324",
   "source_url": "https://www.gutenberg.org/ebooks/42324",
   "completed": false,
-  "next_label": "Bab 5"
+  "next_label": "Bab 9"
 }
