@@ -11,6 +11,8 @@ const books = [
     "minutes": 90,
     "color": "linear-gradient(150deg,#0f766e,#123f3a)",
     "description": "Sokrates membela hidup dan cara berpikirnya di hadapan pengadilan Athena.",
+    "updatedAt": "2026-12-22",
+    "uploadOrder": 1,
     "readUrl": "baca/apology.html",
     "readLabel": "Baca"
   },
@@ -25,6 +27,8 @@ const books = [
     "minutes": 40,
     "color": "linear-gradient(150deg,#7c3aed,#2e1065)",
     "description": "Sokrates di penjara menolak melarikan diri dan memeriksa arti keadilan, hukum, dan persahabatan.",
+    "updatedAt": "2026-12-22",
+    "uploadOrder": 2,
     "readUrl": "baca/crito.html",
     "readLabel": "Baca"
   },
@@ -39,6 +43,8 @@ const books = [
     "minutes": 180,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Hari terakhir Sokrates: jiwa, kematian, dan keberanian filsuf menghadapi akhir hidup.",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 6,
     "readUrl": "baca/phaedo.html",
     "readLabel": "Baca"
   },
@@ -53,6 +59,8 @@ const books = [
     "minutes": 50,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Di serambi Raja Arkhon, Sokrates yang didakwa tidak saleh bertanya kepada Euthyphro yang menuntut ayahnya: apa sebenarnya kesalehan itu?",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 7,
     "readUrl": "baca/euthyphro.html",
     "readLabel": "Baca"
   },
@@ -67,6 +75,8 @@ const books = [
     "minutes": 35,
     "color": "linear-gradient(150deg,#0f766e,#042f2e)",
     "description": "Ion sang rapsode hanya paham Homeros: apakah keahlian membaca puisi itu seni, atau ilham seperti batu magnet yang menarik rantai cincin?",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 8,
     "readUrl": "baca/ion.html",
     "readLabel": "Baca"
   },
@@ -81,6 +91,8 @@ const books = [
     "minutes": 70,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Dua ayah meminta nasihat dua jenderal tentang pendidikan anak; Sokrates mengubahnya menjadi pertanyaan: apa itu keberanian?",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 9,
     "readUrl": "baca/lakhes.html",
     "readLabel": "Baca"
   },
@@ -95,6 +107,8 @@ const books = [
     "minutes": 95,
     "color": "linear-gradient(150deg,#155e75,#082f3a)",
     "description": "Sakit kepala Kharmides membawa Sokrates pada daun, mantra kata-kata indah, dan pertanyaan: apa itu pengendalian diri?",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 10,
     "readUrl": "baca/kharmides.html",
     "readLabel": "Baca"
   },
@@ -109,6 +123,8 @@ const books = [
     "minutes": 110,
     "color": "linear-gradient(150deg,#9a3412,#431407)",
     "description": "Hippothales memuji Lysis tanpa henti; Sokrates menunjukkan cara sebaliknya, lalu bertanya: apakah sahabat itu yang mencintai atau yang dicintai?",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 11,
     "readUrl": "baca/lysis.html",
     "readLabel": "Baca"
   },
@@ -123,6 +139,8 @@ const books = [
     "minutes": 70,
     "color": "linear-gradient(150deg,#0f766e,#042f2e)",
     "description": "Hippias yang serbabisa membagi pahlawan Homeros: Akhilleus yang lurus dan benar, Odysseus yang licik dan palsu. Sokrates menunjukkan orang yang paling ahli justru paling mampu berdusta—dan yang sengaja berbuat salah menurut argumen lebih baik.",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 12,
     "readUrl": "baca/hippias-minor.html",
     "readLabel": "Baca"
   },
@@ -137,6 +155,8 @@ const books = [
     "minutes": 90,
     "color": "linear-gradient(150deg,#b45309,#451a03)",
     "description": "Hippias yang kaya dan pamer ditanya apa itu yang indah itu sendiri; gadis yang indah, emas, hidup kaya-sehat-dihormati, yang patut, yang berguna, dan yang menguntungkan runtuh satu demi satu.",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 13,
     "readUrl": "baca/hippias-major.html",
     "readLabel": "Baca"
   },
@@ -151,6 +171,8 @@ const books = [
     "minutes": 45,
     "color": "linear-gradient(150deg,#ef765f,#8c3527)",
     "description": "Kapan hati nurani boleh berkata tidak kepada negara?",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 14,
     "readUrl": "baca/civil-disobedience.html",
     "readLabel": "Baca"
   },
@@ -165,6 +187,8 @@ const books = [
     "minutes": 150,
     "color": "linear-gradient(150deg,#3b82c4,#17365d)",
     "description": "Perjalanan ke masa depan yang mengubah cara kita melihat manusia.",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 15,
     "readUrl": "baca/time-machine.html",
     "readLabel": "Baca"
   },
@@ -175,11 +199,29 @@ const books = [
     "author": "Mary Shelley",
     "collection": "Klasik Dunia",
     "category": "Novel",
-    "status": "Surat 1–4 dan Bab 1–16 dapat dibaca",
+    "status": "Surat 1–4 dan Bab 1–20 dapat dibaca",
     "minutes": 480,
     "color": "linear-gradient(150deg,#334155,#0f172a)",
     "description": "Ambisi mencipta kehidupan — dan tanggung jawab yang ditinggalkan.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 20,
     "readUrl": "baca/frankenstein.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "injil-barnabas",
+    "title": "Injil Barnabas",
+    "original": "Vero euangelio di essu chiamato chrissto",
+    "author": "Anonim (dinisbatkan kepada Barnabas)",
+    "collection": "Klasik Dunia",
+    "category": "Teks apokrif",
+    "status": "Bab 1–4 dapat dibaca (contoh; 222 bab)",
+    "minutes": 900,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 21,
+    "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
   {
@@ -193,6 +235,8 @@ const books = [
     "minutes": 180,
     "color": "linear-gradient(150deg,#b7791f,#6b4210)",
     "description": "Empat puluh dua hadis pokok dengan terjemahan dan syarah mendalam.",
+    "updatedAt": "2026-12-22",
+    "uploadOrder": 3,
     "readUrl": "baca/arbain-nawawiyah.html",
     "readLabel": "Baca"
   },
@@ -207,6 +251,8 @@ const books = [
     "minutes": 120,
     "color": "linear-gradient(150deg,#15803d,#14532d)",
     "description": "Adab menuntut ilmu untuk pelajar masa kini: hakikat ilmu, niat, guru, kesungguhan, dan tawakal, dengan syarah mendalam.",
+    "updatedAt": "2026-12-22",
+    "uploadOrder": 4,
     "readUrl": "baca/talim-al-mutaallim.html",
     "readLabel": "Baca"
   },
@@ -221,6 +267,8 @@ const books = [
     "minutes": 60,
     "color": "linear-gradient(150deg,#0e7490,#164e63)",
     "description": "Tiga landasan dan dalilnya: mengenal Rabb, agama Islam, dan Nabi Muhammad ﷺ, dengan syarah mendalam.",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 5,
     "readUrl": "baca/tsalatsat-al-ushul.html",
     "readLabel": "Baca"
   },
@@ -235,6 +283,8 @@ const books = [
     "minutes": 1200,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 16,
     "readUrl": "baca/shaid-al-khatir.html",
     "readLabel": "Baca"
   },
@@ -249,6 +299,8 @@ const books = [
     "minutes": 648,
     "color": "linear-gradient(150deg,#0e7490,#164e63)",
     "description": "Hikmah pendek tentang hati, tawakal, dan perjalanan menuju Allah.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 19,
     "readUrl": "baca/al-hikam-ibn-athaillah.html",
     "readLabel": "Baca"
   },
@@ -263,6 +315,8 @@ const books = [
     "minutes": 260,
     "color": "linear-gradient(150deg,#be6a15,#7c2d12)",
     "description": "Panduan awal hidayah Imam al-Ghazali yang lengkap: niat menuntut ilmu, adab ketaatan harian, menjauhi maksiat, dan adab bergaul, dengan teks Arab berharakat, terjemahan, dan syarah mendalam—Muqaddimah dan Bab 1–43 selesai.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 17,
     "readUrl": "baca/bidayatul-hidayah-ghazali.html",
     "readLabel": "Baca"
   },
@@ -277,7 +331,25 @@ const books = [
     "minutes": 515,
     "color": "linear-gradient(150deg,#7766c9,#342a68)",
     "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–XII selesai.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 18,
     "readUrl": "baca/meditations.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "keutamaan-amal",
+    "title": "Keutamaan Amal",
+    "original": "فضل الأعمال",
+    "author": "Susunan Pustaka Klasik Terbuka",
+    "collection": "Khazanah Islam",
+    "category": "Targhib dan Keutamaan Amal",
+    "status": "Contoh pola: Pengantar, Tema 1 unit 1–2, dan Tema 2 unit 1–3 dapat dibaca; Tema 3–9 dalam penyiapan",
+    "minutes": 60,
+    "color": "linear-gradient(150deg,#166534,#052e16)",
+    "description": "Susunan proyek sendiri dari ayat dan hadis sahih/hasan klasik, berpandu Riyadhus Shalihin an-Nawawi dan at-Targhib wa at-Tarhib al-Mundziri; bukan teks atau susunan Fadhail A'mal al-Kandahlawi. Sembilan tema targhib dengan syarah mendalam untuk pembaca muda.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 22,
+    "readUrl": "baca/keutamaan-amal.html",
     "readLabel": "Baca"
   }
 ];
@@ -329,7 +401,7 @@ function filteredBooks() {
     const matchesCollection = activeCollection === 'Semua' || book.collection === activeCollection;
     const haystack = (book.title + ' ' + book.original + ' ' + book.author + ' ' + book.category + ' ' + book.description).toLowerCase();
     return matchesCollection && haystack.includes(query);
-  });
+  }).sort(function (a, b) { return (b.uploadOrder || 0) - (a.uploadOrder || 0); });
 }
 function renderPopular() {
   const searching = searchInput.value.trim() !== '';
@@ -346,7 +418,7 @@ function renderTitleList() {
   if (currentPage < 1) currentPage = 1;
   const start = (currentPage - 1) * PAGE_SIZE;
   const pageBooks = visible.slice(start, start + PAGE_SIZE);
-  titleListHeading.textContent = searchInput.value.trim() ? 'Hasil pencarian' : 'Daftar semua judul';
+  titleListHeading.textContent = searchInput.value.trim() ? 'Hasil pencarian' : 'Daftar semua judul — terbaru dulu';
   titleList.innerHTML = pageBooks.map(function (book, i) {
     const label = '<span class="title-num">' + (start + i + 1) + '</span>'
       + '<span class="title-main"><strong>' + escHtml(book.title) + '</strong>'

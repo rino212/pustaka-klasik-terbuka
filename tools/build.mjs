@@ -88,11 +88,11 @@ const appBooks = catalog.map(b => ({
   slug: b.slug,
   title: b.title, original: b.original, author: b.author, collection: b.collection,
   category: b.category, status: b.status, minutes: b.minutes, color: b.color,
-  description: b.description, ...(b.read_url ? { readUrl: b.read_url, readLabel: 'Baca' } : {})
+  description: b.description, updatedAt: b.updated_at, uploadOrder: b.upload_order, ...(b.read_url ? { readUrl: b.read_url, readLabel: 'Baca' } : {})
 }));
 outputs.set('data/books.json', JSON.stringify(catalog.map(b => ({
   author: b.author, category: b.category, collection: b.collection, slug: b.slug,
-  source: b.source, status: b.status, title_id: b.title, title_original: b.original
+  source: b.source, status: b.status, title_id: b.title, title_original: b.original, updated_at: b.updated_at, upload_order: b.upload_order
 })), null, 2) + '\n');
 const catalogSlugFor = (pageSlug) => catalog.find(b => b.read_url === `baca/${pageSlug}.html`)?.slug || pageSlug;
 const catalogVersion = createHash('sha256').update(JSON.stringify(appBooks)).digest('hex').slice(0, 12);
@@ -146,7 +146,7 @@ function filteredBooks() {
     const matchesCollection = activeCollection === 'Semua' || book.collection === activeCollection;
     const haystack = (book.title + ' ' + book.original + ' ' + book.author + ' ' + book.category + ' ' + book.description).toLowerCase();
     return matchesCollection && haystack.includes(query);
-  });
+  }).sort(function (a, b) { return (b.uploadOrder || 0) - (a.uploadOrder || 0); });
 }
 function renderPopular() {
   const searching = searchInput.value.trim() !== '';
@@ -163,7 +163,7 @@ function renderTitleList() {
   if (currentPage < 1) currentPage = 1;
   const start = (currentPage - 1) * PAGE_SIZE;
   const pageBooks = visible.slice(start, start + PAGE_SIZE);
-  titleListHeading.textContent = searchInput.value.trim() ? 'Hasil pencarian' : 'Daftar semua judul';
+  titleListHeading.textContent = searchInput.value.trim() ? 'Hasil pencarian' : 'Daftar semua judul — terbaru dulu';
   titleList.innerHTML = pageBooks.map(function (book, i) {
     const label = '<span class="title-num">' + (start + i + 1) + '</span>'
       + '<span class="title-main"><strong>' + escHtml(book.title) + '</strong>'
@@ -392,7 +392,7 @@ ${site.collections.map((c, i) => `        <article class="collection-card ${i ==
         </div>
       </div>
       <div id="daftar-judul" class="title-index">
-        <h3 id="titleListHeading" class="popular-heading">Daftar semua judul</h3>
+        <h3 id="titleListHeading" class="popular-heading">Daftar semua judul — terbaru dulu</h3>
         <ol id="titleList" class="title-list"></ol>
         <p id="emptyState" class="empty" hidden>Belum ada buku yang cocok. Coba kata kunci lain.</p>
         <nav id="catalogPagination" class="pagination" aria-label="Halaman daftar judul"></nav>
@@ -470,7 +470,7 @@ for (const { file, data: ch } of chapters) {
     const sp = showSpeaker ? `<span class="speaker">${esc(p.speaker)}</span> — ` : '';
     const cls = ['para', p.speaker ? 'dialogue' : '', p.speaker === 'Surat tuduhan' ? 'quote' : '', i === 0 && ch.number === 1 ? 'dropcap' : ''].filter(Boolean).join(' ');
     const ref = p.id.replace(/^.*?(\d+\.\d+)$/, '$1');
-    return `<p class="${cls}" id="${esc(p.id)}" data-ref="${esc(ref)}"><span class="t-id">${sp}${esc(p.indonesian)}</span><span class="t-en" lang="en">${sp}${esc(p.english)}</span></p>`;
+    return `<p class="${cls}" id="${esc(p.id)}" data-ref="${esc(ref)}"><span class="t-id">${sp}${esc(p.indonesian)}</span><span class="t-en" lang="${esc(ch.original_language?.code || 'en')}">${sp}${esc(p.english)}</span></p>`;
   }).join('\n');
   const nav = `<nav class="chapter-nav" aria-label="Navigasi bab">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Bab ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(book.toc_slug || '../index')}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Katalog')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Bab ${next.number} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Bab berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${ch.page_slug}.html`, readerShell({
@@ -489,7 +489,7 @@ ${nav}`,
       { info: 'Pengantar bab', notes: 'Glosarium dan catatan penerjemah' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca', md(ch.intro)) +
-      displayPanel([['id', 'Bahasa Indonesia'], ['side', 'Berdampingan'], ['en', 'Teks Inggris']]) +
+      displayPanel([['id', 'Bahasa Indonesia'], ['side', 'Berdampingan'], ['en', ch.original_language?.label || 'Teks Inggris']]) +
       panel('panel-notes', 'Catatan', 'Catatan',
         `<h3>Glosarium singkat</h3><div class="glossary">${(ch.glossary || []).map(g => `<article><h3>${esc(g.term)}</h3><p>${inline(g.definition)}</p></article>`).join('')}</div>` +
         `<h3>Catatan penerjemah</h3><ul>${(ch.translator_notes || []).map(n => `<li>${inline(n)}</li>`).join('')}</ul>`) +

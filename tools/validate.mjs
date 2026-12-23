@@ -42,6 +42,10 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (!buildSrc.includes('Paling banyak dibaca')) err('tools/build.mjs: beranda harus menampilkan bagian Paling banyak dibaca');
   if (!buildSrc.includes('const PAGE_SIZE = 15')) err('tools/build.mjs: daftar semua judul harus 15 judul per halaman');
   if (!buildSrc.includes('const POPULAR_COUNT = 5')) err('tools/build.mjs: populer harus 5 judul tiap koleksi');
+  if (!buildSrc.includes('(b.uploadOrder || 0) - (a.uploadOrder || 0)')) err('tools/build.mjs: daftar semua judul harus urut unggahan terbaru dulu');
+  const orders = (catalog?.books || []).map(b => b.upload_order);
+  if (orders.some(o => !Number.isInteger(o) || o < 1) || new Set(orders).size !== orders.length) err('katalog: upload_order wajib bilangan bulat unik untuk semua judul');
+  if ((catalog?.books || []).some(b => !/^\d{4}-\d{2}-\d{2}$/.test(b.updated_at || ''))) err('katalog: updated_at wajib tanggal YYYY-MM-DD untuk semua judul');
   if (!buildSrc.includes('book-counter.js')) err('tools/build.mjs: penghitung kunjungan per buku harus terpasang di daftar isi');
   const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
   if (adminCfg.includes('GANTI-DENGAN-URL-WORKER-ANDA')) err('admin/config.yml: base_url tidak boleh kembali ke penanda placeholder');
