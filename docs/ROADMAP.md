@@ -103,3 +103,5 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 196–205 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–205; kelanjutan Khathirah 206 dari sekitar 373)
 - [x] Klasik Dunia: Bab 3–4 penutup *Hippias Minor* Plato (Akhilleus berjanji pulang dan berjanji tinggal; yang berbuat salah dengan sukarela menurut argumen lebih baik; dialog selesai empat bab editorial, keaslian diperdebatkan dicatat jujur)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 206–215 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–215; kelanjutan Khathirah 216 dari sekitar 373)
+- [x] Klasik Dunia: Bab 1–2 *Hippias Mayor* Plato (Hippias yang kaya dan pamer; apa itu yang indah itu sendiri; gadis indah, emas, yang patut, sendok kayu ara; sumber George Burges 1851 karena Jowett menolak keaslian dan tidak menerjemahkannya, dicatat jujur)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 216–225 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–225; kelanjutan Khathirah 226 dari sekitar 373)

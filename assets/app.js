@@ -118,6 +118,19 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "title": "Hippias Mayor",
+    "original": "Greater Hippias (Hippias Major)",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Bab 1–2 dapat dibaca",
+    "minutes": 45,
+    "color": "linear-gradient(150deg,#b45309,#451a03)",
+    "description": "Hippias yang kaya dan pamer ditanya apa itu yang indah itu sendiri; gadis yang indah, emas, dan yang patut runtuh satu demi satu.",
+    "readUrl": "baca/hippias-major.html",
+    "readLabel": "Baca"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -206,8 +219,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–215 dapat dibaca",
-    "minutes": 913,
+    "status": "Muqaddimah dan Khathirah 1–225 dapat dibaca",
+    "minutes": 953,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
