@@ -92,6 +92,19 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "title": "Lysis",
+    "original": "Lysis",
+    "author": "Plato",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Bab 1–2 dapat dibaca",
+    "minutes": 55,
+    "color": "linear-gradient(150deg,#9a3412,#431407)",
+    "description": "Hippothales memuji Lysis tanpa henti; Sokrates menunjukkan cara sebaliknya, lalu bertanya: apakah sahabat itu yang mencintai atau yang dicintai?",
+    "readUrl": "baca/lysis.html",
+    "readLabel": "Baca"
+  },
+  {
     "title": "Ketidakpatuhan Sipil",
     "original": "Civil Disobedience",
     "author": "Henry David Thoreau",
@@ -180,8 +193,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–166 dapat dibaca",
-    "minutes": 758,
+    "status": "Muqaddimah dan Khathirah 1–182 dapat dibaca",
+    "minutes": 819,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
