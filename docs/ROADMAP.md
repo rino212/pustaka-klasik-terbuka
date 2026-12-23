@@ -89,3 +89,5 @@
 - [x] Klasik Dunia: Bab 3–4 penutup *Lakhes* Plato (dialog selesai empat bab editorial)
 - [x] Klasik Dunia: Bab 1–2 *Kharmides* Plato (pulang dari Potidaia, daun dan mantra Zamolxis, jiwa disembuhkan dulu; ketenangan dan rasa malu; rencana lima bab editorial)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 126–145 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–145; kelanjutan Khathirah 146 dari sekitar 373)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 146–165 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–165; kelanjutan Khathirah 166 dari sekitar 373)
+- [x] Klasik Dunia: Bab 3–4 *Kharmides* Plato (mengurus urusan sendiri, Kritias mengambil alih, perbuatan baik; mengenal diri dan pengetahuan tentang pengetahuan; Bab 5 penutup berikutnya: manfaat ilmu tentang ilmu, ilmu baik dan buruk, mantra dan sakit kepala Kharmides)
