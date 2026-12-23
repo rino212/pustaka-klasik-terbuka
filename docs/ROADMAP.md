@@ -122,3 +122,5 @@
 - [x] Klasik Dunia: Bab 7–10 *Mesin Waktu* H. G. Wells (guncangan mendadak mesin lenyap; penjelasan Weena, Eloi, dan Morlock; turun ke dunia bawah tanah; ketika malam datang; sumber Project Gutenberg #35 persis, pagar fiksi 1895)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 290–309 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–309; kelanjutan Khathirah 310 dari sekitar 373)
 - [x] Klasik Dunia: Buku I–II *Renungan* Marcus Aurelius (Utang Budi; Di Pagi Hari; §1–17 tiap buku persis penomoran Long, tanpa pemecahan paragraf; sumber Project Gutenberg #15877 terjemahan George Long; pagar kesehatan jiwa dan pandangan kuno historis)
+- [x] Klasik Dunia: Buku VI–VII *Renungan* Marcus Aurelius (§1–59 dan §1–75 persis penomoran Long, Gutenberg #15877)
+- [x] Khazanah Islam: contoh pola *Bidayatul Hidayah* Imam al-Ghazali Muqaddimah dan Bab 1–5 dengan syarah mendalam dan audit takhrij (edisi Madbuli/Syamilah book/12718; kelanjutan adab tayamum)

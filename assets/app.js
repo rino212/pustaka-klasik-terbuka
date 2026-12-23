@@ -236,10 +236,12 @@ const books = [
     "author": "Imam al-Ghazali",
     "collection": "Khazanah Islam",
     "category": "Akhlak",
-    "status": "Kurasi awal",
-    "minutes": 150,
+    "status": "Muqaddimah dan Bab 1–5 dapat dibaca",
+    "minutes": 90,
     "color": "linear-gradient(150deg,#be6a15,#7c2d12)",
-    "description": "Panduan awal membersihkan amal dan adab keseharian."
+    "description": "Panduan awal hidayah Imam al-Ghazali: niat menuntut ilmu dan adab ketaatan harian, dengan teks Arab berharakat, terjemahan, dan syarah mendalam—Muqaddimah dan Bab 1–5 dapat dibaca.",
+    "readUrl": "baca/bidayatul-hidayah-ghazali.html",
+    "readLabel": "Baca"
   },
   {
     "title": "Renungan",
@@ -247,10 +249,10 @@ const books = [
     "author": "Marcus Aurelius",
     "collection": "Klasik Dunia",
     "category": "Filsafat hidup",
-    "status": "Buku I–V dapat dibaca",
-    "minutes": 240,
+    "status": "Buku I–VII dapat dibaca",
+    "minutes": 340,
     "color": "linear-gradient(150deg,#7766c9,#342a68)",
-    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–V dapat dibaca.",
+    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–VII dapat dibaca.",
     "readUrl": "baca/meditations.html",
     "readLabel": "Baca"
   }
