@@ -118,3 +118,6 @@
 - [x] Klasik Dunia: Bab 1–2 *Mesin Waktu* H. G. Wells (Pengantar dimensi keempat; Mesin model lenyap; sumber Project Gutenberg #35)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 270–289 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–289; kelanjutan Khathirah 290 dari sekitar 373)
 - [x] Situs: penghitung pengunjung kecil footer beranda (Abacus, sekali per sesi, fallback tersembunyi, privasi dicatat di Tentang Proyek)
+- [x] Klasik Dunia: Bab 3–6 *Mesin Waktu* H. G. Wells (kembali berdebu dan kelaparan; menjelajahi waktu; di zaman keemasan; matahari terbenam umat manusia; sumber Project Gutenberg #35 persis)
+- [x] Klasik Dunia: Bab 7–10 *Mesin Waktu* H. G. Wells (guncangan mendadak mesin lenyap; penjelasan Weena, Eloi, dan Morlock; turun ke dunia bawah tanah; ketika malam datang; sumber Project Gutenberg #35 persis, pagar fiksi 1895)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 290–309 dengan syarah mendalam dan audit ketat terjemahan/takhrij/syair (Muqaddimah dan Khathirah 1–309; kelanjutan Khathirah 310 dari sekitar 373)
