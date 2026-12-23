@@ -1,11 +1,11 @@
 # Panel editor Pustaka Klasik Terbuka (Decap CMS).
-# base_url WAJIB diganti URL OAuth Worker milik Rino sebelum login dipakai.
+# OAuth Worker aktif milik Rino; jangan kembalikan penanda placeholder.
 # Lihat docs/PANDUAN-ADMIN-EDITOR.md. Jangan menaruh secret di file ini.
 backend:
   name: github
   repo: rino212/pustaka-klasik-terbuka
   branch: main
-  base_url: https://GANTI-DENGAN-URL-WORKER-ANDA.workers.dev
+  base_url: https://pustaka-klasik-terbuka-auth.rino-rinaldi2.workers.dev
   auth_endpoint: auth
   open_authoring: false
 publish_mode: editorial_workflow
