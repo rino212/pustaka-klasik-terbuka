@@ -212,8 +212,8 @@ const books = [
     "author": "Ibnu al-Jauzi",
     "collection": "Khazanah Islam",
     "category": "Tazkiyah/Renungan",
-    "status": "Muqaddimah dan Khathirah 1–349 dapat dibaca",
-    "minutes": 1120,
+    "status": "Selesai — Muqaddimah dan Khathirah 1–373 dapat dibaca",
+    "minutes": 1200,
     "color": "linear-gradient(150deg,#7c3aed,#3b1470)",
     "description": "Renungan pendek Ibnu al-Jauzi tentang hati, waktu, dan muhasabah, dengan syarah mendalam.",
     "readUrl": "baca/shaid-al-khatir.html",
@@ -247,10 +247,10 @@ const books = [
     "author": "Marcus Aurelius",
     "collection": "Klasik Dunia",
     "category": "Filsafat hidup",
-    "status": "Buku I–II dapat dibaca",
+    "status": "Buku I–V dapat dibaca",
     "minutes": 240,
     "color": "linear-gradient(150deg,#7766c9,#342a68)",
-    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–II dapat dibaca.",
+    "description": "Catatan pribadi seorang kaisar tentang utang budi, pagi hari, jiwa, dan fana—Buku I–V dapat dibaca.",
     "readUrl": "baca/meditations.html",
     "readLabel": "Baca"
   }

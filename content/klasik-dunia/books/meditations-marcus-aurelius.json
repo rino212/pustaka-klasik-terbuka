@@ -9,7 +9,7 @@
   },
   "collection": "Klasik Dunia",
   "category": "Filsafat hidup",
-  "description": "Catatan pribadi seorang kaisar Romawi untuk dirinya sendiri: Buku I adalah daftar utang budi kepada kakek, ayah, ibu, para guru—Rusticus, Apollonius, Sextus—dan para dewa; Buku II dibuka dengan latihan pagi menghadapi orang yang akan ditemui hari ini, lalu bergerak ke jiwa penguasa, kematian, dan alam semesta. Ditulis sebagian di perkemahan militer, diterjemahkan dari teks Inggris George Long (Project Gutenberg #15877) dengan penomoran paragraf asli §1–17 di tiap buku. Buku I–II dapat dibaca; buku-buku berikutnya menyusul.",
+  "description": "Catatan pribadi seorang kaisar Romawi untuk dirinya sendiri: Buku I adalah daftar utang budi kepada kakek, ayah, ibu, para guru—Rusticus, Apollonius, Sextus—dan para dewa; Buku II dibuka dengan latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III menyuruh bergegas selagi pengertian jernih dan berdiri tegak tanpa ditegakkan orang lain; Buku IV mengajarkan mundur ke dalam jiwa sendiri di tengah alam semesta yang terus berubah; Buku V dibuka dengan bangun enggan untuk pekerjaan manusia dan pokok anggur yang berbuah tanpa penonton. Ditulis sebagian di perkemahan militer, diterjemahkan dari teks Inggris George Long (Project Gutenberg #15877) dengan penomoran paragraf asli tiap buku. Buku I–V dapat dibaca; buku-buku berikutnya menyusul.",
   "source": {
     "name": "Project Gutenberg eBook #15877",
     "url": "https://www.gutenberg.org/ebooks/15877",
@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Buku I–II dapat dibaca",
+  "status": "Buku I–V dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -56,12 +56,45 @@
       "status": "Dapat dibaca",
       "slug": "meditations-bab-02",
       "page_slug": "meditations-bab-2"
+    },
+    {
+      "number": 3,
+      "id": "meditations-bab-03",
+      "title_id": "Buku III: Berdiri Tegak",
+      "data": "bab-03.json",
+      "page": "../../../baca/meditations-bab-3.html",
+      "paragraph_count": 16,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-03",
+      "page_slug": "meditations-bab-3"
+    },
+    {
+      "number": 4,
+      "id": "meditations-bab-04",
+      "title_id": "Buku IV: Mundur ke Dalam Diri",
+      "data": "bab-04.json",
+      "page": "../../../baca/meditations-bab-4.html",
+      "paragraph_count": 51,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-04",
+      "page_slug": "meditations-bab-4"
+    },
+    {
+      "number": 5,
+      "id": "meditations-bab-05",
+      "title_id": "Buku V: Bangun untuk Bekerja",
+      "data": "bab-05.json",
+      "page": "../../../baca/meditations-bab-5.html",
+      "paragraph_count": 36,
+      "status": "Dapat dibaca",
+      "slug": "meditations-bab-05",
+      "page_slug": "meditations-bab-5"
     }
   ],
   "author_name": "Marcus Aurelius",
   "author_life": "121–180 M",
   "toc_slug": "meditations",
-  "toc_lead": "Catatan pribadi seorang kaisar untuk dirinya sendiri: Buku I daftar utang budi kepada keluarga, guru, dan para dewa; Buku II latihan pagi menghadapi orang yang akan ditemui hari ini, jiwa penguasa, kematian, dan alam semesta. Penomoran paragraf asli §1–17 dipertahankan di tiap buku.",
+  "toc_lead": "Catatan pribadi seorang kaisar untuk dirinya sendiri: Buku I daftar utang budi kepada keluarga, guru, dan para dewa; Buku II latihan pagi menghadapi orang yang akan ditemui hari ini; Buku III bergegas dan berdiri tegak; Buku IV mundur ke dalam jiwa di tengah perubahan; Buku V bangun untuk pekerjaan manusia. Penomoran paragraf asli dipertahankan di tiap buku.",
   "rights_status": "Audit awal",
   "quality_status": "Draf AI disunting Ren",
   "source_name": "Project Gutenberg eBook #15877",
