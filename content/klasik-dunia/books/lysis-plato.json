@@ -33,7 +33,7 @@
   "note": "Belum melalui editor manusia independen."
  },
  "translation_license": "Menunggu keputusan proyek",
- "status": "Bab 1–4 dapat dibaca",
+ "status": "Selesai — Bab 1–6 dapat dibaca",
  "chapters": [
   {
    "number": 1,
@@ -78,6 +78,28 @@
    "status": "Dapat dibaca",
    "slug": "lysis-bab-04",
    "page_slug": "lysis-bab-4"
+  },
+  {
+   "number": 5,
+   "id": "lysis-bab-05",
+   "title_id": "Demi Sesuatu yang Lain: Prinsip Pertama Persahabatan dan Anak, Anggur, serta Harta",
+   "data": "bab-05.json",
+   "page": "../../../baca/lysis-bab-5.html",
+   "paragraph_count": 21,
+   "status": "Dapat dibaca",
+   "slug": "lysis-bab-05",
+   "page_slug": "lysis-bab-5"
+  },
+  {
+   "number": 6,
+   "id": "lysis-bab-06",
+   "title_id": "Keinginan dan yang Sesuai Kodrat: Pengasuh Datang, Sahabat Belum Ditemukan",
+   "data": "bab-06.json",
+   "page": "../../../baca/lysis-bab-6.html",
+   "paragraph_count": 20,
+   "status": "Dapat dibaca",
+   "slug": "lysis-bab-06",
+   "page_slug": "lysis-bab-6"
   }
  ],
  "author_name": "Plato",
@@ -88,5 +110,5 @@
  "quality_status": "Draf terjemahan AI disunting Ren",
  "source_name": "Project Gutenberg eBook #1579",
  "source_url": "https://www.gutenberg.org/ebooks/1579",
- "completed": false
+ "completed": true
 }

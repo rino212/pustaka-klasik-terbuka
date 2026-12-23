@@ -97,3 +97,5 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 167–182 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–182; kelanjutan Khathirah 183 dari sekitar 373)
 - [x] Klasik Dunia: Bab 3–4 *Lysis* Plato (sejenis saling iri dan berlawanan mustahil; yang bukan baik bukan buruk, tubuh sakit dan obat, pencinta kebijaksanaan)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 183–185 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–185; kelanjutan Khathirah 186 dari sekitar 373)
+- [x] Klasik Dunia: Bab 5–6 penutup *Lysis* Plato selesai (sahabat demi sesuatu dan prinsip pertama persahabatan, anak dan anggur dan harta, yang baik dicintai karena yang jahat; keinginan dan yang sesuai kodrat, pencinta sejati harus dicintai, pengasuh membubarkan perkumpulan, sahabat belum ditemukan; dialog selesai enam bab editorial)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 186–195 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–195; kelanjutan Khathirah 196 dari sekitar 373)
