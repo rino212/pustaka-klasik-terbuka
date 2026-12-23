@@ -105,3 +105,5 @@
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 206–215 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–215; kelanjutan Khathirah 216 dari sekitar 373)
 - [x] Klasik Dunia: Bab 1–2 *Hippias Mayor* Plato (Hippias yang kaya dan pamer; apa itu yang indah itu sendiri; gadis indah, emas, yang patut, sendok kayu ara; sumber George Burges 1851 karena Jowett menolak keaslian dan tidak menerjemahkannya, dicatat jujur)
 - [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 216–225 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–225; kelanjutan Khathirah 226 dari sekitar 373)
+- [x] Khazanah Islam: *Shaid al-Khatir* Khathirah 226–235 dengan syarah mendalam dan audit takhrij (Muqaddimah dan Khathirah 1–235; kelanjutan Khathirah 236 dari sekitar 373)
+- [x] Klasik Dunia: Bab 3–4 *Hippias Mayor* Plato (kaya, sehat, dan dihormati runtuh oleh para dewa dan pahlawan; yang patut hanya membuat tampak indah; yang berguna dan kuasa; yang menguntungkan menghasilkan yang baik sehingga yang indah bukan yang baik; yang indah sebagai kenikmatan penglihatan dan pendengaran menuntut sifat bersama; sumber George Burges 1851, bukan Jowett)

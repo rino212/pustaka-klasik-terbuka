@@ -9,7 +9,7 @@
   },
   "collection": "Klasik Dunia",
   "category": "Filsafat",
-  "description": "Hippias yang kaya, tampan, dan tidak pernah terkalahkan memamerkan uang, ingatan, dan pidatonya, lalu Sokrates bertanya apakah yang indah itu sendiri. Gadis yang indah runtuh oleh perbandingan dengan para dewa, emas runtuh oleh patung Pheidias dan sendok kayu ara, dan yang patut mulai mengambil tempatnya.",
+  "description": "Hippias yang kaya, tampan, dan tidak pernah terkalahkan memamerkan uang, ingatan, dan pidatonya, lalu Sokrates bertanya apakah yang indah itu sendiri. Gadis yang indah, emas, hidup kaya-sehat-dihormati, yang patut, yang berguna, dan yang menguntungkan runtuh satu demi satu, sampai yang indah dicoba sebagai kenikmatan penglihatan dan pendengaran.",
   "source": {
     "name": "The Works of Plato, vol. 4 (1851), terjemahan George Burges",
     "url": "https://moderntranslationproject.com/plato/hippias-major/burges/text/",
@@ -33,7 +33,7 @@
     "note": "Belum melalui editor manusia independen."
   },
   "translation_license": "Menunggu keputusan proyek",
-  "status": "Sedang berjalan — Bab 1–2 dapat dibaca",
+  "status": "Sedang berjalan — Bab 1–4 dapat dibaca",
   "chapters": [
     {
       "number": 1,
@@ -56,12 +56,34 @@
       "status": "Dapat dibaca",
       "slug": "hippias-major-bab-02",
       "page_slug": "hippias-major-bab-2"
+    },
+    {
+      "number": 3,
+      "id": "hippias-major-bab-03",
+      "title_id": "Kaya, Sehat, dan Dihormati—Lalu yang Patut dan yang Berguna",
+      "data": "bab-03.json",
+      "page": "../../../baca/hippias-major-bab-3.html",
+      "paragraph_count": 21,
+      "status": "Dapat dibaca",
+      "slug": "hippias-major-bab-03",
+      "page_slug": "hippias-major-bab-3"
+    },
+    {
+      "number": 4,
+      "id": "hippias-major-bab-04",
+      "title_id": "Yang Menguntungkan Bukan yang Baik; Indah sebagai Nikmat Mata dan Telinga",
+      "data": "bab-04.json",
+      "page": "../../../baca/hippias-major-bab-4.html",
+      "paragraph_count": 22,
+      "status": "Dapat dibaca",
+      "slug": "hippias-major-bab-04",
+      "page_slug": "hippias-major-bab-4"
     }
   ],
   "author_name": "Plato",
   "author_life": "sekitar 428–348 SM",
   "toc_slug": "hippias-major",
-  "toc_lead": "Dialog tentang apakah yang indah itu sendiri: Hippias yang kaya dan pamer menjawab gadis yang indah, lalu emas, tetapi perbandingan dengan para dewa, patung Pheidias, dan sendok kayu ara menunjukkan yang patut lebih menentukan daripada bahan yang mahal.",
+  "toc_lead": "Dialog tentang apakah yang indah itu sendiri: gadis yang indah, emas, hidup kaya, sehat, dan dihormati, yang patut, yang berguna, dan yang menguntungkan runtuh satu demi satu; yang indah lalu dicoba sebagai kenikmatan melalui penglihatan dan pendengaran.",
   "rights_status": "Audit awal",
   "quality_status": "Draf AI disunting Ren",
   "source_name": "The Works of Plato, vol. 4 (1851), terjemahan George Burges",
