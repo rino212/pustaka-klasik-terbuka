@@ -215,12 +215,12 @@ const books = [
     "author": "Anonim (dinisbatkan kepada Barnabas)",
     "collection": "Klasik Dunia",
     "category": "Teks apokrif",
-    "status": "Bab 1–220 dapat dibaca (222 bab)",
+    "status": "Selesai — Bab 1–221 dapat dibaca",
     "minutes": 900,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
-    "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
+    "description": "Kitab 221 bab isi (numeral terakhir CCXXII) dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 78,
+    "uploadOrder": 80,
     "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
@@ -430,6 +430,22 @@ const books = [
     "updatedAt": "2026-12-24",
     "uploadOrder": 79,
     "readUrl": "baca/matsnawi-rumi.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "divina-commedia-dante",
+    "title": "Komedi Ilahi",
+    "original": "La Divina Commedia",
+    "author": "Dante Alighieri",
+    "collection": "Klasik Dunia",
+    "category": "Puisi epik",
+    "status": "Contoh pola: Inferno Kanto 1–2 dapat dibaca; belum lengkap",
+    "minutes": 25,
+    "color": "linear-gradient(150deg,#991b1b,#450a0a)",
+    "description": "Contoh pola Inferno Kanto 1–2 dari seratus kanto: hutan gelap, tiga binatang, Virgilio, dan Beatrice yang mengutusnya. Teks Italia per terzina berdampingan terjemahan Indonesia baru langsung dari Italia. Puisi teologi Kristen abad ke-14 — bukan fatwa atau dalil Islam, bukan vonis atas orang masa kini; baca sebagai sastra klasik. Belum lengkap.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 81,
+    "readUrl": "baca/divina-commedia-dante.html",
     "readLabel": "Baca"
   }
 ];
