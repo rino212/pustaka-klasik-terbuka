@@ -215,12 +215,12 @@ const books = [
     "author": "Anonim (dinisbatkan kepada Barnabas)",
     "collection": "Klasik Dunia",
     "category": "Teks apokrif",
-    "status": "Bab 1–28 dapat dibaca (222 bab)",
+    "status": "Bab 1–32 dapat dibaca (222 bab)",
     "minutes": 900,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
     "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 34,
+    "uploadOrder": 36,
     "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
@@ -382,6 +382,22 @@ const books = [
     "updatedAt": "2026-12-24",
     "uploadOrder": 35,
     "readUrl": "baca/hidayat-al-hayara-ibnu-qayyim.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "al-fisal-ibnu-hazm",
+    "title": "Al-Fisal",
+    "original": "الفصل في الملل والأهواء والنحل",
+    "author": "Ibnu Hazm al-Andalusi",
+    "collection": "Khazanah Islam",
+    "category": "Perbandingan Agama",
+    "status": "Contoh pola dapat dibaca: Muqaddimah dan Bab 1.1–1.4 (jilid 1 hlm. cetak 9–13); belum kitab utuh, cakupan kelanjutan menunggu keputusan",
+    "minutes": 10,
+    "color": "linear-gradient(150deg,#713f12,#422006)",
+    "description": "Al-Fisal fi al-Milal wa al-Ahwa' wa an-Nihal karya Ibnu Hazm al-Andalusi (wafat 456 H) adalah ensiklopedia perbandingan agama dan firqah dalam 5 jilid: kritik teks Taurat dan Injil, agama-agama lain, lalu perdebatan akidah dan firqah Islam. Kitab polemik abad ke-5 H ini dibaca berimbang di proyek ini: argumen Ibnu Hazm disajikan kuat apa adanya, tanggapan pihak yang dikritik dihadirkan dari sumber mereka sendiri, dan penilaian ilmu modern dicatat — kritik doktrin dan teks historis, bukan vonis, takfir, atau kebencian atas orang masa kini, bukan izin kekerasan atau diskriminasi, dan bukan fatwa; hak warga setiap orang tetap utuh. Yang dapat dibaca baru contoh pola Muqaddimah dan Bab 1 unit 1.1–1.4 (jilid 1 hlm. cetak 9–13), belum kitab utuh; skala utuh diperkirakan ratusan unit dan cakupan kelanjutannya menunggu keputusan proyek.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 37,
+    "readUrl": "baca/al-fisal-ibnu-hazm.html",
     "readLabel": "Baca"
   }
 ];
