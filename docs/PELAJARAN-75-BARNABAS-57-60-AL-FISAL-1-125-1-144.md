@@ -1,0 +1,12 @@
+# Pelajaran 75 — Barnabas Bab 57–60 dan Al-Fisal Bab 1.125–1.144
+
+Basis commit e0117cf (katalog 25 judul, Barnabas Bab 1–56, Al-Fisal Muqaddimah + Bab 1.1–1.124).
+
+## Injil Barnabas Bab 57–60
+Teks Italia ejaan lama naskah Wina Cod. 2662 dari transkripsi edisi Ragg 1907 (cetak Italia hlm. 136–144), terjemahan Indonesia langsung dari Italia (1.288 kata Italia / 1.183 Indonesia); Inggris Ragg hanya pembanding, tidak disalin (Laura Ragg wafat 1962). Sejarah jujur tiap bab: naskah Italia akhir abad ke-16, 222 bab, bukan bukti tulisan Barnabas abad ke-1, Dekret Gelasian belum terbukti kitab yang sama, Arab 1908 dari Inggris. Bab 57 dua pertanyaan Yohanes dan keadilan tanpa belas kasihan; 58 satu neraka tujuh daerah dan kecaman atas istirahat; 59 neraka berlawanan firdaus; 60 perumpamaan uang yang diperdagangkan. Pagar isi tiap bab: redaksi khas penyusun dibedakan dari Alkitab kanonik dan Al-Qur'an, tidak dijadikan dalil akidah, polemik bukan vonis atas komunitas masa kini. OCR ragu dicatat terbuka di catatan penerjemah tiap bab, belum dikolasi ke foto naskah. Katalog Bab 1–60, berikutnya Bab 61, upload_order 50.
+
+## Al-Fisal Bab 1.125–1.144
+Dua paket diaudit selektif unit baru saja; katalog/metadata utuh paket tidak diimpor. 20 unit berurutan tanpa celah/duplikat/pergeseran dari 1.124: jilid 2 hlm. cetak 88–127 (Syamilah /245–/284), awal bab nihal muslimin. Syarah inti 796–888 kata/unit, tepat 6 frasa persis matn, 7 faedah, 0 token Arab gundul, takhrij jujur belum terverifikasi dinyatakan, elipsis terbuka, pagar polemik hormat eksplisit tiap unit (kritik doktrin historis abad ke-5 H, bukan vonis/takfir/kebencian masa kini, bukan izin kekerasan/diskriminasi, hak warga utuh, bukan fatwa), label Draf AI disunting Ren. Koreksi audit: judul dinormalkan Bab 1.125–1.144, fasal_title_id konstanta basis dengan kepala fasal sebenarnya di source_audit, elipsis batas 1.142 dipulihkan, quotation_audit diluruskan persis matn. Katalog Muqaddimah + Bab 1.1–1.144, belum kitab utuh, upload_order 51. Harakat editorial belum ditinjau ahli; matn belum dicocokkan ulang kata demi kata ke Syamilah/cetakan fisik Khanji dalam audit ini.
+
+## Validasi
+Generator (1.439 file), validate.mjs, dan build --check lulus pada staging gabungan; simulasi overlay delta ke basis e0117cf. Reader halaman geser kanan = berikutnya, kontrol ringkas ‹ 1 dari 4 ›, zoom/landscape, hero teks kecil, populer 5+5, daftar 15/halaman terbaru dulu, footer Syamil Pustaka + penghitung, admin Worker tidak regresi.
