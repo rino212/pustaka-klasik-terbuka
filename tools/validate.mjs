@@ -50,6 +50,14 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
   if (adminCfg.includes('GANTI-DENGAN-URL-WORKER-ANDA')) err('admin/config.yml: base_url tidak boleh kembali ke penanda placeholder');
   if (!adminCfg.includes('base_url: https://pustaka-klasik-terbuka-auth.rino-rinaldi2.workers.dev')) err('admin/config.yml: base_url harus Worker OAuth aktif');
+  const readerJs = readFileSync(join(root, 'assets/reader.js'), 'utf8');
+  if (!readerJs.includes('geser ke kanan')) err('assets/reader.js: mode halaman geser (kanan = berikutnya) harus terpasang');
+  if (!readerJs.includes('pkt-page-')) err('assets/reader.js: posisi halaman per bab/unit harus tersimpan');
+  if (!readerJs.includes('repaginateHook')) err('assets/reader.js: repaginasi huruf/mode/orientasi harus terpasang');
+  const readerCss = readFileSync(join(root, 'assets/reader.css'), 'utf8');
+  if (!readerCss.includes('pinch-zoom')) err('assets/reader.css: pinch zoom tidak boleh diblokir (touch-action pan-y pinch-zoom)');
+  if (!readerCss.includes('.pager')) err('assets/reader.css: bilah halaman Berikutnya/Sebelumnya harus ada');
+  if (buildSrc.includes('user-scalable=no') || buildSrc.includes('maximum-scale')) err('tools/build.mjs: zoom pembaca tidak boleh diblokir');
   const css = readFileSync(join(root, 'assets/styles.css'), 'utf8');
   if (css.includes('.book-body')) err('assets/styles.css: .book-body harus dihapus (kartu katalog satu panel)');
   if (css.includes('.pill')) err('assets/styles.css: .pill status kartu harus dihapus');

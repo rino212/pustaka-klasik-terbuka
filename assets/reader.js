@@ -28,12 +28,13 @@
     });
   }
   document.querySelectorAll('[data-action="font-minus"]').forEach(function (b) {
-    b.addEventListener('click', function () { sizeIdx = Math.max(0, sizeIdx - 1); applySize(); });
+    b.addEventListener('click', function () { sizeIdx = Math.max(0, sizeIdx - 1); applySize(); if (repaginateHook) repaginateHook(); });
   });
   document.querySelectorAll('[data-action="font-plus"]').forEach(function (b) {
-    b.addEventListener('click', function () { sizeIdx = Math.min(sizes.length - 1, sizeIdx + 1); applySize(); });
+    b.addEventListener('click', function () { sizeIdx = Math.min(sizes.length - 1, sizeIdx + 1); applySize(); if (repaginateHook) repaginateHook(); });
   });
   applySize();
+  var repaginateHook = null;
 
   /* Mode bahasa */
   var modeKey = body.getAttribute('data-mode-key');
@@ -46,7 +47,7 @@
   }
   if (modeKey) applyMode(store.get(modeKey, body.getAttribute('data-mode') || 'id'));
   document.querySelectorAll('[data-set-mode]').forEach(function (b) {
-    b.addEventListener('click', function () { applyMode(b.getAttribute('data-set-mode')); });
+    b.addEventListener('click', function () { applyMode(b.getAttribute('data-set-mode')); if (repaginateHook) repaginateHook(); });
   });
 
   /* Panel ikon */
@@ -107,9 +108,155 @@
     });
   });
 
-  /* Garis progres tipis */
+
+  /* Mode halaman geser: teks dibagi halaman nyaman mata; geser ke kanan =
+     halaman berikutnya (kiri-ke-kanan sesuai cara baca Indonesia),
+     geser ke kiri = sebelumnya. Pinch zoom tidak diblokir. */
+  var textEl = document.querySelector('.book .text');
+  var pagerState = null;
+  if (textEl) {
+    var blocks = [];
+    Array.prototype.forEach.call(textEl.children, function (child) {
+      if (child.tagName === 'DIV' && child.children.length) {
+        Array.prototype.forEach.call(child.children, function (c) { blocks.push(c); });
+      } else { blocks.push(child); }
+    });
+    if (blocks.length > 1) {
+      var bookEl = document.querySelector('.book');
+      var headerEls = bookEl.querySelectorAll('.kicker,.chapter-title,.ornament');
+      var endEls = bookEl.querySelectorAll('.endmark,.chapter-nav');
+      var pageKey = 'pkt-page-' + location.pathname.split('/').pop();
+      var pager = document.createElement('nav');
+      pager.className = 'pager';
+      pager.setAttribute('aria-label', 'Navigasi halaman baca');
+      pager.innerHTML = '<button type="button" class="pager-btn" data-page-prev aria-label="Halaman sebelumnya">‹ Sebelumnya</button>' +
+        '<span class="pager-info" aria-live="polite"></span>' +
+        '<button type="button" class="pager-btn" data-page-next aria-label="Halaman berikutnya">Berikutnya ›</button>';
+      bookEl.parentNode.insertBefore(pager, bookEl.nextSibling);
+      var infoEl = pager.querySelector('.pager-info');
+      var prevBtn = pager.querySelector('[data-page-prev]');
+      var nextBtn = pager.querySelector('[data-page-next]');
+
+      function blockWords(el) {
+        var idSpan = el.querySelector('.t-id');
+        var txt = (idSpan ? idSpan.textContent : el.textContent) || '';
+        var n = txt.trim().split(/\s+/).filter(Boolean).length;
+        if (/arabic/.test(el.className)) n = Math.round(n * 1.7); /* huruf Arab besar */
+        return Math.max(n, 1);
+      }
+      function targetWords() {
+        var landscape = innerWidth > innerHeight;
+        var base = Math.round(240 * Math.min(1.5, Math.max(0.65, innerHeight / 760)) * (1.13 / sizes[sizeIdx])); /* huruf lebih besar = lebih sedikit kata per halaman */
+        if (landscape) base = Math.round(base * 1.15); /* kolom lebih lebar */
+        if (body.getAttribute('data-mode') === 'side') base = Math.round(base * 0.62);
+        if (body.getAttribute('data-mode') === 'both') base = Math.round(base * 0.8);
+        return Math.max(110, base);
+      }
+      function paginate() {
+        var target = targetWords(), pages = [], cur = [], sum = 0;
+        blocks.forEach(function (el, i) {
+          var w = blockWords(el);
+          if (cur.length && (sum + w > target || cur.length >= 8)) { pages.push(cur); cur = []; sum = 0; }
+          cur.push(i); sum += w;
+        });
+        if (cur.length) pages.push(cur);
+        return pages;
+      }
+      var pages = paginate();
+      var startBlock = parseInt(store.get(pageKey, '0'), 10) || 0;
+      var page = 0;
+      pages.forEach(function (pg, i) { if (pg.indexOf(startBlock) >= 0) page = i; });
+
+      function render(animateDir) {
+        var inPage = {};
+        pages[page].forEach(function (i) { inPage[i] = true; });
+        blocks.forEach(function (el, i) {
+          if (inPage[i]) { el.removeAttribute('hidden'); el.removeAttribute('aria-hidden'); }
+          else { el.setAttribute('hidden', ''); el.setAttribute('aria-hidden', 'true'); }
+        });
+        headerEls.forEach(function (el) { el.classList.toggle('page-hidden', page !== 0); });
+        endEls.forEach(function (el) { el.classList.toggle('page-hidden', page !== pages.length - 1); });
+        infoEl.textContent = 'Halaman ' + (page + 1) + ' dari ' + pages.length;
+        prevBtn.disabled = page === 0;
+        nextBtn.disabled = page === pages.length - 1;
+        store.set(pageKey, String(pages[page][0]));
+        var barEl = document.querySelector('.progress');
+        if (barEl) barEl.style.width = ((page + 1) / pages.length * 100) + '%';
+        if (animateDir) {
+          textEl.classList.remove('slide-next', 'slide-prev');
+          void textEl.offsetWidth;
+          textEl.classList.add(animateDir > 0 ? 'slide-next' : 'slide-prev');
+        }
+        pagerState = { page: page, total: pages.length };
+      }
+      function go(delta, focusText) {
+        var next = Math.min(pages.length - 1, Math.max(0, page + delta));
+        if (next === page) return;
+        page = next; render(delta);
+        window.scrollTo(0, 0);
+        if (focusText) { var first = blocks[pages[page][0]]; first.setAttribute('tabindex', '-1'); first.focus({ preventScroll: true }); }
+      }
+      prevBtn.addEventListener('click', function () { go(-1, false); });
+      nextBtn.addEventListener('click', function () { go(1, false); });
+
+      /* Geser: kanan = berikutnya, kiri = sebelumnya (permintaan Rino).
+         touch-action pan-y pinch-zoom di CSS menjaga zoom cubit tetap jalan. */
+      var touchX = null, touchY = null;
+      bookEl.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1 || openPanel) { touchX = null; return; }
+        touchX = e.touches[0].clientX; touchY = e.touches[0].clientY;
+      }, { passive: true });
+      bookEl.addEventListener('touchend', function (e) {
+        if (touchX === null || openPanel) return;
+        var dx = e.changedTouches[0].clientX - touchX;
+        var dy = e.changedTouches[0].clientY - touchY;
+        touchX = null;
+        if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.4) go(dx > 0 ? 1 : -1, false);
+      }, { passive: true });
+      /* Seret tetikus di desktop */
+      var mouseX = null;
+      bookEl.addEventListener('pointerdown', function (e) {
+        if (e.pointerType !== 'mouse' || openPanel) return;
+        mouseX = e.clientX;
+      });
+      bookEl.addEventListener('pointerup', function (e) {
+        if (mouseX === null || e.pointerType !== 'mouse') return;
+        var dx = e.clientX - mouseX; mouseX = null;
+        if (Math.abs(dx) > 70 && !String(window.getSelection())) go(dx > 0 ? 1 : -1, false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (openPanel || e.altKey || e.ctrlKey || e.metaKey) return;
+        var tag = (e.target && e.target.tagName) || '';
+        if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+        if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); go(1, true); }
+        else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(-1, true); }
+        else if (e.key === 'Home') { e.preventDefault(); page = 0; render(-1); window.scrollTo(0, 0); }
+        else if (e.key === 'End') { e.preventDefault(); page = pages.length - 1; render(1); window.scrollTo(0, 0); }
+      });
+      /* Repaginasi saat huruf/mode/orientasi berubah, paragraf awal dipertahankan */
+      var resizeTimer = null, lastW = innerWidth, lastH = innerHeight;
+      repaginateHook = function () {
+        var firstBlock = pages[page][0];
+        pages = paginate();
+        pages.forEach(function (pg, i) { if (pg.indexOf(firstBlock) >= 0) page = i; });
+        render(0);
+      };
+      addEventListener('resize', function () {
+        if (Math.abs(innerWidth - lastW) < 40 && Math.abs(innerHeight - lastH) < 40) return;
+        lastW = innerWidth; lastH = innerHeight;
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function () { if (repaginateHook) repaginateHook(); }, 220);
+      });
+      addEventListener('orientationchange', function () {
+        setTimeout(function () { lastW = innerWidth; lastH = innerHeight; if (repaginateHook) repaginateHook(); }, 260);
+      });
+      render(0);
+    }
+  }
+
+  /* Garis progres tipis (hanya bila tanpa mode halaman) */
   var bar = document.querySelector('.progress');
-  if (bar) {
+  if (bar && !pagerState) {
     var ticking = false;
     function update() {
       var max = document.documentElement.scrollHeight - innerHeight;
