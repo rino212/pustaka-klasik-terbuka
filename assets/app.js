@@ -215,12 +215,12 @@ const books = [
     "author": "Anonim (dinisbatkan kepada Barnabas)",
     "collection": "Klasik Dunia",
     "category": "Teks apokrif",
-    "status": "Bab 1–24 dapat dibaca (222 bab)",
+    "status": "Bab 1–28 dapat dibaca (222 bab)",
     "minutes": 900,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
     "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 32,
+    "uploadOrder": 34,
     "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
@@ -380,7 +380,7 @@ const books = [
     "color": "linear-gradient(150deg,#831843,#500724)",
     "description": "Kitab polemik abad ke-8 H menjawab tujuh mas'alah tentang Ahli Kitab dan menetapkan kenabian Muhammad. Bahasa keras penulis diterjemahkan apa adanya dan dipagari syarah: kritik doktrin dan teks historis, bukan vonis, takfir, atau kebencian atas Yahudi dan Nasrani masa kini, bukan izin kekerasan atau diskriminasi. Potongan pilihan berelipsis terbuka dari Muqaddimah sampai fasal penutup (unit 1.1–8.5), belum teks utuh.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 33,
+    "uploadOrder": 35,
     "readUrl": "baca/hidayat-al-hayara-ibnu-qayyim.html",
     "readLabel": "Baca"
   }
