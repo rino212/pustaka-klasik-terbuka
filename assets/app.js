@@ -215,12 +215,12 @@ const books = [
     "author": "Anonim (dinisbatkan kepada Barnabas)",
     "collection": "Klasik Dunia",
     "category": "Teks apokrif",
-    "status": "Bab 1–8 dapat dibaca (222 bab)",
+    "status": "Bab 1–12 dapat dibaca (222 bab)",
     "minutes": 900,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
     "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 24,
+    "uploadOrder": 26,
     "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
@@ -350,6 +350,22 @@ const books = [
     "updatedAt": "2026-12-24",
     "uploadOrder": 25,
     "readUrl": "baca/keutamaan-amal.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "qashash-al-anbiya-ibnu-katsir",
+    "title": "Qashash al-Anbiya",
+    "original": "قصص الأنبياء",
+    "author": "Ibnu Katsir",
+    "collection": "Khazanah Islam",
+    "category": "Kisah Para Nabi",
+    "status": "Contoh pola potongan pilihan — Babak 1 Kisah Adam unit 1–5 dapat dibaca; belum lengkap",
+    "minutes": 90,
+    "color": "linear-gradient(150deg,#92600f,#4a2f05)",
+    "description": "Kisah para nabi dari Adam sampai Isa, diistilahkan dari al-Bidayah wa an-Nihayah, dengan label jujur nash, hadis sahih, hadis dhaif, dan Israiliyat. Contoh pola potongan pilihan Babak 1 Kisah Adam.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 27,
+    "readUrl": "baca/qashash-al-anbiya-ibnu-katsir.html",
     "readLabel": "Baca"
   }
 ];
