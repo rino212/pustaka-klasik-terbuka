@@ -56,7 +56,10 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (!readerJs.includes('repaginateHook')) err('assets/reader.js: repaginasi huruf/mode/orientasi harus terpasang');
   const readerCss = readFileSync(join(root, 'assets/reader.css'), 'utf8');
   if (!readerCss.includes('pinch-zoom')) err('assets/reader.css: pinch zoom tidak boleh diblokir (touch-action pan-y pinch-zoom)');
-  if (!readerCss.includes('.pager')) err('assets/reader.css: bilah halaman Berikutnya/Sebelumnya harus ada');
+  if (!readerCss.includes('.pager')) err('assets/reader.css: bilah halaman simbol ‹ › harus ada');
+  if (readerJs.includes('‹ Sebelumnya') || readerJs.includes('Berikutnya ›')) err('assets/reader.js: tombol halaman harus simbol ‹ › saja, tanpa kata Sebelumnya/Berikutnya');
+  if (!readerJs.includes('>‹</button>') || !readerJs.includes('>›</button>')) err('assets/reader.js: tombol halaman simbol ‹ dan › harus ada');
+  if (readerJs.includes("'Halaman ' + (page + 1)")) err('assets/reader.js: indikator halaman harus ringkas 1 dari 4 tanpa kata Halaman');
   if (buildSrc.includes('user-scalable=no') || buildSrc.includes('maximum-scale')) err('tools/build.mjs: zoom pembaca tidak boleh diblokir');
   const css = readFileSync(join(root, 'assets/styles.css'), 'utf8');
   if (css.includes('.book-body')) err('assets/styles.css: .book-body harus dihapus (kartu katalog satu panel)');

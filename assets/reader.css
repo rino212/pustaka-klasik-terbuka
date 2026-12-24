@@ -128,16 +128,16 @@ body[data-mode="id"] .matn-arabic{display:none}
 .book .text{touch-action:pan-y pinch-zoom}
 .page-hidden{display:none!important}
 .pager{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 4.1rem);z-index:49;
-  display:flex;align-items:center;gap:.4rem;padding:.3rem .45rem;border-radius:999px;background:var(--bar);
+  display:flex;align-items:center;gap:.15rem;padding:.18rem .3rem;border-radius:999px;background:var(--bar);
   backdrop-filter:blur(14px);border:1px solid var(--hair);box-shadow:var(--shadow);
   font-family:ui-sans-serif,system-ui,sans-serif;max-width:calc(100vw - 1rem)}
-.pager-btn{border:0;background:transparent;color:var(--teal);font:inherit;font-weight:700;font-size:.86rem;
-  padding:.55rem .8rem;border-radius:999px;cursor:pointer;min-height:44px;white-space:nowrap}
+.pager-btn{border:0;background:transparent;color:var(--teal);font:inherit;font-weight:700;font-size:1.35rem;line-height:1;
+  padding:.3rem .65rem;border-radius:999px;cursor:pointer;min-height:40px;min-width:40px;white-space:nowrap}
 .pager-btn:hover:not(:disabled){background:color-mix(in srgb,var(--teal) 12%,transparent)}
 .pager-btn:disabled{color:var(--faint);cursor:default}
 .pager-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.pager-info{color:var(--muted);font-size:.84rem;font-weight:600;white-space:nowrap;padding:0 .2rem}
-.book{padding-bottom:11.5rem}
+.pager-info{color:var(--muted);font-size:.82rem;font-weight:600;white-space:nowrap;padding:0 .2rem}
+.book{padding-bottom:10.5rem}
 @keyframes slide-next{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
 @keyframes slide-prev{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
 .text.slide-next{animation:slide-next .3s ease}

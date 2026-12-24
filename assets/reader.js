@@ -129,9 +129,9 @@
       var pager = document.createElement('nav');
       pager.className = 'pager';
       pager.setAttribute('aria-label', 'Navigasi halaman baca');
-      pager.innerHTML = '<button type="button" class="pager-btn" data-page-prev aria-label="Halaman sebelumnya">‹ Sebelumnya</button>' +
+      pager.innerHTML = '<button type="button" class="pager-btn" data-page-prev aria-label="Halaman sebelumnya">‹</button>' +
         '<span class="pager-info" aria-live="polite"></span>' +
-        '<button type="button" class="pager-btn" data-page-next aria-label="Halaman berikutnya">Berikutnya ›</button>';
+        '<button type="button" class="pager-btn" data-page-next aria-label="Halaman berikutnya">›</button>';
       bookEl.parentNode.insertBefore(pager, bookEl.nextSibling);
       var infoEl = pager.querySelector('.pager-info');
       var prevBtn = pager.querySelector('[data-page-prev]');
@@ -176,7 +176,7 @@
         });
         headerEls.forEach(function (el) { el.classList.toggle('page-hidden', page !== 0); });
         endEls.forEach(function (el) { el.classList.toggle('page-hidden', page !== pages.length - 1); });
-        infoEl.textContent = 'Halaman ' + (page + 1) + ' dari ' + pages.length;
+        infoEl.textContent = (page + 1) + ' dari ' + pages.length;
         prevBtn.disabled = page === 0;
         nextBtn.disabled = page === pages.length - 1;
         store.set(pageKey, String(pages[page][0]));
