@@ -215,12 +215,12 @@ const books = [
     "author": "Anonim (dinisbatkan kepada Barnabas)",
     "collection": "Klasik Dunia",
     "category": "Teks apokrif",
-    "status": "Bab 1–208 dapat dibaca (222 bab)",
+    "status": "Bab 1–220 dapat dibaca (222 bab)",
     "minutes": 900,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
     "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 76,
+    "uploadOrder": 78,
     "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
@@ -414,6 +414,22 @@ const books = [
     "updatedAt": "2026-12-24",
     "uploadOrder": 77,
     "readUrl": "baca/hayy-ibn-yaqzhan-ibnu-thufail.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "matsnawi-rumi",
+    "title": "Matsnawi Ma'nawi",
+    "original": "مثنوی معنوی",
+    "author": "Jalaluddin Rumi",
+    "collection": "Khazanah Islam",
+    "category": "Tasawuf dan Sastra Persia",
+    "status": "Contoh pola: Muqaddimah dan Daftar 1 bait 1–77 dapat dibaca; belum lengkap, kelanjutan menunggu keputusan",
+    "minutes": 25,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Puisi pengajaran berbahasa Persia dalam enam daftar (sekitar 25.632 bait menurut edisi Nicholson), dibuka muqaddimah prosa Arab dan Ney-nama tentang seruling yang terpisah dari rumpunnya. Contoh pola ini baru memuat muqaddimah Daftar 1 (elipsis terbuka pada pujian Husamuddin) dan bait 1–77: teks asli Persia ditampilkan per bait, terjemahan Indonesia tulisan baru proyek, syarah berimbang dengan pagar tasawuf — bukan fatwa, bukan vonis takfir, mimpi bukan dalil hukum, doa bukan pengganti ikhtiar medis. Belum lengkap: kelanjutan (Daftar 1 bertahap, pilihan kisah tematik bukan utuh, atau utuh jangka panjang) menunggu keputusan.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 79,
+    "readUrl": "baca/matsnawi-rumi.html",
     "readLabel": "Baca"
   }
 ];
