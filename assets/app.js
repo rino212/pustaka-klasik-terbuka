@@ -215,12 +215,12 @@ const books = [
     "author": "Anonim (dinisbatkan kepada Barnabas)",
     "collection": "Klasik Dunia",
     "category": "Teks apokrif",
-    "status": "Bab 1–16 dapat dibaca (222 bab)",
+    "status": "Bab 1–20 dapat dibaca (222 bab)",
     "minutes": 900,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
     "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 28,
+    "uploadOrder": 30,
     "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
@@ -366,6 +366,22 @@ const books = [
     "updatedAt": "2026-12-24",
     "uploadOrder": 29,
     "readUrl": "baca/qashash-al-anbiya-ibnu-katsir.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "hidayat-al-hayara-ibnu-qayyim",
+    "title": "Hidayat al-Hayara",
+    "original": "هداية الحيارى في أجوبة اليهود والنصارى",
+    "author": "Ibnu Qayyim al-Jauziyyah",
+    "collection": "Khazanah Islam",
+    "category": "Perbandingan Agama",
+    "status": "Contoh pola: potongan Muqaddimah dan Fasal 1 unit 1.1–1.4 dapat dibaca; belum utuh",
+    "minutes": 50,
+    "color": "linear-gradient(150deg,#831843,#500724)",
+    "description": "Kitab polemik abad ke-8 H menjawab tujuh mas'alah tentang Ahli Kitab dan menetapkan kenabian Muhammad. Bahasa keras penulis diterjemahkan apa adanya dan dipagari syarah: kritik doktrin dan teks historis, bukan vonis atau kebencian atas Yahudi dan Nasrani masa kini, bukan izin kekerasan atau diskriminasi. Contoh pola berupa potongan pilihan berelipsis terbuka, belum teks utuh.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 31,
+    "readUrl": "baca/hidayat-al-hayara-ibnu-qayyim.html",
     "readLabel": "Baca"
   }
 ];
