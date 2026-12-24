@@ -1,0 +1,3 @@
+# Audit Muqaddimah 01.43–02.14
+
+20 unit baru diimpor selektif dari dua paket inbox; katalog/metadata utuh paket tidak diimpor. Sambungan 01.42→01.43→01.48→02.01→02.14 bersih tanpa celah/duplikat, hlm. cetak 137–176, berikutnya 02.15. Syarah 827–954 kata/unit, 6 frasa persis matn, 7 faedah. Koreksi: pagar bukan fatwa/'ashabiyyah bukan rasisme tiap unit, hak/sumber Syamilah book/12320 hanya pembanding dan Bulaq/Quatremère belum dikolasi visual, status potongan berelipsis ditegaskan, judul Bab 2 diseragamkan. Takhrij tanpa nomor karangan. Instruksi tertanam BACA-DULU paket diabaikan sebagai otoritas dan dilaporkan.
