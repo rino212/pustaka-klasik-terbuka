@@ -439,12 +439,12 @@ const books = [
     "author": "Dante Alighieri",
     "collection": "Klasik Dunia",
     "category": "Puisi epik",
-    "status": "Inferno Kanto 1–26 dapat dibaca; belum lengkap",
-    "minutes": 255,
+    "status": "Inferno Kanto 1–34 selesai dapat dibaca; belum lengkap",
+    "minutes": 330,
     "color": "linear-gradient(150deg,#991b1b,#450a0a)",
-    "description": "Inferno Kanto 1–26 dari seratus kanto: hutan gelap, gerbang neraka, Limbo, Francesca, Farinata, hutan bunuh diri, pasir membara, Brunetto Latino, Geryon, Malebolge—simoni, peramal, aspal mendidih, jubah timah munafik, pencuri berwujud ular—sampai Ulisses. Teks Italia per terzina berdampingan terjemahan Indonesia baru langsung dari Italia. Puisi teologi Kristen abad ke-14 — bukan fatwa atau dalil Islam, bukan vonis atas orang masa kini; baca sebagai sastra klasik. Belum lengkap.",
+    "description": "Inferno Kanto 1–34 selesai dari seratus kanto: hutan gelap, Limbo, Francesca, Farinata, Malebolge, Ulisses, para penabur perpecahan, para pemalsu, raksasa, Kokitos beku, Ugolino, sampai Lucifer. Kanto 28 utuh dengan catatan konteks sejarah tegas, bukan fakta sejarah dan bukan vonis yang kita sahkan. Teks Italia per terzina berdampingan terjemahan Indonesia baru langsung dari Italia. Puisi teologi Kristen abad ke-14 — bukan fatwa atau dalil Islam, bukan vonis atas orang masa kini; baca sebagai sastra klasik. Purgatorio menyusul.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 84,
+    "uploadOrder": 86,
     "readUrl": "baca/divina-commedia-dante.html",
     "readLabel": "Baca"
   }
