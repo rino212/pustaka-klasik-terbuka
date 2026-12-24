@@ -215,12 +215,12 @@ const books = [
     "author": "Anonim (dinisbatkan kepada Barnabas)",
     "collection": "Klasik Dunia",
     "category": "Teks apokrif",
-    "status": "Bab 1–184 dapat dibaca (222 bab)",
+    "status": "Bab 1–196 dapat dibaca (222 bab)",
     "minutes": 900,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
     "description": "Kitab 222 bab dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
     "updatedAt": "2026-12-24",
-    "uploadOrder": 72,
+    "uploadOrder": 74,
     "readUrl": "baca/injil-barnabas.html",
     "readLabel": "Baca"
   },
@@ -398,6 +398,22 @@ const books = [
     "updatedAt": "2026-12-24",
     "uploadOrder": 73,
     "readUrl": "baca/al-fisal-ibnu-hazm.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "hayy-ibn-yaqzhan-ibnu-thufail",
+    "title": "Hayy ibn Yaqzhan",
+    "original": "حي بن يقظان",
+    "author": "Ibnu Thufail al-Andalusi",
+    "collection": "Khazanah Islam",
+    "category": "Filsafat dan Tasawuf",
+    "status": "Contoh pola: Muqaddimah dan Bagian 1.1–1.4 dapat dibaca (5 unit dari peta ±34 unit)",
+    "minutes": 45,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Novel filsafat alegoris: anak yang tumbuh sendirian di pulau khatulistiwa diasuh rusa, lalu dengan pengamatan dan akal menaiki tangga pengetahuan alam, jiwa, dan Pencipta. Argumen akal, fitrah, wahyu, dan musyahadah disajikan apa adanya dan ditanggapi berimbang; kisah ini alegori, bukan fakta sejarah atau sains, dan bukan fatwa. Contoh pola 5 unit.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 75,
+    "readUrl": "baca/hayy-ibn-yaqzhan-ibnu-thufail.html",
     "readLabel": "Baca"
   }
 ];
