@@ -59,6 +59,10 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   const readerCss = readFileSync(join(root, 'assets/reader.css'), 'utf8');
   if (!readerCss.includes('pinch-zoom')) err('assets/reader.css: pinch zoom tidak boleh diblokir (touch-action pan-y pinch-zoom)');
   if (!readerCss.includes('.pager')) err('assets/reader.css: bilah halaman simbol ‹ › harus ada');
+  if (!readerCss.includes('.text{font-size:var(--reader-size);line-height:1.92;text-align:justify')) err('assets/reader.css: teks bacaan harus rata kiri-kanan (justify)');
+  if (readerCss.includes('.text{text-align:left')) err('assets/reader.css: teks bacaan mobile tidak boleh rata kiri');
+  if (!readerCss.includes('.toc-lead{text-align:justify')) err('assets/reader.css: pengantar daftar isi harus rata kiri-kanan');
+  if (!readerCss.includes('.hadith-arabic{') || !readerCss.includes('direction:rtl;text-align:justify')) err('assets/reader.css: teks Arab RTL harus rata kiri-kanan wajar');
   if (readerJs.includes('‹ Sebelumnya') || readerJs.includes('Berikutnya ›')) err('assets/reader.js: tombol halaman harus simbol ‹ › saja, tanpa kata Sebelumnya/Berikutnya');
   if (!readerJs.includes('>‹</button>') || !readerJs.includes('>›</button>')) err('assets/reader.js: tombol halaman simbol ‹ dan › harus ada');
   if (readerJs.includes("'Halaman ' + (page + 1)")) err('assets/reader.js: indikator halaman harus ringkas 1 dari 4 tanpa kata Halaman');

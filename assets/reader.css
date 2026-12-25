@@ -52,12 +52,12 @@ body[data-mode="side"] .t-en .speaker{display:none}
 .chapter-nav .next{text-align:right;margin-left:auto}
 .chapter-nav small{display:block;color:var(--faint);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.66rem;margin-bottom:.25rem}
 /* Hadis */
-.hadith-arabic{font-family:"Scheherazade New",serif;font-size:var(--arab-size);line-height:2.15;text-align:right;margin:0 0 2rem}
+.hadith-arabic{font-family:"Scheherazade New",serif;font-size:var(--arab-size);line-height:2.15;direction:rtl;text-align:justify;margin:0 0 2rem}
 .hadith-translation{margin:0}
 body[data-mode="arab"] .hadith-translation{display:none}
 body[data-mode="id"] .hadith-arabic{display:none}
 /* Matn prosa (Ta'lim al-Muta'allim) */
-.matn-arabic{font-family:"Scheherazade New",serif;font-size:var(--arab-size);line-height:2.15;text-align:right;margin:0 0 1.4rem}
+.matn-arabic{font-family:"Scheherazade New",serif;font-size:var(--arab-size);line-height:2.15;direction:rtl;text-align:justify;margin:0 0 1.4rem}
 .matn-translation{margin:0 0 1.4rem}
 body[data-mode="arab"] .matn-translation{display:none}
 body[data-mode="id"] .matn-arabic{display:none}
@@ -85,7 +85,7 @@ body[data-mode="id"] .matn-arabic{display:none}
 .panel .grab{width:44px;height:4px;border-radius:99px;background:var(--hair);margin:0 auto 1rem}
 .panel h2{font-family:Georgia,serif;font-weight:500;font-size:1.35rem;margin:.1rem 0 .8rem}
 .panel h3{font-size:.95rem;margin:1.2rem 0 .35rem}
-.panel p,.panel li{color:color-mix(in srgb,var(--ink) 86%,var(--muted))}
+.panel p,.panel li{text-align:justify;hyphens:auto;color:color-mix(in srgb,var(--ink) 86%,var(--muted))}
 .panel .close{position:absolute;top:.8rem;right:.8rem;width:44px;height:44px;border:0;border-radius:50%;
   background:transparent;color:var(--muted);font-size:1.25rem;cursor:pointer}
 .panel .close:hover{color:var(--teal)}
@@ -101,7 +101,7 @@ body[data-mode="id"] .matn-arabic{display:none}
 .glossary h3{margin:0 0 .2rem}
 .glossary p{margin:0}
 /* Daftar isi */
-.toc-lead{text-align:center;font-style:italic;color:var(--muted);max-width:34rem;margin:0 auto 2.8rem;line-height:1.8}
+.toc-lead{text-align:justify;hyphens:auto;font-style:italic;color:var(--muted);max-width:34rem;margin:0 auto 2.8rem;line-height:1.8}
 .toc{list-style:none;margin:0;padding:0}
 .toc li{border-bottom:1px solid color-mix(in srgb,var(--hair) 70%,transparent)}
 .toc a,.toc .soon{display:flex;align-items:baseline;gap:1.1rem;padding:1.05rem .2rem;text-decoration:none;color:var(--ink)}
@@ -114,7 +114,7 @@ body[data-mode="id"] .matn-arabic{display:none}
 @media(max-width:900px){.para::before{display:none}}
 @media(max-width:760px){
   body[data-mode="side"] .para{grid-template-columns:minmax(0,1fr);gap:.45rem}
-  .text{text-align:left;hyphens:none}
+  .text{text-align:justify;hyphens:auto}
   .para + .para{text-indent:1.35em}
   .para.quote{margin-inline:.6em}
   .icon-btn{width:42px;height:42px}
