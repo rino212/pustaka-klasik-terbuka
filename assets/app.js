@@ -479,6 +479,22 @@ const books = [
     "uploadOrder": 120,
     "readUrl": "baca/etika-nikomakea-aristoteles.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "seni-perang-sunzi",
+    "title": "Seni Perang",
+    "original": "孫子兵法",
+    "author": "Sunzi (Sun Tzu)",
+    "collection": "Klasik Dunia",
+    "category": "Strategi klasik",
+    "status": "Contoh pola — Bab 1 dapat dibaca, Bab 2–13 belum dimuat",
+    "minutes": 10,
+    "color": "linear-gradient(150deg,#7f1d1d,#1c1917)",
+    "description": "Contoh pola Bab 1 Perhitungan Awal dapat dibaca: perang sebagai urusan besar negara, lima hal (Jalan, Langit, Bumi, Panglima, Hukum), tujuh perbandingan, daya keadaan, jalan penipuan, dan perhitungan balairung sebelum bertempur. Terjemahan Indonesia langsung dari teks Tionghoa klasik 孫子兵法 berdampingan aksaranya, Calthrop 1908 pembanding sejajar dengan kelemahannya dinyatakan terbuka, Giles 1910 tidak disalin karena hak Indonesia sampai akhir 2028. Teks strategi militer Tiongkok kuno disajikan sebagai karya klasik sejarah/filsafat strategi, bukan panduan kekerasan masa kini. Bab 2–13 belum dimuat.",
+    "updatedAt": "2026-12-25",
+    "uploadOrder": 121,
+    "readUrl": "baca/seni-perang-sunzi.html",
+    "readLabel": "Baca"
   }
 ];
 
