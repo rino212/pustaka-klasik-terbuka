@@ -495,6 +495,22 @@ const books = [
     "uploadOrder": 121,
     "readUrl": "baca/seni-perang-sunzi.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "mukhtashar-shahih-al-bukhari",
+    "title": "Mukhtashar Shahih al-Bukhari",
+    "original": "التجريد الصريح لأحاديث الجامع الصحيح",
+    "author": "az-Zabidi",
+    "collection": "Khazanah Islam",
+    "category": "Hadis",
+    "status": "Muqaddimah + hadis 1–620 dapat dibaca",
+    "minutes": 620,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Ringkasan Shahih al-Bukhari karya Zainuddin Ahmad bin Ahmad bin ‘Abdul Lathif asy-Syarji az-Zabidi (wafat 893 H), selesai disusun 889 H: hadis-hadis Shahih al-Bukhari disaring tanpa pengulangan (sekitar 2.230 hadis), sanad dibuang tinggal sahabat perawi, hadis maqthu‘/mu‘allaq dan kabar sahabat umumnya dibuang az-Zabidi. Ini karya az-Zabidi, bukan Shahih al-Bukhari utuh. Edisi proyek tanpa syarah: teks Arab berharakat editorial, terjemahan Indonesia tulisan baru, dan audit ringkas terpisah berlabel bukan bagian kitab. Muqaddimah dan hadis 1–620 dapat dibaca.",
+    "updatedAt": "2026-12-25",
+    "uploadOrder": 122,
+    "readUrl": "baca/mukhtashar-shahih-al-bukhari.html",
+    "readLabel": "Baca"
   }
 ];
 
