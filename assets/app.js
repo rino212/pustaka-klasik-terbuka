@@ -503,12 +503,12 @@ const books = [
     "author": "az-Zabidi",
     "collection": "Khazanah Islam",
     "category": "Hadis",
-    "status": "Muqaddimah + hadis 1–1420 dapat dibaca",
-    "minutes": 1420,
+    "status": "Selesai — Muqaddimah + hadis 1–2.254 dapat dibaca",
+    "minutes": 2254,
     "color": "linear-gradient(150deg,#7c2d12,#431407)",
-    "description": "Ringkasan Shahih al-Bukhari karya Zainuddin Ahmad bin Ahmad bin ‘Abdul Lathif asy-Syarji az-Zabidi (wafat 893 H), selesai disusun 889 H: hadis-hadis Shahih al-Bukhari disaring tanpa pengulangan (sekitar 2.230 hadis), sanad dibuang tinggal sahabat perawi, hadis maqthu‘/mu‘allaq dan kabar sahabat umumnya dibuang az-Zabidi. Ini karya az-Zabidi, bukan Shahih al-Bukhari utuh. Edisi proyek tanpa syarah: teks Arab berharakat editorial, terjemahan Indonesia tulisan baru, dan audit ringkas terpisah berlabel bukan bagian kitab. Muqaddimah dan hadis 1–1420 dapat dibaca.",
+    "description": "Ringkasan Shahih al-Bukhari karya Zainuddin Ahmad bin Ahmad bin ‘Abdul Lathif asy-Syarji az-Zabidi (wafat 893 H), selesai disusun 889 H: hadis-hadis Shahih al-Bukhari disaring tanpa pengulangan (2.254 hadis pada edisi ar-Risalah), sanad dibuang tinggal sahabat perawi, hadis maqthu‘/mu‘allaq dan kabar sahabat umumnya dibuang az-Zabidi. Ini karya az-Zabidi, bukan Shahih al-Bukhari utuh. Edisi proyek tanpa syarah: teks Arab berharakat editorial, terjemahan Indonesia tulisan baru, dan audit ringkas terpisah berlabel bukan bagian kitab. Muqaddimah dan hadis 1–2.254 dapat dibaca; kitab tamat.",
     "updatedAt": "2026-12-25",
-    "uploadOrder": 124,
+    "uploadOrder": 126,
     "readUrl": "baca/mukhtashar-shahih-al-bukhari.html",
     "readLabel": "Baca"
   },
@@ -526,6 +526,22 @@ const books = [
     "updatedAt": "2026-12-25",
     "uploadOrder": 125,
     "readUrl": "baca/analek-konfusius.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "al-muwaththa",
+    "title": "al-Muwaththa' Imam Malik",
+    "original": "الموطأ",
+    "author": "Imam Malik",
+    "collection": "Khazanah Islam",
+    "category": "Hadis",
+    "status": "Kitab 1 Waktu-Waktu Salat, riwayat 1–30 dapat dibaca",
+    "minutes": 30,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Kitab hadis-fikih Imam Malik bin Anas (wafat 179 H) riwayat Yahya bin Yahya al-Laitsi: hadis marfu' berdampingan dengan atsar sahabat dan tabi'in, balagh, ucapan Imam Malik, dan 'amal penduduk Madinah, tersusun dalam 61 kitab. Bukan kitab hadis murni dan bukan semuanya sabda Nabi; jenis tiap riwayat dinyatakan jujur di audit. Edisi proyek tanpa syarah: teks Arab berharakat editorial dengan sanad lengkap, terjemahan Indonesia tulisan baru, dan audit ringkas terpisah berlabel bukan bagian kitab. Kitab 1 Waktu-Waktu Salat, riwayat 1–30 dapat dibaca.",
+    "updatedAt": "2026-12-25",
+    "uploadOrder": 127,
+    "readUrl": "baca/al-muwaththa.html",
     "readLabel": "Baca"
   }
 ];
