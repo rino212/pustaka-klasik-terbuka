@@ -4,8 +4,8 @@
  "author_name": "Zainuddin Ahmad bin Ahmad bin ‘Abdul Lathif asy-Syarji az-Zabidi",
  "category": "Hadis",
  "collection": "Khazanah Islam",
- "completed": false,
- "description": "Ringkasan Shahih al-Bukhari karya Zainuddin Ahmad bin Ahmad bin ‘Abdul Lathif asy-Syarji az-Zabidi (wafat 893 H), selesai disusun 889 H: hadis-hadis Shahih al-Bukhari disaring tanpa pengulangan (sekitar 2.230 hadis), sanad dibuang tinggal sahabat perawi, hadis maqthu‘/mu‘allaq dan kabar sahabat umumnya dibuang az-Zabidi. Ini karya az-Zabidi, bukan Shahih al-Bukhari utuh. Edisi proyek tanpa syarah: teks Arab berharakat editorial, terjemahan Indonesia tulisan baru, dan audit ringkas terpisah berlabel bukan bagian kitab.",
+ "completed": true,
+ "description": "Ringkasan Shahih al-Bukhari karya Zainuddin Ahmad bin Ahmad bin ‘Abdul Lathif asy-Syarji az-Zabidi (wafat 893 H), selesai disusun 889 H: hadis-hadis Shahih al-Bukhari disaring tanpa pengulangan (2.254 hadis pada edisi ar-Risalah), sanad dibuang tinggal sahabat perawi, hadis maqthu‘/mu‘allaq dan kabar sahabat umumnya dibuang az-Zabidi. Ini karya az-Zabidi, bukan Shahih al-Bukhari utuh. Edisi proyek tanpa syarah: teks Arab berharakat editorial, terjemahan Indonesia tulisan baru, dan audit ringkas terpisah berlabel bukan bagian kitab.",
  "fasals": [
   {
    "id": "ZAB-00",
@@ -433,11 +433,256 @@
    "status": "Dapat dibaca",
    "title_arabic": "كتاب أحاديث الأنبياء",
    "title_id": "Kitab 60 — Hadis-Hadis Para Nabi (Kitab Ahadits al-Anbiya’)"
+  },
+  {
+   "id": "ZAB-61",
+   "number": 61,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب المناقب",
+   "title_id": "Kitab 61 — Keutamaan-Keutamaan (Kitab al-Manaqib)"
+  },
+  {
+   "id": "ZAB-62",
+   "number": 62,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب فضائل الصحابة",
+   "title_id": "Kitab 62 — Keutamaan Para Sahabat (Kitab Fadhail ash-Shahabah)"
+  },
+  {
+   "id": "ZAB-63",
+   "number": 63,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب مناقب الأنصار",
+   "title_id": "Kitab 63 — Keutamaan Kaum Anshar (Kitab Manaqib al-Anshar)"
+  },
+  {
+   "id": "ZAB-64",
+   "number": 64,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب المغازي",
+   "title_id": "Kitab 64 — Ekspedisi-Ekspedisi (Kitab al-Maghazi)"
+  },
+  {
+   "id": "ZAB-65",
+   "number": 65,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب التفسير",
+   "title_id": "Kitab 65 — Tafsir (Kitab at-Tafsir)"
+  },
+  {
+   "id": "ZAB-66",
+   "number": 66,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب فضائل القرآن",
+   "title_id": "Kitab 66 — Keutamaan-Keutamaan al-Qur’an (Kitab Fadhail al-Qur’an)"
+  },
+  {
+   "id": "ZAB-67",
+   "number": 67,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب النكاح",
+   "title_id": "Kitab 67 — Nikah (Kitab an-Nikah)"
+  },
+  {
+   "id": "ZAB-68",
+   "number": 68,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الطلاق",
+   "title_id": "Kitab 68 — Talak (Kitab ath-Thalaq)"
+  },
+  {
+   "id": "ZAB-69",
+   "number": 69,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب النفقات",
+   "title_id": "Kitab 69 — Nafkah-Nafkah (Kitab an-Nafaqat)"
+  },
+  {
+   "id": "ZAB-70",
+   "number": 70,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الأطعمة",
+   "title_id": "Kitab 70 — Makanan-Makanan (Kitab al-Ath‘imah)"
+  },
+  {
+   "id": "ZAB-71",
+   "number": 71,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب العقيقة",
+   "title_id": "Kitab 71 — Aqiqah (Kitab al-‘Aqiqah)"
+  },
+  {
+   "id": "ZAB-72",
+   "number": 72,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الذبائح",
+   "title_id": "Kitab 72 — Sembelihan (Kitab adz-Dzaba’ih)"
+  },
+  {
+   "id": "ZAB-73",
+   "number": 73,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الأضاحي",
+   "title_id": "Kitab 73 — Kurban (Kitab al-Adhahi)"
+  },
+  {
+   "id": "ZAB-74",
+   "number": 74,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الأشربة",
+   "title_id": "Kitab 74 — Minuman-Minuman (Kitab al-Asyribah)"
+  },
+  {
+   "id": "ZAB-75",
+   "number": 75,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب المرضى",
+   "title_id": "Kitab 75 — Orang-Orang Sakit (Kitab al-Mardha)"
+  },
+  {
+   "id": "ZAB-76",
+   "number": 76,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الطب",
+   "title_id": "Kitab 76 — Pengobatan (Kitab ath-Thibb)"
+  },
+  {
+   "id": "ZAB-77",
+   "number": 77,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب اللباس",
+   "title_id": "Kitab 77 — Pakaian (Kitab al-Libas)"
+  },
+  {
+   "id": "ZAB-78",
+   "number": 78,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الأدب",
+   "title_id": "Kitab 78 — Adab (Kitab al-Adab)"
+  },
+  {
+   "id": "ZAB-79",
+   "number": 79,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الاستئذان",
+   "title_id": "Kitab 79 — Meminta Izin (Kitab al-Isti’dzan)"
+  },
+  {
+   "id": "ZAB-80",
+   "number": 80,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الدعوات",
+   "title_id": "Kitab 80 — Doa-Doa (Kitab ad-Da‘awat)"
+  },
+  {
+   "id": "ZAB-81",
+   "number": 81,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الرقاق",
+   "title_id": "Kitab 81 — Kelembutan Hati (Kitab ar-Riqaq)"
+  },
+  {
+   "id": "ZAB-82",
+   "number": 82,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب القدر",
+   "title_id": "Kitab 82 — Takdir (Kitab al-Qadar)"
+  },
+  {
+   "id": "ZAB-83",
+   "number": 83,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الأيمان والنذور",
+   "title_id": "Kitab 83 — Sumpah dan Nazar (Kitab al-Ayman wa an-Nudzur)"
+  },
+  {
+   "id": "ZAB-84",
+   "number": 84,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب كفارات الأيمان",
+   "title_id": "Kitab 84 — Kafarat Sumpah (Kitab Kaffarat al-Ayman)"
+  },
+  {
+   "id": "ZAB-85",
+   "number": 85,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الفرائض",
+   "title_id": "Kitab 85 — Pembagian Waris (Kitab al-Fara’idh)"
+  },
+  {
+   "id": "ZAB-86",
+   "number": 86,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الحدود",
+   "title_id": "Kitab 86 — Hudud (Kitab al-Hudud)"
+  },
+  {
+   "id": "ZAB-87",
+   "number": 87,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب المحاربين",
+   "title_id": "Kitab 87 — Orang-Orang yang Memerangi (Kitab al-Muharibin)"
+  },
+  {
+   "id": "ZAB-88",
+   "number": 88,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الديات",
+   "title_id": "Kitab 88 — Diyat (Kitab ad-Diyat)"
+  },
+  {
+   "id": "ZAB-89",
+   "number": 89,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب استتابة المرتدين",
+   "title_id": "Kitab 89 — Meminta Tobat Orang Murtad (Kitab Istitabat al-Murtaddin)"
+  },
+  {
+   "id": "ZAB-90",
+   "number": 90,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب التعبير",
+   "title_id": "Kitab 90 — Takbir Mimpi (Kitab at-Ta‘bir)"
+  },
+  {
+   "id": "ZAB-91",
+   "number": 91,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الفتن",
+   "title_id": "Kitab 91 — Fitnah-Fitnah (Kitab al-Fitan)"
+  },
+  {
+   "id": "ZAB-92",
+   "number": 92,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الأحكام",
+   "title_id": "Kitab 92 — Hukum-Hukum (Kitab al-Ahkam)"
+  },
+  {
+   "id": "ZAB-93",
+   "number": 93,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب التمني",
+   "title_id": "Kitab 93 — Mengharapkan (Kitab at-Tamanni)"
+  },
+  {
+   "id": "ZAB-94",
+   "number": 94,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب الاعتصام بالكتاب والسنة",
+   "title_id": "Kitab 94 — Berpegang pada Kitab dan Sunnah (Kitab al-I‘tisham bi al-Kitab wa as-Sunnah)"
+  },
+  {
+   "id": "ZAB-95",
+   "number": 95,
+   "status": "Dapat dibaca",
+   "title_arabic": "كتاب التوحيد",
+   "title_id": "Kitab 95 — Tauhid (Kitab at-Tauhid)"
   }
  ],
  "id": "mukhtashar-shahih-al-bukhari",
  "license": "Lisensi terjemahan dan audit menunggu keputusan proyek. Teks Arab az-Zabidi (wafat 893 H) domain publik; tahqiq, penomoran, dan catatan editor modern hanya rujukan pembandingan.",
- "next_label": "Hadis 1421",
+ "next_label": "Selesai",
  "pure_text_edition": true,
  "quality_label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
@@ -448,7 +693,7 @@
  "source_name": "at-Tajrid ash-Sharih li-Ahadith al-Jami‘ ash-Shahih, i‘tina’ Hasan ‘Abdul Mun‘im Syalbi & Kisra Shalih al-‘Ali, Mu’assasah ar-Risalah cet. 1, 1430 H/2009 M (Syamilah book/96283)",
  "source_reference": "Acuan redaksi dan penomoran hadis cetakan ar-Risalah (Syamilah book/96283); penomoran edisi lain dapat berbeda karena pentahqiq menambah hadis naskah. Nomor Shahih al-Bukhari sesudah tiap hadis adalah aparat elektronik, dicatat di audit proyek, bukan isi kitab. Judul bab tambahan pentahqiq tidak dimasukkan; az-Zabidi hanya menyebut nama kitab. Zawaid ad-Daghistani yang ditambah versi elektronik tidak dimasukkan sebagai isi az-Zabidi. Pembanding transkripsi Bukhari-Pedia.",
  "source_url": "https://shamela.ws/book/96283",
- "status": "Muqaddimah + hadis 1–1420 dapat dibaca (dari ±2.230 hadis; kitab belum selesai)",
+ "status": "Selesai — Muqaddimah + hadis 1–2.254 dapat dibaca (kitab tamat)",
  "title": "Mukhtashar Shahih al-Bukhari (at-Tajrid ash-Sharih)",
  "title_arabic": "التجريد الصريح لأحاديث الجامع الصحيح",
  "title_id": "Mukhtashar Shahih al-Bukhari (at-Tajrid ash-Sharih)",
