@@ -1,0 +1,290 @@
+{
+ "author_name": "Konfusius (Kongzi) dan murid-muridnya",
+ "book_id": "analek-konfusius",
+ "book_slug": "analek-konfusius",
+ "collection": "Klasik Dunia",
+ "colophon": "Teks Tionghoa berasal dari 論語 (Lunyu), dibaca langsung pada Project Gutenberg #4094, The Chinese Classics — Volume 1: Confucian Analects, https://www.gutenberg.org/cache/epub/4094/pg4094.txt, yang memuat aksara Tionghoa berdampingan terjemahan Inggris James Legge (1815–1897). Terjemahan Indonesia adalah tulisan baru proyek yang dibuat langsung dari teks Tionghoa klasik itu; Legge tersimpan sejajar per ucapan pada field legge_english data terstruktur bab ini hanya sebagai pembanding makna, bukan dasar yang disalin — Legge wafat 1897 sehingga domain publik di Indonesia. Terjemahan modern berhak cipta tidak dibuka dan tidak disalin. Yang benar-benar dibuka adalah Gutenberg #4094 (teks Tionghoa + Legge) utuh untuk Bab 4. Tanda baca dan tanda kutip pada aksara ditampilkan mengikuti kebiasaan edisi modern agar mudah dibaca; aksara kuno aslinya tanpa tanda baca.\n\n**Cakupan:** Bab 4 里仁 (Li Ren, Tinggal dalam Ren) utuh, 26 ucapan LY-4.01–LY-4.26 tanpa pemotongan isi, mengikuti pembagian ucapan Legge I–XXVI pada Gutenberg #4094. Catatan cetakan sumber: penanda aksara 【第八章】 tercetak dua kali pada #4094, untuk ucapan 8 (朝聞道) dan ucapan 9 (士志於道), lalu langsung 【第十章】; penanda 【第九章】 tidak ada, sedangkan Legge mencetak CHAP. VIII dan IX dengan benar, dan di sini penomoran mengikuti urutan itu. Legge pada ucapan 13 mencetak 'Is a prince is able' dengan kata 'is' ganda, dan pada ucapan 14 menambahkan 'A man should say,' yang tidak ada pada aksara Tionghoa; field legge_english menyimpan keduanya apa adanya. Tidak ada aksara yang diluruskan pada bab ini; aksara mengikuti #4094 apa adanya, termasuk 知 pada ucapan 1 dan 2 yang dibaca zhi (bijaksana), 惡 yang dibaca wu (membenci) dan pada ucapan 5 juga wu (dengan apa), serta 數 pada ucapan 26 yang dibaca shuo (terlalu sering menegur).\n\n**Pagar:** Analek bukan tulisan tangan Konfusius; isinya ajaran Konfusius yang dihimpun dan disusun murid-muridnya serta generasi sesudahnya. Hampir seluruh bab ini adalah ucapan Guru, tetapi ucapan 15 adalah tanya jawab dengan Zengzi dan murid-murid lain, dan ucapan penutup 26 adalah ucapan muridnya Ziyou, bukan ucapan Guru. Disajikan sebagai karya klasik filsafat dan etika Tiongkok kuno, bukan kitab suci agama tertentu dan bukan vonis atas orang masa kini.\n\n**Status kualitas:** Draf AI disunting Ren, belum ditinjau ahli independen. **Lisensi terjemahan:** Menunggu keputusan proyek.\n",
+ "division_note": "Bab asli keempat 里仁 dalam pembagian 20 bab baku; 26 ucapan sejajar LY-4.01–LY-4.26 mengikuti pembagian ucapan Legge I–XXVI pada teks Tionghoa Gutenberg #4094, tanpa pemotongan.",
+ "done_key": "pkt-analek-bab4-done",
+ "glossary": [
+  {
+   "definition": "Kemanusiaan atau kebajikan terhadap sesama, tema utama bab ini: tinggal di lingkungan yang ren itu indah (ucapan 1), orang ren tenteram dalam ren (2), hanya orang ren yang dapat mencintai dan membenci dengan tepat (3), dan junzi tidak melanggar ren barang sekejap waktu makan (5). Diterjemahkan 'ren (kemanusiaan)' pada kemunculan pertama di bab ini lalu dipertahankan sebagai ren, sama seperti Bab 3; Legge menerjemahkannya 'virtue'.",
+   "term": "仁 ren — kemanusiaan"
+  },
+  {
+   "definition": "Secara harfiah 'anak penguasa', tetapi dalam Analek berarti manusia yang terbentuk budi pekertinya; diterjemahkan 'junzi (manusia berbudi luhur)' pada kemunculan pertama di bab ini (ucapan 5) lalu junzi saja, sama seperti Bab 1–3. Junzi berpihak kepada yi (10), memikirkan de (11), memahami yi (16), dan lambat berkata tetapi tangkas bertindak (24).",
+   "term": "君子 junzi — manusia berbudi luhur"
+  },
+  {
+   "definition": "Jalan yang benar untuk ditempuh; diterjemahkan 'dao (Jalan)' pada kemunculan pertama di bab ini (ucapan 5, kekayaan yang tidak diperoleh melalui dao yang patut) lalu dao saja: mendengar dao pada pagi hari (8), tekad tertuju pada dao (9), dao Guru yang menembus semuanya dengan satu benang (15), dan dao ayah yang tidak diubah tiga tahun (20).",
+   "term": "道 dao — Jalan"
+  },
+  {
+   "definition": "Tata cara yang membentuk hormat dalam hubungan manusia; dipertahankan sebagai li, sama seperti Bab 1–3. Di bab ini li muncul sekali, berpasangan dengan sikap mengalah (禮讓 li rang) sebagai cara memerintah negara: tanpa itu, apa gunanya li (ucapan 13).",
+   "term": "禮 li — tata krama dan upacara"
+  },
+  {
+   "definition": "Apa yang benar dan patut dilakukan dalam keadaan tertentu, lawan dari keuntungan pribadi: junzi berpihak kepada yi (ucapan 10) dan memahami yi, sedangkan orang kecil memahami keuntungan (16). Diterjemahkan 'yi (kebenaran yang patut)' pada kemunculan pertama di bab ini.",
+   "term": "義 yi — kebenaran yang patut"
+  },
+  {
+   "definition": "Kebajikan atau daya moral yang terbentuk dalam diri: junzi memikirkan de (ucapan 11), dan de tidak sendirian, pasti ada tetangganya (25). Diterjemahkan 'de (kebajikan)' pada kemunculan pertama di bab ini lalu de saja.",
+   "term": "德 de — kebajikan"
+  },
+  {
+   "definition": "Dua kata yang menurut Zengzi merangkum seluruh dao Guru (ucapan 15): zhong adalah kesungguhan dan kesetiaan hati dalam menjalankan kewajiban, shu adalah tenggang rasa, menempatkan diri pada tempat orang lain. Legge memparafrasekannya sebagai setia pada prinsip kodrat sendiri dan menjalankannya dengan baik hati kepada orang lain.",
+   "term": "忠恕 zhong dan shu — kesungguhan hati dan tenggang rasa"
+  },
+  {
+   "definition": "Bakti kepada ayah dan ibu, tema ucapan 18–21: menasihati orang tua dengan lembut tanpa melawan (18), tidak bepergian jauh selama mereka hidup (19), tidak mengubah dao ayah selama tiga tahun disebut xiao (20), dan mengetahui usia mereka dengan gembira sekaligus takut (21). Diterjemahkan 'xiao (berbakti)' pada kemunculannya di bab ini.",
+   "term": "孝 xiao — berbakti"
+  },
+  {
+   "definition": "Lawan junzi: manusia yang belum terbentuk budi pekertinya dan digerakkan kepentingan sendiri. Diterjemahkan 'orang kecil': ia memikirkan tempat tinggal dan kemurahan yang diterimanya (ucapan 11) dan memahami keuntungan (16). Legge menerjemahkannya 'small man' dan 'mean man'.",
+   "term": "小人 xiaoren — orang kecil"
+  },
+  {
+   "definition": "Orang terpelajar yang menyiapkan diri untuk mengabdi; diterjemahkan 'shi (cendekiawan)' pada ucapan 9: shi yang tekadnya tertuju pada dao tetapi malu akan pakaian dan makanan buruk belum layak diajak berunding.",
+   "term": "士 shi — cendekiawan"
+  }
+ ],
+ "id": "analek-bab-04",
+ "id_number": 4,
+ "intro": "Bab 4 bernama Tinggal dalam Ren, dari ucapan pembukanya: tinggal di lingkungan yang ren (kemanusiaan) itu indah, dan memilih tempat tinggal tanpa berdiam dalam ren bukanlah kebijaksanaan. Ren menjadi pusat bab ini — orang ren tenteram di dalamnya, hanya orang ren yang dapat mencintai dan membenci dengan tepat, dan junzi tidak melanggarnya barang sekejap waktu makan, dalam ketergesaan maupun keguncangan. Di tengah bab, Zengzi merangkum seluruh dao Guru dalam dua kata: zhong dan shu, kesungguhan hati dan tenggang rasa. Sesudah itu bab bergerak ke bakti kepada ayah dan ibu, ke kata yang tidak dikeluarkan begitu saja karena malu perbuatan tidak mencapainya, dan ditutup ucapan murid Ziyou tentang teguran yang terlalu sering. Perlu diingat: Analek bukan tulisan tangan Konfusius, melainkan ajarannya yang dihimpun murid-muridnya; karena itu terdengar juga suara Zengzi dan Ziyou di dalamnya.",
+ "kicker_label": "Bab 4",
+ "meta_description": "Analek Konfusius Bab 4 Li Ren (里仁) — 26 ucapan, terjemahan Indonesia langsung dari teks Tionghoa klasik 論語, berdampingan aksara asli, Legge 1861 pembanding sejajar.",
+ "mode_key": "pkt-analek-mode",
+ "nav_label": "Bab 4",
+ "number": 4,
+ "original_language": {
+  "code": "zh",
+  "label": "Teks Tionghoa"
+ },
+ "page_slug": "analek-bab-4",
+ "paragraphs": [
+  {
+   "english": "子曰：「里仁為美。擇不處仁，焉得知？」",
+   "id": "LY-4.01",
+   "indonesian": "Guru berkata: Tinggal di lingkungan yang ren (kemanusiaan) itu indah. Jika memilih tempat tinggal tetapi tidak berdiam dalam ren, bagaimana dapat disebut bijaksana?",
+   "legge_english": "The Master said, 'It is virtuous manners which constitute the excellence of a neighborhood. If a man in selecting a residence, do not fix on one where such prevail, how can he be wise?'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「不仁者，不可以久處約，不可以長處樂。仁者安仁，知者利仁。」",
+   "id": "LY-4.02",
+   "indonesian": "Guru berkata: Orang yang tidak ren tidak dapat lama bertahan dalam kesempitan, dan tidak dapat lama bertahan dalam kesenangan. Orang ren tenteram dalam ren; orang bijaksana melihat ren sebagai keuntungan.",
+   "legge_english": "The Master said, 'Those who are without virtue cannot abide long either in a condition of poverty and hardship, or in a condition of enjoyment. The virtuous rest in virtue; the wise desire virtue.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「惟仁者能好人，能惡人。」",
+   "id": "LY-4.03",
+   "indonesian": "Guru berkata: Hanya orang ren yang dapat mencintai orang, dan dapat membenci orang.",
+   "legge_english": "The Master said, 'It is only the (truly) virtuous man, who can love, or who can hate, others.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「苟志於仁矣，無惡也。」",
+   "id": "LY-4.04",
+   "indonesian": "Guru berkata: Jika sungguh-sungguh mengarahkan tekad kepada ren, tidak akan ada kejahatan.",
+   "legge_english": "The Master said, 'If the will be set on virtue, there will be no practice of wickedness.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「富與貴，是人之所欲也，不以其道得之，不處也。貧與賤，是人之所惡也，不以其道得之，不去也。君子去仁，惡乎成名？君子無終食之間違仁，造次必於是，顛沛必於是。」",
+   "id": "LY-4.05",
+   "indonesian": "Guru berkata: Kekayaan dan kehormatan adalah yang diinginkan manusia; jika tidak diperoleh melalui dao (Jalan) yang patut, janganlah berdiam di dalamnya. Kemiskinan dan kedudukan rendah adalah yang dibenci manusia; jika tidak dapat disingkirkan melalui dao yang patut, janganlah menyingkirkannya. Junzi (manusia berbudi luhur) yang meninggalkan ren, dengan apa ia menyandang namanya? Junzi tidak melanggar ren barang sekejap waktu makan; dalam ketergesaan pun pasti berpegang padanya, dalam keguncangan pun pasti berpegang padanya.",
+   "legge_english": "1. The Master said, 'Riches and honours are what men desire. If it cannot be obtained in the proper way, they should not be held. Poverty and meanness are what men dislike. If it cannot be avoided in the proper way, they should not be avoided. 2. 'If a superior man abandon virtue, how can he fulfil the requirements of that name? 3. 'The superior man does not, even for the space of a single meal, act contrary to virtue. In moments of haste, he cleaves to it. In seasons of danger, he cleaves to it.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「我未見好仁者、惡不仁者。好仁者，無以尚之；惡不仁者，其為仁矣，不使不仁者加乎其身。有能一日用其力於仁矣乎？我未見力不足者。蓋有之矣，我未之見也。」",
+   "id": "LY-4.06",
+   "indonesian": "Guru berkata: Aku belum pernah melihat orang yang mencintai ren, atau orang yang membenci yang tidak ren. Orang yang mencintai ren tidak menempatkan apa pun di atasnya. Orang yang membenci yang tidak ren, dalam menjalankan ren, tidak membiarkan yang tidak ren melekat pada dirinya. Adakah orang yang mampu menggunakan kekuatannya untuk ren selama satu hari? Aku belum pernah melihat orang yang kekuatannya tidak cukup. Mungkin ada, tetapi aku belum pernah melihatnya.",
+   "legge_english": "1. The Master said, 'I have not seen a person who loved virtue, or one who hated what was not virtuous. He who loved virtue, would esteem nothing above it. He who hated what is not virtuous, would practise virtue in such a way that he would not allow anything that is not virtuous to approach his person. 2. 'Is any one able for one day to apply his strength to virtue? I have not seen the case in which his strength would be insufficient. 3. 'Should there possibly be any such case, I have not seen it.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「人之過也，各於其黨。觀過，斯知仁矣。」",
+   "id": "LY-4.07",
+   "indonesian": "Guru berkata: Kesalahan manusia masing-masing sesuai dengan golongannya. Dengan mengamati kesalahan seseorang, dapatlah diketahui ren-nya.",
+   "legge_english": "The Master said, 'The faults of men are characteristic of the class to which they belong. By observing a man's faults, it may be known that he is virtuous.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「朝聞道，夕死可矣。」",
+   "id": "LY-4.08",
+   "indonesian": "Guru berkata: Pada pagi hari mendengar dao, pada sore hari mati pun bolehlah.",
+   "legge_english": "The Master said, 'If a man in the morning hear the right way, he may die in the evening without regret.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「士志於道，而恥惡衣惡食者，未足與議也。」",
+   "id": "LY-4.09",
+   "indonesian": "Guru berkata: Seorang shi (cendekiawan) yang tekadnya tertuju pada dao, tetapi malu akan pakaian yang buruk dan makanan yang buruk, belum layak diajak berunding.",
+   "legge_english": "The Master said, 'A scholar, whose mind is set on truth, and who is ashamed of bad clothes and bad food, is not fit to be discoursed with.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「君子之於天下也，無適也，無莫也，義之與比。」",
+   "id": "LY-4.10",
+   "indonesian": "Guru berkata: Junzi terhadap dunia tidak memihak ini secara mutlak dan tidak menolak itu secara mutlak; ia berpihak kepada yi (kebenaran yang patut).",
+   "legge_english": "The Master said, 'The superior man, in the world, does not set his mind either for anything, or against anything; what is right he will follow.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「君子懷德，小人懷土；君子懷刑，小人懷惠。」",
+   "id": "LY-4.11",
+   "indonesian": "Guru berkata: Junzi memikirkan de (kebajikan); orang kecil memikirkan tempat tinggalnya. Junzi memikirkan aturan dan hukuman; orang kecil memikirkan kemurahan yang diterimanya.",
+   "legge_english": "The Master said, 'The superior man thinks of virtue; the small man thinks of comfort. The superior man thinks of the sanctions of law; the small man thinks of favours which he may receive.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「放於利而行，多怨。」",
+   "id": "LY-4.12",
+   "indonesian": "Guru berkata: Bertindak dengan hanya mengikuti keuntungan akan menimbulkan banyak kebencian.",
+   "legge_english": "The Master said: 'He who acts with a constant view to his own advantage will be much murmured against.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「能以禮讓為國乎？何有？不能以禮讓為國，如禮何？」",
+   "id": "LY-4.13",
+   "indonesian": "Guru berkata: Jika dapat memerintah negara dengan li dan sikap mengalah, kesulitan apa yang ada? Jika tidak dapat memerintah negara dengan li dan sikap mengalah, apa gunanya li?",
+   "legge_english": "The Master said, 'Is a prince is able to govern his kingdom with the complaisance proper to the rules of propriety, what difficulty will he have? If he cannot govern it with that complaisance, what has he to do with the rules of propriety?'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「不患無位，患所以立；不患莫己知，求為可知也。」",
+   "id": "LY-4.14",
+   "indonesian": "Guru berkata: Jangan cemas tidak mempunyai kedudukan; cemaslah tentang hal yang membuatmu layak mendudukinya. Jangan cemas tidak dikenal orang; berusahalah menjadi orang yang layak dikenal.",
+   "legge_english": "The Master said, 'A man should say, I am not concerned that I have no place, I am concerned how I may fit myself for one. I am not concerned that I am not known, I seek to be worthy to be known.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「參乎！吾道一以貫之。」曾子曰：「唯。」子出，門人問曰：「何謂也？」曾子曰：「夫子之道，忠恕而已矣。」",
+   "id": "LY-4.15",
+   "indonesian": "Guru berkata: Shen! Dao-ku menembus semuanya dengan satu benang. Zengzi berkata: Ya. Guru keluar, lalu murid-murid bertanya: Apa maksudnya? Zengzi berkata: Dao Guru kita adalah zhong (kesungguhan hati) dan shu (tenggang rasa), itu saja.",
+   "legge_english": "1. The Master said, 'Shan, my doctrine is that of an all-pervading unity.' The disciple Tsang replied, 'Yes.' 2. The Master went out, and the other disciples asked, saying, 'What do his words mean?' Tsang said, 'The doctrine of our master is to be true to the principles of our nature and the benevolent exercise of them to others,-- this and nothing more.'",
+   "speaker": "Konfusius (Guru), Zengzi, dan murid-murid"
+  },
+  {
+   "english": "子曰：「君子喻於義，小人喻於利。」",
+   "id": "LY-4.16",
+   "indonesian": "Guru berkata: Junzi memahami yi; orang kecil memahami keuntungan.",
+   "legge_english": "The Master said, 'The mind of the superior man is conversant with righteousness; the mind of the mean man is conversant with gain.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「見賢思齊焉，見不賢而內自省也。」",
+   "id": "LY-4.17",
+   "indonesian": "Guru berkata: Melihat orang yang berbudi, pikirkan untuk menyamainya; melihat orang yang tidak berbudi, periksalah dirimu sendiri ke dalam.",
+   "legge_english": "The Master said, 'When we see men of worth, we should think of equalling them; when we see men of a contrary character, we should turn inwards and examine ourselves.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「事父母幾諫，見志不從，又敬不違，勞而不怨。」",
+   "id": "LY-4.18",
+   "indonesian": "Guru berkata: Dalam melayani ayah dan ibu, nasihatilah mereka dengan lembut. Jika melihat kehendak mereka tidak mengikuti nasihat itu, tetaplah hormat dan jangan melawan; walaupun dibuat bersusah payah, jangan mengeluh.",
+   "legge_english": "The Master said, 'In serving his parents, a son may remonstrate with them, but gently; when he sees that they do not incline to follow his advice, he shows an increased degree of reverence, but does not abandon his purpose; and should they punish him, he does not allow himself to murmur.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「父母在，不遠游，游必有方。」",
+   "id": "LY-4.19",
+   "indonesian": "Guru berkata: Selama ayah dan ibu masih hidup, jangan bepergian jauh; jika bepergian, harus ada tempat tujuan yang tetap.",
+   "legge_english": "The Master said, 'While his parents are alive, the son may not go abroad to a distance. If he does go abroad, he must have a fixed place to which he goes.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「三年無改於父之道，可謂孝矣。」",
+   "id": "LY-4.20",
+   "indonesian": "Guru berkata: Selama tiga tahun tidak mengubah dao ayahnya, dapatlah disebut xiao (berbakti).",
+   "legge_english": "The Master said, 'If the son for three years does not alter from the way of his father, he may be called filial.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「父母之年，不可不知也。一則以喜，一則以懼。」",
+   "id": "LY-4.21",
+   "indonesian": "Guru berkata: Usia ayah dan ibu tidak boleh tidak diketahui: di satu sisi menjadi sebab gembira, di sisi lain menjadi sebab takut.",
+   "legge_english": "The Master said, 'The years of parents may by no means not be kept in the memory, as an occasion at once for joy and for fear.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「古者言之不出，恥躬之不逮也。」",
+   "id": "LY-4.22",
+   "indonesian": "Guru berkata: Orang kuno tidak mengeluarkan kata-katanya begitu saja, karena malu jika perbuatannya tidak mencapai kata-katanya.",
+   "legge_english": "The Master said, 'The reason why the ancients did not readily give utterance to their words, was that they feared lest their actions should not come up to them.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「以約失之者鮮矣。」",
+   "id": "LY-4.23",
+   "indonesian": "Guru berkata: Dengan menahan diri, orang yang berbuat salah sedikitlah.",
+   "legge_english": "The Master said, 'The cautious seldom err.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「君子欲訥於言，而敏於行。」",
+   "id": "LY-4.24",
+   "indonesian": "Guru berkata: Junzi ingin lambat dalam berkata-kata, tetapi tangkas dalam bertindak.",
+   "legge_english": "The Master said, 'The superior man wishes to be slow in his speech and earnest in his conduct.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子曰：「德不孤，必有鄰。」",
+   "id": "LY-4.25",
+   "indonesian": "Guru berkata: De tidak sendirian; pasti ada tetangganya.",
+   "legge_english": "The Master said, 'Virtue is not left to stand alone. He who practises it will have neighbors.'",
+   "speaker": "Konfusius (Guru)"
+  },
+  {
+   "english": "子游曰：「事君數，斯辱矣；朋友數，斯疏矣。」",
+   "id": "LY-4.26",
+   "indonesian": "Ziyou berkata: Dalam melayani penguasa, terlalu sering menegur akan mendatangkan penghinaan; di antara sahabat, terlalu sering menegur akan membuat persahabatan menjadi renggang.",
+   "legge_english": "Tsze-yu said, 'In serving a prince, frequent remonstrances lead to disgrace. Between friends, frequent reproofs make the friendship distant.'",
+   "speaker": "Ziyou"
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren",
+  "note": "Belum ditinjau ahli independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "ends_with": "朋友數，斯疏矣。」",
+  "first_paragraph": "LY-4.01",
+  "last_paragraph": "LY-4.26",
+  "paragraph_count": 26,
+  "starts_with": "子曰：「里仁為美"
+ },
+ "reflection_questions": [
+  "Mengapa tinggal di lingkungan yang ren disebut indah, dan apa artinya berdiam dalam ren, bukan hanya tinggal di dekatnya?",
+  "Zengzi merangkum dao Guru sebagai zhong dan shu — kesungguhan hati dan tenggang rasa. Cukupkah dua kata itu untuk merangkum seluruh ajarannya?",
+  "Orang kuno enggan mengeluarkan kata karena malu perbuatannya tidak mencapainya, dan junzi lambat berkata tetapi tangkas bertindak — apa hubungan kata dan perbuatan dalam bab ini?"
+ ],
+ "rights_status": "Domain publik — teks Tionghoa klasik 論語 karya kuno yang dihimpun murid-murid Konfusius; pembanding Inggris James Legge (1815–1897), The Chinese Classics Vol. 1 (1861), domain publik di Indonesia; terjemahan modern berhak cipta tidak disalin",
+ "slug": "analek-bab-04",
+ "sort_order": 4,
+ "source": {
+  "name": "論語 (Lunyu), teks Tionghoa dan pembanding James Legge, The Chinese Classics — Volume 1: Confucian Analects (1861), Project Gutenberg #4094",
+  "source_translator": "Terjemahan Indonesia baru langsung dari teks Tionghoa klasik; Legge hanya pembanding sejajar",
+  "text_url": "https://www.gutenberg.org/cache/epub/4094/pg4094.txt",
+  "url": "https://www.gutenberg.org/ebooks/4094"
+ },
+ "source_name": "論語; pembanding Legge 1861 (Gutenberg #4094)",
+ "source_url": "https://www.gutenberg.org/ebooks/4094",
+ "status": "Dapat dibaca",
+ "title_id": "Bab 4: Tinggal dalam Ren (Li Ren)",
+ "title_original": "論語 — 里仁第四",
+ "toc_label": "Bab 4",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia dibuat langsung dari aksara Tionghoa teks Gutenberg #4094. Legge 1861 disimpan sejajar per ucapan pada data terstruktur sebagai pembanding; ia tidak dijadikan dasar yang disalin, dan pilihan katanya yang kuno (mis. superior man, virtue, Tsze-yu) tidak diikuti mentah-mentah.",
+  "Istilah konsisten dengan Bab 1–3: 仁 ren (kemanusiaan) pada kemunculan pertama bab ini (ucapan 1) lalu ren; 君子 junzi (manusia berbudi luhur) pada kemunculan pertama (ucapan 5) lalu junzi; 道 dao (Jalan) pada kemunculan pertama (ucapan 5) lalu dao; 禮 dipertahankan sebagai li (ucapan 13); 義 yi (kebenaran yang patut, ucapan 10); 德 de (kebajikan, ucapan 11); 忠 zhong (kesungguhan hati) berpasangan dengan 恕 shu (tenggang rasa) pada ucapan 15; 孝 xiao (berbakti, ucapan 20). 信 xin tidak muncul dalam bab ini dan 天 tian hanya muncul dalam 天下 (dunia, ucapan 10), bukan sebagai Langit, jadi keduanya tidak dipaksakan. Lihat glosarium.",
+  "Pembagian 26 ucapan mengikuti Legge I–XXVI pada #4094. Kejanggalan cetakan #4094 dicatat terbuka: penanda aksara 【第八章】 tercetak dua kali, untuk ucapan 8 dan 9, lalu langsung 【第十章】 tanpa 【第九章】, sedangkan Legge mencetak CHAP. VIII dan IX dengan benar; penomoran di sini mengikuti urutan Legge. Penanda bagian 【一節】 dan seterusnya tidak ditampilkan. Legge ucapan 13 mencetak 'Is a prince is able' dengan 'is' ganda dan ucapan 14 menambahkan 'A man should say,' yang tidak ada pada aksara; keduanya disimpan apa adanya pada field legge_english.",
+  "Tidak ada aksara yang diluruskan pada bab ini; aksara mengikuti #4094 apa adanya. Bacaan khusus dicatat: 知 pada ucapan 1 dan 2 dibaca zhi (bijaksana); 惡 dibaca wu, berarti membenci (ucapan 2, 3, 5, 6) dan dengan apa pada 惡乎成名 (ucapan 5); 數 pada ucapan 26 dibaca shuo (terlalu sering menegur); 參 pada ucapan 15 adalah Shen, nama Zengzi (Zeng Shen).",
+  "Bacaan yang diperdebatkan dicatat, tidak disembunyikan: ucapan 2 利仁 dibaca melihat ren sebagai keuntungan (Legge: the wise desire virtue); ucapan 4 無惡也 dibaca tidak akan ada kejahatan, dapat juga dibaca tidak ada kebencian; ucapan 5 bagian kemiskinan sejajar strukturnya dengan bagian kekayaan dan Legge memparafrasekannya sebagai tidak dapat dihindari dengan cara yang patut; ucapan 7 觀過斯知仁矣 dibaca dengan mengamati kesalahan dapat diketahui ren seseorang (Legge: it may be known that he is virtuous); ucapan 10 無適無莫 dibaca tidak memihak dan tidak menolak secara mutlak; ucapan 11 懷土, 懷刑, dan 懷惠 dibaca memikirkan tempat tinggal, aturan dan hukuman, dan kemurahan yang diterima; ucapan 18 幾諫 adalah nasihat yang lembut dan 勞而不怨 dibaca dibuat bersusah payah pun tidak mengeluh (Legge: should they punish him); ucapan 23 以約 dibaca dengan menahan diri (Legge: the cautious).",
+  "Analek dihimpun murid-murid Konfusius, bukan tulisan tangannya; nama pembicara tiap ucapan dicatat pada field speaker agar suara murid tidak tertukar dengan suara Guru. Ucapan 15 adalah tanya jawab Guru, Zengzi, dan murid-murid lain; ucapan 26 adalah ucapan Ziyou, murid Guru, bukan ucapan Guru sendiri."
+ ]
+}
