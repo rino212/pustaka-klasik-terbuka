@@ -444,7 +444,7 @@ const books = [
     "color": "linear-gradient(150deg,#92400e,#451a03)",
     "description": "Pengantar Kitab al-'Ibar dan karya perintis ilmu 'umran: kritik penukilan sejarah, 'ashabiyyah, dan lahir-runtuhnya negara. Teori sosial-historis yang dibaca berimbang dan kontekstual — bukan hukum mutlak, ramalan, atau fatwa, dan 'ashabiyyah bukan rasisme. Kini 185 unit potongan berelipsis: Muqaddimah penulis 00.01–00.23 (hlm. 5–53) + Bab 1 unit 01.01–01.48 (hlm. 54–148) + Bab 2 unit 02.01–02.22 (hlm. 149–192) + Bab 3 unit 03.01–03.92 (hlm. 193–376); kitab belum lengkap.",
     "updatedAt": "2026-12-25",
-    "uploadOrder": 109,
+    "uploadOrder": 113,
     "readUrl": "baca/muqaddimah-ibnu-khaldun.html",
     "readLabel": "Baca"
   },
@@ -471,12 +471,12 @@ const books = [
     "author": "Aristoteles",
     "collection": "Klasik Dunia",
     "category": "Filsafat",
-    "status": "Belum lengkap — Buku I–V selesai dan Buku VI Bab 1–7 dapat dibaca; Buku VI Bab 8–X belum dimuat",
-    "minutes": 426,
+    "status": "Belum lengkap — Buku I–VII selesai dan Buku VIII Bab 1–4 dapat dibaca; buku belum lengkap, Buku VIII Bab 5–X belum dimuat",
+    "minutes": 595,
     "color": "linear-gradient(150deg,#365314,#1a2e05)",
-    "description": "Buku I–V utuh dan Buku VI Bab 1–7 dapat dibaca (Buku I–V selesai; Buku VI Bab 8–X belum): dari setiap tindakan mengarah pada kebaikan dan definisi kebahagiaan (eudaimonia), kebajikan moral sebagai kebiasaan terlatih memilih jalan tengah, keberanian dan kesederhanaan, kemurahan hati sampai rasa malu, keadilan umum, distributif, korektif, alami-konvensional dan kepatutan, serta kebajikan intelektual: ilmu, seni, kebijaksanaan praktis, akal intuitif, dan kebijaksanaan. Teks Inggris F. H. Peters (1893, domain publik di Indonesia; Ross wafat 1971 dan Thomson wafat 1959 tidak dipakai) berdampingan terjemahan Indonesia baru dari teks Inggris itu, dengan glosarium istilah Yunani kunci. Berikutnya Buku VI Bab 8.",
+    "description": "Buku I–VII utuh dan Buku VIII Bab 1–4 dapat dibaca (Buku I–VII selesai; Buku VIII Bab 5–X belum): kebahagiaan (eudaimonia), kebajikan moral jalan tengah, keadilan dan ekuitas, kebajikan intelektual, pengendalian diri dan ketidakmampuan mengendalikan diri, kesenangan sebagai aktivitas tak terhalang, lalu persahabatan yang perlu dan mulia dengan tiga motifnya. Teks Inggris F. H. Peters (1893, domain publik di Indonesia; Ross wafat 1971 dan Thomson wafat 1959 tidak dipakai) berdampingan terjemahan Indonesia baru dari teks Inggris itu, dengan glosarium istilah Yunani kunci. Berikutnya Buku VIII Bab 5.",
     "updatedAt": "2026-12-25",
-    "uploadOrder": 110,
+    "uploadOrder": 114,
     "readUrl": "baca/etika-nikomakea-aristoteles.html",
     "readLabel": "Baca"
   }
