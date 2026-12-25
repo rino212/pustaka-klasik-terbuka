@@ -1,0 +1,3 @@
+# Pelajaran 104 — Etika Buku IV–V dan Muqaddimah 02.15–03.12
+
+Delta direct-main dari basis 79929ad. Etika Nikomakea Buku IV Bab 4–9 dan Buku V Bab 1–6 (12 bab, 150 paragraf sejajar, Peters 1893; Ross/Thomson tidak dipakai; Bekker IV.4 diluruskan 1125b1–1125b25). Muqaddimah 02.15–03.12 (20 unit baru, total 105 unit potongan berelipsis; Bab 2 tamat, Bab 3 mulai; impor selektif, pagar teori sosial-historis dan 'ashabiyyah bukan rasisme ditambahkan, hak/sumber diseragamkan). Katalog 30 judul, upload_order Etika 108, Muqaddimah 107. Matsnawi tetap pending Daftar 2–6. Validasi lokal lulus; verifikasi live malam.
