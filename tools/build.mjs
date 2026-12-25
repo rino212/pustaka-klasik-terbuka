@@ -599,7 +599,8 @@ for (const { data: book } of hadithBooks) {
     const units = own.filter(u => u.data.fasal_number === f.number);
     const head = f.number === 0 ? 'Muqaddimah' : `${sectionLabel(book)} ${f.number} — ${f.title_id}`;
     if (!units.length) {
-      const lintas = own.find(u => String(u.data.fasal_title_id || '').includes(`${sectionLabel(book)} ${f.number} —`));
+      const lintas = (f.contained_in && own.find(u => u.data.page_slug === f.contained_in))
+        || own.find(u => String(u.data.fasal_title_id || '').includes(`${sectionLabel(book)} ${f.number} —`));
       if (lintas) return `<li><a href="${esc(lintas.data.page_slug)}.html"><span class="num">${f.number}</span><span class="t">${esc(head)}</span><span class="st">Termuat dalam unit lintas kitab</span></a></li>`;
       return `<li><span class="soon"><span class="num">${f.number === 0 ? '۞' : f.number}</span><span class="t">${esc(head)}</span><span class="st">Dalam penyiapan</span></span></li>`;
     }

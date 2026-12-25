@@ -4,7 +4,9 @@
  "author_name": "Malik bin Anas bin Malik bin Abi ‘Amir al-Ashbahi",
  "category": "Hadis",
  "collection": "Khazanah Islam",
- "completed": false,
+ "completed": true,
+ "completed_nav_label": "Akhir al-Muwaththa’ Imam Malik",
+ "completed_toc_note": "61 kitab, entri editorial 1–1819 selesai",
  "description": "Kitab hadis-fikih Imam Malik bin Anas (wafat 179 H) riwayat Yahya bin Yahya al-Laitsi: hadis marfu' berdampingan dengan atsar sahabat dan tabi'in, balagh, ucapan Imam Malik, dan 'amal penduduk Madinah, tersusun dalam 61 kitab. Bukan kitab hadis murni dan bukan semuanya sabda Nabi; jenis tiap riwayat dinyatakan jujur di audit. Edisi proyek tanpa syarah: teks Arab berharakat editorial dengan sanad lengkap, terjemahan Indonesia tulisan baru, dan audit ringkas terpisah berlabel bukan bagian kitab.",
  "fasals": [
   {
@@ -29,6 +31,7 @@
    "title_id": "Kitab 3 — Salat (ash-Shalah)"
   },
   {
+   "contained_in": "muw-03-07",
    "id": "MUW-04",
    "number": 4,
    "status": "Dapat dibaca",
@@ -78,6 +81,7 @@
    "title_id": "Kitab 10 — Dua Hari Raya (al-‘Idain)"
   },
   {
+   "contained_in": "muw-10-01",
    "id": "MUW-11",
    "number": 11,
    "status": "Dapat dibaca",
@@ -92,6 +96,7 @@
    "title_id": "Kitab 12 — Salat Gerhana (Shalah al-Kusuf)"
   },
   {
+   "contained_in": "muw-12-01",
    "id": "MUW-13",
    "number": 13,
    "status": "Dapat dibaca",
@@ -232,6 +237,7 @@
    "title_id": "Kitab 32 — Qiradh (al-Qiradh)"
   },
   {
+   "contained_in": "muw-32-02",
    "id": "MUW-33",
    "number": 33,
    "status": "Dapat dibaca",
@@ -246,6 +252,7 @@
    "title_id": "Kitab 34 — Sewa Tanah (Kira’ al-Ardh)"
   },
   {
+   "contained_in": "muw-34-01",
    "id": "MUW-35",
    "number": 35,
    "status": "Dapat dibaca",
@@ -309,6 +316,7 @@
    "title_id": "Kitab 43 — Diyat Luka (al-‘Uqul)"
   },
   {
+   "contained_in": "muw-43-02",
    "id": "MUW-44",
    "number": 44,
    "status": "Dapat dibaca",
@@ -414,6 +422,7 @@
    "title_id": "Kitab 58 — Sedekah (ash-Shadaqah)"
   },
   {
+   "contained_in": "muw-58-01",
    "id": "MUW-59",
    "number": 59,
    "status": "Dapat dibaca",
@@ -421,6 +430,7 @@
    "title_id": "Kitab 59 — Ilmu (al-‘Ilm)"
   },
   {
+   "contained_in": "muw-58-01",
    "id": "MUW-60",
    "number": 60,
    "status": "Dapat dibaca",
@@ -428,6 +438,7 @@
    "title_id": "Kitab 60 — Doa Orang Terzalimi (Da‘wat al-Mazhlum)"
   },
   {
+   "contained_in": "muw-58-01",
    "id": "MUW-61",
    "number": 61,
    "status": "Dapat dibaca",

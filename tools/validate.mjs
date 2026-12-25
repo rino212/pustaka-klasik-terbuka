@@ -83,6 +83,12 @@ for (const dir of ['content/klasik-dunia/books', 'content/khazanah-islam/books']
     if (!slugOk(b.slug)) err(`${file}: slug tidak valid`);
     if (bookSlugs.has(b.slug)) err(`${file}: slug buku ganda`);
     bookSlugs.add(b.slug); scanPlaceholders(b, file);
+    if (/^Selesai\b/.test(b.status || '') && b.completed !== true) err(`${file}: status Selesai tetapi completed bukan true (penanda Dalam penyiapan akan tersisa)`);
+    if (b.completed === true) {
+      const tocPath = join(root, 'baca', `${b.toc_slug || b.slug}.html`);
+      if (!existsSync(tocPath)) err(`${file}: daftar isi buku selesai tidak ada (${tocPath})`);
+      else if (readFileSync(tocPath, 'utf8').includes('Dalam penyiapan')) err(`${file}: daftar isi buku selesai masih memuat penanda "Dalam penyiapan"`);
+    }
   }
 }
 const chapterKeys = new Set();
