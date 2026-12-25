@@ -511,6 +511,22 @@ const books = [
     "uploadOrder": 124,
     "readUrl": "baca/mukhtashar-shahih-al-bukhari.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "analek-konfusius",
+    "title": "Analek",
+    "original": "論語",
+    "author": "Konfusius (Kongzi) dan murid-muridnya",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Contoh pola — Bab 1 dapat dibaca (dari 20 bab)",
+    "minutes": 180,
+    "color": "linear-gradient(150deg,#365314,#1a2e05)",
+    "description": "Dua puluh bab ucapan Konfusius yang dihimpun murid-muridnya: belajar dan melatihnya, berbakti sebagai akar kemanusiaan (ren), tata krama (li), junzi yang terbentuk budi pekertinya, sampai pemerintahan yang hemat dan mencintai manusia. Terjemahan Indonesia dibuat langsung dari teks Tionghoa klasik 論語 berdampingan aksaranya; pembanding James Legge (1815–1897) 1861 domain publik, terjemahan modern berhak cipta tidak disalin. Analek bukan tulisan tangan Konfusius, melainkan ajarannya yang dihimpun dan disusun murid-muridnya serta generasi sesudahnya. Contoh pola: Bab 1 Xue Er (16 ucapan) dapat dibaca; Bab 2–20 belum dimuat.",
+    "updatedAt": "2026-12-25",
+    "uploadOrder": 125,
+    "readUrl": "baca/analek-konfusius.html",
+    "readLabel": "Baca"
   }
 ];
 
