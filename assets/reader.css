@@ -154,3 +154,13 @@ body[data-mode="id"] .matn-arabic{display:none}
 @media(prefers-reduced-motion:reduce){
   .text.slide-next,.text.slide-prev{animation:none}
 }
+
+.toc-search{max-width:34rem;margin:0 auto 1.6rem}
+.toc-search-box{display:flex;align-items:center;gap:.55rem;border:1px solid var(--hair);border-radius:999px;padding:.55rem .95rem;background:color-mix(in srgb,var(--paper) 88%,transparent)}
+.toc-search-box svg{width:1.05rem;height:1.05rem;flex:none;fill:none;stroke:var(--muted);stroke-width:1.8;stroke-linecap:round}
+.toc-search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:1rem}
+.toc-search-box input::placeholder{color:var(--faint)}
+.toc-search-box button{flex:none;border:0;background:transparent;color:var(--muted);font-size:1.25rem;line-height:1;cursor:pointer;padding:.1rem .25rem}
+.toc-search-meta{text-align:center;color:var(--muted);font-family:ui-sans-serif,system-ui,sans-serif;font-size:.8rem;margin:.6rem 0 0;min-height:1em}
+.toc-empty{text-align:center;color:var(--muted);font-style:italic;margin:1rem 0}
+.toc li[hidden]{display:none}

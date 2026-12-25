@@ -71,6 +71,7 @@ ${panels}
 </html>
 `;
 }
+const tocSearch = `<div class="toc-search"><label class="toc-search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input type="search" data-toc-search placeholder="Cari bab, kitab, atau nomor…" aria-label="Cari di dalam buku ini" autocomplete="off"><button type="button" data-toc-clear aria-label="Hapus pencarian" hidden>×</button></label><p class="toc-search-meta" data-toc-meta aria-live="polite"></p><p class="toc-empty" data-toc-empty hidden>Tidak ditemukan. Coba kata atau nomor lain.</p></div>`;
 const standardBar = (backHref, backLabel, backIcon, doneKey, labels = {}) =>
   iconLink(backIcon, backLabel, backHref) +
   iconBtn('info', labels.info || 'Pengantar', 'data-panel-target="panel-info" aria-expanded="false"') +
@@ -449,7 +450,7 @@ for (const { data: book } of classicBooks) {
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <p class="toc-lead">${esc(book.toc_lead || book.description)}</p>
-<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || `${own.length} bab editorial`)}</span></span></li>` : `<li><span class="soon"><span class="num">${esc(book.next_label || roman(nextNum))}</span><span class="t">Bab berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
+${tocSearch}<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || `${own.length} bab editorial`)}</span></span></li>` : `<li><span class="soon"><span class="num">${esc(book.next_label || roman(nextNum))}</span><span class="t">Bab berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>`,
     iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
       iconBtn('info', 'Tentang buku ini', 'data-panel-target="panel-info" aria-expanded="false"') +
@@ -518,7 +519,7 @@ for (const { data: book } of hadithBooks) {
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <p class="toc-lead">${esc(book.description)}</p>
-<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || `${own.length} hadis selesai`)}</span></span></li>` : `<li><span class="soon"><span class="num">${nextNum}</span><span class="t">Hadis berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
+${tocSearch}<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || `${own.length} hadis selesai`)}</span></span></li>` : `<li><span class="soon"><span class="num">${nextNum}</span><span class="t">Hadis berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>`,
     iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
       iconBtn('info', 'Tentang kitab ini', 'data-panel-target="panel-info" aria-expanded="false"') +
@@ -613,7 +614,7 @@ for (const { data: book } of hadithBooks) {
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
 <p class="toc-lead">${esc(book.description)}</p>
-<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || 'Kitab selesai')}</span></span></li>` : `<li><span class="soon"><span class="num">…</span><span class="t">${esc(sectionLabel(book))} berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
+${tocSearch}<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon"><span class="num">❦</span><span class="t">Selesai</span><span class="st">${esc(book.completed_toc_note || 'Kitab selesai')}</span></span></li>` : `<li><span class="soon"><span class="num">…</span><span class="t">${esc(sectionLabel(book))} berikutnya</span><span class="st">Dalam penyiapan</span></span></li>`}</ol>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>`,
     iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
       iconBtn('info', 'Tentang kitab ini', 'data-panel-target="panel-info" aria-expanded="false"') +

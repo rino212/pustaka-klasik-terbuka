@@ -36,6 +36,8 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
 {
   const buildSrc = readFileSync(join(root, 'tools/build.mjs'), 'utf8');
   if (buildSrc.includes('book-body')) err('tools/build.mjs: kartu katalog tidak boleh memakai book-body (kolom putih bawah)');
+  if (!buildSrc.includes('data-toc-search')) err('tools/build.mjs: daftar isi harus punya cari di dalam buku (data-toc-search)');
+  if (!readFileSync(join(root, 'assets/reader.js'), 'utf8').includes('data-toc-search')) err('assets/reader.js: filter cari daftar isi hilang');
   if (!buildSrc.includes('cover-foot')) err('tools/build.mjs: kartu katalog harus memakai cover-foot (tombol Baca kanan bawah panel warna)');
   if (!buildSrc.includes("escHtml(book.author) + ' — ' + escHtml(book.original)")) err('tools/build.mjs: subjudul kartu harus format pengarang — judul asli untuk semua buku');
   if (buildSrc.includes('pill status') || buildSrc.includes('${book.status}')) err('tools/build.mjs: status tidak boleh tampil di kartu katalog (tetap di data/daftar isi)');

@@ -1,0 +1,2 @@
+# Pelajaran 111 — Cari di dalam buku
+Semua daftar isi (34 buku) punya input pencarian ringkas di atas daftar bab/unit: filter langsung judul/kitab/nomor saat mengetik, tombol hapus ×, hitungan hasil, pesan tidak ditemukan. Normalisasi aksen/apostrof + alias zakah→zakat, shalah→salat, shaum→puasa, jumuah→jumat, sehingga "zakat" menemukan Kitab az-Zakah. Implementasi generator (tocSearch di tiga jalur daftar isi) + assets/reader.js + reader.css; validator mengunci data-toc-search. Reader/katalog/admin tidak berubah.

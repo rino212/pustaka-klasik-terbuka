@@ -268,4 +268,29 @@
     }, { passive: true });
     update();
   }
+
+  /* Cari di dalam buku: filter daftar isi saat mengetik */
+  var tocInput = document.querySelector('[data-toc-search]');
+  if (tocInput) {
+    var tocItems = Array.prototype.slice.call(document.querySelectorAll('.toc > li'));
+    var tocClear = document.querySelector('[data-toc-clear]');
+    var tocMeta = document.querySelector('[data-toc-meta]');
+    var tocEmpty = document.querySelector('[data-toc-empty]');
+    var norm = function (t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’`]/g, '').replace(/zakah/g,'zakat').replace(/shalah/g,'salat').replace(/shaum/g,'puasa').replace(/jumuah/g,'jumat'); };
+    tocItems.forEach(function (li) { li.dataset.search = norm(li.textContent); });
+    function tocFilter() {
+      var q = norm(tocInput.value.trim());
+      var terms = q ? q.split(/\s+/) : [];
+      var shown = 0;
+      tocItems.forEach(function (li) {
+        var ok = terms.every(function (t) { return li.dataset.search.indexOf(t) !== -1; });
+        li.hidden = !ok; if (ok) shown++;
+      });
+      if (tocClear) tocClear.hidden = !q;
+      if (tocEmpty) tocEmpty.hidden = shown !== 0;
+      if (tocMeta) tocMeta.textContent = q ? shown + ' hasil untuk “' + tocInput.value.trim() + '”' : '';
+    }
+    tocInput.addEventListener('input', tocFilter);
+    if (tocClear) tocClear.addEventListener('click', function () { tocInput.value = ''; tocFilter(); tocInput.focus(); });
+  }
 })();
