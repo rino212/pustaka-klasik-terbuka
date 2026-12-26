@@ -959,6 +959,22 @@ const books = [
     "uploadOrder": 204,
     "readUrl": "baca/candide.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "pride-and-prejudice",
+    "title": "Kesombongan dan Prasangka",
+    "original": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 31 unit dapat dibaca",
+    "minutes": 620,
+    "color": "linear-gradient(150deg,#9d4e6b,#4a1f33)",
+    "description": "Novel Jane Austen (1775–1817), Pride and Prejudice (1813), 61 bab utuh: Elizabeth Bennet dan empat saudarinya hidup di bawah tekanan entail Longbourn yang akan jatuh ke Mr. Collins, sementara Mr. Bingley dan Mr. Darcy yang sombong masuk ke lingkungan mereka — kesombongan dan prasangka diuji oleh lamaran, surat, skandal Lydia–Wickham, dan pengakuan yang mengubah penilaian. Terjemahan Indonesia langsung dari teks Inggris Gutenberg #1342 (edisi George Allen 1894; pengantar Saintsbury dan ilustrasi Thomson tidak dipakai), Inggris berdampingan per paragraf, surat-surat utuh, dua bab digabung satu unit. Perkawinan sebagai ekonomi perempuan dan perbedaan kelas dibaca kritis sebagai sejarah; Lydia 15–16 tahun saat kawin lari diterjemahkan apa adanya berpenanda, tidak diromantisasi. Tamat dalam 31 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 205,
+    "readUrl": "baca/pride-and-prejudice.html",
+    "readLabel": "Baca"
   }
 ];
 
