@@ -863,6 +863,22 @@ const books = [
     "uploadOrder": 198,
     "readUrl": "baca/aeneid.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "hamlet",
+    "title": "Hamlet",
+    "original": "The Tragedy of Hamlet, Prince of Denmark",
+    "author": "William Shakespeare",
+    "collection": "Klasik Dunia",
+    "category": "Drama",
+    "status": "Selesai — 20 unit dapat dibaca",
+    "minutes": 180,
+    "color": "linear-gradient(150deg,#1e3a5f,#0b1626)",
+    "description": "Tragedi William Shakespeare (1564–1616), The Tragedy of Hamlet, Prince of Denmark ±1600–1601, 5 babak 20 adegan utuh: Pangeran Hamlet di Elsinore mendengar dari hantu ayahnya bahwa Raja Claudius, pamannya yang kini menikahi ibunya Gertrude, adalah pembunuh ayahnya — dan keraguan serta pura-pura gilanya menyeret istana Denmark ke kehancuran. Terjemahan Indonesia langsung dari teks Inggris Gutenberg #1524 (gabungan Q2/Folio dinyatakan terbuka), Inggris berdampingan per kelompok ujaran; prosa per ujaran, meter blank verse dan rima tidak dipertahankan dinyatakan terbuka, aparat edisi modern tidak disalin. Bunuh diri, pembunuhan, racun, dan 'kegilaan' diterjemahkan apa adanya berpenanda, tidak diromantisasi dan bukan teladan. Tamat dalam 20 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 199,
+    "readUrl": "baca/hamlet.html",
+    "readLabel": "Baca"
   }
 ];
 
