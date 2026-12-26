@@ -775,13 +775,29 @@ const books = [
     "author": "Abu al-Hasan al-Asy'ari",
     "collection": "Khazanah Islam",
     "category": "Akidah dan Kalam",
-    "status": "Sedang diterbitkan bertahap — Pengantar Editorial, muqaddimah utuh, Bab 1 ru'yatullah tuntas, Bab 2 kalam Allah tuntas, Bab 3 riwayat tentang Al-Qur'an utuh, Bab 4 bantahan waqf tuntas, Bab 5 istiwa' tuntas, dan Bab 6 wajah, dua mata, dan dua tangan berjalan dapat dibaca (30 unit)",
-    "minutes": 300,
+    "status": "Selesai — Pengantar Editorial, muqaddimah utuh, dan Bab 1–14 tamat dapat dibaca (65 unit)",
+    "minutes": 650,
     "color": "linear-gradient(150deg,#1e3a5f,#0b1e33)",
-    "description": "Al-Ibanah 'an Ushul ad-Diyanah: risalah akidah yang dinisbatkan kepada Abu al-Hasan al-Asy'ari (wafat 324 H/936 M) sesudah peralihannya dari Mu'tazilah — muqaddimah dua fasal dan 14 bab dari ru'yatullah, kalam Allah, istiwa' dan sifat-sifat, qadar, syafaat, haudh, azab kubur, sampai imamah Abu Bakr. Nisbat kuat menurut Ibnu Asakir dan al-Baihaqi, waktu penulisan dan sebagian redaksi diperselisihkan dan varian dicatat terbuka. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru, syarah menampilkan bacaan Asy'ariyah dan atsari/Hanbali tanpa vonis sesat atau takfir atas Muslim masa kini. Sedang diterbitkan bertahap: pengantar editorial, muqaddimah utuh, dan Bab 1–6 berjalan (30 unit) dapat dibaca.",
+    "description": "Al-Ibanah 'an Ushul ad-Diyanah: risalah akidah yang dinisbatkan kepada Abu al-Hasan al-Asy'ari (wafat 324 H/936 M) sesudah peralihannya dari Mu'tazilah — muqaddimah dua fasal dan 14 bab dari ru'yatullah, kalam Allah, istiwa' dan sifat-sifat, qadar, syafaat, haudh, azab kubur, sampai imamah Abu Bakr. Nisbat kuat menurut Ibnu Asakir dan al-Baihaqi, waktu penulisan dan sebagian redaksi diperselisihkan dan varian dicatat terbuka. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru, syarah menampilkan bacaan Asy'ariyah dan atsari/Hanbali tanpa vonis sesat atau takfir atas Muslim masa kini. Tamat diterbitkan dalam 65 unit: pengantar editorial, muqaddimah utuh, dan Bab 1–14 utuh dapat dibaca.",
     "updatedAt": "2026-12-26",
     "uploadOrder": 193,
     "readUrl": "baca/al-ibanah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "odyssey",
+    "title": "Odyssey",
+    "original": "Ὀδύσσεια",
+    "author": "Homer",
+    "collection": "Klasik Dunia",
+    "category": "Sastra",
+    "status": "Selesai — Buku 1–24 dapat dibaca",
+    "minutes": 500,
+    "color": "linear-gradient(150deg,#164e63,#082f49)",
+    "description": "Epos heksameter Yunani Homerik 24 buku (12.110 baris penomoran tradisional; 12.107 baris tercetak, 3 baris tradisional tidak dicetak dinyatakan terbuka) yang secara tradisional dinisbatkan kepada Homer (±abad ke-8 SM): kepulangan Odysseus dari Troya ke Ithaka — Kalypso, orang Faiax, Kyklops, Kirke, dunia orang mati, Skylla, sampai pembantaian para pelamar dan perdamaian. Terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray (Loeb 1919) agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani berdampingan per kelompok baris sebagai pemeriksa nama dan epitet; Butler pembanding, terjemahan modern berhak cipta tidak disalin, meter heksameter tidak dipertahankan dinyatakan terbuka. Perbudakan, politeisme, dan kekerasan balas dendam dibaca kritis sebagai epos zamannya. Tamat Buku 1–24 dalam 25 unit.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 194,
+    "readUrl": "baca/odyssey.html",
     "readLabel": "Baca"
   }
 ];
