@@ -639,6 +639,38 @@ const books = [
     "uploadOrder": 184,
     "readUrl": "baca/al-risalah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "gulistan",
+    "title": "Gulistan Sa'di Syirazi",
+    "original": "گلستان سعدی",
+    "author": "Sa'di Syirazi",
+    "collection": "Khazanah Islam",
+    "category": "Sastra dan Akhlak",
+    "status": "Selesai — Dibacha dan Bab 1–8 tamat, 215 unit dapat dibaca",
+    "minutes": 2150,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Gulistan (Taman Mawar) karya Sa'di Syirazi, ditulis 656 H/1258 M: prosa berima Persia diselingi syair, dibacha dan delapan bab hikayat tentang raja, darwis, qana'ah, diam, cinta dan muda, lemah dan tua, pendidikan, serta adab pergaulan. Edisi bersyarah: terjemahan Indonesia lengkap tulisan baru dan syarah mendalam per unit, 215 unit sampai khatimah. Kisah-kisahnya hikayat sastra, bukan laporan sejarah.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 185,
+    "readUrl": "baca/gulistan.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "sang-pangeran",
+    "title": "Sang Pangeran",
+    "original": "Il Principe",
+    "author": "Niccolò Machiavelli",
+    "collection": "Klasik Dunia",
+    "category": "Politik",
+    "status": "Selesai — Dedica dan Bab 1–26 dapat dibaca (7 unit tamat)",
+    "minutes": 180,
+    "color": "linear-gradient(150deg,#292524,#0c0a09)",
+    "description": "Surat dedikasi kepada Lorenzo di Piero de' Medici dan 26 bab analisis kekuasaan Niccolò Machiavelli (ditulis 1513, dicetak 1532): bagaimana principato diperoleh, dipertahankan, dan hilang di Italia yang terpecah-pecah dan menjadi medan perang Prancis dan Spanyol — dari principato turun-temurun dan campuran, Cesare Borgia dan Agathocles, pasukan sendiri dan tentara bayaran, sampai bab terkenal tentang ditakuti atau dicintai, singa dan rubah, dan seruan membebaskan Italia. Terjemahan Indonesia dibuat langsung dari teks Italia berdampingan teks aslinya per paragraf, dengan istilah kunci virtù, fortuna, dan stato dipertahankan dan dijelaskan; terjemahan Inggris Marriott hanya pembanding dan terjemahan modern berhak cipta tidak disalin. Buku ini dibaca kritis sebagai risalah politik Renaisans, bukan panduan menipu atau menindas masa kini. Dedica dan seluruh Bab 1–26 dapat dibaca dalam 7 unit sampai seruan penutup membebaskan Italia.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 186,
+    "readUrl": "baca/sang-pangeran.html",
+    "readLabel": "Baca"
   }
 ];
 
