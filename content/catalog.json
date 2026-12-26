@@ -927,8 +927,8 @@
    "category": "Akidah dan Kalam",
    "collection": "Khazanah Islam",
    "color": "linear-gradient(150deg,#1e3a5f,#0b1e33)",
-   "description": "Al-Ibanah 'an Ushul ad-Diyanah: risalah akidah yang dinisbatkan kepada Abu al-Hasan al-Asy'ari (wafat 324 H/936 M) sesudah peralihannya dari Mu'tazilah — muqaddimah dua fasal dan 14 bab dari ru'yatullah, kalam Allah, istiwa' dan sifat-sifat, qadar, syafaat, haudh, azab kubur, sampai imamah Abu Bakr. Nisbat kuat menurut Ibnu Asakir dan al-Baihaqi, waktu penulisan dan sebagian redaksi diperselisihkan dan varian dicatat terbuka. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru, syarah menampilkan bacaan Asy'ariyah dan atsari/Hanbali tanpa vonis sesat atau takfir atas Muslim masa kini. Sedang diterbitkan bertahap: pengantar editorial, muqaddimah utuh, dan Bab 1–6 berjalan (30 unit) dapat dibaca.",
-   "minutes": 300,
+   "description": "Al-Ibanah 'an Ushul ad-Diyanah: risalah akidah yang dinisbatkan kepada Abu al-Hasan al-Asy'ari (wafat 324 H/936 M) sesudah peralihannya dari Mu'tazilah — muqaddimah dua fasal dan 14 bab dari ru'yatullah, kalam Allah, istiwa' dan sifat-sifat, qadar, syafaat, haudh, azab kubur, sampai imamah Abu Bakr. Nisbat kuat menurut Ibnu Asakir dan al-Baihaqi, waktu penulisan dan sebagian redaksi diperselisihkan dan varian dicatat terbuka. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru, syarah menampilkan bacaan Asy'ariyah dan atsari/Hanbali tanpa vonis sesat atau takfir atas Muslim masa kini. Tamat diterbitkan dalam 65 unit: pengantar editorial, muqaddimah utuh, dan Bab 1–14 utuh dapat dibaca.",
+   "minutes": 650,
    "original": "الإبانة عن أصول الديانة",
    "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
    "read_label": "Baca",
@@ -936,10 +936,29 @@
    "rights_status": "Teks Arab al-Asy'ari domain publik (cetakan Hyderabad 1321 H/1903 M); tahqiq modern Fawqiyah Husain Mahmud dan Shalih al-Ushaimi hanya pembanding, aparat mereka tidak disalin; terjemahan dan syarah tulisan baru proyek",
    "slug": "al-ibanah",
    "source": "Cetakan Hyderabad, Da'irat al-Ma'arif an-Nizhamiyah, 1321 H/1903 M; pembanding Syamilah book/8178 dan book/911",
-   "status": "Sedang diterbitkan bertahap — Pengantar Editorial, muqaddimah utuh, Bab 1 ru'yatullah tuntas, Bab 2 kalam Allah tuntas, Bab 3 riwayat tentang Al-Qur'an utuh, Bab 4 bantahan waqf tuntas, Bab 5 istiwa' tuntas, dan Bab 6 wajah, dua mata, dan dua tangan berjalan dapat dibaca (30 unit)",
+   "status": "Selesai — Pengantar Editorial, muqaddimah utuh, dan Bab 1–14 tamat dapat dibaca (65 unit)",
    "title": "Al-Ibanah 'an Ushul ad-Diyanah",
    "updated_at": "2026-12-26",
    "upload_order": 193
+  },
+  {
+   "author": "Homer",
+   "category": "Sastra",
+   "collection": "Klasik Dunia",
+   "color": "linear-gradient(150deg,#164e63,#082f49)",
+   "description": "Epos heksameter Yunani Homerik 24 buku (12.110 baris penomoran tradisional; 12.107 baris tercetak, 3 baris tradisional tidak dicetak dinyatakan terbuka) yang secara tradisional dinisbatkan kepada Homer (±abad ke-8 SM): kepulangan Odysseus dari Troya ke Ithaka — Kalypso, orang Faiax, Kyklops, Kirke, dunia orang mati, Skylla, sampai pembantaian para pelamar dan perdamaian. Terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray (Loeb 1919) agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani berdampingan per kelompok baris sebagai pemeriksa nama dan epitet; Butler pembanding, terjemahan modern berhak cipta tidak disalin, meter heksameter tidak dipertahankan dinyatakan terbuka. Perbudakan, politeisme, dan kekerasan balas dendam dibaca kritis sebagai epos zamannya. Tamat Buku 1–24 dalam 25 unit.",
+   "minutes": 500,
+   "original": "Ὀδύσσεια",
+   "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+   "read_label": "Baca",
+   "read_url": "baca/odyssey.html",
+   "rights_status": "Domain publik — Odyssey Homer (atribusi tradisional, ±abad ke-8 SM); terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray, The Odyssey Loeb Classical Library 1919 (Murray w. 1940, bebas di Indonesia sejak 2011) atas pola keputusan ara 2026-12-26 agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka; teks Yunani Perseus tlg0012.tlg002.perseus-grc2 (suntingan Murray Loeb 1919, penomoran baris sejajar edisi T. W. Allen Homeri Opera III–IV, OCT edisi ke-2 1917–19; aparat kritis tidak disalin) ditampilkan berdampingan dan dipakai memeriksa nama, epitet, dan rentang baris; Samuel Butler 1900 (Gutenberg #1727) pembanding; terjemahan modern berhak cipta tidak dipakai",
+   "slug": "odyssey",
+   "source": "Prosa Murray Loeb 1919; Yunani Perseus grc2 berdampingan",
+   "status": "Selesai — Buku 1–24 dapat dibaca",
+   "title": "Odyssey",
+   "updated_at": "2026-12-26",
+   "upload_order": 194
   }
  ]
 }
