@@ -927,6 +927,22 @@ const books = [
     "uploadOrder": 202,
     "readUrl": "baca/robinson-crusoe.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "gulliver",
+    "title": "Perjalanan Gulliver",
+    "original": "Gulliver's Travels into Several Remote Nations of the World",
+    "author": "Jonathan Swift",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 40 unit dapat dibaca",
+    "minutes": 540,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Satire Jonathan Swift (1667–1745), Gulliver's Travels into Several Remote Nations of the World (1726), surat Sympson + kata penerbit + 4 bagian 39 bab utuh: Lilliput, Brobdingnag, Laputa, dan negeri Houyhnhnm. Terjemahan Indonesia langsung dari Inggris Gutenberg #829, Inggris berdampingan per paragraf; tanpa ilustrasi, aparat edisi modern tidak disalin. Ini satire politik orang dewasa, bukan versi anak yang dipangkas — dinyatakan terbuka; Yahoo/Houyhnhnm, ekskresi, tubuh raksasa, satire partai/gereja/ilmuwan, dan kritik kolonialisme diterjemahkan utuh berpenanda konteks. Tamat dalam 40 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 203,
+    "readUrl": "baca/gulliver.html",
+    "readLabel": "Baca"
   }
 ];
 
