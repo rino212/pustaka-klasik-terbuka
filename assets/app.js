@@ -687,6 +687,22 @@ const books = [
     "uploadOrder": 187,
     "readUrl": "baca/kalilah-wa-dimnah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "riyadh-ash-shalihin",
+    "title": "Riyadh ash-Shalihin",
+    "original": "رياض الصالحين من كلام سيد المرسلين",
+    "author": "Imam an-Nawawi",
+    "collection": "Khazanah Islam",
+    "category": "Hadis dan Akhlak",
+    "status": "Selesai — Muqaddimah dan Bab 1–372 tuntas dalam 412 unit bersyarah",
+    "minutes": 2400,
+    "color": "linear-gradient(150deg,#166534,#052e16)",
+    "description": "Kumpulan hadis tematik tazkiyah, adab, dan akhlak karya Imam an-Nawawi; edisi bersyarah 412 unit, hadis 1–1896, hadis dhaif dilabeli jujur.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 188,
+    "readUrl": "baca/riyadh-ash-shalihin.html",
+    "readLabel": "Baca"
   }
 ];
 
