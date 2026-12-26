@@ -911,6 +911,22 @@ const books = [
     "uploadOrder": 201,
     "readUrl": "baca/paradise-lost.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "robinson-crusoe",
+    "title": "Robinson Crusoe",
+    "original": "The Life and Adventures of Robinson Crusoe",
+    "author": "Daniel Defoe",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 24 unit dapat dibaca",
+    "minutes": 600,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Novel Daniel Defoe (1660–1731), The Life and Adventures of Robinson Crusoe, BUKU PERTAMA SAJA (1719), 20 bab utuh: Crusoe karam dalam pelayaran membeli budak dan hidup 28 tahun di pulau terpencil bersama Friday. Terjemahan Indonesia langsung dari Inggris Gutenberg #521, Inggris berdampingan per paragraf; pembagian bab adalah aparat editor kemudian (edisi 1719 tanpa bab) dinyatakan terbuka, tanpa ilustrasi, aparat edisi modern tidak disalin. Perdagangan budak, penjualan Xury, Friday yang dinamai ulang dan dijadikan pelayan 'Master', gambaran kanibal/pribumi, dan kepemilikan kolonial diterjemahkan utuh berpenanda, tidak dibenarkan. Dua buku lanjutan Defoe tidak dimuat. Tamat dalam 24 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 202,
+    "readUrl": "baca/robinson-crusoe.html",
+    "readLabel": "Baca"
   }
 ];
 
