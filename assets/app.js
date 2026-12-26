@@ -943,6 +943,22 @@ const books = [
     "uploadOrder": 203,
     "readUrl": "baca/gulliver.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "candide",
+    "title": "Candide",
+    "original": "Candide, ou l'Optimisme",
+    "author": "Voltaire",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 30 unit dapat dibaca",
+    "minutes": 170,
+    "color": "linear-gradient(150deg,#713f12,#422006)",
+    "description": "Satire Voltaire (1694–1778), Candide, ou l'Optimisme (1759), 30 bab utuh: Candide yang polos diusir dari istana Baron Thunder-ten-Tronckh dan mengembara melewati perang, gempa Lisbon, auto-da-fé, El Dorado, dan perbudakan Surinam sambil menguji optimisme gurunya Pangloss bahwa ini dunia terbaik dari semua dunia yang mungkin, sampai penutup 'mari kita menggarap kebun kita'. Terjemahan Indonesia dari teks Inggris Gutenberg #19942 (Modern Library 1918, penerjemah tidak dinamai, pengantar Littell tidak disalin), Inggris berdampingan per paragraf; terjemahan dari terjemahan dinyatakan terbuka. Kekerasan perang, kekerasan seksual, perbudakan, Inkuisisi, dan prostitusi diterjemahkan apa adanya berpenanda konteks. Tamat dalam 30 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 204,
+    "readUrl": "baca/candide.html",
+    "readLabel": "Baca"
   }
 ];
 
