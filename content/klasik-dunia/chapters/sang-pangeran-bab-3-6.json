@@ -1,0 +1,775 @@
+{
+ "author_name": "Niccolò Machiavelli",
+ "book_id": "sang-pangeran",
+ "book_slug": "sang-pangeran",
+ "collection": "Klasik Dunia",
+ "colophon": "Teks Italia Niccolò Machiavelli, Il Principe (ditulis 1513, dicetak 1532), dibaca pada Portale Machiavelli, https://www.portalemachiavelli.it/testi/il-principe/ , yang memakai judul bab Latin dan penomoran paragraf [1], [2], dan seterusnya; sistem judul Latin itu yang dikunci proyek, judul Italia edisi lain hanya rujukan silang berlabel dalam kurung siku. Ejaan dan tanda baca mengikuti bacaan editor teks itu, bukan naskah tangan Machiavelli, yang tidak bertahan. Terjemahan Indonesia adalah tulisan baru proyek yang dibuat langsung dari teks Italia per paragraf bernomor; terjemahan Inggris W. K. Marriott (1908, Project Gutenberg #1232) hanya pembanding dan tidak disalin, terjemahan Inggris Ricci dan terjemahan modern lain tidak disalin, begitu pula aparat edisi modern berhak cipta seperti Einaudi suntingan Luigi Firpo (1961). Unit ini memuat Bab 3–6; Bab 7–26 belum dimuat.",
+ "division_note": "Satu unit Bab 3 (paragraf [1]–[50]) + Bab 4 ([1]–[21]) + Bab 5 ([1]–[9]) + Bab 6 ([1]–[29]), 109 paragraf sejajar SP-2.01 sampai SP-2.109 mengikuti penomoran paragraf Portale Machiavelli; judul bab Latin dikunci, terjemahan judul dalam kurung siku. Bab 7–26 belum dimuat.",
+ "done_key": "pkt-prince-bab3-6-done",
+ "glossary": [
+  {
+   "term": "virtù",
+   "definition": "Daya bertindak efektif penguasa — kecakapan, keberanian, dan ketegasan bertindak yang tepat pada waktunya. Bukan kebajikan moral dan bukan sekadar kemampuan; berpasangan melawan fortuna. Dipertahankan dalam bahasa Italia di seluruh buku."
+  },
+  {
+   "term": "fortuna",
+   "definition": "Keberuntungan dan keadaan yang tidak dikuasai manusia; lawan pasangan virtù. Bukan sekadar nasib baik — dalam Dedica Machiavelli mengeluh menanggung malignità di fortuna, kebencian fortuna yang besar dan terus-menerus."
+  },
+  {
+   "term": "occasione",
+   "definition": "Kesempatan yang dibuka fortuna dan harus ditangkap virtù; istilah kunci bab-bab berikutnya, dikunci sejak contoh pola ini."
+  },
+  {
+   "term": "principato",
+   "definition": "Kekuasaan seorang pangeran (principe) beserta wilayah dan tatanannya; diterjemahkan tetap principato agar tidak menyempit menjadi kerajaan atau kepangeranan saja."
+  },
+  {
+   "term": "stato",
+   "definition": "Negara/kekuasaan yang dipegang dan dipertahankan penguasa, termasuk wilayah, pemerintahan, dan kedudukan penguasanya; pada kalimat pertama Bab 1 dibedakan dari dominio dan imperio, karena itu dipertahankan apa adanya."
+  },
+  {
+   "term": "dominio",
+   "definition": "Wilayah kekuasaan yang dikuasai; dibedakan dari stato (kekuasaan yang dipegang) dan imperio (kuasa memerintah atas manusia)."
+  },
+  {
+   "term": "imperio",
+   "definition": "Kuasa memerintah atas manusia; kata ketiga dalam kalimat pertama Bab 1, tidak diratakan dengan stato dan dominio."
+  },
+  {
+   "term": "colonie (koloni)",
+   "definition": "Penduduk yang dikirim penguasa baru untuk menetap di satu-dua tempat provinsi yang baru diperoleh, mengambil ladang dan rumah penduduk setempat; Bab 3 membandingkannya dengan menempatkan pasukan bersenjata. Dibaca kritis: perampasan tanah penduduk asli bukan teladan masa kini."
+  },
+  {
+   "term": "remedio (obat)",
+   "definition": "Jalan keluar atau penanggulangan yang disarankan Machiavelli, diterjemahkan harfiah obat agar metafora medisnya utuh — penyakit stato yang dikenali dari jauh mudah diobati, yang dibiarkan menjadi tidak tersembuhkan."
+  },
+  {
+   "term": "stato di pochi",
+   "definition": "Stato yang dikuasai segelintir orang, diciptakan pangeran penakluk di kota yang terbiasa bebas agar kota itu tetap bersahabat dengannya (Bab 5); tidak diterjemahkan oligarki agar setia pada kata Machiavelli."
+  },
+  {
+   "term": "sangiacchi (sanjak)",
+   "definition": "Satuan wilayah dalam monarki orang Turki (Utsmaniyah) yang pengurusnya diangkat dan diganti sesuka sultan; contoh Bab 4 tentang stato terpusat tanpa baron berakar."
+  },
+  {
+   "term": "ordini nuovi (tatanan baru)",
+   "definition": "Tatanan dan cara baru yang terpaksa diperkenalkan pendiri principato baru untuk mendirikan stato dan keamanannya; Bab 6 menyebut memperkenalkannya hal paling sulit dan berbahaya."
+  },
+  {
+   "term": "profeti armati (nabi bersenjata)",
+   "definition": "Pembaharu yang dapat memaksa ketaatan pada tatanan barunya; Bab 6: semua nabi bersenjata menang dan yang tidak bersenjata runtuh, contohnya Savonarola. Ungkapan tokoh zamannya, bukan ajaran proyek."
+  }
+ ],
+ "id": "sang-pangeran-bab-3-6",
+ "id_number": 2,
+ "intro": "PAGAR KONTEKS — RISALAH POLITIK RENAISANS, BUKAN PANDUAN MENIPU ATAU MENINDAS MASA KINI. Bab 3–6 Sang Pangeran diterjemahkan apa adanya dan dibaca kritis sebagai dokumen sejarah Italia awal abad ke-16: nasihatnya tentang memadamkan garis keturunan penguasa lama, mengirim koloni yang merampas ladang dan rumah penduduk, membelai atau memadamkan manusia, menghancurkan kota yang terbiasa bebas, dan nabi bersenjata bukan anjuran proyek, bukan fatwa, bukan izin kekerasan, penindasan, atau penipuan masa kini, dan bukan vonis atas orang atau kelompok masa kini. Bab 3 membahas principato campuran — tambahan pada stato lama — dan mengapa Luigi XII kehilangan Lombardia: lima kesalahan ditambah kesalahan keenam merebut stato Venesia; di sinilah aturan terkenal bahwa manusia harus dibelai atau dipadamkan dan bahwa siapa menyebabkan orang lain menjadi berkuasa akan hancur. Bab 4 menjawab mengapa kerajaan Darius yang diduduki Alexander tidak memberontak melawan para penerusnya: membandingkan stato orang Turki yang terpusat dengan Kerajaan Prancis yang penuh baron berakar. Bab 5 memberi tiga cara mempertahankan kota yang terbiasa hidup bebas dengan hukumnya sendiri, dan menyimpulkan jalan paling aman menurut Machiavelli adalah menghancurkannya atau tinggal di sana — kesimpulan keras yang dibaca sebagai cermin zamannya, bukan teladan. Bab 6 beralih ke principato yang serba baru yang diperoleh dengan senjata sendiri dan virtù: Musa, Koresh, Romulus, dan Theseus hanya menerima occasione dari fortuna, dan pembaharu tatanan baru yang tidak bersenjata, seperti Savonarola, runtuh. Istilah kunci dipertahankan Italia: virtù daya bertindak efektif, berpasangan melawan fortuna dan menangkap occasione; stato, dominio, imperio, principato tidak diratakan.",
+ "kicker_label": "Bab 3–6",
+ "meta_description": "Sang Pangeran Niccolò Machiavelli, Bab 3–6 — terjemahan Indonesia langsung dari Italia Il Principe, berdampingan teks asli per paragraf.",
+ "mode_key": "pkt-prince-mode",
+ "nav_label": "Bab 3–6",
+ "number": 2,
+ "original_language": {
+  "code": "it",
+  "label": "Teks Italia"
+ },
+ "page_slug": "sang-pangeran-bab-3-6",
+ "paragraphs": [
+  {
+   "id": "SP-2.01",
+   "speaker": "Bab 3 — De principatibus mixtis [Tentang principato campuran]",
+   "english": "Ma nel principato nuovo consistono le dificultà. E prima, se non è tutto nuovo, ma come membro, che si può chiamare tutto insieme quasi misto, le variazioni sua nascono in prima da una naturale dificultà, la quale è in tutti e' principati nuovi. Le quali sono che li òmini mutano volentieri signore, credendo migliorare; e questa credenza li fa pigliare l'arme contro a quello; di che s'ingannono, perché veggano poi per esperienzia avere peggiorato.",
+   "indonesian": "Tetapi dalam principato baru terdapatlah kesulitan-kesulitan. Dan pertama-tama, apabila principato itu tidak serba baru, melainkan seperti anggota tubuh, yang secara keseluruhan dapat disebut hampir merupakan principato campuran, perubahan-perubahannya mula-mula lahir dari suatu kesulitan alami yang ada dalam semua principato baru. Kesulitan itu ialah bahwa manusia dengan senang hati berganti tuan karena percaya akan menjadi lebih baik; dan kepercayaan ini membuat mereka mengangkat senjata melawan tuan itu; dalam hal ini mereka tertipu, karena kemudian mereka melihat melalui pengalaman bahwa keadaan mereka telah menjadi lebih buruk."
+  },
+  {
+   "id": "SP-2.02",
+   "speaker": null,
+   "english": "Il che depende da un'altra necessità naturale e ordinaria, quale fa che sempre bisogni offendere quelli di chi si diventa nuovo principe e con gente d'arme e con infinite altre iniurie che si tira drieto el nuovo acquisto,",
+   "indonesian": "Hal itu bergantung pada suatu keperluan lain yang alami dan biasa, yang membuat orang selalu harus menyakiti mereka yang kepadanya ia menjadi pangeran baru, baik dengan pasukan bersenjata maupun dengan tak terhitung tindakan menyakiti lain yang dibawa serta oleh perolehan baru itu,"
+  },
+  {
+   "id": "SP-2.03",
+   "speaker": null,
+   "english": "in modo che tu hai inimici tutti quelli hai offesi in occupare quello principato, e non ti puoi mantenere amici quelli che vi ti hanno messo per non li potere satisfare in quello modo che si erano presupposto, e per non potere tu usare contro di loro medicine forti, sendo loro obligato; perché sempre, ancora che uno sia fortissimo in sulli esserciti, ha bisogno del favore de' provinciali a intrare in una provincia.",
+   "indonesian": "sehingga engkau mempunyai sebagai musuh semua orang yang telah kausakiti ketika menduduki principato itu, dan engkau tidak dapat mempertahankan sebagai teman mereka yang telah menempatkanmu di sana, karena engkau tidak dapat memuaskan mereka dengan cara yang telah mereka bayangkan sebelumnya, dan karena engkau tidak dapat memakai obat-obat keras melawan mereka, sebab engkau berutang budi kepada mereka; karena selalu, betapapun kuatnya seseorang dalam pasukan, ia memerlukan dukungan penduduk setempat untuk masuk ke suatu provinsi."
+  },
+  {
+   "id": "SP-2.04",
+   "speaker": null,
+   "english": "Per queste ragioni Luigi XII, re di Francia, occupò subito Milano e subito lo perdé; e bastò a torgnene, la prima volta, le forze proprie di Lodovico, perché quelli populi che gli aveano aperte le porte, trovandosi ingannati dalla opinione loro e da quello futuro bene che si avevano presupposto, non potevano sopportare e' fastidii del nuovo principe.",
+   "indonesian": "Karena alasan-alasan ini Luigi XII, raja Prancis, segera menduduki Milano dan segera pula kehilangannya; dan untuk merebutnya darinya pada kali pertama, cukuplah kekuatan Lodovico sendiri, karena rakyat yang telah membukakan pintu baginya, yang mendapati diri mereka tertipu oleh pendapat mereka dan oleh kebaikan masa depan yang telah mereka bayangkan sebelumnya, tidak dapat menanggung gangguan-gangguan dari pangeran baru itu."
+  },
+  {
+   "id": "SP-2.05",
+   "speaker": null,
+   "english": "È ben vero che, acquistandosi poi la seconda volta, e' paesi rebellati si perdono con piú dificultà, perché el signore, presa occasione dalla rebellione, è meno respettivo a assicurarsi con punire e' delinquenti, chiarire e' sospetti, provedersi nelle parti piú debole:",
+   "indonesian": "Memang benar bahwa, apabila kemudian negeri-negeri yang memberontak itu diperoleh untuk kedua kalinya, mereka hilang dengan lebih banyak kesulitan, karena tuan itu, dengan mengambil occasione dari pemberontakan itu, kurang segan untuk mengamankan diri dengan menghukum para pelaku kejahatan, menyingkap orang-orang yang dicurigai, dan memperkuat diri di bagian-bagian yang lebih lemah:"
+  },
+  {
+   "id": "SP-2.06",
+   "speaker": null,
+   "english": "in modo che, se a fare perdere Milano a Francia bastò la prima volta uno duca Lodovico che romoreggiassi in su' confini, a farlo dipoi perdere la seconda, li bisognò avere contro el mondo tutto e che li esserciti sua fussino spenti o fugati di Italia: il che nacque dalle cagioni sopraditte.",
+   "indonesian": "sehingga, apabila untuk membuat Prancis kehilangan Milano pada kali pertama cukuplah seorang Adipati Lodovico yang membuat keributan di perbatasan, untuk kemudian membuatnya kehilangannya pada kali kedua, Prancis harus menghadapi seluruh dunia melawan dirinya dan pasukan-pasukannya harus dimusnahkan atau diusir dari Italia: hal itu lahir dari sebab-sebab yang telah dikatakan di atas."
+  },
+  {
+   "id": "SP-2.07",
+   "speaker": null,
+   "english": "Nondimanco e la prima e la seconda volta gli fu tolto: le cagioni universali della prima si sono discorse; resta ora a dire quelle della seconda, e vedere che remedii lui ci aveva e quali ci può avere uno che fussi ne' termini sua per potersi mantenere meglio nello acquisto che non fece Francia.",
+   "indonesian": "Namun baik pada kali pertama maupun kedua Milano direbut darinya: sebab-sebab umum kali pertama telah dibahas; kini tinggal mengatakan sebab-sebab kali kedua, dan melihat obat apa yang dimilikinya untuk itu dan obat apa yang dapat dimiliki seseorang yang berada dalam keadaan seperti dia agar dapat mempertahankan diri dalam perolehan itu lebih baik daripada yang dilakukan Prancis."
+  },
+  {
+   "id": "SP-2.08",
+   "speaker": null,
+   "english": "Dico pertanto che questi stati, quali, acquistandosi, si aggiungano a uno stato antiquo di quello che acquista, o sono della medesima provincia e della medesima lingua o non sono:",
+   "indonesian": "Karena itu saya katakan bahwa stato-stato ini, yang ketika diperoleh ditambahkan kepada suatu stato lama milik orang yang memperolehnya, entah berasal dari provinsi yang sama dan bahasa yang sama atau tidak:"
+  },
+  {
+   "id": "SP-2.09",
+   "speaker": null,
+   "english": "quando e' sieno, è facilità grande a tenerli, massime quando non sieno usi a vivere liberi; e a possederli securamente basta avere spenta la linea del principe che li dominava, perché nelle altre cose, mantenendosi loro le condizioni vecchie e non vi essendo disformità di costumi, li òmini si vivono quietamente: come s'è visto che ha fatto la Brettagna, la Borgogna, la Guascogna e la Normandia, che tanto tempo sono state con Francia; e benché vi sia qualche disformità di lingua, nondimeno e' costumi sono simili e possonsi tra loro facilmente comportare;",
+   "indonesian": "apabila demikian, sangatlah mudah mempertahankannya, terutama apabila mereka tidak terbiasa hidup bebas; dan untuk memilikinya dengan aman cukuplah memadamkan garis keturunan pangeran yang menguasainya, karena dalam hal-hal lain, dengan mempertahankan keadaan lama mereka dan karena tidak ada perbedaan adat, manusia hidup dengan tenang: sebagaimana terlihat telah dilakukan oleh Brettagna, Borgogna, Guascogna, dan Normandia, yang begitu lama telah bersama Prancis; dan meskipun ada sedikit perbedaan bahasa, namun adatnya serupa dan mereka dapat dengan mudah saling menoleransi;"
+  },
+  {
+   "id": "SP-2.10",
+   "speaker": null,
+   "english": "e chi le acquista, volendole tenere, debbe avere dua respetti: l'uno, che il sangue del loro principe antiquo si spenga; l'altro, di non alterare né loro legge né loro dazi: talmente che, in brevissimo tempo, diventa con esso loro il principato antiquo tutto uno corpo.",
+   "indonesian": "dan orang yang memperolehnya, apabila ingin mempertahankannya, harus memperhatikan dua hal: yang satu, agar darah pangeran lama mereka dipadamkan; yang lain, agar tidak mengubah hukum mereka maupun pungutan mereka: sehingga, dalam waktu yang sangat singkat, principato lama itu menjadi satu tubuh utuh bersama mereka."
+  },
+  {
+   "id": "SP-2.11",
+   "speaker": null,
+   "english": "Ma quando si acquista stati in una provincia disforme di lingua e di costumi e di ordini, qui è dove sono le dificultà e qui bisogna avere gran fortuna e grande industria a tenerli.",
+   "indonesian": "Tetapi apabila stato-stato diperoleh di suatu provinsi yang berbeda bahasa, adat, dan tatanannya, di sinilah terdapat kesulitan-kesulitan, dan di sinilah orang perlu mempunyai fortuna besar dan kecakapan besar untuk mempertahankannya."
+  },
+  {
+   "id": "SP-2.12",
+   "speaker": null,
+   "english": "E uno de' maggiori remedii e piú vivi sarebbe che la persona di chi acquista vi andassi a abitare: questo farebbe piú secura e piú durabile quella possessione, come ha fatto el Turco ne' paesi di Grecia, il quale, con tutti li altri ordini osservati da lui per tenere quello stato, se non vi fussi ito a abitare, non era possibile che lo tenessi;",
+   "indonesian": "Dan salah satu obat terbesar dan paling ampuh ialah agar pribadi orang yang memperolehnya pergi tinggal di sana: hal ini akan membuat kepemilikan itu lebih aman dan lebih tahan lama, sebagaimana telah dilakukan orang Turki di negeri-negeri Yunani, yang, dengan semua tatanan lain yang ia patuhi untuk mempertahankan stato itu, apabila ia tidak pergi tinggal di sana, tidak mungkin dapat mempertahankannya;"
+  },
+  {
+   "id": "SP-2.13",
+   "speaker": null,
+   "english": "perché, standovi, si veggono nascere e' disordini e presto vi puoi remediare, non vi stando, s'intendono quando sono grandi e non vi è piú remedio. Non è oltre a questo la provincia spogliata da' tua offiziali, satisfannosi e' sudditi del ricorso propinquo al principe, donde hanno piú cagione di amarlo, volendo essere buoni, e, volendo essere altrimenti, di temerlo; chi, delli esterni, volessi assaltare quello stato, vi ha piú respetto: tanto che, abitandovi, lo può con grandissima dificultà perdere.",
+   "indonesian": "karena, dengan tinggal di sana, orang melihat kekacauan lahir dan segera dapat mengobatinya; dengan tidak tinggal di sana, kekacauan itu diketahui ketika sudah besar dan tidak ada lagi obatnya. Selain itu, provinsi itu tidak dilucuti oleh pejabat-pejabatmu, para kawula merasa puas karena dapat mengadu langsung kepada pangeran yang dekat, sehingga mereka mempunyai lebih banyak alasan untuk mencintainya apabila mereka ingin menjadi orang baik, dan untuk takut kepadanya apabila mereka ingin menjadi sebaliknya; siapa pun dari luar yang ingin menyerang stato itu akan lebih segan melakukannya: sehingga, dengan tinggal di sana, ia hanya dengan kesulitan yang sangat besar dapat kehilangannya."
+  },
+  {
+   "id": "SP-2.14",
+   "speaker": null,
+   "english": "L'altro migliore remedio è mandare colonie in uno o in dua luoghi che sieno quasi còmpedi di quello stato, perché è necessario o fare questo o tenervi assai gente d'arme e fanti.",
+   "indonesian": "Obat lain yang lebih baik ialah mengirim koloni-koloni ke satu atau dua tempat yang seolah-olah menjadi belenggu stato itu, karena perlu entah melakukan hal ini atau menempatkan di sana banyak pasukan bersenjata dan infanteri."
+  },
+  {
+   "id": "SP-2.15",
+   "speaker": null,
+   "english": "Nelle colonie non si spende molto e, sanza sua spesa o poca, ve le manda e tiene e solamente offende coloro a chi toglie e' campi e le case per darle a' nuovi abitatori, che sono una minima parte di quello stato,",
+   "indonesian": "Pada koloni-koloni orang tidak membelanjakan banyak, dan tanpa pengeluaran baginya atau dengan sedikit pengeluaran, ia mengirim dan mempertahankan koloni-koloni itu di sana, dan hanya menyakiti mereka yang ladang dan rumahnya ia ambil untuk diberikan kepada penghuni-penghuni baru, yang merupakan bagian yang sangat kecil dari stato itu,"
+  },
+  {
+   "id": "SP-2.16",
+   "speaker": null,
+   "english": "e quelli che li offende, rimanendo dispersi e poveri, non li possono mai nuocere, e tutti li altri rimangono da uno canto inoffesi, e per questo doverrebbono quietarsi, dall'altro paurosi di non errare per timore che non intervenissi a loro come a quelli che sono stati spogliati.",
+   "indonesian": "dan mereka yang ia sakiti, karena terpencar dan miskin, tidak akan pernah dapat membahayakannya, dan semua orang lain, di satu sisi, tetap tidak tersakiti, dan karena itu seharusnya tenang, di sisi lain takut berbuat salah karena takut hal yang menimpa mereka yang telah dilucuti akan menimpa mereka pula."
+  },
+  {
+   "id": "SP-2.17",
+   "speaker": null,
+   "english": "Concludo che queste colonie non costono, sono piú fedeli, offendono meno, e li offesi non possono nuocere sendo poveri e dispersi, come è ditto.",
+   "indonesian": "Saya simpulkan bahwa koloni-koloni ini tidak memakan biaya, lebih setia, lebih sedikit menyakiti, dan orang-orang yang tersakiti tidak dapat membahayakan karena miskin dan terpencar, sebagaimana telah dikatakan."
+  },
+  {
+   "id": "SP-2.18",
+   "speaker": null,
+   "english": "Per il che si ha a notare che li òmini si debbono o vezzeggiare o spegnere, perché si vendicano delle leggieri offese, delle gravi non possono: sicché l'offesa che si fa allo uomo debbe essere in modo che la non tema la vendetta.",
+   "indonesian": "Karena itu perlu dicatat bahwa manusia harus entah dibelai atau dipadamkan, karena mereka membalas dendam atas tindakan menyakiti yang ringan, sedangkan atas yang berat mereka tidak dapat melakukannya: sehingga tindakan menyakiti yang dilakukan kepada seseorang harus sedemikian rupa sehingga tidak perlu takut akan balas dendam."
+  },
+  {
+   "id": "SP-2.19",
+   "speaker": null,
+   "english": "Ma tenendovi, in cambio di colonie, gente d'arme, si spende piú assai, avendo a consumare nella guardia tutte le intrate di quello stato, in modo che lo acquisto li torna perdita, e offende molto piú, perché nuoce a tutto quello stato, tramutando con li alloggiamenti el suo essercito: del quale disagio ognuno ne sente e ciascuno li diventa inimico, e sono inimici che li possono nuocere rimanendo, battuti, in casa loro.",
+   "indonesian": "Tetapi apabila di sana, sebagai pengganti koloni-koloni, ditempatkan pasukan bersenjata, pengeluaran jauh lebih banyak, karena untuk penjagaan itu harus dihabiskan semua pendapatan stato itu, sehingga perolehan itu berubah menjadi kerugian baginya, dan ia menyakiti jauh lebih banyak, karena ia membahayakan seluruh stato itu dengan memindahkan pasukannya melalui penempatan-penempatan penginapan: gangguan mana dirasakan oleh setiap orang dan setiap orang menjadi musuhnya, dan mereka adalah musuh-musuh yang dapat membahayakannya karena, sekalipun terpukul, mereka tetap tinggal di rumah mereka sendiri."
+  },
+  {
+   "id": "SP-2.20",
+   "speaker": null,
+   "english": "Da ogni parte adunque questa guardia è inutile, come quella delle colonie è utile.",
+   "indonesian": "Karena itu dari segala sisi penjagaan ini tidak berguna, sebagaimana penjagaan koloni-koloni berguna."
+  },
+  {
+   "id": "SP-2.21",
+   "speaker": null,
+   "english": "Debbe ancora, chi è in una provincia disforme come è ditto, farsi capo e defensore de' vicini minori potenti e ingegnarsi di indebolire e' piú potenti di quella e guardarsi che per accidente alcuno non vi entri uno forestiere potente quanto lui. E sempre interverrà che vi sarà messo da coloro che saranno in quella mal contenti o per troppa ambizione o per paura, come si vidde già che li Etoli missono e' Romani in Grecia, e in ogni altra provincia che li entrorono vi furono messi da' provinciali.",
+   "indonesian": "Selain itu, orang yang berada di provinsi yang berbeda seperti telah dikatakan harus menjadikan dirinya kepala dan pembela para tetangga yang lebih kecil kekuatannya, berusaha melemahkan mereka yang lebih berkuasa di provinsi itu, dan menjaga agar karena peristiwa apa pun seorang asing yang sama berkuasanya dengan dia tidak masuk ke sana. Dan akan selalu terjadi bahwa ia dimasukkan ke sana oleh mereka yang di provinsi itu tidak puas, entah karena ambisi yang berlebihan atau karena takut, sebagaimana dahulu terlihat orang-orang Aitolia memasukkan orang-orang Romawi ke Yunani, dan di setiap provinsi lain yang mereka masuki, mereka dimasukkan oleh penduduk setempat."
+  },
+  {
+   "id": "SP-2.22",
+   "speaker": null,
+   "english": "E l'ordine delle cose è che, subito che uno forestiere potente entra in una provincia, tutti quelli che sono in essa meno potenti li aderiscano, mossi dalla invidia hanno contro a chi è suto potente sopra di loro: tanto che, respetto a questi minori potenti, lui non ha a durare fatica alcuna a guadagnarli, perché subito tutti insieme volentieri fanno uno globo col suo stato che lui vi ha acquistato;",
+   "indonesian": "Dan tatanan segala sesuatu ialah bahwa, segera setelah seorang asing yang berkuasa masuk ke suatu provinsi, semua orang yang di dalamnya kurang berkuasa melekat kepadanya, digerakkan oleh iri hati yang mereka miliki terhadap orang yang telah berkuasa atas mereka: sehingga, berkenaan dengan orang-orang yang lebih kecil kekuatannya ini, ia tidak perlu bersusah payah sama sekali untuk memenangkannya, karena segera mereka semua bersama-sama dengan senang hati membentuk satu gumpalan dengan statonya yang telah ia peroleh di sana;"
+  },
+  {
+   "id": "SP-2.23",
+   "speaker": null,
+   "english": "ha solamente a pensare che non piglino troppe forze e troppa autorità, e facilmente può colle forze sua e col favore loro abassare quelli che sono potenti, per rimanere in tutto arbitro di quella provincia; e chi non governerà bene questa parte, perderà presto quello che arà acquistato e, mentre che lo terrà, vi arà dentro infinite dificultà e fastidii.",
+   "indonesian": "ia hanya perlu memikirkan agar mereka tidak memperoleh terlalu banyak kekuatan dan terlalu banyak wewenang, dan dengan mudah ia dapat, dengan kekuatannya sendiri dan dengan dukungan mereka, merendahkan mereka yang berkuasa, agar tetap menjadi penentu sepenuhnya atas provinsi itu; dan siapa yang tidak mengatur bagian ini dengan baik akan segera kehilangan apa yang telah ia peroleh dan, selama ia mempertahankannya, akan menghadapi di dalamnya kesulitan dan gangguan yang tak terhitung."
+  },
+  {
+   "id": "SP-2.24",
+   "speaker": null,
+   "english": "E' Romani, nelle province che pigliorono, osservorono bene queste parti: intrattennono e' meno potenti sanza crescere loro potenzia, abassorono e' potenti e non vi lasciorono prendere reputazione a' potenti forestieri e mandorono le colonie.",
+   "indonesian": "Orang-orang Romawi, di provinsi-provinsi yang mereka ambil, mematuhi bagian-bagian ini dengan baik: mereka memelihara orang-orang yang kurang berkuasa tanpa menambah kekuasaan mereka, merendahkan orang-orang yang berkuasa, dan tidak membiarkan orang-orang asing yang berkuasa memperoleh reputasi di sana, dan mereka mengirim koloni-koloni."
+  },
+  {
+   "id": "SP-2.25",
+   "speaker": null,
+   "english": "E voglio mi basti solo la provincia di Grecia per essemplo: furono intrattenuti da loro li Achei e li Etoli, fu abassato el regno de' Macedoni, funne cacciato Antioco; né mai e' meriti delli Achei e delli Etoli feciono che permettessino loro accrescere alcuno stato, né le persuasioni di Filippo li 'ndussono mai ad esserli amici sanza sbassarlo, né la potenzia di Antioco possé fare li consentissino che tenessi in quella provincia alcuno stato;",
+   "indonesian": "Dan cukuplah bagi saya provinsi Yunani saja sebagai contoh: orang-orang Akhaia dan orang-orang Aitolia dipelihara oleh mereka, kerajaan orang Makedonia direndahkan, Antiokhos diusir dari sana; dan jasa orang-orang Akhaia dan orang-orang Aitolia tidak pernah membuat orang Romawi mengizinkan mereka menambah stato apa pun, bujukan-bujukan Filipus tidak pernah mendorong mereka menjadi temannya tanpa merendahkannya, dan kekuasaan Antiokhos tidak dapat membuat mereka menyetujui agar ia mempertahankan stato apa pun di provinsi itu;"
+  },
+  {
+   "id": "SP-2.26",
+   "speaker": null,
+   "english": "perch'e' Romani feciono in questi casi quello che tutti e' principi savi debbono fare: li quali hanno a avere non solamente riguardo alli scandoli presenti, ma a' futuri, e a quelli con ogni industria ovviare, perché, prevedendosi di scosto, facilmente vi si può rimediare, ma, aspettando che ti si apressino, la medicina non è a tempo, perché la malattia è diventata incurabile;",
+   "indonesian": "karena orang Romawi dalam kasus-kasus ini melakukan apa yang harus dilakukan semua pangeran yang bijak: mereka harus memperhatikan bukan hanya gangguan yang hadir, melainkan juga yang akan datang, dan menghindarinya dengan segala kecakapan, karena, apabila dilihat dari jauh, gangguan itu dengan mudah dapat diobati, tetapi, apabila ditunggu sampai mendekat kepadamu, obatnya tidak lagi tepat waktu, karena penyakitnya telah menjadi tidak dapat disembuhkan;"
+  },
+  {
+   "id": "SP-2.27",
+   "speaker": null,
+   "english": "e interviene di questa come dicono e' fisici dello etico, che nel principio del suo male è facile a curare e dificile a conoscere, ma nel progresso del tempo, non lo avendo in principio né conosciuta né medicata, diventa facile a conoscere e dificile a curare;",
+   "indonesian": "dan dengan penyakit ini terjadilah seperti yang dikatakan para dokter tentang penyakit kurus kering (etico), bahwa pada awal penyakitnya mudah diobati dan sulit dikenali, tetapi dalam perjalanan waktu, karena pada awalnya tidak dikenali dan tidak diobati, penyakit itu menjadi mudah dikenali dan sulit diobati;"
+  },
+  {
+   "id": "SP-2.28",
+   "speaker": null,
+   "english": "cosí interviene nelle cose di stato, perché, conoscendo di scosto, il che non è dato se non a uno prudente, e' mali che nascono in quello, si guariscono presto, ma quando, per non li avere conosciuti, si lasciono crescere in modo che ognuno li conosce, non vi è piú remedio.",
+   "indonesian": "demikian pula terjadi dalam urusan stato, karena, apabila penyakit-penyakit yang lahir di dalamnya dikenali dari jauh — yang hanya diberikan kepada orang yang bijaksana — penyakit-penyakit itu segera disembuhkan, tetapi apabila, karena tidak dikenali, penyakit-penyakit itu dibiarkan tumbuh sedemikian rupa sehingga setiap orang mengenalinya, tidak ada lagi obatnya."
+  },
+  {
+   "id": "SP-2.29",
+   "speaker": null,
+   "english": "Però e' Romani, vedendo di scosto l'inconvenienti, vi remediorono sempre, e non li lasciorono mai seguire per fuggire una guerra, perché sapevano che la guerra non si lieva, ma si differisce a vantaggio d'altri; però vollono fare con Filippo e Antioco guerra in Grecia per non la avere a fare con loro in Italia, e potevano per allora fuggire l'una e l'altra, il che non vollono,",
+   "indonesian": "Karena itu orang Romawi, melihat gangguan-gangguan dari jauh, selalu mengobatinya, dan tidak pernah membiarkannya terjadi demi menghindari perang, karena mereka tahu bahwa perang tidak dihilangkan, melainkan ditunda untuk keuntungan orang lain; karena itu mereka ingin berperang melawan Filipus dan Antiokhos di Yunani agar tidak harus berperang melawan mereka di Italia, dan pada waktu itu mereka dapat menghindari perang yang satu maupun yang lain, yang tidak mereka inginkan,"
+  },
+  {
+   "id": "SP-2.30",
+   "speaker": null,
+   "english": "né piacque mai loro quello che tuttodí è in bocca de' savi de' nostri tempi, di godere el benefizio del tempo, ma sí bene quello della virtú e prudenzia loro, perché el tempo si caccia inanzi ogni cosa e può condurre seco bene come male e male come bene.",
+   "indonesian": "dan tidak pernah mereka sukai apa yang setiap hari berada di mulut orang-orang bijak zaman kita, yaitu menikmati manfaat waktu, melainkan manfaat virtù dan kebijaksanaan mereka sendiri, karena waktu mendorong segala sesuatu ke depan dan dapat membawa serta kebaikan sebagaimana kejahatan, dan kejahatan sebagaimana kebaikan."
+  },
+  {
+   "id": "SP-2.31",
+   "speaker": null,
+   "english": "Ma torniamo a Francia, e essaminiamo se delle cose dette ne ha fatto alcuna. E parlerò di Luigi, e non di Carlo, come di colui che, per avere tenuta piú lunga possessione in Italia, si sono visti meglio e' sua progressi; e vedrete come elli ha fatto el contrario di quelle cose che si debbono fare per tenere uno stato disforme.",
+   "indonesian": "Tetapi marilah kita kembali kepada Prancis, dan periksalah apakah dari hal-hal yang telah dikatakan Prancis telah melakukan sesuatu. Dan saya akan berbicara tentang Luigi, dan bukan tentang Carlo, sebagai orang yang, karena telah mempertahankan kepemilikan yang lebih lama di Italia, kemajuan-kemajuannya terlihat lebih baik; dan kamu akan melihat bagaimana ia telah melakukan kebalikan dari hal-hal yang harus dilakukan untuk mempertahankan suatu stato yang berbeda."
+  },
+  {
+   "id": "SP-2.32",
+   "speaker": null,
+   "english": "El re Luigi fu messo in Italia dalla ambizione de' Viniziani, che volsono guadagnarsi mezzo lo stato di Lombardia per quella venuta.",
+   "indonesian": "Raja Luigi dimasukkan ke Italia oleh ambisi orang-orang Venesia, yang ingin memperoleh bagi diri mereka separuh stato Lombardia melalui kedatangan itu."
+  },
+  {
+   "id": "SP-2.33",
+   "speaker": null,
+   "english": "Io non voglio biasimare questo partito preso dal re, perché, volendo cominciare a mettere uno piè in Italia e non avendo in questa provincia amici, anzi sendoli per li portamenti del re Carlo serrate le porte tutte, fu forzato prendere quelle amicizie che poteva; e sarebbeli riuscito el partito ben preso, quando nelli altri maneggi non avessi fatto errore alcuno.",
+   "indonesian": "Saya tidak ingin mencela keputusan yang diambil raja ini, karena, ingin mulai menjejakkan kaki di Italia dan tidak mempunyai teman di provinsi ini, bahkan karena perilaku Raja Carlo semua pintu tertutup baginya, ia terpaksa mengambil persahabatan-persahabatan yang dapat ia peroleh; dan keputusan itu akan berhasil baik baginya apabila dalam urusan-urusan lain ia tidak melakukan kesalahan apa pun."
+  },
+  {
+   "id": "SP-2.34",
+   "speaker": null,
+   "english": "Acquistata adunque il re la Lombardia, si riguadagnò subito quella reputazione che li avea tolta Carlo: Genova cedé; Fiorentini li diventorono amici; marchese di Mantova, duca di Ferrara, Bentivogli, madonna di Furlí, signore di Faenza, di Pesero, di Rimino, di Camerino, di Piombino, Lucchesi, Pisani, Sanesi, ognuno se li fece incontro per essere suo amico:",
+   "indonesian": "Karena itu, setelah raja memperoleh Lombardia, ia segera memperoleh kembali reputasi yang telah dirampas Carlo darinya: Genova menyerah; orang Firenze menjadi temannya; Markis Mantova, Adipati Ferrara, keluarga Bentivogli, Nyonya Furlí, tuan Faenza, Pesero, Rimino, Camerino, dan Piombino, orang Lucca, orang Pisa, orang Siena, setiap orang menghadap kepadanya untuk menjadi temannya:"
+  },
+  {
+   "id": "SP-2.35",
+   "speaker": null,
+   "english": "e allora posserno considerare Viniziani la temerità del partito preso da loro; li quali, per acquistare due terre in Lombardia, feciono signore el re de' dua terzi d'Italia.",
+   "indonesian": "dan pada waktu itu orang Venesia dapat mempertimbangkan kenekatan keputusan yang mereka ambil; mereka, untuk memperoleh dua kota di Lombardia, telah menjadikan raja tuan atas dua pertiga Italia."
+  },
+  {
+   "id": "SP-2.36",
+   "speaker": null,
+   "english": "Consideri ora uno con quanta poca difficultà posseva il re tenere in Italia la sua reputazione, se elli avessi osservate le regole sopraditte e tenuti securi e difesi tutti quelli sua amici, li quali, per essere gran numero e deboli e paurosi, chi della Chiesa, chi de' Viniziani, erono sempre necessitati a stare seco, e per il mezzo loro poteva facilmente assicurarsi di chi ci restava grande.",
+   "indonesian": "Pertimbangkanlah sekarang betapa sedikit kesulitan yang dihadapi raja untuk mempertahankan reputasinya di Italia, apabila ia mematuhi aturan-aturan yang telah dikatakan di atas dan menjaga semua temannya itu tetap aman dan terlindung, yang, karena jumlahnya besar serta lemah dan penakut, sebagian takut kepada Gereja, sebagian takut kepada orang Venesia, selalu terpaksa tetap bersamanya, dan melalui mereka ia dengan mudah dapat mengamankan diri terhadap siapa pun yang masih besar di sana."
+  },
+  {
+   "id": "SP-2.37",
+   "speaker": null,
+   "english": "Ma lui non prima fu in Milano che fece il contrario, dando aiuto a papa Alessandro perché elli occupassi la Romagna; né si accorse con questa deliberazione che faceva sé debole togliendosi li amici e quelli che se li erano gittati in grembo, e la Chiesa grande aggiugnendo allo spirituale, che gli dà tanta auttorità, tanto temporale.",
+   "indonesian": "Tetapi ia belum lagi berada di Milano ketika ia melakukan kebalikannya, dengan memberi bantuan kepada Paus Alessandro agar ia menduduki Romagna; dan ia tidak menyadari bahwa dengan keputusan ini ia melemahkan dirinya sendiri dengan menjauhkan teman-temannya dan mereka yang telah melemparkan diri ke pangkuannya, dan membesarkan Gereja dengan menambahkan kepada kekuasaan rohaninya, yang memberinya begitu banyak wewenang, begitu banyak kekuasaan duniawi."
+  },
+  {
+   "id": "SP-2.38",
+   "speaker": null,
+   "english": "E fatto uno primo errore, e' fu constretto a seguitare, in tanto che, per porre fine alla ambizione di Alessandro e perché non divenissi signore di Toscana, fu forzato venire in Italia.",
+   "indonesian": "Dan setelah melakukan kesalahan pertama, ia terpaksa melanjutkannya, sehingga, untuk mengakhiri ambisi Alessandro dan agar Alessandro tidak menjadi tuan Toscana, ia terpaksa datang ke Italia."
+  },
+  {
+   "id": "SP-2.39",
+   "speaker": null,
+   "english": "Non li bastò avere fatto grande la Chiesa e toltisi li amici, che, per volere el regno di Napoli, lo divise con il re di Spagna; e, dove lui era primo arbitro di Italia, vi misse uno compagno, acciò che li ambiziosi di quella provincia e mal contenti di lui avessino dove ricorrere; e dove posseva lasciare in quello regno uno re suo pensionario, e' ne lo trasse per mettervi uno che potessi cacciarne lui.",
+   "indonesian": "Tidak cukup baginya telah membesarkan Gereja dan menjauhkan teman-temannya, sehingga, karena ingin Kerajaan Napoli, ia membaginya dengan raja Spanyol; dan, di tempat ia dahulu adalah penentu pertama Italia, ia memasukkan seorang rekan, agar orang-orang ambisius di provinsi itu dan orang-orang yang tidak puas dengannya mempunyai tempat mengadu; dan di tempat ia dapat meninggalkan di kerajaan itu seorang raja yang menerima pensiun darinya, ia mengeluarkannya untuk menempatkan di sana seseorang yang dapat mengusirnya dari sana."
+  },
+  {
+   "id": "SP-2.40",
+   "speaker": null,
+   "english": "È cosa veramente molto naturale e ordinaria desiderare di acquistare, e sempre, quando li òmini lo fanno che possano, saranno laudati o non biasimati; ma quando non possono e vogliono farlo ad ogni modo, qui è il biasimo e l'errore.",
+   "indonesian": "Sungguh merupakan hal yang sangat alami dan biasa menginginkan memperoleh, dan selalu, apabila manusia melakukannya ketika mereka mampu, mereka akan dipuji atau tidak dicela; tetapi apabila mereka tidak mampu dan ingin melakukannya bagaimanapun juga, di sinilah celaan dan kesalahannya."
+  },
+  {
+   "id": "SP-2.41",
+   "speaker": null,
+   "english": "Se Francia adunque posseva con le forze sua assaltare Napoli, doveva farlo; se non poteva, non doveva dividerlo; e se la divisione fece con Viniziani di Lombardia meritò scusa per avere con quella messo el piè in Italia, questa merita biasimo per non essere escusata da quella necessità.",
+   "indonesian": "Karena itu, apabila Prancis mampu dengan kekuatannya sendiri menyerang Napoli, ia harus melakukannya; apabila tidak mampu, ia tidak boleh membaginya; dan apabila pembagian Lombardia yang ia lakukan dengan orang Venesia patut dimaafkan karena dengan pembagian itu ia menjejakkan kaki di Italia, pembagian ini patut dicela karena tidak dimaafkan oleh keperluan itu."
+  },
+  {
+   "id": "SP-2.42",
+   "speaker": null,
+   "english": "Aveva dunque Luigi fatto questi cinque errori: spenti e' minori potenti; accresciuto in Italia potenzia a uno potente; messo in quella uno forestiere potentissimo; non venuto a abitarvi; non vi messo colonie.",
+   "indonesian": "Jadi Luigi telah melakukan lima kesalahan ini: memadamkan orang-orang yang lebih kecil kekuatannya; menambah kekuasaan di Italia bagi seorang yang berkuasa; memasukkan ke sana seorang asing yang sangat berkuasa; tidak datang tinggal di sana; tidak menempatkan koloni-koloni di sana."
+  },
+  {
+   "id": "SP-2.43",
+   "speaker": null,
+   "english": "E' quali errori, vivendo lui, possevano ancora non lo offendere, se non avessi fatto el sesto, di tòrre lo stato a' Viniziani:",
+   "indonesian": "Kesalahan-kesalahan mana, selama ia hidup, masih mungkin tidak membahayakannya, apabila ia tidak melakukan kesalahan keenam, yaitu merebut stato orang Venesia:"
+  },
+  {
+   "id": "SP-2.44",
+   "speaker": null,
+   "english": "perché, quando non avessi fatto grande la Chiesa, né messo in Italia Spagna, era ben ragionevole e necessario abassarli; ma, avendo preso quelli primi partiti, non doveva mai consentire alla ruina loro; perché, sendo quelli potenti, arebbono sempre tenuti li altri discosto dalla impresa di Lombardia, sí perché Viniziani non vi arebbono consentito sanza diventarne signori loro, sí perché li altri non arebbono volsuto torla a Francia per darla a loro, e andare a urtarli tutti a dua, non arebbono avuto animo.",
+   "indonesian": "karena, apabila ia tidak membesarkan Gereja dan tidak memasukkan Spanyol ke Italia, memang wajar dan perlu merendahkan mereka; tetapi, setelah mengambil keputusan-keputusan pertama itu, ia tidak boleh pernah menyetujui kehancuran mereka; karena, karena mereka berkuasa, mereka akan selalu menjauhkan orang lain dari usaha merebut Lombardia, baik karena orang Venesia tidak akan menyetujuinya tanpa menjadi tuannya sendiri, maupun karena orang lain tidak akan mau merebutnya dari Prancis untuk memberikannya kepada mereka, dan untuk menyerang keduanya sekaligus mereka tidak akan mempunyai keberanian."
+  },
+  {
+   "id": "SP-2.45",
+   "speaker": null,
+   "english": "E se alcuno dicessi: el re Luigi cedé a Alessandro la Romagna e a Spagna el Regno per fuggire una guerra, respondo con le ragioni dette di sopra, che non si debbe mai lasciare seguire uno disordine per fuggire una guerra, perché la non si fugge, ma si differisce a tuo disavvantaggio.",
+   "indonesian": "Dan apabila seseorang berkata: Raja Luigi menyerahkan Romagna kepada Alessandro dan Kerajaan itu kepada Spanyol untuk menghindari perang, saya menjawab dengan alasan-alasan yang telah dikatakan di atas, bahwa orang tidak boleh pernah membiarkan kekacauan terjadi untuk menghindari perang, karena perang itu tidak dihindari, melainkan ditunda hingga merugikanmu."
+  },
+  {
+   "id": "SP-2.46",
+   "speaker": null,
+   "english": "E se alcuni altri allegassino la fede che el re aveva data al papa di fare per lui quella impresa per la resoluzione del suo matrimonio e il cappello di Roano, respondo con quello che per me di sotto si dirà circa la fede de' principi e come ella si debbe osservare.",
+   "indonesian": "Dan apabila orang lain mengemukakan janji yang telah diberikan raja kepada paus untuk melakukan usaha itu baginya demi penyelesaian perkawinannya dan topi kardinal bagi Roano, saya menjawab dengan apa yang akan saya katakan di bawah tentang janji para pangeran dan bagaimana janji itu harus ditepati."
+  },
+  {
+   "id": "SP-2.47",
+   "speaker": null,
+   "english": "Ha perduto dunque el re Luigi la Lombardia per non avere osservato alcuno di quelli termini osservati da altri che hanno preso province e volutole tenere. Né è miraculo alcuno, questo, ma molto ragionevole e ordinario;",
+   "indonesian": "Jadi Raja Luigi telah kehilangan Lombardia karena tidak mematuhi satu pun dari ketentuan-ketentuan yang dipatuhi orang lain yang telah mengambil provinsi-provinsi dan ingin mempertahankannya. Dan hal ini bukanlah keajaiban apa pun, melainkan sangat wajar dan biasa;"
+  },
+  {
+   "id": "SP-2.48",
+   "speaker": null,
+   "english": "e di questa materia parlai a Nantes con Roano, quando el Valentino – che cosí era chiamato popularmente Cesare Borgia, figliuolo di papa Alessandro – occupava la Romagna; perché, dicendomi el cardinale di Roano che li Italiani non si intendevano della guerra, io li resposi ch'e' Franzesi non si intendevano dello stato, perché, intendendosene, non lascerebbano venire la Chiesa in tanta grandezza;",
+   "indonesian": "dan tentang materi ini saya berbicara di Nantes dengan Roano, ketika Valentino — demikianlah Cesare Borgia, putra Paus Alessandro, biasa disebut rakyat — menduduki Romagna; karena, ketika Kardinal Roano mengatakan kepada saya bahwa orang Italia tidak memahami perang, saya menjawab kepadanya bahwa orang Prancis tidak memahami stato, karena, apabila mereka memahaminya, mereka tidak akan membiarkan Gereja mencapai kebesaran sebesar itu;"
+  },
+  {
+   "id": "SP-2.49",
+   "speaker": null,
+   "english": "e per esperienzia s'è visto che la grandezza in Italia di quella e di Spagna è stata causata da Francia, e la ruina sua causata da loro.",
+   "indonesian": "dan melalui pengalaman terlihat bahwa kebesaran Gereja dan Spanyol di Italia telah disebabkan oleh Prancis, dan kehancurannya disebabkan oleh mereka."
+  },
+  {
+   "id": "SP-2.50",
+   "speaker": null,
+   "english": "Di che si cava una regola generale, la quale mai o di rado falla: che chi è cagione che uno diventi potente, ruina, perché quella potenzia è causata da colui o con industria o con forza, e l'una e l'altra di queste dua è sospetta a chi è divenuto potente.",
+   "indonesian": "Dari hal ini diambil suatu aturan umum, yang tidak pernah atau jarang gagal: bahwa orang yang menjadi sebab seseorang menjadi berkuasa akan hancur, karena kekuasaan itu disebabkan oleh orang tersebut entah dengan kecakapan atau dengan kekuatan, dan kedua-duanya dicurigai oleh orang yang telah menjadi berkuasa."
+  },
+  {
+   "id": "SP-2.51",
+   "speaker": "Bab 4 — Cur Darii regnum, quod Alexander occupaverat, a successoribus suis post Alexandri mortem non defecit [Mengapa kerajaan Darius, yang telah diduduki Alexander, sesudah kematian Alexander tidak memberontak melawan para penerusnya]",
+   "english": "Considerate le dificultà le quali si hanno a tenere uno stato acquistato di nuovo, potrebbe alcuno maravigliarsi donde nacque che Alessandro Magno in pochi anni diventò signore della Asia, e non la avendo appena occupata, morí, donde pareva ragionevole che tutto quello stato si rebellassi, nondimeno e' successori di Alessandro se lo mantennono e non ebbono a tenerlo altra difficultà che quella che in fra loro medesimi per ambizione propria nacque.",
+   "indonesian": "Mengingat kesulitan-kesulitan yang dihadapi untuk mempertahankan suatu stato yang baru diperoleh, seseorang mungkin heran dari mana lahirnya kenyataan bahwa Alexander Agung dalam beberapa tahun menjadi tuan atas Asia, dan baru saja ia mendudukinya, ia wafat, sehingga tampaknya wajar apabila seluruh stato itu memberontak; namun para penerus Alexander tetap mempertahankannya, dan untuk mempertahankannya mereka tidak menghadapi kesulitan lain selain kesulitan yang lahir di antara mereka sendiri karena ambisi mereka masing-masing."
+  },
+  {
+   "id": "SP-2.52",
+   "speaker": null,
+   "english": "Respondo come e' principati de' quali si ha memoria si trovano governati in dua modi diversi: o per uno principe e tutti li altri servi, li quali come ministri per grazia e concessione sua adiutono governare quello regno; o per uno principe e per baroni, li quali non per grazia del signore, ma per antiquità di sangue tengano quel grado;",
+   "indonesian": "Saya menjawab bahwa principato-principato yang masih diingat orang ternyata diperintah dengan dua cara yang berbeda: entah oleh seorang pangeran dan semua orang lainnya sebagai hamba, yang sebagai menteri-menteri karena perkenan dan izinnya membantu memerintah kerajaan itu; atau oleh seorang pangeran dan oleh para baron, yang memegang kedudukan itu bukan karena perkenan sang tuan, melainkan karena lamanya keturunan mereka;"
+  },
+  {
+   "id": "SP-2.53",
+   "speaker": null,
+   "english": "questi tali baroni hanno stato e sudditi proprii, li quali li ricognoscono per signori e hanno in loro naturale affezione.",
+   "indonesian": "para baron semacam itu mempunyai stato dan rakyatnya sendiri, yang mengakui mereka sebagai tuan dan mempunyai kasih yang alami kepada mereka."
+  },
+  {
+   "id": "SP-2.54",
+   "speaker": null,
+   "english": "Quelli stati che si governono per uno principe e per servi hanno el loro principe con piú auttorità, perché tutta la sua provincia non è alcuno che riconosca per superiore se non lui; e, se obediscano alcuno altro, lo fanno come ministro e offiziale e non li portano particulare amore.",
+   "indonesian": "Stato-stato yang diperintah oleh seorang pangeran dan oleh para hamba mempunyai pangeran yang lebih berwibawa, karena di seluruh provinsinya tidak ada seorang pun yang diakui sebagai atasan selain dia; dan apabila mereka menaati orang lain, mereka melakukannya karena orang itu menteri dan pejabat, dan mereka tidak menaruh cinta khusus kepadanya."
+  },
+  {
+   "id": "SP-2.55",
+   "speaker": null,
+   "english": "Li essempli di queste dua diversità di governi sono ne' nostri tempi el Turco e il re di Francia.",
+   "indonesian": "Contoh kedua macam pemerintahan yang berbeda ini pada zaman kita adalah orang Turki dan raja Prancis."
+  },
+  {
+   "id": "SP-2.56",
+   "speaker": null,
+   "english": "Tutta la monarchia del Turco è governata da un signore, li altri sono sua servi, e, distinguendo el regno in sangiacchi, vi manda diversi amministratori e li muta e varia come pare a lui.",
+   "indonesian": "Seluruh monarki orang Turki diperintah oleh seorang tuan, orang-orang lainnya adalah hambanya, dan dengan membagi kerajaannya menjadi sanjak-sanjak, ia mengirimkan berbagai pengurus ke sana serta mengganti dan mengubah mereka sesuka hatinya."
+  },
+  {
+   "id": "SP-2.57",
+   "speaker": null,
+   "english": "Ma el re di Francia è posto in mezzo d'una multitudine antiquata di signori in quello stato, riconosciuti da' loro sudditi e amati da quelli, hanno le loro preeminenzie, non le può il re tòrre loro sanza suo periculo.",
+   "indonesian": "Tetapi raja Prancis berada di tengah-tengah sejumlah besar tuan yang telah lama berakar dalam stato itu, diakui oleh rakyat mereka dan dicintai oleh mereka; mereka mempunyai keistimewaan-keistimewaan mereka, dan raja tidak dapat mengambilnya dari mereka tanpa membahayakan dirinya sendiri."
+  },
+  {
+   "id": "SP-2.58",
+   "speaker": null,
+   "english": "Chi considera adunque l'uno e l'altro di questi dua stati, troverrà dificultà nello acquistare lo stato del Turco, ma, vinto che fia, facilità grande a tenerlo.",
+   "indonesian": "Karena itu, siapa pun yang mempertimbangkan kedua stato ini akan menemukan kesulitan dalam memperoleh stato orang Turki, tetapi, setelah ia dikalahkan, kemudahan yang besar untuk mempertahankannya."
+  },
+  {
+   "id": "SP-2.59",
+   "speaker": null,
+   "english": "Cosí per avverso troverrà per qualche respetto piú facilità a potere occupare il regno di Francia, ma difficultà grande a tenerlo, vinto che lo arà.",
+   "indonesian": "Demikian pula sebaliknya, dalam beberapa hal ia akan menemukan kemudahan yang lebih besar untuk dapat menduduki Kerajaan Prancis, tetapi kesulitan yang besar untuk mempertahankannya, setelah ia mengalahkannya."
+  },
+  {
+   "id": "SP-2.60",
+   "speaker": null,
+   "english": "Le cagioni delle dificultà in potere acquistare el regno del Turco sono per non potere essere chiamato da' principi di quello regno, né sperare, con la rebellione di quelli che elli ha dintorno, potere facilitare la sua impresa: il che nasce dalle ragioni sopraditte, perché, sendoli tutti stiavi e obligati, si possono con piú difficultà corrompere e, quando bene si corrompessino, se ne può sperare poco utile, non potendo quelli tirarsi drieto e' populi per le ragioni assignate.",
+   "indonesian": "Sebab-sebab kesulitan untuk dapat memperoleh kerajaan orang Turki adalah karena orang tidak dapat dipanggil oleh para pangeran kerajaan itu, dan tidak dapat berharap, melalui pemberontakan orang-orang di sekelilingnya, untuk memudahkan usahanya: hal itu lahir dari alasan-alasan yang telah dikatakan di atas, karena, berhubung mereka semua adalah budak dan terikat kepadanya, mereka lebih sulit disuap, dan kalaupun mereka berhasil disuap, sedikit manfaat yang dapat diharapkan dari mereka, karena mereka tidak dapat menarik rakyat mengikuti mereka, karena alasan-alasan yang telah dikemukakan."
+  },
+  {
+   "id": "SP-2.61",
+   "speaker": null,
+   "english": "Onde, chi assalta el Turco, è necessario pensare di averlo a trovare unito, e gli conviene sperare piú nelle forze proprie che ne' disordini d'altri.",
+   "indonesian": "Karena itu, siapa yang menyerang orang Turki harus berpikir bahwa ia akan mendapati mereka bersatu, dan ia harus lebih berharap pada kekuatannya sendiri daripada pada kekacauan orang lain."
+  },
+  {
+   "id": "SP-2.62",
+   "speaker": null,
+   "english": "Ma, vinto che fussi e rotto alla campagna, in modo che non possa rifare esserciti, non si ha a dubitare di altro che del sangue del principe: il quale spento che è, non resta alcuno di chi si abbi a temere, non avendo li altri credito con li populi; e come el vincitore avanti la vittoria non poteva sperare in loro, cosí non debbe dopo quella temere di loro.",
+   "indonesian": "Tetapi, setelah ia dikalahkan dan dihancurkan di medan perang, sedemikian rupa sehingga ia tidak dapat membentuk pasukan lagi, tidak ada yang perlu dikhawatirkan selain keturunan sang pangeran: setelah keturunan itu punah, tidak tersisa seorang pun yang perlu ditakuti, karena orang-orang lainnya tidak mempunyai kepercayaan di mata rakyat; dan sebagaimana sang pemenang sebelum kemenangan tidak dapat berharap kepada mereka, demikian pula sesudah kemenangan itu ia tidak perlu takut kepada mereka."
+  },
+  {
+   "id": "SP-2.63",
+   "speaker": null,
+   "english": "El contrario interviene ne' regni governati come quello di Francia, perché con facilità tu puoi intrarvi, guadagnandoti alcuno barone del regno, perché sempre si truova de' mali contenti e di quelli che desiderano innovare.",
+   "indonesian": "Kebalikannya terjadi dalam kerajaan-kerajaan yang diperintah seperti Kerajaan Prancis, karena dengan mudah engkau dapat masuk ke dalamnya, dengan memihakkan kepadamu seorang baron kerajaan itu, karena selalu ditemukan orang-orang yang tidak puas dan orang-orang yang ingin mengadakan pembaruan."
+  },
+  {
+   "id": "SP-2.64",
+   "speaker": null,
+   "english": "Costoro, per le ragioni dette, ti possono aprire la via a quello stato e facilitarti la vittoria: la quale dipoi a volerti mantenere, si tira drieto infinite dificultà e con quelli che ti hanno aiutato e con quelli che tu hai oppressi.",
+   "indonesian": "Orang-orang ini, karena alasan-alasan yang telah dikatakan, dapat membukakan jalan bagimu menuju stato itu dan memudahkan kemenanganmu: kemenangan yang kemudian, apabila engkau ingin mempertahankannya, menyeret serta kesulitan-kesulitan yang tak terhingga, baik dengan orang-orang yang telah membantumu maupun dengan orang-orang yang telah engkau tindas."
+  },
+  {
+   "id": "SP-2.65",
+   "speaker": null,
+   "english": "Né ti basta spegnere el sangue del principe, perché vi rimangono quelli signori che si fanno capi delle nuove alterazioni; e non li potendo né contentare né spegnere, perdi quello stato qualunque volta venga l'occasione.",
+   "indonesian": "Dan tidak cukuplah bagimu memunahkan keturunan sang pangeran, karena di sana masih tersisa para tuan yang menjadikan diri mereka pemimpin perubahan-perubahan baru; dan karena engkau tidak dapat memuaskan mereka dan tidak pula memunahkan mereka, engkau akan kehilangan stato itu setiap kali occasione datang."
+  },
+  {
+   "id": "SP-2.66",
+   "speaker": null,
+   "english": "Ora, se voi considerrete di qual natura di governi era quello di Dario, lo troverrete simile al regno del Turco; e però a Alessandro fu necessario prima urtarlo tutto e torli la campagna;",
+   "indonesian": "Kini, apabila kalian mempertimbangkan pemerintahan macam apa pemerintahan Darius itu, kalian akan mendapatinya serupa dengan kerajaan orang Turki; dan karena itu Alexander perlu lebih dahulu menghantamnya seluruhnya dan merebut medan perang darinya;"
+  },
+  {
+   "id": "SP-2.67",
+   "speaker": null,
+   "english": "dopo la quale vittoria, sendo Dario morto, rimase a Alessandro quello stato sicuro per le ragioni di sopra discorse; e li sua successori, se fussino suti uniti, se lo potevano godere oziosi; né in quello regno nacquono altri tumulti che quelli che suscitorono loro proprii.",
+   "indonesian": "sesudah kemenangan itu, karena Darius telah mati, stato itu tetap aman bagi Alexander karena alasan-alasan yang telah dibahas di atas; dan para penerusnya, apabila mereka bersatu, dapat menikmatinya dengan santai; dan di kerajaan itu tidak lahir kerusuhan lain selain kerusuhan yang mereka timbulkan sendiri."
+  },
+  {
+   "id": "SP-2.68",
+   "speaker": null,
+   "english": "Ma li stati ordinati come quello di Francia è impossibile possederli con tanta quiete.",
+   "indonesian": "Tetapi stato-stato yang ditata seperti stato Prancis mustahil dimiliki dengan ketenangan sebesar itu."
+  },
+  {
+   "id": "SP-2.69",
+   "speaker": null,
+   "english": "Di qui nacquono le spesse rebellioni di Spagna, di Francia e di Grecia da' Romani, per li spessi principati che erano in quelli stati. De' quali mentre durò la memoria, sempre ne furono e' Romani incerti di quella possessione;",
+   "indonesian": "Dari sinilah lahir pemberontakan-pemberontakan yang sering terjadi di Spanyol, Prancis, dan Yunani melawan orang Romawi, karena banyaknya principato yang ada dalam stato-stato itu. Selama ingatan akan principato-principato itu masih bertahan, orang Romawi selalu tidak pasti akan kepemilikan itu;"
+  },
+  {
+   "id": "SP-2.70",
+   "speaker": null,
+   "english": "ma, spenta la memoria di quelli, con la potenzia e diuturnità dello imperio ne diventorono securi possessori; e posserno anche quelli, combattendo dipoi in fra loro, ciascuno tirarsi drieto parte di quelle province secondo l'auttorità vi aveva preso dentro; e quelle, per essere el sangue del loro antiquo signore spento, non riconoscevano se non e' Romani.",
+   "indonesian": "tetapi, setelah ingatan akan mereka padam, dengan kekuatan dan lamanya imperio mereka menjadi pemilik yang aman atasnya; dan mereka pun kemudian, ketika berperang di antara mereka sendiri, masing-masing dapat menarik mengikuti dirinya sebagian provinsi-provinsi itu menurut kewibawaan yang telah ia peroleh di dalamnya; dan provinsi-provinsi itu, karena keturunan tuan kuno mereka telah punah, tidak mengakui siapa pun selain orang Romawi."
+  },
+  {
+   "id": "SP-2.71",
+   "speaker": null,
+   "english": "Considerato adunque tutte queste cose, non si maraviglierà alcuno della facilità ebbe Alessandro a tenere lo stato di Asia e delle dificultà che hanno avuto li altri a conservare lo acquistato, come Pirro e molti: il che non è nato dalla molta o poca virtú del vincitore, ma dalla disformità del subietto.",
+   "indonesian": "Karena itu, setelah mempertimbangkan semua hal ini, tidak seorang pun akan heran akan kemudahan yang dialami Alexander dalam mempertahankan stato Asia dan akan kesulitan-kesulitan yang dialami orang-orang lain dalam menjaga apa yang telah mereka peroleh, seperti Pyrrhus dan banyak orang lainnya: hal itu tidak lahir dari besar atau kecilnya virtù sang pemenang, melainkan dari ketidaksamaan pokok yang dihadapi."
+  },
+  {
+   "id": "SP-2.72",
+   "speaker": "Bab 5 — Quomodo administrandae sunt civitates vel principatus, qui antequam occuparentur suis legibus vivebant [Bagaimana harus dikelola kota-kota atau principato yang, sebelum diduduki, hidup dengan hukum-hukum mereka sendiri]",
+   "english": "Quando quelli stati che si acquistano come è ditto sono consueti a vivere con le loro leggi e in libertà, a volerli tenere ci sono tre modi:",
+   "indonesian": "Apabila stato-stato yang diperoleh sebagaimana telah dikatakan itu terbiasa hidup dengan hukum-hukum mereka sendiri dan dalam kebebasan, untuk mempertahankannya ada tiga cara:"
+  },
+  {
+   "id": "SP-2.73",
+   "speaker": null,
+   "english": "el primo, ruinarle; l'altro, andarvi a abitare personalmente; el terzo, lasciarle vivere con le sua legge, traendone una pensione e creandovi dentro uno stato di pochi che te le conservino amiche:",
+   "indonesian": "yang pertama, menghancurkannya; yang lain, pergi tinggal di sana sendiri; yang ketiga, membiarkannya hidup dengan hukum-hukumnya, sambil menarik darinya suatu pembayaran berkala dan menciptakan di dalamnya suatu stato yang dikuasai segelintir orang yang menjaganya tetap bersahabat denganmu:"
+  },
+  {
+   "id": "SP-2.74",
+   "speaker": null,
+   "english": "perché, sendo quello stato creato da quello principe, sa che non può stare sanza l'amicizia e potenzia sua, e ha a fare tutto per mantenerlo; e piú facilmente si tiene una città usa a vivere libera con il mezzo de' sua cittadini che in alcuno altro modo, volendola preservare.",
+   "indonesian": "karena, berhubung stato itu diciptakan oleh pangeran tersebut, ia tahu bahwa ia tidak dapat bertahan tanpa persahabatan dan kekuatannya, dan ia harus melakukan segala-galanya untuk mempertahankannya; dan suatu kota yang terbiasa hidup bebas lebih mudah dipertahankan melalui warga-warganya sendiri daripada dengan cara lain mana pun, apabila orang ingin melestarikannya."
+  },
+  {
+   "id": "SP-2.75",
+   "speaker": null,
+   "english": "In exemplis, ci sono li Spartani e li Romani: li Spartani tennono Atene e Tebe creandovi uno stato di pochi, tamen le riperderono;",
+   "indonesian": "Sebagai contoh, ada orang Sparta dan orang Romawi: orang Sparta mempertahankan Athena dan Thebes dengan menciptakan di sana suatu stato yang dikuasai segelintir orang, namun mereka kehilangannya kembali;"
+  },
+  {
+   "id": "SP-2.76",
+   "speaker": null,
+   "english": "e' Romani, per tenere Capua, Cartagine e Numanzia, le disfeciono e non le perderono; vollono tenere la Grecia quasi come feciono li Spartani, faccendola libera e lasciandoli le sua legge, e non successe loro, in modo che furono constretti disfare molte città di quella provincia per tenerla:",
+   "indonesian": "orang Romawi, untuk mempertahankan Capua, Kartago, dan Numantia, menghancurkannya dan tidak kehilangannya; mereka ingin mempertahankan Yunani hampir seperti yang dilakukan orang Sparta, dengan menjadikannya bebas dan membiarkan hukum-hukumnya tetap berlaku baginya, dan hal itu tidak berhasil bagi mereka, sehingga mereka terpaksa menghancurkan banyak kota di provinsi itu untuk mempertahankannya:"
+  },
+  {
+   "id": "SP-2.77",
+   "speaker": null,
+   "english": "perché in verità non ci è modo sicuro a possederle altro che la ruina; e chi diviene patrone di una città consueta a vivere libera e non la disfacci, aspetti di essere disfatto da quella, perché sempre ha per refugio nella rebellione el nome della libertà e li ordini antichi sua, li quali né per la lunghezza de' tempi né per benefizii mai si dimenticano;",
+   "indonesian": "karena sesungguhnya tidak ada cara yang aman untuk memilikinya selain kehancuran; dan siapa yang menjadi tuan atas suatu kota yang terbiasa hidup bebas dan tidak menghancurkannya, hendaklah ia mengharapkan dirinya dihancurkan oleh kota itu, karena dalam pemberontakan kota itu selalu mempunyai tempat perlindungan pada nama kebebasan dan tatanan kunonya, yang tidak pernah dilupakan, baik karena lamanya waktu maupun karena kebaikan-kebaikan yang diterima;"
+  },
+  {
+   "id": "SP-2.78",
+   "speaker": null,
+   "english": "e per cosa che si faccia o si provegga, se non si disuniscano o dissipano, li abitatori non sdimenticano quello nome né quelli ordini, e súbito in ogni accidente vi ricorrono: come feciono i Pisani dopo cento anni che ella era posta in servitú da' Fiorentini.",
+   "indonesian": "dan apa pun yang dilakukan atau diupayakan, apabila para penduduknya tidak dicerai-beraikan atau disebarkan, mereka tidak melupakan nama itu dan tidak pula tatanan-tatanan itu, dan segera dalam setiap peristiwa mereka kembali kepadanya: seperti yang dilakukan orang Pisa sesudah seratus tahun kota itu diletakkan dalam perhambaan oleh orang Firenze."
+  },
+  {
+   "id": "SP-2.79",
+   "speaker": null,
+   "english": "Ma quando le città o le province sono use a vivere sotto uno principe, e quel sangue sia spento, sendo da uno canto usi a obedire, dall'altro, non avendo el principe vecchio, farne uno in fra loro non si accordano, vivere liberi non sanno, di modo che sono piú tardi a pigliare l'arme e con piú facilità se li può uno principe guadagnare e assicurarsi di loro.",
+   "indonesian": "Tetapi apabila kota-kota atau provinsi-provinsi terbiasa hidup di bawah seorang pangeran, dan keturunan itu telah punah, maka di satu pihak mereka terbiasa menaati, di pihak lain, karena tidak mempunyai pangeran lama, mereka tidak sepakat untuk menjadikan seorang dari antara mereka pangeran, dan mereka tidak tahu hidup bebas, sehingga mereka lebih lambat mengangkat senjata dan seorang pangeran dapat dengan lebih mudah memihakkan mereka kepadanya dan mengamankan diri terhadap mereka."
+  },
+  {
+   "id": "SP-2.80",
+   "speaker": null,
+   "english": "Ma nelle republiche è maggior vita, maggiore odio, piú desiderio di vendetta; né li lascia né può lasciare riposare la memoria della antiqua libertà: tale che la piú sicura via è spegnerle o abitarvi.",
+   "indonesian": "Tetapi dalam republik-republik terdapat kehidupan yang lebih besar, kebencian yang lebih besar, keinginan membalas dendam yang lebih besar; dan ingatan akan kebebasan kuno tidak membiarkan mereka beristirahat dan tidak dapat membiarkannya: sehingga jalan yang paling aman adalah memunahkannya atau tinggal di dalamnya."
+  },
+  {
+   "id": "SP-2.81",
+   "speaker": "Bab 6 — De principatibus novis qui armis propriis et virtute acquiruntur [Tentang principato baru yang diperoleh dengan senjata sendiri dan virtù]",
+   "english": "Non si maravigli alcuno se nel parlare che io farò de' principati al tutto nuovi e di principe e di stato, vi addurrò grandissimi essempli,",
+   "indonesian": "Janganlah ada yang heran apabila dalam pembicaraan yang akan saya lakukan tentang principato yang serba baru, baik pangerannya maupun statonya, saya akan mengemukakan contoh-contoh yang sangat besar,"
+  },
+  {
+   "id": "SP-2.82",
+   "speaker": null,
+   "english": "perché, caminando li òmini quasi sempre per le vie battute da altri e procedendo nelle azioni loro con le imitazioni, né si potendo le vie d'altri al tutto tenere, né alla virtú di quelli che tu imiti aggiugnere, debbe uno omo prudente intrare sempre per le vie battute da òmini grandi e quelli che sono stati escellentissimi imitare, acciò che, se la sua virtú non vi arriva, almeno ne renda qualche odore;",
+   "indonesian": "karena manusia hampir selalu berjalan melalui jalan yang telah dilalui orang lain dan maju dalam tindakan mereka dengan peniruan, dan karena jalan orang lain tidak dapat diikuti sepenuhnya, juga virtù mereka yang engkau tiru tidak dapat dicapai, seorang manusia yang bijaksana harus selalu masuk melalui jalan yang telah dilalui orang-orang besar dan meniru mereka yang paling unggul, agar, apabila virtù-nya tidak sampai ke sana, setidaknya ia memberikan semacam aroma darinya;"
+  },
+  {
+   "id": "SP-2.83",
+   "speaker": null,
+   "english": "e fare come li arcieri prudenti, ai quali parendo el loco dove disegnano ferire troppo lontano e conoscendo fino a quanto arriva la virtú del loro arco, pongano la mira assai piú alta che il loco destinato, non per aggiugnere con la loro freccia a tanta altezza, ma per potere con lo adiuto di sí alta mira pervenire al disegno loro.",
+   "indonesian": "dan berbuat seperti pemanah bijaksana, yang karena tempat yang mereka rancang untuk dikenai tampak terlalu jauh dan karena mereka mengetahui sejauh apa virtù busur mereka mencapai, memasang bidikan jauh lebih tinggi daripada tempat yang dituju, bukan untuk mencapai ketinggian itu dengan anak panah mereka, melainkan agar dengan bantuan bidikan setinggi itu mereka dapat mencapai rancangan mereka."
+  },
+  {
+   "id": "SP-2.84",
+   "speaker": null,
+   "english": "Dico adunque che ne' principati nuovi, dove sia uno nuovo principe, si truova a mantenergli piú o meno difficultà secondo che piú o meno è virtuoso colui che li acquista.",
+   "indonesian": "Karena itu saya katakan bahwa dalam principato baru, tempat ada pangeran baru, untuk mempertahankannya ditemukan kesulitan lebih banyak atau lebih sedikit menurut seberapa besar atau kecil virtù orang yang memperolehnya."
+  },
+  {
+   "id": "SP-2.85",
+   "speaker": null,
+   "english": "E perché questo evento, di diventare di privato principe, presuppone o virtú o fortuna, pare che l'una e l'altra di queste dua cose mitighino in parte dimolte dificultà; nondimanco colui che è stato meno in sulla fortuna, si è mantenuto piú.",
+   "indonesian": "Dan karena peristiwa ini, menjadi pangeran dari orang biasa, mengandaikan entah virtù entah fortuna, tampaknya keduanya meringankan sebagian dari banyak kesulitan; namun demikian orang yang kurang bersandar pada fortuna telah bertahan lebih lama."
+  },
+  {
+   "id": "SP-2.86",
+   "speaker": null,
+   "english": "Genera ancora facilità essere el principe costretto, per non avere altri stati, venire a abitarvi personalmente.",
+   "indonesian": "Juga menimbulkan kemudahan apabila pangeran terpaksa, karena tidak mempunyai stato lain, datang tinggal di sana secara pribadi."
+  },
+  {
+   "id": "SP-2.87",
+   "speaker": null,
+   "english": "Ma per venire a quelli che per propria virtú e non per fortuna sono diventati principi, dico che li piú escellenti sono Moisè, Ciro, Romulo, Teseo e simili.",
+   "indonesian": "Tetapi untuk sampai kepada mereka yang karena virtù sendiri dan bukan karena fortuna telah menjadi pangeran, saya katakan bahwa yang paling unggul adalah Musa, Koresh, Romulus, Theseus, dan yang serupa."
+  },
+  {
+   "id": "SP-2.88",
+   "speaker": null,
+   "english": "E benché di Moisè non si debba ragionare sendo stato uno mero essecutore delle cose che erano ordinate da Dio, tamen debba essere ammirato solum per quella grazia che lo faceva degno di parlare con Dio.",
+   "indonesian": "Dan meskipun tentang Musa tidak patut dibicarakan karena ia adalah pelaksana semata atas hal-hal yang telah diatur Allah, namun ia patut dikagumi hanya karena anugerah yang membuatnya layak berbicara dengan Allah."
+  },
+  {
+   "id": "SP-2.89",
+   "speaker": null,
+   "english": "Ma consideriamo Ciro e li altri che hanno acquistato o fondati regni: li troverrete tutti mirabili, e, se si considerranno le azioni e ordini loro particulari, parranno non discrepanti da quelli di Moisè che ebbe sí gran precettore.",
+   "indonesian": "Tetapi marilah kita pertimbangkan Koresh dan yang lain yang telah memperoleh atau mendirikan kerajaan: engkau akan menemukan mereka semua menakjubkan, dan, apabila tindakan dan tatanan khusus mereka dipertimbangkan, tampaknya tidak berbeda dari tindakan dan tatanan Musa, yang mempunyai guru yang begitu besar."
+  },
+  {
+   "id": "SP-2.90",
+   "speaker": null,
+   "english": "E essaminando le azioni e vita loro, non si vede che quelli avessino altro dalla fortuna che la occasione, la quale dette loro materia a potere introdurvi dentro quella forma parse loro; e sanza quella occasione la virtú dello animo loro si sarebbe spenta, e sanza quella virtú la occasione sarebbe venuta invano.",
+   "indonesian": "Dan dengan memeriksa tindakan dan hidup mereka, tidak terlihat bahwa mereka memperoleh dari fortuna apa pun selain occasione, yang memberi mereka bahan untuk dapat memasukkan ke dalamnya bentuk yang tampak baik bagi mereka; dan tanpa occasione itu virtù jiwa mereka akan padam, dan tanpa virtù itu occasione akan datang sia-sia."
+  },
+  {
+   "id": "SP-2.91",
+   "speaker": null,
+   "english": "Era dunque necessario a Moisè trovare el populo d'Isdrael in Egypto stiavi e oppressi dalli Egizii, acciocché quelli, per uscire di servitú, si disponessino a seguirlo.",
+   "indonesian": "Karena itu Musa perlu menemukan bangsa Israel di Mesir sebagai budak dan tertindas oleh orang Mesir, agar mereka, untuk keluar dari perbudakan, bersedia mengikutinya."
+  },
+  {
+   "id": "SP-2.92",
+   "speaker": null,
+   "english": "Conveniva che Romulo non capissi in Alba, fussi stato esposto al nascere, a volere che diventassi re di Roma e fondatore di quella patria.",
+   "indonesian": "Romulus perlu tidak mendapat tempat di Alba, dan telah dibuang pada kelahirannya, agar ia menjadi raja Roma dan pendiri tanah air itu."
+  },
+  {
+   "id": "SP-2.93",
+   "speaker": null,
+   "english": "Bisognava che Ciro trovassi e' Persi malcontenti dello imperio de' Medi, e li Medi molli e efeminati per la lunga pace.",
+   "indonesian": "Koresh perlu menemukan orang Persia tidak puas terhadap imperio orang Media, dan orang Media lemah dan bersifat kewanitaan karena perdamaian yang panjang."
+  },
+  {
+   "id": "SP-2.94",
+   "speaker": null,
+   "english": "Non posseva Teseo dimonstrare la sua virtú, se non trovava li Ateniesi dispersi.",
+   "indonesian": "Theseus tidak akan dapat menunjukkan virtù-nya seandainya ia tidak menemukan orang Athena terpencar."
+  },
+  {
+   "id": "SP-2.95",
+   "speaker": null,
+   "english": "Queste occasioni pertanto feciono questi òmini felici e la escellente virtú loro fece quella occasione essere conosciuta: donde la loro patria ne fu nobilitata e diventò felicissima.",
+   "indonesian": "Karena itu occasioni ini membuat orang-orang ini bahagia dan virtù mereka yang unggul membuat occasione itu dikenali: sehingga tanah air mereka dimuliakan karenanya dan menjadi sangat bahagia."
+  },
+  {
+   "id": "SP-2.96",
+   "speaker": null,
+   "english": "Quelli li quali per vie virtuose simili a costoro diventono principi, acquistono el principato con difficultà, ma con facilità lo tengano; e le dificultà che hanno in acquistare el principato nascono in parte da' nuovi ordini e modi che sono forzati introdurre per fondare lo stato loro e la loro securtà.",
+   "indonesian": "Mereka yang melalui jalan penuh virtù seperti orang-orang ini menjadi pangeran, memperoleh principato dengan kesulitan, tetapi mempertahankannya dengan kemudahan; dan kesulitan yang mereka hadapi dalam memperoleh principato timbul sebagian dari tatanan dan cara baru yang terpaksa mereka perkenalkan untuk mendirikan stato mereka dan keamanan mereka."
+  },
+  {
+   "id": "SP-2.97",
+   "speaker": null,
+   "english": "E debbasi considerare come non è cosa piú dificile a trattare, né piú dubbia a riuscire, né piú pericolosa a maneggiare che farsi capo a introdurre nuovi ordini,",
+   "indonesian": "Dan patut dipertimbangkan bahwa tidak ada hal yang lebih sulit ditangani, lebih meragukan keberhasilannya, atau lebih berbahaya dikelola daripada menjadikan diri kepala untuk memperkenalkan tatanan baru,"
+  },
+  {
+   "id": "SP-2.98",
+   "speaker": null,
+   "english": "perché lo introduttore ha per nimico tutti quelli che delli ordini vecchi fanno bene, e ha tepidi defensori tutti quelli che delli ordini nuovi farebbano bene; la quale tepidezza nasce parte per paura delli avversarii che hanno le leggi dal canto loro, parte dalla incredulità delli òmini, li quali non credano in verità le cose nuove se non ne veggono nata una ferma esperienzia.",
+   "indonesian": "karena orang yang memperkenalkannya mempunyai sebagai musuh semua orang yang beruntung dari tatanan lama, dan mempunyai pembela yang suam-suam kuku semua orang yang akan beruntung dari tatanan baru; kesuaman itu lahir sebagian karena takut kepada lawan-lawan yang mempunyai hukum di pihak mereka, sebagian karena ketidakpercayaan manusia, yang tidak sungguh-sungguh memercayai hal-hal baru kecuali mereka melihat pengalaman yang teguh telah lahir darinya."
+  },
+  {
+   "id": "SP-2.99",
+   "speaker": null,
+   "english": "Donde nasce che qualunque volta quelli che sono inimici hanno occasione di assaltare, lo fanno partigianamente, e quelli altri defendano tepidamente, in modo che insieme con loro si periclita.",
+   "indonesian": "Dari sini lahir bahwa setiap kali mereka yang menjadi musuh mempunyai occasione untuk menyerang, mereka melakukannya dengan semangat partisan, dan yang lain membela dengan suam-suam kuku, sehingga bersama mereka orang itu berada dalam bahaya."
+  },
+  {
+   "id": "SP-2.100",
+   "speaker": null,
+   "english": "È necessario pertanto, volendo discorrere bene questa parte, essaminare se questi innovatori stanno per loro medesimi o se dependano da altri, cioè se per condurre l'opera loro bisogna che preghino o vero possono forzare.",
+   "indonesian": "Karena itu, apabila ingin membicarakan bagian ini dengan baik, perlu diperiksa apakah para pembaharu ini berdiri atas diri mereka sendiri atau bergantung pada orang lain, yaitu apakah untuk menjalankan karya mereka mereka perlu memohon, atau sungguh dapat memaksa."
+  },
+  {
+   "id": "SP-2.101",
+   "speaker": null,
+   "english": "Nel primo caso capitano sempre male e non conducano cosa alcuna; ma quando dependano da loro proprii e possano forzare, allora è che rare volte periclitano. Di qui nacque che tutti e' profeti armati vinsono e li disarmati ruinorono:",
+   "indonesian": "Dalam kasus pertama mereka selalu berakhir buruk dan tidak menghasilkan apa pun; tetapi apabila mereka bergantung pada diri mereka sendiri dan dapat memaksa, pada saat itulah mereka jarang berada dalam bahaya. Dari sini lahir bahwa semua nabi bersenjata menang dan yang tidak bersenjata runtuh:"
+  },
+  {
+   "id": "SP-2.102",
+   "speaker": null,
+   "english": "perché, oltre alle cose ditte, la natura de' populi è varia, e è facile a persuadere loro una cosa, ma è dificile fermarli in quella persuasione; e però conviene essere ordinato in modo che, quando non credono piú, si possa fare credere loro per forza.",
+   "indonesian": "karena, selain hal-hal yang telah dikatakan, sifat rakyat berubah-ubah, dan mudah membujuk mereka tentang suatu hal, tetapi sulit meneguhkan mereka dalam keyakinan itu; karena itu perlu ditata sedemikian rupa sehingga, apabila mereka tidak lagi percaya, mereka dapat dibuat percaya dengan paksaan."
+  },
+  {
+   "id": "SP-2.103",
+   "speaker": null,
+   "english": "Moisè, Ciro, Teseo e Romulo non arebbono possuto fare osservare loro lungamente le loro constituzioni, se fussino stati disarmati; come ne' nostri tempi intervenne a fra' Girolamo Savonerola: il quale ruinò ne' sua ordini nuovi, come la moltitudine cominciò a non crederli; e lui non aveva modo a tener fermi quelli che avevano creduto, né a far credere e' discredenti.",
+   "indonesian": "Musa, Koresh, Theseus, dan Romulus tidak akan dapat membuat konstitusi mereka ditaati lama seandainya mereka tidak bersenjata; seperti pada zaman kita terjadi pada Bruder Girolamo Savonarola: ia runtuh dalam tatanan barunya begitu orang banyak mulai tidak memercayainya; dan ia tidak mempunyai cara untuk meneguhkan mereka yang telah percaya, maupun membuat orang yang tidak percaya menjadi percaya."
+  },
+  {
+   "id": "SP-2.104",
+   "speaker": null,
+   "english": "Però questi tali hanno nel condursi grande difficultà, e tutti e' loro periculi sono tra via, e conviene che con la virtú li superino;",
+   "indonesian": "Karena itu orang-orang semacam ini dalam menjalankan diri mereka menghadapi kesulitan besar, dan semua bahaya mereka berada di tengah jalan, dan perlu mereka mengatasinya dengan virtù;"
+  },
+  {
+   "id": "SP-2.105",
+   "speaker": null,
+   "english": "ma, superati che li hanno, e che cominciano ad essere in venerazione, avendo spenti quelli che di sua qualità li avevano invidia, rimangono potenti, securi, onorati, felici.",
+   "indonesian": "tetapi setelah mereka mengatasinya, dan mulai dihormati, setelah memusnahkan mereka yang karena kualitas mereka iri kepada mereka, mereka tetap berkuasa, aman, terhormat, bahagia."
+  },
+  {
+   "id": "SP-2.106",
+   "speaker": null,
+   "english": "A sí alti essempli io voglio aggiugnere uno essemplo minore, ma bene arà qualche proporzione con quelli, e voglio mi basti per tutti li altri simili: e questo è Ierone Siracusano.",
+   "indonesian": "Kepada contoh-contoh setinggi ini saya ingin menambahkan satu contoh yang lebih kecil, tetapi sungguh akan mempunyai semacam kesebandingan dengan contoh-contoh itu, dan saya ingin contoh ini cukup bagi saya untuk semua contoh serupa lainnya: dan contoh ini adalah Hieron dari Sirakusa."
+  },
+  {
+   "id": "SP-2.107",
+   "speaker": null,
+   "english": "Costui di privato diventò principe di Siracusa; né ancora lui conobbe altro dalla fortuna che la occasione, perché, sendo Siracusani oppressi, lo elessono per loro capitano; donde meritò d'essere fatto loro principe.",
+   "indonesian": "Orang ini dari orang biasa menjadi pangeran Sirakusa; ia pun tidak mengenal dari fortuna apa pun selain occasione, karena, ketika orang Sirakusa tertindas, mereka memilihnya sebagai kapten mereka; dari situlah ia layak dijadikan pangeran mereka."
+  },
+  {
+   "id": "SP-2.108",
+   "speaker": null,
+   "english": "E fu di tanta virtú etiam in privata fortuna, che chi ne scrive dice quod nihil illi deerat ad regnandum praeter regnum.",
+   "indonesian": "Dan ia mempunyai virtù begitu besar bahkan dalam fortuna pribadi, sehingga orang yang menulis tentangnya berkata quod nihil illi deerat ad regnandum praeter regnum (bahwa tidak ada yang kurang padanya untuk memerintah sebagai raja selain kerajaan)."
+  },
+  {
+   "id": "SP-2.109",
+   "speaker": null,
+   "english": "Costui spense la milizia vecchia, ordinò della nuova, lasciò le amicizie antiche, prese delle nuove; e come ebbe amicizie e soldati che fussino sua, possé in su tale fondamento edificare ogni edifizio: tanto che lui durò assai fatica in acquistare e poca in mantenere.",
+   "indonesian": "Orang ini memusnahkan milisi lama, menata milisi baru, meninggalkan persahabatan lama, mengambil yang baru; dan ketika ia mempunyai persahabatan dan prajurit yang menjadi miliknya, ia dapat di atas fondasi semacam itu mendirikan setiap bangunan: sehingga ia menanggung banyak kesulitan dalam memperoleh dan sedikit dalam mempertahankan."
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren",
+  "note": "Belum ditinjau ahli independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "ends_with": "dificare ogni edifizio: tanto che lui durò assai fatica in acquistare e poca in mantenere.",
+  "first_paragraph": "SP-2.01",
+  "last_paragraph": "SP-2.109",
+  "paragraph_count": 109,
+  "starts_with": "Ma nel principato nuovo consistono le dificultà. E prima, se non è tutto nuovo, "
+ },
+ "reflection_questions": [
+  "Bab 3 menyebut lima kesalahan Luigi XII ditambah kesalahan keenam. Kesalahan mana yang menurutmu paling menentukan, dan apakah aturan 'siapa menyebabkan orang lain menjadi berkuasa akan hancur' selalu berlaku?",
+  "Bab 4 membandingkan stato orang Turki dan Kerajaan Prancis. Apa beda kesulitan memperoleh dan kesulitan mempertahankan keduanya, dan mengapa Alexander mudah mempertahankan Asia?",
+  "Bab 5 menyimpulkan kota yang terbiasa bebas paling aman dihancurkan atau ditinggali. Bagaimana membaca kesimpulan sekeras itu secara kritis tanpa menjadikannya anjuran masa kini?",
+  "Bab 6 berkata Musa, Koresh, Romulus, dan Theseus hanya menerima occasione dari fortuna. Apa peran virtù mereka, dan mengapa nabi yang tidak bersenjata seperti Savonarola runtuh menurut Machiavelli?"
+ ],
+ "rights_status": "Domain publik — teks Italia Niccolò Machiavelli (1469–1527), Il Principe ditulis 1513, dicetak 1532; bacaan mengikuti teks Portale Machiavelli dengan judul bab Latin dan penomoran paragraf, ejaan dan tanda baca pilihan editor, naskah tangan pengarang tidak bertahan; aparat edisi modern berhak cipta (mis. Einaudi suntingan Luigi Firpo 1961) tidak disalin; terjemahan Inggris W. K. Marriott (1908, Gutenberg #1232) hanya pembanding dan tidak disalin; terjemahan Inggris modern berhak cipta tidak dipakai",
+ "slug": "sang-pangeran-bab-3-6",
+ "sort_order": 2,
+ "source": {
+  "name": "Il Principe, teks Italia Portale Machiavelli (judul bab Latin, penomoran paragraf)",
+  "source_translator": "Terjemahan Indonesia baru langsung dari Italia; W. K. Marriott (1908) hanya pembanding",
+  "text_url": "https://www.portalemachiavelli.it/testi/il-principe/",
+  "url": "https://www.portalemachiavelli.it/testi/il-principe/"
+ },
+ "source_name": "Il Principe teks Italia (Portale Machiavelli)",
+ "source_url": "https://www.portalemachiavelli.it/testi/il-principe/",
+ "status": "Dapat dibaca",
+ "title_id": "Bab 3–6",
+ "title_original": "Capitoli III–VI (Il Principe)",
+ "toc_label": "Bab 3–6",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia dibuat langsung dari teks Italia Il Principe per paragraf bernomor Portale Machiavelli; Marriott (1908, Gutenberg #1232) hanya pembanding dan tidak disalin, Ricci dan terjemahan modern tidak disalin.",
+  "Judul bab dikunci sistem Latin (De principatibus mixtis; Cur Darii regnum…; Quomodo administrandae sunt civitates…; De principatibus novis qui armis propriis et virtute acquiruntur) dengan terjemahan Indonesia dalam kurung siku.",
+  "Istilah kunci virtù, fortuna, occasione, principato, stato, dominio, imperio dipertahankan dalam bahasa Italia dan dijelaskan di glosarium, konsisten dengan contoh pola Dedica–Bab 2.",
+  "Metafora medis Bab 3 dipertahankan: remedio diterjemahkan obat, menyambung medicina dan perumpamaan penyakit kurus kering (etico); vezzeggiare o spegnere diterjemahkan harfiah dibelai atau dipadamkan agar kekerasannya tidak dilunakkan.",
+  "Nama disesuaikan lazim Indonesia bila ada (Alexander, Darius, Pyrrhus, Athena, Kartago, Musa, Koresh, Romulus, Theseus, Hieron dari Sirakusa, Savonarola); nama tempat Italia dipertahankan (Milano, Lombardia, Romagna, Toscana, Napoli). Kutipan Latin Bab 6 [28] quod nihil illi deerat ad regnandum praeter regnum dipertahankan dengan terjemahan dalam kurung.",
+  "Ejaan Italia mengikuti bacaan editor (el, e', òmini, virtú, stiavi, Savonerola); apostrof diluruskan mengikuti contoh pola; naskah tangan Machiavelli tidak bertahan, dinyatakan terbuka di kolofon."
+ ]
+}
