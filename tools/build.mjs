@@ -588,6 +588,16 @@ const matnUnits = (existsSync(join(root, matnRoot))
 const matnParas = (text, cls, attrs = '') => String(text || '').split(/\n{2,}/).map(block =>
   `<p class="${cls}" ${attrs}>${block.trim().split('\n').map(line => esc(line.trim())).join('<br>')}</p>`).join('\n');
 const sectionLabel = (book) => book?.section_label || 'Fasal';
+const textLabels = (book) => ({
+  matnShort: book?.matn_label || 'Arab',
+  translationShort: book?.translation_label || 'Indonesia',
+  matnFull: book?.matn_label_full || null,
+  translationFull: book?.translation_label_full || null,
+  matnLang: book?.matn_lang || 'ar',
+  copyMatn: book?.matn_label ? `Salin ${book.matn_label}` : 'Salin teks Arab',
+  copyTranslation: book?.translation_label ? `Salin ${book.translation_label}` : 'Salin terjemahan',
+  license: book?.license_label || 'Lisensi terjemahan',
+});
 const unitLabel = (u, book) => u.fasal_number === 0 ? 'Muqaddimah'
   : book?.unit_numbering === 'section' ? `${sectionLabel(book)} ${u.fasal_number}`
   : `${sectionLabel(book)} ${u.fasal_number}.${u.unit_number}`;
@@ -595,6 +605,7 @@ for (const { data: book } of hadithBooks) {
   const own = matnUnits.filter(u => u.data.book_slug === book.slug);
   if (!own.length) continue;
   const fasals = book.fasals || [];
+  const labels = textLabels(book);
   const tocItems = fasals.map(f => {
     const units = own.filter(u => u.data.fasal_number === f.number);
     const head = f.number === 0 ? 'Muqaddimah' : `${sectionLabel(book)} ${f.number} — ${f.title_id}`;
@@ -610,7 +621,7 @@ for (const { data: book } of hadithBooks) {
   outputs.set(`baca/${book.slug}.html`, readerShell({
     counterSlug: catalogSlugFor(book.slug),
     title: `${book.title_id} — Daftar Isi`,
-    description: book.pure_text_edition ? `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat dan terjemahan Indonesia, edisi murni tanpa syarah.` : `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`,
+    description: book.toc_description || (book.pure_text_edition ? `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat dan terjemahan Indonesia, edisi murni tanpa syarah.` : `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`),
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>
 <h1 class="chapter-title">${esc(book.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
@@ -621,16 +632,17 @@ ${tocSearch}<ol class="toc">${tocItems}${book.completed ? `<li><span class="soon
       iconBtn('info', 'Tentang kitab ini', 'data-panel-target="panel-info" aria-expanded="false"') +
       iconBtn('theme', 'Mode gelap / terang', 'data-action="theme"'),
     panels: panel('panel-info', 'Tentang kitab ini', 'Tentang kitab ini',
-      `<h3>Kolofon sumber</h3>${md(book.source_reference || `Teks sumber: ${book.source_name}.`)}<p><strong>Status:</strong> ${esc(book.status)}. <strong>Status kualitas:</strong> ${esc(book.quality_status)} <strong>Lisensi terjemahan:</strong> ${esc(book.translation_license)}</p>`)
+      `<h3>Kolofon sumber</h3>${md(book.source_reference || `Teks sumber: ${book.source_name}.`)}<p><strong>Status:</strong> ${esc(book.status)}. <strong>Status kualitas:</strong> ${esc(book.quality_status)} <strong>${esc(labels.license)}:</strong> ${esc(book.translation_license)}</p>`)
   }));
 }
 for (const { file, data: u } of matnUnits) {
   const book = hadithBooks.find(b => b.data.slug === u.book_slug)?.data || {};
+  const labels = textLabels(book);
   const siblings = matnUnits.filter(x => x.data.book_slug === u.book_slug).map(x => x.data);
   const idx = siblings.findIndex(x => x.id === u.id);
   const prev = siblings[idx - 1], next = siblings[idx + 1];
   const explanation = (u.syarah?.phrase_sections || []).map(s =>
-    `<p class="arabic-phrase" lang="ar" dir="rtl">${esc(s.arabic_phrase)}</p><h3>${esc(s.heading)}</h3>${md(s.explanation)}`).join('');
+    `<p class="arabic-phrase" lang="${esc(labels.matnLang)}" dir="rtl">${esc(s.arabic_phrase)}</p><h3>${esc(s.heading)}</h3>${md(s.explanation)}`).join('');
   const misconceptions = Array.isArray(u.syarah?.misconceptions)
     ? `<ul>${u.syarah.misconceptions.map(m => `<li>${inline(m)}</li>`).join('')}</ul>`
     : md(u.syarah?.misconceptions || '');
@@ -644,10 +656,10 @@ for (const { file, data: u } of matnUnits) {
     main: `<p class="kicker">${esc(u.author_name)} · ${esc(book.title_id || u.book)} · ${esc(unitLabel(u, book))}</p>
 <h1 class="chapter-title">${esc(u.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
-<div class="text">
+<div class="text">${labels.matnFull ? `\n<p class="text-label">${esc(labels.matnFull)}</p>` : ''}
 <div id="matn-arabic">
-${matnParas(u.arabic_vocalized, 'matn-arabic', 'lang="ar" dir="rtl"')}
-</div>
+${matnParas(u.arabic_vocalized, 'matn-arabic', `lang="${esc(labels.matnLang)}" dir="rtl"`)}
+</div>${labels.translationFull ? `\n<p class="text-label">${esc(labels.translationFull)}</p>` : ''}
 <div id="matn-translation">
 ${matnParas(u.indonesian, 'matn-translation')}
 </div>
@@ -655,12 +667,12 @@ ${matnParas(u.indonesian, 'matn-translation')}
 <div class="endmark" aria-hidden="true">· ❦ ·</div>
 ${nav}`,
     iconbar: standardBar(`${u.book_slug}.html`, `Daftar isi ${book.title_id || u.book}`, 'list', u.done_key,
-      u.pure_text_edition ? { info: 'Pengantar dan transliterasi', notes: null, reflect: null, source: 'Audit kutipan dan sumber' }
-        : { info: 'Pengantar dan transliterasi', notes: 'Syarah', source: 'Audit kutipan dan sumber' }),
+      u.pure_text_edition ? { info: book.hide_transliteration ? 'Pengantar' : 'Pengantar dan transliterasi', notes: null, reflect: null, source: 'Audit kutipan dan sumber' }
+        : { info: book.hide_transliteration ? 'Pengantar' : 'Pengantar dan transliterasi', notes: 'Syarah', source: 'Audit kutipan dan sumber' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
-        md(u.intro) + `<p class="panel-label">Transliterasi frasa penting</p><p><em>${esc(u.transliteration)}</em></p><div class="choice-row"><button class="choice" type="button" data-copy-target="matn-arabic">Salin teks Arab</button><button class="choice" type="button" data-copy-target="matn-translation">Salin terjemahan</button></div>`) +
-      displayPanel([['both', 'Arab + Indonesia'], ['id', 'Indonesia saja'], ['arab', 'Arab saja']]) +
+        md(u.intro) + (book.hide_transliteration ? '' : `<p class="panel-label">Transliterasi frasa penting</p><p><em>${esc(u.transliteration)}</em></p>`) + `<div class="choice-row"><button class="choice" type="button" data-copy-target="matn-arabic">${esc(labels.copyMatn)}</button><button class="choice" type="button" data-copy-target="matn-translation">${esc(labels.copyTranslation)}</button></div>`) +
+      displayPanel([['both', `${labels.matnShort} + ${labels.translationShort}`], ['id', `${labels.translationShort} saja`], ['arab', `${labels.matnShort} saja`]]) +
       (u.pure_text_edition ? '' : panel('panel-notes', 'Syarah', 'Syarah',
         `<h3>Makna global</h3>${md(u.syarah?.global_meaning || '')}` +
         `<h3>Syarah per frasa</h3>` + explanation +
