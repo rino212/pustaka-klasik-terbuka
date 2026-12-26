@@ -671,6 +671,22 @@ const books = [
     "uploadOrder": 186,
     "readUrl": "baca/sang-pangeran.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "kalilah-wa-dimnah",
+    "title": "Kalilah wa Dimnah",
+    "original": "كليلة ودمنة",
+    "author": "Ibnu al-Muqaffa'",
+    "collection": "Khazanah Islam",
+    "category": "Sastra dan Akhlak",
+    "status": "Selesai — Muqaddimah dan Bab 1–15 tuntas dalam 105 unit bersyarah",
+    "minutes": 900,
+    "color": "linear-gradient(150deg,#854d0e,#422006)",
+    "description": "Fabel hewan alegoris tentang akhlak, persahabatan, fitnah, dan pemerintahan; saduran Arab Ibnu al-Muqaffa' dari Pahlavi Barzawayh, berakar Panchatantra. Edisi bersyarah 105 unit; tipu daya Dimnah bukan teladan.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 187,
+    "readUrl": "baca/kalilah-wa-dimnah.html",
+    "readLabel": "Baca"
   }
 ];
 
