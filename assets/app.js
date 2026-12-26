@@ -879,6 +879,22 @@ const books = [
     "uploadOrder": 199,
     "readUrl": "baca/hamlet.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "romeo-dan-juliet",
+    "title": "Romeo dan Juliet",
+    "original": "The Tragedy of Romeo and Juliet",
+    "author": "William Shakespeare",
+    "collection": "Klasik Dunia",
+    "category": "Drama",
+    "status": "Selesai — 26 unit dapat dibaca",
+    "minutes": 150,
+    "color": "linear-gradient(150deg,#5f1e2e,#260b14)",
+    "description": "Tragedi William Shakespeare (1564–1616), The Tragedy of Romeo and Juliet ±1595–1596, Prolog, Korus, dan 5 babak 24 adegan utuh: Romeo Montague dan Juliet Capulet, anak dua keluarga Verona yang bermusuhan, menikah rahasia lalu terseret duel, pengasingan, dan ramuan tidur Pastor Lawrence menuju kematian keduanya di makam Capulet. Terjemahan Indonesia langsung dari teks Inggris Gutenberg #1513, Inggris berdampingan per kelompok ujaran; prosa per ujaran, meter blank verse serta rima soneta dan kuplet tidak dipertahankan dinyatakan terbuka, aparat edisi modern tidak disalin. Juliet berusia 13 tahun dalam teks — fakta zamannya, tidak diromantisasi; bunuh diri ganda, duel, dan racun diterjemahkan apa adanya berpenanda tegas, bukan teladan. Tamat dalam 26 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 200,
+    "readUrl": "baca/romeo-dan-juliet.html",
+    "readLabel": "Baca"
   }
 ];
 
