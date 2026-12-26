@@ -1,0 +1,467 @@
+{
+  "author_name": "Homer",
+  "book_id": "iliad",
+  "book_slug": "iliad",
+  "collection": "Klasik Dunia",
+  "colophon": "Terjemahan Indonesia Buku 1 dibuat dari prosa Inggris A. T. Murray, The Iliad, Loeb Classical Library 1924–25 (Murray wafat 1940, bebas di Indonesia sejak 2011), atas keputusan ara 26 Desember 2026 agar pengerjaan lebih cepat; ini terjemahan dari terjemahan dan dinyatakan terbuka, bukan terjemahan langsung Yunani. Revisi Murray oleh Wyatt 1999 berhak cipta dan tidak dipakai. Teks Yunani Iliad (Ἰλιάς), atribusi tradisional Homer ±abad ke-8 SM, suntingan D. B. Monro dan T. W. Allen, Oxford Classical Texts edisi ke-3 1920 via Perseus urn:cts:greekLit:tlg0012.tlg001.perseus-grc2, ditampilkan berdampingan per kelompok baris dan dipakai memeriksa nama, epitet formulaik, dan batas baris; aparat kritis tidak disalin. Lang–Leaf–Myers 1883 (Gutenberg #3059) pembanding kedua. Meter heksameter daktilik tidak dipertahankan. Buku 1 utuh 611 baris; Buku 2–24 belum dimuat.",
+  "division_note": "Contoh pola satu unit: Buku 1 (Α) utuh baris 1–611, 60 paragraf sejajar IL-1.01–IL-1.60 per adegan/ucapan dengan rentang baris pada label penutur. Buku 2–24 belum dimuat.",
+  "done_key": "pkt-iliad-buku1-done",
+  "glossary": [
+    {
+      "term": "mēnis (μῆνις)",
+      "definition": "Murka khusus yang berakibat fatal, kata pertama epos; murka Akhilles yang menggerakkan seluruh Iliad. Bukan sekadar marah biasa."
+    },
+    {
+      "term": "timē (τιμή)",
+      "definition": "Kehormatan dan kedudukan yang diakui di depan pasukan; hadiah rampasan (geras) adalah bukti nyatanya. Kode heroik zamannya, dibaca kritis."
+    },
+    {
+      "term": "geras (γέρας)",
+      "definition": "Hadiah kehormatan rampasan perang, termasuk perempuan rampasan seperti Khryseis dan Briseis — perbudakan seksual historis yang dieksplisitkan, bukan disamarkan."
+    },
+    {
+      "term": "Akhilles berkaki cepat",
+      "definition": "Epitet formulaik πόδας ὠκὺς Ἀχιλλεύς, dipertahankan konsisten di seluruh buku."
+    },
+    {
+      "term": "Hera bermata sapi",
+      "definition": "Epitet βοῶπις, dipertahankan apa adanya; di baris lain Hera berlengan putih (λευκώλενος) sesuai teksnya."
+    },
+    {
+      "term": "Athena bermata terang",
+      "definition": "Epitet γλαυκῶπις; tafsir harfiahnya diperdebatkan (bermata abu-abu/terang), dikunci bermata terang."
+    },
+    {
+      "term": "Zeus pengumpul awan",
+      "definition": "Epitet νεφεληγερέτα; di baris lain Zeus pemegang aegis atau berawan gelap sesuai teksnya."
+    },
+    {
+      "term": "Apollo penembak jauh",
+      "definition": "Epitet ἑκηβόλος/ἑκατηβόλος, dewa busur yang mengirim wabah Buku 1."
+    },
+    {
+      "term": "Thetis berkaki perak",
+      "definition": "Epitet ἀργυρόπεζα untuk ibu Akhilles, dewi laut."
+    },
+    {
+      "term": "hekatombe (ἑκατόμβη)",
+      "definition": "Kurban besar, harfiah seratus sapi; konteks ritual Yunani kuno."
+    }
+  ],
+  "id": "iliad-buku-1",
+  "id_number": 1,
+  "intro": "PENANDA PEMBACA DAN PAGAR KONTEKS — EPOS PERANG YUNANI KUNO. Iliad (Ἰλιάς), epos heksameter yang secara tradisional dinisbatkan kepada Homer (±abad ke-8 SM; soal kepengarangan diperdebatkan dan dinyatakan jujur), menceritakan ±51 hari tahun kesepuluh Perang Troya — bukan kejatuhan Troya. Buku 1 membuka murka Akhilles: wabah Apollo, pertengkaran Akhilles dengan Agamemnon soal Khryseis dan Briseis, perempuan rampasan perang yang diperlakukan sebagai hadiah kehormatan — perbudakan seksual historis itu dieksplisitkan apa adanya, tidak disamarkan, dan kode kehormatan heroiknya dibaca kritis, bukan teladan. Dewa-dewi Yunani yang campur tangan, bertengkar, dan menipu adalah pandangan religius Yunani kuno, bukan akidah proyek atau pembaca; kekerasan perang dan pengorbanan hewan adalah konteks zamannya, bukan panduan kekerasan masa kini. Terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray (Loeb 1924–25) agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani Monro–Allen berdampingan sebagai pemeriksa nama, epitet, dan baris; meter heksameter tidak dipertahankan.",
+  "kicker_label": "Buku 1 — Murka Akhilles",
+  "meta_description": "Iliad Homer Buku 1 utuh 611 baris — terjemahan Indonesia dari prosa Murray Loeb 1924–25, Yunani Monro–Allen berdampingan. Contoh pola, Buku 2–24 belum dimuat.",
+  "mode_key": "pkt-iliad-mode",
+  "nav_label": "Buku 1",
+  "number": 1,
+  "original_language": {
+    "code": "grc",
+    "label": "Teks Yunani"
+  },
+  "page_slug": "iliad-buku-1",
+  "paragraphs": [
+    {
+      "id": "IL-1.01",
+      "speaker": "Pembuka: penyair memohon kepada dewi (baris 1-7)",
+      "english": "μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος\nοὐλομένην, ἣ μυρίʼ Ἀχαιοῖς ἄλγεʼ ἔθηκε,\nπολλὰς δʼ ἰφθίμους ψυχὰς Ἄϊδι προΐαψεν\nἡρώων, αὐτοὺς δὲ ἑλώρια τεῦχε κύνεσσιν\nοἰωνοῖσί τε πᾶσι, Διὸς δʼ ἐτελείετο βουλή,\nἐξ οὗ δὴ τὰ πρῶτα διαστήτην ἐρίσαντε\nἈτρεΐδης τε ἄναξ ἀνδρῶν καὶ δῖος Ἀχιλλεύς.",
+      "indonesian": "Nyanyikanlah, wahai dewi, murka Akhilles putra Peleus, murka yang mencelakakan itu, yang menimpakan duka tak terhitung banyaknya kepada orang Akhaia, yang melemparkan banyak jiwa pahlawan yang perkasa ke Hades sebelum waktunya, dan menjadikan tubuh mereka sendiri mangsa bagi anjing dan segala burung pemangsa; dan rencana Zeus pun sedang digenapi, sejak kedua orang itu pertama kali berpisah dalam pertengkaran: putra Atreus, raja para manusia, dan Akhilles yang mulia."
+    },
+    {
+      "id": "IL-1.02",
+      "speaker": "Narasi dan permohonan Khrises, pendeta Apollo (baris 8-21)",
+      "english": "τίς τʼ ἄρ σφωε θεῶν ἔριδι ξυνέηκε μάχεσθαι;\nΛητοῦς καὶ Διὸς υἱός· ὃ γὰρ βασιλῆϊ χολωθεὶς\nνοῦσον ἀνὰ στρατὸν ὄρσε κακήν, ὀλέκοντο δὲ λαοί,\nοὕνεκα τὸν Χρύσην ἠτίμασεν ἀρητῆρα\nἈτρεΐδης· ὃ γὰρ ἦλθε θοὰς ἐπὶ νῆας Ἀχαιῶν\nλυσόμενός τε θύγατρα φέρων τʼ ἀπερείσιʼ ἄποινα,\nστέμματʼ ἔχων ἐν χερσὶν ἑκηβόλου Ἀπόλλωνος\nχρυσέῳ ἀνὰ σκήπτρῳ, καὶ λίσσετο πάντας Ἀχαιούς,\nἈτρεΐδα δὲ μάλιστα δύω, κοσμήτορε λαῶν·\nἈτρεΐδαι τε καὶ ἄλλοι ἐϋκνήμιδες Ἀχαιοί,\nὑμῖν μὲν θεοὶ δοῖεν Ὀλύμπια δώματʼ ἔχοντες\nἐκπέρσαι Πριάμοιο πόλιν, εὖ δʼ οἴκαδʼ ἱκέσθαι·\nπαῖδα δʼ ἐμοὶ λύσαιτε φίλην, τὰ δʼ ἄποινα δέχεσθαι,\nἁζόμενοι Διὸς υἱὸν ἑκηβόλον Ἀπόλλωνα.",
+      "indonesian": "Dewa yang manakah yang mempertemukan keduanya dalam pertengkaran untuk berkelahi? Putra Leto dan Zeus. Sebab, karena murka kepada sang raja, ia membangkitkan penyakit yang jahat di tengah pasukan, dan orang-orang pun binasa, karena putra Atreus telah menghina Khrises, pendeta yang berdoa itu. Khrises datang ke kapal-kapal cepat orang Akhaia untuk menebus putrinya, membawa tebusan yang tak terhingga banyaknya, sambil memegang di tangannya untaian wol suci Apollo penembak jauh yang terlilit pada tongkat emasnya. Ia memohon kepada semua orang Akhaia, terutama kepada kedua putra Atreus, para pemimpin pasukan: “Wahai putra-putra Atreus dan orang Akhaia lain yang berpelindung betis baik, semoga para dewa yang mendiami rumah-rumah di Olimpos mengizinkan kalian menghancurkan kota Priamos dan pulang dengan selamat ke rumah. Tetapi lepaskanlah putriku yang tercinta—perempuan rampasan yang kalian tahan—kembalikanlah dia kepadaku, dan terimalah tebusan ini, karena segan kepada putra Zeus, Apollo penembak jauh.”"
+    },
+    {
+      "id": "IL-1.03",
+      "speaker": "Agamemnon menolak dan mengancam Khrises (baris 22-32)",
+      "english": "ἔνθʼ ἄλλοι μὲν πάντες ἐπευφήμησαν Ἀχαιοὶ\nαἰδεῖσθαί θʼ ἱερῆα καὶ ἀγλαὰ δέχθαι ἄποινα·\nἀλλʼ οὐκ Ἀτρεΐδῃ Ἀγαμέμνονι ἥνδανε θυμῷ,\nἀλλὰ κακῶς ἀφίει, κρατερὸν δʼ ἐπὶ μῦθον ἔτελλε·\nμή σε γέρον κοίλῃσιν ἐγὼ παρὰ νηυσὶ κιχείω\nἢ νῦν δηθύνοντʼ ἢ ὕστερον αὖτις ἰόντα,\nμή νύ τοι οὐ χραίσμῃ σκῆπτρον καὶ στέμμα θεοῖο·\nτὴν δʼ ἐγὼ οὐ λύσω· πρίν μιν καὶ γῆρας ἔπεισιν\nἡμετέρῳ ἐνὶ οἴκῳ ἐν Ἄργεϊ τηλόθι πάτρης\nἱστὸν ἐποιχομένην καὶ ἐμὸν λέχος ἀντιόωσαν·\nἀλλʼ ἴθι μή μʼ ἐρέθιζε σαώτερος ὥς κε νέηαι.",
+      "indonesian": "Saat itu semua orang Akhaia lain berseru menyetujui agar pendeta itu dihormati dan tebusan yang cemerlang itu diterima. Tetapi hal itu tidak berkenan di hati Agamemnon putra Atreus; ia mengusir Khrises dengan kasar dan menyampaikan perintah yang keras: “Jangan sampai aku menemukan engkau, hai orang tua, di dekat kapal-kapal berongga itu, baik berlama-lama sekarang maupun datang lagi kelak, supaya tongkat dan untaian wol suci dewamu tidak menjadi tidak berguna bagimu. Perempuan rampasan itu tidak akan kulepaskan. Lebih dulu usia tua akan mendatanginya di rumah kami di Argos, jauh dari tanah airnya, selagi ia mondar-mandir di depan alat tenun dan melayani ranjangku. Pergilah, jangan membuatku marah, agar engkau dapat pulang dengan lebih selamat.”"
+    },
+    {
+      "id": "IL-1.04",
+      "speaker": "Khrises berdoa kepada Apollo (baris 33-42)",
+      "english": "ὣς ἔφατʼ, ἔδεισεν δʼ ὃ γέρων καὶ ἐπείθετο μύθῳ·\nβῆ δʼ ἀκέων παρὰ θῖνα πολυφλοίσβοιο θαλάσσης·\nπολλὰ δʼ ἔπειτʼ ἀπάνευθε κιὼν ἠρᾶθʼ ὁ γεραιὸς\nἈπόλλωνι ἄνακτι, τὸν ἠΰκομος τέκε Λητώ·\nκλῦθί μευ ἀργυρότοξʼ, ὃς Χρύσην ἀμφιβέβηκας\nΚίλλαν τε ζαθέην Τενέδοιό τε ἶφι ἀνάσσεις,\nΣμινθεῦ εἴ ποτέ τοι χαρίεντʼ ἐπὶ νηὸν ἔρεψα,\nἢ εἰ δή ποτέ τοι κατὰ πίονα μηρίʼ ἔκηα\nταύρων ἠδʼ αἰγῶν, τὸ δέ μοι κρήηνον ἐέλδωρ·\nτίσειαν Δαναοὶ ἐμὰ δάκρυα σοῖσι βέλεσσιν.",
+      "indonesian": "Demikianlah Agamemnon berkata; orang tua itu takut dan menaati perkataannya. Ia berjalan diam-diam di sepanjang pantai laut yang bergemuruh keras. Setelah pergi jauh menyendiri, orang tua itu berdoa dengan sungguh-sungguh kepada tuan Apollo, yang dilahirkan oleh Leto berambut indah: “Dengarkanlah aku, wahai dewa berbusur perak, engkau yang melindungi Khryse dan Killa yang sangat suci serta berkuasa dengan perkasa atas Tenedos, wahai Smintheus. Jika pernah aku memasang atap pada kuil yang berkenan bagimu, atau jika pernah aku membakar untukmu paha-paha berlemak dari sapi jantan dan kambing, kabulkanlah permohonanku ini: biarlah orang Danaoi membayar air mataku dengan anak-anak panahmu.”"
+    },
+    {
+      "id": "IL-1.05",
+      "speaker": "Apollo turun dan menyebarkan wabah (baris 43-52)",
+      "english": "ὣς ἔφατʼ εὐχόμενος, τοῦ δʼ ἔκλυε Φοῖβος Ἀπόλλων,\nβῆ δὲ κατʼ Οὐλύμποιο καρήνων χωόμενος κῆρ,\nτόξʼ ὤμοισιν ἔχων ἀμφηρεφέα τε φαρέτρην·\nἔκλαγξαν δʼ ἄρʼ ὀϊστοὶ ἐπʼ ὤμων χωομένοιο,\nαὐτοῦ κινηθέντος· ὃ δʼ ἤϊε νυκτὶ ἐοικώς.\nἕζετʼ ἔπειτʼ ἀπάνευθε νεῶν, μετὰ δʼ ἰὸν ἕηκε·\nδεινὴ δὲ κλαγγὴ γένετʼ ἀργυρέοιο βιοῖο·\nοὐρῆας μὲν πρῶτον ἐπῴχετο καὶ κύνας ἀργούς,\nαὐτὰρ ἔπειτʼ αὐτοῖσι βέλος ἐχεπευκὲς ἐφιεὶς\nβάλλʼ· αἰεὶ δὲ πυραὶ νεκύων καίοντο θαμειαί.",
+      "indonesian": "Demikianlah ia berdoa, dan Phoibos Apollo mendengarkannya. Apollo turun dari puncak-puncak Olimpos dengan hati murka, memikul busur di bahunya dan tabung anak panah yang tertutup rapat. Anak-anak panah berdentang di bahu dewa yang murka itu ketika ia bergerak; kedatangannya seperti malam. Kemudian ia duduk jauh dari kapal-kapal dan melepaskan sebatang anak panah ke tengah mereka; bunyi busur peraknya mengerikan. Mula-mula ia menyerang bagal-bagal dan anjing-anjing yang cepat, lalu ia menembakkan anak panah yang menyakitkan ke arah manusia sendiri dan mengenai mereka. Api pembakaran mayat terus-menerus menyala rapat di mana-mana."
+    },
+    {
+      "id": "IL-1.06",
+      "speaker": "Sidang pasukan: Akhilles berkaki cepat mengusulkan bertanya kepada peramal (baris 53-67)",
+      "english": "ἐννῆμαρ μὲν ἀνὰ στρατὸν ᾤχετο κῆλα θεοῖο,\nτῇ δεκάτῃ δʼ ἀγορὴν δὲ καλέσσατο λαὸν Ἀχιλλεύς·\nτῷ γὰρ ἐπὶ φρεσὶ θῆκε θεὰ λευκώλενος Ἥρη·\nκήδετο γὰρ Δαναῶν, ὅτι ῥα θνήσκοντας ὁρᾶτο.\nοἳ δʼ ἐπεὶ οὖν ἤγερθεν ὁμηγερέες τε γένοντο,\nτοῖσι δʼ ἀνιστάμενος μετέφη πόδας ὠκὺς Ἀχιλλεύς·\nἈτρεΐδη νῦν ἄμμε παλιμπλαγχθέντας ὀΐω\nἂψ ἀπονοστήσειν, εἴ κεν θάνατόν γε φύγοιμεν,\nεἰ δὴ ὁμοῦ πόλεμός τε δαμᾷ καὶ λοιμὸς Ἀχαιούς·\nἀλλʼ ἄγε δή τινα μάντιν ἐρείομεν ἢ ἱερῆα\nἢ καὶ ὀνειροπόλον, καὶ γάρ τʼ ὄναρ ἐκ Διός ἐστιν,\nὅς κʼ εἴποι ὅ τι τόσσον ἐχώσατο Φοῖβος Ἀπόλλων,\nεἴτʼ ἄρʼ ὅ γʼ εὐχωλῆς ἐπιμέμφεται ἠδʼ ἑκατόμβης,\nαἴ κέν πως ἀρνῶν κνίσης αἰγῶν τε τελείων\nβούλεται ἀντιάσας ἡμῖν ἀπὸ λοιγὸν ἀμῦναι.",
+      "indonesian": "Selama sembilan hari panah-panah dewa itu bergerak di tengah pasukan. Pada hari kesepuluh Akhilles memanggil rakyat ke sidang, karena dewi Hera berlengan putih menaruh gagasan itu dalam hatinya; ia cemas akan orang Danaoi karena melihat mereka mati. Setelah mereka berkumpul dan berhimpun, Akhilles berkaki cepat bangkit dan berkata di tengah mereka: “Putra Atreus, sekarang aku mengira kita akan tersesat pulang kembali, jika kita dapat lolos dari kematian, sebab perang dan wabah bersama-sama menundukkan orang Akhaia. Marilah kita bertanya kepada seorang peramal, atau pendeta, atau penafsir mimpi—karena mimpi pun berasal dari Zeus—yang dapat mengatakan mengapa Phoibos Apollo begitu murka, apakah ia menyalahkan kita karena suatu nazar atau karena kurban hekatombe, dan apakah, setelah menerima bau lemak domba dan kambing yang tak bercela, ia berkenan menjauhkan kehancuran ini dari kita.”"
+    },
+    {
+      "id": "IL-1.07",
+      "speaker": "Kalkhas meminta jaminan perlindungan Akhilles (baris 68-83)",
+      "english": "ἤτοι ὅ γʼ ὣς εἰπὼν κατʼ ἄρʼ ἕζετο· τοῖσι δʼ ἀνέστη\nΚάλχας Θεστορίδης οἰωνοπόλων ὄχʼ ἄριστος,\nὃς ᾔδη τά τʼ ἐόντα τά τʼ ἐσσόμενα πρό τʼ ἐόντα,\nκαὶ νήεσσʼ ἡγήσατʼ Ἀχαιῶν Ἴλιον εἴσω\nἣν διὰ μαντοσύνην, τήν οἱ πόρε Φοῖβος Ἀπόλλων·\nὅ σφιν ἐὺ φρονέων ἀγορήσατο καὶ μετέειπεν·\nὦ Ἀχιλεῦ κέλεαί με Διῒ φίλε μυθήσασθαι\nμῆνιν Ἀπόλλωνος ἑκατηβελέταο ἄνακτος·\nτοὶ γὰρ ἐγὼν ἐρέω· σὺ δὲ σύνθεο καί μοι ὄμοσσον\nἦ μέν μοι πρόφρων ἔπεσιν καὶ χερσὶν ἀρήξειν·\nἦ γὰρ ὀΐομαι ἄνδρα χολωσέμεν, ὃς μέγα πάντων\nἈργείων κρατέει καί οἱ πείθονται Ἀχαιοί·\nκρείσσων γὰρ βασιλεὺς ὅτε χώσεται ἀνδρὶ χέρηϊ·\nεἴ περ γάρ τε χόλον γε καὶ αὐτῆμαρ καταπέψῃ,\nἀλλά τε καὶ μετόπισθεν ἔχει κότον, ὄφρα τελέσσῃ,\nἐν στήθεσσιν ἑοῖσι· σὺ δὲ φράσαι εἴ με σαώσεις.",
+      "indonesian": "Setelah berkata demikian, Akhilles duduk. Di tengah mereka bangkitlah Kalkhas putra Thestor, yang jauh paling unggul di antara penafsir tanda burung, yang mengetahui apa yang ada, apa yang akan ada, dan apa yang telah ada sebelumnya, dan yang telah memimpin kapal-kapal orang Akhaia masuk ke Ilion dengan ilmu ramalnya, yang diberikan Phoibos Apollo kepadanya. Dengan niat baik ia berbicara dalam sidang dan berkata kepada mereka: “Wahai Akhilles yang dikasihi Zeus, engkau menyuruhku menceritakan murka tuan Apollo penembak jauh. Karena itu akan kukatakan; tetapi perhatikanlah dan bersumpahlah kepadaku bahwa engkau sungguh-sungguh akan menolongku dengan perkataan dan tangan. Sebab aku mengira akan membuat murka seorang laki-laki yang berkuasa besar atas semua orang Argeioi dan ditaati orang Akhaia. Seorang raja lebih kuat apabila ia murka kepada orang yang lebih rendah; sekalipun ia menelan kemarahannya pada hari itu juga, ia tetap menyimpan dendam di dalam dadanya sesudah itu sampai ia melaksanakannya. Karena itu pertimbangkanlah apakah engkau akan melindungiku.”"
+    },
+    {
+      "id": "IL-1.08",
+      "speaker": "Akhilles berkaki cepat menjamin Kalkhas (baris 84-91)",
+      "english": "τὸν δʼ ἀπαμειβόμενος προσέφη πόδας ὠκὺς Ἀχιλλεύς·\nθαρσήσας μάλα εἰπὲ θεοπρόπιον ὅ τι οἶσθα·\nοὐ μὰ γὰρ Ἀπόλλωνα Διῒ φίλον, ᾧ τε σὺ Κάλχαν\nεὐχόμενος Δαναοῖσι θεοπροπίας ἀναφαίνεις,\nοὔ τις ἐμεῦ ζῶντος καὶ ἐπὶ χθονὶ δερκομένοιο\nσοὶ κοίλῃς παρὰ νηυσὶ βαρείας χεῖρας ἐποίσει\nσυμπάντων Δαναῶν, οὐδʼ ἢν Ἀγαμέμνονα εἴπῃς,\nὃς νῦν πολλὸν ἄριστος Ἀχαιῶν εὔχεται εἶναι.",
+      "indonesian": "Akhilles berkaki cepat menjawabnya: “Beranikanlah dirimu dan katakanlah dengan jelas nubuat apa pun yang engkau ketahui. Demi Apollo yang dikasihi Zeus, yang kepadanya engkau berdoa, wahai Kalkhas, ketika engkau menyatakan nubuat kepada orang Danaoi: selama aku hidup dan mataku masih memandang bumi, tidak seorang pun dari seluruh orang Danaoi akan meletakkan tangan yang berat atasmu di dekat kapal-kapal berongga itu, sekalipun engkau menyebut Agamemnon, yang sekarang membanggakan diri sebagai yang jauh paling unggul di antara orang Akhaia.”"
+    },
+    {
+      "id": "IL-1.09",
+      "speaker": "Kalkhas menyatakan sebab murka Apollo (baris 92-100)",
+      "english": "καὶ τότε δὴ θάρσησε καὶ ηὔδα μάντις ἀμύμων·\nοὔ τʼ ἄρ ὅ γʼ εὐχωλῆς ἐπιμέμφεται οὐδʼ ἑκατόμβης,\nἀλλʼ ἕνεκʼ ἀρητῆρος ὃν ἠτίμησʼ Ἀγαμέμνων,\nοὐδʼ ἀπέλυσε θύγατρα καὶ οὐκ ἀπεδέξατʼ ἄποινα,\nτοὔνεκʼ ἄρʼ ἄλγεʼ ἔδωκεν ἑκηβόλος ἠδʼ ἔτι δώσει·\nοὐδʼ ὅ γε πρὶν Δαναοῖσιν ἀεικέα λοιγὸν ἀπώσει\nπρίν γʼ ἀπὸ πατρὶ φίλῳ δόμεναι ἑλικώπιδα κούρην\nἀπριάτην ἀνάποινον, ἄγειν θʼ ἱερὴν ἑκατόμβην\nἐς Χρύσην· τότε κέν μιν ἱλασσάμενοι πεπίθοιμεν.",
+      "indonesian": "Maka peramal yang tak bercela itu memberanikan diri dan berkata: “Apollo tidak menyalahkan kita karena nazar dan tidak pula karena kurban hekatombe, melainkan karena pendeta yang berdoa itu, yang dihina Agamemnon: ia tidak melepaskan putri pendeta itu—perempuan rampasan Khriseis—dan tidak menerima tebusan. Karena itulah Apollo penembak jauh telah memberi duka dan masih akan memberinya. Ia tidak akan menjauhkan kehancuran yang memalukan dari orang Danaoi sebelum gadis bermata lincah itu diberikan kembali kepada ayahnya tercinta tanpa harga beli dan tanpa tebusan, dan sebelum kurban hekatombe yang suci dibawa ke Khryse. Barulah kemudian, setelah mendamaikannya, kita mungkin dapat membujuknya.”"
+    },
+    {
+      "id": "IL-1.10",
+      "speaker": "Agamemnon bangkit murka dan mencela Kalkhas (baris 101-110)",
+      "english": "ἤτοι ὅ γʼ ὣς εἰπὼν κατʼ ἄρʼ ἕζετο· τοῖσι δʼ ἀνέστη\nἥρως Ἀτρεΐδης εὐρὺ κρείων Ἀγαμέμνων\nἀχνύμενος· μένεος δὲ μέγα φρένες ἀμφιμέλαιναι\nπίμπλαντʼ, ὄσσε δέ οἱ πυρὶ λαμπετόωντι ἐΐκτην·\nΚάλχαντα πρώτιστα κάκʼ ὀσσόμενος προσέειπε·\nμάντι κακῶν οὐ πώ ποτέ μοι τὸ κρήγυον εἶπας·\nαἰεί τοι τὰ κάκʼ ἐστὶ φίλα φρεσὶ μαντεύεσθαι,\nἐσθλὸν δʼ οὔτέ τί πω εἶπας ἔπος οὔτʼ ἐτέλεσσας·\nκαὶ νῦν ἐν Δαναοῖσι θεοπροπέων ἀγορεύεις\nὡς δὴ τοῦδʼ ἕνεκά σφιν ἑκηβόλος ἄλγεα τεύχει,",
+      "indonesian": "Setelah berkata demikian, Kalkhas duduk. Di tengah mereka bangkitlah pahlawan putra Atreus, Agamemnon yang berkuasa luas, dengan hati berduka. Dadanya yang gelap di sekelilingnya penuh sesak oleh amarah yang besar, dan kedua matanya seperti api yang menyala-nyala. Pertama-tama ia berkata kepada Kalkhas dengan pandangan jahat: “Peramal malapetaka, engkau belum pernah mengatakan kepadaku sesuatu yang baik. Selalu menyenangkan hatimu untuk menubuatkan hal-hal buruk; perkataan yang baik belum pernah engkau katakan dan belum pernah engkau genapi. Sekarang pun engkau bernubuat di tengah orang Danaoi dan mengatakan bahwa karena hal inilah Apollo penembak jauh menimpakan duka kepada mereka,”"
+    },
+    {
+      "id": "IL-1.11",
+      "speaker": "Agamemnon bersedia melepaskan Khriseis asal mendapat ganti (baris 111-120)",
+      "english": "οὕνεκʼ ἐγὼ κούρης Χρυσηΐδος ἀγλάʼ ἄποινα\nοὐκ ἔθελον δέξασθαι, ἐπεὶ πολὺ βούλομαι αὐτὴν\nοἴκοι ἔχειν· καὶ γάρ ῥα Κλυταιμνήστρης προβέβουλα\nκουριδίης ἀλόχου, ἐπεὶ οὔ ἑθέν ἐστι χερείων,\nοὐ δέμας οὐδὲ φυήν, οὔτʼ ἂρ φρένας οὔτέ τι ἔργα.\nἀλλὰ καὶ ὧς ἐθέλω δόμεναι πάλιν εἰ τό γʼ ἄμεινον·\nβούλομʼ ἐγὼ λαὸν σῶν ἔμμεναι ἢ ἀπολέσθαι·\nαὐτὰρ ἐμοὶ γέρας αὐτίχʼ ἑτοιμάσατʼ ὄφρα μὴ οἶος\nἈργείων ἀγέραστος ἔω, ἐπεὶ οὐδὲ ἔοικε·\nλεύσσετε γὰρ τό γε πάντες ὅ μοι γέρας ἔρχεται ἄλλῃ.",
+      "indonesian": "“yaitu karena aku tidak mau menerima tebusan cemerlang untuk gadis Khriseis, perempuan rampasan itu, sebab aku jauh lebih ingin memilikinya di rumah. Bahkan aku lebih memilih dia daripada Klytaimnestra, istriku yang sah, karena Khriseis tidak lebih rendah daripadanya, baik dalam tubuh maupun perawakan, baik dalam pikiran maupun dalam pekerjaan apa pun. Tetapi meskipun demikian aku bersedia mengembalikannya jika itu lebih baik. Aku lebih ingin rakyat selamat daripada binasa. Namun siapkanlah segera untukku suatu hadiah kehormatan rampasan, supaya aku tidak menjadi satu-satunya orang Argeioi yang tanpa hadiah kehormatan, karena itu tidak pantas. Kalian semua melihat bahwa hadiah kehormatan rampasanku pergi ke tempat lain.”"
+    },
+    {
+      "id": "IL-1.12",
+      "speaker": "Akhilles berkaki cepat menjawab Agamemnon (baris 121-129)",
+      "english": "τὸν δʼ ἠμείβετʼ ἔπειτα ποδάρκης δῖος Ἀχιλλεύς·\nἈτρεΐδη κύδιστε φιλοκτεανώτατε πάντων,\nπῶς γάρ τοι δώσουσι γέρας μεγάθυμοι Ἀχαιοί;\nοὐδέ τί που ἴδμεν ξυνήϊα κείμενα πολλά·\nἀλλὰ τὰ μὲν πολίων ἐξεπράθομεν, τὰ δέδασται,\nλαοὺς δʼ οὐκ ἐπέοικε παλίλλογα ταῦτʼ ἐπαγείρειν.\nἀλλὰ σὺ μὲν νῦν τήνδε θεῷ πρόες· αὐτὰρ Ἀχαιοὶ\nτριπλῇ τετραπλῇ τʼ ἀποτείσομεν, αἴ κέ ποθι Ζεὺς\nδῷσι πόλιν Τροίην εὐτείχεον ἐξαλαπάξαι.",
+      "indonesian": "Kemudian Akhilles yang mulia dan berkaki cepat menjawabnya: “Putra Atreus yang paling mulia, yang paling tamak akan harta di antara semua orang, bagaimana orang Akhaia yang berhati besar akan memberimu hadiah kehormatan rampasan? Kita tidak mengetahui adanya banyak harta bersama yang tersimpan. Rampasan yang kita rebut dari kota-kota telah dibagi-bagikan, dan tidak pantas mengumpulkan kembali dari rakyat apa yang telah dibagi itu. Sekarang lepaskanlah perempuan rampasan ini demi dewa itu; orang Akhaia akan menggantinya kepadamu tiga kali lipat dan empat kali lipat, jika kelak Zeus mengizinkan kita menghancurkan kota Troia yang berdinding kokoh.”"
+    },
+    {
+      "id": "IL-1.13",
+      "speaker": "Agamemnon mengancam akan merampas hadiah kehormatan orang lain (baris 130-139)",
+      "english": "τὸν δʼ ἀπαμειβόμενος προσέφη κρείων Ἀγαμέμνων·\nμὴ δʼ οὕτως ἀγαθός περ ἐὼν θεοείκελʼ Ἀχιλλεῦ\nκλέπτε νόῳ, ἐπεὶ οὐ παρελεύσεαι οὐδέ με πείσεις.\nἦ ἐθέλεις ὄφρʼ αὐτὸς ἔχῃς γέρας, αὐτὰρ ἔμʼ αὔτως\nἧσθαι δευόμενον, κέλεαι δέ με τήνδʼ ἀποδοῦναι;\nἀλλʼ εἰ μὲν δώσουσι γέρας μεγάθυμοι Ἀχαιοὶ\nἄρσαντες κατὰ θυμὸν ὅπως ἀντάξιον ἔσται·\nεἰ δέ κε μὴ δώωσιν ἐγὼ δέ κεν αὐτὸς ἕλωμαι\nἢ τεὸν ἢ Αἴαντος ἰὼν γέρας, ἢ Ὀδυσῆος\nἄξω ἑλών· ὃ δέ κεν κεχολώσεται ὅν κεν ἵκωμαι.",
+      "indonesian": "Agamemnon yang berkuasa menjawabnya: “Janganlah, sekalipun engkau gagah, wahai Akhilles yang seperti dewa, menipuku dengan akalmu, karena engkau tidak akan melewatiku dan tidak akan membujukku. Apakah engkau ingin engkau sendiri tetap memiliki hadiah kehormatan rampasanmu, sedangkan aku duduk begitu saja dalam kekurangan, lalu engkau menyuruhku mengembalikan perempuan rampasan ini? Jika orang Akhaia yang berhati besar memberiku hadiah kehormatan rampasan, setelah menyesuaikannya dengan keinginanku agar setara nilainya, baiklah. Tetapi jika mereka tidak memberikannya, aku sendiri akan pergi dan mengambil hadiah kehormatan rampasanmu, atau milik Aias, atau aku akan mengambil dan membawa pergi milik Odysseus; dan orang yang kudatangi itu akan murka.”"
+    },
+    {
+      "id": "IL-1.14",
+      "speaker": "Agamemnon memerintahkan pengiriman Khriseis dan kurban (baris 140-147)",
+      "english": "ἀλλʼ ἤτοι μὲν ταῦτα μεταφρασόμεσθα καὶ αὖτις,\nνῦν δʼ ἄγε νῆα μέλαιναν ἐρύσσομεν εἰς ἅλα δῖαν,\nἐν δʼ ἐρέτας ἐπιτηδὲς ἀγείρομεν, ἐς δʼ ἑκατόμβην\nθείομεν, ἂν δʼ αὐτὴν Χρυσηΐδα καλλιπάρῃον\nβήσομεν· εἷς δέ τις ἀρχὸς ἀνὴρ βουληφόρος ἔστω,\nἢ Αἴας ἢ Ἰδομενεὺς ἢ δῖος Ὀδυσσεὺς\nἠὲ σὺ Πηλεΐδη πάντων ἐκπαγλότατʼ ἀνδρῶν,\nὄφρʼ ἥμιν ἑκάεργον ἱλάσσεαι ἱερὰ ῥέξας.",
+      "indonesian": "“Tetapi hal-hal itu akan kita pertimbangkan lagi nanti. Sekarang marilah kita menarik sebuah kapal hitam ke laut yang mulia, mengumpulkan pendayung secukupnya di dalamnya, menaruh kurban hekatombe di atasnya, dan menaikkan Khriseis yang berpipi indah itu sendiri—perempuan rampasan itu—ke kapal. Biarlah seorang laki-laki pemimpin yang bijaksana menjadi komandannya: Aias, atau Idomeneus, atau Odysseus yang mulia, atau engkau, putra Peleus, yang paling dahsyat di antara semua manusia, supaya engkau, dengan mempersembahkan kurban suci, mendamaikan dewa yang bekerja dari jauh itu bagi kami.”"
+    },
+    {
+      "id": "IL-1.15",
+      "speaker": "Akhilles berkaki cepat mulai membalas Agamemnon (baris 148-150)",
+      "english": "τὸν δʼ ἄρʼ ὑπόδρα ἰδὼν προσέφη πόδας ὠκὺς Ἀχιλλεύς·\nὤ μοι ἀναιδείην ἐπιειμένε κερδαλεόφρον\nπῶς τίς τοι πρόφρων ἔπεσιν πείθηται Ἀχαιῶν",
+      "indonesian": "Akhilles berkaki cepat memandangnya dengan tajam dari bawah alis dan berkata: “Aduhai, engkau yang mengenakan ketidaksopanan sebagai pakaian, yang berhati tamak akan keuntungan, bagaimana mungkin seorang pun dari orang Akhaia dengan rela menaati perkataanmu?”"
+    },
+    {
+      "id": "IL-1.16",
+      "speaker": "Akhilles (baris 151-162)",
+      "english": "ἢ ὁδὸν ἐλθέμεναι ἢ ἀνδράσιν ἶφι μάχεσθαι;\nοὐ γὰρ ἐγὼ Τρώων ἕνεκʼ ἤλυθον αἰχμητάων\nδεῦρο μαχησόμενος, ἐπεὶ οὔ τί μοι αἴτιοί εἰσιν·\nοὐ γὰρ πώποτʼ ἐμὰς βοῦς ἤλασαν οὐδὲ μὲν ἵππους,\nοὐδέ ποτʼ ἐν Φθίῃ ἐριβώλακι βωτιανείρῃ\nκαρπὸν ἐδηλήσαντʼ, ἐπεὶ ἦ μάλα πολλὰ μεταξὺ\nοὔρεά τε σκιόεντα θάλασσά τε ἠχήεσσα·\nἀλλὰ σοὶ ὦ μέγʼ ἀναιδὲς ἅμʼ ἑσπόμεθʼ ὄφρα σὺ χαίρῃς,\nτιμὴν ἀρνύμενοι Μενελάῳ σοί τε κυνῶπα\nπρὸς Τρώων· τῶν οὔ τι μετατρέπῃ οὐδʼ ἀλεγίζεις·\nκαὶ δή μοι γέρας αὐτὸς ἀφαιρήσεσθαι ἀπειλεῖς,\nᾧ ἔπι πολλὰ μόγησα, δόσαν δέ μοι υἷες Ἀχαιῶν.",
+      "indonesian": "—untuk pergi menempuh perjalanan atau bertarung dengan sekuat tenaga melawan para lelaki? Sebab aku tidak datang kemari untuk berperang demi para prajurit tombak Troia, karena mereka sama sekali tidak bersalah kepadaku. Mereka belum pernah menggiring sapi-sapiku atau kuda-kudaku, dan belum pernah merusak hasil panenku di Phthia yang bertanah subur dan memelihara para lelaki, karena di antara kami terbentang sangat banyak gunung yang teduh dan laut yang bergemuruh. Tetapi kami mengikutimu, wahai yang sangat tidak tahu malu, agar engkau bergembira, sambil merebut kehormatan bagi Menelaos dan bagimu, wahai bermata anjing, dari orang Troia. Engkau sama sekali tidak memedulikan atau mengindahkan hal itu, dan kini engkau mengancam akan merampas sendiri hadiah kehormatanku, yang untuknya aku telah banyak bersusah payah dan yang diberikan kepadaku oleh putra-putra Akhaia."
+    },
+    {
+      "id": "IL-1.17",
+      "speaker": "Akhilles (baris 163-171)",
+      "english": "οὐ μὲν σοί ποτε ἶσον ἔχω γέρας ὁππότʼ Ἀχαιοὶ\nΤρώων ἐκπέρσωσʼ εὖ ναιόμενον πτολίεθρον·\nἀλλὰ τὸ μὲν πλεῖον πολυάϊκος πολέμοιο\nχεῖρες ἐμαὶ διέπουσʼ· ἀτὰρ ἤν ποτε δασμὸς ἵκηται,\nσοὶ τὸ γέρας πολὺ μεῖζον, ἐγὼ δʼ ὀλίγον τε φίλον τε\nἔρχομʼ ἔχων ἐπὶ νῆας, ἐπεί κε κάμω πολεμίζων.\nνῦν δʼ εἶμι Φθίην δʼ, ἐπεὶ ἦ πολὺ φέρτερόν ἐστιν\nοἴκαδʼ ἴμεν σὺν νηυσὶ κορωνίσιν, οὐδέ σʼ ὀΐω\nἐνθάδʼ ἄτιμος ἐὼν ἄφενος καὶ πλοῦτον ἀφύξειν.",
+      "indonesian": "Tidak pernah aku memperoleh hadiah kehormatan yang setara denganmu setiap kali orang Akhaia menghancurkan kota Troia yang berpenghuni baik. Sebagian terbesar perang yang penuh jerih payah ditangani oleh tanganku sendiri; tetapi bila pembagian tiba, hadiah kehormatanmu jauh lebih besar, sedangkan aku kembali ke kapal-kapalku membawa yang sedikit dan kusayangi, setelah lelah berperang. Kini aku akan pergi ke Phthia, karena jauh lebih baik pulang ke rumah dengan kapal-kapalku yang melengkung di kedua ujungnya; dan kurasa engkau tidak akan menimbun kekayaan dan harta di sini sementara aku tidak dihormati."
+    },
+    {
+      "id": "IL-1.18",
+      "speaker": "Narator — Agamemnon (baris 172-187)",
+      "english": "τὸν δʼ ἠμείβετʼ ἔπειτα ἄναξ ἀνδρῶν Ἀγαμέμνων·\nφεῦγε μάλʼ εἴ τοι θυμὸς ἐπέσσυται, οὐδέ σʼ ἔγωγε\nλίσσομαι εἵνεκʼ ἐμεῖο μένειν· πάρʼ ἔμοιγε καὶ ἄλλοι\nοἵ κέ με τιμήσουσι, μάλιστα δὲ μητίετα Ζεύς.\nἔχθιστος δέ μοί ἐσσι διοτρεφέων βασιλήων·\nαἰεὶ γάρ τοι ἔρις τε φίλη πόλεμοί τε μάχαι τε·\nεἰ μάλα καρτερός ἐσσι, θεός που σοὶ τό γʼ ἔδωκεν·\nοἴκαδʼ ἰὼν σὺν νηυσί τε σῇς καὶ σοῖς ἑτάροισι\nΜυρμιδόνεσσιν ἄνασσε, σέθεν δʼ ἐγὼ οὐκ ἀλεγίζω,\nοὐδʼ ὄθομαι κοτέοντος· ἀπειλήσω δέ τοι ὧδε·\nὡς ἔμʼ ἀφαιρεῖται Χρυσηΐδα Φοῖβος Ἀπόλλων,\nτὴν μὲν ἐγὼ σὺν νηΐ τʼ ἐμῇ καὶ ἐμοῖς ἑτάροισι\nπέμψω, ἐγὼ δέ κʼ ἄγω Βρισηΐδα καλλιπάρῃον\nαὐτὸς ἰὼν κλισίην δὲ τὸ σὸν γέρας ὄφρʼ ἐῢ εἰδῇς\nὅσσον φέρτερός εἰμι σέθεν, στυγέῃ δὲ καὶ ἄλλος\nἶσον ἐμοὶ φάσθαι καὶ ὁμοιωθήμεναι ἄντην.",
+      "indonesian": "Kemudian Agamemnon, raja para lelaki, menjawabnya: “Larilah saja jika hatimu mendesakmu; aku tidak akan memohon kepadamu agar tetap tinggal demi aku. Di sisiku ada orang-orang lain yang akan menghormatiku, terutama Zeus yang bijaksana. Engkau adalah yang paling kubenci di antara para raja yang dipelihara Zeus; pertengkaran, perang, dan pertempuran selalu kausukai. Jika engkau sangat kuat, seorang dewa pastilah memberimu kekuatan itu. Pulanglah dengan kapal-kapal dan kawan-kawanmu, dan berkuasalah atas orang Myrmidon; aku tidak memedulikanmu dan tidak menghiraukan amarahmu. Tetapi dengar ancamanku: sebagaimana Phoibos Apollo merampas Khriseis dariku, dia akan kukirim dengan kapal dan kawan-kawanku, tetapi aku sendiri akan datang ke kemahmu dan mengambil Briseis yang berpipi indah, hadiah kehormatanmu, agar engkau tahu dengan baik betapa lebih kuatnya aku darimu, dan orang lain pun gentar menyatakan dirinya setara denganku dan menyamakan diri denganku berhadapan langsung.”"
+    },
+    {
+      "id": "IL-1.19",
+      "speaker": "Narator (baris 188-198)",
+      "english": "ὣς φάτο· Πηλεΐωνι δʼ ἄχος γένετʼ, ἐν δέ οἱ ἦτορ\nστήθεσσιν λασίοισι διάνδιχα μερμήριξεν,\nἢ ὅ γε φάσγανον ὀξὺ ἐρυσσάμενος παρὰ μηροῦ\nτοὺς μὲν ἀναστήσειεν, ὃ δʼ Ἀτρεΐδην ἐναρίζοι,\nἦε χόλον παύσειεν ἐρητύσειέ τε θυμόν.\nἧος ὃ ταῦθʼ ὥρμαινε κατὰ φρένα καὶ κατὰ θυμόν,\nἕλκετο δʼ ἐκ κολεοῖο μέγα ξίφος, ἦλθε δʼ Ἀθήνη\nοὐρανόθεν· πρὸ γὰρ ἧκε θεὰ λευκώλενος Ἥρη\nἄμφω ὁμῶς θυμῷ φιλέουσά τε κηδομένη τε·\nστῆ δʼ ὄπιθεν, ξανθῆς δὲ κόμης ἕλε Πηλεΐωνα\nοἴῳ φαινομένη· τῶν δʼ ἄλλων οὔ τις ὁρᾶτο·",
+      "indonesian": "Demikian ia berkata. Duka timbul pada putra Peleus, dan hatinya di dalam dada berbulunya mempertimbangkan dua jalan: apakah ia akan menghunus pedang tajam dari pahanya, membuat yang lain bangkit dari tempat duduk mereka, dan membunuh putra Atreus, atau meredakan amarah dan menahan hatinya. Selagi ia memikirkan hal-hal ini dalam benak dan hatinya serta menarik pedang besar dari sarungnya, Athena datang dari langit. Dewi Hera berlengan putih mengutusnya, karena ia menyayangi dan memedulikan kedua orang itu sama-sama dalam hatinya. Athena berdiri di belakangnya dan memegang putra Peleus pada rambutnya yang pirang, menampakkan diri hanya kepadanya; tak seorang pun dari yang lain melihatnya."
+    },
+    {
+      "id": "IL-1.20",
+      "speaker": "Narator — Akhilles (baris 199-205)",
+      "english": "θάμβησεν δʼ Ἀχιλεύς, μετὰ δʼ ἐτράπετʼ, αὐτίκα δʼ ἔγνω\nΠαλλάδʼ Ἀθηναίην· δεινὼ δέ οἱ ὄσσε φάανθεν·\nκαί μιν φωνήσας ἔπεα πτερόεντα προσηύδα·\nτίπτʼ αὖτʼ αἰγιόχοιο Διὸς τέκος εἰλήλουθας;\nἦ ἵνα ὕβριν ἴδῃ Ἀγαμέμνονος Ἀτρεΐδαο;\nἀλλʼ ἔκ τοι ἐρέω, τὸ δὲ καὶ τελέεσθαι ὀΐω·\nᾗς ὑπεροπλίῃσι τάχʼ ἄν ποτε θυμὸν ὀλέσσῃ.",
+      "indonesian": "Akhilles terkejut, menoleh, dan seketika mengenali Pallas Athena; kedua mata dewi itu tampak dahsyat. Ia menyapanya dengan kata-kata bersayap: “Mengapa engkau datang lagi, putri Zeus pemegang aegis? Apakah untuk melihat keangkuhan Agamemnon putra Atreus? Tetapi kukatakan kepadamu, dan kukira hal itu akan terjadi: ia akan segera kehilangan nyawanya karena keangkuhannya sendiri.”"
+    },
+    {
+      "id": "IL-1.21",
+      "speaker": "Narator — Athena (baris 206-214)",
+      "english": "τὸν δʼ αὖτε προσέειπε θεὰ γλαυκῶπις Ἀθήνη·\nἦλθον ἐγὼ παύσουσα τὸ σὸν μένος, αἴ κε πίθηαι,\nοὐρανόθεν· πρὸ δέ μʼ ἧκε θεὰ λευκώλενος Ἥρη\nἄμφω ὁμῶς θυμῷ φιλέουσά τε κηδομένη τε·\nἀλλʼ ἄγε λῆγʼ ἔριδος, μηδὲ ξίφος ἕλκεο χειρί·\nἀλλʼ ἤτοι ἔπεσιν μὲν ὀνείδισον ὡς ἔσεταί περ·\nὧδε γὰρ ἐξερέω, τὸ δὲ καὶ τετελεσμένον ἔσται·\nκαί ποτέ τοι τρὶς τόσσα παρέσσεται ἀγλαὰ δῶρα\nὕβριος εἵνεκα τῆσδε· σὺ δʼ ἴσχεο, πείθεο δʼ ἡμῖν.",
+      "indonesian": "Kemudian dewi Athena bermata terang menjawabnya: “Aku datang dari langit untuk meredakan amarahmu, jika engkau mau menurut. Dewi Hera berlengan putih mengutusku, karena ia menyayangi dan memedulikan kalian berdua sama-sama dalam hatinya. Ayolah, hentikan pertengkaran dan jangan hunus pedang dengan tanganmu; tetapi kecamlah dia dengan kata-kata, sebagaimana memang akan terjadi. Sebab kukatakan demikian, dan hal itu akan terlaksana: kelak hadiah-hadiah cemerlang tiga kali lipat akan tersedia bagimu karena keangkuhan ini. Tahanlah dirimu dan menurutlah kepada kami.”"
+    },
+    {
+      "id": "IL-1.22",
+      "speaker": "Narator — Akhilles (baris 215-222)",
+      "english": "τὴν δʼ ἀπαμειβόμενος προσέφη πόδας ὠκὺς Ἀχιλλεύς·\nχρὴ μὲν σφωΐτερόν γε θεὰ ἔπος εἰρύσσασθαι\nκαὶ μάλα περ θυμῷ κεχολωμένον· ὧς γὰρ ἄμεινον·\nὅς κε θεοῖς ἐπιπείθηται μάλα τʼ ἔκλυον αὐτοῦ.\nἦ καὶ ἐπʼ ἀργυρέῃ κώπῃ σχέθε χεῖρα βαρεῖαν,\nἂψ δʼ ἐς κουλεὸν ὦσε μέγα ξίφος, οὐδʼ ἀπίθησε\nμύθῳ Ἀθηναίης· ἣ δʼ Οὔλυμπον δὲ βεβήκει\nδώματʼ ἐς αἰγιόχοιο Διὸς μετὰ δαίμονας ἄλλους.",
+      "indonesian": "Akhilles berkaki cepat menjawabnya: “Dewi, kata-kata kalian berdua harus ditaati, betapa pun marahnya hatiku; sebab demikianlah lebih baik. Siapa yang menaati para dewa, mereka pun sangat mendengarkannya.” Demikian katanya, lalu ia menahan tangan beratnya pada gagang perak dan mendorong pedang besar itu kembali ke sarungnya; ia tidak mendurhakai perkataan Athena. Athena pun pergi ke Olympos, ke rumah Zeus pemegang aegis, di antara para dewa lainnya."
+    },
+    {
+      "id": "IL-1.23",
+      "speaker": "Narator — Akhilles (baris 223-232)",
+      "english": "Πηλεΐδης δʼ ἐξαῦτις ἀταρτηροῖς ἐπέεσσιν\nἈτρεΐδην προσέειπε, καὶ οὔ πω λῆγε χόλοιο·\nοἰνοβαρές, κυνὸς ὄμματʼ ἔχων, κραδίην δʼ ἐλάφοιο,\nοὔτέ ποτʼ ἐς πόλεμον ἅμα λαῷ θωρηχθῆναι\nοὔτε λόχον δʼ ἰέναι σὺν ἀριστήεσσιν Ἀχαιῶν\nτέτληκας θυμῷ· τὸ δέ τοι κὴρ εἴδεται εἶναι.\nἦ πολὺ λώϊόν ἐστι κατὰ στρατὸν εὐρὺν Ἀχαιῶν\nδῶρʼ ἀποαιρεῖσθαι ὅς τις σέθεν ἀντίον εἴπῃ·\nδημοβόρος βασιλεὺς ἐπεὶ οὐτιδανοῖσιν ἀνάσσεις·\nἦ γὰρ ἂν Ἀτρεΐδη νῦν ὕστατα λωβήσαιο.",
+      "indonesian": "Putra Peleus sekali lagi menyapa putra Atreus dengan kata-kata yang menyakitkan dan belum juga menghentikan amarahnya: “Dasar pemabuk, bermata anjing dan berhati rusa betina! Engkau tidak pernah berani dalam hatimu untuk mempersenjatai diri bersama pasukanmu untuk berperang, atau pergi menyergap bersama para pahlawan Akhaia; bagimu hal itu terasa seperti kematian. Jauh lebih menyenangkan bagimu, di seluruh perkemahan luas orang Akhaia, merampas hadiah dari siapa pun yang menentangmu. Raja pemakan rakyat! Karena engkau berkuasa atas orang-orang yang tak berarti; jika tidak, wahai putra Atreus, kini engkau tentu telah melakukan penghinaanmu untuk terakhir kalinya.”"
+    },
+    {
+      "id": "IL-1.24",
+      "speaker": "Akhilles (baris 233-244)",
+      "english": "ἀλλʼ ἔκ τοι ἐρέω καὶ ἐπὶ μέγαν ὅρκον ὀμοῦμαι·\nναὶ μὰ τόδε σκῆπτρον, τὸ μὲν οὔ ποτε φύλλα καὶ ὄζους\nφύσει, ἐπεὶ δὴ πρῶτα τομὴν ἐν ὄρεσσι λέλοιπεν,\nοὐδʼ ἀναθηλήσει· περὶ γάρ ῥά ἑ χαλκὸς ἔλεψε\nφύλλά τε καὶ φλοιόν· νῦν αὖτέ μιν υἷες Ἀχαιῶν\nἐν παλάμῃς φορέουσι δικασπόλοι, οἵ τε θέμιστας\nπρὸς Διὸς εἰρύαται· ὃ δέ τοι μέγας ἔσσεται ὅρκος·\nἦ ποτʼ Ἀχιλλῆος ποθὴ ἵξεται υἷας Ἀχαιῶν\nσύμπαντας· τότε δʼ οὔ τι δυνήσεαι ἀχνύμενός περ\nχραισμεῖν, εὖτʼ ἂν πολλοὶ ὑφʼ Ἕκτορος ἀνδροφόνοιο\nθνήσκοντες πίπτωσι· σὺ δʼ ἔνδοθι θυμὸν ἀμύξεις\nχωόμενος ὅ τʼ ἄριστον Ἀχαιῶν οὐδὲν ἔτισας.",
+      "indonesian": "“Tetapi kukatakan kepadamu dan akan bersumpah dengan sumpah besar: demi tongkat ini, yang tidak akan pernah lagi menumbuhkan daun dan cabang sejak pertama kali ia meninggalkan tunggulnya di pegunungan, dan tidak akan bersemi lagi, karena perunggu telah mengupas daun dan kulitnya; kini tongkat itu dibawa di tangan oleh para putra Akhaia yang menjadi hakim, yang menjaga ketetapan-ketetapan hukum dari Zeus—sumpah ini akan menjadi sumpah besar bagimu: suatu hari kerinduan akan Akhilles akan menimpa seluruh putra Akhaia. Saat itu, betapa pun engkau berduka, engkau tidak akan mampu menolong ketika banyak orang jatuh tewas di tangan Hektor pembunuh manusia. Engkau akan mengoyak hatimu di dalam karena marah bahwa engkau sama sekali tidak menghormati yang terbaik di antara orang Akhaia.”"
+    },
+    {
+      "id": "IL-1.25",
+      "speaker": "Narator (baris 245-253)",
+      "english": "ὣς φάτο Πηλεΐδης, ποτὶ δὲ σκῆπτρον βάλε γαίῃ\nχρυσείοις ἥλοισι πεπαρμένον, ἕζετο δʼ αὐτός·\nἈτρεΐδης δʼ ἑτέρωθεν ἐμήνιε· τοῖσι δὲ Νέστωρ\nἡδυεπὴς ἀνόρουσε λιγὺς Πυλίων ἀγορητής,\nτοῦ καὶ ἀπὸ γλώσσης μέλιτος γλυκίων ῥέεν αὐδή·\nτῷ δʼ ἤδη δύο μὲν γενεαὶ μερόπων ἀνθρώπων\nἐφθίαθʼ, οἵ οἱ πρόσθεν ἅμα τράφεν ἠδʼ ἐγένοντο\nἐν Πύλῳ ἠγαθέῃ, μετὰ δὲ τριτάτοισιν ἄνασσεν·\nὅ σφιν ἐὺ φρονέων ἀγορήσατο καὶ μετέειπεν·",
+      "indonesian": "Demikian kata putra Peleus, lalu ia melemparkan tongkat bertatah paku emas itu ke tanah dan duduk. Putra Atreus di sisi lain terus mengamuk. Di antara mereka bangkit Nestor penutur manis, orator nyaring orang Pylos, yang dari lidahnya mengalir suara lebih manis daripada madu. Dua generasi manusia fana yang lahir dan dibesarkan bersamanya di Pylos yang suci telah punah sebelumnya, dan ia berkuasa atas generasi ketiga. Dengan niat baik ia berbicara kepada mereka dan berkata:"
+    },
+    {
+      "id": "IL-1.26",
+      "speaker": "Nestor (baris 254-261)",
+      "english": "ὦ πόποι ἦ μέγα πένθος Ἀχαιΐδα γαῖαν ἱκάνει·\nἦ κεν γηθήσαι Πρίαμος Πριάμοιό τε παῖδες\nἄλλοι τε Τρῶες μέγα κεν κεχαροίατο θυμῷ\nεἰ σφῶϊν τάδε πάντα πυθοίατο μαρναμένοιϊν,\nοἳ περὶ μὲν βουλὴν Δαναῶν, περὶ δʼ ἐστὲ μάχεσθαι.\nἀλλὰ πίθεσθʼ· ἄμφω δὲ νεωτέρω ἐστὸν ἐμεῖο·\nἤδη γάρ ποτʼ ἐγὼ καὶ ἀρείοσιν ἠέ περ ὑμῖν\nἀνδράσιν ὡμίλησα, καὶ οὔ ποτέ μʼ οἵ γʼ ἀθέριζον.",
+      "indonesian": "“Aduhai, duka besar menimpa tanah Akhaia! Priamos dan putra-putra Priamos tentu akan bergembira, dan orang Troia lainnya akan sangat bersukacita dalam hati, jika mereka mendengar semua ini tentang kalian berdua yang bertengkar—kalian yang unggul di antara orang Danaoi dalam nasihat dan dalam berperang. Tetapi menurutlah; kalian berdua lebih muda dariku. Dahulu aku pernah bergaul dengan orang-orang yang bahkan lebih gagah daripada kalian, dan mereka tidak pernah meremehkanku."
+    },
+    {
+      "id": "IL-1.27",
+      "speaker": "Nestor (baris 262-274)",
+      "english": "οὐ γάρ πω τοίους ἴδον ἀνέρας οὐδὲ ἴδωμαι,\nοἷον Πειρίθοόν τε Δρύαντά τε ποιμένα λαῶν\nΚαινέα τʼ Ἐξάδιόν τε καὶ ἀντίθεον Πολύφημον\nΘησέα τʼ Αἰγεΐδην, ἐπιείκελον ἀθανάτοισιν·\nκάρτιστοι δὴ κεῖνοι ἐπιχθονίων τράφεν ἀνδρῶν·\nκάρτιστοι μὲν ἔσαν καὶ καρτίστοις ἐμάχοντο\nφηρσὶν ὀρεσκῴοισι καὶ ἐκπάγλως ἀπόλεσσαν.\nκαὶ μὲν τοῖσιν ἐγὼ μεθομίλεον ἐκ Πύλου ἐλθὼν\nτηλόθεν ἐξ ἀπίης γαίης· καλέσαντο γὰρ αὐτοί·\nκαὶ μαχόμην κατʼ ἔμʼ αὐτὸν ἐγώ· κείνοισι δʼ ἂν οὔ τις\nτῶν οἳ νῦν βροτοί εἰσιν ἐπιχθόνιοι μαχέοιτο·\nκαὶ μέν μευ βουλέων ξύνιεν πείθοντό τε μύθῳ·\nἀλλὰ πίθεσθε καὶ ὔμμες, ἐπεὶ πείθεσθαι ἄμεινον·",
+      "indonesian": "Aku belum pernah melihat dan tidak akan melihat orang-orang seperti Peirithoos dan Dryas gembala rakyat, Kaineus, Eksadios, dan Polyphemos yang setara dewa, serta Theseus putra Aigeus yang menyerupai para abadi. Mereka adalah yang terkuat di antara manusia yang dibesarkan di bumi; mereka sangat kuat dan berperang melawan makhluk-makhluk sangat kuat, binatang buas penghuni gunung, dan membinasakannya dengan dahsyat. Aku pun bergaul dengan mereka setelah datang dari Pylos, dari tanah yang jauh di seberang; mereka sendiri memanggilku. Aku berperang menurut kekuatanku sendiri; tak seorang pun manusia fana di bumi sekarang dapat berperang melawan mereka. Namun mereka mendengarkan nasihatku dan menaati perkataanku. Maka menurutlah juga kalian, karena menaati itu lebih baik."
+    },
+    {
+      "id": "IL-1.28",
+      "speaker": "Nestor (baris 275-284)",
+      "english": "μήτε σὺ τόνδʼ ἀγαθός περ ἐὼν ἀποαίρεο κούρην,\nἀλλʼ ἔα ὥς οἱ πρῶτα δόσαν γέρας υἷες Ἀχαιῶν·\nμήτε σὺ Πηλείδη ἔθελʼ ἐριζέμεναι βασιλῆϊ\nἀντιβίην, ἐπεὶ οὔ ποθʼ ὁμοίης ἔμμορε τιμῆς\nσκηπτοῦχος βασιλεύς, ᾧ τε Ζεὺς κῦδος ἔδωκεν.\nεἰ δὲ σὺ καρτερός ἐσσι θεὰ δέ σε γείνατο μήτηρ,\nἀλλʼ ὅ γε φέρτερός ἐστιν ἐπεὶ πλεόνεσσιν ἀνάσσει.\nἈτρεΐδη σὺ δὲ παῦε τεὸν μένος· αὐτὰρ ἔγωγε\nλίσσομʼ Ἀχιλλῆϊ μεθέμεν χόλον, ὃς μέγα πᾶσιν\nἕρκος Ἀχαιοῖσιν πέλεται πολέμοιο κακοῖο.",
+      "indonesian": "Janganlah engkau, betapa pun gagahnya, merampas gadis ini darinya, tetapi biarkanlah sebagaimana putra-putra Akhaia mula-mula memberikannya sebagai hadiah kehormatan kepadanya. Dan engkau, putra Peleus, jangan ingin bertengkar melawan raja dengan kekerasan, karena raja pemegang tongkat yang kepadanya Zeus memberikan kemuliaan tidak pernah memperoleh kehormatan yang sama. Jika engkau kuat dan ibumu seorang dewi yang melahirkanmu, ia tetap lebih kuat karena berkuasa atas lebih banyak orang. Putra Atreus, redakan amarahmu; sedangkan aku memohon kepadamu agar melepaskan amarah terhadap Akhilles, yang merupakan benteng besar bagi semua orang Akhaia melawan perang yang jahat.”"
+    },
+    {
+      "id": "IL-1.29",
+      "speaker": "Narator — Agamemnon (baris 285-291)",
+      "english": "τὸν δʼ ἀπαμειβόμενος προσέφη κρείων Ἀγαμέμνων·\nναὶ δὴ ταῦτά γε πάντα γέρον κατὰ μοῖραν ἔειπες·\nἀλλʼ ὅδʼ ἀνὴρ ἐθέλει περὶ πάντων ἔμμεναι ἄλλων,\nπάντων μὲν κρατέειν ἐθέλει, πάντεσσι δʼ ἀνάσσειν,\nπᾶσι δὲ σημαίνειν, ἅ τινʼ οὐ πείσεσθαι ὀΐω·\nεἰ δέ μιν αἰχμητὴν ἔθεσαν θεοὶ αἰὲν ἐόντες\nτοὔνεκά οἱ προθέουσιν ὀνείδεα μυθήσασθαι;",
+      "indonesian": "Kemudian Agamemnon yang berkuasa menjawabnya: “Ya, orang tua, semua yang kaukatakan itu memang tepat. Tetapi orang ini ingin berada di atas semua orang lain; ia ingin menguasai semuanya, memerintah semuanya, dan memberi perintah kepada semuanya—hal yang kurasa tidak akan ditaati oleh seseorang. Jika para dewa yang kekal menjadikannya prajurit tombak, apakah karena itu mereka mengizinkannya mengucapkan celaan?”"
+    },
+    {
+      "id": "IL-1.30",
+      "speaker": "Narator — Akhilles (baris 292-300)",
+      "english": "τὸν δʼ ἄρʼ ὑποβλήδην ἠμείβετο δῖος Ἀχιλλεύς·\nἦ γάρ κεν δειλός τε καὶ οὐτιδανὸς καλεοίμην\nεἰ δὴ σοὶ πᾶν ἔργον ὑπείξομαι ὅττί κεν εἴπῃς·\nἄλλοισιν δὴ ταῦτʼ ἐπιτέλλεο, μὴ γὰρ ἔμοιγε\nσήμαινʼ· οὐ γὰρ ἔγωγʼ ἔτι σοὶ πείσεσθαι ὀΐω.\nἄλλο δέ τοι ἐρέω, σὺ δʼ ἐνὶ φρεσὶ βάλλεο σῇσι·\nχερσὶ μὲν οὔ τοι ἔγωγε μαχήσομαι εἵνεκα κούρης\nοὔτε σοὶ οὔτέ τῳ ἄλλῳ, ἐπεί μʼ ἀφέλεσθέ γε δόντες·\nτῶν δʼ ἄλλων ἅ μοί ἐστι θοῇ παρὰ νηῒ μελαίνῃ",
+      "indonesian": "Akhilles yang cemerlang menyela menjawabnya: “Aku tentu akan disebut pengecut dan tak berarti jika aku mengalah kepadamu dalam segala hal yang kaukatakan. Perintahkanlah hal-hal itu kepada orang lain; jangan memberi perintah kepadaku, karena kurasa aku tidak akan lagi menaatimu. Hal lain kukatakan kepadamu, simpanlah dalam hatimu: aku tidak akan berperang dengan tanganku demi gadis ini melawanmu atau siapa pun, karena kalian telah mengambil kembali apa yang kalian berikan. Adapun barang-barang lain milikku yang ada di dekat kapal hitamku yang cepat—"
+    },
+    {
+      "id": "IL-1.31",
+      "speaker": "Akhilles, lalu narator (baris 301-311)",
+      "english": "τῶν οὐκ ἄν τι φέροις ἀνελὼν ἀέκοντος ἐμεῖο·\nεἰ δʼ ἄγε μὴν πείρησαι ἵνα γνώωσι καὶ οἵδε·\nαἶψά τοι αἷμα κελαινὸν ἐρωήσει περὶ δουρί.\nὣς τώ γʼ ἀντιβίοισι μαχεσσαμένω ἐπέεσσιν\nἀνστήτην, λῦσαν δʼ ἀγορὴν παρὰ νηυσὶν Ἀχαιῶν·\nΠηλεΐδης μὲν ἐπὶ κλισίας καὶ νῆας ἐΐσας\nἤϊε σύν τε Μενοιτιάδῃ καὶ οἷς ἑτάροισιν·\nἈτρεΐδης δʼ ἄρα νῆα θοὴν ἅλα δὲ προέρυσσεν,\nἐν δʼ ἐρέτας ἔκρινεν ἐείκοσιν, ἐς δʼ ἑκατόμβην\nβῆσε θεῷ, ἀνὰ δὲ Χρυσηΐδα καλλιπάρῃον\nεἷσεν ἄγων· ἐν δʼ ἀρχὸς ἔβη πολύμητις Ὀδυσσεύς.",
+      "indonesian": "“Dari semua milikku yang lain itu, tak satu pun akan kauambil dan kaubawa pergi melawan kehendakku. Ayo, cobalah saja, supaya orang-orang ini pun tahu: seketika itu juga darah hitammu akan memancar di sekeliling tombakku.” Demikianlah kedua orang itu, setelah bertengkar dengan kata-kata yang saling melawan, bangkit berdiri dan membubarkan majelis di dekat kapal-kapal orang Akhaia. Putra Peleus pergi ke pondok-pondok dan kapal-kapal yang seimbang, bersama putra Menoitios dan kawan-kawannya sendiri. Adapun putra Atreus menyeret sebuah kapal cepat ke laut, memilih dua puluh pendayung untuknya, menaikkan hekatombe untuk sang dewa, dan membawa naik Khryseis yang berpipi indah — perempuan rampasan itu — lalu mendudukkannya di kapal; Odysseus yang banyak akal naik sebagai pemimpinnya."
+    },
+    {
+      "id": "IL-1.32",
+      "speaker": "Narator, lalu Agamemnon (baris 312-325)",
+      "english": "οἳ μὲν ἔπειτʼ ἀναβάντες ἐπέπλεον ὑγρὰ κέλευθα,\nλαοὺς δʼ Ἀτρεΐδης ἀπολυμαίνεσθαι ἄνωγεν·\nοἳ δʼ ἀπελυμαίνοντο καὶ εἰς ἅλα λύματα βάλλον,\nἕρδον δʼ Ἀπόλλωνι τεληέσσας ἑκατόμβας\nταύρων ἠδʼ αἰγῶν παρὰ θῖνʼ ἁλὸς ἀτρυγέτοιο·\nκνίση δʼ οὐρανὸν ἷκεν ἑλισσομένη περὶ καπνῷ.\nὣς οἳ μὲν τὰ πένοντο κατὰ στρατόν· οὐδʼ Ἀγαμέμνων\nλῆγʼ ἔριδος τὴν πρῶτον ἐπηπείλησʼ Ἀχιλῆϊ,\nἀλλʼ ὅ γε Ταλθύβιόν τε καὶ Εὐρυβάτην προσέειπε,\nτώ οἱ ἔσαν κήρυκε καὶ ὀτρηρὼ θεράποντε·\nἔρχεσθον κλισίην Πηληϊάδεω Ἀχιλῆος·\nχειρὸς ἑλόντʼ ἀγέμεν Βρισηΐδα καλλιπάρῃον·\nεἰ δέ κε μὴ δώῃσιν ἐγὼ δέ κεν αὐτὸς ἕλωμαι\nἐλθὼν σὺν πλεόνεσσι· τό οἱ καὶ ῥίγιον ἔσται.",
+      "indonesian": "Mereka lalu naik ke kapal dan berlayar menempuh jalan-jalan basah laut. Putra Atreus memerintahkan pasukan menyucikan diri; mereka menyucikan diri dan membuang kotoran penyucian ke laut, lalu mempersembahkan hekatombe-hekatombe sempurna berupa banteng dan kambing kepada Apollo di tepi laut yang tak berbuah. Bau lemak bakaran naik ke langit, berputar bersama asap. Demikianlah mereka sibuk dengan hal-hal itu di seluruh perkemahan. Namun Agamemnon tidak menghentikan pertengkaran yang mula-mula ia ancamkan kepada Akhilles; ia berkata kepada Talthybios dan Eurybates, kedua utusan dan pelayan setianya: “Pergilah kalian berdua ke pondok Akhilles putra Peleus. Pegang tangannya dan bawa pergi Briseis yang berpipi indah, perempuan rampasan itu. Jika ia tidak mau menyerahkannya, aku sendiri akan datang mengambilnya dengan orang yang lebih banyak; itu akan lebih pahit baginya.”"
+    },
+    {
+      "id": "IL-1.33",
+      "speaker": "Narator, lalu Akhilles (baris 326-336)",
+      "english": "ὣς εἰπὼν προΐει, κρατερὸν δʼ ἐπὶ μῦθον ἔτελλε·\nτὼ δʼ ἀέκοντε βάτην παρὰ θῖνʼ ἁλὸς ἀτρυγέτοιο,\nΜυρμιδόνων δʼ ἐπί τε κλισίας καὶ νῆας ἱκέσθην,\nτὸν δʼ εὗρον παρά τε κλισίῃ καὶ νηῒ μελαίνῃ\nἥμενον· οὐδʼ ἄρα τώ γε ἰδὼν γήθησεν Ἀχιλλεύς.\nτὼ μὲν ταρβήσαντε καὶ αἰδομένω βασιλῆα\nστήτην, οὐδέ τί μιν προσεφώνεον οὐδʼ ἐρέοντο·\nαὐτὰρ ὃ ἔγνω ᾗσιν ἐνὶ φρεσὶ φώνησέν τε·\nχαίρετε κήρυκες Διὸς ἄγγελοι ἠδὲ καὶ ἀνδρῶν,\nἆσσον ἴτʼ· οὔ τί μοι ὔμμες ἐπαίτιοι ἀλλʼ Ἀγαμέμνων,\nὃ σφῶϊ προΐει Βρισηΐδος εἵνεκα κούρης.",
+      "indonesian": "Setelah berkata demikian, ia menyuruh mereka pergi dan memberi perintah yang keras itu. Kedua orang itu berjalan dengan enggan di sepanjang tepi laut yang tak berbuah, lalu tiba di pondok-pondok dan kapal-kapal orang Myrmidon. Mereka mendapati Akhilles duduk di dekat pondok dan kapal hitamnya; melihat keduanya, Akhilles tidak bergembira. Kedua utusan itu, karena takut dan segan kepada sang raja, berdiri diam; mereka tidak menyapanya dan tidak bertanya apa pun. Tetapi Akhilles mengerti dalam hatinya dan berkata: “Salam, hai para utusan, pesuruh Zeus dan manusia. Mendekatlah. Bukan kalian yang bersalah kepadaku, melainkan Agamemnon, yang menyuruh kalian berdua datang karena gadis rampasan Briseis.”"
+    },
+    {
+      "id": "IL-1.34",
+      "speaker": "Akhilles, lalu narator (baris 337-348)",
+      "english": "ἀλλʼ ἄγε διογενὲς Πατρόκλεες ἔξαγε κούρην\nκαί σφωϊν δὸς ἄγειν· τὼ δʼ αὐτὼ μάρτυροι ἔστων\nπρός τε θεῶν μακάρων πρός τε θνητῶν ἀνθρώπων\nκαὶ πρὸς τοῦ βασιλῆος ἀπηνέος εἴ ποτε δʼ αὖτε\nχρειὼ ἐμεῖο γένηται ἀεικέα λοιγὸν ἀμῦναι\nτοῖς ἄλλοις· ἦ γὰρ ὅ γʼ ὀλοιῇσι φρεσὶ θύει,\nοὐδέ τι οἶδε νοῆσαι ἅμα πρόσσω καὶ ὀπίσσω,\nὅππως οἱ παρὰ νηυσὶ σόοι μαχέοιντο Ἀχαιοί.\nὣς φάτο, Πάτροκλος δὲ φίλῳ ἐπεπείθεθʼ ἑταίρῳ,\nἐκ δʼ ἄγαγε κλισίης Βρισηΐδα καλλιπάρῃον,\nδῶκε δʼ ἄγειν· τὼ δʼ αὖτις ἴτην παρὰ νῆας Ἀχαιῶν·\nἣ δʼ ἀέκουσʼ ἅμα τοῖσι γυνὴ κίεν· αὐτὰρ Ἀχιλλεὺς",
+      "indonesian": "“Tetapi ayo, Patroklos keturunan Zeus, bawalah keluar gadis rampasan itu dan serahkan kepada mereka berdua untuk dibawa pergi. Hendaklah mereka berdua sendiri menjadi saksi di hadapan para dewa yang berbahagia, di hadapan manusia fana, dan di hadapan raja yang kejam itu, apabila kelak aku dibutuhkan lagi untuk menangkis kehancuran yang memalukan dari orang-orang lain. Sungguh, ia mengamuk dengan pikiran yang membawa celaka dan tidak tahu memandang ke depan dan ke belakang sekaligus, agar orang-orang Akhaia dapat berperang dengan selamat di dekat kapal-kapal.” Demikian katanya. Patroklos menaati kawan tersayangnya: ia membawa keluar dari pondok Briseis yang berpipi indah, perempuan rampasan itu, dan menyerahkannya untuk dibawa pergi. Kedua utusan itu kembali berjalan ke kapal-kapal orang Akhaia, dan perempuan itu pergi bersama mereka dengan enggan. Adapun Akhilles —"
+    },
+    {
+      "id": "IL-1.35",
+      "speaker": "Narator, Akhilles berdoa, lalu narator (baris 349-361)",
+      "english": "δακρύσας ἑτάρων ἄφαρ ἕζετο νόσφι λιασθείς,\nθῖνʼ ἔφʼ ἁλὸς πολιῆς, ὁρόων ἐπʼ ἀπείρονα πόντον·\nπολλὰ δὲ μητρὶ φίλῃ ἠρήσατο χεῖρας ὀρεγνύς·\nμῆτερ ἐπεί μʼ ἔτεκές γε μινυνθάδιόν περ ἐόντα,\nτιμήν πέρ μοι ὄφελλεν Ὀλύμπιος ἐγγυαλίξαι\nΖεὺς ὑψιβρεμέτης· νῦν δʼ οὐδέ με τυτθὸν ἔτισεν·\nἦ γάρ μʼ Ἀτρεΐδης εὐρὺ κρείων Ἀγαμέμνων\nἠτίμησεν· ἑλὼν γὰρ ἔχει γέρας αὐτὸς ἀπούρας.\nὣς φάτο δάκρυ χέων, τοῦ δʼ ἔκλυε πότνια μήτηρ\nἡμένη ἐν βένθεσσιν ἁλὸς παρὰ πατρὶ γέροντι·\nκαρπαλίμως δʼ ἀνέδυ πολιῆς ἁλὸς ἠΰτʼ ὀμίχλη,\nκαί ῥα πάροιθʼ αὐτοῖο καθέζετο δάκρυ χέοντος,\nχειρί τέ μιν κατέρεξεν ἔπος τʼ ἔφατʼ ἔκ τʼ ὀνόμαζε·",
+      "indonesian": "— sambil menangis segera duduk menyendiri, menjauh dari kawan-kawannya, di tepi laut kelabu, memandang ke laut yang tak bertepi. Sambil mengulurkan kedua tangan, ia berdoa sungguh-sungguh kepada ibunya tercinta: “Ibu, karena engkau melahirkanku untuk hidup yang singkat, Zeus dari Olympos yang mengguntur di ketinggian sepatutnya menganugerahkan kehormatan kepadaku. Tetapi kini ia tidak menghormatiku sedikit pun. Sungguh, Agamemnon putra Atreus, penguasa yang luas kekuasaannya, telah menghinaku: ia mengambil sendiri hadiah kehormatan rampasanku — Briseis — dan menyimpannya.” Demikian katanya sambil mencucurkan air mata. Ibunya yang mulia mendengarnya ketika duduk di kedalaman laut di sisi ayahnya yang tua. Dengan cepat ia muncul dari laut kelabu bagaikan kabut, lalu duduk di hadapan Akhilles yang sedang menangis, membelainya dengan tangan, berkata, dan menyebut namanya:"
+    },
+    {
+      "id": "IL-1.36",
+      "speaker": "Thetis, lalu Akhilles (baris 362-375)",
+      "english": "τέκνον τί κλαίεις; τί δέ σε φρένας ἵκετο πένθος;\nἐξαύδα, μὴ κεῦθε νόῳ, ἵνα εἴδομεν ἄμφω.\nτὴν δὲ βαρὺ στενάχων προσέφη πόδας ὠκὺς Ἀχιλλεύς·\nοἶσθα· τί ἤ τοι ταῦτα ἰδυίῃ πάντʼ ἀγορεύω;\nᾠχόμεθʼ ἐς Θήβην ἱερὴν πόλιν Ἠετίωνος,\nτὴν δὲ διεπράθομέν τε καὶ ἤγομεν ἐνθάδε πάντα·\nκαὶ τὰ μὲν εὖ δάσσαντο μετὰ σφίσιν υἷες Ἀχαιῶν,\nἐκ δʼ ἕλον Ἀτρεΐδῃ Χρυσηΐδα καλλιπάρῃον.\nΧρύσης δʼ αὖθʼ ἱερεὺς ἑκατηβόλου Ἀπόλλωνος\nἦλθε θοὰς ἐπὶ νῆας Ἀχαιῶν χαλκοχιτώνων\nλυσόμενός τε θύγατρα φέρων τʼ ἀπερείσιʼ ἄποινα,\nστέμματʼ ἔχων ἐν χερσὶν ἑκηβόλου Ἀπόλλωνος\nχρυσέῳ ἀνὰ σκήπτρῳ, καὶ λίσσετο πάντας Ἀχαιούς,\nἈτρεΐδα δὲ μάλιστα δύω κοσμήτορε λαῶν.",
+      "indonesian": "“Anakku, mengapa engkau menangis? Duka apa yang telah sampai ke hatimu? Katakanlah, jangan sembunyikan dalam pikiranmu, supaya kita berdua mengetahuinya.” Sambil mengeluh berat, Akhilles berkaki cepat menjawabnya: “Engkau sudah tahu; mengapa aku harus menceritakan semuanya kepadamu yang sudah mengetahuinya? Kami pergi ke Thebe, kota suci Eetion; kami menjarahnya habis dan membawa semuanya ke sini. Putra-putra orang Akhaia membagi jarahan itu dengan baik di antara mereka, dan memilihkan untuk putra Atreus Khryseis yang berpipi indah, perempuan rampasan itu. Kemudian Khryses, pendeta Apollo sang pemanah jauh, datang ke kapal-kapal cepat orang Akhaia yang berbaju zirah perunggu untuk menebus putrinya, membawa tebusan yang tak terhingga. Di tangannya ia memegang karangan suci Apollo sang pemanah jauh pada tongkat emas, dan ia memohon kepada semua orang Akhaia, terutama kepada kedua putra Atreus, para pengatur pasukan.”"
+    },
+    {
+      "id": "IL-1.37",
+      "speaker": "Akhilles (baris 376-388)",
+      "english": "ἔνθʼ ἄλλοι μὲν πάντες ἐπευφήμησαν Ἀχαιοὶ\nαἰδεῖσθαί θʼ ἱερῆα καὶ ἀγλαὰ δέχθαι ἄποινα·\nἀλλʼ οὐκ Ἀτρεΐδῃ Ἀγαμέμνονι ἥνδανε θυμῷ,\nἀλλὰ κακῶς ἀφίει, κρατερὸν δʼ ἐπὶ μῦθον ἔτελλε·\nχωόμενος δʼ ὁ γέρων πάλιν ᾤχετο· τοῖο δʼ Ἀπόλλων\nεὐξαμένου ἤκουσεν, ἐπεὶ μάλα οἱ φίλος ἦεν,\nἧκε δʼ ἐπʼ Ἀργείοισι κακὸν βέλος· οἳ δέ νυ λαοὶ\nθνῇσκον ἐπασσύτεροι, τὰ δʼ ἐπῴχετο κῆλα θεοῖο\nπάντῃ ἀνὰ στρατὸν εὐρὺν Ἀχαιῶν· ἄμμι δὲ μάντις\nεὖ εἰδὼς ἀγόρευε θεοπροπίας ἑκάτοιο.\nαὐτίκʼ ἐγὼ πρῶτος κελόμην θεὸν ἱλάσκεσθαι·\nἈτρεΐωνα δʼ ἔπειτα χόλος λάβεν, αἶψα δʼ ἀναστὰς\nἠπείλησεν μῦθον ὃ δὴ τετελεσμένος ἐστί·",
+      "indonesian": "“Saat itu semua orang Akhaia yang lain menyetujui dengan sorak agar pendeta itu dihormati dan tebusan yang gemilang diterima. Tetapi hal itu tidak berkenan di hati Agamemnon putra Atreus; ia mengusirnya dengan kasar dan memberi perintah yang keras. Orang tua itu pulang dalam keadaan marah. Apollo mendengar doanya, karena ia sangat dikasihi sang dewa, lalu melepaskan panah celaka ke arah orang-orang Argeia. Pasukan pun mati bertumpuk-tumpuk, dan panah-panah sang dewa meluncur ke mana-mana di seluruh perkemahan luas orang Akhaia. Kepada kami, seorang peramal yang mengetahui dengan baik menyampaikan ramalan sang pemanah jauh. Segera aku yang pertama menganjurkan agar dewa itu ditenangkan. Kemudian kemarahan menguasai putra Atreus; ia segera bangkit dan mengancamkan perkataan yang kini telah terlaksana.”"
+    },
+    {
+      "id": "IL-1.38",
+      "speaker": "Akhilles (baris 389-400)",
+      "english": "τὴν μὲν γὰρ σὺν νηῒ θοῇ ἑλίκωπες Ἀχαιοὶ\nἐς Χρύσην πέμπουσιν, ἄγουσι δὲ δῶρα ἄνακτι·\nτὴν δὲ νέον κλισίηθεν ἔβαν κήρυκες ἄγοντες\nκούρην Βρισῆος τήν μοι δόσαν υἷες Ἀχαιῶν.\nἀλλὰ σὺ εἰ δύνασαί γε περίσχεο παιδὸς ἑῆος·\nἐλθοῦσʼ Οὔλυμπον δὲ Δία λίσαι, εἴ ποτε δή τι\nἢ ἔπει ὤνησας κραδίην Διὸς ἠὲ καὶ ἔργῳ.\nπολλάκι γάρ σεο πατρὸς ἐνὶ μεγάροισιν ἄκουσα\nεὐχομένης ὅτʼ ἔφησθα κελαινεφέϊ Κρονίωνι\nοἴη ἐν ἀθανάτοισιν ἀεικέα λοιγὸν ἀμῦναι,\nὁππότε μιν ξυνδῆσαι Ὀλύμπιοι ἤθελον ἄλλοι\nἭρη τʼ ἠδὲ Ποσειδάων καὶ Παλλὰς Ἀθήνη·",
+      "indonesian": "“Sebab perempuan rampasan yang satu, Khryseis, kini dikirim orang-orang Akhaia bermata cemerlang dengan kapal cepat ke Khryse, dan mereka membawa persembahan kepada sang dewa penguasa. Sedangkan perempuan rampasan yang lain baru saja dibawa pergi para utusan dari pondokku: gadis Briseis, putri Briseus, yang diberikan putra-putra orang Akhaia kepadaku sebagai hadiah kehormatan. Tetapi engkau, jika engkau sanggup, lindungilah anakmu ini. Pergilah ke Olympos dan mohonlah kepada Zeus, jika engkau pernah menolong hati Zeus dengan perkataan atau perbuatan. Sebab sering kudengar engkau di istana ayahku membanggakan diri, ketika engkau berkata bahwa engkau sendirilah di antara para dewa abadi yang menangkis kehancuran yang memalukan dari Kronion yang berawan gelap, ketika para dewa Olympos lain hendak mengikatnya: Hera, Poseidon, dan Pallas Athena.”"
+    },
+    {
+      "id": "IL-1.39",
+      "speaker": "Akhilles (baris 401-412)",
+      "english": "ἀλλὰ σὺ τόν γʼ ἐλθοῦσα θεὰ ὑπελύσαο δεσμῶν,\nὦχʼ ἑκατόγχειρον καλέσασʼ ἐς μακρὸν Ὄλυμπον,\nὃν Βριάρεων καλέουσι θεοί, ἄνδρες δέ τε πάντες\nΑἰγαίωνʼ, ὃ γὰρ αὖτε βίην οὗ πατρὸς ἀμείνων·\nὅς ῥα παρὰ Κρονίωνι καθέζετο κύδεϊ γαίων·\nτὸν καὶ ὑπέδεισαν μάκαρες θεοὶ οὐδʼ ἔτʼ ἔδησαν.\nτῶν νῦν μιν μνήσασα παρέζεο καὶ λαβὲ γούνων\nαἴ κέν πως ἐθέλῃσιν ἐπὶ Τρώεσσιν ἀρῆξαι,\nτοὺς δὲ κατὰ πρύμνας τε καὶ ἀμφʼ ἅλα ἔλσαι Ἀχαιοὺς\nκτεινομένους, ἵνα πάντες ἐπαύρωνται βασιλῆος,\nγνῷ δὲ καὶ Ἀτρεΐδης εὐρὺ κρείων Ἀγαμέμνων\nἣν ἄτην ὅ τʼ ἄριστον Ἀχαιῶν οὐδὲν ἔτισεν.",
+      "indonesian": "“Tetapi engkau, wahai dewi, datang dan melepaskannya dari belenggu, dengan cepat memanggil ke Olympos yang tinggi makhluk berlengan seratus, yang disebut Briareos oleh para dewa dan Aigaion oleh semua manusia; ia bahkan lebih kuat daripada ayahnya. Ia duduk di sisi Kronion sambil membanggakan kemuliaannya, dan para dewa yang berbahagia pun takut kepadanya serta tidak jadi mengikat Zeus. Ingatkanlah Zeus akan hal-hal itu sekarang; duduklah di sisinya dan peganglah lututnya, barangkali ia mau menolong orang-orang Troia dan mendesak orang-orang Akhaia ke buritan kapal dan ke sekeliling laut sementara mereka dibunuh, supaya semua orang merasakan akibat perbuatan raja mereka, dan Agamemnon putra Atreus, penguasa yang luas kekuasaannya, menyadari kebodohan membutakannya karena tidak menghormati orang terbaik di antara orang-orang Akhaia sedikit pun.”"
+    },
+    {
+      "id": "IL-1.40",
+      "speaker": "Narator, lalu Thetis (baris 413-427)",
+      "english": "τὸν δʼ ἠμείβετʼ ἔπειτα Θέτις κατὰ δάκρυ χέουσα·\nὤ μοι τέκνον ἐμόν, τί νύ σʼ ἔτρεφον αἰνὰ τεκοῦσα;\nαἴθʼ ὄφελες παρὰ νηυσὶν ἀδάκρυτος καὶ ἀπήμων\nἧσθαι, ἐπεί νύ τοι αἶσα μίνυνθά περ οὔ τι μάλα δήν·\nνῦν δʼ ἅμα τʼ ὠκύμορος καὶ ὀϊζυρὸς περὶ πάντων\nἔπλεο· τώ σε κακῇ αἴσῃ τέκον ἐν μεγάροισι.\nτοῦτο δέ τοι ἐρέουσα ἔπος Διὶ τερπικεραύνῳ\nεἶμʼ αὐτὴ πρὸς Ὄλυμπον ἀγάννιφον αἴ κε πίθηται.\nἀλλὰ σὺ μὲν νῦν νηυσὶ παρήμενος ὠκυπόροισι\nμήνιʼ Ἀχαιοῖσιν, πολέμου δʼ ἀποπαύεο πάμπαν·\nΖεὺς γὰρ ἐς Ὠκεανὸν μετʼ ἀμύμονας Αἰθιοπῆας\nχθιζὸς ἔβη κατὰ δαῖτα, θεοὶ δʼ ἅμα πάντες ἕποντο·\nδωδεκάτῃ δέ τοι αὖτις ἐλεύσεται Οὔλυμπον δέ,\nκαὶ τότʼ ἔπειτά τοι εἶμι Διὸς ποτὶ χαλκοβατὲς δῶ,\nκαί μιν γουνάσομαι καί μιν πείσεσθαι ὀΐω.",
+      "indonesian": "Kemudian Thetis menjawabnya sambil mencucurkan air mata: “Celakalah aku, anakku! Mengapa aku membesarkanmu setelah melahirkanmu untuk penderitaan? Seandainya engkau dapat duduk di dekat kapal-kapal tanpa air mata dan tanpa kesusahan, karena takdirmu singkat dan tidak lama. Tetapi kini engkau sekaligus cepat mati dan paling menderita di antara semua orang; maka dengan takdir buruk kulahirkan engkau di istana. Aku sendiri akan pergi ke Olympos yang bersalju lebat untuk menyampaikan perkataan ini kepada Zeus yang bergembira dalam petir, barangkali ia mau menurut. Tetapi engkau sekarang tinggallah di dekat kapal-kapal yang cepat berlayar, teruslah murka kepada orang-orang Akhaia, dan berhentilah sama sekali dari perang. Sebab kemarin Zeus pergi ke Okeanos untuk menghadiri perjamuan di tengah orang-orang Aithiopes yang tak bercela, dan semua dewa mengikutinya. Pada hari kedua belas ia akan kembali ke Olympos; saat itulah aku akan pergi untukmu ke rumah Zeus yang berlantai perunggu, memohon sambil memegang lututnya, dan aku kira ia akan menurut.”"
+    },
+    {
+      "id": "IL-1.41",
+      "speaker": "Narator (baris 428-441)",
+      "english": "ὣς ἄρα φωνήσασʼ ἀπεβήσετο, τὸν δὲ λίπʼ αὐτοῦ\nχωόμενον κατὰ θυμὸν ἐϋζώνοιο γυναικὸς\nτήν ῥα βίῃ ἀέκοντος ἀπηύρων· αὐτὰρ Ὀδυσσεὺς\nἐς Χρύσην ἵκανεν ἄγων ἱερὴν ἑκατόμβην.\nοἳ δʼ ὅτε δὴ λιμένος πολυβενθέος ἐντὸς ἵκοντο\nἱστία μὲν στείλαντο, θέσαν δʼ ἐν νηῒ μελαίνῃ,\nἱστὸν δʼ ἱστοδόκῃ πέλασαν προτόνοισιν ὑφέντες\nκαρπαλίμως, τὴν δʼ εἰς ὅρμον προέρεσσαν ἐρετμοῖς.\nἐκ δʼ εὐνὰς ἔβαλον, κατὰ δὲ πρυμνήσιʼ ἔδησαν·\nἐκ δὲ καὶ αὐτοὶ βαῖνον ἐπὶ ῥηγμῖνι θαλάσσης,\nἐκ δὲ ἑκατόμβην βῆσαν ἑκηβόλῳ Ἀπόλλωνι·\nἐκ δὲ Χρυσηῒς νηὸς βῆ ποντοπόροιο.\nτὴν μὲν ἔπειτʼ ἐπὶ βωμὸν ἄγων πολύμητις Ὀδυσσεὺς\nπατρὶ φίλῳ ἐν χερσὶ τίθει καί μιν προσέειπεν·",
+      "indonesian": "Setelah berkata demikian, Thetis pergi dan meninggalkan Akhilles di sana, marah dalam hatinya karena perempuan rampasan berikat pinggang indah itu — Briseis — yang dirampas darinya dengan paksa melawan kehendaknya. Sementara itu Odysseus tiba di Khryse membawa hekatombe suci. Ketika mereka masuk ke dalam pelabuhan yang dalam, mereka menggulung layar dan meletakkannya di kapal hitam, menurunkan tiang layar ke penyangganya dengan melonggarkan tali-tali penopang dengan cepat, lalu mendayung kapal ke tempat berlabuh. Mereka membuang batu jangkar dan mengikatkan tali buritan; mereka sendiri turun ke tepi laut, menurunkan hekatombe untuk Apollo sang pemanah jauh, dan Khryseis, perempuan rampasan itu, turun dari kapal yang mengarungi laut. Odysseus yang banyak akal membawanya ke altar, menyerahkannya ke tangan ayahnya tercinta, dan berkata kepadanya:"
+    },
+    {
+      "id": "IL-1.42",
+      "speaker": "Odysseus, lalu narator (baris 442-450)",
+      "english": "ὦ Χρύση, πρό μʼ ἔπεμψεν ἄναξ ἀνδρῶν Ἀγαμέμνων\nπαῖδά τε σοὶ ἀγέμεν, Φοίβῳ θʼ ἱερὴν ἑκατόμβην\nῥέξαι ὑπὲρ Δαναῶν ὄφρʼ ἱλασόμεσθα ἄνακτα,\nὃς νῦν Ἀργείοισι πολύστονα κήδεʼ ἐφῆκεν.\nὣς εἰπὼν ἐν χερσὶ τίθει, ὃ δὲ δέξατο χαίρων\nπαῖδα φίλην· τοὶ δʼ ὦκα θεῷ ἱερὴν ἑκατόμβην\nἑξείης ἔστησαν ἐΰδμητον περὶ βωμόν,\nχερνίψαντο δʼ ἔπειτα καὶ οὐλοχύτας ἀνέλοντο.\nτοῖσιν δὲ Χρύσης μεγάλʼ εὔχετο χεῖρας ἀνασχών·",
+      "indonesian": "“Wahai Khryses, Agamemnon, penguasa manusia, menyuruhku membawa putrimu kepadamu — Khryseis, perempuan rampasan yang kini dikembalikan — dan mempersembahkan hekatombe suci kepada Phoibos demi orang-orang Danaoi, supaya kita menenangkan sang dewa penguasa yang kini telah menimpakan kesusahan yang banyak ratapannya kepada orang-orang Argeia.” Setelah berkata demikian, ia menyerahkan Khryseis ke tangan ayahnya, dan Khryses menerimanya dengan gembira, putrinya tercinta. Mereka segera menempatkan hekatombe suci untuk sang dewa berderet mengelilingi altar yang dibangun dengan baik; kemudian mereka membasuh tangan dengan air suci dan mengambil biji-biji jelai untuk ditaburkan. Di tengah mereka, Khryses berdoa dengan suara nyaring sambil mengangkat kedua tangan:"
+    },
+    {
+      "id": "IL-1.43",
+      "speaker": "Khryses (baris 451-456)",
+      "english": "κλῦθί μευ ἀργυρότοξʼ, ὃς Χρύσην ἀμφιβέβηκας\nΚίλλαν τε ζαθέην Τενέδοιό τε ἶφι ἀνάσσεις·\nἦ μὲν δή ποτʼ ἐμεῦ πάρος ἔκλυες εὐξαμένοιο,\nτίμησας μὲν ἐμέ, μέγα δʼ ἴψαο λαὸν Ἀχαιῶν·\nἠδʼ ἔτι καὶ νῦν μοι τόδʼ ἐπικρήηνον ἐέλδωρ·\nἤδη νῦν Δαναοῖσιν ἀεικέα λοιγὸν ἄμυνον.",
+      "indonesian": "“Dengarkanlah aku, dewa berbusur perak, engkau yang melindungi Khryse dan Killa yang sangat suci serta memerintah Tenedos dengan kekuatanmu. Sungguh, dahulu engkau telah mendengarkan doaku: engkau menghormatiku dan menimpakan pukulan besar atas pasukan Akhaia. Sekarang pun kabulkanlah lagi permintaanku ini: jauhkanlah sekarang juga wabah yang keji ini dari orang-orang Danaoi.”"
+    },
+    {
+      "id": "IL-1.44",
+      "speaker": "Narator (baris 457-466)",
+      "english": "ὣς ἔφατʼ εὐχόμενος, τοῦ δʼ ἔκλυε Φοῖβος Ἀπόλλων.\nαὐτὰρ ἐπεί ῥʼ εὔξαντο καὶ οὐλοχύτας προβάλοντο,\nαὐέρυσαν μὲν πρῶτα καὶ ἔσφαξαν καὶ ἔδειραν,\nμηρούς τʼ ἐξέταμον κατά τε κνίσῃ ἐκάλυψαν\nδίπτυχα ποιήσαντες, ἐπʼ αὐτῶν δʼ ὠμοθέτησαν·\nκαῖε δʼ ἐπὶ σχίζῃς ὁ γέρων, ἐπὶ δʼ αἴθοπα οἶνον\nλεῖβε· νέοι δὲ παρʼ αὐτὸν ἔχον πεμπώβολα χερσίν.\nαὐτὰρ ἐπεὶ κατὰ μῆρε κάη καὶ σπλάγχνα πάσαντο,\nμίστυλλόν τʼ ἄρα τἆλλα καὶ ἀμφʼ ὀβελοῖσιν ἔπειραν,\nὤπτησάν τε περιφραδέως, ἐρύσαντό τε πάντα.",
+      "indonesian": "Demikian ia berdoa, dan Phoibos Apollo mendengarkannya. Setelah mereka berdoa dan menaburkan jelai kurban, mula-mula mereka menarik kepala hewan-hewan itu ke belakang, menyembelihnya, dan mengulitinya. Mereka memotong paha-pahanya, membungkusnya dengan lemak berlapis dua, lalu meletakkan potongan daging mentah di atasnya. Orang tua itu membakarnya di atas belahan kayu sambil menuangkan anggur berkilau di atasnya, sedangkan para pemuda di sisinya memegang garpu bermata lima. Setelah paha-paha itu terbakar dan mereka mencicipi jeroannya, sisa daging dipotong kecil-kecil, ditusukkan pada tusukan-tusukan, dipanggang dengan cermat, lalu semuanya ditarik turun."
+    },
+    {
+      "id": "IL-1.45",
+      "speaker": "Narator (baris 467-474)",
+      "english": "αὐτὰρ ἐπεὶ παύσαντο πόνου τετύκοντό τε δαῖτα\nδαίνυντʼ, οὐδέ τι θυμὸς ἐδεύετο δαιτὸς ἐΐσης.\nαὐτὰρ ἐπεὶ πόσιος καὶ ἐδητύος ἐξ ἔρον ἕντο,\nκοῦροι μὲν κρητῆρας ἐπεστέψαντο ποτοῖο,\nνώμησαν δʼ ἄρα πᾶσιν ἐπαρξάμενοι δεπάεσσιν·\nοἳ δὲ πανημέριοι μολπῇ θεὸν ἱλάσκοντο\nκαλὸν ἀείδοντες παιήονα κοῦροι Ἀχαιῶν\nμέλποντες ἑκάεργον· ὃ δὲ φρένα τέρπετʼ ἀκούων.",
+      "indonesian": "Setelah berhenti bekerja dan menyiapkan perjamuan, mereka makan; hati mereka tidak kekurangan bagian perjamuan yang setara. Setelah mereka menghilangkan hasrat makan dan minum, para pemuda mengisi penuh mangkuk-mangkuk pencampur dengan minuman dan membagikannya kepada semua orang, sesudah menuangkan persembahan awal ke dalam cawan-cawan. Sepanjang hari para pemuda Akhaia menenangkan sang dewa dengan nyanyian, menyanyikan paian yang indah dan memuji sang penembak jauh; ia pun bergembira dalam hatinya mendengarkan mereka."
+    },
+    {
+      "id": "IL-1.46",
+      "speaker": "Narator (baris 475-483)",
+      "english": "ἦμος δʼ ἠέλιος κατέδυ καὶ ἐπὶ κνέφας ἦλθε,\nδὴ τότε κοιμήσαντο παρὰ πρυμνήσια νηός·\nἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,\nκαὶ τότʼ ἔπειτʼ ἀνάγοντο μετὰ στρατὸν εὐρὺν Ἀχαιῶν·\nτοῖσιν δʼ ἴκμενον οὖρον ἵει ἑκάεργος Ἀπόλλων·\nοἳ δʼ ἱστὸν στήσαντʼ ἀνά θʼ ἱστία λευκὰ πέτασσαν,\nἐν δʼ ἄνεμος πρῆσεν μέσον ἱστίον, ἀμφὶ δὲ κῦμα\nστείρῃ πορφύρεον μεγάλʼ ἴαχε νηὸς ἰούσης·\nἣ δʼ ἔθεεν κατὰ κῦμα διαπρήσσουσα κέλευθον.",
+      "indonesian": "Ketika matahari terbenam dan kegelapan tiba, mereka tidur di dekat tali-tali buritan kapal. Ketika Eos yang lahir pagi dan berjari mawar muncul, mereka berlayar kembali menuju perkemahan luas Akhaia. Apollo sang penembak jauh mengirimkan angin buritan yang menguntungkan bagi mereka; mereka menegakkan tiang dan membentangkan layar putih. Angin menggembungkan bagian tengah layar, dan ombak ungu gelap berderu keras di sekeliling lunas kapal yang melaju. Kapal itu meluncur di atas ombak, menempuh jalannya."
+    },
+    {
+      "id": "IL-1.47",
+      "speaker": "Narator (baris 484-492)",
+      "english": "αὐτὰρ ἐπεί ῥʼ ἵκοντο κατὰ στρατὸν εὐρὺν Ἀχαιῶν,\nνῆα μὲν οἵ γε μέλαιναν ἐπʼ ἠπείροιο ἔρυσσαν\nὑψοῦ ἐπὶ ψαμάθοις, ὑπὸ δʼ ἕρματα μακρὰ τάνυσσαν·\nαὐτοὶ δʼ ἐσκίδναντο κατὰ κλισίας τε νέας τε.\nαὐτὰρ ὃ μήνιε νηυσὶ παρήμενος ὠκυπόροισι\nδιογενὴς Πηλῆος υἱὸς πόδας ὠκὺς Ἀχιλλεύς·\nοὔτέ ποτʼ εἰς ἀγορὴν πωλέσκετο κυδιάνειραν\nοὔτέ ποτʼ ἐς πόλεμον, ἀλλὰ φθινύθεσκε φίλον κῆρ\nαὖθι μένων, ποθέεσκε δʼ ἀϋτήν τε πτόλεμόν τε.",
+      "indonesian": "Setiba di perkemahan luas Akhaia, mereka menarik kapal hitam ke daratan, tinggi di atas pasir, dan memasang penopang-penopang panjang di bawahnya. Mereka sendiri berpencar ke pondok-pondok dan kapal masing-masing. Tetapi Akhilles, putra Peleus keturunan dewa, yang berkaki cepat, terus memendam murka sambil duduk di dekat kapal-kapalnya yang cepat. Ia tidak pernah pergi ke majelis yang memberi kemuliaan kepada orang, juga tidak ke pertempuran; ia menggerogoti hatinya sendiri sambil tinggal di sana, merindukan teriakan perang dan pertempuran."
+    },
+    {
+      "id": "IL-1.48",
+      "speaker": "Narator (baris 493-502)",
+      "english": "ἀλλʼ ὅτε δή ῥʼ ἐκ τοῖο δυωδεκάτη γένετʼ ἠώς,\nκαὶ τότε δὴ πρὸς Ὄλυμπον ἴσαν θεοὶ αἰὲν ἐόντες\nπάντες ἅμα, Ζεὺς δʼ ἦρχε· Θέτις δʼ οὐ λήθετʼ ἐφετμέων\nπαιδὸς ἑοῦ, ἀλλʼ ἥ γʼ ἀνεδύσετο κῦμα θαλάσσης.\nἠερίη δʼ ἀνέβη μέγαν οὐρανὸν Οὔλυμπόν τε.\nεὗρεν δʼ εὐρύοπα Κρονίδην ἄτερ ἥμενον ἄλλων\nἀκροτάτῃ κορυφῇ πολυδειράδος Οὐλύμποιο·\nκαί ῥα πάροιθʼ αὐτοῖο καθέζετο, καὶ λάβε γούνων\nσκαιῇ, δεξιτερῇ δʼ ἄρʼ ὑπʼ ἀνθερεῶνος ἑλοῦσα\nλισσομένη προσέειπε Δία Κρονίωνα ἄνακτα·",
+      "indonesian": "Tetapi ketika fajar kedua belas sejak peristiwa itu tiba, para dewa yang hidup selamanya pergi bersama-sama ke Olympos, dipimpin oleh Zeus. Thetis tidak melupakan pesan putranya; ia bangkit dari ombak laut dan pada pagi hari naik ke langit yang luas dan ke Olympos. Ia mendapati putra Kronos yang berpandangan jauh duduk terpisah dari yang lain di puncak tertinggi Olympos yang banyak punggungnya. Ia duduk di hadapannya, memegang lututnya dengan tangan kiri dan dengan tangan kanan memegang dagunya, lalu memohon kepada Zeus putra Kronos, sang raja:"
+    },
+    {
+      "id": "IL-1.49",
+      "speaker": "Thetis (baris 503-510)",
+      "english": "Ζεῦ πάτερ εἴ ποτε δή σε μετʼ ἀθανάτοισιν ὄνησα\nἢ ἔπει ἢ ἔργῳ, τόδε μοι κρήηνον ἐέλδωρ·\nτίμησόν μοι υἱὸν ὃς ὠκυμορώτατος ἄλλων\nἔπλετʼ· ἀτάρ μιν νῦν γε ἄναξ ἀνδρῶν Ἀγαμέμνων\nἠτίμησεν· ἑλὼν γὰρ ἔχει γέρας αὐτὸς ἀπούρας.\nἀλλὰ σύ πέρ μιν τῖσον Ὀλύμπιε μητίετα Ζεῦ·\nτόφρα δʼ ἐπὶ Τρώεσσι τίθει κράτος ὄφρʼ ἂν Ἀχαιοὶ\nυἱὸν ἐμὸν τίσωσιν ὀφέλλωσίν τέ ἑ τιμῇ.",
+      "indonesian": "“Zeus, Bapa, jika pernah aku menolongmu di antara para abadi, dengan kata atau perbuatan, kabulkanlah permintaanku ini. Muliakanlah putraku, yang umurnya paling pendek di antara semua orang; kini Agamemnon, raja manusia, telah menghinanya, sebab ia merebut dan menahan hadiah kehormatannya. Engkau sendiri, Zeus Olimpia yang bijaksana, pulihkanlah kehormatannya; sementara itu berikanlah keunggulan kepada orang-orang Troia, sampai Akhaia menghormati putraku dan menambah kehormatannya.”"
+    },
+    {
+      "id": "IL-1.50",
+      "speaker": "Narator dan Thetis (baris 511-516)",
+      "english": "ὣς φάτο· τὴν δʼ οὔ τι προσέφη νεφεληγερέτα Ζεύς,\nἀλλʼ ἀκέων δὴν ἧστο· Θέτις δʼ ὡς ἥψατο γούνων\nὣς ἔχετʼ ἐμπεφυυῖα, καὶ εἴρετο δεύτερον αὖτις·\nνημερτὲς μὲν δή μοι ὑπόσχεο καὶ κατάνευσον\nἢ ἀπόειπʼ, ἐπεὶ οὔ τοι ἔπι δέος, ὄφρʼ ἐῢ εἰδέω\nὅσσον ἐγὼ μετὰ πᾶσιν ἀτιμοτάτη θεός εἰμι.",
+      "indonesian": "Demikian katanya; Zeus pengumpul awan tidak menjawabnya, melainkan duduk lama dalam diam. Sebagaimana Thetis memegang lututnya, demikian ia tetap melekat, lalu bertanya lagi untuk kedua kalinya: “Berjanjilah dengan sungguh dan anggukkanlah kepalamu kepadaku, atau tolaklah—sebab tidak ada ketakutan yang menahanmu—agar aku tahu betapa aku adalah dewi yang paling tidak dihormati di antara semuanya.”"
+    },
+    {
+      "id": "IL-1.51",
+      "speaker": "Zeus (baris 517-527)",
+      "english": "τὴν δὲ μέγʼ ὀχθήσας προσέφη νεφεληγερέτα Ζεύς·\nἦ δὴ λοίγια ἔργʼ ὅ τέ μʼ ἐχθοδοπῆσαι ἐφήσεις\nἭρῃ ὅτʼ ἄν μʼ ἐρέθῃσιν ὀνειδείοις ἐπέεσσιν·\nἣ δὲ καὶ αὔτως μʼ αἰεὶ ἐν ἀθανάτοισι θεοῖσι\nνεικεῖ, καί τέ μέ φησι μάχῃ Τρώεσσιν ἀρήγειν.\nἀλλὰ σὺ μὲν νῦν αὖτις ἀπόστιχε μή τι νοήσῃ\nἭρη· ἐμοὶ δέ κε ταῦτα μελήσεται ὄφρα τελέσσω·\nεἰ δʼ ἄγε τοι κεφαλῇ κατανεύσομαι ὄφρα πεποίθῃς·\nτοῦτο γὰρ ἐξ ἐμέθεν γε μετʼ ἀθανάτοισι μέγιστον\nτέκμωρ· οὐ γὰρ ἐμὸν παλινάγρετον οὐδʼ ἀπατηλὸν\nοὐδʼ ἀτελεύτητον ὅ τί κεν κεφαλῇ κατανεύσω.",
+      "indonesian": "Zeus pengumpul awan menjawabnya dengan keluhan besar: “Sungguh, ini perbuatan yang menyusahkan, karena engkau akan membuatku bermusuhan dengan Hera apabila ia memprovokasiku dengan kata-kata celaan. Ia selalu mencelaku di antara dewa-dewa abadi dan berkata bahwa aku menolong orang-orang Troia dalam pertempuran. Sekarang pergilah kembali agar Hera tidak mengetahuinya; urusan ini akan menjadi perhatianku sampai kupenuhi. Baiklah, aku akan menganggukkan kepala kepadamu agar engkau percaya. Di antara para abadi, inilah tanda terbesar dariku: apa pun yang kuanggukkan dengan kepala tidak dapat ditarik kembali, tidak menipu, dan tidak gagal terlaksana.”"
+    },
+    {
+      "id": "IL-1.52",
+      "speaker": "Narator (baris 528-538)",
+      "english": "ἦ καὶ κυανέῃσιν ἐπʼ ὀφρύσι νεῦσε Κρονίων·\nἀμβρόσιαι δʼ ἄρα χαῖται ἐπερρώσαντο ἄνακτος\nκρατὸς ἀπʼ ἀθανάτοιο· μέγαν δʼ ἐλέλιξεν Ὄλυμπον.\nτώ γʼ ὣς βουλεύσαντε διέτμαγεν· ἣ μὲν ἔπειτα\nεἰς ἅλα ἆλτο βαθεῖαν ἀπʼ αἰγλήεντος Ὀλύμπου,\nΖεὺς δὲ ἑὸν πρὸς δῶμα· θεοὶ δʼ ἅμα πάντες ἀνέσταν\nἐξ ἑδέων σφοῦ πατρὸς ἐναντίον· οὐδέ τις ἔτλη\nμεῖναι ἐπερχόμενον, ἀλλʼ ἀντίοι ἔσταν ἅπαντες.\nὣς ὃ μὲν ἔνθα καθέζετʼ ἐπὶ θρόνου· οὐδέ μιν Ἥρη\nἠγνοίησεν ἰδοῦσʼ ὅτι οἱ συμφράσσατο βουλὰς\nἀργυρόπεζα Θέτις θυγάτηρ ἁλίοιο γέροντος.",
+      "indonesian": "Ia berkata demikian, dan putra Kronos mengangguk dengan alisnya yang gelap; rambut ambrosia sang raja tergerai dari kepala abadinya, dan ia mengguncang Olympos yang besar. Setelah berunding demikian, keduanya berpisah: Thetis melompat ke laut yang dalam dari Olympos yang bercahaya, sedangkan Zeus pergi ke rumahnya. Semua dewa serentak bangkit dari tempat duduk mereka menghadapi ayah mereka; tak seorang pun berani tetap duduk ketika ia datang, semuanya berdiri menyambutnya. Demikian ia duduk di takhtanya. Hera melihatnya dan tidak gagal menyadari bahwa Thetis berkaki perak, putri orang tua laut, telah berunding dengannya."
+    },
+    {
+      "id": "IL-1.53",
+      "speaker": "Hera dan Zeus (baris 539-550)",
+      "english": "αὐτίκα κερτομίοισι Δία Κρονίωνα προσηύδα·\nτίς δʼ αὖ τοι δολομῆτα θεῶν συμφράσσατο βουλάς;\nαἰεί τοι φίλον ἐστὶν ἐμεῦ ἀπὸ νόσφιν ἐόντα\nκρυπτάδια φρονέοντα δικαζέμεν· οὐδέ τί πώ μοι\nπρόφρων τέτληκας εἰπεῖν ἔπος ὅττι νοήσῃς.\nτὴν δʼ ἠμείβετʼ ἔπειτα πατὴρ ἀνδρῶν τε θεῶν τε·\nἭρη μὴ δὴ πάντας ἐμοὺς ἐπιέλπεο μύθους\nεἰδήσειν· χαλεποί τοι ἔσοντʼ ἀλόχῳ περ ἐούσῃ·\nἀλλʼ ὃν μέν κʼ ἐπιεικὲς ἀκουέμεν οὔ τις ἔπειτα\nοὔτε θεῶν πρότερος τὸν εἴσεται οὔτʼ ἀνθρώπων·\nὃν δέ κʼ ἐγὼν ἀπάνευθε θεῶν ἐθέλωμι νοῆσαι\nμή τι σὺ ταῦτα ἕκαστα διείρεο μηδὲ μετάλλα.",
+      "indonesian": "Segera Hera menyapa Zeus putra Kronos dengan kata-kata menyindir: “Dewa mana lagi, wahai perancang tipu daya, yang telah berunding denganmu? Engkau selalu senang memutuskan secara rahasia jauh dariku; engkau belum pernah rela memberitahuku dengan terus terang apa yang engkau pikirkan.” Bapa manusia dan dewa menjawab: “Hera, jangan berharap mengetahui semua pikiranku; itu akan sulit bagimu, meski engkau istriku. Apa yang pantas engkau dengar, tak ada dewa atau manusia yang akan mengetahuinya sebelum engkau. Tetapi apa yang ingin kupikirkan terpisah dari para dewa, janganlah engkau tanyakan satu per satu dan jangan selidiki.”"
+    },
+    {
+      "id": "IL-1.54",
+      "speaker": "Hera (baris 551-559)",
+      "english": "τὸν δʼ ἠμείβετʼ ἔπειτα βοῶπις πότνια Ἥρη·\nαἰνότατε Κρονίδη ποῖον τὸν μῦθον ἔειπες;\nκαὶ λίην σε πάρος γʼ οὔτʼ εἴρομαι οὔτε μεταλλῶ,\nἀλλὰ μάλʼ εὔκηλος τὰ φράζεαι ἅσσʼ ἐθέλῃσθα.\nνῦν δʼ αἰνῶς δείδοικα κατὰ φρένα μή σε παρείπῃ\nἀργυρόπεζα Θέτις θυγάτηρ ἁλίοιο γέροντος·\nἠερίη γὰρ σοί γε παρέζετο καὶ λάβε γούνων·\nτῇ σʼ ὀΐω κατανεῦσαι ἐτήτυμον ὡς Ἀχιλῆα\nτιμήσῃς, ὀλέσῃς δὲ πολέας ἐπὶ νηυσὶν Ἀχαιῶν.",
+      "indonesian": "Hera yang agung dan bermata sapi menjawab: “Putra Kronos yang paling mengerikan, kata apa yang kauucapkan? Sungguh, sebelumnya aku tidak bertanya kepadamu atau menyelidikimu; engkau dengan tenang memikirkan apa yang kau kehendaki. Tetapi kini aku sangat takut dalam hati bahwa Thetis berkaki perak, putri orang tua laut, telah membujukmu. Pada pagi hari ia duduk di sisimu dan memegang lututmu. Kurasa engkau telah mengangguk dengan sungguh kepadanya bahwa engkau akan memuliakan Akhilles dan membinasakan banyak orang Akhaia di dekat kapal-kapal mereka.”"
+    },
+    {
+      "id": "IL-1.55",
+      "speaker": "Zeus (baris 560-567)",
+      "english": "τὴν δʼ ἀπαμειβόμενος προσέφη νεφεληγερέτα Ζεύς·\nδαιμονίη αἰεὶ μὲν ὀΐεαι οὐδέ σε λήθω·\nπρῆξαι δʼ ἔμπης οὔ τι δυνήσεαι, ἀλλʼ ἀπὸ θυμοῦ\nμᾶλλον ἐμοὶ ἔσεαι· τὸ δέ τοι καὶ ῥίγιον ἔσται.\nεἰ δʼ οὕτω τοῦτʼ ἐστὶν ἐμοὶ μέλλει φίλον εἶναι·\nἀλλʼ ἀκέουσα κάθησο, ἐμῷ δʼ ἐπιπείθεο μύθῳ,\nμή νύ τοι οὐ χραίσμωσιν ὅσοι θεοί εἰσʼ ἐν Ὀλύμπῳ\nἆσσον ἰόνθʼ, ὅτε κέν τοι ἀάπτους χεῖρας ἐφείω.",
+      "indonesian": "Zeus pengumpul awan menjawab: “Perempuan aneh, engkau selalu mencurigai dan aku tidak luput darimu. Tetapi engkau tetap tidak akan mampu berbuat apa-apa; engkau hanya akan makin jauh dari hatiku, dan itu akan lebih menyakitkan bagimu. Jika memang demikian adanya, biarlah itu menjadi kesukaanku. Duduklah diam dan patuhilah perkataanku, agar para dewa di Olympos tidak dapat menolongmu ketika aku mendekat dan meletakkan tangan yang tak tertahankan atasmu.”"
+    },
+    {
+      "id": "IL-1.56",
+      "speaker": "Narator dan Hephaistos (baris 568-576)",
+      "english": "ὣς ἔφατʼ ἔδεισεν δὲ βοῶπις πότνια Ἥρη,\nκαί ῥʼ ἀκέουσα καθῆστο ἐπιγνάμψασα φίλον κῆρ·\nὄχθησαν δʼ ἀνὰ δῶμα Διὸς θεοὶ Οὐρανίωνες·\nτοῖσιν δʼ Ἥφαιστος κλυτοτέχνης ἦρχʼ ἀγορεύειν\nμητρὶ φίλῃ ἐπίηρα φέρων λευκωλένῳ Ἥρῃ·\nἦ δὴ λοίγια ἔργα τάδʼ ἔσσεται οὐδʼ ἔτʼ ἀνεκτά,\nεἰ δὴ σφὼ ἕνεκα θνητῶν ἐριδαίνετον ὧδε,\nἐν δὲ θεοῖσι κολῳὸν ἐλαύνετον· οὐδέ τι δαιτὸς\nἐσθλῆς ἔσσεται ἦδος, ἐπεὶ τὰ χερείονα νικᾷ.",
+      "indonesian": "Demikian katanya; Hera yang agung dan bermata sapi menjadi takut, lalu duduk diam sambil menundukkan hatinya. Para dewa surgawi di rumah Zeus mengeluh kesal. Di antara mereka Hephaistos yang pandai terkenal mulai berbicara, ingin menyenangkan ibunya tercinta, Hera yang berlengan putih: “Sungguh, ini akan menjadi perbuatan yang menyusahkan dan tidak tertahankan lagi, jika kalian berdua bertengkar demikian karena manusia fana dan menimbulkan keributan di antara para dewa. Tidak akan ada kenikmatan dari perjamuan yang baik, sebab hal yang lebih buruklah yang menang.”"
+    },
+    {
+      "id": "IL-1.57",
+      "speaker": "Hephaistos dan narator (baris 577-585)",
+      "english": "μητρὶ δʼ ἐγὼ παράφημι καὶ αὐτῇ περ νοεούσῃ\nπατρὶ φίλῳ ἐπίηρα φέρειν Διί, ὄφρα μὴ αὖτε\nνεικείῃσι πατήρ, σὺν δʼ ἡμῖν δαῖτα ταράξῃ.\nεἴ περ γάρ κʼ ἐθέλῃσιν Ὀλύμπιος ἀστεροπητὴς\nἐξ ἑδέων στυφελίξαι· ὃ γὰρ πολὺ φέρτατός ἐστιν.\nἀλλὰ σὺ τὸν ἐπέεσσι καθάπτεσθαι μαλακοῖσιν·\nαὐτίκʼ ἔπειθʼ ἵλαος Ὀλύμπιος ἔσσεται ἡμῖν.\nὣς ἄρʼ ἔφη καὶ ἀναΐξας δέπας ἀμφικύπελλον\nμητρὶ φίλῃ ἐν χειρὶ τίθει καί μιν προσέειπε·",
+      "indonesian": "“Aku menasihati ibuku—meski ia sendiri memahaminya—untuk menyenangkan Bapa tercinta, Zeus, agar Bapa tidak mencela lagi dan mengacaukan perjamuan kami. Jika Olimpia sang pelempar petir menghendakinya, ia dapat melempar kami dari tempat duduk kami, sebab ia jauh lebih kuat. Dekatilah dia dengan kata-kata lembut; seketika itu juga Olimpia akan berbaik hati kepada kami.” Demikian katanya, lalu ia bangkit, meletakkan cawan bertelinga dua di tangan ibunya tercinta, dan berkata kepadanya:"
+    },
+    {
+      "id": "IL-1.58",
+      "speaker": "Hephaistos (baris 586-594)",
+      "english": "τέτλαθι μῆτερ ἐμή, καὶ ἀνάσχεο κηδομένη περ,\nμή σε φίλην περ ἐοῦσαν ἐν ὀφθαλμοῖσιν ἴδωμαι\nθεινομένην, τότε δʼ οὔ τι δυνήσομαι ἀχνύμενός περ\nχραισμεῖν· ἀργαλέος γὰρ Ὀλύμπιος ἀντιφέρεσθαι·\nἤδη γάρ με καὶ ἄλλοτʼ ἀλεξέμεναι μεμαῶτα\nῥῖψε ποδὸς τεταγὼν ἀπὸ βηλοῦ θεσπεσίοιο,\nπᾶν δʼ ἦμαρ φερόμην, ἅμα δʼ ἠελίῳ καταδύντι\nκάππεσον ἐν Λήμνῳ, ὀλίγος δʼ ἔτι θυμὸς ἐνῆεν·\nἔνθά με Σίντιες ἄνδρες ἄφαρ κομίσαντο πεσόντα.",
+      "indonesian": "“Bertahanlah, Ibuku, dan bersabarlah meski engkau bersedih, agar aku tidak melihatmu, yang sangat kukasihi, dipukul di depan mataku; ketika itu, meski berduka, aku tidak akan mampu menolong. Olimpia sulit dilawan. Dahulu, ketika aku berhasrat menolongmu, ia menangkap kakiku dan melemparkanku dari ambang ilahi. Sepanjang hari aku terlempar; saat matahari terbenam aku jatuh di Lemnos, dan hanya sedikit nyawa yang tersisa dalam diriku. Di sana orang-orang Sinties segera merawatku setelah aku jatuh.”"
+    },
+    {
+      "id": "IL-1.59",
+      "speaker": "Narator (baris 595-603)",
+      "english": "ὣς φάτο, μείδησεν δὲ θεὰ λευκώλενος Ἥρη,\nμειδήσασα δὲ παιδὸς ἐδέξατο χειρὶ κύπελλον·\nαὐτὰρ ὃ τοῖς ἄλλοισι θεοῖς ἐνδέξια πᾶσιν\nοἰνοχόει γλυκὺ νέκταρ ἀπὸ κρητῆρος ἀφύσσων·\nἄσβεστος δʼ ἄρʼ ἐνῶρτο γέλως μακάρεσσι θεοῖσιν\nὡς ἴδον Ἥφαιστον διὰ δώματα ποιπνύοντα.\nὣς τότε μὲν πρόπαν ἦμαρ ἐς ἠέλιον καταδύντα\nδαίνυντʼ, οὐδέ τι θυμὸς ἐδεύετο δαιτὸς ἐΐσης,\nοὐ μὲν φόρμιγγος περικαλλέος ἣν ἔχʼ Ἀπόλλων,",
+      "indonesian": "Demikian katanya; dewi Hera yang berlengan putih tersenyum, dan sambil tersenyum menerima cawan itu dari tangan putranya. Lalu Hephaistos menuangkan nektar manis dari mangkuk pencampur kepada semua dewa lain, bergerak ke arah kanan. Tawa yang tak terpadamkan bangkit di antara para dewa yang berbahagia ketika mereka melihat Hephaistos sibuk mondar-mandir di rumah itu. Demikian sepanjang hari hingga matahari terbenam mereka berpesta; hati mereka tidak kekurangan bagian perjamuan yang setara,"
+    },
+    {
+      "id": "IL-1.60",
+      "speaker": "Narator (baris 604-611)",
+      "english": "Μουσάων θʼ αἳ ἄειδον ἀμειβόμεναι ὀπὶ καλῇ.\nαὐτὰρ ἐπεὶ κατέδυ λαμπρὸν φάος ἠελίοιο,\nοἳ μὲν κακκείοντες ἔβαν οἶκον δὲ ἕκαστος,\nἧχι ἑκάστῳ δῶμα περικλυτὸς ἀμφιγυήεις\nἭφαιστος ποίησεν ἰδυίῃσι πραπίδεσσι·\nΖεὺς δὲ πρὸς ὃν λέχος ἤϊʼ Ὀλύμπιος ἀστεροπητής,\nἔνθα πάρος κοιμᾶθʼ ὅτε μιν γλυκὺς ὕπνος ἱκάνοι·\nἔνθα καθεῦδʼ ἀναβάς, παρὰ δὲ χρυσόθρονος Ἥρη.",
+      "indonesian": "juga tidak kekurangan lira indah yang dipegang Apollo dan para para Mousa yang bernyanyi bergantian dengan suara merdu. Ketika cahaya terang matahari terbenam, mereka pergi tidur, masing-masing ke rumahnya, tempat Hephaistos yang sangat terkenal dan kedua kakinya pincang telah membuat rumah bagi setiap dewa dengan keahlian pikirannya. Zeus Olimpia sang pelempar petir pergi ke tempat tidurnya, tempat ia biasa tidur ketika kantuk manis mendatanginya; ia naik dan tidur di sana, dan Hera yang bertakhta emas berbaring di sisinya."
+    }
+  ],
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren",
+    "note": "Belum ditinjau ahli independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "ends_with": "a; ia naik dan tidur di sana, dan Hera yang bertakhta emas berbaring di sisinya.",
+    "first_paragraph": "IL-1.01",
+    "last_paragraph": "IL-1.60",
+    "paragraph_count": 60,
+    "starts_with": "Nyanyikanlah, wahai dewi, murka Akhilles putra Peleus, murka yang mencelakakan i"
+  },
+  "reflection_questions": [
+    "Mengapa murka (mēnis) Akhilles, bukan kemenangan perang, yang dipilih penyair sebagai kata pertama dan penggerak seluruh epos?",
+    "Khryseis dan Briseis diperlakukan sebagai hadiah kehormatan rampasan. Apa yang ditunjukkan pertengkaran Akhilles–Agamemnon tentang kode kehormatan (timē) zamannya, dan mengapa itu tidak bisa jadi teladan hari ini?",
+    "Athena menahan Akhilles, Thetis memohon kepada Zeus, Hera bertengkar dengan Zeus. Bagaimana campur tangan dewa-dewi menggerakkan manusia dalam epos ini?"
+  ],
+  "rights_status": "Domain publik — Iliad Homer (atribusi tradisional, ±abad ke-8 SM); terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray, The Iliad Loeb Classical Library 1924–25 (Murray w. 1940, bebas di Indonesia sejak 2011; revisi Wyatt 1999 berhak cipta tidak dipakai) atas keputusan ara 2026-12-26 agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka; teks Yunani Homeri Opera suntingan D. B. Monro (w. 1905) & T. W. Allen (w. 1950), OCT edisi ke-3 1920 via Perseus (tlg0012.tlg001.perseus-grc2), ditampilkan berdampingan dan dipakai memeriksa nama, epitet, dan rentang baris, aparat kritis tidak disalin; Lang–Leaf–Myers 1883 (Gutenberg #3059) pembanding kedua; terjemahan modern berhak cipta tidak dipakai",
+  "slug": "iliad-buku-1",
+  "sort_order": 1,
+  "source": {
+    "name": "Iliad, prosa Inggris A. T. Murray (Loeb 1924–25); Yunani Monro–Allen berdampingan",
+    "source_translator": "Terjemahan Indonesia dari Murray; Yunani Monro–Allen pemeriksa, Lang–Leaf–Myers 1883 pembanding kedua",
+    "text_url": "https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2/",
+    "url": "https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2/"
+  },
+  "source_name": "Iliad prosa Murray Loeb 1924–25; Yunani Monro–Allen (Perseus)",
+  "source_url": "https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2/",
+  "status": "Dapat dibaca",
+  "title_id": "Buku 1 — Murka Akhilles",
+  "title_original": "Ἰλιάδος Α (Buku 1)",
+  "toc_label": "Buku 1 — Murka Akhilles",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "RUTE DIUBAH ara 26 Desember 2026 pukul 19.34 WIB: terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray (Loeb 1924–25) agar lebih cepat, bukan langsung Yunani — terjemahan dari terjemahan dinyatakan terbuka di pengantar, kolofon, dan katalog. Teks Yunani Monro–Allen berdampingan dipakai memeriksa nama, epitet, dan rentang baris; Lang–Leaf–Myers 1883 pembanding kedua; revisi Wyatt 1999 tidak dipakai.",
+    "Nama Yunani dikunci, bukan Romawi: Zeus, Hera, Athena, Apollo, Akhilles, Odysseus (bukan Jove/Juno/Minerva/Ulysses). Ejaan nama: Akhilles, Agamemnon, Khryseis, Briseis, Khryses, Thetis, Hephaistos, Patroklos, Nestor.",
+    "Epitet formulaik diterjemahkan konsisten dan apa adanya: Akhilles berkaki cepat, Hera bermata sapi (βοῶπις) dan berlengan putih (λευκώλενος) sesuai barisnya, Athena bermata terang (γλαυκῶπις), Zeus pengumpul awan (νεφεληγερέτα) dan pemegang aegis, Apollo penembak jauh, Thetis berkaki perak, Hephaistos pandai terkenal, Eos berjari mawar. Epitet tidak dipaksakan di luar baris yang memuatnya.",
+    "γέρας diterjemahkan hadiah kehormatan rampasan; Khryseis dan Briseis dieksplisitkan perempuan rampasan perang, termasuk ancaman Agamemnon baris 31, tidak dieufemismekan.",
+    "Kata tak pasti dicatat di laporan contoh pola (mis. μῆνις, ἠερίη, εὐρύοπα, δαιμονίη, ἀμφιγυήεις); pilihan paling harfiah diambil dan ditandai untuk audit lanjutan."
+  ]
+}
