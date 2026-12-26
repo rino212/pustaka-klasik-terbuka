@@ -895,6 +895,22 @@ const books = [
     "uploadOrder": 200,
     "readUrl": "baca/romeo-dan-juliet.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "paradise-lost",
+    "title": "Firdaus yang Hilang",
+    "original": "Paradise Lost",
+    "author": "John Milton",
+    "collection": "Klasik Dunia",
+    "category": "Puisi epik",
+    "status": "Selesai — Buku I–XII dapat dibaca",
+    "minutes": 600,
+    "color": "linear-gradient(150deg,#3b2f4a,#14101f)",
+    "description": "Puisi epik John Milton (1608–1674), Paradise Lost (1667; edisi 12 buku 1674), 12 buku utuh: Setan yang terbuang ke Neraka berangkat menggoda Adam dan Hawa di Eden sampai keduanya jatuh dan diusir dari Firdaus. Terjemahan Indonesia prosa langsung dari Inggris asli Gutenberg #26, Inggris berdampingan per kelompok baris, Argumen Milton tiap buku diterjemahkan sebagai pembuka; meter blank verse tidak dipertahankan dinyatakan terbuka, aparat edisi modern tidak disalin. Ini puisi teologi Kristen Protestan abad ke-17, bukan tafsir Islam dan bukan doktrin proyek; Setan heroik, perang surga, dosa asal, peran Hawa, dan nubuat Buku XI–XII dibaca kritis sebagai karya zamannya. Tamat Buku I–XII dalam 24 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 201,
+    "readUrl": "baca/paradise-lost.html",
+    "readLabel": "Baca"
   }
 ];
 
