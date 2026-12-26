@@ -1,0 +1,416 @@
+{
+  "author_name": "Homer",
+  "book_id": "odyssey",
+  "book_slug": "odyssey",
+  "collection": "Klasik Dunia",
+  "colophon": "Terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray, The Odyssey, Loeb Classical Library 1919 (Murray wafat 1940, bebas di Indonesia sejak 2011), mengikuti pola Iliad atas keputusan ara 26 Desember 2026 agar pengerjaan lebih cepat; ini terjemahan dari terjemahan dan dinyatakan terbuka, bukan terjemahan langsung Yunani. Teks Yunani Odyssey (Ὀδύσσεια), atribusi tradisional Homer ±abad ke-8 SM, Perseus urn:cts:greekLit:tlg0012.tlg002.perseus-grc2 (suntingan Murray Loeb 1919; penomoran sejajar edisi Allen Homeri Opera III–IV, OCT edisi ke-2 1917–19), ditampilkan berdampingan per kelompok baris dan dipakai memeriksa nama, epitet formulaik, dan batas baris; aparat kritis tidak disalin. Samuel Butler 1900 (Gutenberg #1727) pembanding. Meter heksameter daktilik tidak dipertahankan. 24 buku, 12.110 baris penomoran tradisional; 12.107 baris tercetak — 10.456, 16.101, dan 23.49 tidak dicetak, dinyatakan terbuka dan tidak dikarang.",
+  "division_note": "Buku 17 — Pengemis di Istana: baris 1–606, 53 paragraf sejajar per adegan/ucapan dengan rentang baris pada label penutur.",
+  "done_key": "pkt-odyssey-buku-17-done",
+  "glossary": [
+    {
+      "term": "polytropos (πολύτροπος)",
+      "definition": "Banyak akal/berputar banyak jalan, kata pembuka epos untuk Odysseus; kecerdikan yang juga berarti kelicikan, dibaca kritis."
+    },
+    {
+      "term": "nostos (νόστος)",
+      "definition": "Kepulangan, tema utama Odyssey: pulang ke Ithaka sesudah perang Troya."
+    },
+    {
+      "term": "xenia (ξενία)",
+      "definition": "Keramahtamahan kepada tamu asing, kewajiban suci zamannya; pelanggaran para pelamar adalah inti konflik Ithaka."
+    },
+    {
+      "term": "Athena bermata terang",
+      "definition": "Epitet γλαυκῶπις, dikunci sama seperti Iliad."
+    },
+    {
+      "term": "Eos berjari mawar",
+      "definition": "Epitet ῥοδοδάκτυλος untuk fajar, dipertahankan konsisten."
+    },
+    {
+      "term": "Odysseus penyabar mulia",
+      "definition": "Epitet πολύτλας, ketahanan Odysseus menanggung penderitaan."
+    },
+    {
+      "term": "hekatombe (ἑκατόμβη)",
+      "definition": "Kurban besar, harfiah seratus sapi; konteks ritual Yunani kuno."
+    },
+    {
+      "term": "aegis",
+      "definition": "Perisai/jubah Zeus dan Athena dalam mitologi Yunani, dipertahankan sebagai istilah."
+    }
+  ],
+  "id": "odyssey-buku-17",
+  "id_number": 18,
+  "intro": "PENANDA PEMBACA DAN PAGAR KONTEKS — EPOS KEPULANGAN YUNANI KUNO. Buku 17 — Pengemis di Istana. Terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray (Loeb 1919) agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani berdampingan sebagai pemeriksa nama, epitet, dan baris; meter heksameter tidak dipertahankan. Dewa-dewi Yunani adalah pandangan religius zamannya, bukan akidah proyek atau pembaca; perbudakan, perempuan rampasan/budak, dan kekerasan balas dendam dibaca kritis sebagai epos zamannya, bukan teladan. Kekerasan terhadap pengemis dan rencana pembunuhan Telemakhos diterjemahkan apa adanya.",
+  "kicker_label": "Buku 17 — Pengemis di Istana",
+  "meta_description": "Odyssey Homer Buku 17 — Pengemis di Istana — terjemahan Indonesia dari prosa Murray Loeb 1919, Yunani berdampingan.",
+  "mode_key": "pkt-odyssey-mode",
+  "nav_label": "Buku 17 — Pengemis di Istana",
+  "number": 18,
+  "original_language": {
+    "code": "grc",
+    "label": "Teks Yunani"
+  },
+  "page_slug": "odyssey-buku-17",
+  "paragraphs": [
+    {
+      "id": "OD-18.01",
+      "speaker": "Narator, lalu Telemakhos (baris 1-11)",
+      "english": "ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,\nδὴ τότʼ ἔπειθʼ ὑπὸ ποσσὶν ἐδήσατο καλὰ πέδιλα\nΤηλέμαχος, φίλος υἱὸς Ὀδυσσῆος θείοιο,\nεἵλετο δʼ ἄλκιμον ἔγχος, ὅ οἱ παλάμηφιν ἀρήρει,\nἄστυδε ἱέμενος, καὶ ἑὸν προσέειπε συβώτην·\nἄττʼ, ἦ τοι μὲν ἐγὼν εἶμʼ ἐς πόλιν, ὄφρα με μήτηρ\nὄψεται· οὐ γάρ μιν πρόσθεν παύσεσθαι ὀΐω\nκλαυθμοῦ τε στυγεροῖο γόοιό τε δακρυόεντος,\nπρίν γʼ αὐτόν με ἴδηται· ἀτὰρ σοί γʼ ὧδʼ ἐπιτέλλω.\nτὸν ξεῖνον δύστηνον ἄγʼ ἐς πόλιν, ὄφρʼ ἂν ἐκεῖθι\nδαῖτα πτωχεύῃ· δώσει δέ οἱ ὅς κʼ ἐθέλῃσι",
+      "indonesian": "Segera setelah Fajar awal muncul, yang berjemari mawar, Telemakhos, putra terkasih Odysseus yang ilahi, mengikatkan di bawah kakinya sandal indahnya dan mengambil tombak perkasa yang pas dalam genggamannya, bergegas ke kota; dan ia berbicara kepada penggembala babinya, berkata: “Ayah, aku sungguh pergi ke kota, agar ibuku dapat melihatku, sebab, kurasa, ia tidak akan berhenti dari ratapan menyedihkan dan tangisan berlinang air mata sampai ia melihat diriku sendiri. Tetapi kepadamu kuberikan perintah ini. Bimbinglah orang asing malang ini ke kota, agar di sana ia dapat mengemis makanannya, dan siapa pun yang mau akan memberinya sepotong roti dan secangkir air."
+    },
+    {
+      "id": "OD-18.02",
+      "speaker": "Telemakhos, lalu Odysseus (baris 12-22)",
+      "english": "πύρνον καὶ κοτύλην· ἐμὲ δʼ οὔ πως ἔστιν ἅπαντας\nἀνθρώπους ἀνέχεσθαι, ἔχοντά περ ἄλγεα θυμῷ·\nὁ ξεῖνος δʼ εἴ περ μάλα μηνίει, ἄλγιον αὐτῷ\nἔσσεται· ἦ γὰρ ἐμοὶ φίλʼ ἀληθέα μυθήσασθαι.\nτὸν δʼ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·\nὦ φίλος, οὐδέ τοι αὐτὸς ἐρύκεσθαι μενεαίνω·\nπτωχῷ βέλτερόν ἐστι κατὰ πτόλιν ἠὲ κατʼ ἀγροὺς\nδαῖτα πτωχεύειν· δώσει δέ μοι ὅς κʼ ἐθέλῃσιν.\nοὐ γὰρ ἐπὶ σταθμοῖσι μένειν ἔτι τηλίκος εἰμί,\nὥστʼ ἐπιτειλαμένῳ σημάντορι πάντα πιθέσθαι.\nἀλλʼ ἔρχευ· ἐμὲ δʼ ἄξει ἀνὴρ ὅδε, τὸν σὺ κελεύεις,",
+      "indonesian": "Adapun aku, sama sekali aku tidak dapat membebani diriku dengan semua orang, karena aku mempunyai duka di hati. Tetapi jika orang asing itu sangat marah karena ini, akan lebih buruk baginya. Aku sungguh suka mengatakan kebenaran.” Lalu Odysseus yang banyak tipu muslihat menjawabnya dan berkata: “Kawan, yakinlah aku sendiri tidak ingin ditinggalkan di sini. Bagi pengemis lebih baik mengemis makanannya di kota daripada di ladang, dan siapa pun yang mau akan memberikannya kepadaku. Sebab usiaku tidak lagi untuk tetap tinggal di peternakan, sehingga menaati dalam segala hal perintah seorang pengawas. Tidak, pergilah; laki-laki yang kauperintahkan ini akan membimbingku segera setelah aku menghangatkan diri di dekat api, dan matahari telah menjadi panas."
+    },
+    {
+      "id": "OD-18.03",
+      "speaker": "Odysseus, lalu Narator (baris 23-33)",
+      "english": "αὐτίκʼ ἐπεί κε πυρὸς θερέω ἀλέη τε γένηται.\nαἰνῶς γὰρ τάδε εἵματʼ ἔχω κακά· μή με δαμάσσῃ\nστίβη ὑπηοίη· ἕκαθεν δέ τε ἄστυ φάτʼ εἶναι.\nὣς φάτο, Τηλέμαχος δὲ διὰ σταθμοῖο βεβήκει,\nκραιπνὰ ποσὶ προβιβάς, κακὰ δὲ μνηστῆρσι φύτευεν.\nαὐτὰρ ἐπεί ῥʼ ἵκανε δόμους εὖ ναιετάοντας,\nἔγχος μέν ῥʼ ἔστησε φέρων πρὸς κίονα μακρήν,\nαὐτὸς δʼ εἴσω ἴεν καὶ ὑπέρβη λάϊνον οὐδόν.\nτὸν δὲ πολὺ πρώτη εἶδε τροφὸς Εὐρύκλεια,\nκώεα καστορνῦσα θρόνοις ἔνι δαιδαλέοισι,\nδακρύσασα δʼ ἔπειτʼ ἰθὺς κίεν· ἀμφὶ δʼ ἄρʼ ἄλλαι",
+      "indonesian": "Sebab sangat buruk pakaian yang kukenakan ini, dan aku takut jangan-jangan embun beku pagi mengalahkanku; dan kalian berkata jauh ke kota.” Demikianlah ia berkata, dan Telemakhos keluar melalui peternakan dengan langkah cepat, dan sedang menabur benih kejahatan bagi para pelamar. Tetapi ketika ia tiba di rumah megah itu ia menaruh tombaknya di tempatnya, menyandarkannya pada tiang tinggi, dan ia sendiri masuk dan melangkahi ambang batu. Dia, inang pengasuh Eurykleia jauh yang pertama melihat, ketika ia sedang membentangkan bulu domba di kursi-kursi yang dikerjakan dengan kaya. Dengan ledakan air mata ia datang lurus kepadanya, dan mengelilingi mereka berkumpul pelayan-pelayan perempuan lain Odysseus yang berhati teguh, dan mereka mencium kepala dan bahunya dalam sambutan penuh kasih."
+    },
+    {
+      "id": "OD-18.04",
+      "speaker": "Narator, lalu Penelope (baris 34-44)",
+      "english": "δμῳαὶ Ὀδυσσῆος ταλασίφρονος ἠγερέθοντο,\nκαὶ κύνεον ἀγαπαζόμεναι κεφαλήν τε καὶ ὤμους.\nἡ δʼ ἴεν ἐκ θαλάμοιο περίφρων Πηνελόπεια,\nἈρτέμιδι ἰκέλη ἠὲ χρυσέῃ Ἀφροδίτῃ,\nἀμφὶ δὲ παιδὶ φίλῳ βάλε πήχεε δακρύσασα,\nκύσσε δέ μιν κεφαλήν τε καὶ ἄμφω φάεα καλά,\nκαί ῥʼ ὀλοφυρομένη ἔπεα πτερόεντα προσηύδα·\nἦλθες, Τηλέμαχε, γλυκερὸν φάος. οὔ σʼ ἔτʼ ἐγώ γε\nὄψεσθαι ἐφάμην, ἐπεὶ ᾤχεο νηῒ Πύλονδε\nλάθρη, ἐμεῦ ἀέκητι, φίλου μετὰ πατρὸς ἀκουήν.\nἀλλʼ ἄγε μοι κατάλεξον ὅπως ἤντησας ὀπωπῆς.",
+      "indonesian": "Lalu keluar dari kamarnya datang Penelope yang bijak, seperti Artemis atau Aphrodite emas, dan pecah menangis ia melingkarkan lengannya pada putranya yang terkasih, dan mencium kepala dan kedua matanya yang indah; dan sambil meratap ia mengucapkan kepadanya kata-kata bersayap: “Engkau telah datang, Telemakhos, cahaya manis mataku; aku mengira tidak akan pernah melihatmu lagi setelah engkau pergi dengan kapalmu ke Pylos—secara diam-diam, dan melawan kehendakku, untuk mencari kabar tentang ayahmu yang terkasih. Mari, maka, ceritakan kepadaku pemandangan apa yang kauperoleh tentang dia.”"
+    },
+    {
+      "id": "OD-18.05",
+      "speaker": "Narator, lalu Telemakhos (baris 45-57)",
+      "english": "τὴν δʼ αὖ Τηλέμαχος πεπνυμένος ἀντίον ηὔδα·\nμῆτερ ἐμή, μή μοι γόον ὄρνυθι μηδέ μοι ἦτορ\nἐν στήθεσσιν ὄρινε φυγόντι περ αἰπὺν ὄλεθρον·\nἀλλʼ ὑδρηναμένη, καθαρὰ χροῒ εἵμαθʼ ἑλοῦσα,\nεἰς ὑπερῷʼ ἀναβᾶσα σὺν ἀμφιπόλοισι γυναιξὶν\nεὔχεο πᾶσι θεοῖσι τεληέσσας ἑκατόμβας\nῥέξειν, αἴ κέ ποθι Ζεὺς ἄντιτα ἔργα τελέσσῃ.\nαὐτὰρ ἐγὼν ἀγορὴν ἐσελεύσομαι, ὄφρα καλέσσω\nξεῖνον, ὅτις μοι κεῖθεν ἅμʼ ἕσπετο δεῦρο κιόντι.\nτὸν μὲν ἐγὼ προὔπεμψα σὺν ἀντιθέοις ἑτάροισι,\nΠείραιον δέ μιν ἠνώγεα προτὶ οἶκον ἄγοντα\nἐνδυκέως φιλέειν καὶ τιέμεν, εἰς ὅ κεν ἔλθω.\nὣς ἄρʼ ἐφώνησεν, τῇ δʼ ἄπτερος ἔπλετο μῦθος.",
+      "indonesian": "Lalu Telemakhos yang bijak menjawabnya: “Ibuku, jangan bangkitkan ratapan, kumohon kepadamu, jangan pula menggerakkan hati di dadaku, karena aku telah lolos dari kehancuran total. Tidak, mandilah, dan kenakan pakaian bersih untuk tubuhmu, dan kemudian, pergi ke kamar atasmu bersama pelayan-pelayan perempuanmu, bernazarlah kepada semua dewa bahwa engkau akan mempersembahkan hekatombe yang membawa pemenuhan, dengan harapan Zeus suatu hari dapat mewujudkan perbuatan pembalasan. Tetapi aku akan pergi ke tempat pertemuan agar aku dapat mengundang ke rumah kita orang asing yang mengikutiku dari Pylos dalam perjalananku ke sini. Dia kukirim lebih dulu bersama kawan-kawanku yang seperti dewa, dan kuperintahkan Peiraios membawanya pulang dan memberinya sambutan ramah, dan menunjukkan kehormatan kepadanya sampai aku datang.”"
+    },
+    {
+      "id": "OD-18.06",
+      "speaker": "Narator (baris 58-70)",
+      "english": "ἡ δʼ ὑδρηναμένη, καθαρὰ χροῒ εἵμαθʼ ἑλοῦσα,\nεὔχετο πᾶσι θεοῖσι τεληέσσας ἑκατόμβας\nῥέξειν, αἴ κέ ποθι Ζεὺς ἄντιτα ἔργα τελέσσῃ.\nΤηλέμαχος δʼ ἄρʼ ἔπειτα διὲκ μεγάροιο βεβήκει\nἔγχος ἔχων· ἅμα τῷ γε δύω κύνες ἀργοὶ ἕποντο.\nθεσπεσίην δʼ ἄρα τῷ γε χάριν κατέχευεν Ἀθήνη·\nτὸν δʼ ἄρα πάντες λαοὶ ἐπερχόμενον θηεῦντο.\nἀμφὶ δέ μιν μνηστῆρες ἀγήνορες ἠγερέθοντο\nἔσθλʼ ἀγορεύοντες, κακὰ δὲ φρεσὶ βυσσοδόμευον.\nαὐτὰρ ὁ τῶν μὲν ἔπειτα ἀλεύατο πουλὺν ὅμιλον,\nἀλλʼ ἵνα Μέντωρ ἧστο καὶ Ἄντιφος ἠδʼ Ἁλιθέρσης,\nοἵ τε οἱ ἐξ ἀρχῆς πατρώϊοι ἦσαν ἑταῖροι,\nἔνθα καθέζετʼ ἰών· τοὶ δʼ ἐξερέεινον ἕκαστα.",
+      "indonesian": "Demikianlah ia berkata, tetapi perkataannya tetap tak bersayap. Lalu ia mandi dan mengenakan pakaian bersih untuk tubuhnya, dan bernazar kepada semua dewa bahwa ia akan mempersembahkan hekatombe yang membawa pemenuhan, dengan harapan Zeus suatu hari akan mewujudkan perbuatan pembalasan. Tetapi Telemakhos sesudah itu keluar melalui balairung dengan tombak di tangannya, dan bersamanya pergi dua anjing cepat. Dan menakjubkan anugerah yang dicurahkan Athena kepadanya, dan seluruh rakyat mengaguminya ketika ia datang. Mengelilinginya para pelamar yang angkuh berkerumun, berbicara manis kepadanya, tetapi merenungkan kejahatan di kedalaman hati mereka. Namun ia menghindari gerombolan besar laki-laki ini, tetapi di tempat Mentor duduk, dan Antiphos, dan Halitherses, yang sejak dahulu kawan-kawan rumah ayahnya, ke sanalah ia pergi dan duduk, dan mereka menanyainya tentang setiap hal."
+    },
+    {
+      "id": "OD-18.07",
+      "speaker": "Narator, Peiraios, lalu Telemakhos (baris 71-83)",
+      "english": "τοῖσι δὲ Πείραιος δουρικλυτὸς ἐγγύθεν ἦλθεν\nξεῖνον ἄγων ἀγορήνδε διὰ πτόλιν· οὐδʼ ἄρʼ ἔτι δὴν\nΤηλέμαχος ξείνοιο ἑκὰς τράπετʼ, ἀλλὰ παρέστη.\nτὸν καὶ Πείραιος πρότερος πρὸς μῦθον ἔειπε·\nΤηλέμαχʼ, αἶψʼ ὄτρυνον ἐμὸν ποτὶ δῶμα γυναῖκας,\nὥς τοι δῶρʼ ἀποπέμψω, ἅ τοι Μενέλαος ἔδωκε.\nτὸν δʼ αὖ Τηλέμαχος πεπνυμένος ἀντίον ηὔδα·\nΠείραιʼ, οὐ γάρ τʼ ἴδμεν ὅπως ἔσται τάδε ἔργα.\nεἴ κεν ἐμὲ μνηστῆρες ἀγήνορες ἐν μεγάροισι\nλάθρη κτείναντες πατρώϊα πάντα δάσωνται,\nαὐτὸν ἔχοντά σε βούλομʼ ἐπαυρέμεν, ἤ τινα τῶνδε·\nεἰ δέ κʼ ἐγὼ τούτοισι φόνον καὶ κῆρα φυτεύσω,\nδὴ τότε μοι χαίροντι φέρειν πρὸς δώματα χαίρων.",
+      "indonesian": "Lalu Peiraios, penombak termasyhur itu, mendekat, membimbing orang asing itu melalui kota ke tempat pertemuan; dan Telemakhos tidak lama berpaling dari tamunya, melainkan menghampirinya. Lalu Peiraios yang pertama berbicara, berkata: “Telemakhos, cepat kirim perempuan-perempuan ke rumahku, agar aku dapat mengirim kepadamu hadiah-hadiah yang diberikan Menelaos kepadamu.” Lalu Telemakhos yang bijak menjawabnya: “Peiraios, kita tidak tahu bagaimana hal-hal ini akan terjadi. Jika para pelamar yang angkuh diam-diam membunuhku di istanaku, dan membagi di antara mereka semua harta ayah-ayahku, aku ingin engkau menyimpan dan menikmati hal-hal ini sendiri daripada salah seorang dari mereka. Tetapi jika aku akan menabur bagi mereka benih kematian dan nasib, maka bawalah semuanya ke rumahku dengan gembira, sebagaimana aku akan bergembira.”"
+    },
+    {
+      "id": "OD-18.08",
+      "speaker": "Narator (baris 84-95)",
+      "english": "ὣς εἰπὼν ξεῖνον ταλαπείριον ἦγεν ἐς οἶκον.\nαὐτὰρ ἐπεί ῥʼ ἵκοντο δόμους εὖ ναιετάοντας,\nχλαίνας μὲν κατέθεντο κατὰ κλισμούς τε θρόνους τε,\nἐς δʼ ἀσαμίνθους βάντες ἐϋξέστας λούσαντο.\nτοὺς δʼ ἐπεὶ οὖν δμῳαὶ λοῦσαν καὶ χρῖσαν ἐλαίῳ,\nἀμφὶ δʼ ἄρα χλαίνας οὔλας βάλον ἠδὲ χιτῶνας,\nἔκ ῥʼ ἀσαμίνθων βάντες ἐπὶ κλισμοῖσι καθῖζον.\nχέρνιβα δʼ ἀμφίπολος προχόῳ ἐπέχευε φέρουσα\nκαλῇ χρυσείῃ, ὑπὲρ ἀργυρέοιο λέβητος,\nνίψασθαι· παρὰ δὲ ξεστὴν ἐτάνυσσε τράπεζαν.\nσῖτον δʼ αἰδοίη ταμίη παρέθηκε φέρουσα,\nεἴδατα πόλλʼ ἐπιθεῖσα, χαριζομένη παρεόντων.",
+      "indonesian": "Sambil berkata demikian, ia membimbing orang asing yang sangat lelah itu ke rumah. Kini setelah mereka tiba di rumah megah itu mereka meletakkan jubah mereka di kursi-kursi dan tempat duduk tinggi, dan masuk ke pemandian yang dipoles dan mandi. Dan setelah para pelayan perempuan memandikan mereka dan mengurapi mereka dengan minyak, dan mengenakan pada mereka jubah berbulu dan tunik, mereka keluar dari pemandian dan duduk di kursi-kursi. Lalu seorang pelayan perempuan membawa air untuk tangan dalam kendi emas yang indah, dan menuangkannya di atas baskom perak agar mereka membasuh, dan di samping mereka menarik meja yang dipoles."
+    },
+    {
+      "id": "OD-18.09",
+      "speaker": "Narator, lalu Penelope (baris 96-107)",
+      "english": "μήτηρ δʼ ἀντίον ἷζε παρὰ σταθμὸν μεγάροιο\nκλισμῷ κεκλιμένη, λέπτʼ ἠλάκατα στρωφῶσα.\nοἱ δʼ ἐπʼ ὀνείαθʼ ἑτοῖμα προκείμενα χεῖρας ἴαλλον,\nαὐτὰρ ἐπεὶ πόσιος καὶ ἐδητύος ἐξ ἔρον ἕντο,\nτοῖσι δὲ μύθων ἦρχε περίφρων Πηνελόπεια·\nΤηλέμαχʼ, ἦ τοι ἐγὼν ὑπερώϊον εἰσαναβᾶσα\nλέξομαι εἰς εὐνήν, ἥ μοι στονόεσσα τέτυκται,\nαἰεὶ δάκρυσʼ ἐμοῖσι πεφυρμένη, ἐξ οὗ Ὀδυσσεὺς\nᾤχεθʼ ἅμʼ Ἀτρεΐδῃσιν ἐς Ἴλιον· οὐδέ μοι ἔτλης,\nπρὶν ἐλθεῖν μνηστῆρας ἀγήνορας ἐς τόδε δῶμα,\nνόστον σοῦ πατρὸς σάφα εἰπέμεν, εἴ που ἄκουσας.\nτὴν δʼ αὖ Τηλέμαχος πεπνυμένος ἀντίον ηὔδα·",
+      "indonesian": "Dan pengurus rumah yang serius membawa dan menghidangkan di hadapan mereka roti, dan bersamanya daging berlimpah, memberikan dengan bebas dari persediaannya. Dan ibunya duduk berhadapan dengan Telemakhos di dekat tiang pintu balairung, bersandar pada kursi dan memintal benang-benang halus. Maka mereka mengulurkan tangan kepada hidangan baik yang telah tersedia di hadapan mereka. Tetapi setelah mereka menyingkirkan keinginan akan makanan dan minuman, Penelope yang bijak berbicara pertama di antara mereka: “Telemakhos, aku sungguh akan pergi ke kamar atasku dan berbaring di tempat tidurku, yang telah menjadi bagiku tempat tidur ratapan, senantiasa basah oleh air mataku, sejak hari ketika Odysseus berangkat bersama putra-putra Atreus ke Ilios."
+    },
+    {
+      "id": "OD-18.10",
+      "speaker": "Penelope, lalu Telemakhos (baris 108-119)",
+      "english": "τοιγὰρ ἐγώ τοι, μῆτερ, ἀληθείην καταλέξω.\nᾠχόμεθʼ ἔς τε Πύλον καὶ Νέστορα, ποιμένα λαῶν·\nδεξάμενος δέ με κεῖνος ἐν ὑψηλοῖσι δόμοισιν\nἐνδυκέως ἐφίλει, ὡς εἴ τε πατὴρ ἑὸν υἱὸν\nἐλθόντα χρόνιον νέον ἄλλοθεν· ὣς ἐμὲ κεῖνος\nἐνδυκέως ἐκόμιζε σὺν υἱάσι κυδαλίμοισιν.\nαὐτὰρ Ὀδυσσῆος ταλασίφρονος οὔ ποτʼ ἔφασκεν,\nζωοῦ οὐδὲ θανόντος, ἐπιχθονίων τευ ἀκοῦσαι·\nἀλλά μʼ ἐς Ἀτρεΐδην, δουρικλειτὸν Μενέλαον,\nἵπποισι προὔπεμψε καὶ ἅρμασι κολλητοῖσιν.\nἔνθʼ ἴδον Ἀργείην Ἑλένην, ἧς εἵνεκα πολλὰ\nἈργεῖοι Τρῶές τε θεῶν ἰότητι μόγησαν.",
+      "indonesian": "Tetapi engkau tidak peduli, sebelum para pelamar yang angkuh datang ke rumah ini, untuk menceritakan kepadaku dengan jelas tentang kepulangan ayahmu, jika barangkali engkau mendengar sesuatu.” Dan Telemakhos yang bijak menjawabnya: “Maka sungguh, ibu, aku akan menceritakan seluruh kebenaran kepadamu. Kami pergi ke Pylos dan kepada Nestor, gembala rakyat, dan ia menerimaku di rumahnya yang tinggi dan memberiku sambutan ramah, sebagaimana seorang ayah mungkin menyambut putranya sendiri yang setelah lama baru datang dari jauh: demikian ramah ia merawatku bersama putra-putranya yang mulia. Namun tentang Odysseus yang berhati teguh, apakah hidup atau mati, ia berkata tidak mendengar apa pun dari manusia mana pun di bumi. Tetapi ia mengirimku dalam perjalanan dengan kuda-kuda dan kereta bersambung kepada Menelaos, putra Atreus, penombak termasyhur itu. Di sana kulihat Helen dari Argos, yang karenanya orang Argos dan Troya banyak menderita atas kehendak para dewa.”"
+    },
+    {
+      "id": "OD-18.11",
+      "speaker": "Telemakhos mengutip Menelaos (baris 120-131)",
+      "english": "εἴρετο δʼ αὐτίκʼ ἔπειτα βοὴν ἀγαθὸς Μενέλαος\nὅττευ χρηΐζων ἱκόμην Λακεδαίμονα δῖαν·\nαὐτὰρ ἐγὼ τῷ πᾶσαν ἀληθείην κατέλεξα·\nκαὶ τότε δή με ἔπεσσιν ἀμειβόμενος προσέειπεν·\nὢ πόποι, ἦ μάλα δὴ κρατερόφρονος ἀνδρὸς ἐν εὐνῇ\nἤθελον εὐνηθῆναι, ἀνάλκιδες αὐτοὶ ἐόντες.\nὡς δʼ ὁπότʼ ἐν ξυλόχῳ ἔλαφος κρατεροῖο λέοντος\nνεβροὺς κοιμήσασα νεηγενέας γαλαθηνοὺς\nκνημοὺς ἐξερέῃσι καὶ ἄγκεα ποιήεντα\nβοσκομένη, ὁ δʼ ἔπειτα ἑὴν εἰσήλυθεν εὐνήν,\nἀμφοτέροισι δὲ τοῖσιν ἀεικέα πότμον ἐφῆκεν,\nὣς Ὀδυσεὺς κείνοισιν ἀεικέα πότμον ἐφήσει.",
+      "indonesian": "“Dan segera Menelaos, yang baik dalam pekik perang, bertanya kepadaku dalam pencarian apa aku datang ke Lakedaimon yang mulia; dan kuceritakan seluruh kebenaran kepadanya. Lalu ia menjawabku dan berkata: ‘Celakalah mereka! Sebab sungguh di tempat tidur laki-laki berhati gagah mereka ingin berbaring, mereka yang sendiri pengecut. Sebagaimana ketika di sarang semak singa perkasa seekor rusa betina telah menidurkan anak-anak rusa menyusunya yang baru lahir, dan mengembara melintasi lereng gunung dan lembah berumput mencari padang rumput, lalu singa datang ke sarangnya dan atas keduanya melepaskan nasib kejam, demikian Odysseus akan melepaskan nasib kejam atas orang-orang ini."
+    },
+    {
+      "id": "OD-18.12",
+      "speaker": "Menelaos dalam kutipan Telemakhos (baris 132-143)",
+      "english": "αἲ γάρ, Ζεῦ τε πάτερ καὶ Ἀθηναίη καὶ Ἄπολλον,\nτοῖος ἐὼν οἷός ποτʼ ἐϋκτιμένῃ ἐνὶ Λέσβῳ\nἐξ ἔριδος Φιλομηλεΐδῃ ἐπάλαισεν ἀναστάς,\nκὰδ δʼ ἔβαλε κρατερῶς, κεχάροντο δὲ πάντες Ἀχαιοί,\nτοῖος ἐὼν μνηστῆρσιν ὁμιλήσειεν Ὀδυσσεύς·\nπάντες κʼ ὠκύμοροί τε γενοίατο πικρόγαμοί τε.\nταῦτα δʼ ἅ μʼ εἰρωτᾷς καὶ λίσσεαι, οὐκ ἂν ἐγώ γε\nἄλλα παρὲξ εἴποιμι παρακλιδὸν οὐδʼ ἀπατήσω,\nἀλλὰ τὰ μέν μοι ἔειπε γέρων ἅλιος νημερτής,\nτῶν οὐδέν τοι ἐγὼ κρύψω ἔπος οὐδʼ ἐπικεύσω.\nφῆ μιν ὅ γʼ ἐν νήσῳ ἰδέειν κρατέρʼ ἄλγεʼ ἔχοντα,\nνύμφης ἐν μεγάροισι Καλυψοῦς, ἥ μιν ἀνάγκῃ",
+      "indonesian": "Andai, ya ayah Zeus, dan Athena, dan Apollo, dengan kekuatan seperti ketika dahulu di Lesbos yang didirikan baik ia bangkit dan bergulat melawan Philomeleides dan membantingnya dengan perkasa, dan semua orang Akhaia bergembira, dengan kekuatan demikian Odysseus datang di antara para pelamar; maka mereka semua akan menemukan kehancuran cepat dan kepahitan dalam lamaran mereka. Tetapi dalam perkara ini yang kautanyakan dan kaumohonkan kepadaku, sungguh aku tidak akan menyimpang untuk berbicara tentang hal lain, dan tidak akan memperdayamu; melainkan dari semua yang diceritakan orang tua laut yang tak pernah keliru itu kepadaku, tidak satu pun akan kusembunyikan darimu atau kututupi."
+    },
+    {
+      "id": "OD-18.13",
+      "speaker": "Menelaos, lalu Telemakhos (baris 144-154)",
+      "english": "ἴσχει· ὁ δʼ οὐ δύναται ἣν πατρίδα γαῖαν ἱκέσθαι.\nοὐ γάρ οἱ πάρα νῆες ἐπήρετμοι καὶ ἑταῖροι,\nοἵ κέν μιν πέμποιεν ἐπʼ εὐρέα νῶτα θαλάσσης\nὣς ἔφατʼ Ἀτρεΐδης, δουρικλειτὸς Μενέλαος.\nταῦτα τελευτήσας νεόμην· ἔδοσαν δέ μοι οὖρον\nἀθάνατοι, τοί μʼ ὦκα φίλην ἐς πατρίδʼ ἔπεμψαν.\nὣς φάτο, τῇ δʼ ἄρα θυμὸν ἐνὶ στήθεσσιν ὄρινε.\nτοῖσι δὲ καὶ μετέειπε Θεοκλύμενος θεοειδής·\nὦ γύναι αἰδοίη Λαερτιάδεω Ὀδυσῆος,\nἦ τοι ὅ γʼ οὐ σάφα οἶδεν, ἐμεῖο δὲ σύνθεο μῦθον·\nἀτρεκέως γάρ σοι μαντεύσομαι οὐδʼ ἐπικεύσω·",
+      "indonesian": "Ia berkata bahwa ia telah melihat Odysseus di sebuah pulau dalam kesusahan menyedihkan, di istana nimfa Kalypso, yang menahannya di sana dengan paksa. Dan ia tidak dapat datang ke tanah kelahirannya sendiri, sebab ia tidak mempunyai kapal berdayung di tangan, dan tidak ada kawan, untuk mengantarkannya dalam perjalanan melintasi punggung laut yang luas.’ Demikianlah Menelaos, putra Atreus, penombak termasyhur itu, berkata. Kini setelah aku menyelesaikan semua ini aku berangkat pulang, dan para abadi memberiku angin baik dan membawaku cepat ke tanah kelahiranku yang terkasih.” Demikianlah ia berkata, dan menggerakkan hati di dada ibunya."
+    },
+    {
+      "id": "OD-18.14",
+      "speaker": "Narator, Theoklymenos, lalu Penelope (baris 155-165)",
+      "english": "ἴστω νῦν Ζεὺς πρῶτα θεῶν, ξενίη τε τράπεζα\nἱστίη τʼ Ὀδυσῆος ἀμύμονος, ἣν ἀφικάνω,\nὡς ἦ τοι Ὀδυσεὺς ἤδη ἐν πατρίδι γαίῃ,\nἥμενος ἢ ἕρπων, τάδε πευθόμενος κακὰ ἔργα,\nἔστιν, ἀτὰρ μνηστῆρσι κακὸν πάντεσσι φυτεύει·\nτοῖον ἐγὼν οἰωνὸν ἐϋσσέλμου ἐπὶ νηὸς\nἥμενος ἐφρασάμην καὶ Τηλεμάχῳ ἐγεγώνευν.\nτὸν δʼ αὖτε προσέειπε περίφρων Πηνελόπεια·\nαἲ γὰρ τοῦτο, ξεῖνε, ἔπος τετελεσμένον εἴη·\nτῷ κε τάχα γνοίης φιλότητά τε πολλά τε δῶρα\nἐξ ἐμεῦ, ὡς ἄν τίς σε συναντόμενος μακαρίζοι.",
+      "indonesian": "Lalu di antara mereka berbicara juga Theoklymenos yang seperti dewa, berkata: “Istri terhormat Odysseus, putra Laertes, ia sungguh tidak mempunyai pemahaman jelas; tetapi dengarkanlah kata-kataku, sebab dengan pengetahuan pasti aku akan bernubuat kepadamu, dan tidak akan menyembunyikan apa pun. Jadilah saksiku Zeus di atas semua dewa, dan meja ramah tamu ini serta perapian Odysseus mulia yang kudatangi, bahwa sungguh Odysseus bahkan sekarang berada di tanah kelahirannya, beristirahat atau bergerak, mempelajari perbuatan jahat ini, dan ia sedang menabur benih kejahatan bagi semua pelamar. Demikian jelas burung pertanda yang kuperhatikan ketika aku duduk di kapal berbangku, dan kunyatakan itu kepada Telemakhos.” Lalu Penelope yang bijak menjawabnya: “Ah, orang asing, andai kata-katamu ini dapat terpenuhi. Maka segera engkau akan mengetahui kebaikan dan banyak hadiah dariku, sehingga orang yang bertemu denganmu akan menyebutmu diberkati.”"
+    },
+    {
+      "id": "OD-18.15",
+      "speaker": "Narator, lalu Medon (baris 166-178)",
+      "english": "ὣς οἱ μὲν τοιαῦτα πρὸς ἀλλήλους ἀγόρευον,\nμνηστῆρες δὲ πάροιθεν Ὀδυσσῆος μεγάροιο\nδίσκοισιν τέρποντο καὶ αἰγανέῃσιν ἱέντες,\nἐν τυκτῷ δαπέδῳ, ὅθι περ πάρος ὕβριν ἔχοντες.\nἀλλʼ ὅτε δὴ δείπνηστος ἔην καὶ ἐπήλυθε μῆλα\nπάντοθεν ἐξ ἀγρῶν, οἱ δʼ ἤγαγον οἳ τὸ πάρος περ,\nκαὶ τότε δή σφιν ἔειπε Μέδων· ὃς γάρ ῥα μάλιστα\nἥνδανε κηρύκων, καί σφιν παρεγίγνετο δαιτί·\nκοῦροι, ἐπεὶ δὴ πάντες ἐτέρφθητε φρένʼ ἀέθλοις,\nἔρχεσθε πρὸς δώμαθʼ, ἵνʼ ἐντυνώμεθα δαῖτα·\nοὐ μὲν γάρ τι χέρειον ἐν ὥρῃ δεῖπνον ἑλέσθαι.\nὣς ἔφαθʼ, οἱ δʼ ἀνστάντες ἔβαν πείθοντό τε μύθῳ.\nαὐτὰρ ἐπεί ῥʼ ἵκοντο δόμους εὖ ναιετάοντας,",
+      "indonesian": "Demikianlah mereka berbicara satu sama lain. Dan para pelamar sementara itu di depan istana Odysseus bersenang-senang, melempar cakram dan lembing di tempat yang diratakan, sebagaimana kebiasaan mereka, dalam keangkuhan hati. Tetapi ketika tiba jam makan, dan kawanan ternak datang dari segala sisi dari ladang, dan orang-orang menggiringnya yang biasa menggiring, lalu Medon, yang di antara semua bentara paling disukai mereka dan senantiasa hadir di pesta-pesta mereka, berbicara kepada mereka, berkata: “Para pemuda, kini setelah kalian semua menggembirakan hati dengan olahraga, datanglah ke rumah agar kita dapat menyiapkan pesta; sebab bukan hal buruk menyantap makan pada waktunya.”"
+    },
+    {
+      "id": "OD-18.16",
+      "speaker": "Narator, lalu Eumaios (baris 179-191)",
+      "english": "χλαίνας μὲν κατέθεντο κατὰ κλισμούς τε θρόνους τε,\nοἱ δʼ ἱέρευον ὄϊς μεγάλους καὶ πίονας αἶγας,\nἵρευον δὲ σύας σιάλους καὶ βοῦν ἀγελαίην,\nδαῖτʼ ἐντυνόμενοι. τοὶ δʼ ἐξ ἀγροῖο πόλινδε\nὠτρύνοντʼ Ὀδυσεύς τʼ ἰέναι καὶ δῖος ὑφορβός.\nτοῖσι δὲ μύθων ἦρχε συβώτης, ὄρχαμος ἀνδρῶν·\nξεῖνʼ, ἐπεὶ ἂρ δὴ ἔπειτα πόλινδʼ ἰέναι μενεαίνεις\nσήμερον, ὡς ἐπέτελλεν ἄναξ ἐμός—ἦ σʼ ἂν ἐγώ γε\nαὐτοῦ βουλοίμην σταθμῶν ῥυτῆρα λιπέσθαι·\nἀλλὰ τὸν αἰδέομαι καὶ δείδια, μή μοι ὀπίσσω\nνεικείῃ· χαλεπαὶ δέ τʼ ἀνάκτων εἰσὶν ὁμοκλαί—\nἀλλʼ ἄγε νῦν ἴομεν· δὴ γὰρ μέμβλωκε μάλιστα\nἦμαρ, ἀτὰρ τάχα τοι ποτὶ ἕσπερα ῥίγιον ἔσται.",
+      "indonesian": "Demikianlah ia berkata, dan mereka bangkit dan pergi, dan mendengarkan perkataannya. Dan setelah mereka tiba di rumah megah itu mereka meletakkan jubah mereka di kursi-kursi dan tempat duduk tinggi, dan orang-orang mulai menyembelih domba-domba besar dan kambing-kambing gemuk, ya, dan babi-babi yang digemukkan, dan seekor sapi betina muda dari kawanan, dan demikian menyiapkan santapan. Tetapi Odysseus dan penggembala babi yang mulia bergegas pergi dari ladang ke kota; dan penggembala babi, pemimpin manusia itu, berbicara pertama dan berkata: “Orang asing, karena engkau berhasrat pergi ke kota hari ini, sebagaimana tuanku memerintahkan—meski aku sendiri lebih suka engkau ditinggalkan di sini menjaga peternakan; tetapi aku menghormati dan takut kepadanya, jangan-jangan kelak ia menegurku, dan keras teguran para tuan—mari sekarang, marilah kita pergi."
+    },
+    {
+      "id": "OD-18.17",
+      "speaker": "Eumaios, Odysseus, lalu Narator (baris 192-203)",
+      "english": "τὸν δʼ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·\nγιγνώσκω, φρονέω· τά γε δὴ νοέοντι κελεύεις.\nἀλλʼ ἴομεν, σὺ δʼ ἔπειτα διαμπερὲς ἡγεμόνευε.\nδὸς δέ μοι, εἴ ποθί τοι ῥόπαλον τετμημένον ἐστίν,\nσκηρίπτεσθʼ, ἐπεὶ ἦ φατʼ ἀρισφαλέʼ ἔμμεναι οὐδόν.\nἦ ῥα καὶ ἀμφʼ ὤμοισιν ἀεικέα βάλλετο πήρην,\nπυκνὰ ῥωγαλέην· ἐν δὲ στρόφος ἦεν ἀορτήρ·\nΕὔμαιος δʼ ἄρα οἱ σκῆπτρον θυμαρὲς ἔδωκε.\nτὼ βήτην, σταθμὸν δὲ κύνες καὶ βώτορες ἄνδρες\nῥύατʼ ὄπισθε μένοντες· ὁ δʼ ἐς πόλιν ἦγεν ἄνακτα\nπτωχῷ λευγαλέῳ ἐναλίγκιον ἠδὲ γέροντι,\nσκηπτόμενον· τὰ δὲ λυγρὰ περὶ χροῒ εἵματα ἕστο.",
+      "indonesian": "Hari telah jauh berlalu, dan segera engkau akan mendapati lebih dingin menjelang petang.” Lalu Odysseus yang banyak tipu muslihat menjawabnya dan berkata: “Aku mengerti, aku memperhatikan; ini kauperintahkan kepada orang yang memahami. Mari, marilah kita pergi, dan jadilah pemanduku sepanjang jalan. Tetapi berikan aku tongkat untuk bersandar, jika engkau mempunyai yang dipotong di mana pun, sebab sungguh kalian berkata jalan itu berbahaya.” Ia berkata, dan melemparkan ke bahunya kantongnya yang menyedihkan, penuh lubang, tergantung pada tali yang dipilin, dan Eumaios memberinya tongkat yang disukainya. Maka keduanya berangkat, dan anjing-anjing serta para penggembala tinggal di belakang menjaga peternakan; tetapi penggembala babi itu membimbing tuannya ke kota dalam rupa pengemis yang menyedihkan dan tua, bersandar pada tongkat; dan menyedihkan pakaian yang dikenakannya di tubuhnya."
+    },
+    {
+      "id": "OD-18.18",
+      "speaker": "Narator (baris 204-214)",
+      "english": "ἀλλʼ ὅτε δὴ στείχοντες ὁδὸν κάτα παιπαλόεσσαν\nἄστεος ἐγγὺς ἔσαν καὶ ἐπὶ κρήνην ἀφίκοντο\nτυκτὴν καλλίροον, ὅθεν ὑδρεύοντο πολῖται,\nτὴν ποίησʼ Ἴθακος καὶ Νήριτος ἠδὲ Πολύκτωρ·\nἀμφὶ δʼ ἄρʼ αἰγείρων ὑδατοτρεφέων ἦν ἄλσος,\nπάντοσε κυκλοτερές, κατὰ δὲ ψυχρὸν ῥέεν ὕδωρ\nὑψόθεν ἐκ πέτρης· βωμὸς δʼ ἐφύπερθε τέτυκτο\nνυμφάων, ὅθι πάντες ἐπιρρέζεσκον ὁδῖται·\nἔνθα σφέας ἐκίχανʼ υἱὸς Δολίοιο Μελανθεὺς\nαἶγας ἄγων, αἳ πᾶσι μετέπρεπον αἰπολίοισι,\nδεῖπνον μνηστήρεσσι· δύω δʼ ἅμʼ ἕποντο νομῆες.",
+      "indonesian": "Tetapi ketika, dalam perjalanan mereka menyusuri jalan berbatu, mereka dekat kota, dan telah tiba di mata air yang dikerjakan baik dan mengalir indah, tempat penduduk kota menimba air—mata air ini dibuat Ithakos, dan Neritos, dan Polyktor, dan di sekelilingnya ada rumpun pohon poplar yang tumbuh di dekat air, melingkarinya di segala sisi, dan ke bawah air dingin mengalir dari batu di atas, dan di puncaknya dibangun altar untuk para nimfa tempat semua pejalan kaki mempersembahkan persembahan—di sana Melanthios, putra Dolios, bertemu mereka ketika ia menggiring kambing-kambing betinanya, yang terbaik di antara semua kawanan, untuk membuat pesta bagi para pelamar; dan dua penggembala mengikutinya."
+    },
+    {
+      "id": "OD-18.19",
+      "speaker": "Narator, lalu Melanthios (baris 215-225)",
+      "english": "τοὺς δὲ ἰδὼν νείκεσσεν ἔπος τʼ ἔφατʼ ἔκ τʼ ὀνόμαζεν,\nἔκπαγλον καὶ ἀεικές· ὄρινε δὲ κῆρ Ὀδυσῆος·\nνῦν μὲν δὴ μάλα πάγχυ κακὸς κακὸν ἡγηλάζει,\nὡς αἰεὶ τὸν ὁμοῖον ἄγει θεὸς ὡς τὸν ὁμοῖον.\nπῇ δὴ τόνδε μολοβρὸν ἄγεις, ἀμέγαρτε συβῶτα,\nπτωχὸν ἀνιηρόν δαιτῶν ἀπολυμαντῆρα;\nὃς πολλῇς φλιῇσι παραστὰς θλίψεται ὤμους,\nαἰτίζων ἀκόλους, οὐκ ἄορας οὐδὲ λέβητας·\nτόν κʼ εἴ μοι δοίης σταθμῶν ῥυτῆρα γενέσθαι\nσηκοκόρον τʼ ἔμεναι θαλλόν τʼ ἐρίφοισι φορῆναι,\nκαί κεν ὀρὸν πίνων μεγάλην ἐπιγουνίδα θεῖτο.",
+      "indonesian": "Ketika ia melihat mereka, ia berbicara dan menyapa mereka, dan mencaci mereka dengan kata-kata mengerikan dan tidak pantas, dan menggerakkan hati Odysseus: “Lihatlah sekarang, sungguh yang hina memimpin yang hina. Seperti senantiasa, dewa mempertemukan yang serupa dengan yang serupa. Ke mana, kumohon, engkau membimbing orang celaka kotor ini, engkau penggembala babi menyedihkan, pengemis pengganggu ini untuk merusak pesta-pesta kami? Ia laki-laki yang akan berdiri dan menggosokkan bahunya pada banyak tiang pintu, mengemis sisa makanan, bukan pedang atau kuali. Jika engkau mau memberikan orang ini kepadaku untuk menjaga peternakanku, menyapu kandang-kandang dan membawa tunas-tunas muda kepada anak-anak kambing, maka dengan meminum air dadih ia dapat memperoleh paha yang kokoh."
+    },
+    {
+      "id": "OD-18.20",
+      "speaker": "Melanthios (baris 226-236)",
+      "english": "ἀλλʼ ἐπεὶ οὖν δὴ ἔργα κάκʼ ἔμμαθεν, οὐκ ἐθελήσει\nἔργον ἐποίχεσθαι, ἀλλὰ πτώσσων κατὰ δῆμον\nβούλεται αἰτίζων βόσκειν ἣν γαστέρʼ ἄναλτον.\nἀλλʼ ἔκ τοι ἐρέω, τὸ δὲ καὶ τετελεσμένον ἔσται·\nαἴ κʼ ἔλθῃ πρὸς δώματʼ Ὀδυσσῆος θείοιο,\nπολλά οἱ ἀμφὶ κάρη σφέλα ἀνδρῶν ἐκ παλαμάων\nπλευραὶ ἀποτρίψουσι δόμον κάτα βαλλομένοιο.\nὣς φάτο, καὶ παριὼν λὰξ ἔνθορεν ἀφραδίῃσιν\nἰσχίῳ· οὐδέ μιν ἐκτὸς ἀταρπιτοῦ ἐστυφέλιξεν,\nἀλλʼ ἔμενʼ ἀσφαλέως· ὁ δὲ μερμήριξεν Ὀδυσσεὺς\nἠὲ μεταΐξας ῥοπάλῳ ἐκ θυμὸν ἕλοιτο,",
+      "indonesian": "Tetapi karena ia hanya mempelajari perbuatan jahat, ia tidak akan peduli menyibukkan diri dengan pekerjaan, melainkan lebih berniat pergi mengendap-endap melalui negeri, agar dengan mengemis ia dapat memberi makan perutnya yang tak pernah kenyang. Tetapi aku akan berbicara terus terang kepadamu, dan perkataan ini sungguh akan terlaksana. Jika ia datang ke istana Odysseus yang ilahi, banyak bangku kaki, dilemparkan mengelilingi kepalanya oleh tangan orang-orang yang laki-laki, akan patah pada tulang rusuknya ketika ia dilempari melalui rumah itu.”"
+    },
+    {
+      "id": "OD-18.21",
+      "speaker": "Narator, lalu Eumaios (baris 237-246)",
+      "english": "ἦ πρὸς γῆν ἐλάσειε κάρη ἀμφουδὶς ἀείρας.\nἀλλʼ ἐπετόλμησε, φρεσὶ δʼ ἔσχετο· τὸν δὲ συβώτης\nνείκεσʼ ἐσάντα ἰδών, μέγα δʼ εὔξατο χεῖρας ἀνασχών·\nνύμφαι κρηναῖαι, κοῦραι Διός, εἴ ποτʼ Ὀδυσσεὺς\nὔμμʼ ἐπὶ μηρίʼ ἔκηε, καλύψας πίονι δημῷ,\nἀρνῶν ἠδʼ ἐρίφων, τόδε μοι κρηήνατʼ ἐέλδωρ,\nὡς ἔλθοι μὲν κεῖνος ἀνήρ, ἀγάγοι δέ ἑ δαίμων·\nτῷ κέ τοι ἀγλαΐας γε διασκεδάσειεν ἁπάσας,\nτὰς νῦν ὑβρίζων φορέεις, ἀλαλήμενος αἰεὶ\nἄστυ κάτʼ· αὐτὰρ μῆλα κακοὶ φθείρουσι νομῆες.",
+      "indonesian": "Demikianlah ia berkata, dan ketika lewat ia menendang Odysseus di pinggul dalam kebodohannya, namun ia tidak mengusirnya dari jalan, melainkan Odysseus berdiri teguh. Dan Odysseus merenungkan apakah ia harus melompat kepadanya dan mengambil nyawanya dengan tongkatnya, atau menangkapnya melingkari tubuhnya, dan mengangkatnya, dan membanting kepalanya ke tanah. Namun ia bertahan, dan menahan diri dari maksudnya. Dan penggembala babi itu memandang wajah laki-laki itu, dan menegurnya, dan mengangkat tangannya, dan berdoa keras: “Para nimfa mata air, putri-putri Zeus, jika pernah Odysseus membakar di altar-altar kalian potongan paha anak domba atau anak kambing, terbungkus lemak kaya, penuhilah doa ini bagiku; berikanlah agar ia, tuanku, dapat kembali, dan seorang dewa membimbingnya. Maka ia akan mencerai-beraikan semua lagak angkuh yang kini kaupasang dalam keangkuhanmu, senantiasa berkeliaran mengelilingi kota, sementara penggembala-penggembala jahat menghancurkan kawanan.”"
+    },
+    {
+      "id": "OD-18.22",
+      "speaker": "Narator, lalu Melanthios (baris 247-257)",
+      "english": "τὸν δʼ αὖτε προσέειπε Μελάνθιος, αἰπόλος αἰγῶν·\nὢ πόποι, οἷον ἔειπε κύων ὀλοφώϊα εἰδώς,\nτόν ποτʼ ἐγὼν ἐπὶ νηὸς ἐϋσσέλμοιο μελαίνης\nἄξω τῆλʼ Ἰθάκης, ἵνα μοι βίοτον πολὺν ἄλφοι.\nαἲ γὰρ Τηλέμαχον βάλοι ἀργυρότοξος Ἀπόλλων\nσήμερον ἐν μεγάροις, ἢ ὑπὸ μνηστῆρσι δαμείη,\nὡς Ὀδυσῆΐ γε τηλοῦ ἀπώλετο νόστιμον ἦμαρ.\nὣς εἰπὼν τοὺς μὲν λίπεν αὐτοῦ ἦκα κιόντας,\nαὐτὰρ ὁ βῆ, μάλα δʼ ὦκα δόμους ἵκανεν ἄνακτος.\nαὐτίκα δʼ εἴσω ἴεν, μετὰ δὲ μνηστῆρσι καθῖζεν,\nἀντίον Εὐρυμάχου· τὸν γὰρ φιλέεσκε μάλιστα.",
+      "indonesian": "Lalu Melanthios, penggembala kambing itu, menjawabnya: “Lihatlah sekarang, bagaimana anjing itu berbicara, pikirannya penuh kejahatan. Dia suatu hari akan kubawa dengan kapal hitam berbangku jauh dari Ithaka, agar ia dapat mendatangkan banyak kekayaan bagiku. Andai Apollo yang berbusur perak memukul Telemakhos hari ini di istana, atau ia dibunuh oleh para pelamar, sepasti bagi Odysseus di negeri jauh hari kepulangan telah hilang.” Sambil berkata demikian, ia meninggalkan mereka di sana, ketika mereka berjalan perlahan, tetapi ia sendiri melangkah maju dan dengan sangat cepat tiba di istana raja. Segera ia masuk dan duduk di antara para pelamar berhadapan dengan Eurymakhos, sebab ia paling mengasihinya di antara semua."
+    },
+    {
+      "id": "OD-18.23",
+      "speaker": "Narator, lalu Odysseus (baris 258-268)",
+      "english": "τῷ πάρα μὲν κρειῶν μοῖραν θέσαν οἳ πονέοντο,\nσῖτον δʼ αἰδοίη ταμίη παρέθηκε φέρουσα\nἔδμεναι. ἀγχίμολον δʼ Ὀδυσεὺς καὶ δῖος ὑφορβὸς\nστήτην ἐρχομένω, περὶ δέ σφεας ἤλυθʼ ἰωὴ\nφόρμιγγος γλαφυρῆς· ἀνὰ γάρ σφισι βάλλετʼ ἀείδειν\nΦήμιος· αὐτὰρ ὁ χειρὸς ἑλὼν προσέειπε συβώτην·\nΕὔμαιʼ, ἦ μάλα δὴ τάδε δώματα κάλʼ Ὀδυσῆος,\nῥεῖα δʼ ἀρίγνωτʼ ἐστὶ καὶ ἐν πολλοῖσιν ἰδέσθαι.\nἐξ ἑτέρων ἕτερʼ ἐστίν, ἐπήσκηται δέ οἱ αὐλὴ\nτοίχῳ καὶ θριγκοῖσι, θύραι δʼ εὐερκέες εἰσὶ\nδικλίδες· οὐκ ἄν τίς μιν ἀνὴρ ὑπεροπλίσσαιτο.",
+      "indonesian": "Lalu di sisinya mereka yang melayani menaruh sepotong daging, dan pengurus rumah yang serius membawa dan menghidangkan di hadapannya roti untuk ia makan. Dan Odysseus dan penggembala babi yang mulia berhenti ketika mereka mendekat, dan mengelilingi mereka bergema bunyi lira berongga, sebab Phemios memetik senar-senarnya untuk bernyanyi di hadapan para pelamar. Lalu Odysseus menggenggam tangan penggembala babi itu dan berkata: “Eumaios, sungguh ini rumah indah Odysseus. Mudah rumah ini dapat dikenali, meski terlihat di antara banyak rumah. Ada bangunan di atas bangunan, dan halaman dibangun dengan dinding dan penutup atas, dan gerbang ganda berpagar baik; tidak seorang pun dapat menghinanya."
+    },
+    {
+      "id": "OD-18.24",
+      "speaker": "Odysseus, lalu Eumaios (baris 269-279)",
+      "english": "γιγνώσκω δʼ ὅτι πολλοὶ ἐν αὐτῷ δαῖτα τίθενται\nἄνδρες, ἐπεὶ κνίση μὲν ἀνήνοθεν, ἐν δέ τε φόρμιγξ\nἠπύει, ἣν ἄρα δαιτὶ θεοὶ ποίησαν ἑταίρην.\nτὸν δʼ ἀπαμειβόμενος προσέφης, Εὔμαιε συβῶτα·\nῥεῖʼ ἔγνως, ἐπεὶ οὐδὲ τά τʼ ἄλλα πέρ ἐσσʼ ἀνοήμων.\nἀλλʼ ἄγε δὴ φραζώμεθʼ ὅπως ἔσται τάδε ἔργα.\nἠὲ σὺ πρῶτος ἔσελθε δόμους εὖ ναιετάοντας,\nδύσεο δὲ μνηστῆρας, ἐγὼ δʼ ὑπολείψομαι αὐτοῦ·\nεἰ δʼ ἐθέλεις, ἐπίμεινον, ἐγὼ δʼ εἶμι προπάροιθε·\nμηδὲ σὺ δηθύνειν, μή τίς σʼ ἔκτοσθε νοήσας\nἢ βάλῃ ἢ ἐλάσῃ· τὰ δέ σε φράζεσθαι ἄνωγα.",
+      "indonesian": "Dan kuperhatikan bahwa di dalam rumah itu sendiri banyak orang berpesta: sebab aroma daging naik darinya, dan bersamanya bergema suara lira, yang dijadikan para dewa pendamping pesta.” Kepadanya kemudian, penggembala babi Eumaios, engkau menjawab dan berkata: “Dengan mudah engkau memperhatikannya, sebab dalam segala hal engkau siap akal. Tetapi mari, marilah kita memikirkan bagaimana hal-hal ini akan terjadi. Entah engkau masuk lebih dulu ke istana megah itu, dan bergabung dengan rombongan para pelamar, dan aku akan tetap di belakang di sini, atau, jika engkau mau, tetaplah engkau di sini dan aku akan pergi mendahuluimu. Tetapi jangan berlama-lama, jangan sampai seseorang melihatmu di luar dan melemparimu atau memukulmu. Tentang ini kuperintahkan engkau memikirkannya.”"
+    },
+    {
+      "id": "OD-18.25",
+      "speaker": "Narator, lalu Odysseus (baris 280-289)",
+      "english": "τὸν δʼ ἠμείβετʼ ἔπειτα πολύτλας δῖος Ὀδυσσεύς·\nγιγνώσκω, φρονέω· τά γε δὴ νοέοντι κελεύεις.\nἀλλʼ ἔρχευ προπάροιθεν, ἐγὼ δʼ ὑπολείψομαι αὐτοῦ.\nοὐ γάρ τι πληγέων ἀδαήμων οὐδὲ βολάων·\nτολμήεις μοι θυμός, ἐπεὶ κακὰ πολλὰ πέπονθα\nκύμασι καὶ πολέμῳ· μετὰ καὶ τόδε τοῖσι γενέσθω·\nγαστέρα δʼ οὔ πως ἔστιν ἀποκρύψαι μεμαυῖαν,\nοὐλομένην, ἣ πολλὰ κάκʼ ἀνθρώποισι δίδωσι,\nτῆς ἕνεκεν καὶ νῆες ἐΰζυγοι ὁπλίζονται\nπόντον ἐπʼ ἀτρύγετον, κακὰ δυσμενέεσσι φέρουσαι.",
+      "indonesian": "Lalu Odysseus yang banyak menderita dan mulia menjawabnya: “Aku mengerti, aku memperhatikan; ini kauperintahkan kepada orang yang memahami. Tetapi pergilah engkau mendahului, dan aku akan tetap di belakang di sini; sebab sama sekali aku tidak asing terhadap pukulan dan lemparan. Teguh hatiku, sebab banyak kejahatan telah kuderita di tengah gelombang dan dalam perang; biarlah ini juga ditambahkan pada apa yang telah berlalu. Tetapi perut yang lapar menggerogoti tidak dapat disembunyikan manusia mana pun, wabah terkutuk yang mendatangkan banyak kejahatan atas manusia. Karenanya kapal-kapal berbangku juga disiapkan, yang membawa kejahatan kepada musuh melintasi laut yang tak pernah beristirahat.”"
+    },
+    {
+      "id": "OD-18.26",
+      "speaker": "Narator (baris 290-301)",
+      "english": "ὣς οἱ μὲν τοιαῦτα πρὸς ἀλλήλους ἀγόρευον·\nἂν δὲ κύων κεφαλήν τε καὶ οὔατα κείμενος ἔσχεν,\nἌργος, Ὀδυσσῆος ταλασίφρονος, ὅν ῥά ποτʼ αὐτὸς\nθρέψε μέν, οὐδʼ ἀπόνητο, πάρος δʼ εἰς Ἴλιον ἱρὴν\nᾤχετο. τὸν δὲ πάροιθεν ἀγίνεσκον νέοι ἄνδρες\nαἶγας ἐπʼ ἀγροτέρας ἠδὲ πρόκας ἠδὲ λαγωούς·\nδὴ τότε κεῖτʼ ἀπόθεστος ἀποιχομένοιο ἄνακτος,\nἐν πολλῇ κόπρῳ, ἥ οἱ προπάροιθε θυράων\nἡμιόνων τε βοῶν τε ἅλις κέχυτʼ, ὄφρʼ ἂν ἄγοιεν\nδμῶες Ὀδυσσῆος τέμενος μέγα κοπρήσοντες·\nἔνθα κύων κεῖτʼ Ἄργος, ἐνίπλειος κυνοραιστέων.\nδὴ τότε γʼ, ὡς ἐνόησεν Ὀδυσσέα ἐγγὺς ἐόντα,",
+      "indonesian": "Demikianlah mereka berbicara satu sama lain. Dan seekor anjing yang terbaring di sana mengangkat kepala dan menegakkan telinganya, Argos, anjing Odysseus yang berhati teguh, yang dahulu ia sendiri pelihara, tetapi tidak bergembira karenanya, sebab sebelum itu ia pergi ke Ilios suci. Pada masa lalu para pemuda biasa membawa anjing itu berburu kambing liar, dan rusa, dan kelinci; tetapi sekarang ia terbaring terabaikan, tuannya pergi, dalam kotoran dalam bagal dan sapi, yang terbaring bertumpuk di depan pintu, sampai budak-budak Odysseus mengambilnya untuk memupuk tanahnya yang luas. Di sana terbaring anjing Argos, penuh kutu; namun bahkan sekarang, ketika ia memperhatikan Odysseus berdiri dekat, ia mengibaskan ekornya dan menjatuhkan kedua telinganya, tetapi lebih dekat kepada tuannya ia tidak lagi mempunyai kekuatan untuk bergerak."
+    },
+    {
+      "id": "OD-18.27",
+      "speaker": "Narator, Odysseus, lalu Eumaios (baris 302-313)",
+      "english": "οὐρῇ μέν ῥʼ ὅ γʼ ἔσηνε καὶ οὔατα κάββαλεν ἄμφω,\nἆσσον δʼ οὐκέτʼ ἔπειτα δυνήσατο οἷο ἄνακτος\nἐλθέμεν· αὐτὰρ ὁ νόσφιν ἰδὼν ἀπομόρξατο δάκρυ,\nῥεῖα λαθὼν Εὔμαιον, ἄφαρ δʼ ἐρεείνετο μύθῳ·\nΕὔμαιʼ, ἦ μάλα θαῦμα, κύων ὅδε κεῖτʼ ἐνὶ κόπρῳ.\nκαλὸς μὲν δέμας ἐστίν, ἀτὰρ τόδε γʼ οὐ σάφα οἶδα,\nεἰ δὴ καὶ ταχὺς ἔσκε θέειν ἐπὶ εἴδεϊ τῷδε,\nἦ αὔτως οἷοί τε τραπεζῆες κύνες ἀνδρῶν\nγίγνοντʼ· ἀγλαΐης δʼ ἕνεκεν κομέουσιν ἄνακτες.\nτὸν δʼ ἀπαμειβόμενος προσέφης, Εὔμαιε συβῶτα·\nκαὶ λίην ἀνδρός γε κύων ὅδε τῆλε θανόντος.\nεἰ τοιόσδʼ εἴη ἠμὲν δέμας ἠδὲ καὶ ἔργα,",
+      "indonesian": "Lalu Odysseus memalingkan pandangan dan menyeka air mata, dengan mudah menyembunyikan dari Eumaios apa yang ia lakukan; dan segera ia menanyainya dan berkata: “Eumaios, sungguh aneh anjing ini terbaring di sini dalam kotoran. Ia bagus bentuknya, tetapi aku tidak tahu jelas apakah ia mempunyai kecepatan kaki menyamai keindahan ini atau apakah ia hanya seperti anjing meja, yang dipelihara tuan-tuan mereka untuk pameran.” Kepadanya kemudian, penggembala babi Eumaios, engkau menjawab dan berkata: “Ya, sungguh ini anjing laki-laki yang telah mati di negeri jauh."
+    },
+    {
+      "id": "OD-18.28",
+      "speaker": "Eumaios (baris 314-324)",
+      "english": "οἷόν μιν Τροίηνδε κιὼν κατέλειπεν Ὀδυσσεύς,\nαἶψά κε θηήσαιο ἰδὼν ταχυτῆτα καὶ ἀλκήν.\nοὐ μὲν γάρ τι φύγεσκε βαθείης βένθεσιν ὕλης\nκνώδαλον, ὅττι δίοιτο· καὶ ἴχνεσι γὰρ περιῄδη·\nνῦν δʼ ἔχεται κακότητι, ἄναξ δέ οἱ ἄλλοθι πάτρης\nὤλετο, τὸν δὲ γυναῖκες ἀκηδέες οὐ κομέουσι.\nδμῶες δʼ, εὖτʼ ἂν μηκέτʼ ἐπικρατέωσιν ἄνακτες,\nοὐκέτʼ ἔπειτʼ ἐθέλουσιν ἐναίσιμα ἐργάζεσθαι·\nἥμισυ γάρ τʼ ἀρετῆς ἀποαίνυται εὐρύοπα Ζεὺς\nἀνέρος, εὖτʼ ἄν μιν κατὰ δούλιον ἦμαρ ἕλῃσιν.\nὣς εἰπὼν εἰσῆλθε δόμους εὖ ναιετάοντας,",
+      "indonesian": "Jika ia hanya dalam bentuk dan perbuatan seperti ketika Odysseus meninggalkannya dan pergi ke Troya, engkau akan segera takjub melihat kecepatan dan kekuatannya. Tidak ada makhluk yang ia kejutkan di kedalaman hutan lebat dapat lolos darinya, dan dalam melacak pun ia tajam penciumannya. Tetapi sekarang ia dalam keadaan buruk, dan tuannya telah binasa jauh dari tanah kelahirannya, dan perempuan-perempuan yang lalai tidak merawatnya. Budak-budak, ketika tuan-tuan mereka kehilangan kuasa, tidak lagi berniat sesudah itu melakukan pelayanan jujur: sebab Zeus, yang suaranya terbawa jauh, mengambil separuh nilai seorang laki-laki, ketika hari perbudakan menimpanya.”"
+    },
+    {
+      "id": "OD-18.29",
+      "speaker": "Narator (baris 325-335)",
+      "english": "βῆ δʼ ἰθὺς μεγάροιο μετὰ μνηστῆρας ἀγαυούς.\nἌργον δʼ αὖ κατὰ μοῖρʼ ἔλαβεν μέλανος θανάτοιο,\nαὐτίκʼ ἰδόντʼ Ὀδυσῆα ἐεικοστῷ ἐνιαυτῷ.\nτὸν δὲ πολὺ πρῶτος ἴδε Τηλέμαχος θεοειδὴς\nἐρχόμενον κατὰ δῶμα συβώτην, ὦκα δʼ ἔπειτα\nνεῦσʼ ἐπὶ οἷ καλέσας· ὁ δὲ παπτήνας ἕλε δίφρον\nκείμενον, ἔνθα τε δαιτρὸς ἐφίζεσκε κρέα πολλὰ\nδαιόμενος μνηστῆρσι δόμον κάτα δαινυμένοισι·\nτὸν κατέθηκε φέρων πρὸς Τηλεμάχοιο τράπεζαν\nἀντίον, ἔνθα δʼ ἄρʼ αὐτὸς ἐφέζετο· τῷ δʼ ἄρα κῆρυξ\nμοῖραν ἑλὼν ἐτίθει κανέου τʼ ἐκ σῖτον ἀείρας.",
+      "indonesian": "Sambil berkata demikian, ia masuk rumah megah itu dan pergi lurus ke balairung bergabung dengan rombongan para pelamar yang agung. Tetapi mengenai Argos, nasib kematian hitam segera merenggutnya ketika ia telah melihat Odysseus pada tahun kedua puluh. Kini ketika penggembala babi itu datang melalui balairung Telemakhos yang seperti dewa jauh yang pertama melihatnya, dan dengan cepat dengan anggukan ia memanggilnya ke sisinya. Dan Eumaios melihat sekelilingnya dan mengambil bangku yang terbaring dekat, tempat pemotong daging biasa duduk ketika memotong untuk para pelamar banyak potongan daging, ketika mereka berpesta di balairung. Bangku ini ia ambil dan taruh di meja Telemakhos, berhadapan dengannya, dan di sana ia sendiri duduk. Dan seorang bentara mengambil sepotong daging dan menaruhnya di hadapannya, dan roti dari keranjang."
+    },
+    {
+      "id": "OD-18.30",
+      "speaker": "Narator, lalu Telemakhos (baris 336-346)",
+      "english": "ἀγχίμολον δὲ μετʼ αὐτὸν ἐδύσετο δώματʼ Ὀδυσσεύς,\nπτωχῷ λευγαλέῳ ἐναλίγκιος ἠδὲ γέροντι,\nσκηπτόμενος· τὰ δὲ λυγρὰ περὶ χροΐ εἵματα ἕστο.\nἷζε δʼ ἐπὶ μελίνου οὐδοῦ ἔντοσθε θυράων,\nκλινάμενος σταθμῷ κυπαρισσίνῳ, ὅν ποτε τέκτων\nξέσσεν ἐπισταμένως καὶ ἐπὶ στάθμην ἴθυνεν.\nΤηλέμαχος δʼ ἐπὶ οἷ καλέσας προσέειπε συβώτην,\nἄρτον τʼ οὖλον ἑλὼν περικαλλέος ἐκ κανέοιο\nκαὶ κρέας, ὥς οἱ χεῖρες ἐχάνδανον ἀμφιβαλόντι·\nδὸς τῷ ξείνῳ ταῦτα φέρων αὐτόν τε κέλευε\nαἰτίζειν μάλα πάντας ἐποιχόμενον μνηστῆρας·",
+      "indonesian": "Tak lama sesudahnya Odysseus masuk istana dalam rupa pengemis yang menyedihkan dan tua, bersandar pada tongkat, dan menyedihkan pakaian yang dikenakannya di tubuhnya. Ia duduk di ambang kayu ash di dalam pintu, bersandar pada tiang kayu sipres, yang dahulu seorang tukang kayu serut dengan terampil dan buat lurus menurut garis. Lalu Telemakhos memanggil penggembala babi itu kepadanya, dan, mengambil sepotong roti utuh dari keranjang indah, dan semua daging yang dapat dipegang tangannya dalam genggaman, berbicara kepadanya berkata: “Ambillah, dan berikan makanan ini kepada orang asing di sana, dan suruhlah ia berkeliling sendiri dan mengemis dari para pelamar satu per satu. Rasa malu bukan kawan baik bagi laki-laki yang membutuhkan.”"
+    },
+    {
+      "id": "OD-18.31",
+      "speaker": "Narator, Eumaios, lalu Odysseus (baris 347-357)",
+      "english": "αἰδὼς δʼ οὐκ ἀγαθὴ κεχρημένῳ ἀνδρὶ παρεῖναι.\nὣς φάτο, βῆ δὲ συφορβός, ἐπεὶ τὸν μῦθον ἄκουσεν,\nἀγχοῦ δʼ ἱστάμενος ἔπεα πτερόεντʼ ἀγόρευε·\nΤηλέμαχός τοι, ξεῖνε, διδοῖ τάδε, καί σε κελεύει\nαἰτίζειν μάλα πάντας ἐποιχόμενον μνηστῆρας·\nαἰδῶ δʼ οὐκ ἀγαθήν φησʼ ἔμμεναι ἀνδρὶ προΐκτῃ.\nτὸν δʼ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·\nΖεῦ ἄνα, Τηλέμαχόν μοι ἐν ἀνδράσιν ὄλβιον εἶναι,\nκαί οἱ πάντα γένοιθʼ ὅσσα φρεσὶν ᾗσι μενοινᾷ.\nἦ ῥα καὶ ἀμφοτέρῃσιν ἐδέξατο καὶ κατέθηκεν\nαὖθι ποδῶν προπάροιθεν, ἀεικελίης ἐπὶ πήρης,",
+      "indonesian": "Demikianlah ia berkata, dan penggembala babi itu pergi setelah mendengar perkataan ini, dan menghampiri Odysseus mengucapkan kepadanya kata-kata bersayap: “Orang asing, Telemakhos memberikan ini kepadamu, dan menyuruhmu berkeliling dan mengemis dari para pelamar satu per satu. Rasa malu, katanya, bukan hal baik pada laki-laki pengemis.” Lalu Odysseus yang banyak tipu muslihat menjawabnya dan berkata: “Raja Zeus, berikanlah, kumohon kepadamu, agar Telemakhos diberkati di antara manusia, dan memperoleh semua yang diinginkan hatinya.” Ia berkata, dan mengambil makanan itu dengan kedua tangannya dan menaruhnya di sana di depan kakinya di kantongnya yang menyedihkan. Lalu ia makan selama penyanyi bernyanyi di istana."
+    },
+    {
+      "id": "OD-18.32",
+      "speaker": "Narator (baris 358-368)",
+      "english": "ἤσθιε δʼ ἧος ἀοιδὸς ἐνὶ μεγάροισιν ἄειδεν·\nεὖθʼ ὁ δεδειπνήκειν, ὁ δʼ ἐπαύετο θεῖος ἀοιδός.\nμνηστῆρες δʼ ὁμάδησαν ἀνὰ μέγαρʼ. αὐτὰρ Ἀθήνη,\nἄγχι παρισταμένη Λαερτιάδην Ὀδυσῆα\nὤτρυνʼ, ὡς ἂν πύρνα κατὰ μνηστῆρας ἀγείροι,\nγνοίη θʼ οἵ τινές εἰσιν ἐναίσιμοι οἵ τʼ ἀθέμιστοι·\nἀλλʼ οὐδʼ ὥς τινʼ ἔμελλʼ ἀπαλεξήσειν κακότητος.\nβῆ δʼ ἴμεν αἰτήσων ἐνδέξια φῶτα ἕκαστον,\nπάντοσε χεῖρʼ ὀρέγων, ὡς εἰ πτωχὸς πάλαι εἴη.\nοἱ δʼ ἐλεαίροντες δίδοσαν, καὶ ἐθάμβεον αὐτόν,\nἀλλήλους τʼ εἴροντο τίς εἴη καὶ πόθεν ἔλθοι.",
+      "indonesian": "Tetapi setelah ia makan dan penyanyi ilahi berhenti bernyanyi, para pelamar pecah dalam kegaduhan di seluruh istana; tetapi Athena mendekat ke sisi Odysseus, putra Laertes, dan menggerakkannya pergi di antara para pelamar dan mengumpulkan potongan roti, dan mempelajari siapa di antara mereka yang benar dan siapa yang melanggar hukum. Namun meski demikian ia tidak berniat menyelamatkan seorang pun dari mereka dari kehancuran. Maka ia berangkat mengemis dari setiap orang, mulai dari kanan, mengulurkan tangannya ke segala sisi, seolah ia telah lama menjadi pengemis. Dan mereka mengasihaninya dan memberi, dan mengaguminya, bertanya satu sama lain siapa ia dan dari mana ia datang."
+    },
+    {
+      "id": "OD-18.33",
+      "speaker": "Narator, Melanthios, lalu Antinoos (baris 369-379)",
+      "english": "τοῖσι δὲ καὶ μετέειπε Μελάνθιος, αἰπόλος αἰγῶν·\nκέκλυτέ μευ, μνηστῆρες ἀγακλειτῆς βασιλείης,\nτοῦδε περὶ ξείνου· ἦ γάρ μιν πρόσθεν ὄπωπα.\nἦ τοι μέν οἱ δεῦρο συβώτης ἡγεμόνευεν,\nαὐτὸν δʼ οὐ σάφα οἶδα, πόθεν γένος εὔχεται εἶναι.\nὣς ἔφατʼ, Ἀντίνοος δʼ ἔπεσιν νείκεσσε συβώτην·\nὦ ἀρίγνωτε συβῶτα, τίη δὲ σὺ τόνδε πόλινδε\nἤγαγες; ἦ οὐχ ἅλις ἧμιν ἀλήμονές εἰσι καὶ ἄλλοι,\nπτωχοὶ ἀνιηροί, δαιτῶν ἀπολυμαντῆρες;\nἦ ὄνοσαι ὅτι τοι βίοτον κατέδουσιν ἄνακτος\nἐνθάδʼ ἀγειρόμενοι, σὺ δὲ καὶ προτὶ τόνδʼ ἐκάλεσσας;",
+      "indonesian": "Lalu di antara mereka berbicara Melanthios, penggembala kambing itu: “Dengarkan aku, para pelamar ratu mulia, mengenai orang asing ini, sebab sungguh aku telah melihatnya sebelumnya. Sungguh penggembala babi yang membimbingnya ke sini, tetapi tentang laki-laki itu sendiri aku tidak tahu pasti dari mana ia menyatakan kelahirannya.” Demikianlah ia berkata, dan Antinoos menegur penggembala babi itu, berkata: “Penggembala babi termasyhur, mengapa, kumohon, engkau membawa laki-laki ini ke kota? Tidakkah kita mempunyai gelandangan cukup tanpa dia, pengemis pengganggu untuk merusak pesta kita? Tidakkah engkau mengira cukup bahwa mereka berkumpul di sini dan melahap harta tuanmu, sehingga engkau mengundang orang ini juga?”"
+    },
+    {
+      "id": "OD-18.34",
+      "speaker": "Narator, lalu Eumaios (baris 380-390)",
+      "english": "τὸν δʼ ἀπαμειβόμενος προσέφης, Εὔμαιε συβῶτα·\nἈντίνοʼ, οὐ μὲν καλὰ καὶ ἐσθλὸς ἐὼν ἀγορεύεις·\nτίς γὰρ δὴ ξεῖνον καλεῖ ἄλλοθεν αὐτὸς ἐπελθὼν\nἄλλον γʼ, εἰ μὴ τῶν οἳ δημιοεργοὶ ἔασι,\nμάντιν ἢ ἰητῆρα κακῶν ἢ τέκτονα δούρων,\nἢ καὶ θέσπιν ἀοιδόν, ὅ κεν τέρπῃσιν ἀείδων;\nοὗτοι γὰρ κλητοί γε βροτῶν ἐπʼ ἀπείρονα γαῖαν·\nπτωχὸν δʼ οὐκ ἄν τις καλέοι τρύξοντα ἓ αὐτόν.\nἀλλʼ αἰεὶ χαλεπὸς περὶ πάντων εἶς μνηστήρων\nδμωσὶν Ὀδυσσῆος, πέρι δʼ αὖτʼ ἐμοί· αὐτὰρ ἐγώ γε\nοὐκ ἀλέγω, ἧός μοι ἐχέφρων Πηνελόπεια",
+      "indonesian": "Kepadanya kemudian, penggembala babi Eumaios, engkau menjawab dan berkata: “Antinoos, bukan kata-kata indah yang kauucapkan ini, meski engkau mulia. Siapa, kumohon, dengan sendirinya pernah mencari dan mengundang orang asing dari luar negeri, kecuali salah seorang yang ahli dalam kerajinan publik, seorang nabi, atau penyembuh penyakit, atau pembangun, ya, atau penyanyi ilahi, yang memberi kegembiraan dengan nyanyiannya? Sebab orang-orang ini diundang di seluruh bumi tak terbatas. Namun pengemis tidak akan diundang manusia mana pun untuk menjadi beban bagi dirinya. Tetapi engkau senantiasa keras di atas semua pelamar terhadap budak-budak Odysseus, dan paling terhadapku; namun aku tidak peduli, selama nyonyaku, Penelope yang setia, hidup di istana, dan Telemakhos yang seperti dewa.”"
+    },
+    {
+      "id": "OD-18.35",
+      "speaker": "Narator, lalu Telemakhos (baris 391-401)",
+      "english": "ζώει ἐνὶ μεγάροις καὶ Τηλέμαχος θεοειδής.\nτὸν δʼ αὖ Τηλέμαχος πεπνυμένος ἀντίον ηὔδα·\nσίγα, μή μοι τοῦτον ἀμείβεο πολλὰ ἔπεσσιν·\nἈντίνοος δʼ εἴωθε κακῶς ἐρεθιζέμεν αἰεὶ\nμύθοισιν χαλεποῖσιν, ἐποτρύνει δὲ καὶ ἄλλους.\nἦ ῥα καὶ Ἀντίνοον ἔπεα πτερόεντα προσηύδα·\nἈντίνοʼ, ἦ μευ καλὰ πατὴρ ὣς κήδεαι υἷος,\nὃς τὸν ξεῖνον ἄνωγας ἀπὸ μεγάροιο διέσθαι\nμύθῳ ἀναγκαίῳ· μὴ τοῦτο θεὸς τελέσειε.\nδός οἱ ἑλών· οὔ τοι φθονέω· κέλομαι γὰρ ἐγώ γε·\nμήτʼ οὖν μητέρʼ ἐμὴν ἅζευ τό γε μήτε τινʼ ἄλλον",
+      "indonesian": "Lalu Telemakhos yang bijak menjawabnya: “Diamlah: jangan, kuperintahkan kepadamu, menjawab laki-laki di sana dengan banyak kata, sebab Antinoos biasa senantiasa dengan cara jahat memancing kemarahan dengan kata-kata keras, ya, dan mendorong yang lain juga.” Dengan ini ia mengucapkan kata-kata bersayap kepada Antinoos: “Antinoos, sungguh engkau peduli baik kepadaku, sebagaimana ayah kepada putranya, karena engkau menyuruhku mengusir orang asing di sana dari balairung dengan kata paksaan. Semoga dewa tidak pernah mewujudkan hal seperti itu. Tidak, ambillah dan berikan sesuatu kepadanya: aku tidak keberatan, melainkan aku sendiri menyuruhmu memberi. Dalam perkara ini jangan pedulikan ibuku, tidak, jangan pula budak mana pun yang ada di rumah Odysseus yang ilahi."
+    },
+    {
+      "id": "OD-18.36",
+      "speaker": "Telemakhos, Antinoos, lalu Narator (baris 402-412)",
+      "english": "δμώων, οἳ κατὰ δώματʼ Ὀδυσσῆος θείοιο.\nἀλλʼ οὔ τοι τοιοῦτον ἐνὶ στήθεσσι νόημα·\nαὐτὸς γὰρ φαγέμεν πολὺ βούλεαι ἢ δόμεν ἄλλῳ.\nτὸν δʼ αὖτʼ Ἀντίνοος ἀπαμειβόμενος προσέειπε·\nΤηλέμαχʼ ὑψαγόρη, μένος ἄσχετε, ποῖον ἔειπες.\nεἴ οἱ τόσσον ἅπαντες ὀρέξειαν μνηστῆρες,\nκαί κέν μιν τρεῖς μῆνας ἀπόπροθεν οἶκος ἐρύκοι.\nὣς ἄρʼ ἔφη, καὶ θρῆνυν ἑλὼν ὑπέφηνε τραπέζης\nκείμενον, ᾧ ῥʼ ἔπεχεν λιπαροὺς πόδας εἰλαπινάζων·\nοἱ δʼ ἄλλοι πάντες δίδοσαν, πλῆσαν δʼ ἄρα πήρην\nσίτου καὶ κρειῶν· τάχα δὴ καὶ ἔμελλεν Ὀδυσσεὺς",
+      "indonesian": "Tetapi sungguh jauh berlainan pikiran di dadamu; sebab engkau jauh lebih ingin makan sendiri daripada memberi kepada orang lain.” Lalu Antinoos menjawabnya dan berkata: “Telemakhos, engkau pembual, tak terkendali dalam keberanian, hal apa yang telah kaukatakan! Jika semua pelamar mau menyerahkan kepadanya sebanyak aku, selama tiga bulan penuh rumah ini akan menjauhkannya.” Demikianlah ia berkata, dan meraih bangku kaki tempat ia biasa mengistirahatkan kakinya yang berkilau ketika berpesta, dan menunjukkannya dari bawah meja, tempat bangku itu terbaring. Tetapi semua yang lain memberi hadiah, dan mengisi kantong itu dengan roti dan potongan daging."
+    },
+    {
+      "id": "OD-18.37",
+      "speaker": "Narator, lalu Odysseus (baris 413-423)",
+      "english": "αὖτις ἐπʼ οὐδὸν ἰὼν προικὸς γεύσεσθαι Ἀχαιῶν·\nστῆ δὲ παρʼ Ἀντίνοον, καί μιν πρὸς μῦθον ἔειπε·\nδός, φίλος· οὐ μέν μοι δοκέεις ὁ κάκιστος Ἀχαιῶν\nἔμμεναι, ἀλλʼ ὤριστος, ἐπεὶ βασιλῆϊ ἔοικας.\nτῷ σε χρὴ δόμεναι καὶ λώϊον ἠέ περ ἄλλοι\nσίτου· ἐγὼ δέ κέ σε κλείω κατʼ ἀπείρονα γαῖαν.\nκαὶ γὰρ ἐγώ ποτε οἶκον ἐν ἀνθρώποισιν ἔναιον\nὄλβιος ἀφνειὸν καὶ πολλάκι δόσκον ἀλήτῃ,\nτοίῳ ὁποῖος ἔοι καὶ ὅτευ κεχρημένος ἔλθοι·\nἦσαν δὲ δμῶες μάλα μυρίοι ἄλλα τε πολλὰ\nοἷσίν τʼ εὖ ζώουσι καὶ ἀφνειοὶ καλέονται.",
+      "indonesian": "Dan kini Odysseus hampir kembali lagi ke ambang, dan menguji orang-orang Akhaia tanpa biaya, tetapi ia berhenti di dekat Antinoos dan berbicara kepadanya, berkata: “Kawan, berikan aku hadiah; engkau tampaknya di mataku bukan yang terhina di antara orang Akhaia, melainkan yang termulia, sebab engkau seperti raja. Karena itu patut engkau memberikan bahkan potongan roti yang lebih baik daripada yang lain; demikian aku akan membuat kemasyhuranmu dikenal di seluruh bumi tak terbatas. Sebab aku pun dahulu tinggal di rumahku sendiri di antara manusia, laki-laki kaya di rumah makmur, dan sangat sering kuberikan hadiah kepada pengembara, siapa pun ia dan dengan kebutuhan apa pun ia datang. Budak-budak pun kumiliki tak terhitung, dan semua hal lain berlimpah yang dengannya manusia hidup baik dan dianggap kaya.”"
+    },
+    {
+      "id": "OD-18.38",
+      "speaker": "Odysseus (baris 424-436)",
+      "english": "ἀλλὰ Ζεὺς ἀλάπαξε Κρονίων—ἤθελε γάρ που—\nὅς μʼ ἅμα ληϊστῆρσι πολυπλάγκτοισιν ἀνῆκεν\nΑἴγυπτόνδʼ ἰέναι, δολιχὴν ὁδόν, ὄφρʼ ἀπολοίμην.\nστῆσα δʼ ἐν Αἰγύπτῳ ποταμῷ νέας ἀμφιελίσσας.\nἔνθʼ ἦ τοι μὲν ἐγὼ κελόμην ἐρίηρας ἑταίρους\nαὐτοῦ πὰρ νήεσσι μένειν καὶ νῆας ἔρυσθαι,\nὀπτῆρας δὲ κατὰ σκοπιὰς ὤτρυνα νέεσθαι.\nοἱ δʼ ὕβρει εἴξαντες, ἐπισπόμενοι μένεϊ σφῷ,\nαἶψα μάλʼ Αἰγυπτίων ἀνδρῶν περικαλλέας ἀγροὺς\nπόρθεον, ἐκ δὲ γυναῖκας ἄγον καὶ νήπια τέκνα,\nαὐτούς τʼ ἔκτεινον· τάχα δʼ ἐς πόλιν ἵκετʼ ἀϋτή.\nοἱ δὲ βοῆς ἀΐοντες ἅμʼ ἠοῖ φαινομένηφιν\nἦλθον· πλῆτο δὲ πᾶν πεδίον πεζῶν τε καὶ ἵππων",
+      "indonesian": "Tetapi Zeus, putra Kronos, membawa semuanya menjadi sia-sia—demikian, kurasa, kesenangan baiknya—yang mengirimku bersama bajak laut pengembara pergi ke Mesir, pelayaran jauh, agar aku menemui kehancuranku; dan di sungai Aigyptos kutambatkan kapal-kapalku yang melengkung. Lalu sungguh kuperintahkan kawan-kawanku yang setia tetap tinggal di sana di dekat kapal-kapal dan menjaga kapal-kapal, dan kukirim pengintai pergi ke tempat-tempat pengamatan. Tetapi kawan-kawanku, menyerah pada kesewenangan dan dipimpin oleh kekuatan mereka sendiri, segera mulai menghancurkan ladang-ladang indah orang-orang Mesir; dan mereka membawa pergi perempuan-perempuan dan anak-anak kecil, dan membunuh laki-laki; dan teriakan cepat sampai ke kota."
+    },
+    {
+      "id": "OD-18.39",
+      "speaker": "Odysseus (baris 437-449)",
+      "english": "χαλκοῦ τε στεροπῆς· ἐν δὲ Ζεὺς τερπικέραυνος\nφύζαν ἐμοῖς ἑτάροισι κακὴν βάλεν, οὐδέ τις ἔτλη\nστῆναι ἐναντίβιον· περὶ γὰρ κακὰ πάντοθεν ἔστη.\nἔνθʼ ἡμέων πολλοὺς μὲν ἀπέκτανον ὀξέϊ χαλκῷ,\nτοὺς δʼ ἄναγον ζωούς, σφίσιν ἐργάζεσθαι ἀνάγκῃ.\nαὐτὰρ ἔμʼ ἐς Κύπρον ξείνῳ δόσαν ἀντιάσαντι,\nΔμήτορι Ἰασίδῃ, ὃς Κύπρου ἶφι ἄνασσεν·\nἔνθεν δὴ νῦν δεῦρο τόδʼ ἵκω πήματα πάσχων.\nτὸν δʼ αὖτʼ Ἀντίνοος ἀπαμείβετο φώνησέν τε·\nτίς δαίμων τόδε πῆμα προσήγαγε, δαιτὸς ἀνίην;\nστῆθʼ οὕτως ἐς μέσσον, ἐμῆς ἀπάνευθε τραπέζης,\nμὴ τάχα πικρὴν Αἴγυπτον καὶ Κύπρον ἵκηαι·\nὥς τις θαρσαλέος καὶ ἀναιδής ἐσσι προΐκτης.",
+      "indonesian": "Lalu, mendengar teriakan, rakyat keluar saat fajar menyingsing, dan seluruh dataran dipenuhi prajurit kaki dan kereta perang dan kilauan perunggu. Dan Zeus, yang melemparkan petir, mencurahkan kepanikan jahat atas kawan-kawanku, dan tidak seorang pun mempunyai keberanian mengambil tempat dan menghadapi musuh; sebab kejahatan mengelilingi kami di segala sisi. Maka mereka membunuh banyak dari kami dengan perunggu tajam, dan yang lain mereka bawa ke kota mereka hidup-hidup, untuk bekerja bagi mereka dengan paksa. Tetapi mereka memberikanku kepada seorang kawan yang bertemu mereka untuk dibawa ke Kypros, yaitu kepada Dmetor, putra Iasos, yang memerintah dengan perkasa atas Kypros; dan dari sana aku kini datang ke sini, sangat menderita.”"
+    },
+    {
+      "id": "OD-18.40",
+      "speaker": "Narator, Antinoos, lalu Odysseus (baris 450-461)",
+      "english": "ἑξείης πάντεσσι παρίστασαι· οἱ δὲ διδοῦσι\nμαψιδίως, ἐπεὶ οὔ τις ἐπίσχεσις οὐδʼ ἐλεητὺς\nἀλλοτρίων χαρίσασθαι, ἐπεὶ πάρα πολλὰ ἑκάστῳ.\nτὸν δʼ ἀναχωρήσας προσέφη πολύμητις Ὀδυσσεύς·\nὢ πόποι, οὐκ ἄρα σοί γʼ ἐπὶ εἴδεϊ καὶ φρένες ἦσαν·\nοὐ σύ γʼ ἂν ἐξ οἴκου σῷ ἐπιστάτῃ οὐδʼ ἅλα δοίης,\nὃς νῦν ἀλλοτρίοισι παρήμενος οὔ τί μοι ἔτλης\nσίτου ἀποπροελὼν δόμεναι· τὰ δὲ πολλὰ πάρεστιν.\nὣς ἔφατʼ, Ἀντίνοος δʼ ἐχολώσατο κηρόθι μᾶλλον,\nκαί μιν ὑπόδρα ἰδὼν ἔπεα πτερόεντα προσηύδα·\nνῦν δή σʼ οὐκέτι καλὰ διὲκ μεγάροιό γʼ ὀΐω\nἂψ ἀναχωρήσειν, ὅτε δὴ καὶ ὀνείδεα βάζεις.",
+      "indonesian": "Lalu Antinoos menjawabnya dan berkata: “Dewa apa telah membawa kebinasaan ini ke sini mengganggu pesta kami? Berdirilah jauh di sana di tengah, jauh dari mejaku, jangan sampai engkau segera datang ke Mesir yang pahit dan Kypros yang pahit, karena engkau pengemis berani dan tak tahu malu. Engkau menghampiri setiap orang bergantian, dan mereka memberi tanpa peduli; sebab tidak ada pengekangan atau keberatan memberi dengan bebas dari harta orang lain, karena setiap orang mempunyai banyak di sisinya.” Lalu Odysseus yang banyak tipu muslihat mundur dan berkata kepadanya: “Lihatlah sekarang, tampaknya engkau setidaknya tidak mempunyai akal menyamai keindahanmu. Engkau tidak mau dari hartamu sendiri memberikan bahkan sebutir garam kepada pemohon perlindunganmu, engkau yang kini, ketika duduk di meja orang lain, tidak mempunyai hati mengambil roti dan memberiku sesuatu. Padahal di sini terbaring banyak di tanganmu.” Demikianlah ia berkata, dan Antinoos semakin murka dalam hati, dan dengan lirikan marah dari bawah alisnya mengucapkan kepadanya kata-kata bersayap: “Kini sungguh, kurasa, engkau tidak akan lagi keluar dari balairung dengan cara pantas, karena engkau bahkan mengucapkan kata-kata cacian.”"
+    },
+    {
+      "id": "OD-18.41",
+      "speaker": "Narator, lalu Odysseus (baris 462-472)",
+      "english": "ὣς ἄρʼ ἔφη, καὶ θρῆνυν ἑλὼν βάλε δεξιὸν ὦμον,\nπρυμνότατον κατὰ νῶτον· ὁ δʼ ἐστάθη ἠΰτε πέτρη\nἔμπεδον, οὐδʼ ἄρα μιν σφῆλεν βέλος Ἀντινόοιο,\nἀλλʼ ἀκέων κίνησε κάρη, κακὰ βυσσοδομεύων.\nἂψ δʼ ὅ γʼ ἐπʼ οὐδὸν ἰὼν κατʼ ἄρʼ ἕζετο, κὰδ δʼ ἄρα πήρην\nθῆκεν ἐϋπλείην, μετὰ δὲ μνηστῆρσιν ἔειπε·\nκέκλυτέ μευ, μνηστῆρες ἀγακλειτῆς βασιλείης,\nὄφρʼ εἴπω τά με θυμὸς ἐνὶ στήθεσσι κελεύει.\nοὐ μὰν οὔτʼ ἄχος ἐστὶ μετὰ φρεσὶν οὔτε τι πένθος,\nὁππότʼ ἀνὴρ περὶ οἷσι μαχειόμενος κτεάτεσσι\nβλήεται, ἢ περὶ βουσὶν ἢ ἀργεννῇς ὀΐεσσιν·",
+      "indonesian": "Sambil berkata demikian, ia meraih bangku kaki dan melemparkannya, dan mengenai Odysseus di pangkal bahu kanan, tempat bahu menyatu dengan punggung. Tetapi ia berdiri teguh seperti batu, dan lemparan Antinoos tidak membuatnya terhuyung; melainkan ia menggelengkan kepala dalam diam, merenungkan kejahatan di kedalaman hatinya. Lalu kembali ke ambang ia pergi dan duduk, dan meletakkan kantongnya yang terisi baik; dan ia berbicara di antara para pelamar: “Dengarkan aku, para pelamar ratu mulia, agar aku dapat mengatakan apa yang disuruh hati di dadaku. Sungguh tidak ada sakit hati atau duka apa pun ketika laki-laki dipukul sementara berjuang demi miliknya sendiri, entah demi sapinya atau domba putihnya; tetapi Antinoos telah memukulku demi perutku yang malang, wabah terkutuk yang mendatangkan banyak kejahatan atas manusia."
+    },
+    {
+      "id": "OD-18.42",
+      "speaker": "Odysseus, Antinoos, lalu Narator (baris 473-483)",
+      "english": "αὐτὰρ ἔμʼ Ἀντίνοος βάλε γαστέρος εἵνεκα λυγρῆς,\nοὐλομένης, ἣ πολλὰ κάκʼ ἀνθρώποισι δίδωσιν.\nἀλλʼ εἴ που πτωχῶν γε θεοὶ καὶ Ἐρινύες εἰσίν,\nἈντίνοον πρὸ γάμοιο τέλος θανάτοιο κιχείη.\nτὸν δʼ αὖτʼ Ἀντίνοος προσέφη, Εὐπείθεος υἱός·\nἔσθιʼ ἕκηλος, ξεῖνε, καθήμενος, ἢ ἄπιθʼ ἄλλῃ,\nμή σε νέοι διὰ δώματʼ ἐρύσσωσʼ, οἷʼ ἀγορεύεις,\nἢ ποδὸς ἢ καὶ χειρός, ἀποδρύψωσι δὲ πάντα.\nὣς ἔφαθʼ, οἱ δʼ ἄρα πάντες ὑπερφιάλως νεμέσησαν·\nὧδε δέ τις εἴπεσκε νέων ὑπερηνορεόντων·\nἈντίνοʼ, οὐ μὲν κάλʼ ἔβαλες δύστηνον ἀλήτην,",
+      "indonesian": "Ah, jika bagi para pengemis ada dewa-dewa dan pembalas, semoga nasib kematian menimpa Antinoos sebelum pernikahannya.” Lalu Antinoos, putra Eupeithes, menjawabnya: “Duduklah diam, dan makanlah, orang asing, atau pergilah ke tempat lain; jangan sampai para pemuda menyeretmu dengan tangan atau kaki melalui rumah karena kata-kata seperti ini, dan menguliti seluruh kulitmu.” Demikianlah ia berkata, tetapi mereka semua dipenuhi kemarahan yang sangat, dan demikian salah seorang pemuda angkuh akan berbicara: “Antinoos, engkau tidak berbuat baik memukul pengembara malang itu. Laki-laki terkutuk engkau, bagaimana jika barangkali ia seorang dewa yang turun dari langit!"
+    },
+    {
+      "id": "OD-18.43",
+      "speaker": "Para pelamar, lalu Narator (baris 484-494)",
+      "english": "οὐλόμενʼ, εἰ δή πού τις ἐπουράνιος θεός ἐστιν.\nκαί τε θεοὶ ξείνοισιν ἐοικότες ἀλλοδαποῖσι,\nπαντοῖοι τελέθοντες, ἐπιστρωφῶσι πόληας,\nἀνθρώπων ὕβριν τε καὶ εὐνομίην ἐφορῶντες.\nὣς ἄρʼ ἔφαν μνηστῆρες, ὁ δʼ οὐκ ἐμπάζετο μύθων.\nΤηλέμαχος δʼ ἐν μὲν κραδίῃ μέγα πένθος ἄεξε\nβλημένου, οὐδʼ ἄρα δάκρυ χαμαὶ βάλεν ἐκ βλεφάροιϊν,\nἀλλʼ ἀκέων κίνησε κάρη, κακὰ βυσσοδομεύων.\nτοῦ δʼ ὡς οὖν ἤκουσε περίφρων Πηνελόπεια\nβλημένου ἐν μεγάρῳ, μετʼ ἄρα δμῳῇσιν ἔειπεν·\nαἴθʼ οὕτως αὐτόν σε βάλοι κλυτότοξος Ἀπόλλων.",
+      "indonesian": "Ya, dan para dewa dalam rupa orang asing dari jauh mengenakan segala macam bentuk, dan mengunjungi kota-kota, menyaksikan kekerasan dan kebenaran manusia.” Demikianlah para pelamar berkata, tetapi Antinoos tidak memperhatikan kata-kata mereka. Dan Telemakhos memelihara dalam hatinya duka besar karena pukulan itu, meski ia tidak membiarkan air mata jatuh dari kelopak matanya ke tanah; melainkan ia menggelengkan kepala dalam diam, merenungkan kejahatan di kedalaman hatinya. Namun ketika Penelope yang bijak mendengar laki-laki itu dipukul di balairung, ia berbicara di antara pelayan-pelayan perempuannya dan berkata: “Demikian pula semoga dirimu sendiri dipukul oleh Apollo pemanah termasyhur.”"
+    },
+    {
+      "id": "OD-18.44",
+      "speaker": "Narator, Eurynome, lalu Penelope (baris 495-504)",
+      "english": "τὴν δʼ αὖτʼ Εὐρυνόμη ταμίη πρὸς μῦθον ἔειπεν·\nεἰ γὰρ ἐπʼ ἀρῇσιν τέλος ἡμετέρῃσι γένοιτο·\nοὐκ ἄν τις τούτων γε ἐΰθρονον Ἠῶ ἵκοιτο.\nτὴν δʼ αὖτε προσέειπε περίφρων Πηνελόπεια·\nμαῖʼ, ἐχθροὶ μὲν πάντες, ἐπεὶ κακὰ μηχανόωνται·\nἈντίνοος δὲ μάλιστα μελαίνῃ κηρὶ ἔοικε.\nξεῖνός τις δύστηνος ἀλητεύει κατὰ δῶμα\nἀνέρας αἰτίζων· ἀχρημοσύνη γὰρ ἀνώγει·\nἔνθʼ ἄλλοι μὲν πάντες ἐνέπλησάν τʼ ἔδοσάν τε,\nοὗτος δὲ θρήνυι πρυμνὸν βάλε δεξιὸν ὦμον.",
+      "indonesian": "Dan lagi pengurus rumah Eurynome berkata kepadanya: “Andai pemenuhan diberikan kepada doa-doa kita. Maka tidak seorang pun dari laki-laki ini akan datang kepada Fajar bertakhta indah.” Dan Penelope yang bijak menjawabnya: “Inang pengasuh, musuh mereka semua, sebab mereka merancang kejahatan. Tetapi Antinoos lebih dari semua seperti nasib hitam. Seorang asing malang berkeliaran melalui rumah, mengemis sedekah dari laki-laki, sebab kekurangan memaksanya, dan semua yang lain mengisi kantongnya dan memberinya hadiah, tetapi Antinoos melemparkan bangku kaki dan memukulnya di pangkal bahu kanan.”"
+    },
+    {
+      "id": "OD-18.45",
+      "speaker": "Narator, Penelope, lalu Eumaios (baris 505-515)",
+      "english": "ἡ μὲν ἄρʼ ὣς ἀγόρευε μετὰ δμῳῇσι γυναιξίν,\nἡμένη ἐν θαλάμῳ· ὁ δʼ ἐδείπνεε δῖος Ὀδυσσεύς·\nἡ δʼ ἐπὶ οἷ καλέσασα προσηύδα δῖον ὑφορβόν·\nἔρχεο, δῖʼ Εὔμαιε, κιὼν τὸν ξεῖνον ἄνωχθι\nἐλθέμεν, ὄφρα τί μιν προσπτύξομαι ἠδʼ ἐρέωμαι\nεἴ που Ὀδυσσῆος ταλασίφρονος ἠὲ πέπυσται\nἢ ἴδεν ὀφθαλμοῖσι· πολυπλάγκτῳ γὰρ ἔοικε.\nτὴν δʼ ἀπαμειβόμενος προσέφης, Εὔμαιε συβῶτα\nεἰ γάρ τοι, βασίλεια, σιωπήσειαν Ἀχαιοί·\nοἷʼ ὅ γε μυθεῖται, θέλγοιτό κέ τοι φίλον ἦτορ.\nτρεῖς γὰρ δή μιν νύκτας ἔχον, τρία δʼ ἤματʼ ἔρυξα",
+      "indonesian": "Demikianlah ia berbicara di antara pelayan-pelayan perempuannya, duduk di kamarnya, sementara Odysseus yang mulia sedang makan. Lalu ia memanggil penggembala babi yang mulia kepadanya dan berkata: “Pergilah, Eumaios yang mulia, dan suruhlah orang asing itu datang ke sini, agar aku dapat memberinya salam, dan bertanya kepadanya jika barangkali ia telah mendengar tentang Odysseus yang berhati teguh, atau telah melihatnya dengan matanya. Ia tampak seperti orang yang telah mengembara jauh.” Kepadanya kemudian, penggembala babi Eumaios, engkau menjawab dan berkata: “Aku ingin, ya ratu, orang-orang Akhaia diam, sebab ia mengucapkan kata-kata yang akan memikat jiwamu sendiri."
+    },
+    {
+      "id": "OD-18.46",
+      "speaker": "Eumaios (baris 516-526)",
+      "english": "ἐν κλισίῃ· πρῶτον γὰρ ἔμʼ ἵκετο νηὸς ἀποδράς·\nἀλλʼ οὔ πω κακότητα διήνυσεν ἣν ἀγορεύων.\nὡς δʼ ὅτʼ ἀοιδὸν ἀνὴρ ποτιδέρκεται, ὅς τε θεῶν ἒξ\nἀείδει δεδαὼς ἔπεʼ ἱμερόεντα βροτοῖσι,\nτοῦ δʼ ἄμοτον μεμάασιν ἀκουέμεν, ὁππότʼ ἀείδῃ·\nὣς ἐμὲ κεῖνος ἔθελγε παρήμενος ἐν μεγάροισι.\nφησὶ δʼ Ὀδυσσῆος ξεῖνος πατρώϊος εἶναι,\nΚρήτῃ ναιετάων, ὅθι Μίνωος γένος ἐστίν.\nἔνθεν δὴ νῦν δεῦρο τόδʼ ἵκετο πήματα πάσχων,\nπροπροκυλινδόμενος· στεῦται δʼ Ὀδυσῆος ἀκοῦσαι,\nἀγχοῦ, Θεσπρωτῶν ἀνδρῶν ἐν πίονι δήμῳ,",
+      "indonesian": "Tiga malam ia bersamaku, dan tiga hari kujaga ia di pondokku, sebab kepadaku pertama ia datang ketika ia melarikan diri diam-diam dari kapal, tetapi ia belum mengakhiri kisah penderitaannya. Sebagaimana ketika laki-laki memandang penyanyi yang menyanyikan bagi manusia fana nyanyian kerinduan yang diajarkan para dewa kepadanya, dan keinginan mereka mendengarkannya tiada akhir, kapan pun ia bernyanyi, demikian ia memikatku ketika duduk di balairungku. Ia berkata bahwa ia kawan leluhur Odysseus, dan ia tinggal di Kreta, tempat keturunan Minos berada. Dari sana ia kini datang dalam perjalanan ini ke sini, senantiasa menderita kesusahan ketika mengembara terus-menerus."
+    },
+    {
+      "id": "OD-18.47",
+      "speaker": "Eumaios, lalu Penelope (baris 527-537)",
+      "english": "ζωοῦ· πολλὰ δʼ ἄγει κειμήλια ὅνδε δόμονδε.\nτὸν δʼ αὖτε προσέειπε περίφρων Πηνελόπεια·\nἔρχεο, δεῦρο κάλεσσον, ἵνʼ ἀντίον αὐτὸς ἐνίσπῃ.\nοὗτοι δʼ ἠὲ θύρῃσι καθήμενοι ἑψιαάσθων.\nἢ αὐτοῦ κατὰ δώματʼ, ἐπεί σφισι θυμὸς ἐΰφρων.\nαὐτῶν μὲν γὰρ κτήματʼ ἀκήρατα κεῖτʼ ἐνὶ οἴκῳ,\nσῖτος καὶ μέθυ ἡδύ· τὰ μὲν οἰκῆες ἔδουσιν,\nοἱ δʼ εἰς ἡμέτερον πωλεύμενοι ἤματα πάντα,\nβοῦς ἱερεύοντες καὶ ὄϊς καὶ πίονας αἶγας,\nεἰλαπινάζουσιν πίνουσί τε αἴθοπα οἶνον,\nμαψιδίως· τὰ δὲ πολλὰ κατάνεται. οὐ γὰρ ἔπʼ ἀνήρ,",
+      "indonesian": "Dan ia bersikeras bahwa ia telah mendengar kabar tentang Odysseus, dekat di negeri kaya orang-orang Thesprotia dan masih hidup; dan ia membawa banyak harta ke rumahnya.” Lalu Penelope yang bijak menjawabnya: “Pergilah, panggil ia ke sini, agar ia sendiri menceritakan kepadaku di hadapanku. Tetapi mengenai laki-laki ini, biarlah mereka bersenang-senang ketika duduk di pintu atau di sini di rumah, karena hati mereka gembira. Sebab milik mereka sendiri terbaring tak tersentuh di rumah mereka, roti dan anggur manis, dan atasnya pelayan-pelayan mereka makan. Tetapi mereka sendiri berkerumun di rumah kita hari demi hari, menyembelih sapi kita, dan domba, dan kambing gemuk, dan berpesta serta meminum anggur menyala tanpa peduli, dan kehancuran dibuat atas seluruh kekayaan ini, sebab tidak ada laki-laki di sini seperti Odysseus dahulu untuk menjauhkan kehancuran dari rumah."
+    },
+    {
+      "id": "OD-18.48",
+      "speaker": "Penelope, lalu Narator (baris 538-548)",
+      "english": "οἷος Ὀδυσσεὺς ἔσκεν, ἀρὴν ἀπὸ οἴκου ἀμῦναι.\nεἰ δʼ Ὀδυσεὺς ἔλθοι καὶ ἵκοιτʼ ἐς πατρίδα γαῖαν,\nαἶψά κε σὺν ᾧ παιδὶ βίας ἀποτίσεται ἀνδρῶν.\nὣς φάτο, Τηλέμαχος δὲ μέγʼ ἔπταρεν, ἀμφὶ δὲ δῶμα\nσμερδαλέον κονάβησε· γέλασσε δὲ Πηνελόπεια,\nαἶψα δʼ ἄρʼ Εὔμαιον ἔπεα πτερόεντα προσηύδα·\nἔρχεό μοι, τὸν ξεῖνον ἐναντίον ὧδε κάλεσσον.\nοὐχ ὁράᾳς ὅ μοι υἱὸς ἐπέπταρε πᾶσιν ἔπεσσι;\nτῷ κε καὶ οὐκ ἀτελὴς θάνατος μνηστῆρσι γένοιτο\nπᾶσι μάλʼ, οὐδέ κέ τις θάνατον καὶ κῆρας ἀλύξει.\nἄλλο δέ τοι ἐρέω, σὺ δʼ ἐνὶ φρεσὶ βάλλεο σῇσιν·",
+      "indonesian": "Tetapi jika Odysseus datang dan kembali ke tanah kelahirannya, segera ia bersama putranya akan membalas laki-laki ini atas perbuatan kekerasan mereka.” Demikianlah ia berkata, dan Telemakhos bersin keras, dan seluruh ruangan di sekeliling bergema menakjubkan. Dan Penelope tertawa, dan segera mengucapkan kepada Eumaios kata-kata bersayap: “Pergilah, kumohon, panggil orang asing itu ke sini di hadapanku. Tidakkah engkau memperhatikan bahwa putraku telah bersin atas semua kata-kataku. Karena itu kematian total akan menimpa para pelamar satu per satu, dan tidak seorang pun dari mereka akan lolos dari kematian dan nasib. Dan hal lain akan kukatakan kepadamu, dan simpanlah dalam hati. Jika kudapati ia mengatakan semuanya dengan benar, aku akan memakaikannya jubah dan tunik, pakaian indah.”"
+    },
+    {
+      "id": "OD-18.49",
+      "speaker": "Narator, lalu Eumaios (baris 549-559)",
+      "english": "αἴ κʼ αὐτὸν γνώω νημερτέα πάντʼ ἐνέποντα,\nἕσσω μιν χλαῖνάν τε χιτῶνά τε, εἵματα καλά.\nὣς φάτο, βῆ δὲ συφορβός, ἐπεὶ τὸν μῦθον ἄκουσεν·\nἀγχοῦ δʼ ἱστάμενος ἔπεα πτερόεντα προσηύδα·\nξεῖνε πάτερ, καλέει σε περίφρων Πηνελόπεια,\nμήτηρ Τηλεμάχοιο· μεταλλῆσαί τί ἑ θυμὸς\nἀμφὶ πόσει κέλεται, καὶ κήδεά περ πεπαθυίῃ.\nεἰ δέ κέ σε γνώῃ νημερτέα πάντʼ ἐνέποντα,\nἕσσει σε χλαῖνάν τε χιτῶνά τε, τῶν σὺ μάλιστα\nχρηΐζεις· σῖτον δὲ καὶ αἰτίζων κατὰ δῆμον\nγαστέρα βοσκήσεις· δώσει δέ τοι ὅς κʼ ἐθέλῃσι.",
+      "indonesian": "Demikianlah ia berkata, dan penggembala babi itu pergi setelah mendengar perkataan ini; dan menghampiri Odysseus ia mengucapkan kepadanya kata-kata bersayap: “Tuan orang asing, Penelope yang bijak memanggilmu, ibu Telemakhos, dan hatinya menyuruhnya bertanya tentang suaminya, meski ia telah menderita banyak kesusahan. Dan jika ia mendapati engkau mengatakan semuanya dengan benar, ia akan memakaikan kepadamu jubah dan tunik, yang paling kaubutuhkan. Adapun makananmu, engkau akan mengemisnya melalui negeri, dan memberi makan perutmu, dan siapa pun yang mau akan memberikannya kepadamu.”"
+    },
+    {
+      "id": "OD-18.50",
+      "speaker": "Narator, lalu Odysseus (baris 560-571)",
+      "english": "τὸν δʼ αὖτε προσέειπε πολύτλας δῖος Ὀδυσσεύς·\nΕὔμαιʼ, αἶψά κʼ ἐγὼ νημερτέα πάντʼ ἐνέποιμι\nκούρῃ Ἰκαρίοιο, περίφρονι Πηνελοπείῃ·\nοἶδα γὰρ εὖ περὶ κείνου, ὁμὴν δʼ ἀνεδέγμεθʼ ὀϊζύν.\nἀλλὰ μνηστήρων χαλεπῶν ὑποδείδιʼ ὅμιλον,\nτῶν ὕβρις τε βίη τε σιδήρεον οὐρανὸν ἵκει.\nκαὶ γὰρ νῦν, ὅτε μʼ οὗτος ἀνὴρ κατὰ δῶμα κιόντα\nοὔ τι κακὸν ῥέξαντα βαλὼν ὀδύνῃσιν ἔδωκεν,\nοὔτε τι Τηλέμαχος τό γʼ ἐπήρκεσεν οὔτε τις ἄλλος.\nτῷ νῦν Πηνελόπειαν ἐνὶ μεγάροισιν ἄνωχθι\nμεῖναι, ἐπειγομένην περ, ἐς ἠέλιον καταδύντα·\nκαὶ τότε μʼ εἰρέσθω πόσιος πέρι νόστιμον ἦμαρ,",
+      "indonesian": "Lalu Odysseus yang banyak menderita dan mulia menjawabnya: “Eumaios, segera aku akan menceritakan seluruh kebenaran kepada putri Ikarios, Penelope yang bijak. Sebab aku tahu baik tentang Odysseus, dan bersama kami telah menanggung penderitaan. Tetapi aku takut akan gerombolan pelamar keras ini, yang kesewenangan dan kekerasannya mencapai langit besi. Sebab bahkan sekarang, ketika, saat aku berjalan melalui balairung tanpa berbuat jahat, laki-laki ini memukulku dan menyakitiku, Telemakhos maupun orang lain tidak berbuat apa pun menangkis pukulan itu. Karena itu kini suruhlah Penelope menunggu di istana, meski ia berhasrat, sampai matahari terbenam; dan kemudian biarlah ia bertanya kepadaku tentang suaminya mengenai hari kepulangannya, memberiku tempat duduk lebih dekat api, sebab lihatlah, pakaian yang kukenakan buruk, dan ini kautahu sendiri, sebab kepadamulah pertama aku menyampaikan permohonanku.”"
+    },
+    {
+      "id": "OD-18.51",
+      "speaker": "Narator, Penelope, lalu Eumaios (baris 572-583)",
+      "english": "ἀσσοτέρω καθίσασα παραὶ πυρί· εἵματα γάρ τοι\nλύγρʼ ἔχω· οἶσθα καὶ αὐτός, ἐπεί σε πρῶθʼ ἱκέτευσα.\nὣς φάτο, βῆ δὲ συφορβός, ἐπεὶ τὸν μῦθον ἄκουσε.\nτὸν δʼ ὑπὲρ οὐδοῦ βάντα προσηύδα Πηνελόπεια·\nοὐ σύ γʼ ἄγεις, Εὔμαιε· τί τοῦτʼ ἐνόησεν ἀλήτης;\nἦ τινά που δείσας ἐξαίσιον ἦε καὶ ἄλλως\nαἰδεῖται κατὰ δῶμα; κακὸς δʼ αἰδοῖος ἀλήτης.\nτὴν δʼ ἀπαμειβόμενος προσέφης, Εὔμαιε συβῶτα·\nμυθεῖται κατὰ μοῖραν, ἅ πέρ κʼ οἴοιτο καὶ ἄλλος,\nὕβριν ἀλυσκάζων ἀνδρῶν ὑπερηνορεόντων.\nἀλλά σε μεῖναι ἄνωγεν ἐς ἠέλιον καταδύντα.\nκαὶ δὲ σοὶ ὧδʼ αὐτῇ πολὺ κάλλιον, ὦ βασίλεια,",
+      "indonesian": "Demikianlah ia berkata, dan penggembala babi itu pergi setelah mendengar perkataan ini. Dan ketika ia melangkahi ambang Penelope berkata kepadanya: “Engkau tidak membawanya, Eumaios. Apa maksud pengembara itu dengan ini? Apakah ia takut seseorang melampaui ukuran, atau apakah ia sia-sia merasa malu di rumah? Buruk bagi pengemis merasa malu.” Kepadanya kemudian, penggembala babi Eumaios, engkau menjawab dan berkata: “Ia berbicara benar, sebagaimana laki-laki lain mana pun akan menilai, dalam berusaha menghindari keangkuhan laki-laki yang berlebihan. Tetapi ia menyuruhmu menunggu sampai matahari terbenam. Dan bagimu sendiri pun jauh lebih pantas, ya ratu, berbicara kepada orang asing itu seorang diri, dan mendengar kata-katanya.”"
+    },
+    {
+      "id": "OD-18.52",
+      "speaker": "Penelope, Narator, lalu Eumaios (baris 584-595)",
+      "english": "οἴην πρὸς ξεῖνον φάσθαι ἔπος ἠδʼ ἐπακοῦσαι.\nτὸν δʼ αὖτε προσέειπε περίφρων Πηνελόπεια·\nοὐκ ἄφρων ὁ ξεῖνος· ὀΐεται, ὥς περ ἂν εἴη·\nοὐ γάρ πού τινες ὧδε καταθνητῶν ἀνθρώπων\nἀνέρες ὑβρίζοντες ἀτάσθαλα μηχανόωνται.\nἡ μὲν ἄρʼ ὣς ἀγόρευεν, ὁ δʼ ᾤχετο δῖος ὑφορβὸς\nμνηστήρων ἐς ὅμιλον, ἐπεὶ διεπέφραδε πάντα.\nαἶψα δὲ Τηλέμαχον ἔπεα πτερόεντα προσηύδα,\nἄγχι σχὼν κεφαλήν, ἵνα μὴ πευθοίαθʼ οἱ ἄλλοι·\nὦ φίλʼ, ἐγὼ μὲν ἄπειμι, σύας καὶ κεῖνα φυλάξων,\nσὸν καὶ ἐμὸν βίοτον· σοὶ δʼ ἐνθάδε πάντα μελόντων.\nαὐτὸν μέν σε πρῶτα σάω, καὶ φράζεο θυμῷ",
+      "indonesian": "Lalu Penelope yang bijak menjawabnya: “Tidak tanpa kebijaksanaan orang asing itu; ia meramalkan bagaimana hal itu dapat terjadi. Tidak ada manusia fana, kurasa, yang dalam kesewenangan merancang kebodohan jahat seperti mereka ini.” Demikianlah ia berkata, dan penggembala babi yang mulia pergi ke tengah gerombolan para pelamar setelah menceritakan semuanya kepadanya. Dan segera ia mengucapkan kata-kata bersayap kepada Telemakhos, mendekatkan kepalanya kepadanya agar yang lain tidak mendengar: “Kawan, aku pergi menjaga babi-babi dan semua hal di sana, penghidupanmu dan penghidupanku; tetapi jagalah engkau semua hal di sini. Dirimu sendiri jagalah selamat pertama-tama, dan biarlah pikiranmu waspada jangan sampai kejahatan menimpamu, sebab banyak orang Akhaia merancang kejahatan, yang semoga Zeus hancurkan sama sekali sebelum bahaya menimpa kita.”"
+    },
+    {
+      "id": "OD-18.53",
+      "speaker": "Narator, Telemakhos, lalu Narator (baris 596-606)",
+      "english": "μή τι πάθῃς· πολλοὶ δὲ κακὰ φρονέουσιν Ἀχαιῶν,\nτοὺς Ζεὺς ἐξολέσειε πρὶν ἡμῖν πῆμα γενέσθαι.\nτὸν δʼ αὖ Τηλέμαχος πεπνυμένος ἀντίον ηὔδα·\nἔσσεται οὕτως, ἄττα· σὺ δʼ ἔρχεο δειελιήσας·\nἠῶθεν δʼ ἰέναι καὶ ἄγειν ἱερήϊα καλά·\nαὐτὰρ ἐμοὶ τάδε πάντα καὶ ἀθανάτοισι μελήσει.\nὣς φάθʼ, ὁ δʼ αὖτις ἄρʼ ἕζετʼ ἐϋξέστου ἐπὶ δίφρου,\nπλησάμενος δʼ ἄρα θυμὸν ἐδητύος ἠδὲ ποτῆτος\nβῆ ῥʼ ἴμεναι μεθʼ ὕας, λίπε δʼ ἕρκεά τε μέγαρόν τε,\nπλεῖον δαιτυμόνων· οἱ δʼ ὀρχηστυῖ καὶ ἀοιδῇ\nτέρποντʼ· ἤδη γὰρ καὶ ἐπήλυθε δείελον ἦμαρ.",
+      "indonesian": "Lalu Telemakhos yang bijak menjawabnya: “Demikianlah akan terjadi, ayah; pergilah setelah engkau makan malam. Dan pada pagi hari datanglah dan bawalah korban-korban mulia. Tetapi semua perkara di sini akan menjadi perhatianku dan para abadi.” Demikianlah ia berkata, dan penggembala babi itu duduk lagi di kursi yang dipoles. Tetapi setelah ia memuaskan hatinya dengan daging dan minuman, ia pergi menuju babi-babi, dan meninggalkan halaman dan balairung penuh peserta pesta. Dan mereka bersenang-senang dengan tari dan nyanyian, sebab petang kini telah tiba."
+    }
+  ],
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren",
+    "note": "Belum ditinjau ahli independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "ends_with": " mereka bersenang-senang dengan tari dan nyanyian, sebab petang kini telah tiba.",
+    "first_paragraph": "OD-18.01",
+    "last_paragraph": "OD-18.53",
+    "paragraph_count": 53,
+    "starts_with": "Segera setelah Fajar awal muncul, yang berjemari mawar, Telemakhos, putra terkas"
+  },
+  "reflection_questions": [
+    "Odysseus dipuji karena banyak akal, tetapi kecerdikannya juga berupa kebohongan dan penyamaran. Di mana batas antara kecerdikan dan kelicikan dalam buku ini?",
+    "Keramahtamahan (xenia) adalah kewajiban suci, sedangkan para pelamar melanggarnya bertahun-tahun. Bagaimana epos ini menilai tamu, tuan rumah, dan orang asing?",
+    "Perbudakan dan kekerasan balas dendam digambarkan sebagai hal biasa zamannya. Bagian mana yang harus dibaca kritis dan tidak dijadikan teladan hari ini?"
+  ],
+  "rights_status": "Domain publik — Odyssey Homer (atribusi tradisional, ±abad ke-8 SM); terjemahan Indonesia dibuat dari prosa Inggris A. T. Murray, The Odyssey Loeb Classical Library 1919 (Murray w. 1940, bebas di Indonesia sejak 2011) atas pola keputusan ara 2026-12-26 agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka; teks Yunani Perseus tlg0012.tlg002.perseus-grc2 (suntingan Murray Loeb 1919, penomoran baris sejajar edisi T. W. Allen Homeri Opera III–IV, OCT edisi ke-2 1917–19; aparat kritis tidak disalin) ditampilkan berdampingan dan dipakai memeriksa nama, epitet, dan rentang baris; Samuel Butler 1900 (Gutenberg #1727) pembanding; terjemahan modern berhak cipta tidak dipakai",
+  "slug": "odyssey-buku-17",
+  "sort_order": 18,
+  "source": {
+    "name": "Odyssey, prosa Inggris A. T. Murray (Loeb 1919); Yunani Perseus grc2 berdampingan",
+    "source_translator": "Terjemahan Indonesia dari Murray; Yunani pemeriksa, Butler 1900 pembanding",
+    "text_url": "https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2/",
+    "url": "https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2/"
+  },
+  "source_name": "Odyssey prosa Murray Loeb 1919; Yunani Perseus grc2 berdampingan",
+  "source_url": "https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2/",
+  "status": "Dapat dibaca",
+  "title_id": "Buku 17 — Pengemis di Istana",
+  "title_original": "Ὀδυσσείας Ρ (Buku 17)",
+  "toc_label": "Buku 17 — Pengemis di Istana",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Rute sama Iliad (keputusan ara 26 Desember 2026): terjemahan Indonesia dari prosa Inggris A. T. Murray (Loeb Odyssey 1919) agar lebih cepat, bukan langsung Yunani — terjemahan dari terjemahan dinyatakan terbuka di pengantar, kolofon, dan katalog. Teks Yunani Perseus grc2 berdampingan dipakai memeriksa nama, epitet, dan rentang baris; Butler 1900 pembanding.",
+    "Nama Yunani dikunci, bukan Romawi: Odysseus, Telemakhos, Penelope, Athena, Zeus, Poseidon, Menelaos, Alkinoos, Nausikaa, Eurykleia, Eumaios.",
+    "Baris tradisional 10.456, 16.101, 23.49 tidak dicetak dalam teks Yunani sumber; nomor tidak dikarang dan ketiadaannya dinyatakan terbuka.",
+    "Kata teredaksi pada XML Murray sumber (beberapa tempat) dilengkapi dari konteks kalimat Murray dan Yunani, dicatat di laporan."
+  ]
+}
