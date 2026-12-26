@@ -719,6 +719,22 @@ const books = [
     "uploadOrder": 189,
     "readUrl": "baca/ara-ahl-al-madinah-al-fadhilah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "ash-shirath-al-mustaqim",
+    "title": "Ash-Shirath al-Mustaqim",
+    "original": "الصراط المستقيم",
+    "author": "Nuruddin ar-Raniri",
+    "collection": "Khazanah Islam",
+    "category": "Fikih Ibadah",
+    "status": "Selesai — Pengantar, Khutbah, dan 187 unit (7 kitab, 21 bab, 90 fasal) tamat sampai kolofon pengarang; unit RAN-01.146–01.171 potongan pilihan berelipsis terbuka, bukan matn utuh rentang cetaknya",
+    "minutes": 900,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Ash-Shirath al-Mustaqim: kitab fikih ibadah mazhab Syafi‘i berbahasa Melayu klasik beraksara Jawi karya Nuruddin ar-Raniri, ditulis di Aceh 1044-1054 H/1634-1644 M, 7 kitab, 21 bab, 90 fasal (Thaharah, Shalat, Zakat, Puasa, Haji, Perburuan dan Penyembelihan, Makanan). Dikenal sebagai kitab fikih Melayu pertama di Nusantara. Edisi bersyarah proyek: matn Jawi dari margin Sabil al-Muhtadin, alih aksara Latin setia (bukan terjemahan Indonesia modern), syarah tulisan baru.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 190,
+    "readUrl": "baca/ash-shirath-al-mustaqim.html",
+    "readLabel": "Baca"
   }
 ];
 

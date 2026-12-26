@@ -164,3 +164,5 @@ body[data-mode="id"] .matn-arabic{display:none}
 .toc-search-meta{text-align:center;color:var(--muted);font-family:ui-sans-serif,system-ui,sans-serif;font-size:.8rem;margin:.6rem 0 0;min-height:1em}
 .toc-empty{text-align:center;color:var(--muted);font-style:italic;margin:1rem 0}
 .toc li[hidden]{display:none}
+
+.text-label{font-family:ui-sans-serif,system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--gold);margin:0 0 .35rem;text-align:left}
