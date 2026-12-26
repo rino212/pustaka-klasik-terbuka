@@ -799,6 +799,38 @@ const books = [
     "uploadOrder": 194,
     "readUrl": "baca/odyssey.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "tahafut-at-tahafut",
+    "title": "Tahafut at-Tahafut",
+    "original": "تَهَافُتُ التَّهَافُتِ",
+    "author": "Ibnu Rusyd",
+    "collection": "Khazanah Islam",
+    "category": "Filsafat dan Kalam",
+    "status": "Berjalan — Pengantar, muqaddimah, Mas'alah 1–2 tuntas, Mas'alah 3 berjalan (95 unit dapat dibaca)",
+    "minutes": 950,
+    "color": "linear-gradient(150deg,#365314,#1a2e05)",
+    "description": "Tahafut at-Tahafut: jawaban Ibnu Rusyd (wafat 595 H/1198 M) atas Tahafut al-Falasifah al-Ghazali, mengikuti 20 mas'alah dari qidam al-'alam, sifat dan ilmu Allah, kausalitas dan mukjizat, jiwa, sampai ba'ts dan hasyr jasad. Kutipan al-Ghazali dan jawaban Ibnu Rusyd dibedakan jelas per suara. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru dan syarah yang menampilkan argumen falasifah (al-Farabi/Ibnu Sina), al-Ghazali, dan Ibnu Rusyd adil dari sumbernya; takfir tiga mas'alah disajikan historis, bukan vonis atas Muslim masa kini dan bukan fatwa proyek. Berjalan: pengantar editorial, muqaddimah, Mas'alah 1 dan 2 tuntas, Mas'alah 3 sampai wajah kedua — 95 unit dapat dibaca, kitab belum tamat.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 195,
+    "readUrl": "baca/tahafut-at-tahafut.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "oedipus-rex",
+    "title": "Oedipus Sang Raja",
+    "original": "Οἰδίπους Τύραννος",
+    "author": "Sophocles",
+    "collection": "Klasik Dunia",
+    "category": "Sastra",
+    "status": "Selesai — 8 unit dapat dibaca",
+    "minutes": 75,
+    "color": "linear-gradient(150deg,#7f1d1d,#450a0a)",
+    "description": "Tragedi Yunani Sophocles (497/496–406/405 SM), Οἰδίπους Τύραννος ±429–425 SM, 1.530 baris penomoran tradisional (1.482 baris tercetak dalam teks Yunani sumber, dinyatakan terbuka): wabah melanda Thebai, dan Oedipus menyelidiki pembunuh Raja Laios — penyelidikan yang membuka bahwa ia sendiri, tanpa tahu, telah membunuh ayahnya dan menikahi ibunya. Terjemahan Indonesia dibuat dari prosa Inggris R. C. Jebb (1887) agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani berdampingan per kelompok baris; meter tidak dipertahankan dinyatakan terbuka. Inses, parricide, bunuh diri, dan pembutaan diri diterjemahkan apa adanya berpenanda, tidak diromantisasi dan bukan teladan. Tamat dalam 8 unit.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 196,
+    "readUrl": "baca/oedipus-rex.html",
+    "readLabel": "Baca"
   }
 ];
 

@@ -831,6 +831,7 @@
    "category": "Hadis dan Akhlak",
    "collection": "Khazanah Islam",
    "color": "linear-gradient(150deg,#166534,#052e16)",
+   "completed": true,
    "description": "Kumpulan hadis tematik tazkiyah, adab, dan akhlak karya Imam an-Nawawi; edisi bersyarah 412 unit, hadis 1–1896, hadis dhaif dilabeli jujur.",
    "minutes": 2400,
    "original": "رياض الصالحين من كلام سيد المرسلين",
@@ -843,8 +844,7 @@
    "status": "Selesai — Muqaddimah dan Bab 1–372 tuntas dalam 412 unit bersyarah",
    "title": "Riyadh ash-Shalihin",
    "updated_at": "2026-12-26",
-   "upload_order": 188,
-   "completed": true
+   "upload_order": 188
   },
   {
    "author": "Abu Nashr al-Farabi",
@@ -959,6 +959,44 @@
    "title": "Odyssey",
    "updated_at": "2026-12-26",
    "upload_order": 194
+  },
+  {
+   "author": "Ibnu Rusyd",
+   "category": "Filsafat dan Kalam",
+   "collection": "Khazanah Islam",
+   "color": "linear-gradient(150deg,#365314,#1a2e05)",
+   "description": "Tahafut at-Tahafut: jawaban Ibnu Rusyd (wafat 595 H/1198 M) atas Tahafut al-Falasifah al-Ghazali, mengikuti 20 mas'alah dari qidam al-'alam, sifat dan ilmu Allah, kausalitas dan mukjizat, jiwa, sampai ba'ts dan hasyr jasad. Kutipan al-Ghazali dan jawaban Ibnu Rusyd dibedakan jelas per suara. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru dan syarah yang menampilkan argumen falasifah (al-Farabi/Ibnu Sina), al-Ghazali, dan Ibnu Rusyd adil dari sumbernya; takfir tiga mas'alah disajikan historis, bukan vonis atas Muslim masa kini dan bukan fatwa proyek. Berjalan: pengantar editorial, muqaddimah, Mas'alah 1 dan 2 tuntas, Mas'alah 3 sampai wajah kedua — 95 unit dapat dibaca, kitab belum tamat.",
+   "minutes": 950,
+   "original": "تَهَافُتُ التَّهَافُتِ",
+   "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+   "read_label": "Baca",
+   "read_url": "baca/tahafut-at-tahafut.html",
+   "rights_status": "Domain publik — matn Ibnu Rusyd (wafat 595 H/1198 M) dan kutipan al-Ghazali (wafat 505 H/1111 M); acuan cetakan lama Kairo 1303 H/1885 M, 1319 H/1902 M, dan Halabi 1321 H/1903 M; edisi Bouyges Beirut 1930 dan Sulaiman Dunya 1964–1965 hanya pembanding, aparat, penomoran, catatan, dan terjemahan modern (termasuk van den Bergh 1954) tidak disalin; harakat dan penanda suara editorial",
+   "slug": "tahafut-at-tahafut",
+   "source": "Cetakan lama Kairo/Halabi; Bouyges dan Dunya pembanding",
+   "status": "Berjalan — Pengantar, muqaddimah, Mas'alah 1–2 tuntas, Mas'alah 3 berjalan (95 unit dapat dibaca)",
+   "title": "Tahafut at-Tahafut",
+   "updated_at": "2026-12-26",
+   "upload_order": 195
+  },
+  {
+   "author": "Sophocles",
+   "category": "Sastra",
+   "collection": "Klasik Dunia",
+   "color": "linear-gradient(150deg,#7f1d1d,#450a0a)",
+   "description": "Tragedi Yunani Sophocles (497/496–406/405 SM), Οἰδίπους Τύραννος ±429–425 SM, 1.530 baris penomoran tradisional (1.482 baris tercetak dalam teks Yunani sumber, dinyatakan terbuka): wabah melanda Thebai, dan Oedipus menyelidiki pembunuh Raja Laios — penyelidikan yang membuka bahwa ia sendiri, tanpa tahu, telah membunuh ayahnya dan menikahi ibunya. Terjemahan Indonesia dibuat dari prosa Inggris R. C. Jebb (1887) agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani berdampingan per kelompok baris; meter tidak dipertahankan dinyatakan terbuka. Inses, parricide, bunuh diri, dan pembutaan diri diterjemahkan apa adanya berpenanda, tidak diromantisasi dan bukan teladan. Tamat dalam 8 unit.",
+   "minutes": 75,
+   "original": "Οἰδίπους Τύραννος",
+   "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+   "read_label": "Baca",
+   "read_url": "baca/oedipus-rex.html",
+   "rights_status": "Domain publik — Sophocles, Oedipus Tyrannus (±429–425 SM); terjemahan Indonesia dibuat dari prosa Inggris R. C. Jebb, Sophocles the Plays and Fragments Part 1: The Oedipus Tyrannus (Cambridge University Press 1887; Jebb w. 1905, bebas di Indonesia) atas keputusan ara 2026-12-26 agar lebih cepat — terjemahan dari terjemahan, dinyatakan terbuka; teks Yunani Perseus tlg0011.tlg004.perseus-grc2 (suntingan F. Storr, Loeb Sophocles Volume 1, 1912; Storr w. 1919; aparat tidak disalin) ditampilkan berdampingan dan dipakai memeriksa nama dan rentang baris; verse Storr Loeb 1912 (Gutenberg #31) dan Lewis Campbell pembanding; Gilbert Murray (w. 1957, hak Indonesia sampai akhir 2027) dan terjemahan modern berhak cipta tidak dipakai",
+   "slug": "oedipus-rex",
+   "source": "Prosa Jebb 1887; Yunani Storr/Perseus berdampingan",
+   "status": "Selesai — 8 unit dapat dibaca",
+   "title": "Oedipus Sang Raja",
+   "updated_at": "2026-12-26",
+   "upload_order": 196
   }
  ]
 }
