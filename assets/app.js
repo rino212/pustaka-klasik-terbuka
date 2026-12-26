@@ -703,6 +703,22 @@ const books = [
     "uploadOrder": 188,
     "readUrl": "baca/riyadh-ash-shalihin.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "ara-ahl-al-madinah-al-fadhilah",
+    "title": "Ara' Ahl al-Madinah al-Fadhilah",
+    "original": "آراء أهل المدينة الفاضلة",
+    "author": "Abu Nashr al-Farabi",
+    "collection": "Khazanah Islam",
+    "category": "Filsafat dan Politik",
+    "status": "Selesai — Pengantar dan Fasal 1–37 tamat, 48 unit dapat dibaca",
+    "minutes": 480,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Ara' Ahl al-Madinah al-Fadhilah (Mabadi' Ara' Ahl al-Madinah al-Fadhilah): karya filsafat al-Farabi dalam 37 fasal, dari Maujud Pertama, emanasi, alam, dan jiwa sampai kota utama, pemimpin filsuf-nabi, dan kota-kota lawannya. Ditulis di Baghdad dan selesai di Damaskus sekitar 940-943 M. Edisi bersyarah: terjemahan Indonesia tulisan baru dari teks Arab dan syarah mendalam per unit. Pandangan metafisika, emanasi, akal aktif, dan wahyu disajikan sebagai pandangan filsafat pengarang dengan atribusi, bukan fatwa; kota ideal bukan fatwa politik masa kini dan klasifikasi kota lawan bukan label takfir warga.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 189,
+    "readUrl": "baca/ara-ahl-al-madinah-al-fadhilah.html",
+    "readLabel": "Baca"
   }
 ];
 
