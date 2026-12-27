@@ -27,34 +27,34 @@
   "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
   "quotation_audit": [
     {
-      "attribution_in_matn": "Riwayat Abd al-Wahid bin Zaid dari salah seorang nabi terdahulu sebagaimana matn; Israiliyat",
+      "attribution_in_matn": "Riwayat Abd al-Wahid bin Zaid dari salah seorang nabi sebagaimana matn; Israiliyat, derajat terbuka",
       "bukhari_number": null,
-      "grading_or_status": "Israiliyat; derajat dan penisbatan terbuka, bukan hadis Nabi Muhammad, nomor null",
+      "grading_or_status": "Sebagaimana dikutip matn; nomor hadis null bila ragu, derajat/Israiliyat terbuka",
       "muslim_number": null,
-      "source_found": "Riwayat Abd al-Wahid bin Zaid dari salah seorang nabi terdahulu sebagaimana matn; Israiliyat",
+      "source_found": "Riwayat Abd al-Wahid bin Zaid dari salah seorang nabi sebagaimana matn; Israiliyat, derajat terbuka",
       "text_in_matn": "عَشِقَنِي وَعَشِقْتُهُ",
       "type": "hadis/atsar",
-      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk pemeriksaan lanjutan."
+      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk kolasi Ren."
     },
     {
-      "attribution_in_matn": "Hadis khalil yang disebut matn tetap dalam sahih",
+      "attribution_in_matn": "Hadis sahih khalil sebagaimana dikutip matn",
       "bukhari_number": null,
-      "grading_or_status": "Disebut sahih dalam matn; nomor Bukhari/Muslim null dan terbuka",
+      "grading_or_status": "Sebagaimana dikutip matn; nomor hadis null bila ragu, derajat/Israiliyat terbuka",
       "muslim_number": null,
-      "source_found": "Hadis khalil yang disebut matn tetap dalam sahih",
-      "text_in_matn": "إِنَّ اللهَ قَدِ اتَّخَذَنِي خَلِيلًا كَمَا اتَّخَذَ إِبْرَاهِيمَ خَلِيلًا",
+      "source_found": "Hadis sahih khalil sebagaimana dikutip matn",
+      "text_in_matn": "إِنَّ اللهَ قَدِ اتَّخَذَنِي خَلِيلًا",
       "type": "hadis/atsar",
-      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk pemeriksaan lanjutan."
+      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk kolasi Ren."
     },
     {
-      "attribution_in_matn": "Hadis Abu Bakar khalil sebagaimana dikutip matn",
+      "attribution_in_matn": "Hadis sahih Abu Bakar khalil sebagaimana dikutip matn",
       "bukhari_number": null,
-      "grading_or_status": "Sebagaimana dikutip matn; nomor Bukhari/Muslim null dan terbuka",
+      "grading_or_status": "Sebagaimana dikutip matn; nomor hadis null bila ragu, derajat/Israiliyat terbuka",
       "muslim_number": null,
-      "source_found": "Hadis Abu Bakar khalil sebagaimana dikutip matn",
-      "text_in_matn": "لَوْ كُنْتُ مُتَّخِذًا مِنْ أَهْلِ الْأَرْضِ خَلِيلًا لَاتَّخَذْتُ أَبَا بَكْرٍ خَلِيلًا",
+      "source_found": "Hadis sahih Abu Bakar khalil sebagaimana dikutip matn",
+      "text_in_matn": "لَوْ كُنْتُ مُتَّخِذًا مِنْ أَهْلِ الْأَرْضِ خَلِيلًا",
       "type": "hadis/atsar",
-      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk pemeriksaan lanjutan."
+      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk kolasi Ren."
     }
   ],
   "reflection_questions": [
@@ -73,7 +73,7 @@
       "https://shamela.ws/book/22653",
       "https://ar.wikisource.org/wiki/قاعدة_في_المحبة"
     ],
-    "text_basis": "Matn Risalah 17 Qaidah fi al-Mahabbah L599-608 Wikisource Arab (2478 baris fetch), acuan Syamilah book/22653 tahqiq Muhammad Rasyad Salim; judul editor tidak masuk matn, aparat tidak disalin, kolasi cetakan wajib, halaman perkiraan. Pemetaan: Qaidah risalah terakhir kitab, tidak ada 18-19; sisa sesudah tranche ini ±50-60 unit, bukan kitab selesai. Pagar berimbang: beda mazhab akidah hormat ijtihad historis bukan takfir/vonis orang kini, mahabbah/bughdh bukan kebencian/kekerasan, jihad konteks historis, tarjih penulis bukan fatwa. Ayat dicek surah:ayat, nomor hadis null bila ragu, derajat/Israiliyat terbuka. Seam audit: unit ini L599–608; batas berikut JAM-17.49 mulai L610, risalah belum tamat. Pembanding luar arabic-books.amuslim.org Web/11289/001.htm gagal dibuka (404) pada audit ini, sehingga kolasi eksternal dan batas berikut dinyatakan cek terbuka. Koreksi audit: skema disamakan templat 35 kunci (title ditambah, frasa menjadi explanation/arabic_phrase/heading), boilerplate/meta-proses dikeluarkan dari teks bacaan, syarah diperdalam substantif, quotation_audit disesuaikan substring matn."
+    "text_basis": "Matn Risalah 17 Qaidah fi al-Mahabbah L599-608 Wikisource Arab (2478 baris fetch), acuan Syamilah book/22653 tahqiq Muhammad Rasyad Salim; judul editor tidak masuk matn, aparat tidak disalin, kolasi Ren wajib, halaman perkiraan. Pemetaan: Qaidah risalah terakhir kitab, tidak ada 18-19; risalah ini 169 unit (17.01-17.169), bukan kitab selesai. Pagar berimbang: beda mazhab akidah hormat ijtihad historis bukan takfir/vonis orang kini, mahabbah/bughdh bukan kebencian/kekerasan, jihad konteks historis, tarjih penulis bukan fatwa. Ayat dicek surah:ayat, nomor hadis null bila ragu, derajat/Israiliyat terbuka."
   },
   "source_name": "Transkripsi pembanding Wikisource Arab, Jami' al-Rasa'il Qaidah fi al-Mahabbah; acuan Maktabah Syamilah book/22653 tahqiq Muhammad Rasyad Salim; aparat dan judul editor tidak disalin ke matn",
   "source_url": "https://shamela.ws/book/22653",
@@ -87,7 +87,7 @@
       "Ibrahim-Muhammad khalilullah.",
       "Abu Bakar khalil seandainya dari bumi."
     ],
-    "global_meaning": "Unit ini beralih dari mahabbah yang disepakati kepada lafaz yang diperselisihkan: 'isyq. Penulis membuka dengan adil, mencatat perselisihan manusia dalam lafaz ini. Di antara ahli tasawuf, ahli kalam, dan selain mereka ada yang memutlakkan lafaz 'isyq dalam hak Allah. Hujah riwayat mereka adalah apa yang diriwayatkan Abd al-Wahid bin Zaid, yang ia nukilkan dari salah seorang nabi Allah, bahwa nabi itu berkata: Dia meng-'isyq-i aku dan aku meng-'isyq-i Dia. Riwayat ini dinyatakan apa adanya sebagai Israiliyat: dinukilkan dari salah seorang nabi terdahulu, derajat dan penisbatan pastinya terbuka, dan ia tidak boleh dianggap hadis sahih dari Nabi Muhammad.\n\nHujah makna pihak pertama juga dicatat apa adanya: 'isyq adalah mahabbah yang kamilah lagi tammah, sempurna lagi utuh, dan yang paling berhak dengan itu adalah Allah, karena Dia wajib dicintai dengan mahabbah paling kamil, dan Dia mencintai hamba-Nya dengan mahabbah kamilah. Logikanya tampak menarik: jika 'isyq berarti cinta paling sempurna, bukankah Allah paling berhak atasnya. Penulis kemudian membuat pembedaan yang sangat penting antara makna dan lafaz. Seandainya dikatakan 'isyq adalah puncak mahabbah atau ujung terjauhnya atau semisal itu, maka makna ini haq dari sisi hamba, karena hamba memang mencintai Rabbnya dengan puncak mahabbah dan ujung terjauhnya. Dan Allah mencintai hamba-Nya semisal Ibrahim dan Muhammad, semoga Allah bersalawat atas keduanya, dengan mahabbah terjauh yang ada untuk hamba-hamba-Nya dan puncaknya, dan keduanya adalah khalil Allah. Jadi penulis tidak menolak makna cinta puncak; yang dipersoalkan ialah lafaz 'isyq itu sendiri, sumber nukilannya, dan kesan maknanya dalam bahasa Arab.\n\nBukti puncak mahabbah yang sahih menurut penulis adalah lafaz khalil, bukan 'isyq. Sebagaimana tetap dalam sahih dari Nabi, beliau bersabda Allah telah mengambilku sebagai khalil sebagaimana Dia mengambil Ibrahim sebagai khalil. Dan beliau bersabda seandainya aku mengambil dari penduduk bumi seorang khalil, pasti aku mengambil Abu Bakar sebagai khalil, tetapi sahabat kalian adalah khalil Allah. Matn menyebut hadis khalil ini tetap dalam sahih; nomor koleksi pastinya tidak dicantumkan dan dinyatakan terbuka. Khalil adalah kekasih yang cintanya meresap dan mencapai puncak, dan lafaz ini datang dari wahyu. Pelajarannya: syariat sudah menyediakan lafaz tertinggi yang aman dan mulia, sehingga tidak perlu meminjam lafaz yang diperselisihkan dan bermuatan makna lain.\n\nMakna globalnya bagi pembaca muda adalah adab beristilah dalam agama. Semangat mencintai Allah semaksimalnya adalah benar dan wajib, tetapi semangat itu harus memakai bahasa yang diajarkan wahyu. Jangan mudah memutlakkan istilah baru untuk Allah hanya karena maknanya terdengar indah, dan jangan menolak makna yang haq hanya karena lafaznya bermasalah. Pembedaan makna haq dan lafaz bermasalah ini adalah keterampilan berpikir yang berlaku luas: dalam dakwah, media sosial, dan diskusi akidah. Beda mazhab dan beda istilah dibahas dengan hormat sebagai ijtihad historis, bukan takfir dan bukan vonis atas orang kini.\n\nPembedaan makna dan lafaz ini juga menjaga pembaca dari dua kesalahan berlawanan. Kesalahan pertama menolak cinta puncak kepada Allah hanya karena lafaz 'isyq bermasalah, padahal matn mengakui hamba mencintai Rabbnya dengan mahabbah terjauh dan Allah mencintai Ibrahim serta Muhammad sebagai khalil-Nya. Kesalahan kedua menerima lafaz apa pun asalkan maknanya terdengar mulia, padahal lafaz membawa sejarah pemakaian dan sumber nukilan yang harus diuji. Riwayat Abd al-Wahid bin Zaid berada pada sisi sumber yang lemah untuk menetapkan sifat Allah karena ia Israiliyat dari nabi terdahulu, sedangkan hadis khalil berada pada sisi lafaz yang datang dari Nabi Muhammad dan disebut tetap dalam sahih. Maka kesimpulan penulis seimbang: kejarlah makna puncaknya dengan lafaz yang diajarkan wahyu, dan jangan korbankan kesucian lafaz demi semangat yang tidak teruji.",
+    "global_meaning": "Unit ini beralih dari mahabbah yang disepakati kepada lafaz yang diperselisihkan: 'isyq. Penulis membuka dengan adil, mencatat perselisihan manusia dalam lafaz ini. Di antara ahli tasawuf, ahli kalam, dan selain mereka ada yang memutlakkan lafaz 'isyq dalam hak Allah. Hujah riwayat mereka adalah apa yang diriwayatkan Abd al-Wahid bin Zaid, yang ia nukilkan dari salah seorang nabi Allah, bahwa nabi itu berkata: Dia meng-'isyq-i aku dan aku meng-'isyq-i Dia. Riwayat ini termasuk Israiliyat dan derajatnya tidak dipastikan; pembaca tidak boleh menganggapnya hadis sahih dari Nabi Muhammad. Kejujuran takhrij seperti ini adalah bagian dari amanah ilmiah proyek.\n\nHujah makna pihak pertama juga dicatat apa adanya: 'isyq adalah mahabbah yang kamilah lagi tammah, sempurna lagi utuh, dan yang paling berhak dengan itu adalah Allah, karena Dia wajib dicintai dengan mahabbah paling kamil, dan Dia mencintai hamba-Nya dengan mahabbah kamilah. Logikanya tampak menarik: jika 'isyq berarti cinta paling sempurna, bukankah Allah paling berhak atasnya. Penulis kemudian membuat pembedaan yang sangat penting antara makna dan lafaz. Seandainya dikatakan 'isyq adalah puncak mahabbah atau ujung terjauhnya atau semisal itu, maka makna ini haq dari sisi hamba, karena hamba memang mencintai Rabbnya dengan puncak mahabbah dan ujung terjauhnya. Dan Allah mencintai hamba-Nya semisal Ibrahim dan Muhammad, semoga Allah bersalawat atas keduanya, dengan mahabbah terjauh yang ada untuk hamba-hamba-Nya dan puncaknya, dan keduanya adalah khalil Allah. Jadi penulis tidak menolak makna cinta puncak; yang akan ia persoalkan pada unit berikut adalah lafaz 'isyq itu sendiri, sumbernya, dan kesan maknanya dalam bahasa Arab.\n\nBukti puncak mahabbah yang sahih menurut penulis adalah lafaz khalil, bukan 'isyq. Sebagaimana tetap dalam sahih dari Nabi, beliau bersabda Allah telah mengambilku sebagai khalil sebagaimana Dia mengambil Ibrahim sebagai khalil. Dan beliau bersabda seandainya aku mengambil dari penduduk bumi seorang khalil, pasti aku mengambil Abu Bakar sebagai khalil, tetapi sahabat kalian adalah khalil Allah. Hadis itu disebut tetap dalam sahih, tanpa penyebutan nomor koleksinya di sini. Khalil adalah kekasih yang cintanya meresap dan mencapai puncak, dan lafaz ini datang dari wahyu. Pelajarannya: syariat sudah menyediakan lafaz tertinggi yang aman dan mulia, sehingga tidak perlu meminjam lafaz yang diperselisihkan dan bermuatan makna lain.\n\nMakna globalnya bagi pembaca muda adalah adab beristilah dalam agama. Semangat mencintai Allah semaksimalnya adalah benar dan wajib, tetapi semangat itu harus memakai bahasa yang diajarkan wahyu. Jangan mudah memutlakkan istilah baru untuk Allah hanya karena maknanya terdengar indah, dan jangan menolak makna yang haq hanya karena lafaznya bermasalah. Pembedaan makna haq dan lafaz bermasalah ini adalah keterampilan berpikir yang berlaku luas: dalam dakwah, media sosial, dan diskusi akidah. Beda mazhab dan beda istilah dibahas dengan hormat sebagai ijtihad historis, bukan takfir dan bukan vonis atas orang kini. Tarjih penulis disajikan berimbang, bukan fatwa proyek. Unit berikut akan memaparkan hujah pihak yang menolak lafaz 'isyq dari sisi lafaz, sebelum sisi makna dibahas pada unit sesudahnya.\n\nPembedaan makna dan lafaz adalah kunci pembahasan ini dan layak dipegang erat. Makna cinta puncak diakui haq: hamba mencintai Rabbnya dengan puncak mahabbah, dan Allah mencintai hamba-Nya semisal Ibrahim dan Muhammad dengan mahabbah terjauh bagi hamba-hamba-Nya, dan keduanya khalil Allah. Yang diperselisihkan adalah lafaz 'isyq, sumber riwayatnya, dan kesan maknanya. Riwayat Abd al-Wahid bin Zaid dari salah seorang nabi termasuk Israiliyat yang derajatnya tidak dipastikan, sehingga tidak bisa dijadikan fondasi istilah untuk Allah. Hujah pihak yang memutlakkan lafaz, bahwa 'isyq adalah mahabbah kamilah tammah dan Allah paling berhak atasnya, dicatat apa adanya sebelum ditimbang. Hadis khalil menunjukkan syariat telah menyediakan lafaz tertinggi yang datang dari wahyu: Allah mengambil Nabi sebagai khalil sebagaimana Dia mengambil Ibrahim, dan sahabat kalian adalah khalil Allah. Semangat mencintai Allah semaksimalnya tetap wajib, dengan bahasa yang diajarkan wahyu.",
     "misconceptions": [
       "'Isyq pasti lafaz syar'i — keliru, ia diperselisihkan.",
       "Riwayat Abd al-Wahid pasti sahih — keliru, Israiliyat terbuka.",
@@ -97,40 +97,40 @@
     ],
     "phrase_sections": [
       {
-        "explanation": "Perselisihan manusia dalam lafaz 'isyq; pembuka sengketa istilah ini. Kata tanazu' menandai sengketa istilah, bukan kesepakatan; penulis memetakan pihak yang memutlakkan lafaz ini sebelum menimbang hujah mereka.",
+        "explanation": "Perselisihan manusia dalam lafaz 'isyq; pembuka sengketa istilah ini.",
         "arabic_phrase": "تَنَازُعُ النَّاسِ فِي لَفْظِ الْعِشْقِ",
-        "heading": "Perselisihan manusia tentang lafaz 'isyq"
+        "heading": "Perselisihan manusia dalam lafaz 'isyq"
       },
       {
-        "explanation": "Dia meng-'isyq-i aku dan aku meng-'isyq-i Dia; riwayat Abd al-Wahid bin Zaid, Israiliyat terbuka. Lafaz ini dinukilkan dari salah seorang nabi terdahulu lewat Abd al-Wahid bin Zaid, sehingga statusnya Israiliyat yang derajatnya terbuka, bukan hadis Nabi Muhammad.",
+        "explanation": "Dia meng-'isyq-i aku dan aku meng-'isyq-i Dia; riwayat Abd al-Wahid bin Zaid, Israiliyat terbuka.",
         "arabic_phrase": "عَشِقَنِي وَعَشِقْتُهُ",
-        "heading": "Riwayat Abd al-Wahid bin Zaid"
+        "heading": "Dia meng-'isyq-i aku dan aku meng-'isyq-i Dia"
       },
       {
-        "explanation": "'Isyq mahabbah kamilah tammah; hujah pihak yang memutlakkan lafaz. Klaim pihak pertama bertumpu pada definisi: bila 'isyq berarti cinta sempurna utuh, Allah paling berhak atasnya; sengketa berikutnya menguji lafaz dan sumbernya.",
+        "explanation": "'Isyq mahabbah kamilah tammah; hujah pihak yang memutlakkan lafaz.",
         "arabic_phrase": "الْعِشْقُ هُوَ الْمَحَبَّةُ الْكَامِلَةُ التَّامَّةُ",
-        "heading": "'Isyq diklaim mahabbah kamilah tammah"
+        "heading": "'Isyq mahabbah kamilah tammah"
       },
       {
-        "explanation": "Puncak mahabbah atau ujung terjauhnya; makna yang diakui haq oleh penulis. Penulis mengakui makna puncak ini haq bagi hamba dan bagi mahabbah Allah kepada kekasih-Nya; pengakuan makna tidak otomatis mengesahkan lafaz 'isyq.",
+        "explanation": "Puncak mahabbah atau ujung terjauhnya; makna yang diakui haq oleh penulis.",
         "arabic_phrase": "مُنْتَهَى الْمَحَبَّةِ أَوْ أَقْصَاهَا",
-        "heading": "Puncak dan ujung terjauh mahabbah"
+        "heading": "Puncak mahabbah atau ujung terjauhnya"
       },
       {
-        "explanation": "Keduanya khalil Allah; Ibrahim dan Muhammad puncak mahabbah hamba. Gelar khalil bagi Ibrahim dan Muhammad menunjukkan syariat telah menyediakan lafaz puncak mahabbah yang datang dari wahyu dan aman dari kesan fasid.",
+        "explanation": "Keduanya khalil Allah; Ibrahim dan Muhammad puncak mahabbah hamba.",
         "arabic_phrase": "وَهُمَا خَلِيلَا اللهِ",
-        "heading": "Ibrahim dan Muhammad khalil Allah"
+        "heading": "Keduanya khalil Allah"
       },
       {
-        "explanation": "Allah mengambilku khalil; hadis sahih sebagaimana matn, nomor null. Hadis ini disebut tetap dalam sahih oleh matn; nomor koleksinya tidak dicantumkan di sini dan dinyatakan terbuka, sedangkan maknanya menjadi bukti lafaz khalil.",
+        "explanation": "Allah mengambilku khalil; hadis sahih tentang khalil Allah.",
         "arabic_phrase": "إِنَّ اللهَ قَدِ اتَّخَذَنِي خَلِيلًا",
-        "heading": "Hadis Allah mengambil Nabi sebagai khalil"
+        "heading": "Allah mengambilku khalil"
       }
     ],
     "references": [
-      "Riwayat Abd al-Wahid bin Zaid dari salah seorang nabi terdahulu sebagaimana dicatat matn; Israiliyat, derajat terbuka.",
-      "Hadis khalil Ibrahim dan Muhammad yang disebut matn tetap dalam sahih; nomor koleksi terbuka.",
-      "Hadis Abu Bakar sebagai khalil andaikan Nabi mengambil khalil dari penduduk bumi; nomor koleksi terbuka."
+      "Riwayat Abd al-Wahid bin Zaid tentang lafaz 'isyq.",
+      "Hadis sahih Allah mengambil Nabi dan Ibrahim sebagai khalil.",
+      "Hadis Abu Bakar sebagai khalil dan sahabat kalian khalil Allah."
     ],
     "youth_application": [
       "Cek dalil istilah baru.",

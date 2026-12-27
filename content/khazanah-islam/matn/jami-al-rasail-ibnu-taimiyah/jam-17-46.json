@@ -27,14 +27,34 @@
   "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
   "quotation_audit": [
     {
-      "attribution_in_matn": "Sebutan penulis bagi peniada mahabbah; pernyataan penulis, bukan kutipan ayat atau hadis",
+      "attribution_in_matn": "Perkataan Jahmiyah dan ahli kalam sebagaimana dicatat matn",
       "bukhari_number": null,
-      "grading_or_status": "Bukan nash; kritik doktrin historis, bukan takfir orang masa kini, nomor null",
+      "grading_or_status": "Sebagaimana dikutip matn; nomor hadis null bila ragu, derajat/Israiliyat terbuka",
       "muslim_number": null,
-      "source_found": "Sebutan penulis bagi peniada mahabbah; pernyataan penulis, bukan kutipan ayat atau hadis",
-      "text_in_matn": "هَؤُلَاءِ الْمُعَطِّلَةِ لِأَصْلِ الدِّينِ",
-      "type": "istilah/pernyataan penulis",
-      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk pemeriksaan lanjutan."
+      "source_found": "Perkataan Jahmiyah dan ahli kalam sebagaimana dicatat matn",
+      "text_in_matn": "مَحَبَّةَ اللهِ لِعَبْدِهِ",
+      "type": "perkataan/atsar",
+      "wording_note": "Sebagaimana dikutip dalam matn unit ini; nomor hadis dikosongkan (null) bila ragu, derajat dan penisbatan dinyatakan terbuka untuk kolasi Ren."
+    },
+    {
+      "attribution_in_matn": "Perkataan sifatiyah tentang iradat ihsan sebagaimana dicatat",
+      "bukhari_number": null,
+      "grading_or_status": "Penutur kelompok, bukan hadis; nomor null.",
+      "muslim_number": null,
+      "source_found": "Perkataan sebagaimana dicatat penulis",
+      "text_in_matn": "هِيَ إِرَادَةُ الْإِحْسَانِ",
+      "type": "perkataan/atsar",
+      "wording_note": "Terkadang dikatakan sebagian pengikut Imam Ahmad dan selain mereka."
+    },
+    {
+      "attribution_in_matn": "Ikrar salaf dan imam sunnah tentang mahabbah sebagaimana dicatat",
+      "bukhari_number": null,
+      "grading_or_status": "Bukan hadis; tidak ada nomor koleksi.",
+      "muslim_number": null,
+      "source_found": "Sikap salaf sebagaimana dicatat penulis",
+      "text_in_matn": "إِقْرَارِ الْمَحَبَّةِ عَلَى مَا هِيَ عَلَيْهِ",
+      "type": "perkataan/atsar",
+      "wording_note": "Disepakati pula masyayikh makrifat dan umumnya ahli iman."
     }
   ],
   "reflection_questions": [
@@ -53,7 +73,7 @@
       "https://shamela.ws/book/22653",
       "https://ar.wikisource.org/wiki/قاعدة_في_المحبة"
     ],
-    "text_basis": "Matn Risalah 17 Qaidah fi al-Mahabbah L579-588 Wikisource Arab (2478 baris fetch), acuan Syamilah book/22653 tahqiq Muhammad Rasyad Salim; judul editor tidak masuk matn, aparat tidak disalin, kolasi cetakan wajib, halaman perkiraan. Pemetaan: Qaidah risalah terakhir kitab, tidak ada 18-19; sisa sesudah tranche ini ±50-60 unit, bukan kitab selesai. Pagar berimbang: beda mazhab akidah hormat ijtihad historis bukan takfir/vonis orang kini, mahabbah/bughdh bukan kebencian/kekerasan, jihad konteks historis, tarjih penulis bukan fatwa. Ayat dicek surah:ayat, nomor hadis null bila ragu, derajat/Israiliyat terbuka. Seam audit: unit ini L579–588; batas berikut JAM-17.47 mulai L590, risalah belum tamat. Pembanding luar arabic-books.amuslim.org Web/11289/001.htm gagal dibuka (404) pada audit ini, sehingga kolasi eksternal dan batas berikut dinyatakan cek terbuka. Koreksi audit: skema disamakan templat 35 kunci (title ditambah, frasa menjadi explanation/arabic_phrase/heading), boilerplate/meta-proses dikeluarkan dari teks bacaan, syarah diperdalam substantif, quotation_audit disesuaikan substring matn."
+    "text_basis": "Matn Risalah 17 Qaidah fi al-Mahabbah L579-588 Wikisource Arab (2478 baris fetch), acuan Syamilah book/22653 tahqiq Muhammad Rasyad Salim; judul editor tidak masuk matn, aparat tidak disalin, kolasi Ren wajib, halaman perkiraan. Pemetaan: Qaidah risalah terakhir kitab, tidak ada 18-19; risalah ini 169 unit (17.01-17.169), bukan kitab selesai. Pagar berimbang: beda mazhab akidah hormat ijtihad historis bukan takfir/vonis orang kini, mahabbah/bughdh bukan kebencian/kekerasan, jihad konteks historis, tarjih penulis bukan fatwa. Ayat dicek surah:ayat, nomor hadis null bila ragu, derajat/Israiliyat terbuka."
   },
   "source_name": "Transkripsi pembanding Wikisource Arab, Jami' al-Rasa'il Qaidah fi al-Mahabbah; acuan Maktabah Syamilah book/22653 tahqiq Muhammad Rasyad Salim; aparat dan judul editor tidak disalin ke matn",
   "source_url": "https://shamela.ws/book/22653",
@@ -67,7 +87,7 @@
       "Masyayikh sepakat mahabbah hamba agung.",
       "Beda mazhab dibahas hormat."
     ],
-    "global_meaning": "Unit ini membuka perdebatan teologis yang sangat penting dalam sejarah akidah Islam: apa makna mahabbah Allah kepada hamba-Nya, dan apa makna mahabbah hamba kepada Rabbnya. Penulis mencatat dengan tertib tiga posisi. Pertama, Jahmiyah dan yang mengikuti mereka dari ahli kalam menakwilkan mahabbah Allah kepada hamba-Nya menjadi ihsan kepada-nya, sehingga mahabbah termasuk perbuatan Allah, bukan sifat yang diikrarkan sebagaimana datangnya. Dalam kerangka mereka, Allah berbuat baik, memberi pahala, dan mengasihi dengan perbuatan-Nya, tetapi lafaz cinta dialihkan dari makna sifat kepada akibatnya. Kedua, kelompok lain dari sifatiyah, yaitu kalangan yang pada dasarnya menetapkan sifat-sifat Allah, berkata mahabbah adalah iradat ihsan, kehendak berbuat baik. Posisi ini lebih dekat karena menetapkan iradat, tetapi menurut penulis tetap mengalihkan mahabbah kepada kehendak ihsan. Penulis jujur mencatat bahwa terkadang masing-masing dari dua perkataan itu dikatakan pula oleh sebagian yang berafiliasi kepada sunnah dari pengikut Imam Ahmad dan selain mereka. Kejujuran ini penting: peta mazhab tidak selalu hitam putih, dan orang yang berafiliasi kepada sunnah pun bisa keliru dalam rincian menurut penilaian penulis.\n\nKetiga, salaf umat dan imam-imam sunnah berada di atas mengikrarkan mahabbah atas apa ia berada di atasnya. Ikrar di sini berarti menerima lafaz Al-Qur'an dan hadis tentang mahabbah Allah dan mahabbah hamba sebagaimana datangnya, tanpa meniadakannya, tanpa menyerupakannya dengan cinta makhluk yang penuh kekurangan, dan tanpa mengalihkannya menjadi sekadar ihsan atau iradat ihsan. Perbedaan mazhab akidah yang dipetakan di sini adalah ijtihad historis para ulama; kritik penulis diarahkan kepada doktrin ta'wil itu, bukan takfir atau vonis atas orang masa kini, dan pembaca diajak memahami hujah tiap pihak sebelum menilai ketegasan tarjihnya.\n\nPerdebatan yang sama terjadi pada sisi hamba. Banyak dari kalangan ahli kalam itu menafsirkan mahabbah hamba kepada Rabbnya sebagai iradat ibadah kepada-Nya dan iradat mendekat kepada-Nya; mereka tidak menetapkan bahwa hamba benar-benar mencintai Allah. Bagi penulis, penyempitan ini menghilangkan jantung agama. Ibadah memang lahir dari kehendak, tetapi kehendak beribadah tanpa cinta yang nyata kepada yang disembah adalah kerangka tanpa ruh. Salaf umat, imam-imam sunnah, masyayikh makrifat, dan umumnya ahli iman, kata penulis, sepakat menyelisihi perkataan mereka yang ia sebut meniadakan pokok agama, bahkan sepakat tidak ada jenis mahabbah yang lebih agung daripada mahabbah hamba kepada Rabbnya. Penyebutan masyayikh makrifat menunjukkan penulis tidak memusuhi tasawuf secara membabi buta; guru-guru makrifat yang lurus justru sekutu dalam menetapkan cinta kepada Allah.\n\nMakna globalnya bagi pembaca muda sangat praktis. Agama bukan hanya daftar perintah dan larangan, dan bukan hanya kehendak formal untuk beribadah. Di pusatnya ada cinta yang nyata: Allah mencintai hamba-Nya yang taat, dan hamba mencintai Rabbnya lebih dari segala cinta lain. Cinta itu melahirkan ibadah, ketaatan, pengorbanan, dan kerinduan, bukan sebaliknya ibadah kosong melahirkan cinta secara otomatis. Namun cinta juga tidak boleh dilepaskan dari syariat; ayat-ayat mahabbah menunjukkan cinta dibuktikan dengan urutan yang benar, mengikuti Rasul, dan pengorbanan yang diridai pada konteksnya. Pembaca juga diajak beradab dalam khilaf akidah: pelajari istilah ta'wil, sifatiyah, dan mu'aththilah dengan tenang, hormati ijtihad historis para imam, jangan mudah menakfir atau memvonis orang kini karena beda tafsir, dan jangan jadikan mahabbah atau bughdh sebagai kebencian dan kekerasan. Cinta kepada Allah yang paling agung justru melahirkan akhlak yang paling lembut kepada manusia, kejujuran ilmiah, dan keberanian mengakui bahwa peta pendapat lebih rumit daripada slogan.\n\nPerlu dibedakan tiga hal yang sering dicampur pembaca: menetapkan mahabbah, mengetahui hakikatnya, dan menyerupakannya dengan cinta makhluk. Ikrar salaf dalam matn menetapkan yang pertama tanpa mengklaim yang kedua dan tanpa jatuh kepada yang ketiga.",
+    "global_meaning": "Unit ini membuka perdebatan teologis yang sangat penting dalam sejarah akidah Islam: apa makna mahabbah Allah kepada hamba-Nya, dan apa makna mahabbah hamba kepada Rabbnya. Penulis mencatat dengan tertib tiga posisi. Pertama, Jahmiyah dan yang mengikuti mereka dari ahli kalam menakwilkan mahabbah Allah kepada hamba-Nya menjadi ihsan kepada-nya, sehingga mahabbah termasuk perbuatan Allah, bukan sifat yang diikrarkan sebagaimana datangnya. Dalam kerangka mereka, Allah berbuat baik, memberi pahala, dan mengasihi dengan perbuatan-Nya, tetapi lafaz cinta dialihkan dari makna sifat kepada akibatnya. Kedua, kelompok lain dari sifatiyah, yaitu kalangan yang pada dasarnya menetapkan sifat-sifat Allah, berkata mahabbah adalah iradat ihsan, kehendak berbuat baik. Posisi ini lebih dekat karena menetapkan iradat, tetapi menurut penulis tetap mengalihkan mahabbah kepada kehendak ihsan. Penulis jujur mencatat bahwa terkadang masing-masing dari dua perkataan itu dikatakan pula oleh sebagian yang berafiliasi kepada sunnah dari pengikut Imam Ahmad dan selain mereka. Kejujuran ini penting: peta mazhab tidak selalu hitam putih, dan orang yang berafiliasi kepada sunnah pun bisa keliru dalam rincian menurut penilaian penulis.\n\nKetiga, salaf umat dan imam-imam sunnah berada di atas mengikrarkan mahabbah atas apa ia berada di atasnya. Ikrar di sini berarti menerima lafaz Al-Qur'an dan hadis tentang mahabbah Allah dan mahabbah hamba sebagaimana datangnya, tanpa meniadakannya, tanpa menyerupakannya dengan cinta makhluk yang penuh kekurangan, dan tanpa mengalihkannya menjadi sekadar ihsan atau iradat ihsan. Pembaca perlu memahami pagar berimbang proyek: perbedaan mazhab akidah dalam unit ini adalah ijtihad historis para ulama yang dibahas dengan hormat, bukan takfir atau vonis atas orang masa kini. Penulis memang tegas dalam tarjihnya, tetapi tarjih penulis bukan fatwa proyek, dan pembaca diajak memahami hujah tiap pihak sebelum menilai.\n\nPerdebatan yang sama terjadi pada sisi hamba. Banyak dari kalangan ahli kalam itu menafsirkan mahabbah hamba kepada Rabbnya sebagai iradat ibadah kepada-Nya dan iradat mendekat kepada-Nya; mereka tidak menetapkan bahwa hamba benar-benar mencintai Allah. Bagi penulis, penyempitan ini menghilangkan jantung agama. Ibadah memang lahir dari kehendak, tetapi kehendak beribadah tanpa cinta yang nyata kepada yang disembah adalah kerangka tanpa ruh. Salaf umat, imam-imam sunnah, masyayikh makrifat, dan umumnya ahli iman, kata penulis, sepakat menyelisihi perkataan mereka yang ia sebut meniadakan pokok agama, bahkan sepakat tidak ada jenis mahabbah yang lebih agung daripada mahabbah hamba kepada Rabbnya. Penyebutan masyayikh makrifat menunjukkan penulis tidak memusuhi tasawuf secara membabi buta; guru-guru makrifat yang lurus justru sekutu dalam menetapkan cinta kepada Allah.\n\nMakna globalnya bagi pembaca muda sangat praktis. Agama bukan hanya daftar perintah dan larangan, dan bukan hanya kehendak formal untuk beribadah. Di pusatnya ada cinta yang nyata: Allah mencintai hamba-Nya yang taat, dan hamba mencintai Rabbnya lebih dari segala cinta lain. Cinta itu melahirkan ibadah, ketaatan, pengorbanan, dan kerinduan, bukan sebaliknya ibadah kosong melahirkan cinta secara otomatis. Namun cinta juga tidak boleh dilepaskan dari syariat; unit-unit sesudah ini akan menunjukkan cinta dibuktikan dengan mengikuti Rasul dan berjihad dalam konteks historisnya. Pembaca juga diajak beradab dalam khilaf akidah: pelajari istilah ta'wil, sifatiyah, dan mu'aththilah dengan tenang, hormati ijtihad historis para imam, jangan mudah menakfir atau memvonis orang kini karena beda tafsir, dan jangan jadikan mahabbah atau bughdh sebagai kebencian dan kekerasan. Cinta kepada Allah yang paling agung justru melahirkan akhlak yang paling lembut kepada manusia, kejujuran ilmiah, dan keberanian mengakui bahwa peta pendapat lebih rumit daripada slogan. Dengan begitu unit ini menjadi pintu masuk yang sehat ke ayat-ayat mahabbah pada unit berikutnya.\n\nPeta tiga posisi dalam pembahasan ini juga mengajarkan adab membaca khilaf akidah. Penulis tidak menyembunyikan bahwa sebagian yang berafiliasi kepada sunnah dari pengikut Imam Ahmad dan selain mereka terkadang mengatakan salah satu dari dua perkataan ta'wil itu. Kejujuran peta seperti ini mencegah pembaca membayangkan garis mazhab selalu lurus dan sederhana. Pada sisi Allah, ta'wil mahabbah menjadi ihsan atau iradat ihsan dinilai mengalihkan sifat kepada akibat atau kehendaknya. Pada sisi hamba, penafsiran mahabbah menjadi iradat ibadah dan iradat mendekat dinilai meniadakan cinta yang nyata kepada Allah. Sikap salaf, imam sunnah, masyayikh makrifat, dan umumnya ahli iman yang dicatat penulis adalah mengikrarkan mahabbah sebagaimana datangnya dan menyepakati tidak ada mahabbah yang lebih agung daripada mahabbah hamba kepada Rabbnya. Perbedaan ini dibahas sebagai ijtihad historis dengan hormat, bukan takfir atas orang masa kini.",
     "misconceptions": [
       "Mahabbah Allah hanya ihsan saja — itu ta'wil yang dikritik penulis.",
       "Mahabbah hamba hanya iradat ibadah — penulis menolak penyempitan itu.",
@@ -77,40 +97,40 @@
     ],
     "phrase_sections": [
       {
-        "explanation": "Mahabbah Allah kepada hamba-Nya atas bahwa ia ihsan kepada-nya; ta'wil Jahmiyah yang dicatat penulis. Penulis menekankan akibat ta'wil ini: mahabbah berpindah dari sifat yang diikrarkan kepada perbuatan ihsan, sehingga yang ditetapkan tinggal buahnya, bukan mahabbah itu sendiri.",
+        "explanation": "Mahabbah Allah kepada hamba-Nya atas bahwa ia ihsan kepada-nya; ta'wil Jahmiyah yang dicatat penulis.",
         "arabic_phrase": "مَحَبَّةَ اللهِ لِعَبْدِهِ عَلَى أَنَّهَا الْإِحْسَانُ إِلَيْهِ",
-        "heading": "Ta'wil Jahmiyah: mahabbah menjadi ihsan"
+        "heading": "Mahabbah Allah kepada hamba-Nya atas bahwa ia ihsan kepada-nya"
       },
       {
-        "explanation": "Ia iradat ihsan; perkataan kelompok sifatiyah tentang mahabbah Allah. Beda tipisnya dengan posisi pertama ialah iradat tetap ditetapkan; tetapi objeknya digeser menjadi ihsan, sehingga mahabbah belum diikrarkan sebagaimana lafaznya datang.",
+        "explanation": "Ia iradat ihsan; perkataan kelompok sifatiyah tentang mahabbah Allah.",
         "arabic_phrase": "هِيَ إِرَادَةُ الْإِحْسَانِ",
-        "heading": "Sifatiyah: mahabbah sebagai iradat ihsan"
+        "heading": "Ia iradat ihsan"
       },
       {
-        "explanation": "Mengikrarkan mahabbah atas apa ia berada; sikap salaf dan imam sunnah menurut penulis. Ikrar di sini bukan penyerupaan dengan cinta makhluk yang berkekurangan, melainkan penerimaan lafaz wahyu tanpa peniadaan dan tanpa pengalihan kepada akibatnya.",
+        "explanation": "Mengikrarkan mahabbah atas apa ia berada; sikap salaf dan imam sunnah menurut penulis.",
         "arabic_phrase": "إِقْرَارِ الْمَحَبَّةِ عَلَى مَا هِيَ عَلَيْهِ",
-        "heading": "Ikrar salaf atas mahabbah apa adanya"
+        "heading": "Mengikrarkan mahabbah atas apa ia berada"
       },
       {
-        "explanation": "Iradat ibadah kepada-Nya dan iradat mendekat; tafsir sebagian ahli kalam atas mahabbah hamba. Dua iradat ini memang buah mahabbah, tetapi penulis menolak menjadikannya pengganti mahabbah; kehendak beribadah lahir dari cinta, bukan meniadakannya.",
+        "explanation": "Iradat ibadah kepada-Nya dan iradat mendekat; tafsir sebagian ahli kalam atas mahabbah hamba.",
         "arabic_phrase": "إِرَادَةُ الْعِبَادَةِ لَهُ وَإِرَادَةُ التَّقَرُّبِ إِلَيْهِ",
-        "heading": "Mahabbah hamba ditafsirkan iradat ibadah"
+        "heading": "Iradat ibadah kepada-Nya dan iradat mendekat"
       },
       {
-        "explanation": "Mereka tidak menetapkan hamba mencintai Allah; inti keberatan penulis atas ta'wil itu. Inilah titik sengketa sisi hamba: yang dinafikan bukan amal ibadahnya, melainkan kenyataan bahwa hati hamba benar-benar mencintai Rabbnya.",
+        "explanation": "Mereka tidak menetapkan hamba mencintai Allah; inti keberatan penulis atas ta'wil itu.",
         "arabic_phrase": "لَا يُثْبِتُونَ أَنَّ الْعَبْدَ يُحِبُّ اللهَ",
-        "heading": "Tidak menetapkan hamba mencintai Allah"
+        "heading": "Mereka tidak menetapkan hamba mencintai Allah"
       },
       {
-        "explanation": "Lebih agung daripada mahabbah hamba kepada Rabbnya; kesepakatan salaf dan masyayikh yang ditegaskan. Superlatif ini menjadi tesis yang kemudian dibuktikan ayat-ayat: cinta kepada Rabb mengungguli cinta keluarga, harta, dan diri, bukan sekadar menyamainya.",
+        "explanation": "Lebih agung daripada mahabbah hamba kepada Rabbnya; kesepakatan salaf dan masyayikh yang ditegaskan.",
         "arabic_phrase": "أَعْظَمَ مِنْ مَحَبَّةِ الْعَبْدِ رَبَّهُ",
-        "heading": "Mahabbah hamba kepada Rabbnya paling agung"
+        "heading": "Lebih agung daripada mahabbah hamba kepada Rabbnya"
       }
     ],
     "references": [
-      "Perkataan Jahmiyah, sifatiyah, dan salaf tentang mahabbah sebagaimana dicatat dalam matn.",
-      "Sebagian pengikut Imam Ahmad dan selain mereka yang disebut matn mengucapkan salah satu dari dua perkataan ta'wil.",
-      "Masyayikh makrifat dan umumnya ahli iman yang disebut matn sepakat mahabbah hamba kepada Rabbnya paling agung."
+      "Perkataan Jahmiyah dan ahli kalam tentang ta'wil mahabbah.",
+      "Perkataan sifatiyah tentang iradat ihsan dan pengikut Imam Ahmad.",
+      "Ikrar salaf, imam sunnah, dan masyayikh makrifat tentang mahabbah."
     ],
     "youth_application": [
       "Ikrar mahabbah dengan adab.",
