@@ -1103,6 +1103,22 @@ const books = [
     "uploadOrder": 213,
     "readUrl": "baca/pilihan-majmu-al-fatawa.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "al-aqidah-al-wasithiyah",
+    "title": "Al-'Aqidah al-Wasithiyah",
+    "original": "الْعَقِيدَةُ الْوَاسِطِيَّةُ",
+    "author": "Ibnu Taimiyah",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Selesai — 20 unit dapat dibaca (pengantar editorial dan WAS-01.01–WAS-01.19 sampai khatimah kitab); kolofon penyalin 736 H dikeluarkan dari matn dan dinyatakan terbuka",
+    "minutes": 200,
+    "color": "linear-gradient(150deg,#334155,#0f172a)",
+    "description": "Al-'Aqidah al-Wasithiyah karya Ibnu Taimiyah (wafat 728 H), risalah akidah ringkas mengikuti rukun iman enam: sifat Allah, malaikat, kitab, rasul, hari akhir, qadar, dan akhlak Ahlussunnah. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru, suara atsari, Asy'ariyah, Maturidiyah, Mu'tazilah, Jahmiyah, dan falasifah disajikan adil, bukan fatwa proyek dan bukan vonis atas Muslim masa kini.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 214,
+    "readUrl": "baca/al-aqidah-al-wasithiyah.html",
+    "readLabel": "Baca"
   }
 ];
 
