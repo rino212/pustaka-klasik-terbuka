@@ -1055,6 +1055,22 @@ const books = [
     "uploadOrder": 210,
     "readUrl": "baca/jane-eyre.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "safina-an-najah",
+    "title": "Safinat an-Najah",
+    "original": "سَفِينَةُ النَّجَا",
+    "author": "Salim bin Sumair al-Hadhrami",
+    "collection": "Khazanah Islam",
+    "category": "Fikih",
+    "status": "Selesai — 50 unit dapat dibaca (pengantar editorial dan SAF-01.01–SAF-01.49 sampai penutup kitab); beberapa bacaan transkripsi dinyatakan terbuka sebagai cek kolasi",
+    "minutes": 500,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Safinat an-Najah karya Salim bin Sumair al-Hadhrami (wafat 1271 H), matn ringkas ushuluddin dan fikih mazhab Syafi'i untuk pemula: rukun Islam dan iman, makna kalimat tauhid, tanda baligh, thaharah, shalat, jenazah, zakat ringkas, dan puasa. Hidup di pesantren Yaman dan Asia Tenggara sebagai tangga pertama sebelum Fath al-Qarib dan Minhaj. Edisi bersyarah berimbang: terjemahan Indonesia tulisan baru dan syarah mendalam, perbedaan mazhab mu'tabar dihormati, bukan fatwa proyek.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 211,
+    "readUrl": "baca/safina-an-najah.html",
+    "readLabel": "Baca"
   }
 ];
 
