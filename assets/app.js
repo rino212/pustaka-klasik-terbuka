@@ -1079,10 +1079,10 @@ const books = [
     "author": "Kahlil Gibran",
     "collection": "Klasik Dunia",
     "category": "Sastra",
-    "status": "Contoh pola — Pengantar dan Bab 1–4 dapat dibaca (5 unit); belum tamat, kelanjutan menunggu pola dinyatakan cocok",
+    "status": "Pengantar, Bab 1–4, dan Bab 25–29 penutup dapat dibaca (10 unit); Bab 5–24 belum termuat, belum tamat",
     "minutes": 60,
     "color": "linear-gradient(150deg,#7a5c2e,#2e2110)",
-    "description": "Puisi prosa Kahlil Gibran (1883–1931), The Prophet (1923): Almustafa yang dua belas tahun menunggu di kota Orphalese menjawab pertanyaan penduduk tentang cinta, perkawinan, anak, dan hidup sebelum berlayar pulang. Contoh pola awal: pengantar editorial dan Bab 1–4 (Kapal Datang, Cinta, Perkawinan, Anak-Anak) dapat dibaca, Inggris edisi 1923 berdampingan terjemahan Indonesia baru per paragraf, dengan syarah mendalam dan pagar pembacaan — Almustafa tokoh fiksi, gelarnya sebutan penduduk kota, bukan nabi dalam arti agama. Belum tamat: 28 bagian seluruhnya, kelanjutan menunggu pola dinyatakan cocok.",
+    "description": "Puisi prosa Kahlil Gibran (1883–1931), The Prophet (1923): Almustafa yang dua belas tahun menunggu di kota Orphalese menjawab pertanyaan penduduk tentang cinta, perkawinan, anak, dan hidup sebelum berlayar pulang. Pengantar editorial, Bab 1–4, dan Bab 25–29 penutup (Keindahan, Agama, Kematian, Perpisahan) dapat dibaca, Inggris edisi 1923 berdampingan terjemahan Indonesia baru per paragraf, dengan syarah mendalam dan pagar pembacaan — Almustafa tokoh fiksi, gelarnya sebutan penduduk kota, bukan nabi dalam arti agama. Belum tamat: Bab 5–24 belum termuat dari 28 bagian seluruhnya.",
     "updatedAt": "2026-12-27",
     "uploadOrder": 212,
     "readUrl": "baca/the-prophet.html",
@@ -1118,6 +1118,22 @@ const books = [
     "updatedAt": "2026-12-27",
     "uploadOrder": 214,
     "readUrl": "baca/al-aqidah-al-wasithiyah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "as-siyasah-asy-syariyyah",
+    "title": "As-Siyasah asy-Syar'iyyah",
+    "original": "السِّيَاسَةُ الشَّرْعِيَّةُ فِي إِصْلَاحِ الرَّاعِي وَالرَّعِيَّةِ",
+    "author": "Ibnu Taimiyah",
+    "collection": "Khazanah Islam",
+    "category": "Fikih Siyasah",
+    "status": "Contoh pola — pengantar editorial dan empat unit pertama (SIY-01.01–01.04) dapat dibaca; kitab belum tamat",
+    "minutes": 60,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "As-Siyasah asy-Syar'iyyah fi Ishlah ar-Ra'i wa ar-Ra'iyyah karya Ibnu Taimiyah (wafat 728 H), risalah amanat dan keadilan pemerintahan berdasarkan QS an-Nisa 58-59: jabatan yang paling layak, amanat harta, hudud, hak, dan syura. Edisi bersyarah berimbang dari teks lengkap tahqiq al-Imran, bukan ringkasan cetakan lama; fikih siyasah historis, bukan fatwa atau program politik masa kini. Contoh pola awal: pengantar editorial dan empat unit pertama dapat dibaca; kitab belum tamat.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 215,
+    "readUrl": "baca/as-siyasah-asy-syariyyah.html",
     "readLabel": "Baca"
   }
 ];
