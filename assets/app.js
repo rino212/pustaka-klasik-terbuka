@@ -1007,6 +1007,22 @@ const books = [
     "uploadOrder": 207,
     "readUrl": "baca/al-faraj-bada-asy-syiddah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "al-umm",
+    "title": "Al-Umm",
+    "original": "كِتَابُ الْأُمِّ",
+    "author": "Imam asy-Syafi'i",
+    "collection": "Khazanah Islam",
+    "category": "Fikih",
+    "status": "Berjalan — Pengantar dan Kitab 1–13 sampai al-Hajj buruan dapat dibaca (285 unit); kitab belum tamat",
+    "minutes": 2850,
+    "color": "linear-gradient(150deg,#134e4a,#042f2e)",
+    "description": "Al-Umm karya Imam asy-Syafi'i (wafat 204 H/820 M): himpunan fikih qaul jadid yang didiktekan di Mesir dan diriwayatkan ar-Rabi' bin Sulaiman, lebih dari 140 kitab. Edisi murni tanpa syarah: matn Arab berharakat, terjemahan Indonesia tulisan baru, audit ayat/hadis/atsar per unit; tarjih asy-Syafi'i disajikan historis, bukan fatwa proyek, dan perbedaan mazhab dihormati. Berjalan: pengantar editorial dan Kitab 1–13 dari ath-Thaharah sampai al-Hajj pembahasan buruan/penyembelihan — 285 unit dapat dibaca, kitab belum tamat.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 208,
+    "readUrl": "baca/al-umm.html",
+    "readLabel": "Baca"
   }
 ];
 
