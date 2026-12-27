@@ -1039,6 +1039,22 @@ const books = [
     "uploadOrder": 209,
     "readUrl": "baca/kitab-at-tauhid-al-maturidi.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "jane-eyre",
+    "title": "Jane Eyre",
+    "original": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 40 unit dapat dibaca",
+    "minutes": 960,
+    "color": "linear-gradient(150deg,#5b4a68,#241a30)",
+    "description": "Novel Charlotte Brontë (1816–1855), Jane Eyre (1847), 38 bab utuh: Jane yatim yang disiksa di Gateshead dan Lowood tumbuh menjadi governess di Thornfield, jatuh cinta pada majikannya Mr. Rochester, lalu menemukan rahasia istri Rochester yang dikurung di lantai tiga dan memilih pergi daripada menjadi istri kedua; sesudah nyaris kelaparan dan menolak perkawinan tanpa cinta dengan St John Rivers, ia kembali dengan warisan dan kedudukan setara. Terjemahan Indonesia langsung dari teks Inggris Gutenberg #1260 (edisi Service & Paton 1897; ilustrasi Townsend tidak dipakai), Inggris berdampingan per paragraf, kata pengantar Brontë dimuat. Kekerasan anak, bigami, Bertha Kreol yang digambarkan gila dan mati terbakar, serta selisih usia/kuasa Jane–Rochester dibaca kritis sebagai sejarah zamannya, tidak diromantisasi. Tamat dalam 40 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 210,
+    "readUrl": "baca/jane-eyre.html",
+    "readLabel": "Baca"
   }
 ];
 
