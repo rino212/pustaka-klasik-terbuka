@@ -1071,6 +1071,22 @@ const books = [
     "uploadOrder": 211,
     "readUrl": "baca/safina-an-najah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "the-prophet-gibran",
+    "title": "Nabi",
+    "original": "The Prophet",
+    "author": "Kahlil Gibran",
+    "collection": "Klasik Dunia",
+    "category": "Sastra",
+    "status": "Contoh pola — Pengantar dan Bab 1–4 dapat dibaca (5 unit); belum tamat, kelanjutan menunggu pola dinyatakan cocok",
+    "minutes": 60,
+    "color": "linear-gradient(150deg,#7a5c2e,#2e2110)",
+    "description": "Puisi prosa Kahlil Gibran (1883–1931), The Prophet (1923): Almustafa yang dua belas tahun menunggu di kota Orphalese menjawab pertanyaan penduduk tentang cinta, perkawinan, anak, dan hidup sebelum berlayar pulang. Contoh pola awal: pengantar editorial dan Bab 1–4 (Kapal Datang, Cinta, Perkawinan, Anak-Anak) dapat dibaca, Inggris edisi 1923 berdampingan terjemahan Indonesia baru per paragraf, dengan syarah mendalam dan pagar pembacaan — Almustafa tokoh fiksi, gelarnya sebutan penduduk kota, bukan nabi dalam arti agama. Belum tamat: 28 bagian seluruhnya, kelanjutan menunggu pola dinyatakan cocok.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 212,
+    "readUrl": "baca/the-prophet.html",
+    "readLabel": "Baca"
   }
 ];
 

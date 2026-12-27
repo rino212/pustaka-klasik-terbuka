@@ -108,6 +108,16 @@ for (const [file, ch] of list('content/klasik-dunia/chapters')) {
     const m = String(p.id).match(/(\d+)\.(\d+)$/);
     if (!m || Number(m[1]) !== (ch.id_number ?? ch.number) || Number(m[2]) !== i + 1) err(`${file}: ID paragraf tidak berurutan pada posisi ${i + 1}: ${p.id}`);
   });
+  if (ch.syarah) { // bab Klasik Dunia bersyarah (mis. The Prophet): syarah mendalam wajib utuh dan frasa persis teks asli
+    const phrases = ch.syarah.phrase_sections || [];
+    if (phrases.length < 3 || phrases.length > 6) err(`${file}: syarah.phrase_sections harus 3-6 frasa`);
+    const eng = (ch.paragraphs || []).map(p => p.english).join(' ');
+    phrases.forEach((sec, i) => { if (!eng.includes(sec.arabic_phrase)) err(`${file}: frasa syarah ${i + 1} tidak persis terdapat dalam teks asli`); });
+    const misc = Array.isArray(ch.syarah.misconceptions) ? ch.syarah.misconceptions.join(' ') : (ch.syarah.misconceptions || '');
+    const words = [ch.syarah.global_meaning || '', ...phrases.map(sec => sec.explanation || ''), ...(ch.syarah.benefits || []), ...(ch.syarah.youth_application || ch.lessons_for_youth || []), misc].join(' ').split(/\s+/).filter(Boolean).length;
+    if (words < 650) err(`${file}: syarah terlalu ringkas (${words} kata; minimum 650 kata)`);
+    if ((ch.syarah.references || []).length < 2) err(`${file}: syarah.references harus sekurang-kurangnya 2 rujukan`);
+  }
   if (!existsSync(join(root, 'baca', `${ch.page_slug}.html`))) err(`${file}: halaman hasil baca/${ch.page_slug}.html belum ada — jalankan generator`);
   scanPlaceholders(ch, file);
 }

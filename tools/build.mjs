@@ -487,13 +487,19 @@ ${paras}
 <div class="endmark" aria-hidden="true">· ❦ ·</div>
 ${nav}`,
     iconbar: standardBar(`${book.toc_slug}.html`, `Daftar isi ${book.title_id}`, 'list', ch.done_key || `pkt-${ch.slug}-done`,
-      { info: 'Pengantar bab', notes: 'Glosarium dan catatan penerjemah' }),
+      { info: 'Pengantar bab', notes: ch.syarah ? 'Syarah, glosarium, dan catatan penerjemah' : 'Glosarium dan catatan penerjemah' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca', md(ch.intro)) +
       displayPanel([['id', 'Bahasa Indonesia'], ['side', 'Berdampingan'], ['en', ch.original_language?.label || 'Teks Inggris']]) +
       panel('panel-notes', 'Catatan', 'Catatan',
         `<h3>Glosarium singkat</h3><div class="glossary">${(ch.glossary || []).map(g => `<article><h3>${esc(g.term)}</h3><p>${inline(g.definition)}</p></article>`).join('')}</div>` +
-        `<h3>Catatan penerjemah</h3><ul>${(ch.translator_notes || []).map(n => `<li>${inline(n)}</li>`).join('')}</ul>`) +
+        `<h3>Catatan penerjemah</h3><ul>${(ch.translator_notes || []).map(n => `<li>${inline(n)}</li>`).join('')}</ul>` +
+        (ch.syarah ? `<h3>Syarah</h3><h3>Makna global</h3>${md(ch.syarah.global_meaning || '')}<h3>Syarah per frasa</h3>` +
+          (ch.syarah.phrase_sections || []).map(sec => `<p class="original-phrase" lang="en"><em>${esc(sec.arabic_phrase)}</em></p><h3>${esc(sec.heading)}</h3>${md(sec.explanation)}`).join('') +
+          `<h3>Faedah dan pelajaran</h3><ul>${(ch.syarah.benefits || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>` +
+          `<h3>Penerapan untuk pelajar muda</h3><ul>${(ch.syarah.youth_application || ch.lessons_for_youth || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>` +
+          `<h3>Kesalahpahaman yang perlu diluruskan</h3>${Array.isArray(ch.syarah.misconceptions) ? `<ul>${ch.syarah.misconceptions.map(m => `<li>${inline(m)}</li>`).join('')}</ul>` : md(ch.syarah.misconceptions || '')}` +
+          `<h3>Rujukan syarah</h3><ul>${(ch.syarah.references || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul><p class="small">Syarah di halaman ini adalah tulisan baru proyek, bukan salinan atau terjemahan komentar modern.</p>` : '')) +
       panel('panel-reflect', 'Untuk direnungkan', 'Untuk direnungkan',
         `<ol>${(ch.reflection_questions || []).map(q => `<li>${inline(q)}</li>`).join('')}</ol>`) +
       panel('panel-source', 'Kolofon sumber', 'Kolofon sumber',
