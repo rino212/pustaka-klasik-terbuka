@@ -1290,7 +1290,7 @@
       "category": "Sastra",
       "collection": "Klasik Dunia",
       "color": "linear-gradient(150deg,#7a5c2e,#2e2110)",
-      "description": "Puisi prosa Kahlil Gibran (1883–1931), The Prophet (1923): Almustafa yang dua belas tahun menunggu di kota Orphalese menjawab pertanyaan penduduk tentang cinta, perkawinan, anak, dan hidup sebelum berlayar pulang. Pengantar editorial, Bab 1–4, dan Bab 25–29 penutup (Keindahan, Agama, Kematian, Perpisahan) dapat dibaca, Inggris edisi 1923 berdampingan terjemahan Indonesia baru per paragraf, dengan syarah mendalam dan pagar pembacaan — Almustafa tokoh fiksi, gelarnya sebutan penduduk kota, bukan nabi dalam arti agama. Belum tamat: Bab 5–24 belum termuat dari 28 bagian seluruhnya.",
+      "description": "Puisi prosa Kahlil Gibran (1883–1931), The Prophet (1923): Almustafa yang dua belas tahun menunggu di kota Orphalese menjawab pertanyaan penduduk tentang cinta, perkawinan, anak, kerja, suka-duka, agama, dan kematian sebelum berlayar pulang. Tamat: pengantar editorial dan Bab 1–29 dapat dibaca, Inggris edisi 1923 berdampingan terjemahan Indonesia baru per paragraf, dengan syarah mendalam dan pagar pembacaan — Almustafa tokoh fiksi, gelarnya sebutan penduduk kota, bukan nabi dalam arti agama.",
       "minutes": 60,
       "original": "The Prophet",
       "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
@@ -1299,7 +1299,7 @@
       "rights_status": "Domain publik — Kahlil Gibran (1883–1931), The Prophet terbit 1923 (Knopf); teks Inggris Gutenberg #58585 diterjemahkan langsung ke Indonesia, terjemahan Indonesia modern berhak cipta tidak diikuti, ilustrasi tidak diikutkan",
       "slug": "the-prophet-gibran",
       "source": "Inggris Gutenberg #58585 langsung (edisi Knopf 1923); Wikisource Knopf 1926 pembanding varian",
-      "status": "Pengantar, Bab 1–4, dan Bab 25–29 penutup dapat dibaca (10 unit); Bab 5–24 belum termuat, belum tamat",
+      "status": "Selesai — 30 unit dapat dibaca (pengantar editorial + Bab 1–29), kitab tamat",
       "title": "Nabi",
       "translation_license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
       "updated_at": "2026-12-27",
@@ -1364,6 +1364,26 @@
       "translation_license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
       "updated_at": "2026-12-27",
       "upload_order": 215
+    },
+    {
+      "author": "Ibnu Taimiyah",
+      "category": "Akidah",
+      "collection": "Khazanah Islam",
+      "color": "linear-gradient(150deg,#4a2c14,#1f1206)",
+      "description": "Jami' al-Rasa'il karya Ibnu Taimiyah (wafat 728 H), kumpulan risalah akidah, tafsir, dan suluk tahqiq Muhammad Rasyad Salim. Edisi bersyarah berimbang yang dapat dibaca mulai JAM-01.05: Risalah 1 Qunut (tanpa empat unit awalnya), Risalah 2–15, dan Risalah 16 Syarh Kalimat dari Futuh al-Ghaib sampai unit 25. Awal kitab JAM-00.01–01.04 belum termuat dan dinyatakan terbuka, tidak dikarang; kitab belum tamat. Kritik doktrin di dalamnya konteks perdebatan zamannya, bukan takfir atau vonis atas orang masa kini dan bukan fatwa proyek. Belum tamat — 193 unit dapat dibaca (JAM-01.05–16.25, Risalah 1–15 dan Risalah 16 Syarh Futuh al-Ghaib sampai unit 25); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang.",
+      "minutes": 60,
+      "original": "جَامِعُ الرَّسَائِلِ",
+      "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+      "read_label": "Baca",
+      "read_url": "baca/jami-al-rasail-ibnu-taimiyah.html",
+      "rights_status": "Matn Ibnu Taimiyah (wafat 728 H) domain publik; tahqiq Rasyad Salim dan syarah modern tidak disalin",
+      "slug": "jami-al-rasail-ibnu-taimiyah",
+      "source": "Transkripsi pembanding Wikisource Arab dan Maktabah Syamilah tahqiq Muhammad Rasyad Salim; aparat editor tidak disalin",
+      "status": "Belum tamat — 193 unit dapat dibaca (JAM-01.05–16.25, Risalah 1–15 dan Risalah 16 Syarh Futuh al-Ghaib sampai unit 25); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang",
+      "title": "Jami' al-Rasa'il",
+      "translation_license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+      "updated_at": "2026-12-27",
+      "upload_order": 216
     }
   ]
 }
