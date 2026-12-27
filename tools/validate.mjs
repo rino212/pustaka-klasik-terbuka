@@ -50,6 +50,7 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (orders.some(o => !Number.isInteger(o) || o < 1) || new Set(orders).size !== orders.length) err('katalog: upload_order wajib bilangan bulat unik untuk semua judul');
   if ((catalog?.books || []).some(b => !/^\d{4}-\d{2}-\d{2}$/.test(b.updated_at || ''))) err('katalog: updated_at wajib tanggal YYYY-MM-DD untuk semua judul');
   if (!buildSrc.includes('book-counter.js')) err('tools/build.mjs: penghitung kunjungan per buku harus terpasang di daftar isi');
+  if (!buildSrc.includes('visitorCount') || !buildSrc.includes('10000') || !buildSrc.includes("attempt('get', true)")) err('tools/build.mjs: penghitung pengunjung beranda harus timeout 10 detik + satu retry get (jaringan lambat tidak boleh gagal diam-diam)');
   const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
   if (adminCfg.includes('GANTI-DENGAN-URL-WORKER-ANDA')) err('admin/config.yml: base_url tidak boleh kembali ke penanda placeholder');
   if (!adminCfg.includes('base_url: https://pustaka-klasik-terbuka-auth.rino-rinaldi2.workers.dev')) err('admin/config.yml: base_url harus Worker OAuth aktif');

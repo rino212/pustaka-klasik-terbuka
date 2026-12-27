@@ -260,26 +260,32 @@ renderBooks();
   });
 })();
 
-// Penghitung kunjungan beranda (Abacus, tanpa akun) — bila gagal, tetap tersembunyi.
+// Penghitung kunjungan beranda (Abacus, tanpa akun) — timeout 10 detik + satu retry
+// (retry memakai 'get' agar tidak menghitung ganda); bila benar-benar gagal, tetap tersembunyi.
 (function () {
   var el = document.getElementById('visitorCount');
   if (!el || !window.fetch) return;
   var counted = false;
   try { counted = sessionStorage.getItem('pkt-visitor-counted') === '1'; } catch (e) {}
-  var action = counted ? 'get' : 'hit';
-  var ctrl = ('AbortController' in window) ? new AbortController() : null;
-  var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 4000) : null;
-  fetch('https://abacus.jasoncameron.dev/' + action + '/pustaka-klasik-terbuka/beranda',
-        { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
-    .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-    .then(function (d) {
-      if (timer) clearTimeout(timer);
-      if (!d || typeof d.value !== 'number' || d.value < 1) return;
-      try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
-      el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
-      el.hidden = false;
-    })
-    .catch(function () { if (timer) clearTimeout(timer); });
+  function attempt(action, isRetry) {
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
+    fetch('https://abacus.jasoncameron.dev/' + action + '/pustaka-klasik-terbuka/beranda',
+          { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (d) {
+        if (timer) clearTimeout(timer);
+        if (!d || typeof d.value !== 'number' || d.value < 1) return;
+        try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
+        el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
+        el.hidden = false;
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        if (!isRetry) attempt('get', true);
+      });
+  }
+  attempt(counted ? 'get' : 'hit', false);
 })();
 `);
 
