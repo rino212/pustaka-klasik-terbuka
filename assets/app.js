@@ -991,6 +991,22 @@ const books = [
     "uploadOrder": 206,
     "readUrl": "baca/antologi-khutbah-arab-klasik.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "al-faraj-bada-asy-syiddah",
+    "title": "Al-Faraj ba'da asy-Syiddah",
+    "original": "الْفَرَجُ بَعْدَ الشِّدَّةِ",
+    "author": "at-Tanukhi",
+    "collection": "Khazanah Islam",
+    "category": "Sastra dan Kisah Penghibur",
+    "status": "Selesai — Pengantar dan Bab 1–14 tamat dapat dibaca (117 unit)",
+    "minutes": 2580,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Al-Faraj ba'da asy-Syiddah (Kelapangan Sesudah Kesempitan) karya al-Qadhi al-Muhsin ibn 'Ali at-Tanukhi (327–384 H): 14 bab ayat, atsar, doa, dan ratusan kisah orang yang lepas dari penjara, ancaman bunuh, hewan buas, penyakit, pencuri, ketakutan, dan kesusahan cinta, ditutup syair pilihan. Edisi murni plus glosarium dan catatan singkat: matn Arab berharakat dan terjemahan Indonesia utuh, sanad dipertahankan, pengantar tiap bab, glosarium kata sulit, catatan takhrij/status atsar jujur — tanpa syarah mendalam. Atsar lemah dan kisah mimpi dinyatakan bukan dalil mutlak; kisah sembuh bukan janji medis, kesehatan jiwa ke bantuan ahli; kekerasan sultan konteks sejarah abad ke-4 H. Tamat dalam 117 unit.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 207,
+    "readUrl": "baca/al-faraj-bada-asy-syiddah.html",
+    "readLabel": "Baca"
   }
 ];
 
