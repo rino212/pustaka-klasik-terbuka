@@ -1023,6 +1023,22 @@ const books = [
     "uploadOrder": 208,
     "readUrl": "baca/al-umm.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "kitab-at-tauhid-al-maturidi",
+    "title": "Kitab at-Tauhid",
+    "original": "كِتَابُ التَّوْحِيدِ",
+    "author": "Abu Mansur al-Maturidi",
+    "collection": "Khazanah Islam",
+    "category": "Akidah dan Kalam",
+    "status": "Penutup kitab tamat hlm. 401 — Pengantar proyek dan TAU-01.05–TAU-01.133 dapat dibaca (130 unit); awal kitab TAU-01.01–01.04 belum termuat, cek terbuka",
+    "minutes": 1300,
+    "color": "linear-gradient(150deg,#1e3a5f,#0b1d33)",
+    "description": "Kitab at-Tauhid karya Abu Mansur al-Maturidi (wafat 333 H/944 M), kitab kalam pendiri tradisi Maturidiyah: dalil kebaruan alam dan keesaan Muhdits, sifat dan nama Allah, iradah, qudrah, perbuatan hamba, iman dan istitsna, sampai Islam dan iman. Edisi bersyarah berimbang: matn Arab berharakat, terjemahan Indonesia tulisan baru, syarah menampilkan argumen al-Maturidi dan lawannya adil; polemik dan takfir historis bukan vonis atas Muslim masa kini dan bukan fatwa. Keadaan edisi dinyatakan apa adanya: pengantar proyek dan TAU-01.05–TAU-01.133 sampai penutup hlm. 401 dapat dibaca (130 unit); pengantar asli dan TAU-01.01–01.04 (hlm. 3–14) belum termuat, cek terbuka.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 209,
+    "readUrl": "baca/kitab-at-tauhid-al-maturidi.html",
+    "readLabel": "Baca"
   }
 ];
 
