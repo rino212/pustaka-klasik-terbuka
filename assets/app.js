@@ -1087,6 +1087,22 @@ const books = [
     "uploadOrder": 212,
     "readUrl": "baca/the-prophet.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "pilihan-majmu-al-fatawa",
+    "title": "Pilihan Majmu' al-Fatawa",
+    "original": "مَجْمُوعُ الْفَتَاوَى",
+    "author": "Ibnu Taimiyah",
+    "collection": "Khazanah Islam",
+    "category": "Fatwa dan Risalah",
+    "status": "Selesai — pilihan 60 unit susunan proyek dapat dibaca (pengantar editorial dan MAJ-01.01–MAJ-05.10); bukan Majmu' al-Fatawa utuh, potongan berelipsis terbuka",
+    "minutes": 610,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Pilihan enam puluh unit susunan proyek sendiri dari fatwa, risalah, dan surat Ibnu Taimiyah (wafat 728 H): akidah dan tauhid, suluk dan tasawuf, tafsir dan hadis, fikih, serta usul, siyasah, dan jihad dalam konteksnya. Bukan Majmu' al-Fatawa utuh dan bukan susunan edisi Madinah Ibn Qasim; potongan berelipsis dinyatakan terbuka, matn Arab berharakat, terjemahan Indonesia tulisan baru, syarah mendalam sebagai pagar konteks: fatwa abad ke-7–8 H bukan fatwa proyek, polemik sejarah bukan vonis masa kini.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 213,
+    "readUrl": "baca/pilihan-majmu-al-fatawa.html",
+    "readLabel": "Baca"
   }
 ];
 
