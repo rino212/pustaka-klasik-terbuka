@@ -975,6 +975,22 @@ const books = [
     "uploadOrder": 205,
     "readUrl": "baca/pride-and-prejudice.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "antologi-khutbah-arab-klasik",
+    "title": "Antologi Khutbah Arab Klasik",
+    "original": "مُخْتَارَاتُ الْخُطَبِ الْعَرَبِيَّةِ الْكِلَاسِيكِيَّةِ",
+    "author": "Susunan Pustaka Klasik Terbuka",
+    "collection": "Khazanah Islam",
+    "category": "Sastra dan Khutbah",
+    "status": "Selesai — Pengantar dan 66 khutbah pilihan 5 era dapat dibaca (67 unit)",
+    "minutes": 670,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Antologi pilihan susunan Pustaka Klasik Terbuka sendiri: 66 khutbah dan wasiat masyhur dari Jahiliah, Shadr al-Islam, Umawi, Abbasi awal, sampai Andalusia, nikah, dan nawadir, matn berharakat dari sumber klasik domain publik (al-Bayan wa at-Tabyin, al-'Iqd al-Farid, al-Amali, al-Aghani, ath-Thabari, Nahj al-Balaghah, Nafh ath-Thib) dengan terjemahan dan syarah mendalam. Ini antologi pilihan proyek, bukan Jamharat Khuthab al-'Arab Ahmad Zaki Shafwat dan bukan semua khutbah Arab; pilihan, urutan, terjemahan, dan syarah adalah pekerjaan proyek sendiri dinyatakan terbuka. Nisbat Jahiliah/Nahj al-Balaghah/Fadak/Thariq diperdebatkan dinyatakan per unit; khutbah perang dan politik konteks sejarah bukan vonis masa kini.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 206,
+    "readUrl": "baca/antologi-khutbah-arab-klasik.html",
+    "readLabel": "Baca"
   }
 ];
 
