@@ -1079,10 +1079,10 @@ const books = [
     "author": "Kahlil Gibran",
     "collection": "Klasik Dunia",
     "category": "Sastra",
-    "status": "Pengantar, Bab 1–4, dan Bab 25–29 penutup dapat dibaca (10 unit); Bab 5–24 belum termuat, belum tamat",
+    "status": "Selesai — 30 unit dapat dibaca (pengantar editorial + Bab 1–29), kitab tamat",
     "minutes": 60,
     "color": "linear-gradient(150deg,#7a5c2e,#2e2110)",
-    "description": "Puisi prosa Kahlil Gibran (1883–1931), The Prophet (1923): Almustafa yang dua belas tahun menunggu di kota Orphalese menjawab pertanyaan penduduk tentang cinta, perkawinan, anak, dan hidup sebelum berlayar pulang. Pengantar editorial, Bab 1–4, dan Bab 25–29 penutup (Keindahan, Agama, Kematian, Perpisahan) dapat dibaca, Inggris edisi 1923 berdampingan terjemahan Indonesia baru per paragraf, dengan syarah mendalam dan pagar pembacaan — Almustafa tokoh fiksi, gelarnya sebutan penduduk kota, bukan nabi dalam arti agama. Belum tamat: Bab 5–24 belum termuat dari 28 bagian seluruhnya.",
+    "description": "Puisi prosa Kahlil Gibran (1883–1931), The Prophet (1923): Almustafa yang dua belas tahun menunggu di kota Orphalese menjawab pertanyaan penduduk tentang cinta, perkawinan, anak, kerja, suka-duka, agama, dan kematian sebelum berlayar pulang. Tamat: pengantar editorial dan Bab 1–29 dapat dibaca, Inggris edisi 1923 berdampingan terjemahan Indonesia baru per paragraf, dengan syarah mendalam dan pagar pembacaan — Almustafa tokoh fiksi, gelarnya sebutan penduduk kota, bukan nabi dalam arti agama.",
     "updatedAt": "2026-12-27",
     "uploadOrder": 212,
     "readUrl": "baca/the-prophet.html",
@@ -1134,6 +1134,22 @@ const books = [
     "updatedAt": "2026-12-27",
     "uploadOrder": 215,
     "readUrl": "baca/as-siyasah-asy-syariyyah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "jami-al-rasail-ibnu-taimiyah",
+    "title": "Jami' al-Rasa'il",
+    "original": "جَامِعُ الرَّسَائِلِ",
+    "author": "Ibnu Taimiyah",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Belum tamat — 193 unit dapat dibaca (JAM-01.05–16.25, Risalah 1–15 dan Risalah 16 Syarh Futuh al-Ghaib sampai unit 25); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang",
+    "minutes": 60,
+    "color": "linear-gradient(150deg,#4a2c14,#1f1206)",
+    "description": "Jami' al-Rasa'il karya Ibnu Taimiyah (wafat 728 H), kumpulan risalah akidah, tafsir, dan suluk tahqiq Muhammad Rasyad Salim. Edisi bersyarah berimbang yang dapat dibaca mulai JAM-01.05: Risalah 1 Qunut (tanpa empat unit awalnya), Risalah 2–15, dan Risalah 16 Syarh Kalimat dari Futuh al-Ghaib sampai unit 25. Awal kitab JAM-00.01–01.04 belum termuat dan dinyatakan terbuka, tidak dikarang; kitab belum tamat. Kritik doktrin di dalamnya konteks perdebatan zamannya, bukan takfir atau vonis atas orang masa kini dan bukan fatwa proyek. Belum tamat — 193 unit dapat dibaca (JAM-01.05–16.25, Risalah 1–15 dan Risalah 16 Syarh Futuh al-Ghaib sampai unit 25); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang.",
+    "updatedAt": "2026-12-27",
+    "uploadOrder": 216,
+    "readUrl": "baca/jami-al-rasail-ibnu-taimiyah.html",
     "readLabel": "Baca"
   }
 ];
@@ -1298,24 +1314,30 @@ renderBooks();
   });
 })();
 
-// Penghitung kunjungan beranda (Abacus, tanpa akun) — bila gagal, tetap tersembunyi.
+// Penghitung kunjungan beranda (Abacus, tanpa akun) — timeout 10 detik + satu retry
+// (retry memakai 'get' agar tidak menghitung ganda); bila benar-benar gagal, tetap tersembunyi.
 (function () {
   var el = document.getElementById('visitorCount');
   if (!el || !window.fetch) return;
   var counted = false;
   try { counted = sessionStorage.getItem('pkt-visitor-counted') === '1'; } catch (e) {}
-  var action = counted ? 'get' : 'hit';
-  var ctrl = ('AbortController' in window) ? new AbortController() : null;
-  var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 4000) : null;
-  fetch('https://abacus.jasoncameron.dev/' + action + '/pustaka-klasik-terbuka/beranda',
-        { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
-    .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-    .then(function (d) {
-      if (timer) clearTimeout(timer);
-      if (!d || typeof d.value !== 'number' || d.value < 1) return;
-      try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
-      el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
-      el.hidden = false;
-    })
-    .catch(function () { if (timer) clearTimeout(timer); });
+  function attempt(action, isRetry) {
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
+    fetch('https://abacus.jasoncameron.dev/' + action + '/pustaka-klasik-terbuka/beranda',
+          { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (d) {
+        if (timer) clearTimeout(timer);
+        if (!d || typeof d.value !== 'number' || d.value < 1) return;
+        try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
+        el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
+        el.hidden = false;
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        if (!isRetry) attempt('get', true);
+      });
+  }
+  attempt(counted ? 'get' : 'hit', false);
 })();
