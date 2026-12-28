@@ -1143,13 +1143,29 @@ const books = [
     "author": "Ibnu Taimiyah",
     "collection": "Khazanah Islam",
     "category": "Akidah",
-    "status": "Belum tamat — 268 unit dapat dibaca (JAM-01.05–17.50, Risalah 1–16 tamat kelompok pertama, Risalah 17 Qaidah fi al-Mahabbah berjalan sampai unit 50); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang; kelompok kedua (Risalah 17 dst.) sedang dikerjakan",
+    "status": "Belum tamat — 243 unit dapat dibaca (JAM-01.05–17.25, Risalah 1–16 tamat kelompok pertama, Risalah 17 Qaidah fi al-Mahabbah berjalan sampai unit 25); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang; kelompok kedua (Risalah 17 dst.) sedang dikerjakan",
     "minutes": 60,
     "color": "linear-gradient(150deg,#4a2c14,#1f1206)",
-    "description": "Jami' al-Rasa'il karya Ibnu Taimiyah (wafat 728 H), kumpulan risalah akidah, tafsir, dan suluk tahqiq Muhammad Rasyad Salim. Edisi bersyarah berimbang yang dapat dibaca mulai JAM-01.05: Risalah 1 Qunut (tanpa empat unit awalnya), Risalah 2–15, Risalah 16 Syarh Kalimat dari Futuh al-Ghaib tamat sampai unit 50 — kelompok pertama selesai — dan Risalah 17 Qaidah fi al-Mahabbah kelompok kedua berjalan sampai unit 50. Awal kitab JAM-00.01–01.04 belum termuat dan dinyatakan terbuka, tidak dikarang; kitab belum tamat. Kritik doktrin di dalamnya konteks perdebatan zamannya, bukan takfir atau vonis atas orang masa kini dan bukan fatwa proyek. Belum tamat — 268 unit dapat dibaca (JAM-01.05–17.50, Risalah 1–16 tamat kelompok pertama, Risalah 17 Qaidah fi al-Mahabbah berjalan sampai unit 50); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang; kelompok kedua (Risalah 17 dst.) sedang dikerjakan.",
+    "description": "Jami' al-Rasa'il karya Ibnu Taimiyah (wafat 728 H), kumpulan risalah akidah, tafsir, dan suluk tahqiq Muhammad Rasyad Salim. Edisi bersyarah berimbang yang dapat dibaca mulai JAM-01.05: Risalah 1 Qunut (tanpa empat unit awalnya), Risalah 2–15, Risalah 16 Syarh Kalimat dari Futuh al-Ghaib tamat sampai unit 50 — kelompok pertama selesai — dan Risalah 17 Qaidah fi al-Mahabbah kelompok kedua berjalan sampai unit 25. Awal kitab JAM-00.01–01.04 belum termuat dan dinyatakan terbuka, tidak dikarang; kitab belum tamat. Kritik doktrin di dalamnya konteks perdebatan zamannya, bukan takfir atau vonis atas orang masa kini dan bukan fatwa proyek. Belum tamat — 243 unit dapat dibaca (JAM-01.05–17.25, Risalah 1–16 tamat kelompok pertama, Risalah 17 Qaidah fi al-Mahabbah berjalan sampai unit 25); awal kitab JAM-00.01–01.04 (pengantar editorial dan awal Risalah 1) belum termuat dan tidak dikarang; kelompok kedua (Risalah 17 dst.) sedang dikerjakan.",
     "updatedAt": "2026-12-28",
     "uploadOrder": 216,
     "readUrl": "baca/jami-al-rasail-ibnu-taimiyah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "al-radd-ala-al-manthiqiyyin",
+    "title": "Al-Radd 'ala al-Manthiqiyyin",
+    "original": "الرَّدُّ عَلَى الْمَنْطِقِيِّينَ",
+    "author": "Ibnu Taimiyah",
+    "collection": "Khazanah Islam",
+    "category": "Manthiq/Ushul Fikih",
+    "status": "Selesai — 70 unit potongan pilihan berelipsis dapat dibaca (ALR-246–ALR-315, tranche R1–R7, muqaddimah sampai penutup kitab hlm. 545); bukan matn utuh",
+    "minutes": 70,
+    "color": "linear-gradient(150deg,#365314,#1a2e05)",
+    "description": "Al-Radd 'ala al-Manthiqiyyin karya Ibnu Taimiyah (wafat 728 H), bantahan atas logika Aristotelian dalam empat maqam: definisi adalah pembeda, bukan penggambar hakikat; silogisme bukan satu-satunya jalan ilmu; dan induksi serta fitrah mempunyai kedudukan penting. Edisi ini 70 unit potongan pilihan berelipsis (ALR-246–ALR-315, tujuh tranche R1–R7) dari muqaddimah sampai kalimat penutup kitab, bukan matn utuh 545 halaman; halaman yang dilompati dinyatakan terbuka per unit. Kritik atas falasifah dan mutakallimin di dalamnya adalah konteks perdebatan zamannya, bukan takfir atau vonis atas orang masa kini dan bukan fatwa proyek.",
+    "updatedAt": "2026-12-28",
+    "uploadOrder": 217,
+    "readUrl": "baca/al-radd-ala-al-manthiqiyyin.html",
     "readLabel": "Baca"
   }
 ];
