@@ -1167,6 +1167,22 @@ const books = [
     "uploadOrder": 217,
     "readUrl": "baca/al-radd-ala-al-manthiqiyyin.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "a-short-history-of-the-saracens",
+    "title": "Sejarah Singkat Bangsa Saracen",
+    "original": "A Short History of the Saracens",
+    "author": "Syed Ameer Ali",
+    "collection": "Klasik Dunia",
+    "category": "Sejarah",
+    "status": "Belum tamat — 200 unit dapat dibaca (pengantar editorial SAR-00.01 dan Bab 1–14 utuh SAR-01.01–14.20, Bab 15 berjalan SAR-15.01–15.10); kitab 32 bab belum tamat",
+    "minutes": 2400,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Sejarah bangsa Arab dan peradaban Islam dari Arabia pra-Islam sampai kehancuran Baghdad dan pengusiran Muslim dari Spanyol, ditulis sejarawan Muslim India Syed Ameer Ali pada 1899. Edisi bersyarah berimbang: bias abad ke-19 dan latar Syiah penulis dinyatakan terbuka, klaim diperiksa ilmu modern, Sunni–Syiah dan agama lain disajikan hormat, dan kritik historis bukan vonis atas orang masa kini. Pengganti aman History of the Arabs karya Hitti yang masih berhak cipta. Belum tamat: pengantar editorial dan Bab 1–14 utuh serta Bab 15 berjalan dalam 200 unit dapat dibaca, Inggris 1899 berdampingan terjemahan Indonesia baru per paragraf dengan syarah mendalam.",
+    "updatedAt": "2026-12-28",
+    "uploadOrder": 218,
+    "readUrl": "baca/a-short-history-of-the-saracens.html",
+    "readLabel": "Baca"
   }
 ];
 
