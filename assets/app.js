@@ -1215,6 +1215,22 @@ const books = [
     "uploadOrder": 220,
     "readUrl": "baca/antologi-milesian.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "profil-fazlur-rahman",
+    "title": "Profil Pemikiran Fazlur Rahman",
+    "original": "Profil Fazlur Rahman — susunan proyek",
+    "author": "Susunan Pustaka Klasik Terbuka",
+    "collection": "Khazanah Islam",
+    "category": "Pemikiran Islam Modern",
+    "status": "Selesai — 16 unit dapat dibaca, profil tamat",
+    "minutes": 240,
+    "color": "linear-gradient(150deg,#155e75,#082f3a)",
+    "description": "Profil pemikiran Fazlur Rahman (1919-1988) susunan Pustaka Klasik Terbuka: double movement, neomodernisme, kritik historis Sunnah-hadis, etika Qur'an, pendidikan, pengaruh di Indonesia, dan kritik balik atasnya. Dinyatakan terbuka bukan karya Fazlur Rahman — karyanya berhak cipta di Indonesia sampai akhir 2058 dan tidak disalin; ini ringkasan kritis tulisan baru proyek dari sumber sekunder, posisi modernisnya disajikan adil bersama penentangnya, bukan fatwa atau vonis masa kini.",
+    "updatedAt": "2026-12-28",
+    "uploadOrder": 221,
+    "readUrl": "baca/profil-fazlur-rahman.html",
+    "readLabel": "Baca"
   }
 ];
 
