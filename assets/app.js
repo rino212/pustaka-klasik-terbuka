@@ -1260,7 +1260,7 @@ function cardHtml(book) {
     + '<strong>' + escHtml(book.title) + '</strong>'
     + '<span class="original" dir="auto">' + escHtml(book.author) + ' — ' + escHtml(book.original) + '</span>'
     + '<div class="cover-foot">'
-    + (book.readUrl ? '<a class="read-button" href="' + escHtml(book.readUrl) + '">' + escHtml(book.readLabel || 'Baca') + ' →</a>' : '')
+    + (book.readUrl ? '<a class="read-button" href="' + escHtml(book.readUrl) + '">' + escHtml(book.readLabel || 'Baca') + '</a>' : '')
     + '</div></div></article>';
 }
 function popularFor(collection) {
@@ -1305,7 +1305,7 @@ function renderTitleList() {
       + '<small dir="auto">' + escHtml(book.author) + ' — ' + escHtml(book.original) + '</small></span>'
       + '<span class="title-collection">' + escHtml(book.collection) + '</span>';
     return '<li>' + (book.readUrl
-      ? '<a class="title-row" href="' + escHtml(book.readUrl) + '">' + label + '<span class="title-arrow" aria-hidden="true">→</span></a>'
+      ? '<a class="title-row" href="' + escHtml(book.readUrl) + '">' + label + '<span class="title-read">Baca</span></a>'
       : '<span class="title-row is-soon">' + label + '<span class="title-soon">Dalam penyiapan</span></span>')
       + '</li>';
   }).join('');
@@ -1362,6 +1362,50 @@ themeToggle.addEventListener('click', () => {
 
 renderBooks();
 
+// Penghitung kunjungan beranda (Abacus, tanpa akun). Elemen tampil sejak awal
+// dengan label kecil; angka menyusul. 'hit' hanya sekali per sesi: penanda sesi
+// ditulis SEBELUM hit dikirim, jadi timeout/respons hilang tidak memicu hit ulang
+// (tidak menghitung ganda) — semua percobaan berikutnya 'get' yang idempoten,
+// dengan backoff. Bila semua gagal, label tetap tampil tanpa angka.
+// Blok ini sengaja SEBELUM permintaan urutan populer (puluhan 'get' per buku)
+// agar hit tidak antre di belakangnya dan kehabisan timeout.
+(function () {
+  var el = document.getElementById('visitorCount');
+  if (!el) return;
+  el.hidden = false;
+  el.textContent = 'Pengunjung beranda: …';
+  if (!window.fetch) { el.textContent = 'Pengunjung beranda'; return; }
+  var counted = false;
+  try { counted = sessionStorage.getItem('pkt-visitor-counted') === '1'; } catch (e) {}
+  var retryDelays = [1000, 3000, 6000];
+  function attempt(action, retryIndex) {
+    if (action === 'hit') {
+      try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
+    }
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 8000) : null;
+    fetch('https://abacus.jasoncameron.dev/' + action + '/pustaka-klasik-terbuka/beranda',
+          { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (d) {
+        if (timer) clearTimeout(timer);
+        if (!d || typeof d.value !== 'number' || d.value < 1) throw new Error('nilai tidak valid');
+        el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
+        el.hidden = false;
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        if (retryIndex < retryDelays.length) {
+          setTimeout(function () { attempt('get', retryIndex + 1); }, retryDelays[retryIndex]);
+        } else {
+          el.textContent = 'Pengunjung beranda';
+          el.hidden = false;
+        }
+      });
+  }
+  attempt(counted ? 'get' : 'hit', 0);
+})();
+
 // Urutan "Paling banyak dibaca": kunjungan daftar isi per buku (Abacus).
 // Belum ada data / layanan gagal -> urutan katalog tetap tampil.
 (function () {
@@ -1392,32 +1436,4 @@ renderBooks();
     visitCounts = counts;
     renderPopular();
   });
-})();
-
-// Penghitung kunjungan beranda (Abacus, tanpa akun) — timeout 10 detik + satu retry
-// (retry memakai 'get' agar tidak menghitung ganda); bila benar-benar gagal, tetap tersembunyi.
-(function () {
-  var el = document.getElementById('visitorCount');
-  if (!el || !window.fetch) return;
-  var counted = false;
-  try { counted = sessionStorage.getItem('pkt-visitor-counted') === '1'; } catch (e) {}
-  function attempt(action, isRetry) {
-    var ctrl = ('AbortController' in window) ? new AbortController() : null;
-    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
-    fetch('https://abacus.jasoncameron.dev/' + action + '/pustaka-klasik-terbuka/beranda',
-          { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
-      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-      .then(function (d) {
-        if (timer) clearTimeout(timer);
-        if (!d || typeof d.value !== 'number' || d.value < 1) return;
-        try { sessionStorage.setItem('pkt-visitor-counted', '1'); } catch (e) {}
-        el.textContent = 'Pengunjung beranda tercatat: ' + d.value.toLocaleString('id-ID');
-        el.hidden = false;
-      })
-      .catch(function () {
-        if (timer) clearTimeout(timer);
-        if (!isRetry) attempt('get', true);
-      });
-  }
-  attempt(counted ? 'get' : 'hit', false);
 })();

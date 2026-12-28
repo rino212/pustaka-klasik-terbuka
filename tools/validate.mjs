@@ -50,7 +50,30 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (orders.some(o => !Number.isInteger(o) || o < 1) || new Set(orders).size !== orders.length) err('katalog: upload_order wajib bilangan bulat unik untuk semua judul');
   if ((catalog?.books || []).some(b => !/^\d{4}-\d{2}-\d{2}$/.test(b.updated_at || ''))) err('katalog: updated_at wajib tanggal YYYY-MM-DD untuk semua judul');
   if (!buildSrc.includes('book-counter.js')) err('tools/build.mjs: penghitung kunjungan per buku harus terpasang di daftar isi');
-  if (!buildSrc.includes('visitorCount') || !buildSrc.includes('10000') || !buildSrc.includes("attempt('get', true)")) err('tools/build.mjs: penghitung pengunjung beranda harus timeout 10 detik + satu retry get (jaringan lambat tidak boleh gagal diam-diam)');
+  // Tombol baca seragam: kartu katalog/populer dan baris daftar semua judul
+  // hanya "Baca" persis, tanpa panah (termasuk panah yang ditempel terpisah).
+  if (buildSrc.includes('Baca →') || buildSrc.includes("' →</a>'") || buildSrc.includes('title-arrow')) err('tools/build.mjs: tombol katalog tidak boleh berpanah (harus hanya "Baca", tanpa title-arrow)');
+  if (!buildSrc.includes("escHtml(book.readLabel || 'Baca') + '</a>'")) err('tools/build.mjs: tombol kartu katalog/populer harus hanya "Baca" persis');
+  if (!buildSrc.includes('<span class="title-read">Baca</span>')) err('tools/build.mjs: baris daftar semua judul harus punya tombol "Baca" (title-read), bukan hanya panah');
+  const indexHtml = readFileSync(join(root, 'index.html'), 'utf8');
+  const appJs = readFileSync(join(root, 'assets/app.js'), 'utf8');
+  if (indexHtml.includes('Baca →') || appJs.includes('Baca →') || appJs.includes("' →</a>'") || appJs.includes('title-arrow')) err('index.html/assets/app.js hasil generate: tombol katalog tidak boleh berpanah — jalankan generator');
+  if (!appJs.includes('<span class="title-read">Baca</span>')) err('assets/app.js hasil generate: baris daftar semua judul harus punya tombol "Baca" — jalankan generator');
+  // Penghitung pengunjung: tampil sejak awal (tidak hidden menunggu fetch),
+  // hit sekali per sesi (penanda ditulis sebelum hit), retry get idempoten
+  // ber-backoff, fallback label tanpa angka — tidak boleh gagal senyap.
+  if (!buildSrc.includes('id="visitorCount" aria-live="polite">Pengunjung beranda: …</p>')) err('tools/build.mjs: penghitung pengunjung harus tampil sejak awal dengan label "Pengunjung beranda: …" (bukan hidden)');
+  if (buildSrc.includes('id="visitorCount" hidden') || indexHtml.includes('id="visitorCount" hidden')) err('penghitung pengunjung tidak boleh hidden menunggu fetch (gagal senyap)');
+  if (!indexHtml.includes('id="visitorCount" aria-live="polite">Pengunjung beranda: …</p>')) err('index.html hasil generate: penghitung pengunjung harus tampil sejak awal — jalankan generator');
+  if (!buildSrc.includes("el.hidden = false;") || !buildSrc.includes("el.textContent = 'Pengunjung beranda: …';")) err('tools/build.mjs: penghitung pengunjung harus memaksa tampil + label awal segera');
+  if (!buildSrc.includes("attempt(counted ? 'get' : 'hit', 0)")) err('tools/build.mjs: penghitung pengunjung hit hanya sekali per sesi, selebihnya get');
+  if (!buildSrc.includes('var retryDelays = [1000, 3000, 6000];') || !buildSrc.includes("attempt('get', retryIndex + 1)")) err('tools/build.mjs: penghitung pengunjung harus retry get idempoten beberapa kali dengan backoff');
+  if (!buildSrc.includes("el.textContent = 'Pengunjung beranda';")) err('tools/build.mjs: penghitung pengunjung yang gagal total harus tetap tampil label tanpa angka rusak');
+  if (!(buildSrc.indexOf("sessionStorage.setItem('pkt-visitor-counted', '1')") > -1
+    && buildSrc.indexOf("sessionStorage.setItem('pkt-visitor-counted', '1')") < buildSrc.indexOf("fetch('https://abacus.jasoncameron.dev/' + action")))
+    err('tools/build.mjs: penanda sesi penghitung harus ditulis sebelum hit dikirim (timeout tidak boleh menghitung ganda)');
+  if (!(buildSrc.indexOf('visitorCount') > -1 && buildSrc.indexOf('visitorCount') < buildSrc.indexOf('Urutan "Paling banyak dibaca"')))
+    err('tools/build.mjs: penghitung pengunjung harus jalan sebelum permintaan urutan populer agar tidak antre kehabisan timeout');
   const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
   if (adminCfg.includes('GANTI-DENGAN-URL-WORKER-ANDA')) err('admin/config.yml: base_url tidak boleh kembali ke penanda placeholder');
   if (!adminCfg.includes('base_url: https://pustaka-klasik-terbuka-auth.rino-rinaldi2.workers.dev')) err('admin/config.yml: base_url harus Worker OAuth aktif');
@@ -72,6 +95,8 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   const css = readFileSync(join(root, 'assets/styles.css'), 'utf8');
   if (css.includes('.book-body')) err('assets/styles.css: .book-body harus dihapus (kartu katalog satu panel)');
   if (css.includes('.pill')) err('assets/styles.css: .pill status kartu harus dihapus');
+  if (!css.includes('.title-read{')) err('assets/styles.css: tombol Baca baris daftar semua judul (.title-read) harus ada');
+  if (css.includes('.title-arrow')) err('assets/styles.css: .title-arrow lama harus dihapus (baris daftar memakai tombol Baca)');
   if (!css.includes('.floating-book strong{font-family:Georgia,serif;font-size:clamp(1.02rem,3vw,1.38rem)')) err('assets/styles.css: judul sampul hero harus kecil responsif clamp agar tidak keluar kartu');
   if (!css.includes('overflow-wrap:anywhere;hyphens:auto')) err('assets/styles.css: teks sampul hero harus wrap/hyphen di dalam kartu');
   if (css.includes('.floating-book strong{font-family:Georgia,serif;font-size:2rem')) err('assets/styles.css: judul sampul hero 2rem terlalu besar dan keluar kartu');
