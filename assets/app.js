@@ -1199,6 +1199,22 @@ const books = [
     "uploadOrder": 219,
     "readUrl": "baca/tarikh-al-khulafa-as-suyuthi.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "antologi-milesian",
+    "title": "Antologi Milesian",
+    "original": "The First Philosophers of Greece — Ionic School",
+    "author": "Thales, Anaximandros, Anaximenes",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 22 unit dapat dibaca (pengantar proyek + Thales 7 + Anaximandros 7 + Anaximenes 6 + penutup), antologi tamat",
+    "minutes": 300,
+    "color": "linear-gradient(150deg,#0e7490,#082f3a)",
+    "description": "Tiga pemikir Miletos yang memulai filsafat alam Yunani — air Thales, apeiron Anaximandros, udara Anaximenes — dalam testimonia laporan Plato, Aristoteles, dan para doksografer sebagaimana disunting Arthur Fairbanks (1898). Susunan proyek dinyatakan terbuka: bukan karya Thales, tidak ada kalimat disajikan sebagai kata mereka sendiri kecuali fragmen pendek berlabel ragu, tiap unit berlabel sumber dan jarak waktunya.",
+    "updatedAt": "2026-12-28",
+    "uploadOrder": 220,
+    "readUrl": "baca/antologi-milesian.html",
+    "readLabel": "Baca"
   }
 ];
 
