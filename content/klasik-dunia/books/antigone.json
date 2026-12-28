@@ -1,0 +1,124 @@
+{
+ "id": "antigone",
+ "slug": "antigone",
+ "title_id": "Antigone",
+ "title_original": "Ἀντιγόνη",
+ "author": {
+  "name": "Sophocles",
+  "life": "497/496–406/405 SM"
+ },
+ "author_name": "Sophocles",
+ "author_life": "497/496–406/405 SM",
+ "collection": "Klasik Dunia",
+ "category": "Drama",
+ "description": "Tragedi Yunani Sophocles (497/496–406/405 SM), Ἀντιγόνη ±441 SM, 1.353 baris penomoran baku, tamat dalam 7 unit: sesudah Eteokles dan Polyneikes saling membunuh memperebutkan Thebes, Kreon melarang penguburan Polyneikes, dan Antigone menimbang maklumat negara melawan kewajiban mengubur saudara yang ia sebut hukum para dewa yang tak tertulis dan tak tergoyahkan. Terjemahan Indonesia dibuat dari prosa Inggris R. C. Jebb lewat berkas Perseus (berdasarkan edisi 1891, ejaan dimodernkan Perseus, lisensi berkas CC BY-SA 4.0 dengan atribusi Perseus Digital Library; belum dikolasi dengan cetakan 1888) — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani Storr/Perseus sebagai pemeriksa; meter dialog dan ode korus tidak dipertahankan. Hukum negara vs hukum tak tertulis disajikan adil dua sisi, bukan fatwa, bukan vonis atas hukum masa kini, bukan izin main hakim sendiri. Bunuh diri Antigone, Haimon, dan Eurydike di Eksodos dilaporkan lewat ucapan, berpenanda pembaca dan arahan bantuan, tidak diromantiskan dan bukan teladan; ucapan soal kodrat perempuan konteks Athena dibaca kritis, bukan vonis atas perempuan masa kini; hukuman rajam dan pengurungan hidup-hidup di gua batu kekerasan negara tragedi kuno, bukan pembenaran hukuman masa kini.",
+ "source": {
+  "name": "Prosa Inggris R. C. Jebb, berkas Perseus berdasarkan edisi 1891 dimodernkan Perseus (CC BY-SA 4.0); Yunani Storr 1912 pemeriksa",
+  "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0011/tlg002",
+  "text_url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0011/tlg002",
+  "source_translator": "R. C. Jebb (prosa Inggris); Yunani Storr/Perseus pemeriksa",
+  "note": "Terjemahan dari terjemahan dinyatakan terbuka; meter/ode tidak dipertahankan; belum dikolasi cetakan 1888; Murray dan penerjemah modern tidak dipakai."
+ },
+ "rights_audit": {
+  "status": "Audit awal",
+  "author_status": "Sophocles 497/496–406/405 SM; lakon ±441 SM.",
+  "source_translator_status": "Jebb wafat 1905, bebas di Indonesia.",
+  "indonesia_note": "Murray w. 1957 (hak Indonesia sampai akhir 2027) tidak dipakai.",
+  "gutenberg_note": "Teks Jebb dari transkripsi Wikisource cetak ulang 1917; kolasi visual pindaian masih terbuka."
+ },
+ "quality": {
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "independent_human_editor_review": false,
+  "note": "Belum melalui editor manusia independen."
+ },
+ "translation_license": "Menunggu keputusan proyek",
+ "status": "Selesai — 7 unit dapat dibaca (baris 1–1.353), lakon tamat",
+ "chapters": [
+  {
+   "number": 1,
+   "id": "antigone-unit-1",
+   "title_id": "Unit 1 — Prolog dan Parodos — Larangan Kreon",
+   "data": "antigone-unit-1.json",
+   "page": "../../../baca/antigone-unit-1.html",
+   "paragraph_count": 37,
+   "status": "Dapat dibaca",
+   "slug": "antigone-unit-1",
+   "page_slug": "antigone-unit-1"
+  },
+  {
+   "number": 2,
+   "id": "antigone-unit-2",
+   "title_id": "Unit 2 — Maklumat, Kabar Penjaga, dan Ode tentang Manusia",
+   "data": "antigone-unit-2.json",
+   "page": "../../../baca/antigone-unit-2.html",
+   "paragraph_count": 41,
+   "status": "Dapat dibaca",
+   "slug": "antigone-unit-2",
+   "page_slug": "antigone-unit-2"
+  },
+  {
+   "number": 3,
+   "id": "antigone-unit-3",
+   "title_id": "Unit 3 — Hukum Tak Tertulis dan Dua Saudari",
+   "data": "antigone-unit-3.json",
+   "page": "../../../baca/antigone-unit-3.html",
+   "paragraph_count": 83,
+   "status": "Dapat dibaca",
+   "slug": "antigone-unit-3",
+   "page_slug": "antigone-unit-3"
+  },
+  {
+   "number": 4,
+   "id": "antigone-unit-4",
+   "title_id": "Unit 4 — Haimon di Hadapan Kreon dan Ode tentang Cinta",
+   "data": "antigone-unit-4.json",
+   "page": "../../../baca/antigone-unit-4.html",
+   "paragraph_count": 52,
+   "status": "Dapat dibaca",
+   "slug": "antigone-unit-4",
+   "page_slug": "antigone-unit-4"
+  },
+  {
+   "number": 5,
+   "id": "antigone-unit-5",
+   "title_id": "Unit 5 — Ratapan Antigone dan Teladan dari Mitos",
+   "data": "antigone-unit-5.json",
+   "page": "../../../baca/antigone-unit-5.html",
+   "paragraph_count": 23,
+   "status": "Dapat dibaca",
+   "slug": "antigone-unit-5",
+   "page_slug": "antigone-unit-5"
+  },
+  {
+   "number": 6,
+   "id": "antigone-unit-6",
+   "title_id": "Unit 6 — Teiresias, Perubahan Kreon, dan Seruan kepada Bakkhos",
+   "data": "antigone-unit-6.json",
+   "page": "../../../baca/antigone-unit-6.html",
+   "paragraph_count": 44,
+   "status": "Dapat dibaca",
+   "slug": "antigone-unit-6",
+   "page_slug": "antigone-unit-6"
+  },
+  {
+   "number": 7,
+   "id": "antigone-unit-7",
+   "title_id": "Unit 7 — Eksodos — Penyesalan yang Terlambat",
+   "data": "antigone-unit-7.json",
+   "page": "../../../baca/antigone-unit-7.html",
+   "paragraph_count": 43,
+   "status": "Dapat dibaca",
+   "slug": "antigone-unit-7",
+   "page_slug": "antigone-unit-7"
+  }
+ ],
+ "toc_slug": "antigone",
+ "toc_lead": "Maklumat Kreon melawan kewajiban mengubur saudara: tragedi Sophocles tamat dalam 7 unit, baris 1–1.353.",
+ "rights_status": "Sophocles dan prosa Jebb (w. 1905) domain publik/bebas di Indonesia; berkas digital Perseus yang dipakai berlisensi CC BY-SA 4.0 (atribusi: Perseus Digital Library, https://www.perseus.tufts.edu/) — dampak berbagi serupa menunggu keputusan ara. Murray (w. 1957, hak Indonesia sampai akhir 2027) dan terjemahan modern tidak dipakai; aparat edisi modern tidak disalin.",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "source_name": "Antigone, prosa Inggris R. C. Jebb (berkas Perseus, edisi 1891 dimodernkan); Yunani Storr/Perseus pemeriksa",
+ "source_url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0011/tlg002",
+ "completed": true,
+ "completed_toc_note": "7 unit, baris 1–1.353",
+ "completed_nav_label": "Akhir Antigone"
+}

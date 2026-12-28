@@ -1231,6 +1231,22 @@ const books = [
     "uploadOrder": 221,
     "readUrl": "baca/profil-fazlur-rahman.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "antigone",
+    "title": "Antigone",
+    "original": "Ἀντιγόνη",
+    "author": "Sophocles",
+    "collection": "Klasik Dunia",
+    "category": "Drama",
+    "status": "Selesai — 7 unit dapat dibaca (baris 1–1.353), lakon tamat",
+    "minutes": 90,
+    "color": "linear-gradient(150deg,#581c87,#2e1065)",
+    "description": "Tragedi Yunani Sophocles (497/496–406/405 SM), Ἀντιγόνη ±441 SM, 1.353 baris penomoran baku, tamat dalam 7 unit: sesudah Eteokles dan Polyneikes saling membunuh memperebutkan Thebes, Kreon melarang penguburan Polyneikes, dan Antigone menimbang maklumat negara melawan kewajiban mengubur saudara yang ia sebut hukum para dewa yang tak tertulis dan tak tergoyahkan. Terjemahan Indonesia dibuat dari prosa Inggris R. C. Jebb lewat berkas Perseus (berdasarkan edisi 1891, ejaan dimodernkan Perseus, lisensi berkas CC BY-SA 4.0 dengan atribusi Perseus Digital Library; belum dikolasi dengan cetakan 1888) — terjemahan dari terjemahan, dinyatakan terbuka — dengan teks Yunani Storr/Perseus sebagai pemeriksa; meter dialog dan ode korus tidak dipertahankan. Hukum negara vs hukum tak tertulis disajikan adil dua sisi, bukan fatwa, bukan vonis atas hukum masa kini, bukan izin main hakim sendiri. Bunuh diri Antigone, Haimon, dan Eurydike di Eksodos dilaporkan lewat ucapan, berpenanda pembaca dan arahan bantuan, tidak diromantiskan dan bukan teladan; ucapan soal kodrat perempuan konteks Athena dibaca kritis, bukan vonis atas perempuan masa kini; hukuman rajam dan pengurungan hidup-hidup di gua batu kekerasan negara tragedi kuno, bukan pembenaran hukuman masa kini.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 222,
+    "readUrl": "baca/antigone.html",
+    "readLabel": "Baca"
   }
 ];
 
