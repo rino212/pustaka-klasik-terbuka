@@ -1183,6 +1183,22 @@ const books = [
     "uploadOrder": 218,
     "readUrl": "baca/a-short-history-of-the-saracens.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "tarikh-al-khulafa-as-suyuthi",
+    "title": "Tarikh al-Khulafa'",
+    "original": "تَارِيخُ الْخُلَفَاءِ",
+    "author": "as-Suyuthi",
+    "collection": "Khazanah Islam",
+    "category": "Sejarah",
+    "status": "Belum tamat — 55 unit dapat dibaca: pengantar proyek, muqaddimah, dan Abu Bakr utuh; berikutnya Umar",
+    "minutes": 660,
+    "color": "linear-gradient(150deg,#713f12,#422006)",
+    "description": "Tarikh al-Khulafa' karya Jalaluddin as-Suyuthi (wafat 911 H), sejarah ringkas para khalifah dari Abu Bakr ash-Shiddiq sampai al-Mutawakkil Abu al-'Izz (wafat 903 H) dan baiat al-Mustamsik, satu kitab utuh satu entri katalog dikerjakan bertahap. Tahap ini muqaddimah dan Abu Bakr utuh dalam 55 unit dapat dibaca; kitab belum tamat. Kitab ini memuat hadis dhaif bahkan maudhu', karena itu derajat tiap hadis dilabeli jujur per hadis beserta ulama penilainya. Polemik Saqifah, Fadak, Jamal, dan Shiffin disajikan adil bernama sumber, bukan vonis atau takfir atas Muslim masa kini dan bukan fatwa proyek.",
+    "updatedAt": "2026-12-28",
+    "uploadOrder": 219,
+    "readUrl": "baca/tarikh-al-khulafa-as-suyuthi.html",
+    "readLabel": "Baca"
   }
 ];
 
