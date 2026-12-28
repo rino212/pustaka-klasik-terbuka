@@ -4,8 +4,8 @@
   "author_name": "Jalaluddin Abdurrahman as-Suyuthi (wafat 911 H)",
   "category": "Sejarah",
   "collection": "Khazanah Islam",
-  "completed": false,
-  "description": "Tarikh al-Khulafa' karya Jalaluddin as-Suyuthi (wafat 911 H), sejarah ringkas para khalifah dari Abu Bakr ash-Shiddiq sampai al-Mutawakkil Abu al-'Izz (wafat 903 H) dan baiat al-Mustamsik, satu kitab utuh satu entri katalog dikerjakan bertahap. Tuntas sampai Abbasiyah Baghdad: muqaddimah, Abu Bakr, Umar, Utsman, Ali, Hasan, Umawi utuh, dan Abbasiyah Baghdad as-Saffah sampai al-Musta'shim serta jatuhnya Baghdad dalam 237 unit dapat dibaca; kitab belum tamat, berikutnya Abbasiyah Mesir dan penutup. Kitab ini memuat hadis dhaif bahkan maudhu', karena itu derajat tiap hadis dilabeli jujur per hadis beserta ulama penilainya. Polemik Saqifah, Fadak, Jamal, Shiffin, Karbala, mihnah, dan tuduhan atas Ibnu al-'Alqami disajikan adil bernama sumber, bukan vonis atau takfir atas Muslim masa kini dan bukan fatwa proyek.",
+  "completed": true,
+  "description": "Tarikh al-Khulafa' karya Jalaluddin as-Suyuthi (wafat 911 H), sejarah ringkas para khalifah dari Abu Bakr ash-Shiddiq sampai al-Mutawakkil Abu al-'Izz (wafat 903 H) dan baiat al-Mustamsik, satu kitab utuh satu entri katalog. TAMAT 265 unit dapat dibaca: muqaddimah, Abu Bakr, Umar, Utsman, Ali, Hasan, Umawi utuh, Abbasiyah Baghdad as-Saffah sampai al-Musta'shim, Abbasiyah Mesir al-Mustanshir sampai al-Mustamsik, qashidah nama khalifah, fasal negara-negara Andalusia, Ubaidiyah, Bani Thabathaba, Thabaristan, dan faidah fitan al-mi'at sampai kalimat penutup kitab. Kitab ini memuat hadis dhaif bahkan maudhu', karena itu derajat tiap hadis dilabeli jujur per hadis beserta ulama penilainya. Polemik Saqifah, Fadak, Jamal, Shiffin, Karbala, mihnah, tuduhan atas Ibnu al-'Alqami, dan sebutan keras atas Ubaidiyah disajikan adil bernama sumber, bukan vonis atau takfir atas Muslim masa kini dan bukan fatwa proyek.",
   "fasals": [
     {
       "id": "TAR-00",
@@ -69,6 +69,13 @@
       "status": "Dapat dibaca",
       "title_arabic": "الدَّوْلَةُ الْعَبَّاسِيَّةُ بِبَغْدَادَ",
       "title_id": "Daulah Abbasiyah di Baghdad"
+    },
+    {
+      "id": "TAR-09",
+      "number": 9,
+      "status": "Dapat dibaca",
+      "title_arabic": "الدَّوْلَةُ الْعَبَّاسِيَّةُ بِمِصْرَ وَخَاتِمَةُ الْكِتَابِ",
+      "title_id": "Daulah Abbasiyah di Mesir dan Penutup Kitab"
     }
   ],
   "id": "tarikh-al-khulafa-as-suyuthi",
@@ -82,7 +89,7 @@
   "source_name": "Transkripsi OpenITI 0911Suyuti.TarikhKhulafa.JK000117-ara1 (edisi Abd al-Hamid) dikolasi; aparat edisi modern tidak disalin",
   "source_reference": "OpenITI JK000117-ara1",
   "source_url": "https://github.com/OpenITI/0925AH/blob/master/data/0911Suyuti/0911Suyuti.TarikhKhulafa/0911Suyuti.TarikhKhulafa.JK000117-ara1",
-  "status": "Belum tamat — 237 unit dapat dibaca: pengantar proyek, muqaddimah, Abu Bakr, Umar, Utsman, Ali, Hasan, Daulah Umawiyah utuh, dan Daulah Abbasiyah di Baghdad as-Saffah sampai al-Musta'shim; berikutnya Abbasiyah Mesir dan penutup",
+  "status": "Tamat — 265 unit dapat dibaca, satu kitab utuh dari muqaddimah sampai faidah fitan al-mi'at dan kalimat penutup as-Suyuthi",
   "title": "Tarikh al-Khulafa'",
   "title_arabic": "تَارِيخُ الْخُلَفَاءِ",
   "title_id": "Sejarah Para Khalifah",
