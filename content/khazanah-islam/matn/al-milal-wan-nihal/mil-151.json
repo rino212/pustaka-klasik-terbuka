@@ -1,0 +1,171 @@
+{
+ "id": "mil-151",
+ "slug": "mil-151",
+ "page_slug": "mil-151",
+ "unit_number": 151,
+ "title": "Unit 151 — Ibnu Sina: Logika (lanjutan)",
+ "title_id": "Unit 151 — Ibnu Sina: Logika (lanjutan)",
+ "collection": "Khazanah Islam",
+ "author_name": "asy-Syahrastani",
+ "book": "Al-Milal wan Nihal",
+ "book_slug": "al-milal-wan-nihal",
+ "intro": "Unit ini melanjutkan logika Ibnu Sina dari premis primer dan kesesuaian premis menuju cara memperoleh definisi dan awal sepuluh kategori. Definisi tidak dibuktikan dengan burhan, pembagian, lawan, atau induksi, melainkan diburu dengan penyusunan genus terdekat dan pembeda esensial. Jauhar dan kuantitas kemudian diuraikan. Bacalah sebagai ringkasan laporan asy-Syahrastani abad keenam Hijriah, dinilai adil dalam konteksnya, bukan vonis atas pemikir masa kini.",
+ "arabic_vocalized": [
+  "الْمُقَدِّمَةُ الْأَوَّلِيَّةُ عَلَى وَجْهَيْنِ، أَحَدُهُمَا: أَنَّ التَّصْدِيقَ بِهَا حَاصِلٌ فِي أَوَّلِ الْعَقْلِ، وَالثَّانِي: مِنْ جِهَةِ أَنَّ الْإِيجَابَ وَالسَّلْبَ لَا يُقَالُ عَلَى مَا هُوَ أَعَمُّ مِنَ الْمَوْضُوعِ قَوْلًا كُلِّيًّا.",
+  "الْمُنَاسِبُ: هُوَ أَنْ لَا تَكُونَ الْمُقَدِّمَاتُ فِيهِ مِنْ عِلْمٍ غَرِيبٍ.",
+  "الْمَوْضُوعَاتُ: هِيَ الَّتِي تُوضَعُ فِي الْعُلُومِ فَيُبَرْهَنُ عَلَى أَعْرَاضِهَا الذَّاتِيَّةِ.",
+  "الْمَسَائِلُ: هِيَ الْقَضَايَا الْخَاصَّةُ بِعِلْمٍ عِلْمٍ، الْمَشْكُوكُ فِيهَا، الْمَطْلُوبُ بُرْهَانُهَا. وَالْبُرْهَانُ يُعْطِي حُكْمَ الْيَقِينِ الدَّائِمِ، وَلَيْسَ فِي شَيْءٍ مِنَ الْفَاسِدَاتِ عَقْدٌ دَائِمٌ، فَلَا بُرْهَانَ عَلَيْهَا، وَلَا بُرْهَانَ أَيْضًا عَلَى الْحَدِّ لِأَنَّهُ لَا بُدَّ حِينَئِذٍ مِنْ حَدٍّ أَوْسَطَ مُسَاوٍ لِلطَّرَفَيْنِ، لِأَنَّ الْحَدَّ وَالْمَحْدُودَ مُتَسَاوِيَانِ، وَذَلِكَ الْأَوْسَطُ لَا يَخْلُو: إِمَّا أَنْ يَكُونَ حَدًّا آخَرَ، أَوْ يَكُونَ رَسْمًا، أَوْ خَاصَّةً.",
+  "فَأَمَّا الْحَدُّ الْآخَرُ فَإِنَّ السُّؤَالَ فِي اكْتِسَابِهِ ثَابِتٌ، فَإِنِ اكْتُسِبَ بِحَدٍّ ثَالِثٍ فَالْأَمْرُ ذَاهِبٌ إِلَى غَيْرِ نِهَايَةٍ، وَإِنِ اكْتُسِبَ بِالْحَدِّ الْأَوَّلِ فَذَلِكَ دَوْرٌ، وَإِنِ اكْتُسِبَ بِوَجْهٍ آخَرَ غَيْرِ الْبُرْهَانِ فَلِمَ لَا يُكْتَسَبُ بِهِ هَذَا الْحَدُّ؟",
+  "عَلَى أَنَّهُ لَا يَجُوزُ أَنْ يَكُونَ لِشَيْءٍ وَاحِدٍ حَدَّانِ تَامَّانِ عَلَى مَا سَنُوَضِّحُ بَعْدُ، وَإِنْ كَانَتِ الْوَاسِطَةُ غَيْرَ حَدٍّ فَكَيْفَ صَارَ مَا لَيْسَ بِحَدٍّ أَعْرَفَ وُجُودًا لِلْمَحْدُودِ مِنَ الْأَمْرِ الذَّاتِيِّ الْمُقَوِّمِ لَهُ وَهُوَ الْحَدُّ؟",
+  "وَأَيْضًا فَإِنَّ الْحَدَّ لَا يُكْتَسَبُ بِالْقِسْمَةِ، فَإِنَّ الْقِسْمَةَ تَضَعُ أَقْسَامًا، وَلَا تَحْمِلُ مِنَ الْأَقْسَامِ شَيْئًا بِعَيْنِهِ إِلَّا أَنْ يُوضَعَ وَضْعًا مِنْ غَيْرِ أَنْ يَكُونَ لِلْقِسْمَةِ فِيهِ مَدْخَلٌ، وَأَمَّا اسْتِثْنَاءُ نَقِيضِ قِسْمٍ لِيَبْقَى الْقِسْمُ الدَّاخِلُ فِي الْحَدِّ، فَهُوَ إِبَانَةُ الشَّيْءِ بِمَا هُوَ مِثْلُهُ أَوْ أَخْفَى مِنْهُ، فَإِنَّكَ إِذَا قُلْتَ: لَكِنْ لَيْسَ الْإِنْسَانُ غَيْرَ نَاطِقٍ،",
+  "فَهُوَ إِذًا نَاطِقٌ: لَمْ تَكُنْ أَخَذْتَ فِي الِاسْتِثْنَاءِ شَيْئًا أَعْرَفَ مِنَ النَّتِيجَةِ، وَأَيْضًا فَإِنَّ الْحَدَّ لَا يُكْتَسَبُ مِنْ حَدِّ الضِّدِّ فَلَيْسَ لِكُلِّ مَحْدُودٍ ضِدٌّ، وَلَا أَيْضًا حَدُّ أَحَدِ الضِّدَّيْنِ أَوْلَى بِذَلِكَ مِنْ حَدِّ الضِّدِّ الْآخَرِ، وَالِاسْتِقْرَاءُ لَا يُفِيدُ عِلْمًا كُلِّيًّا فَكَيْفَ يُفِيدُ الْحَدَّ؟",
+  "لَكِنَّ الْحَدَّ يُقْتَنَصُ بِالتَّرْكِيبِ، وَذَلِكَ بِأَنْ تَعْمِدَ إِلَى الْأَشْخَاصِ الَّتِي لَا تَنْقَسِمُ، وَتَنْظُرَ مِنْ أَيِّ جِنْسٍ هِيَ مِنَ الْعَشَرَةِ فَتَأْخُذَ جَمِيعَ الْمَحْمُولَاتِ الْمُقَوِّمَةِ لَهَا الَّتِي فِي ذَلِكَ الْجِنْسِ وَتَجْمَعَ الْعِدَّةَ مِنْهَا بَعْدَ أَنْ تَعْرِفَ أَيُّهَا الْأَوَّلُ، وَأَيُّهَا الثَّانِي، فَإِذَا جَمَعْنَا هَذِهِ الْمَحْمُولَاتِ وَوَجَدْنَا مِنْهَا شَيْئًا مُسَاوِيًا لِلْمَحْدُودِ مِنْ وَجْهَيْنِ فَهُوَ الْحَدُّ أَحَدُهُمَا: الْمُسَاوَاةُ فِي الْحَمْلِ، وَالثَّانِي: الْمُسَاوَاةُ فِي الْمَعْنَى،",
+  "وَهُوَ أَنْ يَكُونَ دَالًّا عَلَى كَمَالِ حَقِيقَةِ ذَاتِهِ لَا يَشِذُّ مِنْهُ شَيْءٌ، فَإِنَّ كَثِيرًا مَا يُمَيِّزُ الذَّاتَ يَكُونُ قَدْ أَخَلَّ بِبَعْضِ الْأَجْنَاسِ أَوْ بِبَعْضِ الْفُصُولِ، فَيَكُونُ مُسَاوِيًا فِي الْحَمْلِ وَلَا يَكُونُ مُسَاوِيًا فِي الْمَعْنَى، وَبِالْعَكْسِ، وَلَا يُلْتَفَتُ فِي الْحَدِّ إِلَى أَنْ يَكُونَ وَجِيزًا، بَلْ يَنْبَغِي أَنْ تَضَعَ الْجِنْسَ الْقَرِيبَ فِيهِ بِاسْمِهِ أَوْ بِحَدِّهِ، ثُمَّ تَأْتِيَ بِجَمِيعِ الْفُصُولِ الذَّاتِيَّةِ،",
+  "فَإِنَّكَ إِذَا تَرَكْتَ بَعْضَ الْفُصُولِ فَقَدْ تَرَكْتَ بَعْضَ الذَّاتِ.",
+  "وَالْحَدُّ عُنْوَانٌ لِلذَّاتِ وَبَيَانٌ لَهَا، فَيَجِبُ أَنْ يَقُومَ فِي النَّفْسِ صُورَةٌ مَعْقُولَةٌ مُسَاوِيَةٌ لِلصُّورَةِ الْمَوْجُودَةِ بِتَمَامِهَا، فَحِينَئِذٍ يَعْرِضُ أَنْ يَتَمَيَّزَ أَيْضًا الْمَحْدُودُ، وَلَا حَدَّ فِي الْحَقِيقَةِ لِمَا لَا وُجُودَ لَهُ، وَإِنَّمَا ذَلِكَ قَوْلٌ يَشْرَحُ الِاسْمَ، فَالْحَدُّ إِذَنْ قَوْلٌ دَالٌّ عَلَى الْمَاهِيَّةِ، وَالْقِسْمَةُ مُعِينَةٌ فِي الْحَدِّ خُصُوصًا إِذَا كَانَتْ بِالذَّاتِيَّاتِ، وَلَا يَجُوزُ تَعْرِيفُ الشَّيْءِ بِمَا هُوَ أَخْفَى مِنْهُ، وَلَا بِمَا هُوَ مِثْلُهُ فِي الْجَلَاءِ وَالْخَفَاءِ، وَلَا بِمَا لَا يُعْرَفُ الشَّيْءُ إِلَّا بِهِ.",
+  "فِي الْأَجْنَاسِ الْعَشَرَةِ:",
+  "الْجَوْهَرُ: هُوَ مَا وُجُودُ ذَاتِهِ لَيْسَ فِي مَوْضُوعٍ أَيْ فِي مَحَلٍّ قَرِيبٍ قَدْ قَامَ بِنَفْسِهِ دُونَهُ بِالْفِعْلِ لَا بِتَقْوِيمِهِ.",
+  "الْكَمُّ: هُوَ الَّذِي يَقْبَلُ لِذَاتِهِ الْمُسَاوَاةَ وَاللَّا مُسَاوَاةَ وَالتَّجَزُّؤَ، وَهُوَ إِمَّا أَنْ يَكُونَ مُتَّصِلًا إِذْ يُوجَدُ لِأَجْزَائِهِ بِالْقُوَّةِ حَدٌّ مُشْتَرَكٌ تَتَلَاقَى عِنْدَهُ وَتَتَّحِدُ بِهِ، كَالنُّقْطَةِ لِلْخَطِّ، وَإِمَّا أَنْ يَكُونَ مُنْفَصِلًا لَا يُوجَدُ لِأَجْزَائِهِ ذَلِكَ لَا بِالْقُوَّةِ وَلَا بِالْفِعْلِ كَالْعَدَدِ.",
+  "وَالْمُتَّصِلُ قَدْ يَكُونُ ذَا وَضْعٍ، وَقَدْ يَكُونُ عَدِيمَ الْوَضْعِ، وَذُو الْوَضْعِ هُوَ الَّذِي يُوجَدُ لِأَجْزَائِهِ اتِّصَالٌ وَثَبَاتٌ وَإِمْكَانُ أَنْ يُشَارَ إِلَى كُلِّ وَاحِدٍ مِنْهَا: أَنَّهُ أَيْنَ هُوَ مِنَ الْآخَرِ؟ فَمِنْ ذَلِكَ مَا يَقْبَلُ الْقِسْمَةَ فِي جِهَةٍ وَاحِدَةٍ وَهُوَ الْخَطُّ. وَمِنْهُ مَا يَقْبَلُ فِي جِهَتَيْنِ مُتَقَاطِعَتَيْنِ عَلَى قَوَائِمَ وَهُوَ السَّطْحُ، وَمِنْهُ مَا يَقْبَلُ فِي ثَلَاثِ جِهَاتٍ قَائِمٍ بَعْضُهَا عَلَى بَعْضٍ وَهُوَ الْجِسْمُ.",
+  "وَالْمَكَانُ أَيْضًا ذُو وَضْعٍ، لِأَنَّهُ السَّطْحُ الْبَاطِنُ مِنَ الْحَاوِي، وَأَمَّا الزَّمَانُ فَهُوَ مِقْدَارٌ لِلْحَرَكَةِ إِلَّا أَنَّهُ لَيْسَ مِنْ وَضْعٍ، إِذْ لَا تُوجَدُ أَجْزَاؤُهُ مَعًا وَإِنْ كَانَ لَهُ اتِّصَالٌ، إِذْ مَاضِيهِ وَمُسْتَقْبَلُهُ يَتَّحِدَانِ بِطَرَفِ الْآنِ، وَأَمَّا الْعَدَدُ فَهُوَ بِالْحَقِيقَةِ الْكَمُّ الْمُنْفَصِلُ."
+ ],
+ "indonesian": [
+  "Premis primer atas dua arah. Pertama: pembenaran dengannya diperoleh pada awal akal. Kedua: dari segi penetapan dan penafian tidak dikatakan atas apa yang lebih umum dari subjek dengan ucapan universal.",
+  "Yang sesuai adalah premis-premis padanya tidak berasal dari ilmu yang asing.",
+  "Subjek-subjek adalah yang diletakkan dalam ilmu-ilmu, lalu dibuktikan atas aksiden-aksiden esensialnya.",
+  "Masalah-masalah adalah proposisi-proposisi khusus bagi masing-masing ilmu, yang diragukan padanya, yang dituntut pembuktiannya. Burhan memberi hukum keyakinan yang langgeng; tidak ada pada sesuatu dari yang rusak keyakinan yang langgeng, maka tidak ada burhan atasnya. Tidak ada pula burhan atas definisi, sebab saat itu pasti ada term tengah yang setara dengan dua ujung, karena definisi dan yang didefinisikan setara. Term tengah itu tidak lepas: entah definisi lain, entah gambaran, entah kekhususan.",
+  "Adapun definisi lain, pertanyaan dalam memperolehnya tetap ada. Jika diperoleh dengan definisi ketiga, perkara berjalan menuju tanpa akhir. Jika diperoleh dengan definisi pertama, itu berputar. Jika diperoleh dengan arah lain selain burhan, mengapa definisi ini tidak diperoleh dengannya?",
+  "Padahal tidak boleh bagi satu sesuatu ada dua definisi sempurna, sebagaimana akan kami jelaskan sesudah ini. Jika perantara bukan definisi, bagaimana yang bukan definisi menjadi lebih dikenal keberadaannya bagi yang didefinisikan daripada perkara esensial yang menegakkannya, yaitu definisi?",
+  "Juga definisi tidak diperoleh dengan pembagian, sebab pembagian meletakkan bagian-bagian dan tidak membebankan dari bagian-bagian itu sesuatu tertentu kecuali diletakkan begitu saja tanpa pembagian mempunyai campur tangan padanya. Adapun mengistitsnakan kontradiksi suatu bagian agar bagian yang masuk dalam definisi tersisa, itu menjelaskan sesuatu dengan yang semisalnya atau lebih samar darinya. Jika engkau berkata: Tetapi manusia bukan bukan yang berbicara,",
+  "maka ia dengan demikian yang berbicara: engkau tidak mengambil dalam istitsna sesuatu yang lebih dikenal daripada hasil. Juga definisi tidak diperoleh dari definisi lawan, sebab tidak setiap yang didefinisikan mempunyai lawan, dan definisi salah satu dari dua lawan tidak lebih utama dengan itu daripada definisi lawan yang lain. Induksi tidak memberi ilmu universal, bagaimana ia memberi definisi?",
+  "Namun definisi diburu dengan penyusunan, yaitu engkau menuju individu-individu yang tidak terbagi dan melihat dari genus mana dari yang sepuluh mereka, lalu mengambil semua predikat yang menegakkannya yang ada dalam genus itu dan menghimpun jumlah darinya sesudah engkau mengetahui mana yang pertama dan mana yang kedua. Jika kami menghimpun predikat-predikat ini dan menemukan darinya sesuatu yang setara dengan yang didefinisikan dari dua arah, itulah definisi. Pertama: kesetaraan dalam pembebanan. Kedua: kesetaraan dalam makna,",
+  "yaitu ia menunjukkan kesempurnaan hakikat zatnya, tidak ada sesuatu pun yang menyimpang darinya. Sering yang membedakan zat telah mencederai sebagian genus atau sebagian pembeda, maka ia setara dalam pembebanan dan tidak setara dalam makna, dan sebaliknya. Dalam definisi tidak diperhatikan agar ia ringkas; engkau sepatutnya meletakkan genus terdekat padanya dengan namanya atau definisinya, kemudian mendatangkan semua pembeda esensial,",
+  "sebab jika engkau meninggalkan sebagian pembeda, engkau telah meninggalkan sebagian zat.",
+  "Definisi adalah judul bagi zat dan penjelasan baginya; maka harus tegak dalam jiwa gambaran yang dipahami akal yang setara dengan gambaran yang ada dengan kesempurnaannya. Saat itu terjadi pula yang didefinisikan terbedakan. Tidak ada definisi pada hakikatnya bagi yang tidak ada keberadaannya; itu hanya ucapan yang menjelaskan nama. Definisi dengan demikian ucapan yang menunjukkan hakikat. Pembagian membantu dalam definisi, terutama jika ia dengan yang esensial. Tidak boleh mendefinisikan sesuatu dengan yang lebih samar darinya, tidak dengan yang semisalnya dalam kejelasan dan kesamaran, dan tidak dengan yang sesuatu hanya dikenal dengannya.",
+  "Tentang sepuluh genus (kategori):",
+  "Jauhar adalah yang keberadaan zatnya tidak dalam subjek, yakni dalam tempat dekat yang telah tegak dengan dirinya tanpanya secara aktual, bukan dengan menegakkannya.",
+  "Kuantitas adalah yang menerima dengan sendirinya kesetaraan, ketidaksamaan, dan keterbagian. Ia entah terhubung, sebab bagi bagian-bagiannya secara kekuatan ada batas bersama yang mereka bertemu padanya dan bersatu dengannya, seperti titik bagi garis; entah terpisah, yang bagi bagian-bagiannya itu tidak ada, tidak secara kekuatan dan tidak secara aktual, seperti bilangan.",
+  "Yang terhubung kadang mempunyai kedudukan (wadh'), kadang tidak mempunyai kedudukan. Yang mempunyai kedudukan adalah yang bagi bagian-bagiannya ada keterhubungan, ketetapan, dan kemungkinan ditunjuk kepada masing-masing: di mana ia dari yang lain? Di antaranya yang menerima pembagian dalam satu arah, yaitu garis. Di antaranya yang menerima dalam dua arah yang berpotongan tegak lurus, yaitu permukaan. Di antaranya yang menerima dalam tiga arah yang sebagian tegak atas sebagian, yaitu tubuh.",
+  "Tempat juga mempunyai kedudukan, sebab ia permukaan batin dari yang meliputi. Adapun zaman, ia ukuran gerak, hanya saja ia bukan dari kedudukan, sebab bagian-bagiannya tidak ada bersama-sama sekalipun ia mempunyai keterhubungan, sebab masa lalu dan masa depannya bersatu pada ujung sekarang. Adapun bilangan, ia pada hakikatnya kuantitas yang terpisah."
+ ],
+ "transliteration": [
+  "almuqadimahu alawaliyahu 'ala wajhayni ahaduhuma: ana altashdiyqa biha hashilun fiy awali al'aqli waltsaaniy: min jihahi ana aliyjaba walsalba la yuqalu 'ala ma huwa a'amu mina almawdhuw'i qawlana kuliyanna.",
+  "almunasibu: huwa an la takuwna almuqadimatu fiyhi min 'ilmin ghariybin.",
+  "almawdhuw'atu: hiya alatiy tuwdha'u fiy al'uluwmi fayubarhanu 'ala a'radhiha aldzaatiyahi.",
+  "almasailu: hiya alqadhaya alkhashahu bi'ilmin 'ilmin almasykuwku fiyha almathluwbu burhanuha. walburhanu yu'thiy hukma alyaqiyni aldaaimi walaysa fiy syay'in mina alfasidati 'aqdun daimun fala burhana 'alayha wala burhana aydhana 'ala alhadi lianahu la buda hiynaidzin min hadinn awsatha musawin liltharafayni liana alhada walmahduwda mutasawiyani wadzalika alawsathu la yakhluw: imaa an yakuwna hadanna akhara aw yakuwna rasmana aw khashahan.",
+  "faamaa alhadu alakharu faina alsuuala fiy aktisabihi tsabitun faini aktusiba bihadinn tsalitsin falamru dzahibun ila ghayri nihayahin waini aktusiba bialhadi alawali fadzalika dawrun waini aktusiba biwajhin akhara ghayri alburhani falima la yuktasabu bihi hadza alhadu؟",
+  "'ala anahu la yajuwzu an yakuwna lisyay'in wahidin hadaani tamaani 'ala ma sanuwadhihu ba'du wain kanati alwasithahu ghayra hadinn fakayfa shara ma laysa bihadinn a'rafa wujuwdana lilmahduwdi mina alamri aldzaatiyi almuqawimi lahu wahuwa alhadu؟",
+  "waaydhana faina alhada la yuktasabu bialqismahi faina alqismaha tadha'u aqsamana wala tahmilu mina alaqsami syayiana bi'aynihi ilaa an yuwdha'a wadh'ana min ghayri an yakuwna lilqismahi fiyhi madkhalun waamaa astitsna'u naqiydhi qismin liyabqa alqismu aldaakhilu fiy alhadi fahuwa ibanahu alsyay'i bima huwa mitsluhu aw akhfa minhu fainaka idza qulta: lakin laysa alinsanu ghayra nathiqin",
+  "fahuwa idzana nathiqun: lam takun akhadzta fiy aliastitsna'i syayiana a'rafa mina alnatiyjahi waaydhana faina alhada la yuktasabu min hadi aldhidi falaysa likuli mahduwdin dhidunn wala aydhana hadu ahadi aldhidayni awla bidzalika min hadi aldhidi alakhari waliastiqra'u la yufiydu 'ilmana kuliyanna fakayfa yufiydu alhada؟",
+  "lakina alhada yuqtanashu bialtarkiybi wadzalika bian ta'mida ila alasykhashi alatiy la tanqasimu watanzhura min ayi jinsin hiya mina al'asyarahi fatakhudza jamiy'a almahmuwlati almuqawimahi laha alatiy fiy dzalika aljinsi watajma'a al'idaha minha ba'da an ta'rifa ayuha alawalu waayuha altsaaniy faidza jama'na hadzihi almahmuwlati wawajadna minha syayiana musawiyana lilmahduwdi min wajhayni fahuwa alhadu ahaduhuma: almusawahu fiy alhamli waltsaaniy: almusawahu fiy alma'na",
+  "wahuwa an yakuwna dalanna 'ala kamali haqiyqahi dzatihi la yasyidzu minhu syay'un faina katsiyrana ma yumayizu aldzaata yakuwnu qad akhala biba'dhi alajnasi aw biba'dhi alfushuwli fayakuwnu musawiyana fiy alhamli wala yakuwnu musawiyana fiy alma'na wabial'aksi wala yultafatu fiy alhadi ila an yakuwna wajiyzana bal yanbaghiy an tadha'a aljinsa alqariyba fiyhi biasmihi aw bihadihi tsuma tatiya bijamiy'i alfushuwli aldzaatiyahi",
+  "fainaka idza tarakta ba'dha alfushuwli faqad tarakta ba'dha aldzaati.",
+  "walhadu 'unwanun lildzaati wabayanun laha fayajibu an yaquwma fiy alnafsi shuwrahun ma'quwlahun musawiyahun lilshuwrahi almawjuwdahi bitamamiha fahiynaidzin ya'ridhu an yatamayaza aydhana almahduwdu wala hada fiy alhaqiyqahi lima la wujuwda lahu wainama dzalika qawlun yasyrahu aliasma falhadu idzan qawlun dalunn 'ala almahiyahi walqismahu mu'iynahun fiy alhadi khushuwshana idza kanat bialdzaatiyaati wala yajuwzu ta'riyfu alsyay'i bima huwa akhfa minhu wala bima huwa mitsluhu fiy aljala'i walkhafa'i wala bima la yu'rafu alsyay'u ilaa bihi.",
+  "fiy alajnasi al'asyarahi:",
+  "aljawharu: huwa ma wujuwdu dzatihi laysa fiy mawdhuw'in ay fiy mahalinn qariybin qad qama binafsihi duwnahu bialfi'li la bitaqwiymihi.",
+  "alkamu: huwa aladziy yaqbalu lidzatihi almusawaha wallaa musawaha waltajazuua wahuwa imaa an yakuwna mutashilana idz yuwjadu liajzaihi bialquwahi hadunn musytarakun tatalaqa 'indahu watatahidu bihi kalnuqthahi lilkhathi waimaa an yakuwna munfashilana la yuwjadu liajzaihi dzalika la bialquwahi wala bialfi'li kal'adadi.",
+  "walmutashilu qad yakuwnu dza wadh'in waqad yakuwnu 'adiyma alwadh'i wadzuw alwadh'i huwa aladziy yuwjadu liajzaihi atishalun watsabatun waimkanu an yusyara ila kuli wahidin minha: anahu ayna huwa mina alakhari؟ famin dzalika ma yaqbalu alqismaha fiy jihahin wahidahin wahuwa alkhathu. waminhu ma yaqbalu fiy jihatayni mutaqathi'atayni 'ala qawaima wahuwa alsathhu waminhu ma yaqbalu fiy tsalatsi jihatin qaimin ba'dhuha 'ala ba'dhin wahuwa aljismu.",
+  "walmakanu aydhana dzuw wadh'in lianahu alsathhu albathinu mina alhawiy waamaa alzamanu fahuwa miqdarun lilharakahi ilaa anahu laysa min wadh'in idz la tuwjadu ajzauhu ma'ana wain kana lahu atishalun idz madhiyhi wamustaqbaluhu yatahidani bitharafi alani waamaa al'adadu fahuwa bialhaqiyqahi alkamu almunfashilu."
+ ],
+ "syarah": {
+  "global_meaning": "Unit ini membahas premis primer, kesesuaian premis dengan ilmunya, subjek dan masalah ilmu, serta mengapa tidak ada burhan atas yang rusak dan atas definisi. Definisi tidak diperoleh dengan burhan lain tanpa berputar atau berjalan tanpa akhir, tidak dengan pembagian semata, tidak dari definisi lawan, dan tidak dengan induksi. Ia diburu dengan penyusunan predikat-predikat penegak dari genusnya hingga setara dengan yang didefinisikan dalam pembebanan dan makna, dengan genus terdekat dan semua pembeda esensial. Terakhir dimulai sepuluh kategori: jauhar yang tidak dalam subjek, dan kuantitas terhubung atau terpisah, bergaris, berpermukaan, bertubuh, tempat, zaman, dan bilangan.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "الْمُنَاسِبُ: هُوَ أَنْ لَا تَكُونَ الْمُقَدِّمَاتُ فِيهِ مِنْ عِلْمٍ غَرِيبٍ",
+    "heading": "Premis harus sesuai dengan ilmunya",
+    "explanation": "Premis yang sesuai tidak diambil dari ilmu yang asing bagi masalahnya. Setiap ilmu mempunyai subjek dan aksiden esensial yang dibuktikan padanya; mencampur perangkat ilmu lain tanpa jembatan menimbulkan kekacauan. Dalam diskusi masa kini, argumen fisika tidak otomatis menyelesaikan soal etika, dan kutipan sastra tidak menggantikan data. Menghormati batas bidang bukan anti-interdisiplin, melainkan syarat agar perpindahan antar-bidang dilakukan dengan sadar dan sah."
+   },
+   {
+    "arabic_phrase": "وَلَا بُرْهَانَ أَيْضًا عَلَى الْحَدِّ",
+    "heading": "Mengapa definisi tidak dibuktikan dengan burhan",
+    "explanation": "Definisi dan yang didefinisikan setara, sehingga term tengah yang setara dengan keduanya menimbulkan masalah: jika definisi lain, pertanyaan berulang tanpa akhir atau berputar; jika bukan definisi, bagaimana ia lebih dikenal daripada yang esensial? Karena itu definisi diperoleh dengan jalan lain, yakni penyusunan. Pelajarannya: tidak semua pengetahuan berbentuk pembuktian; memahami makna mendahului membuktikan klaim, dan mencampur keduanya melahirkan lingkaran."
+   },
+   {
+    "arabic_phrase": "وَأَيْضًا فَإِنَّ الْحَدَّ لَا يُكْتَسَبُ بِالْقِسْمَةِ",
+    "heading": "Pembagian membantu, bukan menghasilkan definisi",
+    "explanation": "Pembagian meletakkan bagian-bagian, tetapi tidak dengan sendirinya menentukan bagian mana yang masuk definisi. Mengistitsnakan lawan bagian menjelaskan sesuatu dengan yang semisal atau lebih samar. Meski begitu, pembagian tetap membantu, terutama jika dengan yang esensial. Dalam belajar, membuat peta kategori berguna, tetapi peta tidak menggantikan pemahaman hakikat tiap kategori dan alasan pembedanya."
+   },
+   {
+    "arabic_phrase": "لَكِنَّ الْحَدَّ يُقْتَنَصُ بِالتَّرْكِيبِ",
+    "heading": "Definisi diburu dengan penyusunan",
+    "explanation": "Definisi disusun dengan mengambil predikat-predikat penegak individu dari genusnya, mengurutkan yang pertama dan kedua, hingga setara dengan yang didefinisikan dalam pembebanan dan makna. Ia tidak dituntut ringkas; genus terdekat dan semua pembeda esensial harus didatangkan, sebab meninggalkan sebagian pembeda berarti meninggalkan sebagian zat. Ini latihan ketelitian yang baik sebelum memakai istilah besar dalam argumen."
+   },
+   {
+    "arabic_phrase": "وَلَا يَجُوزُ تَعْرِيفُ الشَّيْءِ بِمَا هُوَ أَخْفَى مِنْهُ",
+    "heading": "Larangan mendefinisikan dengan yang lebih samar",
+    "explanation": "Sesuatu tidak boleh didefinisikan dengan yang lebih samar, yang semisal dalam kejelasan dan kesamaran, atau yang hanya dikenal melaluinya. Definisi harus lebih jelas daripada yang didefinisikan dan menegakkan gambaran yang setara dalam jiwa. Kaidah ini sangat praktis untuk menulis dan mengajar: jika penjelasan lebih membingungkan daripada istilah, penjelasan itu gagal, sekalipun terdengar ilmiah."
+   },
+   {
+    "arabic_phrase": "الْجَوْهَرُ: هُوَ مَا وُجُودُ ذَاتِهِ لَيْسَ فِي مَوْضُوعٍ",
+    "heading": "Jauhar dan kuantitas dalam sepuluh kategori",
+    "explanation": "Jauhar keberadaan zatnya tidak dalam subjek yang tegak tanpanya, sedangkan kuantitas menerima kesetaraan, ketidaksamaan, dan keterbagian. Kuantitas terhubung mempunyai batas bersama bagi bagian-bagiannya, seperti titik bagi garis; yang terpisah seperti bilangan. Garis, permukaan, dan tubuh dibedakan menurut arah pembagiannya, tempat adalah permukaan batin yang meliputi, dan zaman ukuran gerak yang bagian-bagiannya tidak ada bersama. Ini peta kategori klasik untuk menata predikat."
+   }
+  ],
+  "benefits": [
+   "Menghormati batas bidang ilmu dan jembatan antar-bidang yang sah.",
+   "Membedakan memahami makna dan membuktikan klaim.",
+   "Memakai pembagian sebagai peta, bukan pengganti pemahaman.",
+   "Menyusun definisi dari genus terdekat dan pembeda esensial.",
+   "Menolak definisi yang lebih samar daripada istilahnya.",
+   "Mengenal jauhar dan kuantitas sebagai awal sepuluh kategori.",
+   "Melatih ketelitian istilah sebelum berargumen tentang hal besar."
+  ],
+  "youth_application": [
+   "Anak muda dapat berlatih mendefinisikan istilah yang sering dipakai: adil, bebas, sukses, atau moderat. Tanyakan genus terdekatnya dan pembeda esensialnya, lalu uji apakah definisi itu setara dalam cakupan dan makna, atau hanya slogan yang lebih samar daripada istilahnya. Latihan ini menolong menulis esai, berdiskusi, dan membaca janji-janji besar dengan kepala dingin. Definisi yang jernih tidak menyelesaikan semua perbedaan, tetapi membuat perbedaan itu dapat dibicarakan dengan jujur.",
+   "Akhirnya, ibnu Sina: Logika mengajak pembaca memeriksa dirinya sendiri sebelum menilai orang lain. Setiap aliran yang dibahas lahir dari usaha menjawab pertanyaan besar dengan sungguh-sungguh, dan sebagian kekeliruannya bermula dari kepedulian yang benar tetapi ditarik terlalu jauh, misalnya menjaga tauhid, keadilan Tuhan, atau kesucian agama. Mengenali niat awal yang baik itu tidak berarti menyetujui kesimpulannya, tetapi membantu pembaca bersikap manusiawi: tegas pada gagasan yang diyakini keliru, lembut kepada orangnya, dan selalu terbuka untuk mengoreksi pemahaman sendiri bila dalil yang lebih kuat tampak."
+  ],
+  "misconceptions": "Jangan mengira definisi yang ringkas selalu lebih baik; teks justru tidak memperhatikan keringkasan dan menuntut semua pembeda esensial. Juga jangan mengira tidak adanya burhan atas definisi berarti definisi bebas semaunya; ia diburu dengan penyusunan dan diuji kesetaraannya. Sepuluh kategori adalah peta predikat klasik, bukan daftar benda modern, dan istilah jauhar serta kuantitas perlu dibaca dalam kerangka itu. Contoh manusia yang berbicara dalam teks adalah contoh klasik untuk pembeda esensial, bukan penilaian atas martabat manusia yang tidak dapat berbicara; pembaca masa kini perlu membedakan fungsi contoh dalam logika dari penilaian akhlak atas pribadi. Ketelitian seperti ini menjaga kita menghargai warisan pemikiran tanpa memaksakan contoh zamannya kepada manusia hari ini secara tidak adil.",
+  "references": [
+   "Al-Milal wan Nihal asy-Syahrastani, edisi Muassasah al-Halabi via OpenITI/Syamilah 11812",
+   "al-Ghazali, Tahafut al-Falasifah — rujukan pembanding klasik untuk kritik atas filsafat Ibnu Sina.",
+   "Ibnu Rusyd, Tahafut at-Tahafut — rujukan pembanding klasik untuk jawaban atas kritik al-Ghazali."
+  ]
+ },
+ "lessons_for_youth": [
+  "Uji definisi istilah besar sebelum memakainya dalam argumen.",
+  "Jangan menjelaskan istilah dengan kata yang lebih samar.",
+  "Hormati batas bidang ilmu saat berpindah topik.",
+  "Pakai peta kategori untuk belajar, bukan menggantikan pemahaman.",
+  "Bedakan memahami makna dan membuktikan klaim."
+ ],
+ "reflection_questions": [
+  "Mengapa tidak ada burhan atas definisi?",
+  "Bagaimana definisi diburu dengan penyusunan?",
+  "Apa dua kesetaraan yang dituntut dalam definisi?"
+ ],
+ "quotation_audit": [
+  {
+   "type": "Kutipan dalam matn",
+   "text_in_matn": "Tidak ada ayat Al-Qur'an atau hadis yang dikutip secara eksplisit dalam unit ini",
+   "attribution_in_matn": "Tidak ada ayat Al-Qur'an atau hadis yang dikutip secara eksplisit dalam unit ini",
+   "source_found": "Pendapat yang dinisbatkan kepada tokoh atau golongan adalah laporan asy-Syahrastani dalam pemetaannya; nisbat itu perlu dicek ke karya tokoh bersangkutan dan belum tentu pengakuan mereka sendiri.",
+   "grading_or_status": "Tidak ada kutipan eksplisit",
+   "wording_note": "Pendapat yang dinisbatkan kepada tokoh atau golongan adalah laporan asy-Syahrastani dalam pemetaannya; nisbat itu perlu dicek ke karya tokoh bersangkutan dan belum tentu pengakuan mereka sendiri."
+  }
+ ],
+ "source_name": "Al-Milal wan Nihal asy-Syahrastani, edisi Muassasah al-Halabi 3 jilid via OpenITI (Syamilah 11812)",
+ "source_url": "https://raw.githubusercontent.com/OpenITI/0550AH/pre-clean/data/0548Shahrastani/0548Shahrastani.MilalWaNihal/0548Shahrastani.MilalWaNihal.Shamela0011812-ara1.mARkdown",
+ "source_audit": {
+  "text_basis": "Teks dasar adalah Al-Milal wan Nihal asy-Syahrastani edisi Muassasah al-Halabi tiga jilid via OpenITI (Syamilah 11812); aparat kritis, penanda halaman, dan nomor catatan kaki dibuang; harakat dilengkapi sendiri oleh penyusun draf; transliterasi sederhana mengikuti bunyi Arab berharakat; nisbat ajaran dan pendapat mengikuti laporan pengarang dalam pemetaan abad keenam Hijriah dan belum tentu merupakan pengakuan golongan atau tokoh itu sendiri pada masa kini. Koreksi huruf rusak: «المحولات» dibaca الْمَحْمُولَات, «الشطح» dibaca السَّطْح pada dua tempat. [Perbaikan audit batch22 2026-12-30: skema diselaraskan templat matn Talbis Iblis (33 kunci), reflection_questions dipangkas 5 menjadi 3, quotation_audit dan source_audit dipetakan ke bentuk templat, rujukan Wikipedia diganti rujukan klasik bernama, pagar polemik ditegaskan, syarah di bawah minimum validator dilengkapi.]",
+  "shamela_role": "Teks dasar edisi Muassasah al-Halabi 3 jilid via OpenITI berkas Syamilah 11812; metadata OpenITI tidak mencatat nama muhaqqiq (EdEDITOR NODATA), aparat dan catatan edisi modern tidak disalin.",
+  "rights": "Matn asy-Syahrastani (w. 548 H) domain publik; aparat/catatan tahqiq modern tidak disalin, terjemahan dan syarah tulisan baru proyek, harakat editorial proyek belum terkolasi ahli.",
+  "original_writing": "Terjemahan dan syarah tulisan baru proyek.",
+  "shamela_urls": [
+   "http://shamela.ws/index.php/book/11812"
+  ]
+ },
+ "rights_status": "Matn asy-Syahrastani (w. 548 H) domain publik; aparat/catatan tahqiq modern tidak disalin, terjemahan dan syarah tulisan baru proyek, harakat editorial proyek belum terkolasi ahli.",
+ "quality_label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "status": "Dapat dibaca",
+ "translation_license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+ "fasal_number": 1,
+ "fasal_title_arabic": "الْمِلَلُ وَالنِّحَلُ",
+ "fasal_title_id": "Al-Milal wan Nihal",
+ "section_label": "Unit",
+ "author": "asy-Syahrastani",
+ "license": "Menunggu keputusan proyek",
+ "meta_description": "Unit ini melanjutkan logika Ibnu Sina dari premis primer dan kesesuaian premis menuju cara memperoleh definisi dan awal sepuluh kategori. Definisi tidak dibukti",
+ "mode_key": "al-milal-wan-nihal-mode",
+ "done_key": "al-milal-wan-nihal-done"
+}

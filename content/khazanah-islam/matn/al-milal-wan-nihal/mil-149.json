@@ -1,0 +1,179 @@
+{
+ "id": "mil-149",
+ "slug": "mil-149",
+ "page_slug": "mil-149",
+ "unit_number": 149,
+ "title": "Unit 149 — Ibnu Sina: Logika (lanjutan)",
+ "title_id": "Unit 149 — Ibnu Sina: Logika (lanjutan)",
+ "collection": "Khazanah Islam",
+ "author_name": "asy-Syahrastani",
+ "book": "Al-Milal wan Nihal",
+ "book_slug": "al-milal-wan-nihal",
+ "intro": "Unit ini melanjutkan logika Ibnu Sina dari arah-arah pembebanan niscaya dan hubungan antar-modalitas menuju pembalikan proposisi dan pembahasan kias. Premis, term tengah, ujung mayor dan minor, tiga bentuk kias beserta syaratnya, dan kias syarat diuraikan ringkas. Bacalah sebagai laporan asy-Syahrastani abad keenam Hijriah atas jalan Ibnu Sina, dinilai adil dalam konteks sejarah pemikiran, dan tidak dijadikan dasar menghakimi orang atau golongan masa kini.",
+ "arabic_vocalized": [
+  "وَالثَّالِثُ: أَنْ يَكُونَ الْحَمْلُ دَائِمًا مَا دَامَتْ ذَاتُ الْمَوْضُوعِ مَوْصُوفَةً بِالصِّفَةِ الَّتِي جُعِلَتْ مَوْضُوعَةً مَعَهَا.",
+  "وَالرَّابِعُ: أَنْ يَكُونَ الْحَمْلُ مَوْجُودًا، وَلَيْسَ لَهُ ضَرُورَةٌ بِلَا هَذَا الشَّرْطِ.",
+  "وَالْخَامِسُ: أَنْ تَكُونَ الضَّرُورَةُ وَقْتًا مَا مُعَيَّنًا لَا بُدَّ مِنْهُ.",
+  "وَالسَّادِسُ: أَنْ تَكُونَ الضَّرُورَةُ وَقْتًا مَا غَيْرَ مُعَيَّنٍ.",
+  "ثُمَّ إِنَّ ذَوَاتِ الْجِهَةِ قَدْ تَتَلَازَمُ طَرْدًا وَعَكْسًا، وَقَدْ لَا تَتَلَازَمُ، فَوَاجِبٌ أَنْ يُوجَدَ يَلْزَمُهُ، مُمْتَنِعٌ أَنْ لَا يُوجَدَ، وَلَيْسَ يُمْكِنُ بِالْمَعْنَى الْعَامِّيِّ أَنْ لَا يُوجَدَ، وَنَقَائِضُ هَذِهِ مُتَعَاكِسَةٌ وَقِسْ عَلَيْهِ سَائِرَ الطَّبَقَاتِ. وَكُلُّ قَضِيَّةٍ فَإِمَّا ضَرُورِيَّةٌ، وَإِمَّا مُمْكِنَةٌ، وَإِمَّا مُطْلَقَةٌ.",
+  "فَالضَّرُورِيَّةُ مِثْلُ قَوْلِنَا: كُلُّ ب أ بِالضَّرُورَةِ؛ أَيْ كُلُّ وَاحِدٍ مِمَّا يُوصَفُ بِأَنَّهُ ب، دَائِمًا، أَوْ غَيْرَ دَائِمٍ، فَذَلِكَ الشَّيْءُ دَائِمًا مَا دَامَتْ عَيْنُ ذَاتِهِ مَوْجُودَةً يُوصَفُ بِأَنَّهُ أ.",
+  "وَالْمُمْكِنَةُ: هِيَ الَّتِي حُكْمُهَا مِنْ إِيجَابٍ أَوْ سَلْبٍ غَيْرُ ضَرُورِيٍّ.",
+  "وَالْمُطْلَقَةُ فِيهَا رَأْيَانِ، أَحَدُهُمَا: أَنَّهَا الَّتِي لَمْ يُذْكَرْ فِيهَا جِهَةُ ضَرُورَةٍ لِلْحُكْمِ أَوْ إِمْكَانٍ لِلْحُكْمِ بَلْ أُطْلِقَ إِطْلَاقًا. وَالثَّانِي: مَا يَكُونُ الْحُكْمُ فِيهَا مَوْجُودًا لَا دَائِمًا بَلْ وَقْتًا مَا، وَذَلِكَ الْوَقْتُ إِمَّا مَا دَامَ الْمَوْضُوعُ مَوْصُوفًا بِمَا وُصِفَ بِهِ، أَوْ مَا دَامَ الْمَحْمُولُ مَحْكُومًا بِهِ، أَوْ فِي وَقْتٍ مُعَيَّنٍ ضَرُورِيٍّ، أَوْ فِي وَقْتٍ ضَرُورِيٍّ غَيْرِ مُعَيَّنٍ.",
+  "وَأَمَّا الْعَكْسُ فَهُوَ تَصْيِيرُ الْمَوْضُوعِ مَحْمُولًا، وَالْمَحْمُولِ مَوْضُوعًا مَعَ بَقَاءِ السَّلْبِ وَالْإِيجَابِ بِحَالِهِ، وَالصِّدْقِ وَالْكَذِبِ بِحَالِهِ.",
+  "وَالسَّالِبَةُ الْكُلِّيَّةُ تَنْعَكِسُ مِثْلَ نَفْسِهَا، وَأَمَّا السَّالِبَةُ الْجُزْئِيَّةُ فَلَا تَنْعَكِسُ.",
+  "وَالْمُوجَبَةُ الْكُلِّيَّةُ تَنْعَكِسُ مُوجَبَةً جُزْئِيَّةً، وَالْمُوجَبَةُ الْجُزْئِيَّةُ تَنْعَكِسُ مِثْلَ نَفْسِهَا.",
+  "فِي الْقِيَاسِ وَمَبَادِئِهِ وَأَشْكَالِهِ وَنَتَائِجِهِ:",
+  "الْمُقَدِّمَةُ قَوْلٌ يُوجِبُ شَيْئًا لِشَيْءٍ، أَوْ يَسْلُبُ شَيْئًا عَنْ شَيْءٍ: جُعِلَتْ جُزْءَ قِيَاسٍ. وَالْحَدُّ مَا تَنْحَلُّ إِلَيْهِ الْمُقَدِّمَةُ مِنْ جِهَةِ مَا هِيَ مُقَدِّمَةٌ. وَالْقِيَاسُ: هُوَ قَوْلٌ مُؤَلَّفٌ مِنْ أَقْوَالٍ إِذَا وُضِعَتْ لَزِمَ عَنْهَا بِذَاتِهَا قَوْلٌ آخَرُ غَيْرُهَا اضْطِرَارًا. وَإِذَا كَانَ بَيِّنًا لُزُومُهُ يُسَمَّى قِيَاسًا كَامِلًا، وَإِذَا احْتَاجَ إِلَى بَيَانٍ فَهُوَ غَيْرُ كَامِلٍ.",
+  "وَالْقِيَاسُ يَنْقَسِمُ إِلَى اقْتِرَانِيٍّ، وَاسْتِثْنَائِيٍّ، وَالِاقْتِرَانِيُّ أَنْ يَكُونَ مَا يَلْزَمُهُ لَيْسَ هُوَ وَلَا نَقِيضُهُ مَقُولًا فِيهِ بِالْفِعْلِ بِوَجْهٍ مَا، وَالِاسْتِثْنَائِيُّ أَنْ يَكُونَ مَا يَلْزَمُهُ هُوَ أَوْ نَقِيضُهُ مَقُولًا فِيهِ بِالْفِعْلِ.",
+  "وَالِاقْتِرَانِيُّ إِنَّمَا يَكُونُ عَنْ مُقَدِّمَتَيْنِ تَشْتَرِكَانِ فِي حَدٍّ وَتَفْتَرِقَانِ فِي حَدَّيْنِ، فَتَكُونُ الْحُدُودُ ثَلَاثَةً، وَمِنْ شَأْنِ الْمُشْتَرَكِ فِيهِ أَنْ يَزُولَ عَنِ الْوَسَطِ وَيَرْبِطَ مَا بَيْنَ الْحَدَّيْنِ الْآخَرَيْنِ، فَيَكُونُ ذَلِكَ هُوَ اللَّازِمَ وَيُسَمَّى نَتِيجَةً، فَالْمُكَرَّرُ يُسَمَّى حَدًّا أَوْسَطَ، وَالْبَاقِيَانِ طَرَفَيْنِ، وَالَّذِي يُرِيدُ أَنْ يَصِيرَ مَحْمُولَ اللَّازِمِ يُسَمَّى الطَّرَفَ الْأَكْبَرَ، وَالَّذِي يُرِيدُ أَنْ يَكُونَ مَوْضُوعَ اللَّازِمِ يُسَمَّى الطَّرَفَ الْأَصْغَرَ،",
+  "وَالْمُقَدِّمَةُ الَّتِي فِيهَا الطَّرَفُ الْأَكْبَرُ تُسَمَّى الْكُبْرَى، وَالَّتِي فِيهَا الطَّرَفُ الْأَصْغَرُ تُسَمَّى الصُّغْرَى، وَتَأْلِيفُ الصُّغْرَى وَالْكُبْرَى يُسَمَّى قَرِينَةً، وَهَيْئَةُ الِاقْتِرَانِ تُسَمَّى شَكْلًا، وَالْقَرِينَةُ الَّتِي يَلْزَمُ عَنْهَا لِذَاتِهَا قَوْلٌ آخَرُ تُسَمَّى قِيَاسًا، وَاللَّازِمُ مَا دَامَ لَمْ يَلْزَمْ بَعْدُ بَلْ يُسَاقُ إِلَيْهِ الْقِيَاسُ يُسَمَّى مَطْلُوبًا، وَإِذَا لَزِمَ يُسَمَّى نَتِيجَةً.",
+  "وَالْحَدُّ الْأَوْسَطُ إِنْ كَانَ مَحْمُولًا فِي مُقَدِّمَةٍ وَمَوْضُوعًا فِي الْأُخْرَى يُسَمَّى ذَلِكَ الِاقْتِرَانُ شَكْلًا أَوَّلًا، وَإِنْ كَانَ مَحْمُولًا فِيهِمَا يُسَمَّى شَكْلًا ثَانِيًا، وَإِنْ كَانَ مَوْضُوعًا فِيهِمَا يُسَمَّى شَكْلًا ثَالِثًا. وَتَشْتَرِكُ الْأَشْكَالُ كُلُّهَا فِي أَنَّهُ لَا قِيَاسَ عَنْ جُزْئِيَّتَيْنِ، وَتَشْتَرِكُ مَا خَلَا الْكَائِنَةَ عَنِ الْمُمْكِنَاتِ فِي أَنَّهُ لَا قِيَاسَ عَنْ سَالِبَتَيْنِ، وَلَا عَنْ صُغْرَى سَالِبَةٍ كُبْرَاهَا جُزْئِيَّةٌ. وَالنَّتِيجَةُ تَتْبَعُ أَخَسَّ الْمُقَدِّمَتَيْنِ فِي الْكَمِّ وَالْكَيْفِ.",
+  "وَشَرِيطَةُ الشَّكْلِ الْأَوَّلِ أَنْ تَكُونَ كُبْرَاهُ كُلِّيَّةً، وَصُغْرَاهُ مُوجَبَةً. وَشَرِيطَةُ الشَّكْلِ الثَّانِي أَنْ تَكُونَ الْكُبْرَى فِيهِ كُلِّيَّةً، وَإِحْدَى الْمُقَدِّمَتَيْنِ مُخَالِفَةً لِلْأُخْرَى فِي الْكَيْفِ، وَلَا يُنْتِجُ إِذَا كَانَتِ الْمُقَدِّمَتَانِ مُمْكِنَتَيْنِ أَوْ مُطْلَقَتَيْنِ الْإِطْلَاقَ الَّذِي لَا يَنْعَكِسُ عَلَى نَفْسِهِ كِلْتَيْهِمَا، وَشَرِيطَةُ الشَّكْلِ الثَّالِثِ أَنْ تَكُونَ الصُّغْرَى مُوجَبَةً، ثُمَّ لَا بُدَّ مِنْ كُلِّيَّةٍ فِي كُلِّ شَكْلٍ. وَلْيُرْجَعْ فِي الْمُخْتَلِطَاتِ إِلَى تَصَانِيفِهِ.",
+  "وَأَمَّا الْقِيَاسَاتُ الشَّرْطِيَّةُ بِقَضَايَاهَا: فَاعْلَمْ أَنَّ الْإِيجَابَ وَالسَّلْبَ لَيْسَ يَخْتَصُّ بِالْحَمْلِيَّاتِ، بَلْ وَفِي الِاتِّصَالِ وَالِانْفِصَالِ، فَإِنَّهُ كَمَا أَنَّ الدَّلَالَةَ عَلَى وُجُودِ الْحَمْلِ إِيجَابٌ فِي الْحَمْلِ، كَذَلِكَ الدَّلَالَةُ عَلَى وُجُودِ الِاتِّصَالِ إِيجَابٌ فِي الْمُتَّصِلِ، وَالدَّلَالَةُ عَلَى وُجُودِ الِانْفِصَالِ فِي إِيجَابٍ فِي الْمُنْفَصِلِ، وَكَذَلِكَ السَّلْبُ، وَكُلُّ سَلْبٍ فَهُوَ إِبْطَالُ الْإِيجَابِ وَرَفْعُهُ. وَكَذَلِكَ يَجْرِي فِيهِمَا الْحَصْرُ وَالْإِهْمَالُ. وَقَدْ تَكُونُ الْقَضَايَا كَثِيرَةً وَالْمُقَدِّمَةُ وَاحِدَةً.",
+  "وَالِاقْتِرَانُ مِنَ الْمُتَّصِلَاتِ أَنْ يُجْعَلَ مُقَدَّمُ أَحَدِهِمَا تَالِيَ الْآخَرِ، فَيَشْتَرِكَانِ فِي التَّالِي، أَوْ يَشْتَرِكَانِ فِي الْمُقَدَّمِ، وَذَلِكَ عَلَى قِيَاسِ الْأَشْكَالِ الْحَمْلِيَّةِ، وَالشَّرَائِطُ فِيهَا وَاحِدَةٌ، وَالنَّتِيجَةُ شَرْطِيَّةٌ تَحْصُلُ مِنِ اجْتِمَاعِ الْمُقَدَّمِ وَالتَّالِي اللَّذَيْنِ هُمَا كَالطَّرَفَيْنِ. وَالِاقْتِرَانِيَّاتُ مِنَ الْمُنْفَصِلَاتِ فَلَا تَكُونُ فِي جُزْءٍ تَامٍّ بَلْ تَكُونُ فِي جُزْءٍ غَيْرِ تَامٍّ، وَهُوَ جُزْءٌ تَالٍ أَوْ مُقَدَّمٌ."
+ ],
+ "indonesian": [
+  "Ketiga: pembebanan itu selalu selama zat subjek disifati dengan sifat yang dijadikan subjek bersamanya.",
+  "Keempat: pembebanan itu ada, dan ia tidak mempunyai keniscayaan tanpa syarat ini.",
+  "Kelima: keniscayaan itu pada waktu tertentu yang pasti.",
+  "Keenam: keniscayaan itu pada waktu yang tidak tertentu.",
+  "Kemudian yang mempunyai modalitas kadang saling melazimi secara bolak-balik, dan kadang tidak saling melazimi. Wajib ada melaziminya mustahil tidak ada, dan tidak mungkin dengan makna umum tidak ada; kontradiksi-kontradiksi ini saling berbalik, dan kiaskanlah atasnya tingkatan-tingkatan yang lain. Setiap proposisi entah niscaya, entah mungkin, entah mutlak.",
+  "Niscaya seperti ucapan kita: Setiap B adalah A dengan keniscayaan; yakni setiap satu dari yang disifati bahwa ia B, selalu atau tidak selalu, maka sesuatu itu selalu, selama entitas zatnya ada, disifati bahwa ia A.",
+  "Mungkin adalah yang hukumnya, dari penetapan atau penafian, tidak niscaya.",
+  "Mutlak padanya ada dua pendapat. Pertama: ia yang tidak disebutkan padanya modalitas keniscayaan bagi hukum atau kemungkinan bagi hukum, melainkan dimutlakkan. Kedua: yang hukum padanya ada tidak selalu, melainkan pada suatu waktu; waktu itu entah selama subjek disifati dengan apa yang ia disifati dengannya, atau selama predikat dihukumi dengannya, atau pada waktu tertentu yang niscaya, atau pada waktu niscaya yang tidak tertentu.",
+  "Adapun pembalikan ('aks) adalah menjadikan subjek predikat dan predikat subjek, dengan tetapnya penafian dan penetapan pada keadaannya, serta kebenaran dan kedustaan pada keadaannya.",
+  "Negatif universal berbalik seperti dirinya; adapun negatif partikular tidak berbalik.",
+  "Positif universal berbalik menjadi positif partikular; positif partikular berbalik seperti dirinya.",
+  "Tentang kias, prinsip-prinsipnya, bentuk-bentuknya, dan hasil-hasilnya:",
+  "Premis adalah ucapan yang mewajibkan sesuatu bagi sesuatu atau menafikan sesuatu dari sesuatu, dijadikan bagian kias. Term adalah apa yang premis terurai kepadanya dari segi ia premis. Kias adalah ucapan yang tersusun dari ucapan-ucapan yang jika diletakkan, lahir darinya dengan sendirinya ucapan lain selainnya secara terpaksa. Jika kelazimannya jelas, ia disebut kias sempurna; jika memerlukan penjelasan, ia tidak sempurna.",
+  "Kias terbagi menjadi konjungtif (iqtirani) dan eksklusif/istitsna'i. Konjungtif adalah yang kelazimannya bukan ia dan bukan kontradiksinya yang dikatakan padanya secara aktual dengan suatu arah. Istitsna'i adalah yang kelazimannya adalah ia atau kontradiksinya yang dikatakan padanya secara aktual.",
+  "Konjungtif hanya ada dari dua premis yang bersekutu dalam satu term dan berbeda dalam dua term, maka term menjadi tiga. Term yang bersekutu sepatutnya hilang dari tengah dan mengikat antara dua term lain; itulah kelaziman dan disebut hasil. Yang diulang disebut term tengah; dua yang tersisa adalah dua ujung. Yang hendak menjadi predikat kelaziman disebut ujung mayor; yang hendak menjadi subjek kelaziman disebut ujung minor.",
+  "Premis yang padanya ujung mayor disebut mayor (kubra); yang padanya ujung minor disebut minor (shughra). Susunan minor dan mayor disebut pasangan (qarinah); rupa penggabungan disebut bentuk (syakl). Pasangan yang darinya dengan sendirinya lahir ucapan lain disebut kias. Kelaziman, selama belum lahir melainkan kias diarahkan kepadanya, disebut yang dicari (mathlub); jika telah lahir, disebut hasil (natijah).",
+  "Term tengah, jika ia predikat dalam satu premis dan subjek dalam yang lain, penggabungan itu disebut bentuk pertama. Jika ia predikat pada keduanya, disebut bentuk kedua. Jika ia subjek pada keduanya, disebut bentuk ketiga. Semua bentuk bersekutu bahwa tidak ada kias dari dua partikular; dan bersekutu, selain yang terbentuk dari kemungkinan-kemungkinan, bahwa tidak ada kias dari dua negatif, dan tidak dari minor negatif yang mayornya partikular. Hasil mengikuti yang lebih rendah dari dua premis dalam kuantitas dan kualitas.",
+  "Syarat bentuk pertama adalah mayornya universal dan minornya positif. Syarat bentuk kedua adalah mayor padanya universal dan salah satu dari dua premis berbeda dari yang lain dalam kualitas; ia tidak menghasilkan jika dua premis mungkin atau mutlak dengan kemutlakan yang tidak berbalik atas dirinya, keduanya. Syarat bentuk ketiga adalah minornya positif; kemudian pasti ada universal dalam setiap bentuk. Hendaklah kembali dalam campuran-campuran kepada karya-karyanya.",
+  "Adapun kias-kias syarat dengan proposisi-proposisinya: ketahuilah penetapan dan penafian tidak khusus bagi kategoris, melainkan juga dalam keterhubungan dan keterpisahan. Sebagaimana penunjukan atas keberadaan pembebanan adalah penetapan dalam pembebanan, demikian pula penunjukan atas keberadaan keterhubungan adalah penetapan dalam terhubung, dan penunjukan atas keberadaan keterpisahan adalah penetapan dalam terpisah. Demikian pula penafian; setiap penafian adalah pembatalan penetapan dan pengangkatannya. Demikian pula berlaku pada keduanya pembatasan dan ketidaktentuan. Kadang proposisi banyak dan premis satu.",
+  "Penggabungan dari yang terhubung adalah menjadikan anteseden salah satu keduanya konsekuen yang lain, lalu keduanya bersekutu dalam konsekuen, atau bersekutu dalam anteseden; itu menurut kias bentuk-bentuk kategoris, dan syarat-syarat padanya satu. Hasilnya syarat yang diperoleh dari berkumpulnya anteseden dan konsekuen yang keduanya seperti dua ujung. Konjungtif-konjungtif dari yang terpisah tidak ada dalam bagian sempurna, melainkan dalam bagian tidak sempurna, yaitu bagian konsekuen atau anteseden."
+ ],
+ "transliteration": [
+  "waltsaalitsu: an yakuwna alhamlu daimana ma damat dzatu almawdhuw'i mawshuwfahan bialshifahi alatiy ju'ilat mawdhuw'ahan ma'aha.",
+  "walraabi'u: an yakuwna alhamlu mawjuwdana walaysa lahu dharuwrahun bila hadza alsyarthi.",
+  "walkhamisu: an takuwna aldharuwrahu waqtana ma mu'ayanana la buda minhu.",
+  "walsaadisu: an takuwna aldharuwrahu waqtana ma ghayra mu'ayanin.",
+  "tsuma ina dzawati aljihahi qad tatalazamu thardana wa'aksana waqad la tatalazamu fawajibun an yuwjada yalzamuhu mumtani'un an la yuwjada walaysa yumkinu bialma'na al'amiyi an la yuwjada wanaqaidhu hadzihi muta'akisahun waqis 'alayhi saira althabaqati. wakulu qadhiyahin faimaa dharuwriyahun waimaa mumkinahun waimaa muthlaqahun.",
+  "faldharuwriyahu mitslu qawlina: kulu b a bialdharuwrahi ay kulu wahidin mimaa yuwshafu bianahu b daimana aw ghayra daimin fadzalika alsyay'u daimana ma damat 'aynu dzatihi mawjuwdahan yuwshafu bianahu a.",
+  "walmumkinahu: hiya alatiy hukmuha min iyjabin aw salbin ghayru dharuwriyinn.",
+  "walmuthlaqahu fiyha rayani ahaduhuma: anaha alatiy lam yudzkar fiyha jihahu dharuwrahin lilhukmi aw imkanin lilhukmi bal authliqa ithlaqana. waltsaaniy: ma yakuwnu alhukmu fiyha mawjuwdana la daimana bal waqtana ma wadzalika alwaqtu imaa ma dama almawdhuw'u mawshuwfana bima wushifa bihi aw ma dama almahmuwlu mahkuwmana bihi aw fiy waqtin mu'ayanin dharuwriyinn aw fiy waqtin dharuwriyinn ghayri mu'ayanin.",
+  "waamaa al'aksu fahuwa tashyiyru almawdhuw'i mahmuwlana walmahmuwli mawdhuw'ana ma'a baqa'i alsalbi waliyjabi bihalihi walshidqi walkadzibi bihalihi.",
+  "walsaalibahu alkuliyahu tan'akisu mitsla nafsiha waamaa alsaalibahu aljuziyahu fala tan'akisu.",
+  "walmuwjabahu alkuliyahu tan'akisu muwjabahan juziyahan walmuwjabahu aljuziyahu tan'akisu mitsla nafsiha.",
+  "fiy alqiyasi wamabadiihi waasykalihi wanataijihi:",
+  "almuqadimahu qawlun yuwjibu syayiana lisyay'in aw yaslubu syayiana 'an syay'in: ju'ilat juz'a qiyasin. walhadu ma tanhalu ilayhi almuqadimahu min jihahi ma hiya muqadimahun. walqiyasu: huwa qawlun mualafun min aqwalin idza wudhi'at lazima 'anha bidzatiha qawlun akharu ghayruha adhthirarana. waidza kana bayinana luzuwmuhu yusamaa qiyasana kamilana waidza ahtaja ila bayanin fahuwa ghayru kamilin.",
+  "walqiyasu yanqasimu ila aqtiraniyinn wastitsnaiyinn waliaqtiraniyu an yakuwna ma yalzamuhu laysa huwa wala naqiydhuhu maquwlana fiyhi bialfi'li biwajhin ma waliastitsnaiyu an yakuwna ma yalzamuhu huwa aw naqiydhuhu maquwlana fiyhi bialfi'li.",
+  "waliaqtiraniyu inama yakuwnu 'an muqadimatayni tasytarikani fiy hadinn wataftariqani fiy hadayni fatakuwnu alhuduwdu tsalatsahan wamin syani almusytaraki fiyhi an yazuwla 'ani alwasathi wayarbitha ma bayna alhadayni alakharayni fayakuwnu dzalika huwa allaazima wayusamaa natiyjahan falmukararu yusamaa hadanna awsatha walbaqiyani tharafayni waladziy yuriydu an yashiyra mahmuwla allaazimi yusamaa altharafa alakbara waladziy yuriydu an yakuwna mawdhuw'a allaazimi yusamaa altharafa alashghara",
+  "walmuqadimahu alatiy fiyha altharafu alakbaru tusamaa alkubra walatiy fiyha altharafu alashgharu tusamaa alshughra wataliyfu alshughra walkubra yusamaa qariynahan wahayiahu aliaqtirani tusamaa syaklana walqariynahu alatiy yalzamu 'anha lidzatiha qawlun akharu tusamaa qiyasana wallaazimu ma dama lam yalzam ba'du bal yusaqu ilayhi alqiyasu yusamaa mathluwbana waidza lazima yusamaa natiyjahan.",
+  "walhadu alawsathu in kana mahmuwlana fiy muqadimahin wamawdhuw'ana fiy alaukhra yusamaa dzalika aliaqtiranu syaklana awalana wain kana mahmuwlana fiyhima yusamaa syaklana tsaniyana wain kana mawdhuw'ana fiyhima yusamaa syaklana tsalitsana. watasytariku alasykalu kuluha fiy anahu la qiyasa 'an juziyatayni watasytariku ma khala alkainaha 'ani almumkinati fiy anahu la qiyasa 'an salibatayni wala 'an shughra salibahin kubraha juziyahun. walnatiyjahu tatba'u akhasa almuqadimatayni fiy alkami walkayfi.",
+  "wasyariythahu alsyakli alawali an takuwna kubrahu kuliyahan washughrahu muwjabahan. wasyariythahu alsyakli altsaaniy an takuwna alkubra fiyhi kuliyahan waihda almuqadimatayni mukhalifahan lilaukhra fiy alkayfi wala yuntiju idza kanati almuqadimatani mumkinatayni aw muthlaqatayni alithlaqa aladziy la yan'akisu 'ala nafsihi kiltayhima wasyariythahu alsyakli altsaalitsi an takuwna alshughra muwjabahan tsuma la buda min kuliyahin fiy kuli syaklin. walyurja' fiy almukhtalithati ila tashaniyfihi.",
+  "waamaa alqiyasatu alsyarthiyahu biqadhayaha: fa'lam ana aliyjaba walsalba laysa yakhtashu bialhamliyaati bal wafiy aliatishali walianfishali fainahu kama ana aldalalaha 'ala wujuwdi alhamli iyjabun fiy alhamli kadzalika aldalalahu 'ala wujuwdi aliatishali iyjabun fiy almutashili waldalalahu 'ala wujuwdi alianfishali fiy iyjabin fiy almunfashili wakadzalika alsalbu wakulu salbin fahuwa ibthalu aliyjabi waraf'uhu. wakadzalika yajriy fiyhima alhashru walihmalu. waqad takuwnu alqadhaya katsiyrahan walmuqadimahu wahidahan.",
+  "waliaqtiranu mina almutashilati an yuj'ala muqadamu ahadihima taliya alakhari fayasytarikani fiy altaaliy aw yasytarikani fiy almuqadami wadzalika 'ala qiyasi alasykali alhamliyahi walsyaraithu fiyha wahidahun walnatiyjahu syarthiyahun tahshulu mini ajtima'i almuqadami waltaaliy alladzayni huma kaltharafayni. waliaqtiraniyaatu mina almunfashilati fala takuwnu fiy juz'in taminn bal takuwnu fiy juz'in ghayri taminn wahuwa juz'un talin aw muqadamun."
+ ],
+ "syarah": {
+  "global_meaning": "Unit ini menuntaskan enam arah pembebanan niscaya, hubungan antar-modalitas, proposisi niscaya, mungkin, dan mutlak, lalu kaidah pembalikan proposisi. Sesudah itu masuk pembahasan kias: premis, term, kias konjungtif dan istitsna'i, term tengah, ujung mayor dan minor, premis mayor dan minor, pasangan, bentuk, yang dicari dan hasil. Tiga bentuk kias dibedakan menurut kedudukan term tengah, dengan syarat masing-masing dan kaidah umum seperti tidak ada kias dari dua partikular atau dua negatif. Terakhir, penetapan dan penafian juga berlaku pada keterhubungan dan keterpisahan dalam kias syarat.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "وَكُلُّ قَضِيَّةٍ فَإِمَّا ضَرُورِيَّةٌ، وَإِمَّا مُمْكِنَةٌ، وَإِمَّا مُطْلَقَةٌ",
+    "heading": "Niscaya, mungkin, dan mutlak",
+    "explanation": "Pembagian ini menata cara hukum proposisi berlaku: niscaya, mungkin yang hukumnya tidak niscaya, atau mutlak yang diperselisihkan maknanya antara tidak disebut modalitasnya dan berlaku pada suatu waktu. Ketelitian modalitas mencegah kita membaca klaim sesaat sebagai hukum abadi, atau hukum abadi sebagai kejadian sesaat. Dalam berita dan perdebatan, kata selalu, pernah, dan mungkin harus diperlakukan serius karena mengubah beban bukti yang dituntut."
+   },
+   {
+    "arabic_phrase": "وَأَمَّا الْعَكْسُ فَهُوَ تَصْيِيرُ الْمَوْضُوعِ مَحْمُولًا",
+    "heading": "Pembalikan proposisi dan batasnya",
+    "explanation": "Pembalikan menukar subjek dan predikat dengan menjaga penetapan atau penafian serta kebenaran. Negatif universal dan positif partikular berbalik seperti dirinya, positif universal hanya menjadi positif partikular, dan negatif partikular tidak berbalik. Ini mengingatkan bahwa hubungan tidak selalu simetris: semua A adalah B tidak berarti semua B adalah A. Kesalahan membalik hubungan sangat umum dalam generalisasi tentang golongan, profesi, dan sifat manusia."
+   },
+   {
+    "arabic_phrase": "وَالْقِيَاسُ: هُوَ قَوْلٌ مُؤَلَّفٌ مِنْ أَقْوَالٍ",
+    "heading": "Definisi kias dan kelaziman hasil",
+    "explanation": "Kias adalah susunan ucapan yang jika premis-premisnya diletakkan, lahir darinya dengan sendirinya ucapan lain secara terpaksa. Jika kelazimannya jelas ia sempurna, jika perlu penjelasan ia tidak sempurna. Definisi ini menekankan keharusan hubungan, bukan sekadar dua kalimat yang terdengar meyakinkan. Argumen yang baik harus menunjukkan mengapa hasil mengikuti premis, bukan melompat kepada kesimpulan yang disukai sejak awal."
+   },
+   {
+    "arabic_phrase": "فَالْمُكَرَّرُ يُسَمَّى حَدًّا أَوْسَطَ",
+    "heading": "Term tengah sebagai pengikat",
+    "explanation": "Dalam kias konjungtif, dua premis bersekutu dalam term tengah dan berbeda dalam dua term lain. Term tengah hilang dari hasil tetapi mengikat ujung mayor dan minor. Tanpa pengikat yang sama makna, argumen runtuh karena istilah bergeser di tengah jalan. Pelajaran praktisnya: periksa kata kunci yang diulang dalam argumen; apakah maknanya tetap sama pada kedua premis, atau diam-diam berubah?"
+   },
+   {
+    "arabic_phrase": "وَالنَّتِيجَةُ تَتْبَعُ أَخَسَّ الْمُقَدِّمَتَيْنِ فِي الْكَمِّ وَالْكَيْفِ",
+    "heading": "Hasil mengikuti premis yang lebih rendah",
+    "explanation": "Hasil tidak boleh lebih kuat daripada premis terlemah dalam kuantitas dan kualitas. Jika satu premis partikular, hasil tidak universal; jika satu negatif, hasil negatif. Kaidah ini mengekang keberanian menyimpulkan: bukti sebagian hanya menopang kesimpulan sebagian. Dalam kehidupan ilmiah dan bermedia, kerendahan hati menyimpulkan sesuai kadar bukti adalah tanda kejujuran, bukan kelemahan."
+   },
+   {
+    "arabic_phrase": "وَشَرِيطَةُ الشَّكْلِ الْأَوَّلِ أَنْ تَكُونَ كُبْرَاهُ كُلِّيَّةً، وَصُغْرَاهُ مُوجَبَةً",
+    "heading": "Syarat tiga bentuk kias",
+    "explanation": "Bentuk pertama mensyaratkan mayor universal dan minor positif; bentuk kedua mayor universal dan perbedaan kualitas; bentuk ketiga minor positif, dan setiap bentuk memerlukan universal. Syarat-syarat ini menunjukkan penalaran mempunyai disiplin bentuk, bukan hanya isi. Menguasai bentuk membantu mengenali argumen yang tampak logis tetapi sebenarnya tidak menghasilkan apa-apa, sekalipun premis-premisnya mungkin benar secara terpisah."
+   }
+  ],
+  "benefits": [
+   "Membedakan hukum niscaya, mungkin, dan mutlak dalam klaim.",
+   "Menghindari pembalikan hubungan semua A adalah B secara tergesa.",
+   "Menuntut kelaziman hasil dari premis, bukan lompatan kesimpulan.",
+   "Memeriksa kesamaan makna term tengah dalam argumen.",
+   "Menyimpulkan hanya sekuat premis terlemah yang menopangnya.",
+   "Mengenali syarat bentuk kias yang menghasilkan dan yang tidak.",
+   "Memahami penetapan dan penafian dalam proposisi syarat."
+  ],
+  "youth_application": [
+   "Bagi anak muda, kaidah hasil mengikuti premis yang lebih rendah sangat berguna menghadapi klaim besar dari bukti kecil. Satu pengalaman pribadi tidak menopang kesimpulan tentang semua orang; satu potongan video tidak membuktikan seluruh peristiwa. Biasakan bertanya apa premisnya, apa term pengikatnya, dan apakah kesimpulan melebihi bukti. Sikap ini membuat kita tidak mudah terprovokasi, lebih adil menilai orang, dan lebih percaya diri karena pendapat kita berdiri di atas dasar yang jelas."
+  ],
+  "misconceptions": "Jangan mengira semua susunan dua premis otomatis kias yang sah; teks memberi syarat bentuk dan melarang kias dari dua partikular atau dua negatif. Juga jangan membalik positif universal menjadi universal. Huruf B dan A dalam contoh adalah lambang logika, bukan nama orang atau golongan. Pembahasan campuran dirujuk pengarang kepada karya Ibnu Sina, sehingga ringkasan ini tidak lengkap untuk semua variasi modalitas. Pembaca yang ingin berlatih sebaiknya menuliskan contohnya sendiri dengan term yang jelas, menandai mayor, minor, dan term tengahnya, lalu memeriksa syarat bentuknya satu per satu sebelum menilai hasil yang diklaim. Latihan tertulis seperti itu jauh lebih bermanfaat daripada menghafal nama bentuk tanpa pernah menguji argumen nyata yang ditemui dalam bacaan dan percakapan sehari-hari. Pagar bacanya tetap sama: laporan pengarang abad ke-6 Hijriah ini adalah sejarah pemikiran, bukan takfir atau vonis atas pribadi dan komunitas masa kini, dan nisbat ajaran kepada suatu golongan belum tentu pengakuan golongan itu sendiri.",
+  "references": [
+   "Al-Milal wan Nihal asy-Syahrastani, edisi Muassasah al-Halabi via OpenITI/Syamilah 11812",
+   "al-Ghazali, Tahafut al-Falasifah — rujukan pembanding klasik untuk kritik atas filsafat Ibnu Sina.",
+   "Ibnu Rusyd, Tahafut at-Tahafut — rujukan pembanding klasik untuk jawaban atas kritik al-Ghazali."
+  ]
+ },
+ "lessons_for_youth": [
+  "Jangan menyimpulkan lebih kuat daripada bukti terlemahmu.",
+  "Periksa kata pengikat argumen agar maknanya tidak bergeser.",
+  "Ingat semua A adalah B tidak berarti semua B adalah A.",
+  "Bedakan klaim selalu, pernah, dan mungkin.",
+  "Tuntut alasan mengapa kesimpulan mengikuti premis."
+ ],
+ "reflection_questions": [
+  "Apa beda proposisi niscaya, mungkin, dan mutlak?",
+  "Proposisi apa saja yang berbalik seperti dirinya?",
+  "Apa peran term tengah dalam kias konjungtif?"
+ ],
+ "quotation_audit": [
+  {
+   "type": "Kutipan dalam matn",
+   "text_in_matn": "Tidak ada ayat Al-Qur'an atau hadis yang dikutip secara eksplisit dalam unit ini",
+   "attribution_in_matn": "Tidak ada ayat Al-Qur'an atau hadis yang dikutip secara eksplisit dalam unit ini",
+   "source_found": "Pendapat yang dinisbatkan kepada tokoh atau golongan adalah laporan asy-Syahrastani dalam pemetaannya; nisbat itu perlu dicek ke karya tokoh bersangkutan dan belum tentu pengakuan mereka sendiri.",
+   "grading_or_status": "Tidak ada kutipan eksplisit",
+   "wording_note": "Pendapat yang dinisbatkan kepada tokoh atau golongan adalah laporan asy-Syahrastani dalam pemetaannya; nisbat itu perlu dicek ke karya tokoh bersangkutan dan belum tentu pengakuan mereka sendiri."
+  }
+ ],
+ "source_name": "Al-Milal wan Nihal asy-Syahrastani, edisi Muassasah al-Halabi 3 jilid via OpenITI (Syamilah 11812)",
+ "source_url": "https://raw.githubusercontent.com/OpenITI/0550AH/pre-clean/data/0548Shahrastani/0548Shahrastani.MilalWaNihal/0548Shahrastani.MilalWaNihal.Shamela0011812-ara1.mARkdown",
+ "source_audit": {
+  "text_basis": "Teks dasar adalah Al-Milal wan Nihal asy-Syahrastani edisi Muassasah al-Halabi tiga jilid via OpenITI (Syamilah 11812); aparat kritis, penanda halaman, dan nomor catatan kaki dibuang; harakat dilengkapi sendiri oleh penyusun draf; transliterasi sederhana mengikuti bunyi Arab berharakat; nisbat ajaran dan pendapat mengikuti laporan pengarang dalam pemetaan abad keenam Hijriah dan belum tentu merupakan pengakuan golongan atau tokoh itu sendiri pada masa kini. Koreksi huruf rusak: «ابالضرورة» dibaca أ بِالضَّرُورَةِ, «محكموما» dibaca مَحْكُومًا, dan «يسمي» dibakukan menjadi يُسَمَّى. [Perbaikan audit batch22 2026-12-30: skema diselaraskan templat matn Talbis Iblis (33 kunci), reflection_questions dipangkas 5 menjadi 3, quotation_audit dan source_audit dipetakan ke bentuk templat, rujukan Wikipedia diganti rujukan klasik bernama, pagar polemik ditegaskan, syarah di bawah minimum validator dilengkapi.]",
+  "shamela_role": "Teks dasar edisi Muassasah al-Halabi 3 jilid via OpenITI berkas Syamilah 11812; metadata OpenITI tidak mencatat nama muhaqqiq (EdEDITOR NODATA), aparat dan catatan edisi modern tidak disalin.",
+  "rights": "Matn asy-Syahrastani (w. 548 H) domain publik; aparat/catatan tahqiq modern tidak disalin, terjemahan dan syarah tulisan baru proyek, harakat editorial proyek belum terkolasi ahli.",
+  "original_writing": "Terjemahan dan syarah tulisan baru proyek.",
+  "shamela_urls": [
+   "http://shamela.ws/index.php/book/11812"
+  ]
+ },
+ "rights_status": "Matn asy-Syahrastani (w. 548 H) domain publik; aparat/catatan tahqiq modern tidak disalin, terjemahan dan syarah tulisan baru proyek, harakat editorial proyek belum terkolasi ahli.",
+ "quality_label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "status": "Dapat dibaca",
+ "translation_license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+ "fasal_number": 1,
+ "fasal_title_arabic": "الْمِلَلُ وَالنِّحَلُ",
+ "fasal_title_id": "Al-Milal wan Nihal",
+ "section_label": "Unit",
+ "author": "asy-Syahrastani",
+ "license": "Menunggu keputusan proyek",
+ "meta_description": "Unit ini melanjutkan logika Ibnu Sina dari arah-arah pembebanan niscaya dan hubungan antar-modalitas menuju pembalikan proposisi dan pembahasan kias. Premis, te",
+ "mode_key": "al-milal-wan-nihal-mode",
+ "done_key": "al-milal-wan-nihal-done"
+}
