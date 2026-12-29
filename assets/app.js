@@ -2079,6 +2079,22 @@ const books = [
     "uploadOrder": 274,
     "readUrl": "baca/to-the-lighthouse.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "madilog",
+    "title": "Madilog",
+    "original": "Madilog",
+    "author": "Tan Malaka",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Berjalan — 1 unit dapat dibaca (Sejarah Madilog dan sebagian besar Pendahuluan, 104 blok sejajar teks transkripsi–ejaan kini; buku belum tamat, unit lanjutan menunggu paket berikutnya; kolasi cetakan Widjaya 1951 belum dilakukan, dinyatakan terbuka)",
+    "minutes": 45,
+    "color": "linear-gradient(150deg,#991b1b,#450a0a)",
+    "description": "Tan Malaka (1897–1949) menulis Madilog pada 1942–1943 di Rawajati, Jakarta, pada masa pendudukan Jepang, setelah lebih dari dua puluh tahun hidup dalam pembuangan dan pelarian. Judulnya gabungan suku kata materialisme, dialektika, dan logika. Buku ini terutama menawarkan cara berpikir: mulai dari benda dan bukti yang nyata, memperhatikan pertentangan serta perubahan, dan menertibkan penalaran dengan logika. Sasaran pertamanya ialah kaum pekerja dan rakyat Indonesia yang, menurut Tan Malaka, memerlukan bacaan yang dekat dengan paham mereka sekarang sebagai jembatan menuju filsafat yang lebih maju. Edisi sejajar ini menyajikan teks transkripsi apa adanya di samping bacaan ejaan kini, agar pembaca dapat memeriksa sendiri kata-kata penulis dan membedakannya dari penjelasan editor. Kritiknya atas mistika dibaca dalam konteks kolonial dan pendudukan Jepang, bukan sebagai vonis proyek atas agama masa kini; contoh sainsnya dari 1943 sebagian sudah usang. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek. Status dinyatakan terbuka: baru Unit 1 yang dapat dibaca, memuat Sejarah Madilog (1946) dan sebagian besar Pendahuluan; Bab I–VII belum dimuat dan buku belum tamat.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 275,
+    "readUrl": "baca/madilog.html",
+    "readLabel": "Baca"
   }
 ];
 
