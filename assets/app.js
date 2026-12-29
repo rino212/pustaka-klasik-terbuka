@@ -2127,6 +2127,22 @@ const books = [
     "uploadOrder": 277,
     "readUrl": "baca/bulughul-maram.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "fabel-aesop",
+    "title": "Fabel Aesop",
+    "original": "Three Hundred Aesop's Fables",
+    "author": "Aesop",
+    "collection": "Klasik Dunia",
+    "category": "Fabel",
+    "status": "Selesai — 8 unit dapat dibaca (Kehidupan Aesop dan 313 judul fabel terhitung, 746 blok sejajar Inggris–Indonesia, dari Singa dan Tikus sampai Pembuat Perunggu dan Anjingnya; judul buku Townsend menyebut Three Hundred, hitungan aktual 313 termasuk varian berjudul sama dinyatakan terbuka; kolasi cetakan 1867 dan teks Yunani belum dilakukan)",
+    "minutes": 240,
+    "color": "linear-gradient(150deg,#b45309,#451a03)",
+    "description": "Fabel Aesop adalah kumpulan cerita pendek Yunani kuno yang dinisbatkan kepada Aesop, pencerita yang menurut tradisi hidup sekitar 620–564 SM dan pernah menjadi budak di Samos sebelum dibebaskan. Hewan, tumbuhan, benda, dan manusia berbicara untuk menunjukkan sifat manusia: kesombongan, keserakahan, kebohongan, persatuan, kehati-hatian, dan kebaikan yang dibalas, hampir selalu ditutup moral singkat yang tajam. Edisi ini memuat Kehidupan Aesop dan seluruh fabel dalam Three Hundred Aesop's Fables terjemahan Inggris George Fyler Townsend (1867) dari bahasa Yunani, teks Project Gutenberg #21, dalam 8 unit (313 judul fabel terhitung, 746 blok sejajar Inggris–Indonesia) sampai Pembuat Perunggu dan Anjingnya. Dinyatakan terbuka: terjemahan Indonesia ini baru dibuat dari terjemahan Inggris Townsend, bukan langsung dari bahasa Yunani (terjemahan dari terjemahan); judul buku menyebut Three Hundred tetapi hitungan judul aktual 313 termasuk varian berjudul sama yang ceritanya berbeda; kata pengantar Townsend, catatan kaki, indeks, dan ilustrasi tidak dimuat; kolasi cetakan Routledge 1867 dan teks Yunani belum dilakukan. Bahasa dibuat sederhana dan hangat agar ramah anak, tetapi moral asli dipertahankan maknanya termasuk akhir yang tidak selalu menyenangkan. PAGAR ISI: sebagian fabel lama memuat kekerasan, kematian hewan atau manusia, tipu daya, hukuman, dan ancaman; bagian itu diceritakan apa adanya tanpa gambaran sadis tambahan sebagai cerita lama untuk dipikirkan, bukan untuk ditiru, dan pembaca kecil dianjurkan didampingi orang tua atau guru. Riwayat Aesop sendiri samar dan sebagian legendaris; edisi ini membedakan fakta yang dapat dipegang dari kisah turun-temurun. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 278,
+    "readUrl": "baca/fabel-aesop.html",
+    "readLabel": "Baca"
   }
 ];
 
