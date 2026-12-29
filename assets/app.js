@@ -2111,6 +2111,22 @@ const books = [
     "uploadOrder": 276,
     "readUrl": "baca/fathul-muin.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "bulughul-maram",
+    "title": "Bulughul Maram",
+    "original": "بُلُوغُ الْمَرَامِ مِنْ أَدِلَّةِ الْأَحْكَامِ",
+    "author": "Ibnu Hajar al-Asqalani",
+    "collection": "Khazanah Islam",
+    "category": "Hadis",
+    "status": "Selesai — 131 unit dapat dibaca (1691 blok, mukadimah dan hadis tercetak 1–1568 sampai penutup Kitab al-Jami' dan kolofon penyalin 874 H); penomoran berakhir 1568 bukan 1596, nomor 333/1449 tidak tercetak dan 783/1302/1396 ganda dipertahankan apa adanya dinyatakan terbuka; celah hadis 1159–1161, 1184, tengah 1205 sudah dikolasi ulang; kolasi cetakan tahqiq belum dilakukan",
+    "minutes": 900,
+    "color": "linear-gradient(150deg,#0f766e,#042f2e)",
+    "description": "Bulughul Maram (بُلُوغُ الْمَرَامِ مِنْ أَدِلَّةِ الْأَحْكَامِ) karya Ibnu Hajar al-Asqalani (wafat 852 H) adalah ringkasan hadis-hadis hukum mengikuti urutan kitab fikih, dari thaharah sampai Kitab al-Jami'. Disajikan utuh dalam 131 unit (1691 blok) dengan matn Arab berharakat, terjemahan Indonesia tulisan baru per blok, transliterasi, dan syarah mendalam; pembagian 12 hadis per unit adalah pembagian pengerjaan proyek. Penomoran tercetak sumber berakhir 1568, bukan 1596: nomor 333 dan 1449 tidak tercetak, nomor 783, 1302, dan 1396 tercetak ganda untuk hadis berbeda, dan sebagian hadis digabung/tak bernomor dalam satu nomor — semuanya dipertahankan apa adanya dan dinyatakan terbuka, tidak diisi karangan. Tiga celah pengambilan cermin (hadis 1159–1161, 1184, tengah 1205) sudah dikolasi ulang ke cermin Syamilah 9111 pada 29 Desember 2026; hadis 1159 dan 1184 ternyata meleset dan telah diluruskan. PAGAR TEGAS: hadis hukum ini bahan belajar, bukan fatwa pribadi; perbedaan mazhab disajikan adil; penilaian hadis pengarang apa adanya dan yang dhaif/diperselisihkan dinyatakan terbuka. Jinayat, hudud, riddah, jihad, dan jizyah dibaca dalam konteks klasiknya: bukan ajakan kekerasan atau takfir masa kini, penerapan hukuman hanya oleh otoritas sah dengan pembuktian ketat, bukan main hakim sendiri. Perbudakan klasik konteks sejarah dengan dorongan pembebasan. Dinyatakan terbuka: matn dibaca dari cermin Syamilah lama edisi Samir az-Zuhairi dengan pembanding tahqiq al-Fahl; aparat tahqiq modern tidak disalin; kolasi cetakan tahqiq/naskah baris demi baris belum dilakukan. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 277,
+    "readUrl": "baca/bulughul-maram.html",
+    "readLabel": "Baca"
   }
 ];
 
