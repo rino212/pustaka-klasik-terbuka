@@ -1271,10 +1271,10 @@ const books = [
     "author": "Fariduddin Attar",
     "collection": "Khazanah Islam",
     "category": "Tasawuf dan Sastra Persia",
-    "status": "Belum tamat — 11 unit dapat dibaca (bait 1–1628)",
-    "minutes": 500,
+    "status": "Belum tamat — 16 unit dapat dibaca (bait 1–2359)",
+    "minutes": 720,
     "color": "linear-gradient(150deg,#0f766e,#042f2e)",
-    "description": "Masnawi Persia Fariduddin Attar dari Nishapur (wafat sekitar 618 H/1221 M), ditulis sekitar 573 H/1177 M: burung-burung dipandu hudhud mencari raja Simurgh melintasi tujuh wadi, sampai tiga puluh burung (si murgh) tiba di hadapan Simurgh. Yang dapat dibaca Unit 1–11, bait 1–1628 (hamdalah sampai keberangkatan burung-burung) — kitab belum tamat. Urutan dan penomoran bait mengikuti Garcin de Tassy disaksikan terjemahan Prancisnya 1863; redaksi Persia unit-unit ini dibaca melalui alat baca Ganjoor dan belum dikolasi bait demi bait terhadap gambar halaman Persia Tassy 1857, dengan 21 bait alat baca tanpa padanan tampak dalam Prancis 1863 dinyatakan terbuka — status itu menunggu kolasi dan keputusan proyek sebelum redaksi dianggap teks dasar final. Terjemahan Indonesia prosa puitis per bait tulisan baru, rima dan meter ramal tidak dipertahankan, jumlah bait berbeda antar-edisi (umumnya 4.300–4.700). Simurgh adalah alegori tasawuf, bukan makhluk yang disembah dan bukan ajaran manusia adalah Tuhan; fana bukan bunuh diri; hudhud pemandu bukan nabi dan bukan izin taat buta kepada guru masa kini.",
+    "description": "Masnawi Persia Fariduddin Attar dari Nishapur (wafat sekitar 618 H/1221 M), ditulis sekitar 573 H/1177 M: burung-burung dipandu hudhud mencari raja Simurgh melintasi tujuh wadi, sampai tiga puluh burung (si murgh) tiba di hadapan Simurgh. Yang dapat dibaca Unit 1–16, bait 1–2359 (hamdalah sampai pertanyaan burung kesembilan dan kesepuluh beserta hikayatnya, sebelum pertanyaan burung kesebelas) — kitab belum tamat. Urutan dan penomoran bait mengikuti Garcin de Tassy disaksikan terjemahan Prancisnya 1863; redaksi Persia unit-unit ini dibaca melalui alat baca Ganjoor dan alat baca lain yang dinyatakan per unit dan belum dikolasi bait demi bait terhadap gambar halaman Persia Tassy 1857, dengan bait tanpa padanan, kalimat Prancis tanpa bait, dan selisih nomor tercetak dinyatakan terbuka per unit — status itu menunggu kolasi dan keputusan proyek sebelum redaksi dianggap teks dasar final. Terjemahan Indonesia prosa puitis per bait tulisan baru, rima dan meter ramal tidak dipertahankan, jumlah bait berbeda antar-edisi (umumnya 4.300–4.700). Simurgh adalah alegori tasawuf, bukan makhluk yang disembah dan bukan ajaran manusia adalah Tuhan; fana bukan bunuh diri; hudhud pemandu bukan nabi dan bukan izin taat buta kepada guru masa kini.",
     "updatedAt": "2026-12-29",
     "uploadOrder": 224,
     "readUrl": "baca/mantiq-ath-thayr.html",
@@ -1294,6 +1294,22 @@ const books = [
     "updatedAt": "2026-12-29",
     "uploadOrder": 225,
     "readUrl": "baca/wuthering-heights.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "huckleberry-finn",
+    "title": "Petualangan Huckleberry Finn",
+    "original": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Belum tamat — 11 unit dapat dibaca (Pemberitahuan, Penjelasan, Bab I–XXIX); Bab XXX–XLII dan Bab Terakhir belum termuat",
+    "minutes": 430,
+    "color": "linear-gradient(150deg,#155e75,#082f3a)",
+    "description": "Novel Mark Twain (1835–1910), terbit 1884 di Inggris dan 1885 di Amerika: Pemberitahuan, Penjelasan, dan Bab I–XXIX dalam 11 unit, 1.449 paragraf Inggris–Indonesia sejajar dari Project Gutenberg #76; belum tamat — Bab XXX–XLII dan Bab Terakhir belum termuat. Huck Finn, anak miskin yang kaya mendadak, lari dari ayahnya yang kasar dan pemabuk, lalu menyusuri Mississippi bersama Jim, laki-laki yang diperbudak Nona Watson dan melarikan diri demi kebebasan serta keluarganya. Perbudakan dan rasisme abad ke-19 dalam novel ini adalah kejahatan yang dikritik dan disatire Twain, bukan latar netral dan bukan dinormalisasi: hinaan rasial dalam teks asli dipertahankan persis dalam teks Inggris dan dalam terjemahan dirender “negro”, padanan historis yang menyinggung, dipagari tegas di pengantar Unit 1 — bukan kata proyek untuk menyebut siapa pun dan tidak diulang sebagai ejekan; suara syarah tidak memakainya kecuali mengutip untuk dibahas. Jim adalah manusia penuh bermartabat dan pusat moral novel, bukan bahan lelucon. Kekerasan dan alkohol Pap, penipuan Sang Raja dan Sang Adipati, feud Grangerford–Shepherdson, pembunuhan Boggs, massa lynch, dan penjualan keluarga yang diperbudak tidak diromantisasi dan bukan teladan. Pembaca muda diarahkan membedakan suara Huck narator anak, pandangan masyarakat perbudakan zamannya, dan satire penulis; satire agama dan takhayul dibaca dalam konteks zaman, bukan vonis atas pemeluk masa kini. Kolasi cetakan pertama 1884/1885 belum dilakukan dan dinyatakan terbuka.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 226,
+    "readUrl": "baca/huckleberry-finn.html",
     "readLabel": "Baca"
   }
 ];
