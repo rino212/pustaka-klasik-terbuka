@@ -2159,6 +2159,22 @@ const books = [
     "uploadOrder": 279,
     "readUrl": "baca/enchiridion.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "talbis-iblis",
+    "title": "Talbis Iblis",
+    "original": "Talbis Iblis",
+    "author": "Ibnul Jauzi",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Belum tamat — 41 unit dapat dibaca (487 blok, mukadimah + Bab 1–5 dan awal Bab 6 dari 13 bab); lanjutan unit 42 dst. belum termuat",
+    "minutes": 600,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Talbis Iblis karya Ibnul Jauzi (w. 597 H) membongkar tipu daya Iblis atas akidah dan amal: sunnah dan jamaah, bid'ah, fitnah, makna talbis dan ghurur, talbis atas akidah dan agama-agama, lalu talbis atas ulama. Disajikan bertahap, kini mukadimah sampai awal Bab 6 dalam 41 unit dengan matn Arab berharakat lengkap editorial, terjemahan Indonesia, transliterasi, dan syarah mendalam. PAGAR TEGAS: kritik pengarang abad ke-6 H atas golongan dan agama lain adalah pandangan historisnya, bukan takfir, kebencian, atau vonis atas komunitas masa kini; riwayat lemah berisi kekerasan dinyatakan dhaif dan bukan dalil. Dinyatakan terbuka: kitab belum tamat, kolasi cetakan tahqiq/naskah dan takhrij rinci belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 280,
+    "readUrl": "baca/talbis-iblis.html",
+    "readLabel": "Baca"
   }
 ];
 
