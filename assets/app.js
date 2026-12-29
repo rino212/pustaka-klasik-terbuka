@@ -1271,13 +1271,29 @@ const books = [
     "author": "Fariduddin Attar",
     "collection": "Khazanah Islam",
     "category": "Tasawuf dan Sastra Persia",
-    "status": "Contoh pola — 1 unit dapat dibaca (bait 1–153), kitab belum tamat",
-    "minutes": 45,
+    "status": "Belum tamat — 11 unit dapat dibaca (bait 1–1628)",
+    "minutes": 500,
     "color": "linear-gradient(150deg,#0f766e,#042f2e)",
-    "description": "Masnawi Persia Fariduddin Attar dari Nishapur (wafat sekitar 618 H/1221 M), ditulis sekitar 573 H/1177 M: burung-burung dipandu hudhud mencari raja Simurgh melintasi tujuh wadi, sampai tiga puluh burung (si murgh) tiba di hadapan Simurgh. Yang dapat dibaca baru contoh pola Unit 1, bait 1–153 hamdalah awal — kitab belum tamat. Urutan dan penomoran bait mengikuti Garcin de Tassy disaksikan terjemahan Prancisnya 1863; redaksi Persia contoh pola ini dibaca melalui alat baca Ganjoor dan belum dikolasi bait demi bait terhadap gambar halaman Persia Tassy 1857, dengan 21 bait alat baca tanpa padanan tampak dalam Prancis 1863 dinyatakan terbuka — status itu menunggu kolasi dan keputusan proyek sebelum redaksi dianggap teks dasar final. Terjemahan Indonesia prosa puitis per bait tulisan baru, rima dan meter ramal tidak dipertahankan, jumlah bait berbeda antar-edisi (umumnya 4.300–4.700). Simurgh adalah alegori tasawuf, bukan makhluk yang disembah dan bukan ajaran manusia adalah Tuhan; fana bukan bunuh diri; hudhud pemandu bukan nabi dan bukan izin taat buta kepada guru masa kini.",
+    "description": "Masnawi Persia Fariduddin Attar dari Nishapur (wafat sekitar 618 H/1221 M), ditulis sekitar 573 H/1177 M: burung-burung dipandu hudhud mencari raja Simurgh melintasi tujuh wadi, sampai tiga puluh burung (si murgh) tiba di hadapan Simurgh. Yang dapat dibaca Unit 1–11, bait 1–1628 (hamdalah sampai keberangkatan burung-burung) — kitab belum tamat. Urutan dan penomoran bait mengikuti Garcin de Tassy disaksikan terjemahan Prancisnya 1863; redaksi Persia unit-unit ini dibaca melalui alat baca Ganjoor dan belum dikolasi bait demi bait terhadap gambar halaman Persia Tassy 1857, dengan 21 bait alat baca tanpa padanan tampak dalam Prancis 1863 dinyatakan terbuka — status itu menunggu kolasi dan keputusan proyek sebelum redaksi dianggap teks dasar final. Terjemahan Indonesia prosa puitis per bait tulisan baru, rima dan meter ramal tidak dipertahankan, jumlah bait berbeda antar-edisi (umumnya 4.300–4.700). Simurgh adalah alegori tasawuf, bukan makhluk yang disembah dan bukan ajaran manusia adalah Tuhan; fana bukan bunuh diri; hudhud pemandu bukan nabi dan bukan izin taat buta kepada guru masa kini.",
     "updatedAt": "2026-12-29",
     "uploadOrder": 224,
     "readUrl": "baca/mantiq-ath-thayr.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "wuthering-heights",
+    "title": "Wuthering Heights",
+    "original": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 14 unit dapat dibaca (Bab I–XXXIV), novel tamat",
+    "minutes": 650,
+    "color": "linear-gradient(150deg,#57534e,#1c1917)",
+    "description": "Satu-satunya novel Emily Brontë (1818–1848), terbit Desember 1847 atas nama Ellis Bell: Bab I–XXXIV tamat dalam 14 unit, 1.942 paragraf Inggris–Indonesia sejajar dari Project Gutenberg #768. Di rumah batu di padang moor Yorkshire, obsesi Heathcliff dan Catherine Earnshaw menghancurkan dua keluarga lintas generasi, sampai Cathy muda dan Hareton membuka kemungkinan pulih. Obsesi, balas dendam, dan kekerasan Heathcliff–Catherine bukan romantisasi atau model hubungan sehat; pernikahan paksa dan kekerasan domestik adalah kekerasan dan korban tidak disalahkan; ucapan bunuh diri dan menahan makan berpenanda dengan arahan bantuan; prasangka gipsi, Lascar, ras, dan kelas dibaca kritis sebagai pandangan tokoh dan zamannya; hantu adalah perangkat gotik, bukan ajaran gaib. Pembagian 14 unit usulan agen pengerjaan mengikuti pola proyek; kolasi cetakan fisik 1847/1850 belum dilakukan dan teks #768 tidak diklaim persis salah satu cetakan, dinyatakan terbuka.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 225,
+    "readUrl": "baca/wuthering-heights.html",
     "readLabel": "Baca"
   }
 ];
