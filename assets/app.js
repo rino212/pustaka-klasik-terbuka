@@ -1983,6 +1983,22 @@ const books = [
     "uploadOrder": 268,
     "readUrl": "baca/zadul-mustaqni.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "reconstruction-iqbal",
+    "title": "Rekonstruksi Pemikiran Religius dalam Islam",
+    "original": "The Reconstruction of Religious Thought in Islam",
+    "author": "Muhammad Iqbal",
+    "collection": "Khazanah Islam",
+    "category": "Pemikiran Islam Modern",
+    "status": "Selesai — 12 unit dapat dibaca (Preface dan Kuliah I–VII tamat sampai puisi penutup Javid Nama, 337 blok paragraf sejajar; daftar isi dan indeks edisi 1934 tidak dimuat, lima syair Persia asli ditandai [Syair Persia dalam teks asli.] karena rusak dalam OCR, dinyatakan terbuka); terjemahan Indonesia baru dari teks Inggris asli Iqbal edisi 1934",
+    "minutes": 343,
+    "color": "linear-gradient(150deg,#155e75,#082f3a)",
+    "description": "Rekonstruksi Pemikiran Religius dalam Islam (The Reconstruction of Religious Thought in Islam) karya Muhammad Iqbal (1877–1938) adalah kuliah-kuliah yang disampaikan di Madras, Hyderabad, dan Aligarh atas permintaan Madras Muslim Association; enam kuliah terbit 1930 dan edisi Oxford University Press 1934 memuat tujuh kuliah. Iqbal merekonstruksi filsafat religius Muslim di hadapan pikiran modern: pengalaman religius dan ujian intelektualnya, Tuhan sebagai Ego Terakhir dan makna doa, ego manusia yang bebas dan keabadian personal sebagai pencapaian, jiwa kebudayaan Muslim dan finalitas kenabian yang membebaskan akal induktif, prinsip gerakan dalam struktur Islam melalui ijtihad dan empat sumber hukum menuju demokrasi spiritual, dan akhirnya apakah agama sebagai kontak langsung dengan Realitas tertinggi masih mungkin. Pustaka Klasik Terbuka menyajikannya dalam pola terjemahan sejajar: teks Inggris asli Iqbal edisi 1934 di satu sisi dan terjemahan Indonesia baru di sisi lain, blok paragraf demi blok paragraf (12 unit, 337 blok), dengan pengantar, syarah, glosarium, dan pertanyaan refleksi tiap unit. Pagar baca proyek: ini argumen filsafat agama Iqbal tahun 1930-an — tentang pengalaman religius, Tuhan sebagai Ego Terakhir, ego manusia dan keabadian, finalitas kenabian, ijtihad dan hukum, Turki, perempuan, dan kemungkinan agama — dibaca kritis dalam konteks zamannya, termasuk terhadap Iqbal sendiri; bukan fatwa, bukan tafsir atau akidah resmi, bukan panduan hukum, dan bukan ajaran atau vonis proyek atas orang, mazhab, atau bangsa masa kini. Klaim ilmiah dan historisnya (fisika, evolusi, psikologi, asal sains modern) adalah argumen zamannya, bukan konsensus mutakhir. Sebutan 'psikopat' bagi Nabi adalah klaim orientalis yang dikutip Iqbal untuk dibantah, bukan penilaian Iqbal atau proyek ini. Ayat Al-Qur'an diterjemahkan dari terjemahan Inggris yang dikutip Iqbal, bukan pengganti terjemahan Al-Qur'an resmi. Cakupan dinyatakan terbuka: Preface dan ketujuh kuliah tamat — I. Knowledge and Religious Experience, II. The Philosophical Test of the Revelations of Religious Experience, III. The Conception of God and the Meaning of Prayer, IV. The Human Ego—His Freedom and Immortality, V. The Spirit of Muslim Culture, VI. The Principle of Movement in the Structure of Islam, VII. Is Religion Possible? — sampai puisi penutup Javid Nama di akhir Kuliah VII. Yang tidak dimuat ialah daftar isi dan indeks edisi 1934 (hlm. 189 dst.). Lima syair Persia asli yang rusak dalam OCR sumber ditandai terbuka sebagai [Syair Persia dalam teks asli.] di tempatnya (terjemahan Inggris Iqbal atasnya dipertahankan bila Iqbal memberikannya); syair Persia aslinya belum dipulihkan. Kolasi terhadap cetakan fisik 1934 belum dilakukan; OCR sumber dibersihkan (kepala halaman, nomor halaman, dan salah baca OCR yang jelas diperbaiki) dan dinyatakan terbuka. Blok paragraf adalah pengelompokan pola pengerjaan sejajar Inggris–Indonesia 1:1, bukan paragraf resmi pengarang; baris-baris puisi dipertahankan sebagai blok tersendiri. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek. Pembagian 12 unit adalah usulan pola pengerjaan, bukan pembagian resmi pengarang.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 269,
+    "readUrl": "baca/reconstruction-iqbal.html",
+    "readLabel": "Baca"
   }
 ];
 
