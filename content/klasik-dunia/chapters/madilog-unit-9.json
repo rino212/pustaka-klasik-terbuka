@@ -1,0 +1,970 @@
+{
+  "author_name": "Tan Malaka",
+  "book_id": "madilog",
+  "book_slug": "madilog",
+  "collection": "Klasik Dunia",
+  "colophon": "Teks dasar Tan Malaka, Madilog (ditulis 1942–1943; Sejarah Madilog 1946; terbit Widjaya, Jakarta, 1951), dari transkripsi Marxists Internet Archive; Bab III transkripsi itu dari terbitan Pusat Data Indikator, 1999, dan ejaan transkripsi telah diedit kontributor MIA. Kolom teks asli mempertahankan transkripsi apa adanya, kolom Indonesia adalah bacaan ejaan kini tulisan proyek. Kolasi terhadap cetakan fisik 1951 belum dilakukan, dinyatakan terbuka.",
+  "division_note": "Unit 9 — Perkakas, Perlantunan, dan Awal Logika: 136 blok paragraf sejajar teks transkripsi–ejaan kini 1:1 (MAD-9.01–MAD-9.136); pembagian unit usulan pola pengerjaan.",
+  "done_key": "pkt-madilog-unit-9-done",
+  "glossary": [
+    {
+      "definition": "Alat produksi dan mesin; pesawat dalam teks ini bukan hanya kapal terbang, melainkan alat atau mesin pada umumnya.",
+      "term": "perkakas / pesawat"
+    },
+    {
+      "definition": "Mesin yang membuat mesin lain, misalnya mesin pembuat aero-engine; lambang industri berat yang mandiri.",
+      "term": "mesin ibu"
+    },
+    {
+      "definition": "Hubungan timbal-balik: yang semula akibat atau alat adanya dapat berbalik menjadi sebab bagi yang lain.",
+      "term": "perlantunan"
+    },
+    {
+      "definition": "Hubungan satu arah dalam ikhtisar: bumi-iklim ke pesawat, ekonomi, kelas berkuasa, tata jiwa, lalu paham.",
+      "term": "perkenaan"
+    },
+    {
+      "definition": "Perkumpulan tukang atau pekerja; tong adalah bentuk perkumpulan tolong-menolong Tionghoa yang disebut Tan Malaka.",
+      "term": "gilda / tong"
+    },
+    {
+      "definition": "Perusahaan pengikat yang menguasai banyak anak perusahaan tanpa langsung mengurus produksi, contohnya Royal Dutch.",
+      "term": "holding company"
+    },
+    {
+      "definition": "Produksi anarkis: tiap kapitalis atau monopoli menentukan hasil dan harga tanpa koordinasi dengan saingan.",
+      "term": "penghasilan liar"
+    },
+    {
+      "definition": "Proposisi atau putusan yang dapat benar atau salah; dibedakan dari kalimat biasa.",
+      "term": "simpulan"
+    },
+    {
+      "definition": "Subjek dan predikat simpulan, misalnya S dan P dalam semua S masuk P.",
+      "term": "pokok dan sebutan"
+    },
+    {
+      "definition": "Perubahan kuantitas yang melewati ambang sehingga sifat berubah, misalnya air menjadi uap.",
+      "term": "quantity menjadi quality"
+    }
+  ],
+  "id": "madilog-unit-9",
+  "id_number": 9,
+  "intro": "Unit ini menutup uraian perkakas dan perlantunan lalu membuka Bab Logika. Tan Malaka membayangkan insinyur nasionalis pulang dari Amerika yang punya modal dan izin, tetapi tersandung mesin ibu dan kekurangan buruh terlatih: kemerdekaan politik belum sama dengan industri berat. Dari gilda dan tong sampai Royal Dutch/Shell, hubungan pekerja-pemimpin berubah mengikuti skala mesin dan modal. Lalu arah sebab dibalik: ekonomi kapitalis yang liar dan bersaing memaksa lahirnya pesawat baru, termasuk pesawat perang, dan pesawat itu mengubah bumi serta iklim. Ikhtisarnya merumuskan perlantunan besar masyarakat-paham dan perkenaan satu arah. Bab Logika kemudian menempatkan logika di bawah dialektika, memperkenalkan kuantitas menjadi kualitas, negasi atas negasi, empat bentuk simpulan, dan awal pembalikan. Contoh agama, bangsa, dan sains 1943 dibaca historis dalam konteks kolonial dan pendudukan Jepang, bukan vonis proyek atas agama atau bangsa masa kini; sebagian sainsnya sudah usang. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek.",
+  "kicker_label": "Unit 9 — Perkakas, Perlantunan, dan Awal Logika",
+  "meta_description": "Madilog Tan Malaka Unit 9 — Perkakas, Perlantunan, dan Awal Logika — teks transkripsi Widjaya 1951 sejajar bacaan ejaan kini",
+  "mode_key": "pkt-madilog-mode",
+  "nav_label": "Unit 9 — Perkakas, Perlantunan, dan Awal Logika",
+  "number": 9,
+  "original_language": {
+    "code": "id",
+    "label": "Teks Indonesia asli Tan Malaka (Madilog, 1943; transkripsi MIA dari Widjaya 1951)"
+  },
+  "page_slug": "madilog-unit-9",
+  "paragraphs": [
+    {
+      "english": "Kedua, dan inilah yang berhubungan dengan pasal ini : Kemajuan perkakas. Umpamanya seorang warga Republik Indonesia, berinisiatif berdarah industrialis atau dagang, baru pulang dari Amerika tiba di salah satu kota besar di Indonesia. Si Indonesia pulang dari Amerika tadi mempunyai segala-gala, dari kepandaian sampai keuangan. Dia periksa dengan tiliti dan yakin, bahwa perusahaan kapal terbang dengan cara mass-production akan bisa memberi untung. Uang ada atau gampang boleh dipinjam dari Bank Nasional umpamanya, karena namanya peminjam itu baik. Langganan pasti banyak dan tetap. Ialah dari tentara, kongsi kapal terbang dll. Memang buat tehnik dan pengetahuan Rakyat Jelata, buat dagang, pengangkutan, lebih-lebih buat pertahanan Negara, industri kapal terbang itu penting sekali. Pemerintah Republik memberi izin leluasa sekali. Tetapi ada dua perkara yang kurang dan satu perhubungan erat dengan yang lain. Pertama, mesin bukan mesin kapal terbang itu sendiri, yang bernama aero-engine, tetapi mesin mesti bikin aero-engine ini pula. Kedua aero-engine itu sudah barang yang sulit! Apalagi mesin ibu yang mesti melahirkan aero-engine itu.",
+      "id": "MAD-9.01",
+      "indonesian": "Kedua, dan inilah yang berhubungan dengan pasal ini: Kemajuan perkakas (alat produksi). Umpamanya seorang warga Republik Indonesia, berinisiatif berdarah industrialis atau dagang, baru pulang dari Amerika tiba di salah satu kota besar di Indonesia. Si Indonesia pulang dari Amerika tadi mempunyai segala-gala, dari kepandaian sampai keuangan. Dia periksa dengan teliti dan yakin, bahwa perusahaan kapal terbang dengan cara mass-production akan bisa memberi untung. Uang ada atau gampang boleh dipinjam dari Bank Nasional umpamanya, karena namanya peminjam itu baik. Langganan pasti banyak dan tetap. Ialah dari tentara, kongsi kapal terbang dll. Memang buat teknik dan pengetahuan Rakyat Jelata, buat dagang, pengangkutan, lebih-lebih buat pertahanan Negara, industri kapal terbang itu penting sekali. Pemerintah Republik memberi izin leluasa sekali. Tetapi ada dua perkara yang kurang dan satu perhubungan erat dengan yang lain. Pertama, mesin bukan mesin kapal terbang itu sendiri, yang bernama aero-engine, tetapi mesin mesti bikin aero-engine ini pula. Kedua aero-engine itu sudah barang yang sulit! Apalagi mesin ibu yang mesti melahirkan aero-engine itu.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Dia menoleh ke kiri-kanan, memang dia bertitel Insinyur dan berdarah praktek. Dia masuki pabrik dan bengkel Indonesia. Memang dia berpengaruh, karena keluaran dari keluarga hartawan dan politik-wan. Tetapi dia cuma berjumpakan mesin buat menggiling tebu, pemisahkan timah dan emas, penyaring minyak tanah, dan paling tinggi pembikin sayap kapal terbang. “Semuanya pusaka Belanda” katanya dalam hatinya, memang dia Nasionalis patriot. Ingat dia pada Indonesia Raya, Zaman Sriwijaya dan Majapahit. Tetapi pada zaman ini dia cuma berjumpa dengan pahat, kampak, martil, semuanya kecil-kecil.",
+      "id": "MAD-9.02",
+      "indonesian": "Dia menoleh ke kiri-kanan, memang dia bertitel Insinyur dan berdarah praktik. Dia masuki pabrik dan bengkel Indonesia. Memang dia berpengaruh, karena keluaran dari keluarga hartawan dan politikus. Tetapi dia cuma berjumpakan mesin buat menggiling tebu, pemisahkan timah dan emas, penyaring minyak tanah, dan paling tinggi pembikin sayap kapal terbang. “Semuanya pusaka Belanda” katanya dalam hatinya, memang dia Nasionalis patriot. Ingat dia pada Indonesia Raya, Zaman Sriwijaya dan Majapahit. Tetapi pada zaman ini dia cuma berjumpa dengan pahat, kampak, martil, semuanya kecil-kecil.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Pekerjaan tidak bisa dijalankan dengan lekas. Tetapi dia aktif, berinisiatif, divide, memang berpemandangan jauh dan cinta pada bangsanya. Dia mau lekas, mau naikkan bangsanya, dari bangsa di bawah sepatu bangsa lain, sampai jadi bangsa yang duduk sama rendah dan tegak sama tinggi dengan bangsa manapun juga di kolong langit ini. dia jumpakan para pembesar negeri anggota Parlemen sampai Menteri Keuangan, serta anggota keluarga, bekas teman sekolah, kawan separtai atau sahabatnya. Akhirnya dia dapat perjanjian dari yang berpengaruh, berkuasa, beruang. Kalau pasal uang sama sekali tak akan menjadi keberatan. Kami akan bantu.",
+      "id": "MAD-9.03",
+      "indonesian": "Pekerjaan tidak bisa dijalankan dengan lekas. Tetapi dia aktif, berinisiatif, divide, memang berpemandangan jauh dan cinta pada bangsanya. Dia mau lekas, mau naikkan bangsanya, dari bangsa di bahwa sepatu bangsa lain, sampai jadi bangsa yang duduk sama rendah dan tegak sama tinggi dengan bangsa manapun juga di kolong langit ini. Dia jumpakan para pembesar negeri anggota Parlemen sampai Menteri Keuangan, serta anggota keluarga, bekas teman sekolah, kawan separtai atau sahabatnya. Akhirnya dia dapat perjanjian dari yang berpengaruh, berkuasa, beruang. Kalau pasal uang sama sekali tak akan menjadi keberatan. Kami akan bantu.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Si Nasionalis tadi bukan seorang bertitel Insinyur saja. Dia seorang yang praktis. Dia berpikir terus, walaupun sesudah empat atau lima bulan atau setahunpun akan didapat mesin ibu, buat bikin aero-engine. Tetapi dimana dia peroleh ratusan, ya ribuan banyaknya buruh, tukang, opzicter dan Insinyur yang berpengalaman, buat menjalankan pekerjaan masing-masing bagian, dengan “efficiency”, ini perkataan Amerika pula yang sudah jadi pedoman dalam semua pekerjaannya. Berapa lama buruh halus dan kasar yang penting itu, dia mesti dilatih dalam teori dan praktek, supaya jangan banyak waste, ialah tenaga, tempo dan barang yang dibuang-buang, karena kekurangan kepandaian dan pengalaman. Insinyur Nasionalis Indonesia tadi, insyaf sekali akan division of labour, pada industri baru beralasan mass-production, seperti pada industri kapal terbang itu. Dia tafakur dan insyaf, beberapa perkakas, pesawat, berhubungan dengan division of labour dan berapa keduanya ini mempengaruhi ekonomi. Walaupun banyak syarat yang ada padanya, dia mesti menunda menjalankan idamannya jauh lebih lama dari pada yang dikehendakinya. Sekarang dia yakin, bahwa walaupun bangsanya sudah merdeka dalam politik, kaya dengan uang dan hasil bumi, tetapi masih rendah sekali dalam hal pesawat dan industri-berat (heavy industry).",
+      "id": "MAD-9.04",
+      "indonesian": "Si Nasionalis tadi bukan seorang bertitel Insinyur saja. Dia seorang yang praktis. Dia berpikir terus, walaupun sesudah empat atau lima bulan atau setahunpun akan didapat mesin ibu, buat bikin aero-engine. Tetapi di mana dia peroleh ratusan, ya ribuan banyaknya buruh, tukang, pengawas (opzichter) dan Insinyur yang berpengalaman, buat menjalankan pekerjaan masing-masing bagian, dengan “efisiensi”, ini perkataan Amerika pula yang sudah jadi pedoman dalam semua pekerjaannya. Berapa lama buruh halus dan kasar yang penting itu, dia mesti dilatih dalam teori dan praktik, supaya jangan banyak pemborosan (waste), ialah tenaga, tempo dan barang yang dibuang-buang, karena kekurangan kepandaian dan pengalaman. Insinyur Nasionalis Indonesia tadi, insaf sekali akan pembagian of kerja, pada industri baru beralasan mass-production, seperti pada industri kapal terbang itu. Dia tafakur dan insaf, beberapa perkakas (alat produksi), pesawat (mesin/alat), berhubungan dengan pembagian of kerja dan berapa keduanya ini mempengaruhi ekonomi. Walaupun banyak syarat yang ada padanya, dia mesti menunda menjalankan idamannya jauh lebih lama daripada yang dikehendakinya. Sekarang dia yakin, bahwa walaupun bangsanya sudah merdeka dalam politik, kaya dengan uang dan hasil bumi, tetapi masih rendah sekali dalam hal pesawat dan industri-berat (berat industri).",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Dia berbisik, Majapahit tak bisa meninggalkan pusaka lain dari kampak dan palu. Sebab memang pada zaman itu tak ada perkakas yang lebih tinggi di seluruh dunia ini. tetapi Belanda! Ya, kalau dia tiada memikirkan untung yang lekas dan banyak didapat saja dengan gula atau teh, barangkali, ya, sudah tentu dia tak akan mengalami kejadian yang sudah-sudah. Indonesia tentu akan punya perkakas heavy industry dengan semua bagian, skilled atau un-skilled labor, buruh halus atau kasarnya.",
+      "id": "MAD-9.05",
+      "indonesian": "Dia berbisik, Majapahit tak bisa meninggalkan pusaka lain dari kampak dan palu. Sebab memang pada zaman itu tak ada perkakas (alat produksi) yang lebih tinggi di seluruh dunia ini. Tetapi Belanda! Ya, kalau dia tidak ada memikirkan untung yang lekas dan banyak didapat saja dengan gula atau teh, barangkali, ya, sudah tentu dia tak akan mengalami kejadian yang sudah-sudah. Indonesia tentu akan punya perkakas berat industri dengan semua bagian, terampil atau tidak terampil buruh, buruh halus atau kasarnya.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "e. Perkara sosial, pergaulan.",
+      "id": "MAD-9.06",
+      "indonesian": "E. Perkara sosial, pergaulan.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Mudah kita menggambarkan pergaulan antar pekerja dan pemimpinnya pada zaman dimasa perkakas masih digerakkan dengan tangan.",
+      "id": "MAD-9.07",
+      "indonesian": "Mudah kita menggambarkan pergaulan antar pekerja dan pemimpinnya pada zaman dimasa perkakas (alat produksi) masih digerakkan dengan tangan.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Mudah kita gambarkan satu gilde, dimana pekerjaan dan pemimpin pekerja bersama-sama pada satu tempat, bercakap-cakap dalam keadan duduk sama rendah, tegak sama tinggi .Tinggi rendah cuma terbawa oleh pengetahuan dan batinnya si pemimpin, bukan karena kelahiran bangsawan atau kekuasaan uang. Si pemimpin bukan orang yang jatuh dari langit sepreti Raja, melainkan orang yang dipilih kaum pekerja diantara pekerja sendiri buat mengawasi keperluan bersama menurut aturan, statuten, yang ditentukan dan dimufakati pada pekerja. Betul pada kira-kira Abad ke-XV, pertentangan semakin tajam antara pekerja dan pemimpin yang menjadi kaya, lebih-lebih di Jerman dan tak kurang hebat di Inggris antara master dan journey-men atau yeomen. Tetapi pertentangan itu di Inggris berakhir dengan pengawasan, supervision dan pemeriksaan (controle) dari kaum masters, dan lagi bertambah majunya pesawat pula yang berakhir kepada kemesinan dan kepabrikan. Pada masa belakang ini peraturan gilde, perkongsian tukang, berganti dengan Trade Union, perkumpulan kaum pekerja, pada satu pihak dan perkumpulan majikan pada pihak lainnya.",
+      "id": "MAD-9.08",
+      "indonesian": "Mudah kita gambarkan satu gilda (perkumpulan tukang), di mana pekerjaan dan pemimpin pekerja bersama-sama pada satu tempat, bercakap-cakap dalam keadaan duduk sama rendah, tegak sama tinggi.Tinggi rendah cuma terbawa oleh pengetahuan dan batinnya si pemimpin, bukan karena kelahiran bangsawan atau kekuasaan uang. Si pemimpin bukan orang yang jatuh dari langit seperti Raja, melainkan orang yang dipilih kaum pekerja diantara pekerja sendiri buat mengawasi keperluan bersama menurut aturan, anggaran dasar (statuten), yang ditentukan dan dimufakati pada pekerja. Betul pada kira-kira Abad ke-XV, pertentangan semakin tajam antara pekerja dan pemimpin yang menjadi kaya, lebih-lebih di Jerman dan tak kurang hebat di Inggris antara master dan pekerja upahan (journeymen) atau yeomen. Tetapi pertentangan itu di Inggris berakhir dengan pengawasan, pengawasan dan pemeriksaan (kontrol) dari kaum masters, dan lagi bertambah majunya pesawat (mesin/alat) pula yang berakhir kepada kemesinan dan kepabrikan. Pada masa belakang ini peraturan gilda (perkumpulan tukang), perkongsian tukang, berganti dengan dagang (trade) Union, perkumpulan kaum pekerja, pada satu pihak dan perkumpulan majikan pada pihak lainnya.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Gambaran pergaulan para pekerja dengan pemimpinnya pada zaman Gilde + Abad ke-XIII dan XIV berlakon paternal, bapak dan anaknya pada masyarakat Tionghoa, yang memang cocok dengan dasar pelajaran Guru Kung. Sisa peraturan Gilde, “tong” namanya dalam bahasa Tiongkok Selatan masih bisa kita lihat dikota-kota Tiongkok ataupun Indonesia. Membikin tong buat tolong-menolong diantara satu-satu golongan pekerja, memang sudah jadi darah daging Tionghoa. Dimana suasana politik ada kejam, maka tong kaum pekerja tadi menjadi perkumpulan bersifat poitik. Dr. Sun Yat Sen dengan Kuo Min Tang-nya banyak mendapat bantuan politik dari tong yang jadi masyhur, karena campur merobohkan kekuasan Mancu itu. Kumpulan itu bernama Kola Hue (Hue juga berarti tong!). Maka pada sesuatu kumpulan pekerja itu masih bisa saksikan perhubungan yang paternal, seperti bapak dan anak itu. Mereka masih makan dan minum bersama-sama. Beda pemimpin dengan anggota, adalah seperti perbedaan antara yang lebih tua, lebih berpengalaman, dan juga lebih berani dengan yang masih muda.",
+      "id": "MAD-9.09",
+      "indonesian": "Gambaran pergaulan para pekerja dengan pemimpinnya pada zaman Gilda + Abad ke-XIII dan XIV berlakon paternal, bapak dan anaknya pada masyarakat Tionghoa, yang memang cocok dengan dasar pelajaran Guru Kung. Sisa peraturan Gilda, “tong” namanya dalam bahasa Tiongkok Selatan masih bisa kita lihat dikota-kota Tiongkok ataupun Indonesia. Membikin tong buat tolong-menolong diantara satu-satu golongan pekerja, memang sudah jadi darah daging Tionghoa. Di mana suasana politik ada kejam, maka tong kaum pekerja tadi menjadi perkumpulan bersifat politik. Dr. Sun Yat Sen dengan Kuo Min Tang-nya banyak mendapat bantuan politik dari tong yang jadi masyhur, karena campur merobohkan kekuasaan Mancu itu. Kumpulan itu bernama Kola Hue (Hue juga berarti tong!). Maka pada sesuatu kumpulan pekerja itu masih bisa saksikan perhubungan yang paternal, seperti bapak dan anak itu. Mereka masih makan dan minum bersama-sama. Beda pemimpin dengan anggota, adalah seperti perbedaan antara yang lebih tua, lebih berpengalaman, dan juga lebih berani dengan yang masih muda.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Tiada susah bagi kita buat menggambarkan perhubungan para pekerja dengan ketuanya, pada satu apar di Minangkabau atau pertukangan besi atau kapal di tanah Jawa. Lebih kurang seperti bapak dengan anak itu juga, atau saudara tua dengan saudara mudanya.",
+      "id": "MAD-9.10",
+      "indonesian": "Tidak ada susah bagi kita buat menggambarkan perhubungan para pekerja dengan ketuanya, pada satu apar di Minangkabau atau pertukangan besi atau kapal di tanah Jawa. Lebih kurang seperti bapak dengan anak itu juga, atau saudara tua dengan saudara mudanya.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Tetapi bagaimana perhubungan itu pada zaman ini, dimana martil beratnya 125.000 kg, pipa minyak di Palembang sampai 300 KM panjangnya?",
+      "id": "MAD-9.11",
+      "indonesian": "Tetapi bagaimana perhubungan itu pada zaman ini, di mana martil beratnya 125.000 kg, pipa minyak di Palembang sampai 300 KM panjangnya?",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Kemesinan zaman sekarang, Kapitalisme Modern, tidak lagi berupa Kongsi atau perkumpulan, melainkan dari kongsi, kompeni, sudah naik ke dasar yang lebih lebar jajahannya dan banyak pekerjaannya, ialah syndikat. Dari syndikat yang masih kurang terpusat dan teratur (rationalized) itu, dia naik ke atas jadi trust. Dari trust ke Combine-trust, ialah gabungan dari beberapa trust, tidak saja diantara yang ada dalam Negeri, tetapi juga gabungan dengan beberapa trust diluar Negeri sendiri.",
+      "id": "MAD-9.12",
+      "indonesian": "Kemesinan zaman sekarang, Kapitalisme Modern, tidak lagi berupa Kongsi atau perkumpulan, melainkan dari kongsi, kompeni, sudah naik ke dasar yang lebih lebar jajahannya dan banyak pekerjaannya, ialah sindikat. Dari sindikat yang masih kurang terpusat dan teratur (rationalized) itu, dia naik ke atas jadi trust (gabungan perusahaan). Dari trust (gabungan perusahaan) ke combine-trust, ialah gabungan dari beberapa trust (gabungan perusahaan), tidak saja diantara yang ada dalam Negeri, tetapi juga gabungan dengan beberapa trust (gabungan perusahaan) di luar Negeri sendiri.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Misal sudah ada di Indonesia. Menoleh kita ke perusahaan yang terpenting dalam banyak tehnik, perniagaan dan politik dunia, ialah minyak tanah. Buat tehnik minyak itu adalah jiwanya mesin, penjalankan mesin. Buat perniagaan dia mengadakan untung yang besar dan tetap. Sebab itu ia jadi minyaknya politik Nasional dan Internasional kaum kapitalis, lebih-lebih yang sudah sampai berbentuk Imperialis.",
+      "id": "MAD-9.13",
+      "indonesian": "Misal sudah ada di Indonesia. Menoleh kita ke perusahaan yang terpenting dalam banyak teknik, perniagaan dan politik dunia, ialah minyak tanah. Buat teknik minyak itu adalah jiwanya mesin, penjalankan mesin. Buat perniagaan dia mengadakan untung yang besar dan tetap. Sebab itu ia jadi minyaknya politik Nasional dan Internasional kaum kapitalis, lebih-lebih yang sudah sampai berbentuk Imperialis.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Royal Dutch, sebagaimana yang terkenal di seluruh dunia, Koninklijke Nederlands Petroleum Maatschappij namanya dalam bahasa Belanda, didirikan pada tahun 1890. Pada tahun 1912 kongsi ini bergabung dengan Kongsi Minyak Inggris di Borneo bernama Shell. Gabungan minyak Belanda-Inggris ini sendiri tiada mengurus perusahaan minyak, melainkan mencari dan mengawasi uangnya dari lebih 100 dochter maatschappijen, cabangnya. Royal Dutch inilah satu contoh dari sistem Amerika, bernama Holding Company, kongsi pengikat. Royal-Dutch kongsi pengikat, inilah walaupun ia tak mengurus perusahan yang jadi puncak seluruh industri minyak di Indonesia. Diantar cabangnya, yang masyhur juga bernama BPM.",
+      "id": "MAD-9.14",
+      "indonesian": "Royal Dutch, sebagaimana yang terkenal di seluruh dunia, Koninklijke Nederlands Petroleum Maatschappij namanya dalam bahasa Belanda, didirikan pada tahun 1890. Pada tahun 1912 kongsi ini bergabung dengan Kongsi Minyak Inggris di Borneo bernama Shell. Gabungan minyak Belanda-Inggris ini sendiri tidak ada mengurus perusahaan minyak, melainkan mencari dan mengawasi uangnya dari lebih 100 anak perusahaan (maatschappijen), cabangnya. Royal Dutch inilah satu contoh dari sistem Amerika, bernama Holding Company, kongsi pengikat. Royal-Dutch kongsi pengikat, inilah walaupun ia tak mengurus perusahaan yang jadi puncak seluruh industri minyak di Indonesia. Diantar cabangnya, yang masyhur juga bernama BPM.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Ia kini yang menggali (boren) minyak dan menyaring minyak: Raffinaderijen, Anglo Saxon Cy, kongsi Inggris dengan NI Tank Stoomboot Cy mengangkut dan membagikan minyak tadi. Asiatic Petroleum Cy menguras penjualan di Asia Timur. Kantor pusat dari Royal Shell tadi ialah di London; kita semua kenal akan Deterding, seorang Belanda sebagai kepalanya. Kantor pusat dari BPM ialah (dahulunya) di Den Haag.",
+      "id": "MAD-9.15",
+      "indonesian": "Ia kini yang menggali (mengebor (boren)) minyak dan menyaring minyak: kilang penyulingan (raffinaderijen), Anglo Saxon Cy, kongsi Inggris dengan NI Tank Stoomboot Cy mengangkut dan membagikan minyak tadi. Asiatic Petroleum Cy menguras penjualan di Asia Timur. Kantor pusat dari Royal Shell tadi ialah di London; kita semua kenal akan Deterding, seorang Belanda sebagai kepalanya. Kantor pusat dari BPM ialah (dahulunya) di Den Haag.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Mesin dan perkakas yang dipakai buat menggali, membersihkan dan mengangkut minyak keseluruh pelosok dunia ini, tiada lagi terbikin pada satu apar ditempa dengan tangan, seperti di Minangkabau atau Majapahit, melainkan didatangkan dari seluruh pelosok dunia sesudah melalui bermacam-macam tingkat perusahan kemesinan pula: Dari tanah tambang ke besi kasar (pigiron), dari besi kasar ke baja dan dari baja ke mesin. Boleh jadi tanah tambangnya diambil di Cuba, besinya atau bajanya digembleng di Amerika dan mesinnya di bikin di Amerika atau Inggris.",
+      "id": "MAD-9.16",
+      "indonesian": "Mesin dan perkakas (alat produksi) yang dipakai buat menggali, membersihkan dan mengangkut minyak ke seluruh pelosok dunia ini, tidak ada lagi terbikin pada satu apar ditempa dengan tangan, seperti di Minangkabau atau Majapahit, melainkan didatangkan dari seluruh pelosok dunia sesudah melalui bermacam-macam tingkat perusahaan kemesinan pula: Dari tanah tambang ke besi kasar (besi kasar (pig iron)), dari besi kasar ke baja dan dari baja ke mesin. Boleh jadi tanah tambangnya diambil di Kuba, besinya atau bajanya digembleng di Amerika dan mesinnya di bikin di Amerika atau Inggris.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Perusahaan minyak tidak lagi lokal, pada satu daerah kecil saja atau nasional, melainkan sebab pesatnya kemajuan pesawat sudah betul-betul Internasional. Keuangan buat menjalankan perusahaan yang berdasarkan Internasional ini, tiada lagi keluar dari kantongnya anggota atau kepala kongsi, melainkan dari beberapa Bank: Bank Negara atau Bank seseorang, dari seluruh penjuru dunia pula terutama Inggris dan Belanda.",
+      "id": "MAD-9.17",
+      "indonesian": "Perusahaan minyak tidak lagi lokal, pada satu daerah kecil saja atau nasional, melainkan sebab pesatnya kemajuan pesawat (mesin/alat) sudah betul-betul Internasional. Keuangan buat menjalankan perusahaan yang berdasarkan Internasional ini, tidak ada lagi keluar dari kantongnya anggota atau kepala kongsi, melainkan dari beberapa Bank: Bank Negara atau Bank seseorang, dari seluruh penjuru dunia pula terutama Inggris dan Belanda.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Bersangkutan dengan hal ini, maka tiadalah lagi kita dapati pergaulan para buruh dengan pemimpinnya pada Zaman Tengah di Tiongkok atau pada masa Majapahit. Buruh halus dan kasar Indonesia tiadalah bisa lagi duduk atau makan bersama-sama tuan Deterding. Tidak saja antara tempat berjauhan, tetapi antara kedudukan sosial dalam masyarakat zaman sekarang ada berjauhan seperti bumi dengan langit. Kalau ada perhubungan antara tuan “besar” dengan kuli di pabrik atau galian minyak, maka perhubungan itu biasanya dijalankan oleh tingkat yang menghubungkan tangan tuan besar dengan kepala kuli. Atau kata yang lain dipakai yang menghubungkan mulut tuan besar dengan telinga kuli ialah perkataan God verdmome.",
+      "id": "MAD-9.18",
+      "indonesian": "Bersangkutan dengan hal ini, maka tidaklah lagi kita dapati pergaulan para buruh dengan pemimpinnya pada Zaman Tengah di Tiongkok atau pada masa Majapahit. Buruh halus dan kasar Indonesia tidaklah bisa lagi duduk atau makan bersama-sama tuan Deterding. Tidak saja antara tempat berjauhan, tetapi antara kedudukan sosial dalam masyarakat zaman sekarang ada berjauhan seperti bumi dengan langit. Kalau ada perhubungan antara tuan “besar” dengan kuli di pabrik atau galian minyak, maka perhubungan itu biasanya dijalankan oleh tingkat yang menghubungkan tangan tuan besar dengan kepala kuli. Atau kata yang lain dipakai yang menghubungkan mulut tuan besar dengan telinga kuli ialah perkataan God verdmome.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "C. PERLANTUNAN.",
+      "id": "MAD-9.19",
+      "indonesian": "C. PERLANTUNAN (TIMBAL-BALIK).",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Sudah diterangkan pada bagian A, perkenaan sifat Bumi dan Iklim sebagai Perkakas dan pada bagian B (a, b, c, d, e) perkenaan perkakas dengan keadaan Ekonomi. Sekarang akan ditunjukkan perlantunan diantara ketiga perkara itu.",
+      "id": "MAD-9.20",
+      "indonesian": "Sudah diterangkan pada bagian A, perkenaan (hubungan satu arah) sifat Bumi dan Iklim sebagai Perkakas (alat produksi) dan pada bagian B (a, b, c, d, e) perkenaan (hubungan satu arah) perkakas (alat produksi) dengan keadaan Ekonomi. Sekarang akan ditunjukkan perlantunan (timbal-balik) diantara ketiga perkara itu.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Pada gerakan pertama kita lihat arah gerakan itu dari sifat Bumi dan Iklim menuju ke Pesawat dari sini menuju keadaan Ekonomi (Perlantunan antara sifat Bumi dan Iklim dengan perkakas juga ada, tetapi hal ini nanti akan dibicarakan). Sekarang kita akan perlihatkan arah membalik dari Keadaan Ekonomi ke Pesawat, dan dari Pesawat ke Sifat Bumi dan Iklim.",
+      "id": "MAD-9.21",
+      "indonesian": "Pada gerakan pertama kita lihat arah gerakan itu dari sifat Bumi dan Iklim menuju ke Pesawat (mesin/alat) dari sini menuju keadaan Ekonomi (Perlantunan (timbal-balik) antara sifat Bumi dan Iklim dengan perkakas (alat produksi) juga ada, tetapi hal ini nanti akan dibicarakan). Sekarang kita akan perlihatkan arah membalik dari Keadaan Ekonomi ke Pesawat, dan dari Pesawat ke Sifat Bumi dan Iklim.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Pada gerakan pertama kita saksikan. Sifat Bumi dan Iklim. Jadi alat adanya (condition) Pesawat dan Pesawat jadi alat adanya keadaan Ekonomi. Pada gerakan membalik kita akan saksikan keadaan Ekonomi, akan jadi alat adanya Pesawat dan pesawat akan jadi alat adanya sifat Bumi dan Iklim.",
+      "id": "MAD-9.22",
+      "indonesian": "Pada gerakan pertama kita saksikan. Sifat Bumi dan Iklim. Jadi alat adanya (syarat adanya (condition)) Pesawat (mesin/alat) dan Pesawat jadi alat adanya keadaan Ekonomi. Pada gerakan membalik kita akan saksikan keadaan Ekonomi, akan jadi alat adanya Pesawat dan pesawat (mesin/alat) akan jadi alat adanya sifat Bumi dan Iklim.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Kita sekarang sudah sampai pada keadaan ekonomi yang bersifat kapitalis. Hal ini oleh semua yang berpolitik sudah umum diketahui di Indonesia. Surat kabar dan berjenis-jenis perkumpulan sudah cukup membicarakan hal ini. Dua sifat dari peraturan ekonomi kapitalis, dua sifat yang berkenaan dengan pasal ini, saya akan kemukakan disini.",
+      "id": "MAD-9.23",
+      "indonesian": "Kita sekarang sudah sampai pada keadaan ekonomi yang bersifat kapitalis. Hal ini oleh semua yang berpolitik sudah umum diketahui di Indonesia. Surat kabar dan berjenis-jenis perkumpulan sudah cukup membicarakan hal ini. Dua sifat dari peraturan ekonomi kapitalis, dua sifat yang berkenaan dengan pasal ini, saya akan kemukakan di sini.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Penghasilan liar, anarchy in the production ;",
+      "id": "MAD-9.24",
+      "indonesian": "Penghasilan (produksi) liar, anarki in the produksi;",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Persaingan (concurency).",
+      "id": "MAD-9.25",
+      "indonesian": "Persaingan (persaingan (concurrency)).",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Pada zaman pra-monopoly, sebelum monopoli zaman sekarang, maka penghasilan liar itu umum sekali. Satu industrialis tak tahu-menahu dengan kapitalis lainnya, walaupun senegara. Banyaknya hasil perusahaannya dan harga barangnya ia tetapkan sendiri. Dia tiada rembukan tentang banyaknya hasil dan harganya itu dengan kawannya. Pada zaman yang umumnya zaman monopoli ini, terutama Amerika, beberapa perusahaan bergabung. Gabungan ini menentukan banyak hasil dan harga barang buat seluruh gabungan, serta banyak hasil dan harga barang buat masing-masing perusahaan yang bergabung. Jadi dalam monopoli itu anarchy in production, penghasilan liar, sudah jadi planned production, penghasilan dirancang, diatur lebih dahulu. Tetapi terhadap monopoloi lain, baik dalam atau pun diluar negara, penghasilan liar tadi masih bersimaharajalela. Satu monopoli tiada berembuk dengan monopoli lain tentang berapa hasil atau harga yang dia mau adakan.",
+      "id": "MAD-9.26",
+      "indonesian": "Pada zaman pra-monopoly, sebelum monopoli zaman sekarang, maka penghasilan (produksi) liar itu umum sekali. Satu industrialis tak tahu-menahu dengan kapitalis lainnya, walaupun senegara. Banyaknya hasil perusahaannya dan harga barangnya ia tetapkan sendiri. Dia tidak ada rembukan tentang banyaknya hasil dan harganya itu dengan kawannya. Pada zaman yang umumnya zaman monopoli ini, terutama Amerika, beberapa perusahaan bergabung. Gabungan ini menentukan banyak hasil dan harga barang buat seluruh gabungan, serta banyak hasil dan harga barang buat masing-masing perusahaan yang bergabung. Jadi dalam monopoli itu anarki in produksi, penghasilan liar, sudah jadi terencana produksi, penghasilan dirancang, diatur lebih dahulu. Tetapi terhadap monopoli lain, baik dalam atau pun di luar negara, penghasilan liar tadi masih bersimaharajalela. Satu monopoli tidak ada berembuk dengan monopoli lain tentang berapa hasil atau harga yang dia mau adakan.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Akibatnya atau sejajar dengan penghasilan liar tadi ialah persaingan yang hebat. Pada zaman yang di Inggris dinamai Free Trade, persaingan itu pesat sekali dan dimuliakan sekali oleh seseorang kapitalis dan pujangganya ahli ekonomi. Kata mereka, persaingan mati-matian itu mengadakan hasil terbanyak dan termurah. Seperti dalam Alam, Darwin punya struggle for existence itu, jadi alat adanya hewan dan anggotanya yang lebih baik, begitu pertarungan mati-matian dalam lapangan Ekonomi itu jadi alat adanya perusahaan pabrik dan mesinnya yang maha tangkas. (Berapa pabrik yang tak jalan dan berapa kaum buruh yang terlantar, menganggur, tiada dibicarakan disini!).",
+      "id": "MAD-9.27",
+      "indonesian": "Akibatnya atau sejajar dengan penghasilan (produksi) liar tadi ialah persaingan yang hebat. Pada zaman yang di Inggris dinamai bebas (free) dagang (trade), persaingan itu pesat sekali dan dimuliakan sekali oleh seseorang kapitalis dan pujangganya ahli ekonomi. Kata mereka, persaingan mati-matian itu mengadakan hasil terbanyak dan termurah. Seperti dalam Alam, Darwin punya perjuangan for hidup itu, jadi alat adanya hewan dan anggotanya yang lebih baik, begitu pertarungan mati-matian dalam lapangan Ekonomi itu jadi alat adanya perusahaan pabrik dan mesinnya yang maha tangkas. (Berapa pabrik yang tak jalan dan berapa kaum buruh yang terlantar, menganggur, tidak ada dibicarakan di sini!).",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Dalam satu monopoli Gajah, Mammoth Organisation, zaman sekarang memang persaingan itu antara satu anggota dan anggota lain dalam Monopoli itu memang sudah hilang, bergantikan koperasi, tolong-bertolong. Tetapi persaingan itu terus berlaku antara satu mammoth organisation dengan mammoth yang lain. Awasi saja bagaimana gajah Koninklijke Nederlands Petroleum My di negeri kita ini berjuang dengan gajah Standard Oil.",
+      "id": "MAD-9.28",
+      "indonesian": "Dalam satu monopoli Gajah, raksasa (mammoth) organisasi, zaman sekarang memang persaingan itu antara satu anggota dan anggota lain dalam Monopoli itu memang sudah hilang, bergantikan koperasi, tolong-bertolong. Tetapi persaingan itu terus berlaku antara satu mammoth organisasi dengan mammoth yang lain. Awasi saja bagaimana gajah Koninklijke Nederlands Petroleum My di negeri kita ini berjuang dengan gajah Standard Oil.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Kalah menangnya satu hewan dengan hewan lain atau dengan Alam sendiri, terutama ditentukan oleh anggota pertarungannya. Singa oleh kuku dan taringnya, begitulah dalam pertaruan ekonomi itu, pesawat itu, tehnik itu jadi kuku dan taringnya. Selain dari factor lain-lain seperti pimpinan, susunan, penjualan dsb, pesawat itulah yang jadi kuncinya kemenangan.",
+      "id": "MAD-9.29",
+      "indonesian": "Kalah menangnya satu hewan dengan hewan lain atau dengan Alam sendiri, terutama ditentukan oleh anggota pertarungannya. Singa oleh kuku dan taringnya, begitulah dalam pertarungan ekonomi itu, pesawat (mesin/alat) itu, teknik itu jadi kuku dan taringnya. Selain dari faktor lain-lain seperti pimpinan, susunan, penjualan dsb, pesawat itulah yang jadi kuncinya kemenangan.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Pesawat ini memukul pada dua pihak, dia menoleh ke penjuru kapitalis saingan. Saingan yang mempunyai mesin yang absolute, kolot, kurang cepat dan kurang efficient, kurang mencukup, mesti kalah oleh mesin yang lebih cepat dan mencukupi lebih efficient. Harga barang yang dihasilkan yang di belakang ini lebih murah dan tahan dan lebih bagus. Pada pihak yang lain, si Kapitalis menoleh kepada buruhnya. Makin tinggi gaji buruh, kalau dibanding dengan harga mesin, ialah makin rendah untungnya. Makin tinggi harga mesin kalau dibanding dengan bayaran gaji buruh, makin tinggi untungnya. Seperti kata Marx, makin tinggi capital structure, susunan kapital, makin besar untungnya.",
+      "id": "MAD-9.30",
+      "indonesian": "Pesawat (mesin/alat) ini memukul pada dua pihak, dia menoleh ke penjuru kapitalis saingan. Saingan yang mempunyai mesin yang absolut, kolot, kurang cepat dan kurang efisien, kurang mencukup, mesti kalah oleh mesin yang lebih cepat dan mencukupi lebih efisien. Harga barang yang dihasilkan yang di belakang ini lebih murah dan tahan dan lebih bagus. Pada pihak yang lain, si Kapitalis menoleh kepada buruhnya. Makin tinggi gaji buruh, kalau dibanding dengan harga mesin, ialah makin rendah untungnya. Makin tinggi harga mesin kalau dibanding dengan bayaran gaji buruh, makin tinggi untungnya. Seperti kata Marx, makin tinggi modal struktur, susunan kapital, makin besar untungnya.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Contoh dari Marx dikeluarkan dari “jembatan keledai” saja. Sudah 20 tahun lebih disimpan dalam otak. Maaf kalau ada kesalahan. Angkanya saya bikin sendiri.",
+      "id": "MAD-9.31",
+      "indonesian": "Contoh dari Marx dikeluarkan dari “jembatan keledai” saja. Sudah 20 tahun lebih disimpan dalam otak. Maaf kalau ada kesalahan. Angkanya saya bikin sendiri.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Andaikan 5 modal :",
+      "id": "MAD-9.32",
+      "indonesian": "Andaikan 5 modal:",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Mesin Rupiah Gaji Buruh Rupiah",
+      "id": "MAD-9.33",
+      "indonesian": "Mesin Rupiah Gaji Buruh Rupiah",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Jumlah Modal",
+      "id": "MAD-9.34",
+      "indonesian": "Jumlah Modal",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Surplus Valus (nilai lebih) 100 % gaji buruh",
+      "id": "MAD-9.35",
+      "indonesian": "Surplus value (nilai) (nilai lebih) 100 % gaji buruh",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Untung 50 % nilai buruh",
+      "id": "MAD-9.36",
+      "indonesian": "Untung 50 % nilai buruh",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "100",
+      "id": "MAD-9.37",
+      "indonesian": "100",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "100",
+      "id": "MAD-9.38",
+      "indonesian": "100",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "100",
+      "id": "MAD-9.39",
+      "indonesian": "100",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "100",
+      "id": "MAD-9.40",
+      "indonesian": "100",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "100",
+      "id": "MAD-9.41",
+      "indonesian": "100",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Andaikan 5 modal itu kepunyaan seorang kapitalis. Yang 1 ialah modal kebun kapas ; 2. buat membersihkan kapas ; 3. buat memintal benang ; 4. menenun kain ; 5. buat mencat. Jumlah lima modal R. 500,- Jumlah untung R. 63,- Pukul rata untungnya 63/5 = R 12,60.",
+      "id": "MAD-9.42",
+      "indonesian": "Andaikan 5 modal itu kepunyaan seorang kapitalis. Yang 1 ialah modal kebun kapas; 2. Buat membersihkan kapas; 3. Buat memintal benang; 4. Menenun kain; 5. Buat mencat. Jumlah lima modal R. 500,- Jumlah untung R. 63,- Pukul rata untungnya 63/5 = R 12,60.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Modal 1 yang mesinnya seharga R 50,- kurang R 12,40",
+      "id": "MAD-9.43",
+      "indonesian": "Modal 1 yang mesinnya seharga R 50,- kurang R 12,40",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Modal 2 yang mesinnya seharga R 70,- kurang R 2,40",
+      "id": "MAD-9.44",
+      "indonesian": "Modal 2 yang mesinnya seharga R 70,- kurang R 2,40",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Modal 3 yang mesinnya seharga R 80,- lebih R 2,60 untung pukul rata R. 12,60",
+      "id": "MAD-9.45",
+      "indonesian": "Modal 3 yang mesinnya seharga R 80,- lebih R 2,60 untung pukul rata R. 12,60",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Modal 4 yang mesinnya seharga R 85,- lebih R 4,60",
+      "id": "MAD-9.46",
+      "indonesian": "Modal 4 yang mesinnya seharga R 85,- lebih R 4,60",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Modal 5 yang mesinnya seharga R 90,- lebih R 7,60",
+      "id": "MAD-9.47",
+      "indonesian": "Modal 5 yang mesinnya seharga R 90,- lebih R 7,60",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Jumlah modal 1 dan 2 kurang R. 14,80 dari pukul rata, ialah R 12,60",
+      "id": "MAD-9.48",
+      "indonesian": "Jumlah modal 1 dan 2 kurang R. 14,80 dari pukul rata, ialah R 12,60",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Jumlah modal 3, 4 dan 5 lebih R. 14,80 dari pukul rata, ialah R 12,60",
+      "id": "MAD-9.49",
+      "indonesian": "Jumlah modal 3, 4 dan 5 lebih R. 14,80 dari pukul rata, ialah R 12,60",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Dengan kenaikan modal buat mesin dari 80 ke 84 ke 90 naik pula kelebihan untung dari pukul rata dari R 2,60 ke R 4,60 dan ke R 7,60. Tentu pemakian mesin ada batasnya. Harga mesin tak bisa sampai ke 100. ini berarti tak memakai buruh lagi.",
+      "id": "MAD-9.50",
+      "indonesian": "Dengan kenaikan modal buat mesin dari 80 ke 84 ke 90 naik pula kelebihan untung dari pukul rata dari R 2,60 ke R 4,60 dan ke R 7,60. Tentu pemakaian mesin ada batasnya. Harga mesin tak bisa sampai ke 100. Ini berarti tak memakai buruh lagi.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Tetapi dalam batas ini memang kenaikan modal mesin berarti kenaikan untung dari untung pukul rata. Diatas dimisalkan 5 modal kepunyaan satu orang kapitalis. Artinya sama kalau 5 modal ini kepunyaan 5 orang, berlain-lain kapitalis. Karena 5 kapitalis inipun masuk satu kaum atau Klas.",
+      "id": "MAD-9.51",
+      "indonesian": "Tetapi dalam batas ini memang kenaikan modal mesin berarti kenaikan untung dari untung pukul rata. Di atas dimisalkan 5 modal kepunyaan satu orang kapitalis. Artinya sama kalau 5 modal ini kepunyaan 5 orang, berlain-lain kapitalis. Karena 5 kapitalis inipun masuk satu kaum atau Kelas.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Seligi tajam balik tertimbal, tak ujung pangkal mengena, kata kapitalist. Pesawat baru itu memukul kedua pihak, kepada saingan dan kepada kaum buruh tiada heran kalau kapitalis selalu mendekati inventor, pendapat. Pada tiap-tiap perusahaan besar juga terdapat laboratorium yan modern dengan inventor atau calon inventor yang cerdas. Memang pemakaian invention, pendapat baru itu pada zaman monopoli ini ada terbatas, tidak lagi seperti pada masa “Free trade”, pesawat baru itu tetap tinggal jadi perkakasnya kapitalis buat menewaskan musuh saingannya atau kaum buruh. Sedikit panjang ktia menyimpang diatas, tetapi tiada bisa dihindarkan.",
+      "id": "MAD-9.52",
+      "indonesian": "Seligi tajam balik tertimbal, tak ujung pangkal mengena, kata kapitalis. Pesawat (mesin/alat) baru itu memukul kedua pihak, kepada saingan dan kepada kaum buruh tidak ada heran kalau kapitalis selalu mendekati penemu (inventor), penemuan. Pada tiap-tiap perusahaan besar juga terdapat laboratorium yan modern dengan penemu (inventor) atau calon penemu (inventor) yang cerdas. Memang pemakaian penemuan (invention), penemuan baru itu pada zaman monopoli ini ada terbatas, tidak lagi seperti pada masa “bebas (free) trade”, pesawat (mesin/alat) baru itu tetap tinggal jadi perkakasnya kapitalis buat menewaskan musuh saingannya atau kaum buruh. Sedikit panjang kita menyimpang di atas, tetapi tidak ada bisa dihindarkan.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Sekarang kita kembali pada pangkal persoalan. Ekonomi menjadi alat adanya Pesawat dan Pesawat menjadi alat adanya Bumi dan Iklim. Dalam keterangan dibelakang yang rupanya menyimpang tadi sudah termasuk kepastian, bahwa keadaan ekonomi jadi alat adanya pesawat. Siapa yang melihat film yang banyak sekali memberi pelajaran itu, saya maksud “Edison the man” dia bisa pastikan, bagaimana keadaan ekonomi, disini juga mengandung arti sempit, ialah keadaan ekonomi Edison sendiri, dalam perusahaan listerik, kepunyaan dan di bawah pimpinannya itu, memaksa dia mendapat pesawat yang baru.",
+      "id": "MAD-9.53",
+      "indonesian": "Sekarang kita kembali pada pangkal persoalan. Ekonomi menjadi alat adanya Pesawat (mesin/alat) dan Pesawat menjadi alat adanya Bumi dan Iklim. Dalam keterangan di belakang yang rupanya menyimpang tadi sudah termasuk kepastian, bahwa keadaan ekonomi jadi alat adanya pesawat (mesin/alat). Siapa yang melihat film yang banyak sekali memberi pelajaran itu, saya maksud “Edison the man” dia bisa pastikan, bagaimana keadaan ekonomi, di sini juga mengandung arti sempit, ialah keadaan ekonomi Edison sendiri, dalam perusahaan listrik, kepunyaan dan di bahwa pimpinannya itu, memaksa dia mendapat pesawat yang baru.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Begitulah juga tiap-tiap perusahaan dengan laboratoriumnya mencoba membentuk pesawat yang baru, yang bisa mengadakan hasil lebih banyak, lebih cepat, lebih mufah dan lebih tahan serta bagus.",
+      "id": "MAD-9.54",
+      "indonesian": "Begitulah juga tiap-tiap perusahaan dengan laboratoriumnya mencoba membentuk pesawat (mesin/alat) yang baru, yang bisa mengadakan hasil lebih banyak, lebih cepat, lebih murah dan lebih tahan serta bagus.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Perang itu bengis, memusnahkan jiwa muda, jiwa sehat kuat, dan berani dan banyak mengandung pengarapan buat masyarakat, memusnahkan harta berjuta-juta, memperdalam dendam kesumat satu Negara dengan Negara lain. Tetapi satu Negara yang berperang dengan Rakyat Negara lain itu tak kenal-mengenal satu sama lainnya. Janganlah pula bermusuhan. Bala hidup semacam itu sukur, diantara orang Indonesia tidak sedikit yang mengerti, sudah tidak dianggap lagi sebagai kemauan Tuhan. Perang itu semata-mata kemauan dan perbuatan manusia, dan boleh dikehendaki dan diperhentikan oleh manusia pula. Perang tidak lain melainkan penjelmaan persaiangan ekonomi yang terakhir: buat merebut pasar, merebut bahan dan merebut tempat buat menanam kapital sendiri dengan aman dan untung banyak. Perang ialah bentuk terakhir dari persaingan ekonomi. Disinilah pula terbentuk sejelas-jelasnya kebenaran, bagaimana keadaan ekonomi itu (baca persaingan kapitalisme) membentuk pesawat membunuh.",
+      "id": "MAD-9.55",
+      "indonesian": "Perang itu bengis, memusnahkan jiwa muda, jiwa sehat kuat, dan berani dan banyak mengandung pengharapan buat masyarakat, memusnahkan harta berjuta-juta, memperdalam dendam kesumat satu Negara dengan Negara lain. Tetapi satu Negara yang berperang dengan Rakyat Negara lain itu tak kenal-mengenal satu sama lainnya. Janganlah pula bermusuhan. Bala hidup semacam itu syukur, diantara orang Indonesia tidak sedikit yang mengerti, sudah tidak dianggap lagi sebagai kemauan Tuhan. Perang itu semata-mata kemauan dan perbuatan manusia, dan boleh dikehendaki dan diperhentikan oleh manusia pula. Perang tidak lain melainkan penjelmaan persaingan ekonomi yang terakhir: buat merebut pasar, merebut bahan dan merebut tempat buat menanam kapital sendiri dengan aman dan untung banyak. Perang ialah bentuk terakhir dari persaingan ekonomi. Disinilah pula terbentuk sejelas-jelasnya kebenaran, bagaimana keadaan ekonomi itu (baca persaingan kapitalisme) membentuk pesawat (mesin/alat) membunuh.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Ratusan otak yang maha cerdas di Asia, Amerika dan Eropa pada ketika saya menulis buku ini, dipakai oleh pemerintahnya masing-masing buat mendapatkan kapal terbang yang lebih cepat terbang, cepat berputarnya dan berat serta jitu menembaknya. Tank yang maha cepat, maha kebal dan maha tangkas tembakannya. Kapal penempur yang maha kebal dan maha dahsyat tembakannya. Kapal selam yang bisa paling lama di bawah laut dan paling jitu tembakannya.",
+      "id": "MAD-9.56",
+      "indonesian": "Ratusan otak yang maha cerdas di Asia, Amerika dan Eropa pada ketika saya menulis buku ini, dipakai oleh pemerintahnya masing-masing buat mendapatkan kapal terbang yang lebih cepat terbang, cepat berputarnya dan berat serta jitu menembaknya. Tank yang maha cepat, maha kebal dan maha tangkas tembakannya. Kapal penempur yang maha kebal dan maha dahsyat tembakannya. Kapal selam yang bisa paling lama di bahwa laut dan paling jitu tembakannya.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Kini saya mau teruskan uraian saya pada arah terakhir, dimana pesawat menjadi alat adanya sifat Bumi dan Iklim Baru. Bukankah keadaan Bumi Jepang sebetulnya berubah, sesudah tunel, tembusan, terowongan di bawah laut diantara Jepang dan Korea diadakan? Bukankah keadaan bumi Inggris dan Eropa akan berubah, kalau sekiranya idaman Napoleon lebih dari seratus tahun lalu dijalankan ? Bumi Indonesia pun berubah. Rawa besar-besar di Sumatera Timur yang dahulu dengan nyamuk anophelesnya, musuh besar bangsa Indonesia, sekarang sudah jadi tanah yang subur dimana penduduk berkembang biak. Bumi Indonesia niscaya akan bisa berubah, ya, dibentuk baru sama sekali. Tunggulah dengan sabar.",
+      "id": "MAD-9.57",
+      "indonesian": "Kini saya mau teruskan uraian saya pada arah terakhir, di mana pesawat (mesin/alat) menjadi alat adanya sifat Bumi dan Iklim Baru. Bukankah keadaan Bumi Jepang sebetulnya berubah, sesudah terowongan, tembusan, terowongan di bahwa laut diantara Jepang dan Korea diadakan? Bukankah keadaan bumi Inggris dan Eropa akan berubah, kalau sekiranya idaman Napoleon lebih dari seratus tahun lalu dijalankan? Bumi Indonesia pun berubah. Rawa besar-besar di Sumatera Timur yang dahulu dengan nyamuk anophelesnya, musuh besar bangsa Indonesia, sekarang sudah jadi tanah yang subur di mana penduduk berkembang biak. Bumi Indonesia niscaya akan bisa berubah, ya, dibentuk baru sama sekali. Tunggulah dengan sabar.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Begitu juga negeri Belanda! Pesawat sudah cukup maju sehingga laut pun sudah ditukar menjadi daratan. Tiada mustahil lagi bahwa iklim bisa dibantah. Dimana iklim tiada memberi hujan, pesawat sudah bisa mengadakan hujan itu. Iklim itu sudah bisa dibataskan dan kalau menurut teori saja dan tehnik saja sudah bisa dibentuk. Sifat dan iklim tidak lagi sifat yang tak bisa dirubah, melainkan sifat di bawah daerah perkakas. Cuma sang tempo saja sedikit meminta kesabaran.",
+      "id": "MAD-9.58",
+      "indonesian": "Begitu juga negeri Belanda! Pesawat (mesin/alat) sudah cukup maju sehingga laut pun sudah ditukar menjadi daratan. Tidak ada mustahil lagi bahwa iklim bisa dibantah. Di mana iklim tidak ada memberi hujan, pesawat (mesin/alat) sudah bisa mengadakan hujan itu. Iklim itu sudah bisa dibataskan dan kalau menurut teori saja dan teknik saja sudah bisa dibentuk. Sifat dan iklim tidak lagi sifat yang tak bisa dirubah, melainkan sifat di bahwa daerah perkakas (alat produksi). Cuma sang tempo saja sedikit meminta kesabaran.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Pasal 10. ICHTISAR.",
+      "id": "MAD-9.59",
+      "indonesian": "Pasal 10. IKHTISAR.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Buat membulatkan perlantunan dan perkenaan antara beberapa benda dasar Masyarakat dengan Tata Jiwa, Idaman, Masyarakat itu, saya beri ichtisar dibawah ini :",
+      "id": "MAD-9.60",
+      "indonesian": "Buat membulatkan perlantunan (timbal-balik) dan perkenaan (hubungan satu arah) antara beberapa benda dasar Masyarakat dengan Tata Jiwa, Idaman, Masyarakat itu, saya beri ikhtisar di bahwa ini:",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Bagian 1. PERLANTUNAN BESAR ANTARA MASYARAKAT DAN PAHAM",
+      "id": "MAD-9.61",
+      "indonesian": "Bagian 1. PERLANTUNAN (TIMBAL-BALIK) BESAR ANTARA MASYARAKAT DAN PAHAM",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Mula-mula sesuatu masyarakat itu jadi alat adanya (condition) paham dan sampai pada satu tingkat, mata paham tadi melantun menjadi alat adanya Masyarakat Baru.",
+      "id": "MAD-9.62",
+      "indonesian": "Mula-mula sesuatu masyarakat itu jadi alat adanya (syarat adanya (condition)) paham dan sampai pada satu tingkat, mata paham tadi melantun menjadi alat adanya Masyarakat Baru.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Khususnya: Pada permulaan, sesuatu masyarakat yang timbul pada sesuatu bagian bumi yang mempunyai sifat dan iklim yang tentu, mengadakan sesuatu macam pesawat, sesuatu macam ekonomi dan sesuatu macam klas yang berpolitik Negara. Masyarakat semacam itu menjadi alat adanya tata jiwa, pemandangan, idaman dan impian masyarakat itu. Pada satu ketika tata jiwa, pemandangan, idaman dan impian masyarakat jadi melantun menjadi alat adanya klas berpolitik, ekonomi, pesawat, ya, Bumi dan Iklim yang semuanya baru.",
+      "id": "MAD-9.63",
+      "indonesian": "Khususnya: Pada permulaan, sesuatu masyarakat yang timbul pada sesuatu bagian bumi yang mempunyai sifat dan iklim yang tentu, mengadakan sesuatu macam pesawat (mesin/alat), sesuatu macam ekonomi dan sesuatu macam kelas yang berpolitik Negara. Masyarakat semacam itu menjadi alat adanya tata jiwa, pemandangan, idaman dan impian masyarakat itu. Pada satu ketika tata jiwa, pemandangan, idaman dan impian masyarakat jadi melantun menjadi alat adanya kelas berpolitik, ekonomi, pesawat, ya, Bumi dan Iklim yang semuanya baru.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Misal pertama: Masyarakat feodal Perancis sebelum tahun 1789 menjadi alat adanya paham revolusioner, dan paham tadi pada tahun 1789 melantun menjadi adanya masyarakat Borjuis (Kapitalisme).",
+      "id": "MAD-9.64",
+      "indonesian": "Misal pertama: Masyarakat feodal Perancis sebelum tahun 1789 menjadi alat adanya paham revolusioner, dan paham tadi pada tahun 1789 melantun menjadi adanya masyarakat Borjuis (Kapitalisme).",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Misal kedua: Masyarakat semi-kapitalistis di Rusia sebelum tahun 1917 menjadi alat adanya paham Komunistis dan paham ini akhirnya cukup mendapat pengikut buat mengadakan masyarakat Soviet Rusia.",
+      "id": "MAD-9.65",
+      "indonesian": "Misal kedua: Masyarakat semi-kapitalistis di Rusia sebelum tahun 1917 menjadi alat adanya paham Komunistis dan paham ini akhirnya cukup mendapat pengikut buat mengadakan masyarakat Soviet Rusia.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Bagian 2. PERLANTUNAN KECIL.",
+      "id": "MAD-9.66",
+      "indonesian": "Bagian 2. PERLANTUNAN (TIMBAL-BALIK) KECIL.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Sifat Bumi dan Iklim yang menjadi alat adanya perkakas itu menjadi alat adanya keadaan ekonomi, yakni perhubungan manusia dalam sesuatu cara penghasilan. Sampai ke tingkat ini dengan perantaraan klas yang berkuasa, arah perkenaan tadi membalik menjadi alat adanya perkakas baru dan sifat Bumi dan Iklim yang baru.",
+      "id": "MAD-9.67",
+      "indonesian": "Sifat Bumi dan Iklim yang menjadi alat adanya perkakas (alat produksi) itu menjadi alat adanya keadaan ekonomi, yakni perhubungan manusia dalam sesuatu cara penghasilan (produksi). Sampai ke tingkat ini dengan perantaraan kelas yang berkuasa, arah perkenaan (hubungan satu arah) tadi membalik menjadi alat adanya perkakas baru dan sifat Bumi dan Iklim yang baru.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Misal : Keadaan Kapitalis menimbulkan persaingan antara satu kapitalis dengan kapitalis lain, dan perbantahan antara Kapitalis dan Buruh. Persaingan dan perbantahan itu jadi alat adanya perkakas baru yang lebih efficient. Perkakas itu sekarang sudah sampai ke tingkat begitu tinggi, sampai sudah bisa menjadi alat adanya Bumi baru. (Iktisar ini sebetulnya sudah termauk pada bagian 1, diatas. Ditulis disini guna buat melebarkan arti bagian benda dari masyarakat).",
+      "id": "MAD-9.68",
+      "indonesian": "Misal: Keadaan Kapitalis menimbulkan persaingan antara satu kapitalis dengan kapitalis lain, dan perbantahan antara Kapitalis dan Buruh. Persaingan dan perbantahan itu jadi alat adanya perkakas (alat produksi) baru yang lebih efisien. Perkakas (alat produksi) itu sekarang sudah sampai ke tingkat begitu tinggi, sampai sudah bisa menjadi alat adanya Bumi baru. (Iktisar ini sebetulnya sudah termasuk pada bagian 1, di atas. Ditulis di sini guna buat melebarkan arti bagian benda dari masyarakat).",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Bagian 3. PERKENAAN (SATU ARAH).",
+      "id": "MAD-9.69",
+      "indonesian": "Bagian 3. PERKENAAN (SATU ARAH).",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "Sifat Bumi dan Iklim jadi alat adanya pesawat. Pesawat itu jadi alat adanya perhubungan ekonomi. Perhubungan ekonomi itu menjadi alat adanya klas yang berkuasa. Dua perkakas ini, yakni perhubungan Ekonomi dan Undang serta politik klas yang berkuasa menjadi alat adanya Tata Jiwa beberapa klas dalam masyarakat itu. Tata Jiwa itu akhirnya menjadi alat adanya pemandangan, cara berpikir, idaman dan impian dunia beberapa klas dalam masyarakat itu.",
+      "id": "MAD-9.70",
+      "indonesian": "Sifat Bumi dan Iklim jadi alat adanya pesawat (mesin/alat). Pesawat (mesin/alat) itu jadi alat adanya perhubungan ekonomi. Perhubungan ekonomi itu menjadi alat adanya kelas yang berkuasa. Dua perkakas (alat produksi) ini, yakni perhubungan Ekonomi dan Undang (hukum/kaidah) serta politik kelas yang berkuasa menjadi alat adanya Tata Jiwa beberapa kelas dalam masyarakat itu. Tata Jiwa itu akhirnya menjadi alat adanya pemandangan, cara berpikir, idaman dan impian dunia beberapa kelas dalam masyarakat itu.",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "BAB IV: SCIENCE (LANJUTAN)",
+      "id": "MAD-9.71",
+      "indonesian": "BAB IV: SAINS (LANJUTAN)",
+      "section": "Bab V — Dialektika"
+    },
+    {
+      "english": "MADILOG",
+      "id": "MAD-9.72",
+      "indonesian": "MADILOG",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tan Malaka (1943)",
+      "id": "MAD-9.73",
+      "indonesian": "Tan Malaka (1943)",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "BAB V I",
+      "id": "MAD-9.74",
+      "indonesian": "BAB V I",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "L O G I K A",
+      "id": "MAD-9.75",
+      "indonesian": "L O G I K A",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Berikut sudah saya layani Logika Mystika, Filsafat Ilmu Bukti dan Dialektika. Sekarang saya sampai kepada perkara terakhir ialah Logika.",
+      "id": "MAD-9.76",
+      "indonesian": "Berikut sudah saya layani Logika Mistika, Filsafat Ilmu Bukti dan Dialektika. Sekarang saya sampai kepada perkara terakhir ialah Logika.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Ikutan (orde) itu sudah tentu boleh disusun dengan jalan lain, yaitu menurut penjuru masing-masing si pemandang. Saya sebut ikutan diatas, karena ikutan semacam itu ada sedikit cocok dengan genelogy, turun-menurunnya, menurut tuannya semua perkara tersebut. Saya pikir tiada bisa disangkal, bahwa Logika Mystika, ialah Logika yang berasalan kepercayaan semata-mata, bukan bukti yang dipancainderakan atau diperalamkan, itulah ilmu yang setua-tuanya didunia ini.",
+      "id": "MAD-9.77",
+      "indonesian": "Ikutan (orde) itu sudah tentu boleh disusun dengan jalan lain, yaitu menurut penjuru masing-masing si pemandang. Saya sebut ikutan di atas, karena ikutan semacam itu ada sedikit cocok dengan genealogi, turun-menurunnya, menurut tuannya semua perkara tersebut. Saya pikir tidak ada bisa disangkal, bahwa Logika Mistika, ialah Logika yang berasalan kepercayaan semata-mata, bukan bukti yang dipancainderakan atau diuji dengan percobaan, itulah ilmu yang setua-tuanya didunia ini.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dari Ilmu Mystika lahir Filsafat dan Filsafat ini pecah dua: Pada pihak satu terdapat Ilmu Bukti yang melayani Matematika, Ilmu Alam dan Ilmu Masyarakat. Pada lain pihak terdapat Dialektika dan Logika. Sudahlah tentu tiada bisa ditentukan dengan pasti, bila Ilmu Bukti itu dilahirkan oleh filsafat, atau pada tanggal berapa Ilmu Bukti itu dilahirkan oleh filsafat, atau pada tanggal berapa Ilmu Bukti berpisah dengan Dialektika dan Logika. Ilmu Bukti, Dialektika dan Logika, adalah rapat sekali seluk-beluknya satu dengan lainnya. Tiadalah bisa ditentukan dengan batas yang tajam dimana ketiga ilmu itu bisa ditentukan dengan batas yang tajam dimana ketiga ilmu itu masing-masing mesti ditempatkan. Perbedaan yang menyolok mata sudah ditentukan, tetapi masing-masing ada mempunyai bagian yang bersamaan. Tetapi dengan melakonkan semua perkara tadi keatas panggung menurut genealogie, dan mengemukakan perbedaan dan persamaan masing-masing bisa tercapai maksud saya: (1) memberi kebulatan dari Madilog, (2) menyingkirkan herhalingen, membicarakan satu perkara berulang-ulang, lebih dari mestinya.",
+      "id": "MAD-9.78",
+      "indonesian": "Dari Ilmu Mistika lahir Filsafat dan Filsafat ini pecah dua: Pada pihak satu terdapat Ilmu Bukti yang melayani Matematika, Ilmu Alam dan Ilmu Masyarakat. Pada lain pihak terdapat Dialektika dan Logika. Sudahlah tentu tidak ada bisa ditentukan dengan pasti, bila Ilmu Bukti itu dilahirkan oleh filsafat, atau pada tanggal berapa Ilmu Bukti itu dilahirkan oleh filsafat, atau pada tanggal berapa Ilmu Bukti berpisah dengan Dialektika dan Logika. Ilmu Bukti, Dialektika dan Logika, adalah rapat sekali seluk-beluknya satu dengan lainnya. Tidaklah bisa ditentukan dengan batas yang tajam di mana ketiga ilmu itu bisa ditentukan dengan batas yang tajam di mana ketiga ilmu itu masing-masing mesti ditempatkan. Perbedaan yang menyolok mata sudah ditentukan, tetapi masing-masing ada mempunyai bagian yang bersamaan. Tetapi dengan melakonkan semua perkara tadi ke atas panggung menurut genealogi, dan mengemukakan perbedaan dan persamaan masing-masing bisa tercapai maksud saya: (1) memberi kebulatan dari Madilog, (2) menyingkirkan pengulangan (herhalingen), membicarakan satu perkara berulang-ulang, lebih dari mestinya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dahulu dalam lakon filsafat, saya masukan sebagian dari perkara Dialektika. Hal ini sudah tentu tiada bisa disingkiri, karena Filsafat dan Dialektika adalah ibu dan anak. Begitu juga ketika menguraikan Ilmu Bukti saya campurkan perkara Logika. Inipun tiada bisa disingkiri, karena Ilmu Bukti dan Logika itu adalah dua saudara kembar.",
+      "id": "MAD-9.79",
+      "indonesian": "Dahulu dalam lakon filsafat, saya masukan sebagian dari perkara Dialektika. Hal ini sudah tentu tidak ada bisa disingkiri, karena Filsafat dan Dialektika adalah ibu dan anak. Begitu juga ketika menguraikan Ilmu Bukti saya campurkan perkara Logika. Inipun tidak ada bisa disingkiri, karena Ilmu Bukti dan Logika itu adalah dua saudara kembar.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada beberapa Negara Barat dan Amerika, disekolah menengah-tinggipun Logika itu diajarkan sebagai vak (pelajaran) yang terkhusus bersama-sama dengan Ilmu Bukit yang lain-lain. Sudah tentu para mahasiswa, murid-luruh mendapat pelajaran, terkecuali tentang Logika, sebelum dianjurkan Ilmu Bukti. Sebaliknya dalam buku Logika zaman sekarang tak ketinggalan lagi contoh yang diambil dari Ilmu Bukti. Begitulah Ilmu Bukti dan Logika Isi-mengisi. Hal ini juga menggambarkan pentingnya Logika sebagai ilmu berpikir. Teatpi janganlah terlalu dilebihi kepentingannya itu, berapapun pentingnya dalam daerah sendiri.",
+      "id": "MAD-9.80",
+      "indonesian": "Pada beberapa Negara Barat dan Amerika, disekolah menengah-tinggipun Logika itu diajarkan sebagai mata pelajaran (vak) (pelajaran) yang terkhusus bersama-sama dengan Ilmu Bukit yang lain-lain. Sudah tentu para mahasiswa, murid-luruh mendapat pelajaran, terkecuali tentang Logika, sebelum dianjurkan Ilmu Bukti. Sebaliknya dalam buku Logika zaman sekarang tak ketinggalan lagi contoh yang diambil dari Ilmu Bukti. Begitulah Ilmu Bukti dan Logika Isi-mengisi. Hal ini juga menggambarkan pentingnya Logika sebagai ilmu berpikir. Teatpi janganlah terlalu dilebihi kepentingannya itu, berapapun pentingnya dalam daerah sendiri.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlu diperingatkan lagi lebih dahulu, sebagai spring-board (papan-pelompat), tiga definisi Ilmu Bukti, yakni: (1) accurate thought, pikiran yang jitu, tepat atau (2) organisation of facts, penyusunan bukti atau (3) simplication by generalisation, penggampangan dengan mengumumkan. Maka semua hal ini pada geometry terbentuk oleh cara synthetic, memasang bukti sampai menjumpai teori, analytic, mengungkai (membuka) teori atas buktinya dan ad-absurdum, cara menyesatkan buat memperlihatkan kebenaran suatu teori. Maka ketiga cara dalam Geometry ini seperti sudah dijelaskan ada sangat berkenaan pula dengan caranya Ilmu Fisika & Co, bekerja: induction, dari bukti naik ke undang, deduction dari undang turun ke bukti dan verification, penglaksanaan, sesudah sesaat bertemu lagi.",
+      "id": "MAD-9.81",
+      "indonesian": "Perlu diperingatkan lagi lebih dahulu, sebagai papan lompat (spring-board) (papan-pelompat), tiga definisi Ilmu Bukti, yakni: (1) tepat (accurate) pikiran, pikiran yang jitu, tepat atau (2) organisasi of facts, penyusunan bukti atau (3) penyederhanaan (simplification) by generalisasi, penggampangan dengan mengumumkan. Maka semua hal ini pada geometri terbentuk oleh cara sintetik, memasang bukti sampai menjumpai teori, analitik, mengungkai (membuka) teori atas buktinya dan ad-absurdum, cara menyesatkan buat memperlihatkan kebenaran suatu teori. Maka ketiga cara dalam Geometri ini seperti sudah dijelaskan ada sangat berkenaan pula dengan caranya Ilmu Fisika & Co, bekerja: induksi, dari bukti naik ke undang (hukum/kaidah), deduksi dari undang turun ke bukti dan verifikasi, penglaksanaan (penerapan deduksi), sesudah sesaat bertemu lagi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Syahdan, maka penguraian tentangan INDUCTION, DEDUCTION dan VERIFICATION inilah pekerjaan yang terutama dari Logika. Inilah axis, sumbunya Logika. Berkeliling sumbu inilah roda Logika berputar-putar. Dan buat menyingkiri ulang-mengulang, maka tiadalah perlu perkara ini ktia uraikan lagi. Dengan cara Induction, diadakan undang, law, dalam Ilmu Alam & Co. Dan Undang ini mesti berdasarkan bukti yang kokoh, ialah bukti yang sudah diperamati dan diperalamkan (observation dan experiment). Semua perkara yang penting inipun yakni bukti, peramatan, peralaman dan undang sudah cukup dibicarakan. Tiada perlu pula lagi kita uraikan sekali lagi.",
+      "id": "MAD-9.82",
+      "indonesian": "Syahdan, maka penguraian tentangan INDUKSI, DEDUKSI dan VERIFIKASI inilah pekerjaan yang terutama dari Logika. Inilah sumbu (axis), sumbunya Logika. Berkeliling sumbu inilah roda Logika berputar-putar. Dan buat menyingkiri ulang-mengulang, maka tidaklah perlu perkara ini kita uraikan lagi. Dengan cara Induksi, diadakan undang (hukum/kaidah), law, dalam Ilmu Alam & Co. Dan Undang (hukum/kaidah) ini mesti berdasarkan bukti yang kokoh, ialah bukti yang sudah diamati dan diuji dengan percobaan (observation dan experiment). Semua perkara yang penting inipun yakni bukti, peramatan (pengamatan), peralaman (percobaan) dan undang sudah cukup dibicarakan. Tidak ada perlu pula lagi kita uraikan sekali lagi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Walaupun kecil daerahnya Logika, karena takluk dan cuma sebagian dari daerah Dialektika-Materialistis, dan walaupun hal yang terpenting dari Logika, sebetulnya sudah diuraikan lebih dahulu, dalam pasal Ilmu Bukti dan Dialektika sendiri, masih banyak sekali sisanya Logika. Tetapi maksud saya tentulah tiada hendak menguraikan semua sisanya itu. Logika itu cuma salah satu perkara dalam “Madilog” dan seperti sudah dibilang, bukanlah perkara yang terpenting. Yang akan diuraikan pada pasal ini, cuma beberapa “puncak” yang nyata dalam barisannya sisa Logika itu. Barang siapa hendak ingin mempelajari Logika itu sepenuhnya, dipersilahkan membaca buku karangan John Stuart Mill, A system of Logic, rationative-inductive, buku besar dari 600 muka; Jovons (W. Stanley) The Principles of Science: A Treatise of Logic and Scientific Method, London 1874, 2 Vol XVI 463 and VII, 480 pages; Irendelenburg (ado), Logische Untersudschungen, Berlin 1840; Wondelband (W), Die Prinzpien der Logik, Tubingen 1913. Opzoomer, De Weg der Wetenschap, Een handboek der Logica, Amsterdam 1851; Opzoomer, Het wezen der kennis, Een Leesboek der Logika, A’dam 1863. 183 blz.",
+      "id": "MAD-9.83",
+      "indonesian": "Walaupun kecil daerahnya Logika, karena takluk dan cuma sebagian dari daerah Dialektika-Materialistis, dan walaupun hal yang terpenting dari Logika, sebetulnya sudah diuraikan lebih dahulu, dalam pasal Ilmu Bukti dan Dialektika sendiri, masih banyak sekali sisanya Logika. Tetapi maksud saya tentulah tidak ada hendak menguraikan semua sisanya itu. Logika itu cuma salah satu perkara dalam “Madilog” dan seperti sudah dibilang, bukanlah perkara yang terpenting. Yang akan diuraikan pada pasal ini, cuma beberapa “puncak” yang nyata dalam barisannya sisa Logika itu. Barang siapa hendak ingin mempelajari Logika itu sepenuhnya, dipersilahkan membaca buku karangan John Stuart Mill, A system of Logic, rationative-inductive, buku besar dari 600 muka; Jovons (W. Stanley) The Principles of Sains: A Treatise of Logic and Scientific Method, London 1874, 2 Vol XVI 463 and VII, 480 pages; Irendelenburg (ado), Logische Untersudschungen, Berlin 1840; Wondelband (W), Die Prinzpien der Logik, Tubingen 1913. Opzoomer, De Weg der Wetenschap, Een handboek der Logica, Amsterdam 1851; Opzoomer, Het wezen der kennis, Een Leesboek der Logika, A’dam 1863. 183 blz.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Saya mengajak dengan sungguh hati seseorang murid hukum berpikir mempelajari ilmu yang berguna sekali itu. Cuma saya peringatkan lebih dahulu akan batas, yakni limit dari Logika itu.",
+      "id": "MAD-9.84",
+      "indonesian": "Saya mengajak dengan sungguh hati seseorang murid hukum berpikir mempelajari ilmu yang berguna sekali itu. Cuma saya peringatkan lebih dahulu akan batas, yakni limit dari Logika itu.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 1. SEKALI LAGI DIALEKTIKA DAN LOGIKA.",
+      "id": "MAD-9.85",
+      "indonesian": "Pasal 1. SEKALI LAGI DIALEKTIKA DAN LOGIKA.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Sekali merangkuh dayung, dua tiga pulau terlampaui”.",
+      "id": "MAD-9.86",
+      "indonesian": "“Sekali merangkuh dayung, dua tiga pulau terlampaui”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Sekali membuka puni, dua tiga utang langsai (lunas)”.",
+      "id": "MAD-9.87",
+      "indonesian": "“Sekali membuka puni, dua tiga utang langsai (lunas)”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kata pepatah Indonesia.",
+      "id": "MAD-9.88",
+      "indonesian": "Kata pepatah Indonesia.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Walaupun perkara yang akan dibicarakan ini termasuk pada pasal lampau, yaitu Dialektika, tetapi sengaja saya tahan pena saya sampai sekarang. Perkara ini sangat bertentangan dengan Logika, jadi penting sebagai kritik dari Logika yang sangat gembar-gemborkan oleh para scientist dengan menguraikan perkara Dialektika itu, disini saya harap menyimpan banyak tempo dan tempat.",
+      "id": "MAD-9.89",
+      "indonesian": "Walaupun perkara yang akan dibicarakan ini termasuk pada pasal lampau, yaitu Dialektika, tetapi sengaja saya tahan pena saya sampai sekarang. Perkara ini sangat bertentangan dengan Logika, jadi penting sebagai kritik dari Logika yang sangat gembar-gemborkan oleh para ilmuwan dengan menguraikan perkara Dialektika itu, di sini saya harap menyimpan banyak tempo dan tempat.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sudah dipertentangkan Dialektika dan Logika lebih dahulu dari ini. Menurut Logika ya itu ya dan tidak itu tidak (A itu A, non A itu, ialah non A). Ya tak pernah sama dengan tidak (A bukan non A). Dua simpulan yang bertentangan, tak bisa benar keduanya. Kotak itu putih dan kotak ini hitam tiada bisa benar keduanya. Salah satunya bisa benar menurut Logika juga: Sesuatu barang mestinya A atau Non A, tak boleh keduanya.",
+      "id": "MAD-9.90",
+      "indonesian": "Sudah dipertentangkan Dialektika dan Logika lebih dahulu dari ini. Menurut Logika ya itu ya dan tidak itu tidak (A itu A, non A itu, ialah non A). Ya tak pernah sama dengan tidak (A bukan non A). Dua simpulan (proposisi) yang bertentangan, tak bisa benar keduanya. Kotak itu putih dan kotak ini hitam tidak ada bisa benar keduanya. Salah satunya bisa benar menurut Logika juga: Sesuatu barang mestinya A atau Non A, tak boleh keduanya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebaliknya menurut Dialektika, kalau diperhubungkan dengan tempoh, kena-mengenanya perkara, pertentangan dan gerakan, maka ya itu bisa tidak (A itu pada saat itu juga bisa Non A). Dipandang dari satu penjuru kotak itu bisa hitam dan putih. Keduanya. sesuatu barang itu bisa A dan Non A keduanya. Semua ini sudah dikaji.",
+      "id": "MAD-9.91",
+      "indonesian": "Sebaliknya menurut Dialektika, kalau diperhubungkan dengan tempoh, kena-mengenanya perkara, pertentangan dan gerakan, maka ya itu bisa tidak (A itu pada saat itu juga bisa Non A). Dipandang dari satu penjuru kotak itu bisa hitam dan putih. Keduanya. Sesuatu barang itu bisa A dan Non A keduanya. Semua ini sudah dikaji.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sekarang saya mau kemukakan dua perkara yang penting baik buat Dialektika ataupun Logika, ialah: (1) quality dan quantity, sifat dan banyak atau bilangan. (2) Negation der Negation (Hegel) pembatalan kebatalan. Daerah Logika itu seperti sudah saya jelaskan lebih dahulu, takluk pada daerah yang lebih tingi, ialah daerah Dialektika. Bukan pula Dialektika yang beralasan benda yang nyata. Tetapi dalam daerah kecil, Logika pasti bersimaharajalela. Sebetulnya juga termasuk pada yang sudah-sudah, Cuma bentuk berlainan.",
+      "id": "MAD-9.92",
+      "indonesian": "Sekarang saya mau kemukakan dua perkara yang penting baik buat Dialektika ataupun Logika, ialah: (1) kualitas (quality) dan kuantitas (quantity), sifat dan banyak atau bilangan. (2) negasi der negasi (Hegel) pembatalan kebatalan. Daerah Logika itu seperti sudah saya jelaskan lebih dahulu, takluk pada daerah yang lebih tingi, ialah daerah Dialektika. Bukan pula Dialektika yang beralasan benda yang nyata. Tetapi dalam daerah kecil, Logika pasti bersimaharajalela. Sebetulnya juga termasuk pada yang sudah-sudah, Cuma bentuk berlainan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sudahlah tentu Logika yang pisah-memisahkan sesuatu itu, pada kedua perkara ini juga berlaku main pisah. (1) Quality tinggal quality, quantity tinggal quantity. Sifatnya sesuatu barang itu tiada berhubungan dengan banyaknya bilangan barang itu. Air yang dimasak sampai umpamanya 80º buat Logika tinggal mempunyai sifat air yang berpanas (temperature) 80º itu. Tiada diperhubungkan dengan air yang sudah menjadi uap kalau sudah sampai 100º. Logika tiada perdulikan perhubungannya.",
+      "id": "MAD-9.93",
+      "indonesian": "Sudahlah tentu Logika yang pisah-memisahkan sesuatu itu, pada kedua perkara ini juga berlaku main pisah. (1) Kualitas (quality) tinggal kualitas (quality), kuantitas (quantity) tinggal kuantitas (quantity). Sifatnya sesuatu barang itu tidak ada berhubungan dengan banyaknya bilangan barang itu. Air yang dimasak sampai umpamanya 80º buat Logika tinggal mempunyai sifat air yang berpanas (temperatur) 80º itu. Tidak ada diperhubungkan dengan air yang sudah menjadi uap kalau sudah sampai 100º. Logika tidak ada perdulikan perhubungannya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Menurut Dialektika, kenaikan quantity (banyaknya graad, derajat) bisa mengubah sifat, sifat mengadakan sifat quality baru. Sesudah quantity, banyak dari 80º sampai 100º, maka sifat tadi berubah: air jadi uap, quantity menjadi quality. Perubahan bilangan (banyak) menjadi perubahan sifat, dari air ke uap. Jadi “banyak” dan “sifat” quantity dan quality itu ada perhubungan, kena-mengenaan. (2) Menurut Logika seperti sudah lebih cukup dibicarakan lebih dahulu “ya” tinggal “ya” dan tidak itu tinggal tidak. Contoh tak perlu diberi lagi.",
+      "id": "MAD-9.94",
+      "indonesian": "Menurut Dialektika, kenaikan kuantitas (quantity) (banyaknya derajat, derajat) bisa mengubah sifat, sifat mengadakan sifat kualitas (quality) baru. Sesudah kuantitas (quantity), banyak dari 80º sampai 100º, maka sifat tadi berubah: air jadi uap, kuantitas (quantity) menjadi kualitas (quality). Perubahan bilangan (banyak) menjadi perubahan sifat, dari air ke uap. Jadi “banyak” dan “sifat” kuantitas (quantity) dan kualitas (quality) itu ada perhubungan, kena-mengenaan. (2) Menurut Logika seperti sudah lebih cukup dibicarakan lebih dahulu “ya” tinggal “ya” dan tidak itu tinggal tidak. Contoh tak perlu diberi lagi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dialektika menyimpulkan pergerakan “ya” dan “tidak” itu dengan “Negation der Negation”. Yang “ya” itu mulanya dibatalkan. Kebatalan ini dibatalkan pula. Umpamanya ambil sebiji padi, kita tanam. Sesudah beberapa lama biji padi tadi bukan biji lagi, melainkan sudah jadi pohon. Inilah satu kebatalan: Pohon membatalkan biji. Tetapi sesudah beberapa lama, pohon tadi mengeluarkan biji padi lagi lebih banyak dari bermula. Disini terjadi pembatalan dari pokok tadi; Biji membatalkan pohon. Pada seluruhnya proses, lakon padi tadi, kita peroleh biji padi, pokok padi (kebatalan) dan banyak biji padi (pembatalan). Inilah yang dinamai: Negation der Negation itu, pembatalan kebatalan.",
+      "id": "MAD-9.95",
+      "indonesian": "Dialektika menyimpulkan pergerakan “ya” dan “tidak” itu dengan “negasi der negasi”. Yang “ya” itu mulanya dibatalkan. Kebatalan ini dibatalkan pula. Umpamanya ambil sebiji padi, kita tanam. Sesudah beberapa lama biji padi tadi bukan biji lagi, melainkan sudah jadi pohon. Inilah satu kebatalan: Pohon membatalkan biji. Tetapi sesudah beberapa lama, pohon tadi mengeluarkan biji padi lagi lebih banyak dari bermula. Di sini terjadi pembatalan dari pokok (subjek) tadi; Biji membatalkan pohon. Pada seluruhnya proses, lakon padi tadi, kita peroleh biji padi, pokok padi (kebatalan) dan banyak biji padi (pembatalan). Inilah yang dinamai: negasi der negasi itu, pembatalan kebatalan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Fredrich Engels banyak memberi contoh dari dua gerakan dalam Dialektika itu: Yang diatas ialah salah satu dari misalnya Engels. Tetapi Engels memakai gandum, bukan padi. Di bawah dituliskan beberapa lagi contohnya Engels (angkanya saya lupa!), tetapi semangatnya contoh tak berubah.",
+      "id": "MAD-9.96",
+      "indonesian": "Fredrich Engels banyak memberi contoh dari dua gerakan dalam Dialektika itu: Yang di atas ialah salah satu dari misalnya Engels. Tetapi Engels memakai gandum, bukan padi. Di bahwa dituliskan beberapa lagi contohnya Engels (angkanya saya lupa!), tetapi semangatnya contoh tak berubah.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Quantity menjadi quality. Satu serdadu berkuda Napoleon dikalahkan oleh satu berkuda Kalmuk (Mesir). Lima serdadu Napoleon sudah hampir sama dengan lima serdadu Kalmuk. Tetapi 10 serdadu Napoleon sudah bisa menewaskan 15 serdadu Kalmuk. Engels tiada bilang, tetapi saya percaya, bahwa 1000 serdadu berkuda Napoleon terhadap 10.000 Kamuk ada seperti kampak dengan pokok pisang. Pada perbandingan terakhir sudah bekerja kekuatan organisasinya Napoleon. Quantity sudah menjadi quality. Kenaikan banyak dari 1 sampai 10 dan dari 10 sampai 1000 pada pihak Napoleon sudah menjadi perubahan sifat, yang merupakan kemenangan.",
+      "id": "MAD-9.97",
+      "indonesian": "Kuantitas (quantity) menjadi kualitas (quality). Satu serdadu berkuda Napoleon dikalahkan oleh satu berkuda Kalmuk (Mesir). Lima serdadu Napoleon sudah hampir sama dengan lima serdadu Kalmuk. Tetapi 10 serdadu Napoleon sudah bisa menewaskan 15 serdadu Kalmuk. Engels tidak ada bilang, tetapi saya percaya, bahwa 1000 serdadu berkuda Napoleon terhadap 10.000 Kamuk ada seperti kampak dengan pokok (subjek) pisang. Pada perbandingan terakhir sudah bekerja kekuatan organisasinya Napoleon. Kuantitas (quantity) sudah menjadi kualitas (quality). Kenaikan banyak dari 1 sampai 10 dan dari 10 sampai 1000 pada pihak Napoleon sudah menjadi perubahan sifat, yang merupakan kemenangan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Negation der Negation. Pertama kita lihat seekor rama-rama. Rama-rama melahirkan ulat (Negation) pertama. Ulat sesudah beberapa lama lagi menjadi rama-rama pula (Negation kedua). Pada pembatalan kebatalan kita melihat beberapa rama-rama. Pembatalan kebatalan memberi hasil yang lebih baik dan lebih banyak.",
+      "id": "MAD-9.98",
+      "indonesian": "Negasi der negasi. Pertama kita lihat seekor rama-rama. Rama-rama melahirkan ulat (negasi) pertama. Ulat sesudah beberapa lama lagi menjadi rama-rama pula (negasi kedua). Pada pembatalan kebatalan kita melihat beberapa rama-rama. Pembatalan kebatalan memberi hasil yang lebih baik dan lebih banyak.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dalam “Das Kapital” banyak sekali kita berjumpa dengan contoh yang indah-indah. (Dalam buku saku dicemplungkan dekat Merqui, banyak saya kumpulkan buat dipakai jadi contoh). Disini Marx memperlihatkan bagaimana berlakunya kedua undang Dialektika dalam masyarakat, yang juga naik dari tingkat ke tingkat. Seluruhnya buah pikiran Marx boleh dikatakan berdampak quantity menjadi quality dan Negation der Negation.",
+      "id": "MAD-9.99",
+      "indonesian": "Dalam “Das Kapital” banyak sekali kita berjumpa dengan contoh yang indah-indah. (Dalam buku saku dicemplungkan dekat Merqui, banyak saya kumpulkan buat dipakai jadi contoh). Di sini Marx memperlihatkan bagaimana berlakunya kedua undang (hukum/kaidah) Dialektika dalam masyarakat, yang juga naik dari tingkat ke tingkat. Seluruhnya buah pikiran Marx boleh dikatakan berdampak kuantitas (quantity) menjadi kualitas (quality) dan negasi der negasi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perubahan kecil dari sehari kesehari pada masyarakat feodal, mempertajam pertentangan hamba dan tuan. Akhirnya bahwa jadi begitu kuat sampai banyak sifat quantity jadi quality dan bisa batalkan kaum tuan. Sekarang hamba menjadi tuan, ialah klas hartawan: kebatalan pertama ialah masyarakat feodal bertukar menjadi masyarakat kemodalan dalam masyarakat kemodalan sekarang berlaku undang bilangan menjadi sifat dan kebatalan dibatalkan seperti sudah terjadi di Rusia: kemodalan dibatalkan oleh kolektivisme. Cuma pembatalan kebatalan itu jangan diterjemahkan seperti oleh Cratilus, murid Plato: Tidak saja dua kali, satu kalipun orang tak bisa pergi pada suatu sungai. Ini melewati Dialektika. Kata Hegel suatu barang itu ialah pembatalan dari kebatalan pertama kalinya.",
+      "id": "MAD-9.100",
+      "indonesian": "Perubahan kecil dari sehari kesehari pada masyarakat feodal, mempertajam pertentangan hamba dan tuan. Akhirnya bahwa jadi begitu kuat sampai banyak sifat kuantitas (quantity) jadi kualitas (quality) dan bisa batalkan kaum tuan. Sekarang hamba menjadi tuan, ialah kelas hartawan: kebatalan pertama ialah masyarakat feodal bertukar menjadi masyarakat kemodalan dalam masyarakat kemodalan sekarang berlaku undang (hukum/kaidah) bilangan menjadi sifat dan kebatalan dibatalkan seperti sudah terjadi di Rusia: kemodalan dibatalkan oleh kolektivisme. Cuma pembatalan kebatalan itu jangan diterjemahkan seperti oleh Cratilus, murid Plato: Tidak saja dua kali, satu kalipun orang tak bisa pergi pada suatu sungai. Ini melewati Dialektika. Kata Hegel suatu barang itu ialah pembatalan dari kebatalan pertama kalinya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sudahlah tentu bapak Dialektika idealis, Hegel, penuh pula dengan penglaksanaan: 1. Quantitat dan Qualitat. 2. Position, Negation dan Negation der Negation atau thesis, anti-thesis dan synthesis. Semua undang ini sudah pula termasuk pada ahli filsafat Yunani, seperti Heraklit dan Demokrit dalam beberapa kalimat yang sekarangpun masih dikemukakan.",
+      "id": "MAD-9.101",
+      "indonesian": "Sudahlah tentu bapak Dialektika idealis, Hegel, penuh pula dengan penglaksanaan (penerapan deduksi): 1. Kuantitas dan kualitas. 2. Position, negasi dan negasi der negasi atau thesis, anti-thesis dan synthesis. Semua undang (hukum/kaidah) ini sudah pula termasuk pada ahli filsafat Yunani, seperti Heraklit dan Demokrit dalam beberapa kalimat yang sekarangpun masih dikemukakan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Ada itu berarti tak-ada karena semua barang itu menjadi bertukar, dalam keadaan tumbuh dan tumbang”.",
+      "id": "MAD-9.102",
+      "indonesian": "“Ada itu berarti tak-ada karena semua barang itu menjadi bertukar, dalam keadaan tumbuh dan tumbang”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Tidak ada, yang tetap, semuanya bertukar”.",
+      "id": "MAD-9.103",
+      "indonesian": "“Tidak ada, yang tetap, semuanya bertukar”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Kita tak bisa dua kali pergi ke sesuatu “sungai”, karena sungai pada saat ini sudah mengalir diganti dengan sungai yang lain”.",
+      "id": "MAD-9.104",
+      "indonesian": "“Kita tak bisa dua kali pergi ke sesuatu “sungai”, karena sungai pada saat ini sudah mengalir diganti dengan sungai yang lain”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 2. LOGIKA TERHADAP: QUALITY DAN QUANTITY.",
+      "id": "MAD-9.105",
+      "indonesian": "Pasal 2. LOGIKA TERHADAP: QUALITY DAN QUANTITY.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Terhadap single-proposition, simpulan yang tunggal, kita sudah tahu bagaimana Logika berlaku. Kalau dikata “kuda itu seluruhnya dipandang dari sudut ini warnanya putih, ini tidak mengandung arti “kuda itu seluruhnya dipandang dari sudut itu juga hitam”. (Ingat definisi Ueberweg!).",
+      "id": "MAD-9.106",
+      "indonesian": "Terhadap proposisi tunggal, simpulan (proposisi) yang tunggal, kita sudah tahu bagaimana Logika berlaku. Kalau dikata “kuda itu seluruhnya dipandang dari sudut ini warnanya putih, ini tidak mengandung arti “kuda itu seluruhnya dipandang dari sudut itu juga hitam”. (Ingat definisi Ueberweg!).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Terhadap “Universal-proposition”, simpulan bulat, yakni yang akan dibicarakan pada pasal ini, maka Logika mengadakan pembagian, yang terpisah seperti berikut:",
+      "id": "MAD-9.107",
+      "indonesian": "Terhadap “proposisi universal”, simpulan (proposisi) bulat, yakni yang akan dibicarakan pada pasal ini, maka Logika mengadakan pembagian, yang terpisah seperti berikut:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "1. Simpulan yang bulat dan ber-ya, mengesahkan atau genaral and affirmative proposition.",
+      "id": "MAD-9.108",
+      "indonesian": "1. Simpulan (proposisi) yang bulat dan ber-ya, mengesahkan atau umum (general) and afirmatif proposisi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "2. Simpulan bulat dan ber-tidak, membatalkan negative; general negative proposition.",
+      "id": "MAD-9.109",
+      "indonesian": "2. Simpulan (proposisi) bulat dan ber-tidak, membatalkan negatif; umum (general) negatif proposisi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "3. Simpulan pecahan dan mengesahkan particular affirmative proposition.",
+      "id": "MAD-9.110",
+      "indonesian": "3. Simpulan (proposisi) pecahan dan mengesahkan partikular afirmatif proposisi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "4. Simpulan-pecahan dan membatalkan, particular negative proposition.",
+      "id": "MAD-9.111",
+      "indonesian": "4. Simpulan-pecahan dan membatalkan, partikular negatif proposisi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Peringatan: Simpulan bukan kalimat. Dengan simpulan atau putusan saja maksud ialah sesuatu pemeriksaan, a judgment, Inggrisnya. Umpamanya: Semua yang bernyawa mesti akan mati. Kalimat itu tiadalah perlu satu kesimpulan. Umpamanya: si Ahmad menendang bola).",
+      "id": "MAD-9.112",
+      "indonesian": "(Peringatan: Simpulan (proposisi) bukan kalimat. Dengan simpulan (proposisi) atau putusan saja maksud ialah sesuatu pemeriksaan, a judgment, Inggrisnya. Umpamanya: Semua yang bernyawa mesti akan mati. Kalimat itu tidaklah perlu satu kesimpulan. Umpamanya: si Ahmad menendang bola).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perhatikan:",
+      "id": "MAD-9.113",
+      "indonesian": "Perhatikan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan bulat yang ber-ya. Formule-ya: semua S (ter) masuk P.",
+      "id": "MAD-9.114",
+      "indonesian": "Simpulan (proposisi) bulat yang ber-ya. Formule-ya: semua S (ter) masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan pecahan yang ber-ya, sebagian S (ter) masuk P.",
+      "id": "MAD-9.115",
+      "indonesian": "Simpulan (proposisi) pecahan yang ber-ya, sebagian S (ter) masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan bulat yang ber-tidak, tak ada S (ter) masuk P.",
+      "id": "MAD-9.116",
+      "indonesian": "Simpulan (proposisi) bulat yang ber-tidak, tak ada S (ter) masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan pecahan ber-tidak, sebagian S (tidak) masuk P.",
+      "id": "MAD-9.117",
+      "indonesian": "Simpulan (proposisi) pecahan ber-tidak, sebagian S (tidak) masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Peringatan: Buku Logika biasanya tidak memakai huruf diatas melainkan berikut-ikut A E I dan O. Saya pikir lebih mudah diperingatkan dengan huruf A B C D).",
+      "id": "MAD-9.118",
+      "indonesian": "(Peringatan: Buku Logika biasanya tidak memakai huruf di atas melainkan berikut-ikut A E I dan O. Saya pikir lebih mudah diperingatkan dengan huruf A B C D).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Misal:",
+      "id": "MAD-9.119",
+      "indonesian": "Misal:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua manusia itu cerdik.",
+      "id": "MAD-9.120",
+      "indonesian": "Semua manusia itu cerdik.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada manusia cerdik.",
+      "id": "MAD-9.121",
+      "indonesian": "Tak ada manusia cerdik.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebagian manusia cerdik.",
+      "id": "MAD-9.122",
+      "indonesian": "Sebagian manusia cerdik.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebagian manusia tak cerdik.",
+      "id": "MAD-9.123",
+      "indonesian": "Sebagian manusia tak cerdik.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Menurut Logika, kalau A benar, B mesti salah. Kalau benar bahwa “semua manusia itu cerdik” maka simpulan “tak ada manusia itu cerdik” mesti salah. Begitu juga sebaliknya. Kalau B itu benar, maka A mesti salah. Kalau benar bahwa “tak-ada manusia itu cerdik”, maka simpulan semua manusia itu cerdik, mesti salah. Menurut Logika A dan B itu incompatible tak bisa benar, kedua berselisih. A dan B dinamai contrarty proposition, simpulan yang bertentangan.",
+      "id": "MAD-9.124",
+      "indonesian": "Menurut Logika, kalau A benar, B mesti salah. Kalau benar bahwa “semua manusia itu cerdik” maka simpulan (proposisi) “tak ada manusia itu cerdik” mesti salah. Begitu juga sebaliknya. Kalau B itu benar, maka A mesti salah. Kalau benar bahwa “tak-ada manusia itu cerdik”, maka simpulan semua manusia itu cerdik, mesti salah. Menurut Logika A dan B itu tidak kompatibel tak bisa benar, kedua berselisih. A dan B dinamai kontrari proposisi, simpulan yang bertentangan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tetapi kalau A itu salah, maka B boleh jadi salah, tetapi boleh pula jadi benar. Kalau salah simpulan kita bahwa “semua manusia itu cerdik”, maka boleh jadi salah juga simpulan, bahwa “Tak ada manusia itu cerdik”. Karena boleh jadi “sebagian” saja manusia yang tak cerdik dan sebagian cerdik. Jadi tidak benar, ialah salah kalau dikatakan, bahwa “tak ada manusia itu cerdik”. Tetapi boleh jadi juga benar, bahwa tak ada manusia itu cerdik. Pendeknya kalau A itu salah B boleh benar dan boleh jadi salah. Begitu juga sebaliknya, kalau B itu salah, A boleh benar dan boleh salah. Kalau diuji dengan formule kita peroleh: Kalau semua S masuk P benar, maka “tak ada S masuk P” itu salah. Tetapi kalau semua “S masuk P” itu salah, maka “tak ada S masuk P” boleh jadi benar dan boleh jadi salah. Jadi mungkin A dan B salah keduanya. Definisi: Contrary proposition, simpulan bertentangan, ialah simpulan yang incompatible, berselisih tak bisa berna keduanya, tetapi bisa salah keduanya.",
+      "id": "MAD-9.125",
+      "indonesian": "Tetapi kalau A itu salah, maka B boleh jadi salah, tetapi boleh pula jadi benar. Kalau salah simpulan (proposisi) kita bahwa “semua manusia itu cerdik”, maka boleh jadi salah juga simpulan, bahwa “Tak ada manusia itu cerdik”. Karena boleh jadi “sebagian” saja manusia yang tak cerdik dan sebagian cerdik. Jadi tidak benar, ialah salah kalau dikatakan, bahwa “tak ada manusia itu cerdik”. Tetapi boleh jadi juga benar, bahwa tak ada manusia itu cerdik. Pendeknya kalau A itu salah B boleh benar dan boleh jadi salah. Begitu juga sebaliknya, kalau B itu salah, A boleh benar dan boleh salah. Kalau diuji dengan rumus kita peroleh: Kalau semua S masuk P benar, maka “tak ada S masuk P” itu salah. Tetapi kalau semua “S masuk P” itu salah, maka “tak ada S masuk P” boleh jadi benar dan boleh jadi salah. Jadi mungkin A dan B salah keduanya. Definisi: Contrary proposisi, simpulan bertentangan, ialah simpulan yang tidak kompatibel, berselisih tak bisa berna keduanya, tetapi bisa salah keduanya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sekarang kita bandingkan A dengan D. Kalau A benar, D mesti salah. Dan kalau D itu salah, maka A itu mesti benar. Kalau benar bahwa “Semua manusia itu cerdik”, maka salahlah kalau kita katakan, bahwa “sebagian manusia itu tak cerdik”. Dan kalau benar, bahwa “sebagian manusia itu tak-cerdik”, maka salahlah pula putusan kita, bahwa “semua manusia itu cerdik”. A dan D dinamai contradictory, berlawanan betul-betul, bertentangan.",
+      "id": "MAD-9.126",
+      "indonesian": "Sekarang kita bandingkan A dengan D. Kalau A benar, D mesti salah. Dan kalau D itu salah, maka A itu mesti benar. Kalau benar bahwa “Semua manusia itu cerdik”, maka salahlah kalau kita katakan, bahwa “sebagian manusia itu tak cerdik”. Dan kalau benar, bahwa “sebagian manusia itu tak-cerdik”, maka salahlah pula putusan kita, bahwa “semua manusia itu cerdik”. A dan D dinamai kontradiktoris, berlawanan betul-betul, bertentangan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dengan formula: Kalau “semua S masuk P” itu benar, maka “sebagian S tidak masuk P” salah. Dan kalau “sebagian S itu tidak masuk P” benar, maka salahlah “semua S masuk P”. Definisi: Contradictory proposition, simpulan berlawanan, ialah dua simpulan yang salah satunya mesti benar, dan salah satunya mesti salah.",
+      "id": "MAD-9.127",
+      "indonesian": "Dengan rumus: Kalau “semua S masuk P” itu benar, maka “sebagian S tidak masuk P” salah. Dan kalau “sebagian S itu tidak masuk P” benar, maka salahlah “semua S masuk P”. Definisi: Contradictory proposisi, simpulan (proposisi) berlawanan, ialah dua simpulan yang salah satunya mesti benar, dan salah satunya mesti salah.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Peringatan: Incompatible sementara saya Indonesiakan dengan berselisih:contrary dengan pertentangan; contradictory dengan berlawanan. Jadi bertentangan lebih tajam dari berselisih dan berlawanan lebih tajam dari bertentangan).",
+      "id": "MAD-9.128",
+      "indonesian": "(Peringatan: Incompatible sementara saya Indonesiakan dengan berselisih:kontrari dengan pertentangan; kontradiktoris dengan berlawanan. Jadi bertentangan lebih tajam dari berselisih dan berlawanan lebih tajam dari bertentangan).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada penguraian Logika diatas tercantum lagi A itu, ialah A bukan non-A. Kritik atas pengertian bulatnya “in the board sense” tentang perkara ini sudah cukup dijalankan! Tetapi arti terkhusus “A=A” itu yang oleh Ilmu Bukti mesti diperhatikan, tiadalah pula boleh kita lupakan. Lebih-lebih pada sesuatu karangan yang panjang atau pada suatu buku kita mudah melupakannya. Orang sering lupa dan kadang-kadang sengaja melupakan, bahwa pada permulaan karangan orang artikan sesuatu kata kalimat atau undang dengan arti lain dari arti pada pertengahan atau ujung karangannya. Pada hal ini kita bisa peringatkan, bahwa A mesti tinggal A. Arti yang kita pakai pada permulaan karangan mesti terus-menerus sampai ke ujung. A mesti terus A saja. Sekali-kali A itu tak boleh jadi lawannya, yakni non-A. Science, Ilmu Bukti, accurate thought, hasil pikiran yang tepat, sudahlah tentu tiada bisa mengabaikan arti terkhususnya dan A = A dan A bukan non-A: memakai sesuatu kata, kalimat atau undang yang berselisihan artinya pada berlainan tempat dan tempo. Sesuatu karangan atau buku yang scientific, menurut hukum Ilmu Bukti mesti pertama sekali self-consistent, mesti consequent, arti tak boleh berlawanan dengan dirinya sendiri. Selain dari itu dia tak boleh berlawanan, melainkan cocok, mesti self-consistent dengan undang yang syah, dan bukti yang diakui syah dan pengalaman biasa, yang syah pula. Pada sesuatu pekerjaan scientific, artinya terkhusus dari A = A dan A itu bukan non-A mesti sebagai pedoman buat si-pengarang dari pangkal sempai keujung.",
+      "id": "MAD-9.129",
+      "indonesian": "Pada penguraian Logika di atas tercantum lagi A itu, ialah A bukan non-A. Kritik atas pengertian bulatnya “in the broad sense” tentang perkara ini sudah cukup dijalankan! Tetapi arti terkhusus “A=A” itu yang oleh Ilmu Bukti mesti diperhatikan, tidaklah pula boleh kita lupakan. Lebih-lebih pada sesuatu karangan yang panjang atau pada suatu buku kita mudah melupakannya. Orang sering lupa dan kadang-kadang sengaja melupakan, bahwa pada permulaan karangan orang artikan sesuatu kata kalimat atau undang (hukum/kaidah) dengan arti lain dari arti pada pertengahan atau ujung karangannya. Pada hal ini kita bisa peringatkan, bahwa A mesti tinggal A. Arti yang kita pakai pada permulaan karangan mesti terus-menerus sampai ke ujung. A mesti terus A saja. Sekali-kali A itu tak boleh jadi lawannya, yakni non-A. Sains, Ilmu Bukti, tepat (accurate) pikiran, hasil pikiran yang tepat, sudahlah tentu tidak ada bisa mengabaikan arti terkhususnya dan A = A dan A bukan non-A: memakai sesuatu kata, kalimat atau undang yang berselisihan artinya pada berlainan tempat dan tempo. Sesuatu karangan atau buku yang saintifik, menurut hukum Ilmu Bukti mesti pertama sekali konsisten dengan dirinya, mesti konsekuen, arti tak boleh berlawanan dengan dirinya sendiri. Selain dari itu dia tak boleh berlawanan, melainkan cocok, mesti konsisten dengan dirinya dengan undang yang sah, dan bukti yang diakui sah dan pengalaman biasa, yang sah pula. Pada sesuatu pekerjaan saintifik, artinya terkhusus dari A = A dan A itu bukan non-A mesti sebagai pedoman buat si-pengarang dari pangkal sempai keujung.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 3. CONVERSION (PEMBALIKAN).",
+      "id": "MAD-9.130",
+      "indonesian": "Pasal 3. KONVERSI (PEMBALIKAN).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Hari ini Hari-Raya, Lebaran! Dikiri-kanan kelihatan dan kedengaran tanda permulaan dari kaum-Muslimin. Tiada mengherankan, kalau pikiran saya melayang pada perkara yang berhubungan dengan hal ini: ke rumah, lumbung dan halaman keluarga saya di seberang dan mesjid dan langgar yang didirikan oleh keluarga itu. Pelayangan pikiran itu akhirnya membentuk simpulan ini: “Semua Muslimin itu diwajibkan berpuasa”. Menurut ilmu saraf, gramatika, semua Muslim itu jadi pokok, subyek kalimat “diwajibkan berpuasa” jadi sebutan kalimat, predicate. Kalau simpulan itu dibalikkan artinya pokok dijadikan sebuah dan sebutan dijadikan pokok, maka kita peorleh: Yang diwajibkan berpuasa itu semuanya kaum Muslimin.",
+      "id": "MAD-9.131",
+      "indonesian": "Hari ini Hari-Raya, Lebaran! Dikiri-kanan kelihatan dan kedengaran tanda permulaan dari kaum Muslimin. Tidak ada mengherankan, kalau pikiran saya melayang pada perkara yang berhubungan dengan hal ini: ke rumah, lumbung dan halaman keluarga saya di seberang dan masjid dan langgar yang didirikan oleh keluarga itu. Pelayangan pikiran itu akhirnya membentuk simpulan (proposisi) ini: “Semua Muslimin itu diwajibkan berpuasa”. Menurut ilmu saraf, gramatika, semua Muslim itu jadi pokok (subjek), subyek kalimat “diwajibkan berpuasa” jadi sebutan (predikat) kalimat, predicate. Kalau simpulan itu dibalikkan artinya pokok dijadikan sebuah dan sebutan dijadikan pokok, maka kita peorleh: Yang diwajibkan berpuasa itu semuanya kaum Muslimin.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Teranglah salahnya pembalikan, conversion itu. Kita tahu bahwa tidak saja kaum Muslimin, tetapi ada kaum lain seperti di antara pendeta Hindu dan Budha yang diwajibkan berpuasa. Jadi pembalikan diatas sudah bermakna lain. Pembalikan yang benar mesti berbunyi: Sebagian dari yang diwajibkan berpuasa itu ialah kaum Muslimin.",
+      "id": "MAD-9.132",
+      "indonesian": "Teranglah salahnya pembalikan (konversi), konversi itu. Kita tahu bahwa tidak saja kaum Muslimin, tetapi ada kaum lain seperti di antara pendeta Hindu dan Buddha yang diwajibkan berpuasa. Jadi pembalikan di atas sudah bermakna lain. Pembalikan (konversi) yang benar mesti berbunyi: Sebagian dari yang diwajibkan berpuasa itu ialah kaum Muslimin.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal (Original).",
+      "id": "MAD-9.133",
+      "indonesian": "Simpulan (proposisi) Asal (Original).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua S masuk P “Pembalikan: Sebagian dari P masuk S. Ahli matematika Euler, membentuk formule ini dengan gambaran Disini kita lihat S itu semuanya masuk ke dalam P.",
+      "id": "MAD-9.134",
+      "indonesian": "Semua S masuk P “Pembalikan (konversi): Sebagian dari P masuk S. Ahli matematika Euler, membentuk rumus ini dengan gambaran Di sini kita lihat S itu semuanya masuk ke dalam P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tetapi pembalikannya tiada semua P, melainkan sebagian saja dari P diliputi oleh S. Pembalikan semacamnya ini dinamakan: Pembalikan sebagian (part conversion). Ini tentang Perkara A, yakni semua S masuk P. Sekarang kita periksa pembalikan dari perkara B, yakni tak ada S masuk P.",
+      "id": "MAD-9.135",
+      "indonesian": "Tetapi pembalikannya tidak ada semua P, melainkan sebagian saja dari P diliputi oleh S. Pembalikan (konversi) semacamnya ini dinamakan: Pembalikan sebagian (part konversi). Ini tentang Perkara A, yakni semua S masuk P. Sekarang kita periksa pembalikan (konversi) dari perkara B, yakni tak ada S masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Umpamanya: Tak ada Nasrani yang masuk di Mekah. Pembalikannya: Tak ada yang masuk di Mekah itu orang Nasarni. Dengan Formule:",
+      "id": "MAD-9.136",
+      "indonesian": "Umpamanya: Tak ada Nasrani yang masuk di Mekah. Pembalikannya: Tak ada yang masuk di Mekah itu orang Nasrani. Dengan Rumus:",
+      "section": "Bab VI — Logika"
+    }
+  ],
+  "project_intro": "Tan Malaka (1897–1949) menulis Madilog pada 1942–1943 di Rawajati, Jakarta, pada masa pendudukan Jepang, setelah lebih dari dua puluh tahun hidup dalam pembuangan dan pelarian. Judulnya gabungan suku kata materialisme, dialektika, dan logika. Buku ini terutama menawarkan cara berpikir: mulai dari benda dan bukti yang nyata, memperhatikan pertentangan serta perubahan, dan menertibkan penalaran dengan logika. Sasaran pertamanya ialah kaum pekerja dan rakyat Indonesia yang, menurut Tan Malaka, memerlukan bacaan yang dekat dengan paham mereka sekarang sebagai jembatan menuju filsafat yang lebih maju. Edisi sejajar ini menyajikan teks transkripsi apa adanya di samping bacaan ejaan kini, agar pembaca dapat memeriksa sendiri kata-kata penulis dan membedakannya dari penjelasan editor. Kritiknya atas mistika dibaca dalam konteks kolonial dan pendudukan Jepang, bukan sebagai vonis proyek atas agama masa kini; contoh sainsnya dari 1943 sebagian sudah usang. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "closing_indonesian": "amanya: Tak ada Nasrani yang masuk di Mekah. Pembalikannya: Tak ada yang masuk di Mekah itu orang Nasrani. Dengan Rumus:",
+    "first_paragraph_id": "MAD-9.01",
+    "last_paragraph_id": "MAD-9.136",
+    "opening_indonesian": "Kedua, dan inilah yang berhubungan dengan pasal ini: Kemajuan perkakas (alat produksi). Umpamanya seorang warga Republik",
+    "paragraph_count": 136,
+    "sections": [
+      "Bab V — Dialektika",
+      "Bab VI — Logika"
+    ]
+  },
+  "reflection_questions": [
+    "Teknologi apa di sekitarmu yang tampak modern, tetapi mesin, bahan, dan pelatihannya masih bergantung penuh pada pihak lain?",
+    "Di mana kamu melihat perlantunan antara alat, ekonomi, dan cara berpikir dalam kehidupan sekolah atau kampungmu?",
+    "Kapan definisi yang berubah di tengah debat membuat simpulan tampak benar padahal menyesatkan?",
+    "Contoh apa yang menunjukkan perubahan jumlah kecil-kecil akhirnya mengubah sifat suatu keadaan?"
+  ],
+  "rights_status": "Tan Malaka (1897–1949) wafat 1949; hak cipta Madilog berakhir di Indonesia 70 tahun setelah kematian pengarang, bebas sejak 1 Januari 2020. Yang dipakai teks Tan Malaka dari transkripsi MIA terbitan Widjaya 1951; suntingan ejaan kontributor MIA dinyatakan terbuka dan kolasi cetakan fisik 1951 belum dilakukan. Bacaan ejaan kini dan syarah tulisan baru proyek.",
+  "slug": "madilog-unit-9",
+  "sort_order": 9,
+  "source": {
+    "name": "Transkripsi Marxists Internet Archive (MIA) dari terbitan Widjaya, Jakarta, 1951 (Bab III dari terbitan Pusat Data Indikator, 1999); ejaan transkripsi diedit kontributor MIA; kolasi cetakan fisik 1951 belum dilakukan, dinyatakan terbuka",
+    "url": ""
+  },
+  "source_name": "Transkripsi Marxists Internet Archive (MIA) dari terbitan Widjaya, Jakarta, 1951 (Bab III dari terbitan Pusat Data Indikator, 1999); ejaan transkripsi diedit kontributor MIA; kolasi cetakan fisik 1951 belum dilakukan, dinyatakan terbuka",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Melihat kemerdekaan politik belum cukup tanpa mesin pembuat mesin dan tenaga terlatih.",
+      "Menghubungkan skala perkakas dengan berubahnya hubungan pekerja, pemimpin, dan modal.",
+      "Memahami perlantunan: bumi-iklim, perkakas, dan ekonomi saling membentuk, bukan sebab tunggal.",
+      "Menjelaskan persaingan kapitalis sebagai pendorong penemuan, sekaligus penekan upah buruh.",
+      "Membedakan daerah logika yang tetap dan daerah dialektika yang bergerak serta bertentangan.",
+      "Melatih ketepatan istilah: arti kata pada awal karangan harus dipertahankan sampai akhir.",
+      "Membaca contoh kolonial, perang, dan sains 1943 secara historis dan kritis."
+    ],
+    "global_meaning": "Unit ini adalah jembatan. Di satu sisi Tan Malaka menyelesaikan teori perkakas: alat produksi bukan benda netral, melainkan syarat yang membentuk ekonomi, kelas, politik, dan cara berpikir, tetapi juga dibentuk balik olehnya. Kisah insinyur kapal terbang menunjukkan rantai yang sering dilupakan orang yang hanya melihat uang dan niat baik. Untuk membuat mesin pesawat diperlukan mesin pembuat mesin, dan untuk menjalankannya diperlukan ribuan buruh, tukang, pengawas, dan insinyur berpengalaman. Belanda, dalam tuduhannya, meninggalkan perkakas gula, teh, timah, dan minyak, bukan industri berat yang lengkap. Di sisi lain, bab Logika yang dibuka di akhir unit memberi alat uji berpikir. Logika menjaga agar ya tetap ya dalam batasnya, sedangkan dialektika memperhatikan gerak, waktu, pertentangan, dan perubahan kuantitas menjadi kualitas. Keduanya tidak dipertentangkan secara mutlak: logika berkuasa di daerah kecilnya, dialektika membaca hubungan yang lebih luas. Dengan jembatan itu pembaca diajak tidak berhenti pada slogan kemerdekaan atau kebenaran, melainkan memeriksa syarat material dan ketepatan simpulan sekaligus. Pembaca juga perlu memperhatikan cara Tan Malaka menyusun contoh dari yang dekat ke yang jauh: bengkel Indonesia, perusahaan minyak internasional, persaingan monopoli, perang dunia, lalu ikhtisar masyarakat dan paham. Susunan itu bukan hiasan. Ia menunjukkan bahwa perkakas yang sama dapat dibaca pada tingkat perusahaan, negara, dan dunia, dan bahwa kesimpulan pada satu tingkat tidak boleh dipindahkan begitu saja ke tingkat lain tanpa memeriksa syaratnya. Ketika bab Logika dibuka, perpindahan tingkat itu diberi pagar: istilah harus tetap, simpulan harus dibedakan dari kalimat, dan pertentangan harus ditempatkan pada waktu serta hubungan yang tepat. Dengan demikian unit ini melatih dua keberanian sekaligus, keberanian membayangkan Indonesia berindustri berat dan keberanian memeriksa apakah bayangan itu mempunyai syarat material serta bentuk berpikir yang sah.",
+    "misconceptions": "Beberapa kesalahpahaman perlu diluruskan. Pertama, Tan Malaka tidak mengatakan perkakas menentukan segalanya sendirian; justru perlantunan berarti arah sebab dapat berbalik dan paham dapat melantun membentuk masyarakat baru. Kedua, gambaran gilda dan tong yang paternal bukan ajakan kembali ke masa lalu, melainkan pembanding untuk menunjukkan jarak sosial kapitalisme modern. Ketiga, logika tidak dibuang oleh dialektika; ia diberi batas dan tetap wajib untuk konsistensi istilah. Keempat, contoh riba, puasa, kafir, dan bangsa dalam bab Logika adalah bahan latihan simpulan pada zamannya. Kritik agama atau mistika di sini dibaca historis, bukan vonis proyek atas agama masa kini, dan contoh sains 1943 sebagian sudah usang. Kelima, angka contoh lima modal dan surplus dalam unit ini diakui penulis dibuat sendiri dari ingatan, sehingga tidak boleh dipakai sebagai data ekonomi masa kini. Keenam, pujian pada organisasi Napoleon, gilda, atau tong adalah contoh perbandingan zamannya, bukan teladan politik yang utuh. Membaca unit ini dengan baik berarti memisahkan perkakas berpikirnya dari contoh yang terikat waktu, lalu menguji perkakas itu pada bahan baru yang lebih lengkap.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "Kemajuan perkakas",
+        "explanation": "Frasa pembuka ini menamai poros unit. Kemajuan bukan sekadar punya barang modern, melainkan naiknya tingkat alat yang dapat dibuat dan dijalankan suatu masyarakat. Karena itu contohnya bukan membeli kapal terbang, melainkan kemampuan membuat mesin ibu dan melatih manusia yang menjalankannya."
+      },
+      {
+        "arabic_phrase": "Semuanya pusaka Belanda",
+        "explanation": "Ucapan batin insinyur itu merangkum kritik kolonial Tan Malaka. Mesin giling tebu, pemisah timah dan emas, serta penyaring minyak ada karena menguntungkan penjajah, sedangkan pahat, kampak, dan martil kecil menunjukkan sempitnya basis industri yang diwariskan. Kritik ini dibaca sebagai argumen sejarah kolonial, bukan penilaian atas orang Belanda masa kini."
+      },
+      {
+        "arabic_phrase": "duduk sama rendah dan tegak sama tinggi",
+        "explanation": "Ungkapan kesetaraan ini dipakai dua arah: cita-cita bangsa merdeka di antara bangsa lain, dan gambaran lama pekerja dengan pemimpin gilda. Tan Malaka mengukur kemajuan bukan hanya dari mesin besar, melainkan juga dari jauh-dekatnya hubungan sosial yang dihasilkan mesin dan modal itu."
+      },
+      {
+        "arabic_phrase": "anarchy in the production",
+        "explanation": "Penghasilan liar berarti tiap kapitalis atau monopoli menetapkan hasil dan harga tanpa berembuk dengan saingannya. Di dalam satu monopoli produksi bisa terencana, tetapi antarmonopoli anarki dan persaingan tetap berjalan, lalu mendorong pesawat yang lebih cepat dan efisien."
+      },
+      {
+        "arabic_phrase": "Perang ialah bentuk terakhir dari persaingan ekonomi",
+        "explanation": "Kalimat keras ini lahir pada masa pendudukan Jepang dan Perang Dunia II. Bagi Tan Malaka perang bukan kehendak Tuhan yang tak dapat diubah, melainkan perebutan pasar, bahan, dan tempat menanam modal yang juga memaksa lahirnya pesawat pembunuh. Ia dibaca sebagai teori imperialisme zamannya, untuk diuji, bukan diterima sebagai satu-satunya penjelasan semua perang."
+      },
+      {
+        "arabic_phrase": "quantity menjadi quality",
+        "explanation": "Contoh air 80 sampai 100 derajat dan biji padi menjadi pohon lalu biji lagi menunjukkan dua gerak dialektika: perubahan bilangan dapat mengubah sifat, dan negasi dapat dinegasi lagi. Contoh sains dan masyarakatnya bersifat ilustratif dari 1943; nilai utamanya ialah melatih kepekaan pada ambang perubahan, bukan menggantikan bukti khusus tiap bidang."
+      }
+    ],
+    "references": [
+      "Tan Malaka, Madilog (Materialisme, Dialektika, Logika), transkripsi Marxists Internet Archive dari terbitan Widjaya, Jakarta (1951 (ditulis 1942–1943)). Teks dasar unit ini; Bab III menurut catatan transkripsi diambil dari Pusat Data Indikator 1999, ejaan diedit kontributor. Dicek melalui arsip MIA dan ringkasan sejarah Madilog.",
+      "Friedrich Engels, Dialectics of Nature (manuskrip 1873–1886, terbit 1925) (1925). Latar contoh kuantitas menjadi kualitas dan negasi atas negasi yang dirujuk Tan Malaka lewat Engels; dibaca sebagai sejarah gagasan, bukan hukum alam yang selesai.",
+      "AU Press, Critical Thinking, Logic, and Argument, Chapter 11: Categorical Equivalence (diakses 2026). Penjelasan modern konversi, obversi, dan kontraposisi proposisi kategoris untuk membandingkan istilah Tan Malaka: pembalikan, perlipatan, dan perlipatan-terbalik."
+    ],
+    "youth_application": [
+      "Bagi anak muda, unit ini berguna saat menilai janji pembangunan atau teknologi baru. Tanyakan rantai di belakangnya: siapa membuat alatnya, siapa melatih pekerjanya, bahan dan energinya dari mana, siapa menanggung risiko, dan hubungan kerja apa yang terbentuk. Jangan hanya kagum pada produk akhir seperti aplikasi, kendaraan listrik, atau pesawat. Latih juga dua cara berpikirnya. Dalam debat, jaga definisi tetap konsisten seperti tuntutan A sama dengan A. Dalam membaca perubahan sosial, perhatikan ambang kuantitas menjadi kualitas: jumlah pengguna, harga, atau peserta yang terus naik dapat mengubah sifat persoalan. Dengan begitu semangat nasional tidak berhenti pada pidato, melainkan menjadi pemeriksaan syarat nyata dan simpulan yang jujur. Buatlah peta sederhana untuk satu cita-cita kelompokmu: tujuan, alat yang dibutuhkan, alat pembuat alat, orang yang harus dilatih, bahan, biaya, dan hubungan sosial yang akan terbentuk. Tandai mata rantai yang paling lemah, lalu diskusikan apakah kelemahan itu soal uang, pengetahuan, organisasi, atau keberanian. Latihan peta ini mencegah semangat berhenti pada slogan dan membantu membagi pekerjaan secara adil. Jika peta menunjukkan ketergantungan besar, jangan berkecil hati; Tan Malaka justru mengajak melihat ketergantungan itu dengan jernih agar langkah pertama dapat dipilih secara tepat dan bertahap."
+    ]
+  },
+  "title_id": "Unit 9 — Perkakas, Perlantunan, dan Awal Logika",
+  "title_original": "Madilog",
+  "toc_label": "Unit 9 — Perkakas, Perlantunan, dan Awal Logika",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Sumber transkripsi MIA marxists.org dari Widjaya 1951 (Bab III Pusat Data Indikator 1999), ejaan diedit kontributor; dinyatakan terbuka dan kolasi cetak 1951 belum dilakukan. Bacaan modern adalah penyesuaian ejaan kini yang setia, dengan istilah lama dijelaskan dalam kurung dan glosarium, bukan parafrase bebas. Penomoran bab dalam transkripsi tidak sepenuhnya konsisten (Bab V/Bab IV Science lanjutan/Bab VI Logika); judul unit dibuat deskriptif dan teks asli dipertahankan persis. Tabel lima modal terpecah menjadi paragraf-paragraf pendek oleh transkripsi, sehingga angka dibaca mengikuti urutan aslinya dan pengakuan penulis bahwa angka contoh dibuat sendiri dipertahankan. Contoh Royal Dutch/Shell, perang, agama, dan sains dibaca dalam konteks kolonial/Jepang 1942–1943; sains 1943 sebagian usang. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek."
+  ]
+}
