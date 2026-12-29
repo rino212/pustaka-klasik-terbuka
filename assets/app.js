@@ -1247,6 +1247,38 @@ const books = [
     "uploadOrder": 222,
     "readUrl": "baca/antigone.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "dorian-gray",
+    "title": "Potret Dorian Gray",
+    "original": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 11 unit dapat dibaca (Kata Pengantar + Bab I–XX), novel tamat",
+    "minutes": 420,
+    "color": "linear-gradient(150deg,#7f1d3a,#2a0a18)",
+    "description": "Satu-satunya novel Oscar Wilde (1854–1900), edisi buku Ward, Lock & Co. 1891: Kata Pengantar aforistik dan Bab I–XX tamat dalam 11 unit, 1.499 paragraf Inggris–Indonesia sejajar. Pelukis Basil Hallward membuat potret Dorian Gray; Lord Henry menanamkan pemujaan masa muda dan Hedonisme Baru; Dorian bersumpah andai ia selalu muda dan lukisan yang menua, lalu mengejar sensasi sementara potret menyimpan tanda hidupnya, sampai ia menolak Sibyl Vane, membunuh Basil, memeras Alan Campbell melenyapkan jasad, dan akhirnya menusuk lukisan itu. Terjemahan Indonesia tulisan baru langsung dari Inggris edisi buku 1891 (Project Gutenberg #174), bukan versi majalah Lippincott's 1890; editor modern dan terjemahan Indonesia modern tidak disalin. Hedonisme Lord Henry dan Kata Pengantar Wilde dibaca kritis sebagai suara tokoh dan manifesto penulis yang diuji novel sampai kehancurannya, bukan ajaran proyek atau panduan hidup. Bunuh diri Sibyl Vane dan Alan Campbell dilaporkan berpenanda pembaca dan arahan bantuan, tidak diromantiskan; Basil dibunuh Dorian, pemerasan pelarutan jasad dan sarang opium bukan panduan; perempuan, kelas, dan barang eksotis konteks Victoria–Imperium dibaca kritis; kekaguman Basil dan nuansa homoerotik yang dipakai melawan Wilde di pengadilan 1895 disajikan jujur bernama konteks, tanpa vonis atas orang masa kini.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 223,
+    "readUrl": "baca/dorian-gray.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "mantiq-ath-thayr",
+    "title": "Mantiq ath-Thayr",
+    "original": "منطق الطیر",
+    "author": "Fariduddin Attar",
+    "collection": "Khazanah Islam",
+    "category": "Tasawuf dan Sastra Persia",
+    "status": "Contoh pola — 1 unit dapat dibaca (bait 1–153), kitab belum tamat",
+    "minutes": 45,
+    "color": "linear-gradient(150deg,#0f766e,#042f2e)",
+    "description": "Masnawi Persia Fariduddin Attar dari Nishapur (wafat sekitar 618 H/1221 M), ditulis sekitar 573 H/1177 M: burung-burung dipandu hudhud mencari raja Simurgh melintasi tujuh wadi, sampai tiga puluh burung (si murgh) tiba di hadapan Simurgh. Yang dapat dibaca baru contoh pola Unit 1, bait 1–153 hamdalah awal — kitab belum tamat. Urutan dan penomoran bait mengikuti Garcin de Tassy disaksikan terjemahan Prancisnya 1863; redaksi Persia contoh pola ini dibaca melalui alat baca Ganjoor dan belum dikolasi bait demi bait terhadap gambar halaman Persia Tassy 1857, dengan 21 bait alat baca tanpa padanan tampak dalam Prancis 1863 dinyatakan terbuka — status itu menunggu kolasi dan keputusan proyek sebelum redaksi dianggap teks dasar final. Terjemahan Indonesia prosa puitis per bait tulisan baru, rima dan meter ramal tidak dipertahankan, jumlah bait berbeda antar-edisi (umumnya 4.300–4.700). Simurgh adalah alegori tasawuf, bukan makhluk yang disembah dan bukan ajaran manusia adalah Tuhan; fana bukan bunuh diri; hudhud pemandu bukan nabi dan bukan izin taat buta kepada guru masa kini.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 224,
+    "readUrl": "baca/mantiq-ath-thayr.html",
+    "readLabel": "Baca"
   }
 ];
 
