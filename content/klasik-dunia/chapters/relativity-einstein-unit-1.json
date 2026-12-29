@@ -1,0 +1,341 @@
+{
+ "id": "relativity-einstein-unit-1",
+ "slug": "relativity-einstein-unit-1",
+ "page_slug": "relativity-einstein-unit-1",
+ "number": 1,
+ "id_number": 1,
+ "sort_order": 1,
+ "title_id": "Unit 1 — Kata Pengantar dan § 1–4 — Geometri, Koordinat, dan Sistem Galilei",
+ "title_original": "Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich)",
+ "kicker_label": "Unit 1 — Kata Pengantar dan § 1–4 — Geometri, Koordinat, dan Sistem Galilei",
+ "nav_label": "Unit 1 — Kata Pengantar dan § 1–4 — Geometri, Koordinat, dan Sistem Galilei",
+ "toc_label": "Unit 1 — Kata Pengantar dan § 1–4 — Geometri, Koordinat, dan Sistem Galilei",
+ "collection": "Klasik Dunia",
+ "author_name": "Albert Einstein",
+ "book_id": "relativity-einstein",
+ "book_slug": "relativity-einstein",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman edisi 1917 (Project Gutenberg #77850)"
+ },
+ "intro": "Unit 1 memuat Kata Pengantar dan § 1–4. Einstein membuka dengan janji sekaligus peringatan: buku kecil ini memberi pengertian setepat mungkin tanpa perangkat matematis fisika teoretis, tetapi menuntut kesabaran. Lalu ia membongkar fondasi yang biasanya diterima begitu saja. § 1 bertanya apa arti pernyataan geometris „benar“: geometri murni hanya mengatur hubungan logis konsep, dan baru menjadi fisika apabila ruas garis dihubungkan dengan benda kaku nyata. § 2 membangun penunjukan tempat dari Potsdamer Platz dan awan di atasnya sampai sistem koordinat Kartesian. § 3 menunjukkan batu yang jatuh tampak lurus dari gerbong dan berparabola dari tanah, sehingga tidak ada kurva lintasan pada dirinya sendiri. § 4 menutup dengan hukum kelembaman dan sistem koordinat Galilei, satu-satunya sistem tempat mekanika Galilei–Newton menuntut keberlakuan. Pagar baca: ini penjelasan populer Einstein tahun 1916/1917, dokumen sejarah sains, bukan klaim fisika mutakhir. Relativitas di sini adalah teori fisika tentang hukum alam, ruang, waktu, dan gravitasi — bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif. Angka dan kesimpulan teks (mis. kelengkungan cahaya 1,7 detik busur dan pergeseran perihelion Merkurius 43 detik busur per abad) adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya seperti alam semesta mengembang, gelombang gravitasi, lubang hitam, dan pemakaian jam atom/GPS; baca dengan buku fisika modern untuk pemahaman sekarang.",
+ "paragraphs": [
+  {
+   "id": "EIN-1.01",
+   "section": "Kata Pengantar",
+   "english": "Vorwort.",
+   "indonesian": "Kata Pengantar."
+  },
+  {
+   "id": "EIN-1.02",
+   "section": "Kata Pengantar",
+   "english": "Das vorliegende Büchlein soll solchen eine möglichst exakte Einsicht in die Relativitätstheorie vermitteln, die sich vom allgemein wissenschaftlichen, philosophischen Standpunkt für die Theorie interessieren, ohne den mathematischen Apparat[1] der theoretischen Physik zu beherrschen. Die Lektüre setzt etwa Maturitätsbildung und — trotz der Kürze des Büchleins — ziemlich viel Geduld und Willenskraft beim Leser voraus. Der Verfasser hat sich die größte Mühe gegeben, die Hauptgedanken möglichst deutlich und einfach vorzubringen, im ganzen in solcher Reihenfolge und in solchem Zusammenhange, wie sie tatsächlich entstanden sind. Im Interesse der Deutlichkeit erschien es mir unvermeidlich, mich oft zu wiederholen, ohne auf die Eleganz der Darstellung die geringste Rücksicht zu nehmen; ich hielt mich gewissenhaft an die Vorschrift des genialen Theoretikers +L. Boltzmann+, man solle die Eleganz Sache der Schneider und Schuster sein lassen. Schwierigkeiten, die in der Sache begründet liegen, glaube ich dem Leser nicht vorenthalten zu haben. Dagegen habe ich die empirischen physikalischen Unterlagen der Theorie absichtlich stiefmütterlich behandelt, damit es dem der Physik ferner stehenden Leser nicht ergehe wie dem Wanderer, der vor lauter Bäumen keinen Wald sieht. Möge das Büchlein manchem einige frohe Stunden der Anregung bringen!",
+   "indonesian": "Buku kecil ini dimaksudkan untuk memberi pengertian yang setepat mungkin tentang teori relativitas kepada mereka yang, dari sudut pandang ilmiah umum dan filosofis, berminat pada teori itu, tetapi tidak menguasai perangkat matematis[1] fisika teoretis. Pembacaannya mengandaikan kira-kira pendidikan setingkat tamat sekolah menengah dan — meskipun buku ini singkat — cukup banyak kesabaran dan kemauan keras dari pembaca. Penulis telah berusaha sekuat tenaga menyajikan gagasan-gagasan utama sejelas dan sesederhana mungkin, secara keseluruhan dalam urutan dan hubungan sebagaimana gagasan-gagasan itu sesungguhnya muncul. Demi kejelasan, saya merasa tak terhindarkan untuk sering mengulang diri, tanpa sedikit pun memedulikan keanggunan penyajian; dengan sungguh-sungguh saya menaati petunjuk teoretikus jenius L. Boltzmann, bahwa keanggunan harus diserahkan menjadi urusan para penjahit dan tukang sepatu. Kesulitan-kesulitan yang berakar pada pokok persoalannya sendiri, saya kira, tidak saya sembunyikan dari pembaca. Sebaliknya, landasan empiris-fisik teori ini sengaja saya perlakukan seadanya, agar pembaca yang lebih jauh dari fisika tidak mengalami nasib pengembara yang karena begitu banyak pohon tidak melihat hutan. Semoga buku kecil ini memberi sebagian orang beberapa jam yang menyenangkan dan menggugah pikiran!"
+  },
+  {
+   "id": "EIN-1.03",
+   "section": "Kata Pengantar",
+   "english": "Dezember 1916.",
+   "indonesian": "Desember 1916."
+  },
+  {
+   "id": "EIN-1.04",
+   "section": "Kata Pengantar",
+   "english": "+A. Einstein.+",
+   "indonesian": "A. Einstein."
+  },
+  {
+   "id": "EIN-1.05",
+   "section": "Kata Pengantar",
+   "english": "[1] Die mathematischen Grundlagen der speziellen Relativitätstheorie findet man in den bei B. G. Teubner in der Monographiensammlung „Fortschritte der mathematischen Wissenschaften“ unter dem Titel „Das Relativitätsprinzip“ erschienenen Originalabhandlungen von +H. A. Lorentz+, +A. Einstein+, +H. Minkowski+, sowie in +M. Laue+s ausführlichem Buche „Das Relativitätsprinzip“ (Verlag von Friedr. Vieweg & Sohn, Braunschweig). Die allgemeine Relativitätstheorie nebst den zugehörigen mathematischen Hilfsmitteln der Invariantentheorie ist in der Broschüre des Verfassers, „Die Grundlagen der allgemeinen Relativitätstheorie“ (Joh. Ambr. Barth, 1916) behandelt; diese Broschüre setzt einige Vertrautheit mit der speziellen Relativitätstheorie voraus.",
+   "indonesian": "[1] Landasan matematis teori relativitas khusus dapat ditemukan dalam risalah-risalah asli H. A. Lorentz, A. Einstein, dan H. Minkowski yang terbit pada B. G. Teubner dalam seri monografi „Fortschritte der mathematischen Wissenschaften“ dengan judul „Das Relativitätsprinzip“, serta dalam buku M. Laue yang terperinci, „Das Relativitätsprinzip“ (Penerbit Friedr. Vieweg & Sohn, Braunschweig). Teori relativitas umum beserta perangkat matematis yang menyertainya, yaitu teori invarian, dibahas dalam brosur penulis, „Die Grundlagen der allgemeinen Relativitätstheorie“ (Joh. Ambr. Barth, 1916); brosur itu mengandaikan sejumlah keakraban dengan teori relativitas khusus."
+  },
+  {
+   "id": "EIN-1.06",
+   "section": "Bagian Pertama",
+   "english": "Erster Teil.",
+   "indonesian": "Bagian Pertama."
+  },
+  {
+   "id": "EIN-1.07",
+   "section": "Bagian Pertama",
+   "english": "Über die spezielle Relativitätstheorie.",
+   "indonesian": "Tentang Teori Relativitas Khusus."
+  },
+  {
+   "id": "EIN-1.08",
+   "section": "§ 1. Isi Fisik Pernyataan Geometris",
+   "english": "§ 1. Physikalischer Inhalt geometrischer Sätze.",
+   "indonesian": "§ 1. Isi Fisik Pernyataan-Pernyataan Geometris."
+  },
+  {
+   "id": "EIN-1.09",
+   "section": "§ 1. Isi Fisik Pernyataan Geometris",
+   "english": "Gewiß hast auch du, lieber Leser, als Knabe oder Mädchen mit dem stolzen Gebäude der Geometrie Euklids Bekanntschaft gemacht und erinnerst dich vielleicht mit mehr Achtung als Liebe an den stolzen Bau, auf dessen hohen Treppen du von gewissenhaften Fachlehrern in ungezählten Stunden umhergejagt wurdest. Gewiß würdest du kraft dieser deiner Vergangenheit jeden mit Verachtung strafen, der auch nur das abgelegenste Sätzchen dieser Wissenschaft für unwahr erklärte. Aber dies Gefühl stolzer Sicherheit verließe dich vielleicht sogleich, wenn dich einer fragte: „Was meinst du denn mit der Behauptung, daß diese Sätze wahr seien?“ Bei dieser Frage wollen wir ein wenig verweilen.",
+   "indonesian": "Tentu engkau pun, pembaca yang budiman, ketika masih kanak-kanak laki-laki atau perempuan, telah berkenalan dengan bangunan megah geometri Euklides dan barangkali mengingat bangunan megah itu dengan lebih banyak hormat daripada cinta; di tangga-tangganya yang tinggi engkau digiring naik-turun selama berjam-jam tak terhitung oleh guru-guru ahli yang teliti. Tentu, berkat masa lalumu itu, engkau akan menghukum dengan cemooh siapa pun yang menyatakan bahkan pernyataan paling terpencil dari ilmu ini tidak benar. Tetapi rasa aman yang membanggakan itu barangkali segera meninggalkanmu jika seseorang bertanya kepadamu: „Apa maksudmu dengan pernyataan bahwa pernyataan-pernyataan ini benar?“ Pada pertanyaan inilah kita akan berhenti sejenak."
+  },
+  {
+   "id": "EIN-1.10",
+   "section": "§ 1. Isi Fisik Pernyataan Geometris",
+   "english": "Die Geometrie geht aus von gewissen Grundbegriffen, wie Ebene, Punkt, Gerade, mit denen wir mehr oder minder deutliche Vorstellungen zu verbinden imstande sind, und von gewissen einfachen Sätzen (Axiomen), die wir auf Grund jener Vorstellungen als „wahr“ hinzunehmen geneigt sind. Alle übrigen Sätze werden dann auf Grund einer logischen Methode, deren Berechtigung wir uns anzuerkennen genötigt fühlen, auf jene Axiome zurückgeführt, d. h. bewiesen. Ein Satz ist dann richtig bzw. „wahr“, wenn er in der anerkannten Weise aus den Axiomen hergeleitet ist. Die Frage nach der „Wahrheit“ der einzelnen geometrischen Sätze führt also zurück auf die Frage nach der „Wahrheit“ der Axiome. Längst aber ist es bekannt, daß die letztere Frage nicht nur durch die Methoden der Geometrie nicht beantwortbar, sondern überhaupt an sich ohne Sinn ist. Man kann nicht fragen, ob es wahr sei, daß durch zwei Punkte nur +eine+ Gerade hindurchgeht. Man kann nur sagen, daß die Euklidische Geometrie von Gebilden handelt, die sie „Gerade“ nennt, und denen sie die Eigenschaft beilegt, durch zwei ihrer Punkte eindeutig bestimmt zu sein. Der Begriff „wahr“ paßt nicht auf die Aussagen der reinen Geometrie, weil wir mit dem Worte „wahr“ in letzter Linie stets die Übereinstimmung mit einem „realen“ Gegenstande zu bezeichnen pflegen; die Geometrie aber befaßt sich nicht mit der Beziehung ihrer Begriffe zu den Gegenständen der Erfahrung, sondern nur mit dem logischen Zusammenhang dieser Begriffe untereinander.",
+   "indonesian": "Geometri berangkat dari konsep-konsep dasar tertentu, seperti bidang, titik, garis lurus, yang dengannya kita mampu menghubungkan gambaran yang kurang-lebih jelas, dan dari pernyataan-pernyataan sederhana tertentu (aksioma), yang berdasarkan gambaran-gambaran itu cenderung kita terima sebagai „benar“. Semua pernyataan lain kemudian, berdasarkan suatu metode logis yang keabsahannya terpaksa kita akui, dikembalikan kepada aksioma-aksioma itu, yakni dibuktikan. Suatu pernyataan lalu tepat atau „benar“ apabila ia diturunkan dari aksioma-aksioma dengan cara yang diakui. Pertanyaan tentang „kebenaran“ pernyataan-pernyataan geometris satu per satu dengan demikian kembali kepada pertanyaan tentang „kebenaran“ aksioma-aksiomanya. Namun sudah lama diketahui bahwa pertanyaan terakhir ini bukan saja tidak dapat dijawab dengan metode-metode geometri, melainkan pada dirinya sendiri tidak mempunyai makna. Tidak dapat ditanyakan apakah benar bahwa melalui dua titik hanya ada satu garis lurus. Yang dapat dikatakan hanyalah bahwa geometri Euklides membicarakan bentukan-bentukan yang disebutnya „garis lurus“ dan yang diberinya sifat ditentukan secara tunggal oleh dua titiknya. Konsep „benar“ tidak cocok untuk pernyataan-pernyataan geometri murni, karena dengan kata „benar“ pada akhirnya kita selalu biasa menandai kesesuaian dengan suatu benda „nyata“; sedangkan geometri tidak berurusan dengan hubungan konsep-konsepnya kepada benda-benda pengalaman, melainkan hanya dengan hubungan logis konsep-konsep itu satu sama lain."
+  },
+  {
+   "id": "EIN-1.11",
+   "section": "§ 1. Isi Fisik Pernyataan Geometris",
+   "english": "Daß wir uns trotzdem dazu hingezogen fühlen, die Sätze der Geometrie als „wahr“ zu bezeichnen, erklärt sich leicht. Den geometrischen Begriffen entsprechen mehr oder weniger exakt Gegenstände in der Natur, welch letztere ohne Zweifel die alleinige Ursache für die Entstehung jener Begriffe sind. Mag die Geometrie, um ihrem Gebäude die größtmögliche logische Geschlossenheit zu geben, hiervon Abstand nehmen; die Gewohnheit, beispielsweise in einer Strecke zwei markierte Stellen auf +einem+ praktisch starren Körper zu sehen, steckt tief in unseren Denkgewohnheiten. Wir sind ferner gewohnt, drei Orte als auf einer Geraden befindlich anzunehmen, wenn wir ihre scheinbaren Sehorte durch passende Wahl des Beobachtungsortes bei einäugigem Sehen zusammenfallen lassen können.",
+   "indonesian": "Bahwa kita toh merasa terdorong menyebut pernyataan-pernyataan geometri „benar“ mudah dijelaskan. Kepada konsep-konsep geometris bersesuaian, kurang-lebih tepat, benda-benda di alam, dan benda-benda terakhir inilah tanpa ragu satu-satunya sebab lahirnya konsep-konsep itu. Geometri boleh menjauhkan diri dari hal ini demi memberi bangunannya ketertutupan logis sebesar mungkin; kebiasaan, misalnya, melihat dalam suatu ruas garis dua tempat yang ditandai pada satu benda yang secara praktis kaku, tertanam dalam pada kebiasaan berpikir kita. Kita juga terbiasa menganggap tiga tempat terletak pada satu garis lurus apabila tempat-tempat tampak mereka dapat kita buat berimpit melalui pilihan tempat pengamatan yang sesuai dalam penglihatan satu mata."
+  },
+  {
+   "id": "EIN-1.12",
+   "section": "§ 1. Isi Fisik Pernyataan Geometris",
+   "english": "Wenn wir nun, der Denkgewohnheit folgend, den Sätzen der Euklidischen Geometrie den einzigen Satz zufügen, daß zwei Punkten eines praktisch starren Körpers stets die nämliche Entfernung (Strecke) entspreche, was für Lagenänderungen wir auch mit dem Körper vornehmen mögen, so werden aus den Sätzen der euklidischen Geometrie Sätze über die mögliche relative Lagerung praktisch starrer Körper[2]. Die so ergänzte Geometrie ist dann als ein Zweig der Physik zu behandeln. Jetzt kann mit Recht nach der „Wahrheit“ so interpretierter geometrischer Sätze gefragt werden, denn es kann gefragt werden, ob jene Sätze zutreffen für diejenigen realen Dinge, welche wir den geometrischen Begriffen zugeordnet haben. Etwas ungenau können wir also sagen, daß wir unter der „Wahrheit“ eines geometrischen Satzes in diesem Sinne sein Zutreffen bei einer Konstruktion mit Zirkel und Lineal verstehen.",
+   "indonesian": "Jika kini, mengikuti kebiasaan berpikir itu, kepada pernyataan-pernyataan geometri Euklides kita tambahkan satu-satunya pernyataan bahwa kepada dua titik suatu benda yang secara praktis kaku selalu bersesuaian jarak (ruas garis) yang sama, apa pun perubahan kedudukan yang kita lakukan pada benda itu, maka dari pernyataan-pernyataan geometri Euklides jadilah pernyataan-pernyataan tentang kemungkinan susunan relatif benda-benda yang secara praktis kaku[2]. Geometri yang dilengkapi demikian lalu harus diperlakukan sebagai cabang fisika. Kini dengan tepat dapat ditanyakan „kebenaran“ pernyataan-pernyataan geometris yang ditafsirkan demikian, karena dapat ditanyakan apakah pernyataan-pernyataan itu berlaku bagi benda-benda nyata yang telah kita hubungkan dengan konsep-konsep geometris. Agak tidak tepat, jadi, kita dapat mengatakan bahwa yang kita maksud dengan „kebenaran“ suatu pernyataan geometris dalam arti ini ialah keberlakuannya pada suatu konstruksi dengan jangka dan penggaris."
+  },
+  {
+   "id": "EIN-1.13",
+   "section": "§ 1. Isi Fisik Pernyataan Geometris",
+   "english": "Die Überzeugung von der „Wahrheit“ der geometrischen Sätze in diesem Sinne beruht natürlich ausschließlich auf ziemlich unvollkommenen Erfahrungen. Wir werden jene Wahrheit der geometrischen Sätze zunächst voraussetzen, um dann im letzten Teile unserer Betrachtungen (bei der allgemeinen Relativitätstheorie) zu sehen, daß und inwiefern jene Wahrheit ihre Grenzen hat.",
+   "indonesian": "Keyakinan akan „kebenaran“ pernyataan-pernyataan geometris dalam arti ini tentu semata-mata bertumpu pada pengalaman-pengalaman yang cukup tidak sempurna. Kebenaran pernyataan-pernyataan geometris itu mula-mula akan kita andaikan, untuk kemudian, dalam bagian terakhir pertimbangan kita (pada teori relativitas umum), melihat bahwa dan sejauh mana kebenaran itu mempunyai batas-batasnya."
+  },
+  {
+   "id": "EIN-1.14",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "§ 2. Das Koordinatensystem.",
+   "indonesian": "§ 2. Sistem Koordinat."
+  },
+  {
+   "id": "EIN-1.15",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "Auf Grund der angedeuteten physikalischen Interpretation des Abstandes sind wir auch in der Lage, den Abstand zweier Punkte eines starren Körpers auf Grund von Messungen festzusetzen. Dazu brauchen wir eine ein- für allemal zu benutzende Strecke (Stäbchen _S_), welche als Einheitsmaßstab verwendet wird. Sind nun _A_ und _B_ zwei Punkte eines starren Körpers, so ist deren Verbindungsgerade konstruierbar nach den Gesetzen der Geometrie; hierauf kann man auf dieser Verbindungsgeraden die Strecke _S_ von _A_ aus so oft abtragen, bis man nach _B_ gelangt. Die Zahl der Wiederholungen des Abtragens ist die Maßzahl der Strecke _A͞B_. Hierauf beruht alles Messen von Längen[3].",
+   "indonesian": "Berdasarkan tafsiran fisik atas jarak yang telah disinggung, kita juga mampu menetapkan jarak dua titik suatu benda kaku berdasarkan pengukuran. Untuk itu kita memerlukan suatu ruas garis yang dipakai sekali untuk selamanya (batang kecil _S_), yang digunakan sebagai skala satuan. Jika kini _A_ dan _B_ adalah dua titik suatu benda kaku, garis penghubung keduanya dapat dikonstruksikan menurut hukum-hukum geometri; lalu pada garis penghubung ini ruas garis _S_ dapat diletakkan berulang-ulang dari _A_ sampai kita tiba di _B_. Jumlah pengulangan peletakan itu adalah bilangan ukuran ruas garis _A͞B_. Di atas inilah bertumpu semua pengukuran panjang[3]."
+  },
+  {
+   "id": "EIN-1.16",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "Jede räumliche Beschreibung des Ortes eines Ereignisses oder Gegenstandes beruht darauf, daß man den Punkt eines starren Körpers (Bezugskörpers) angibt, mit dem jenes Ereignis koinzidiert. Dies gilt nicht nur für die wissenschaftliche Beschreibung, sondern auch für das tägliche Leben. Analysiere ich die Ortsangabe „in Berlin, auf dem Potsdamer Platz“, so bedeutet sie folgendes. Die Erdoberfläche ist der starre Körper, auf den sich die Ortsangabe bezieht; auf ihm ist „Potsdamerplatz in Berlin“ ein markierter, mit Namen versehener Punkt, mit dem das Ereignis räumlich koinzidiert[4].",
+   "indonesian": "Setiap uraian keruangan tentang tempat suatu peristiwa atau benda bertumpu pada penunjukan titik suatu benda kaku (benda acuan) yang dengannya peristiwa itu berimpit. Ini berlaku bukan hanya bagi uraian ilmiah, melainkan juga bagi kehidupan sehari-hari. Jika saya menganalisis penunjukan tempat „di Berlin, di Potsdamer Platz“, maknanya adalah sebagai berikut. Permukaan Bumi adalah benda kaku yang menjadi rujukan penunjukan tempat itu; di atasnya „Potsdamerplatz di Berlin“ adalah suatu titik yang ditandai dan diberi nama, yang dengannya peristiwa itu berimpit secara keruangan[4]."
+  },
+  {
+   "id": "EIN-1.17",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "Diese primitive Art der Ortsangabe kennt nur Orte an der Oberfläche starrer Körper und ist an das Vorhandensein unterscheidbarer Punkte dieser Oberfläche gebunden. Sehen wir zu, wie sich der menschliche Geist von diesen beiden Beschränkungen befreit, ohne daß das Wesen der Ortsangabe eine Änderung erfährt! Schwebt beispielsweise über dem Potsdamer Platz eine Wolke, so kann der Ort dieser, bezogen auf die Erdoberfläche, dadurch festgelegt werden, daß man auf dem Platze senkrecht eine Stange errichtet, die bis zur Wolke hinaufreicht. Die mit dem Einheitsmaßstab gemessene Länge der Stange in Verbindung mit der Angabe des Ortes des Fußpunktes der Stange ist dann eine vollständige Ortsangabe. An diesem Beispiele sehen wir, auf welchem Wege eine Verfeinerung des Ortsbegriffes vor sich gegangen ist.",
+   "indonesian": "Cara penunjukan tempat yang primitif ini hanya mengenal tempat-tempat pada permukaan benda-benda kaku dan terikat pada adanya titik-titik permukaan ini yang dapat dibedakan. Marilah kita lihat bagaimana akal manusia membebaskan diri dari kedua pembatasan ini tanpa hakikat penunjukan tempat mengalami perubahan! Jika misalnya di atas Potsdamer Platz melayang sepotong awan, tempat awan ini, dirujukkan kepada permukaan Bumi, dapat ditetapkan dengan mendirikan secara tegak lurus di alun-alun itu sebatang tiang yang menjulang sampai ke awan. Panjang tiang yang diukur dengan skala satuan, bersama dengan penunjukan tempat titik kaki tiang, lalu merupakan penunjukan tempat yang lengkap. Pada contoh ini kita melihat jalan yang ditempuh penyempurnaan konsep tempat."
+  },
+  {
+   "id": "EIN-1.18",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "a) Man setzt den starren Körper, auf den sich die Ortsangabe bezieht, in solcher Weise fort, daß der zu lokalisierende Gegenstand von dem vervollständigten starren Körper erreicht wird.",
+   "indonesian": "a) Benda kaku yang menjadi rujukan penunjukan tempat diteruskan sedemikian rupa sehingga benda yang hendak ditentukan tempatnya dicapai oleh benda kaku yang telah dilengkapi itu."
+  },
+  {
+   "id": "EIN-1.19",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "b) Man benutzt zur Charakterisierung des Ortes die +Zahl+ statt benannter Merkpunkte (hier die mit dem Maßstab gemessene Länge der Stange).",
+   "indonesian": "b) Untuk mencirikan tempat digunakan bilangan, bukan titik-tanda yang bernama (di sini panjang tiang yang diukur dengan skala)."
+  },
+  {
+   "id": "EIN-1.20",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "c) Man spricht von der Höhe der Wolke auch dann, wenn eine Stange, welche die Wolke erreicht, gar nicht errichtet ist. In unserem Falle ermittelt man aus optischen Aufnahmen der Wolke von verschiedenen Stellen des Bodens aus unter Berücksichtigung der Ausbreitungseigenschaften des Lichtes, wie lang die Stange gemacht werden müßte, um die Wolke zu erreichen.",
+   "indonesian": "c) Orang berbicara tentang ketinggian awan juga apabila tiang yang mencapai awan sama sekali tidak didirikan. Dalam kasus kita, dari pengambilan gambar optis awan dari berbagai tempat di tanah, dengan memperhatikan sifat-sifat perambatan cahaya, ditentukan berapa panjang tiang harus dibuat untuk mencapai awan."
+  },
+  {
+   "id": "EIN-1.21",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "Aus dieser Überlegung sieht man, daß es für die Beschreibung von Orten vorteilhaft sein wird, wenn es gelingt, sich durch Verwendung von Meßzahlen von der Existenz mit Namen versehener Merkpunkte auf dem starren Körper, auf den sich die Ortsangabe bezieht, unabhängig zu machen. Dies erreicht die messende Physik durch Anwendung des Kartesischen Koordinatensystems.",
+   "indonesian": "Dari pertimbangan ini terlihat bahwa bagi uraian tempat-tempat akan menguntungkan apabila, dengan menggunakan bilangan-bilangan ukuran, kita berhasil membuat diri tidak bergantung pada keberadaan titik-tanda bernama pada benda kaku yang menjadi rujukan penunjukan tempat. Fisika pengukur mencapai hal ini dengan menerapkan sistem koordinat Kartesian."
+  },
+  {
+   "id": "EIN-1.22",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "Dieses besteht in drei zueinander senkrechten, zu einem starren Körper verbundenen starren, ebenen Wänden. Der Ort irgendeines Geschehnisses in bezug auf das Koordinatensystem wird (im wesentlichen) beschrieben durch die Angabe der Länge der drei Lote oder Koordinaten (_x_, _y_, _z_), welche von dem Geschehnis aus auf jene drei ebenen Wände gefällt werden können. Die Längen dieser drei Lote sind durch eine Folge von Manipulationen mit starren Stäben ermittelbar, welche Manipulationen durch die Gesetze und Methoden der Euklidischen Geometrie vorgeschrieben werden.",
+   "indonesian": "Sistem ini terdiri atas tiga dinding datar kaku yang saling tegak lurus dan terhubung menjadi satu benda kaku. Tempat suatu kejadian apa pun berkenaan dengan sistem koordinat (pada hakikatnya) diuraikan dengan menyebutkan panjang ketiga garis tegak lurus atau koordinat (_x_, _y_, _z_) yang dapat dijatuhkan dari kejadian itu ke ketiga dinding datar tersebut. Panjang ketiga garis tegak lurus ini dapat ditentukan melalui serangkaian manipulasi dengan batang-batang kaku, manipulasi yang ditentukan oleh hukum-hukum dan metode-metode geometri Euklides."
+  },
+  {
+   "id": "EIN-1.23",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "Bei den Anwendungen sind jene das Koordinatensystem bildenden starren Wände meist nicht realisiert; auch werden die Koordinaten nicht wirklich durch Konstruktionen mit starren Stäben, sondern indirekt ermittelt. Der physikalische Sinn der Ortsangaben muß jedoch stets den vorstehenden Eröterungen gemäß gesucht werden, wenn die Ergebnisse der Physik und Astronomie nicht ins Unklare zerfließen sollen[5].",
+   "indonesian": "Dalam penerapan-penerapannya, dinding-dinding kaku yang membentuk sistem koordinat itu kebanyakan tidak diwujudkan; koordinat-koordinat pun tidak sungguh ditentukan melalui konstruksi dengan batang-batang kaku, melainkan secara tidak langsung. Namun makna fisik penunjukan-penunjukan tempat harus selalu dicari sesuai pembahasan di atas, jika hasil-hasil fisika dan astronomi tidak hendak larut menjadi tidak jelas[5]."
+  },
+  {
+   "id": "EIN-1.24",
+   "section": "§ 2. Sistem Koordinat",
+   "english": "Es ergibt sich also folgendes: Jede räumliche Beschreibung von Geschehnissen bedient sich eines starren Körpers, auf den die Geschehnisse räumlich zu beziehen sind. Jene Beziehung setzt voraus, daß für „Strecken“ die Gesetze der Euklidischen Geometrie gelten, wobei die „Strecke“ physikalisch repräsentiert wird durch zwei Marken auf einem starren Körper.",
+   "indonesian": "Jadi diperoleh hal berikut: setiap uraian keruangan tentang kejadian-kejadian menggunakan suatu benda kaku yang kepadanya kejadian-kejadian itu harus dirujukkan secara keruangan. Hubungan itu mengandaikan bahwa untuk „ruas-ruas garis“ berlaku hukum-hukum geometri Euklides, dengan „ruas garis“ diwakili secara fisik oleh dua tanda pada suatu benda kaku."
+  },
+  {
+   "id": "EIN-1.25",
+   "section": "§ 3. Ruang dan Waktu dalam Mekanika Klasik",
+   "english": "§ 3. Raum und Zeit in der klassischen Mechanik.",
+   "indonesian": "§ 3. Ruang dan Waktu dalam Mekanika Klasik."
+  },
+  {
+   "id": "EIN-1.26",
+   "section": "§ 3. Ruang dan Waktu dalam Mekanika Klasik",
+   "english": "Wenn ich ohne schwere Bedenken und eingehende Erläuterungen die Aufgabe der Mechanik so formuliere: „Die Mechanik hat zu beschreiben, wie die Körper mit der Zeit ihren Ort im Raume ändern“, so nehme ich einige Todsünden gegen den heiligen Geist der Klarheit auf mein Gewissen; diese Sünden sollen zunächst aufgedeckt werden.",
+   "indonesian": "Jika tanpa keberatan berat dan penjelasan mendalam saya merumuskan tugas mekanika demikian: „Mekanika harus menguraikan bagaimana benda-benda dengan berjalannya waktu mengubah tempatnya di dalam ruang“, maka saya memikul beberapa dosa mematikan terhadap roh kudus kejelasan pada hati nurani saya; dosa-dosa ini mula-mula harus dibongkar."
+  },
+  {
+   "id": "EIN-1.27",
+   "section": "§ 3. Ruang dan Waktu dalam Mekanika Klasik",
+   "english": "Es ist unklar, was hier unter „Ort“ und „Raum“ zu verstehen ist. Ich stehe am Fenster eines gleichförmig fahrenden Eisenbahnwagens und lasse einen Stein auf den Bahndamm fallen, ohne ihm einen Schwung zu geben. Dann sehe ich (abgesehen vom Einfluß des Luftwiderstandes) den Stein geradlinig herabfallen. Ein Fußgänger, der die Übeltat vom Fußwege aus mit ansieht, bemerkt, daß der Stein in einem Parabelbogen zur Erde herabfällt. Ich frage nun: Liegen die „Orte“, welche der Stein durchläuft, „in Wirklichkeit“ auf einer Geraden oder auf einer Parabel? Was bedeutet hier ferner Bewegung „im Raume“? Die Antwort ist nach den Überlegungen des § 2 selbstverständlich. Zunächst lassen wir das dunkle Wort „Raum“, unter dem wir uns bei ehrlichem Geständnis nicht das geringste denken können, ganz beiseite; wir setzen statt dessen „Bewegung in bezug auf einen praktisch starren Bezugskörper.“ Die Orte in bezug auf den Bezugskörper (Bahnwagen +oder+ Erdboden) sind im vorigen Paragraphen bereits ausführlich definiert worden. Indem wir statt „Bezugskörper“ den für die mathematische Beschreibung nützlichen Begriff „Koordinatensystem“ einführen, können wir sagen: Der Stein beschreibt in bezug auf ein mit dem Wagen starr verbundenes Koordinatensystem eine Gerade, in bezug auf ein mit dem Erdboden starr verbundenes Koordinatensystem eine Parabel. Man sieht an diesem Beispiel deutlich, daß es eine Bahnkurve an sich nicht gibt, sondern nur eine Bahnkurve in bezug auf einen bestimmten Bezugskörper.",
+   "indonesian": "Tidak jelas apa yang di sini harus dipahami dengan „tempat“ dan „ruang“. Saya berdiri di jendela sebuah gerbong kereta api yang berjalan beraturan dan menjatuhkan sebuah batu ke tanggul rel, tanpa memberinya ayunan. Lalu saya melihat (selain pengaruh hambatan udara) batu itu jatuh lurus ke bawah. Seorang pejalan kaki yang menyaksikan perbuatan jahat itu dari jalan setapak memperhatikan bahwa batu itu jatuh ke Bumi dalam lengkung parabola. Kini saya bertanya: apakah „tempat-tempat“ yang dilalui batu itu „dalam kenyataan“ terletak pada garis lurus atau pada parabola? Apa pula arti gerak „di dalam ruang“ di sini? Jawabannya, menurut pertimbangan § 2, sudah jelas dengan sendirinya. Mula-mula kita kesampingkan sama sekali kata „ruang“ yang gelap itu, yang tentangnya, jika jujur mengaku, kita tidak dapat membayangkan apa pun; sebagai gantinya kita letakkan „gerak berkenaan dengan suatu benda acuan yang secara praktis kaku“. Tempat-tempat berkenaan dengan benda acuan (gerbong kereta api atau tanah) telah didefinisikan secara terperinci dalam paragraf sebelumnya. Dengan memperkenalkan, sebagai ganti „benda acuan“, konsep „sistem koordinat“ yang berguna bagi uraian matematis, kita dapat mengatakan: batu itu, berkenaan dengan sistem koordinat yang terhubung kaku dengan gerbong, menggambarkan garis lurus; berkenaan dengan sistem koordinat yang terhubung kaku dengan tanah, menggambarkan parabola. Pada contoh ini terlihat jelas bahwa kurva lintasan pada dirinya sendiri tidak ada, melainkan hanya kurva lintasan berkenaan dengan benda acuan tertentu."
+  },
+  {
+   "id": "EIN-1.28",
+   "section": "§ 3. Ruang dan Waktu dalam Mekanika Klasik",
+   "english": "Eine +vollständige+ Beschreibung der Bewegung kommt aber erst dadurch zustande, daß man angibt, wie der Körper seinen Ort +mit der Zeit+ ändert; d. h. es muß für jeden Punkt der Bahnkurve angegeben werden, zu welcher Zeit der Körper sich dort befindet. Diese Angaben müssen durch eine solche Definition der Zeit vervollständigt werden, daß diese Zeitwerte kraft jener Definition als prinzipiell beobachtbare Größen (Resultate von Messungen) angesehen werden können. Dieser Forderung entsprechen wir — auf dem Boden der klassischen Mechanik stehend — für unser Beispiel in folgender Weise. Wir denken uns zwei genau gleich beschaffene Uhren; die eine hat der Mann am Eisenbahnwagenfenster, die andere der Mann auf dem Fußwege in der Hand. Jeder der beiden stellt fest, an welcher Stelle des betreffenden Bezugskörpers der Stein sich gerade befindet, wenn die Uhr tickt, die er in der Hand hat. Dabei verzichten wir auf ein Eingehen auf die Ungenauigkeit, welche durch die Endlichkeit der Fortpflanzungsgeschwindigkeit des Lichtes hereinkommt. Hiervon und von einer zweiten hier obwaltenden Schwierigkeit wird später ausführlich die Rede sein.",
+   "indonesian": "Uraian gerak yang lengkap baru tercapai apabila disebutkan bagaimana benda itu mengubah tempatnya dengan berjalannya waktu; artinya, untuk setiap titik kurva lintasan harus disebutkan pada waktu apa benda itu berada di sana. Keterangan-keterangan ini harus dilengkapi dengan definisi waktu sedemikian rupa sehingga nilai-nilai waktu itu, berdasarkan definisi tersebut, dapat dipandang sebagai besaran-besaran yang pada prinsipnya dapat diamati (hasil-hasil pengukuran). Tuntutan ini kita penuhi — berdiri di atas tanah mekanika klasik — untuk contoh kita dengan cara berikut. Kita bayangkan dua jam yang dibuat persis sama; yang satu dipegang orang di jendela gerbong kereta api, yang lain orang di jalan setapak. Masing-masing dari keduanya menetapkan di tempat mana pada benda acuan yang bersangkutan batu itu sedang berada ketika jam yang dipegangnya berdetik. Dalam hal ini kita mengabaikan pembahasan ketidaktepatan yang masuk melalui keterhinggaan kecepatan perambatan cahaya. Tentang hal ini dan tentang kesulitan kedua yang berlaku di sini akan dibicarakan secara terperinci nanti."
+  },
+  {
+   "id": "EIN-1.29",
+   "section": "§ 4. Sistem Koordinat Galilei",
+   "english": "§ 4. Das Galileische Koordinatensystem.",
+   "indonesian": "§ 4. Sistem Koordinat Galilei."
+  },
+  {
+   "id": "EIN-1.30",
+   "section": "§ 4. Sistem Koordinat Galilei",
+   "english": "Bekanntlich lautet das unter dem Namen Trägheitsgesetz bekannte Grundgesetz der +Galilei+-+Newton+schen Mechanik: Ein von anderen Körpern hinreichend entfernter Körper verharrt im Zustande der Ruhe oder der gleichförmig-geradlinigen Bewegung. Dieser Satz sagt nicht nur etwas aus über die Bewegung der Körper, sondern auch über die in der Mechanik zulässigen Bezugskörper oder Koordinatensysteme, welche bei der mechanischen Beschreibung verwendet werden dürfen. Körper, auf welche der Trägheitssatz sicherlich mit großer Annäherung Anwendung finden kann, sind die sichtbaren Fixsterne. Benutzen wir nun ein Koordinatensystem, welches mit der Erde starr verbunden ist, so beschreibt relativ zu ihm jeder Fixstern im Laufe eines (astronomischen) Tages einen Kreis von ungeheurem Radius, im Widerspruch mit dem Wortlaut des Trägheitsgesetzes. Hält man also an diesem Gesetze fest, so darf man die Bewegungen nur auf Koordinatensysteme beziehen, relativ zu welchen die Fixsterne keine Kreisbewegungen ausführen. Ein Koordinatensystem, dessen Bewegungszustand ein solcher ist, daß relativ zu ihm das Trägheitsgesetz gilt, nennen wir ein „+Galilei+sches Koordinatensystem.“ Nur für ein +Galilei+sches Koordinatensystem beanspruchen die Gesetze der +Galilei+-+Newton+schen Mechanik Gültigkeit.",
+   "indonesian": "Sebagaimana diketahui, hukum dasar mekanika Galilei–Newton yang dikenal dengan nama hukum kelembaman berbunyi: suatu benda yang cukup jauh dari benda-benda lain bertahan dalam keadaan diam atau gerak lurus beraturan. Pernyataan ini bukan hanya mengatakan sesuatu tentang gerak benda-benda, melainkan juga tentang benda-benda acuan atau sistem-sistem koordinat yang diperbolehkan dalam mekanika, yang boleh digunakan pada uraian mekanis. Benda-benda yang kepadanya pernyataan kelembaman tentu dapat diterapkan dengan pendekatan besar adalah bintang-bintang tetap yang tampak. Jika kini kita menggunakan sistem koordinat yang terhubung kaku dengan Bumi, maka relatif terhadapnya setiap bintang tetap dalam perjalanan satu hari (astronomis) menggambarkan lingkaran berjari-jari sangat besar, bertentangan dengan bunyi hukum kelembaman. Jadi, jika hukum ini dipertahankan, gerak-gerak hanya boleh dirujukkan kepada sistem-sistem koordinat yang relatif terhadapnya bintang-bintang tetap tidak melakukan gerak melingkar. Sistem koordinat yang keadaan geraknya sedemikian rupa sehingga relatif terhadapnya hukum kelembaman berlaku, kita sebut „sistem koordinat Galilei“. Hanya untuk sistem koordinat Galilei hukum-hukum mekanika Galilei–Newton menuntut keberlakuan."
+  }
+ ],
+ "syarah": {
+  "global_meaning": "Unit pembuka ini belum memuat rumus relativitas yang terkenal; ia justru membersihkan tanah tempat teori itu akan berdiri. Einstein mengajak pembaca mencurigai kata-kata yang terasa sudah jelas: benar, tempat, ruang, gerak, dan waktu. Geometri Euklides yang di sekolah tampak seperti bangunan suci ternyata, sebagai geometri murni, tidak membicarakan benda nyata sama sekali; ia hanya menurunkan pernyataan dari aksioma secara logis. Ia baru menyentuh dunia apabila kita menambahkan hubungan fisik, misalnya bahwa dua tanda pada benda kaku selalu berjarak sama. Dengan langkah itu geometri menjadi cabang fisika dan kebenarannya dapat diuji pengalaman, sekaligus dapat gagal. Pola yang sama diterapkan pada tempat: menyebut Potsdamer Platz berarti menunjuk titik pada benda acuan, permukaan Bumi; koordinat Kartesian hanyalah cara canggih mengganti nama titik-tanda dengan bilangan. Batu yang jatuh dari gerbong memperlihatkan akibatnya: garis lurus dan parabola sama-sama benar, masing-masing berkenaan dengan benda acuannya, dan tidak ada lintasan „pada dirinya sendiri“ di dalam ruang mutlak. Akhirnya hukum kelembaman memilih sistem-sistem istimewa, sistem Galilei, tempat mekanika klasik berlaku. Seluruh drama unit berikutnya sudah disiapkan: jika tempat dan lintasan selalu berkenaan dengan acuan, apa yang terjadi pada waktu dan cahaya?",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "man solle die Eleganz Sache der Schneider und Schuster sein lassen",
+    "heading": "keanggunan harus diserahkan menjadi urusan para penjahit dan",
+    "explanation": "Kutipan petunjuk Boltzmann ini adalah janji gaya Einstein: pengulangan dan ketidakanggunan diterima demi kejelasan. Bagi pembaca, ini izin untuk tidak malu membaca perlahan; kesulitan yang berakar pada persoalan tidak disembunyikan, dan yang dikorbankan hanyalah hiasan."
+   },
+   {
+    "arabic_phrase": "Der Begriff „wahr“ paßt nicht auf die Aussagen der reinen Geometrie",
+    "heading": "konsep „benar“ tidak cocok untuk pernyataan-pernyataan geome",
+    "explanation": "Ini pukulan pertama pada kepastian sekolah. Pernyataan geometri murni benar hanya dalam arti diturunkan secara sah dari aksioma; ia tidak sesuai atau tidak sesuai dengan benda nyata karena memang tidak membicarakan benda. Kebenaran empiris baru muncul sesudah konsep dihubungkan dengan pengukuran."
+   },
+   {
+    "arabic_phrase": "Jede räumliche Beschreibung von Geschehnissen bedient sich eines starren Körpers",
+    "heading": "setiap uraian keruangan tentang kejadian-kejadian menggunaka",
+    "explanation": "Kalimat ini merangkum § 2. Koordinat (_x_, _y_, _z_) bukan alamat mutlak di dalam ruang kosong, melainkan bilangan yang dirujukkan kepada benda acuan kaku, entah permukaan Bumi, gerbong, atau dinding-dinding khayal sistem Kartesian."
+   },
+   {
+    "arabic_phrase": "es eine Bahnkurve an sich nicht gibt",
+    "heading": "kurva lintasan pada dirinya sendiri tidak ada",
+    "explanation": "Batu yang sama jatuh lurus bagi penumpang dan berparabola bagi pejalan kaki. Einstein tidak mengatakan salah satu pengamat berbohong; ia mengatakan pertanyaan „lintasan yang sesungguhnya yang mana?“ tidak lengkap sebelum benda acuan disebutkan."
+   },
+   {
+    "arabic_phrase": "Eine +vollständige+ Beschreibung der Bewegung",
+    "heading": "uraian gerak yang lengkap",
+    "explanation": "Kelengkapan menuntut bukan hanya tempat-tempat yang dilalui, melainkan juga pada waktu apa benda berada di tiap tempat, dengan waktu yang didefinisikan sebagai besaran yang dapat diamati. Di sinilah jam masuk, dan kesulitan tentang cahaya serta keserentakan disiapkan untuk § 8."
+   },
+   {
+    "arabic_phrase": "Nur für ein +Galilei+sches Koordinatensystem beanspruchen die Gesetze der +Galilei+-+Newton+schen Mechanik Gültigkeit",
+    "heading": "hanya untuk sistem koordinat Galilei hukum-hukum mekanika Ga",
+    "explanation": "Tidak semua acuan sama baiknya bagi mekanika klasik. Sistem yang terikat pada Bumi yang berputar membuat bintang tetap berputar melingkar dan melanggar hukum kelembaman; karena itu mekanika memilih kelas sistem Galilei. Pertanyaan berikutnya: apakah hukum alam sama dalam semua sistem Galilei?"
+   }
+  ],
+  "benefits": [
+   "Menjelaskan janji dan batas buku populer Einstein: tepat tanpa perangkat matematis, tetapi menuntut kesabaran.",
+   "Membedakan kebenaran logis geometri murni dari kebenaran fisik yang diuji pengukuran benda kaku.",
+   "Memahami penunjukan tempat dan koordinat Kartesian sebagai rujukan kepada benda acuan, bukan alamat mutlak.",
+   "Melihat contoh batu jatuh sebagai bukti tidak adanya kurva lintasan pada dirinya sendiri.",
+   "Mengetahui mengapa uraian gerak yang lengkap memerlukan definisi waktu yang dapat diamati.",
+   "Memahami hukum kelembaman sekaligus sebagai pemilih sistem koordinat Galilei.",
+   "Menyiapkan pertanyaan prinsip relativitas dan cahaya tanpa mencampurnya dengan relativisme moral."
+  ],
+  "youth_application": [
+   "Bagi pelajar muda, unit ini melatih kebiasaan bertanya „berkenaan dengan apa?“ sebelum berdebat. Di dalam bus yang berjalan, bola yang dijatuhkan tampak jatuh lurus; dari trotoar lintasannya melengkung, dan kedua uraian dapat benar karena acuannya berbeda. Kebiasaan yang sama berguna membaca peta, grafik, dan klaim di media sosial: tanyakan titik acuan, satuan, dan cara mengukurnya. Einstein juga memberi teladan menulis: ulangi gagasan sulit dengan contoh baru dan jangan mengorbankan kejelasan demi terdengar anggun. Terakhir, akui batas pengalaman; keyakinan pada geometri Euklides pun bertumpu pada pengalaman yang tidak sempurna, sehingga kerendahan hati adalah bagian dari ketepatan."
+  ],
+  "misconceptions": "Beberapa kesalahpahaman perlu diluruskan sejak unit pertama. Pertama, relativitas Einstein bukan relativisme moral dan bukan ajaran bahwa semua pendapat sama benar; justru ia mencari hukum yang sama bagi semua sistem acuan yang memenuhi syarat. Kedua, mengatakan lintasan bergantung pada benda acuan tidak berarti gerak hanya khayalan pengamat; tempat, jarak, dan waktu tetap diukur dengan batang dan jam nyata. Ketiga, Einstein tidak membuang geometri Euklides di § 1; ia membedakan geometri murni dari geometri yang dilengkapi hubungan fisik, dan baru pada teori umum menunjukkan batas keberlakuannya. Keempat, edisi 1917 ini belum memuat lampiran kosmologi edisi kemudian, jadi jangan mencari di dalamnya uraian alam semesta mengembang yang baru ditambahkan belakangan. Terakhir, ini sains tahun 1916/1917: kesimpulan dan angkanya adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya; jangan membacanya sebagai fisika mutakhir tanpa buku fisika modern.",
+  "references": [
+   "Albert Einstein, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), Braunschweig: Friedr. Vieweg & Sohn, 1917; Project Gutenberg #77850 — Dicek melalui web untuk pengarang (1879–1955), penerbitan asli 1917, dan nomor eBook; teks Jerman inilah dasar terjemahan, bukan terjemahan Inggris Lawson. (https://www.gutenberg.org/ebooks/77850)",
+   "Relativity: The Special and the General Theory, riwayat edisi buku populer Einstein — Dicek melalui web: asli Jerman selesai Desember 1916 dan terbit 1917; Bagian III serta lampiran satu dan dua baru muncul pada edisi Jerman ketiga 1918, lampiran berikutnya lebih kemudian lagi. (https://en.wikipedia.org/wiki/Relativity:_The_Special_and_the_General_Theory)",
+   "Conventionality of Simultaneity, Stanford Encyclopedia of Philosophy — Dicek melalui web untuk latar definisi keserentakan Einstein dan sinkroni baku; uraian syarah ditulis baru dan isinya tidak disalin. (https://plato.stanford.edu/archives/sum2009/entries/spacetime-convensimul/)"
+  ]
+ },
+ "glossary": [
+  {
+   "term": "benda kaku (starrer Körper)",
+   "definition": "Benda yang jarak antara dua tandanya dianggap tetap; wakil fisik ruas garis dan penopang penunjukan tempat."
+  },
+  {
+   "term": "benda acuan (Bezugskörper)",
+   "definition": "Benda kaku yang kepadanya tempat dan gerak dirujukkan, misalnya tanah atau gerbong kereta api."
+  },
+  {
+   "term": "sistem koordinat Kartesian",
+   "definition": "Tiga dinding datar kaku yang saling tegak lurus; tempat dinyatakan dengan koordinat (_x_, _y_, _z_)."
+  },
+  {
+   "term": "aksioma",
+   "definition": "Pernyataan dasar geometri yang diterima sebagai titik berangkat penurunan logis, bukan dibuktikan di dalam sistemnya."
+  },
+  {
+   "term": "hukum kelembaman (Trägheitsgesetz)",
+   "definition": "Benda yang cukup jauh dari benda lain bertahan diam atau bergerak lurus beraturan."
+  },
+  {
+   "term": "sistem koordinat Galilei",
+   "definition": "Sistem acuan yang relatif terhadapnya hukum kelembaman berlaku; hanya di sanalah mekanika Galilei–Newton menuntut keberlakuan."
+  },
+  {
+   "term": "Potsdamer Platz",
+   "definition": "Alun-alun di Berlin yang dipakai Einstein sebagai contoh titik bernama pada permukaan Bumi."
+  },
+  {
+   "term": "skala satuan (Einheitsmaßstab)",
+   "definition": "Batang kecil _S_ yang diletakkan berulang untuk mengukur jarak; jumlah pengulangannya adalah bilangan ukuran."
+  }
+ ],
+ "reflection_questions": [
+  "Apa beda „benar“ bagi pernyataan geometri murni dan „benar“ bagi geometri yang dihubungkan dengan benda kaku?",
+  "Mengapa menyebut tempat selalu berarti menunjuk titik pada benda acuan, bahkan ketika koordinat dipakai?",
+  "Dalam contoh batu jatuh, uraian mana yang benar: garis lurus atau parabola? Apa yang kurang dari pertanyaan itu?",
+  "Mengapa sistem koordinat yang terikat pada Bumi bukan sistem Galilei yang baik menurut § 4?",
+  "Di mana dalam hidup sehari-hari kamu perlu bertanya „berkenaan dengan acuan apa?“ sebelum menilai suatu klaim gerak atau tempat?"
+ ],
+ "translator_notes": [
+  "Sumber Jerman Project Gutenberg #77850, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich) karya Albert Einstein, edisi pertama (Braunschweig: Friedr. Vieweg & Sohn, 1917; kata pengantar Desember 1916). Terjemahan Indonesia ini dibuat baru langsung dari teks Jerman 1917 itu, bukan dari terjemahan Inggris Robert W. Lawson (1920), dan hal itu dinyatakan terbuka. Unit 1 memuat 30 paragraf sejajar Jerman–Indonesia 1:1 (EIN-1.01–EIN-1.30); penanda cetak +…+ dan _…_ sumber dipertahankan pada sisi Jerman dan dibersihkan pada sisi Indonesia, rumus dipertahankan sebagai teks, dan gambar hanya ditandai [Gambar: …]. Istilah dikunci: Bezugskörper benda acuan, Bahndamm tanggul rel, Gleichzeitigkeit keserentakan, träge Masse massa lembam, schwere Masse massa berat, Bezugsmolluske moluska acuan, Bogensekunden detik busur. Kolasi cetakan fisik 1917 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek.",
+  "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya.",
+  "Pagar baca: ini penjelasan populer Einstein tahun 1916/1917, dokumen sejarah sains, bukan klaim fisika mutakhir. Relativitas di sini adalah teori fisika tentang hukum alam, ruang, waktu, dan gravitasi — bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif. Angka dan kesimpulan teks (mis. kelengkungan cahaya 1,7 detik busur dan pergeseran perihelion Merkurius 43 detik busur per abad) adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya seperti alam semesta mengembang, gelombang gravitasi, lubang hitam, dan pemakaian jam atom/GPS; baca dengan buku fisika modern untuk pemahaman sekarang."
+ ],
+ "range": {
+  "sections": [
+   "Kata Pengantar",
+   "Bagian Pertama",
+   "§ 1. Isi Fisik Pernyataan Geometris",
+   "§ 2. Sistem Koordinat",
+   "§ 3. Ruang dan Waktu dalam Mekanika Klasik",
+   "§ 4. Sistem Koordinat Galilei"
+  ],
+  "first_paragraph_id": "EIN-1.01",
+  "last_paragraph_id": "EIN-1.30",
+  "paragraph_count": 30,
+  "opening_indonesian": "Kata Pengantar.",
+  "closing_indonesian": "mikian rupa sehingga relatif terhadapnya hukum kelembaman berlaku, kita sebut „sistem koordinat Galilei“. Hanya untuk sistem koordinat Galilei hukum-hukum mekanika Galilei–Newton menuntut keberlakuan."
+ },
+ "source": {
+  "name": "Project Gutenberg #77850 — Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), Albert Einstein, edisi pertama Jerman (Braunschweig: Friedr. Vieweg & Sohn, 1917) (Kata Pengantar; Bagian Pertama; § 1. Isi Fisik Pernyataan Geometris; § 2. Sistem Koordinat; § 3. Ruang dan Waktu dalam Mekanika Klasik; § 4. Sistem Koordinat Galilei unit ini; Kata Pengantar dan § 1–29 dalam 8 unit)",
+  "url": "https://www.gutenberg.org/ebooks/77850",
+  "text_url": "https://www.gutenberg.org/files/77850/77850-0.txt",
+  "note": "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya. Terjemahan Indonesia baru langsung dari Jerman 1917, bukan dari Inggris Lawson."
+ },
+ "source_name": "Project Gutenberg #77850 — Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), Albert Einstein, edisi pertama Jerman (Braunschweig: Friedr. Vieweg & Sohn, 1917)",
+ "source_url": "https://www.gutenberg.org/ebooks/77850",
+ "colophon": "Teks dasar Jerman Project Gutenberg #77850, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich) karya Albert Einstein, edisi pertama 1917. Terjemahan Indonesia baru langsung dari Jerman itu, bukan dari Inggris Lawson, dinyatakan terbuka. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya.",
+ "rights_status": "Teks Jerman Albert Einstein (1879–1955, wafat 18 April 1955), Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), edisi pertama Braunschweig: Friedr. Vieweg & Sohn, 1917 (kata pengantar Desember 1916; penyunting seri Karl Scheel, 1866–1936), bebas hak cipta di Indonesia: menurut UU No. 28 Tahun 2014 Pasal 58 ayat (1) perlindungan hidup pencipta + 70 tahun terhitung 1 Januari tahun berikutnya, sehingga masa hak Einstein berakhir 31 Desember 2025 dan karyanya bebas sejak 1 Januari 2026. Terjemahan Indonesia dan syarah adalah tulisan baru proyek langsung dari teks Jerman 1917 itu (Project Gutenberg #77850), bukan terjemahan dari terjemahan: terjemahan Inggris Robert W. Lawson (1920; Lawson wafat 1960, sehingga terjemahannya masih terlindung di Indonesia sampai 31 Desember 2030) tidak dipakai dan tidak disalin. Bagian Ketiga (§§ 30–32) serta Lampiran I–V yang baru muncul pada edisi-edisi kemudian (1918, 1920, 1946, 1954) tidak dimuat. Editor, penerjemah, dan komentar modern tidak disalin; gambar Fig. 1–3 hanya ditandai [Gambar: …] tanpa gambarnya.",
+ "status": "Dapat dibaca",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "translation_license": "Menunggu keputusan proyek",
+ "mode_key": "pkt-relativity-einstein-mode",
+ "done_key": "pkt-relativity-einstein-unit-1-done",
+ "meta_description": "Relativitas: Teori Khusus dan Teori Umum Albert Einstein Unit 1 — Kata Pengantar dan § 1–4 — Geometri, Koordinat, dan Sistem Galilei — terjemahan Indonesia baru langsung dari teks Jerman edisi pertama 1917, Project Gutenberg #77850, bukan dari Inggris Lawson; sains historis 1916/1917, bukan relativisme moral dan bukan fisika mutakhir.",
+ "division_note": "Unit 1 — Kata Pengantar dan § 1–4 — Geometri, Koordinat, dan Sistem Galilei: 30 paragraf sejajar Jerman–Indonesia 1:1 (EIN-1.01–EIN-1.30); pembagian unit usulan pola pengerjaan, bukan pembagian resmi pengarang.",
+ "quality": {
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "independent_human_editor_review": false,
+  "note": "Belum melalui editor manusia independen."
+ },
+ "project_intro": "Pustaka Klasik Terbuka menghadirkan Relativitas: Teori Khusus dan Teori Umum karya Albert Einstein (1879–1955) dalam 8 unit, diterjemahkan baru langsung dari teks Jerman edisi pertama 1917, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), terbit di Braunschweig oleh Friedr. Vieweg & Sohn; kata pengantarnya bertanggal Desember 1916. Terjemahan Inggris Robert W. Lawson tidak dipakai. Einstein wafat pada 1955, sehingga karyanya bebas di Indonesia pada 2026. Buku ini adalah penjelasan populer Einstein sendiri: Bagian Pertama membahas teori relativitas khusus, Bagian Kedua teori relativitas umum. Pagarnya dinyatakan sejak awal: relativitas dalam fisika bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif; ia adalah teori ketat tentang hukum alam, ruang, waktu, dan gerak. Edisi 1917 yang dipakai di sini belum memuat Bagian Ketiga tentang alam semesta sebagai keseluruhan serta lampiran-lampiran kosmologi dan konfirmasi eksperimental yang ditambahkan pada edisi-edisi kemudian (mulai edisi Jerman ketiga 1918 dan seterusnya), jadi ketiadaan bahan itu bukan kelalaian terjemahan melainkan batas edisi dasar. Kolasi terhadap cetakan fisik 1917 belum dilakukan; teks dasar adalah Project Gutenberg #77850."
+}

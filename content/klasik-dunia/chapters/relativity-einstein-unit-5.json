@@ -1,0 +1,441 @@
+{
+ "id": "relativity-einstein-unit-5",
+ "slug": "relativity-einstein-unit-5",
+ "page_slug": "relativity-einstein-unit-5",
+ "number": 5,
+ "id_number": 5,
+ "sort_order": 5,
+ "title_id": "Unit 5 — § 15–17 — Hasil Umum, Pengalaman, dan Ruang Empat Dimensi Minkowski",
+ "title_original": "Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich)",
+ "kicker_label": "Unit 5 — § 15–17 — Hasil Umum, Pengalaman, dan Ruang Empat Dimensi Minkowski",
+ "nav_label": "Unit 5 — § 15–17 — Hasil Umum, Pengalaman, dan Ruang Empat Dimensi Minkowski",
+ "toc_label": "Unit 5 — § 15–17 — Hasil Umum, Pengalaman, dan Ruang Empat Dimensi Minkowski",
+ "collection": "Klasik Dunia",
+ "author_name": "Albert Einstein",
+ "book_id": "relativity-einstein",
+ "book_slug": "relativity-einstein",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman edisi 1917 (Project Gutenberg #77850)"
+ },
+ "intro": "Unit ini menutup Bagian Pertama. Einstein mula-mula memanen hasil teori relativitas khusus: mekanika diubah untuk gerak cepat, kecepatan cahaya menjadi batas yang tak dapat dilampaui benda bermassa, dan massa serta energi yang semula dijaga dua hukum kekekalan terpisah dilebur menjadi satu, dengan mc² sebagai energi yang sudah dimiliki benda sebelum menerima energi tambahan. Ia lalu menimbang dukungan pengalaman—aberasi, efek Doppler, gerak elektron dan sinar β, percobaan Fizeau, serta hasil negatif Michelson–Morley—dan menunjukkan mengapa kontraksi Lorentz–FitzGerald tidak lagi perlu menjadi tambalan khusus untuk menyelamatkan eter. Terakhir, ruang empat dimensi Minkowski diperkenalkan bukan sebagai dunia gaib, melainkan cara memandang kejadian dengan tiga koordinat ruang dan satu koordinat waktu, karena waktu kehilangan kemandirian mutlaknya. Catatan kaki [2]–[11] Bagian Pertama yang dalam sumber terkumpul sesudah § 17 ikut dimuat pada akhir unit ini agar tidak hilang. Pagar baca: relativitas di sini adalah teori fisika tentang hukum alam, gerak, ruang, waktu, dan gravitasi; ia bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif atau semua pendapat sama benar. Edisi Jerman 1917 yang menjadi sumber belum memuat lampiran-lampiran kosmologi dan tambahan edisi-edisi kemudian, jadi tambahan itu tidak disisipkan ke dalam teks. Kolasi terhadap cetakan fisik 1917 belum dilakukan. Pagar baca: ini penjelasan populer Einstein tahun 1916/1917, dokumen sejarah sains, bukan klaim fisika mutakhir. Relativitas di sini adalah teori fisika tentang hukum alam, ruang, waktu, dan gravitasi — bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif. Angka dan kesimpulan teks (mis. kelengkungan cahaya 1,7 detik busur dan pergeseran perihelion Merkurius 43 detik busur per abad) adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya seperti alam semesta mengembang, gelombang gravitasi, lubang hitam, dan pemakaian jam atom/GPS; baca dengan buku fisika modern untuk pemahaman sekarang.",
+ "paragraphs": [
+  {
+   "id": "EIN-5.01",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "§ 15. Allgemeine Ergebnisse der Theorie.",
+   "indonesian": "§ 15. Hasil-hasil umum teori."
+  },
+  {
+   "id": "EIN-5.02",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Aus den bisherigen Darlegungen ist ersichtlich, daß die (spezielle) Relativitätstheorie aus der Elektrodynamik und Optik herausgewachsen ist. Auf diesen Gebieten hat sie an den Aussagen der Theorie nicht viel geändert, aber sie hat das theoretische Gebäude, d. h. die Ableitung der Gesetze bedeutend vereinfacht und — was noch ungleich wichtiger ist — die Zahl der voneinander unabhängigen Hypothesen, auf welchen die Theorie beruht, erheblich vermindert. Sie hat der +Maxwell-Lorentz+schen Theorie einen solchen Grad von Evidenz verliehen, daß diese auch dann bei den Physikern allgemein durchgedrungen wäre, wenn das Experiment weniger überzeugend zu ihren Gunsten gesprochen hätte.",
+   "indonesian": "Dari uraian-uraian sebelumnya tampak jelas bahwa teori relativitas (khusus) tumbuh keluar dari elektrodinamika dan optik. Di bidang-bidang ini ia tidak banyak mengubah pernyataan-pernyataan teori, tetapi ia sangat menyederhanakan bangunan teoretis, yaitu penurunan hukum-hukumnya, dan — yang jauh lebih penting lagi — sangat mengurangi jumlah hipotesis yang saling bebas, yang menjadi landasan teori itu. Ia telah memberikan kepada teori Maxwell-Lorentz tingkat evidensi sedemikian rupa sehingga teori itu akan diterima secara umum oleh para fisikawan juga seandainya eksperimen berbicara kurang meyakinkan untuk mendukungnya."
+  },
+  {
+   "id": "EIN-5.03",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Die klassische Mechanik bedurfte erst einer Modifikation, um mit der Forderung der speziellen Relativitätstheorie in Einklang zu kommen. Diese Modifikation betrifft jedoch im wesentlichen nur die Gesetze für rasche Bewegungen, bei welchen die Geschwindigkeiten _v_ der Materie gegenüber der Lichtgeschwindigkeit nicht gar zu klein sind. So rasche Bewegungen zeigt uns die Erfahrung nur an Elektronen und Ionen; bei anderen Bewegungen sind die Abweichungen von den Gesetzen der klassischen Mechanik zu gering, um sich praktisch bemerkbar zu machen. Von der Bewegung der Gestirne wird erst bei der allgemeinen Relativitätstheorie zu sprechen sein. Nach der Relativitätstheorie wird die kinetische Energie eines materiellen Punktes von der Masse _m_ nicht mehr durch den bekannten Ausdruck",
+   "indonesian": "Mekanika klasik memerlukan modifikasi terlebih dahulu agar selaras dengan tuntutan teori relativitas khusus. Namun modifikasi ini pada hakikatnya hanya menyangkut hukum-hukum bagi gerak cepat, yang kecepatannya v untuk materi tidak terlalu kecil dibandingkan dengan kecepatan cahaya. Gerak secepat itu hanya ditunjukkan pengalaman kepada kita pada elektron dan ion; pada gerak-gerak lain penyimpangan dari hukum-hukum mekanika klasik terlalu kecil untuk terasa secara praktis. Gerak benda-benda langit baru akan dibicarakan pada teori relativitas umum. Menurut teori relativitas, energi kinetik suatu titik materi bermassa m tidak lagi diberikan oleh ungkapan yang dikenal"
+  },
+  {
+   "id": "EIN-5.04",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "m v²/2",
+   "indonesian": "m v²/2"
+  },
+  {
+   "id": "EIN-5.05",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "gegeben, sondern durch den Ausdruck:",
+   "indonesian": "melainkan oleh ungkapan:"
+  },
+  {
+   "id": "EIN-5.06",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "mc² / sqrt(1 − v²/c²).",
+   "indonesian": "mc² / sqrt(1 − v²/c²)."
+  },
+  {
+   "id": "EIN-5.07",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Dieser Ausdruck wird unendlich, wenn sich die Geschwindigkeit _v_ der Lichtgeschwindigkeit _c_ nähert. Es muß also die Geschwindigkeit stets kleiner als _c_ bleiben, wie große Energien man auch auf die Beschleunigung verwenden mag. Entwickelt man den Ausdruck für die kinetische Theorie in eine Reihe, so erhält man:",
+   "indonesian": "Ungkapan ini menjadi tak berhingga apabila kecepatan v mendekati kecepatan cahaya c. Jadi kecepatan harus selalu tetap lebih kecil daripada c, betapa besar pun energi yang dipakai untuk percepatan. Jika ungkapan untuk energi kinetik itu dikembangkan menjadi suatu deret, diperoleh:"
+  },
+  {
+   "id": "EIN-5.08",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "mc² + m v²/2 + 3/8 m v⁴/c² + ...",
+   "indonesian": "mc² + m v²/2 + 3/8 m v⁴/c² + ..."
+  },
+  {
+   "id": "EIN-5.09",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Das dritte dieser Glieder ist gegenüber dem zweiten, in der klassischen Mechanik allein berücksichtigten, stets klein, wenn v²/c² klein gegen 1 ist. Das erste Glied _mc²_ enthält die Geschwindigkeit nicht, kommt also nicht in Betracht, wenn es sich nur um die Frage handelt, wie die Energie eines Massenpunktes von der Geschwindigkeit abhängt. Über seine prinzipielle Bedeutung wird nachher gesprochen werden.",
+   "indonesian": "Suku ketiga dari suku-suku ini, dibandingkan dengan suku kedua, yang dalam mekanika klasik satu-satunya diperhitungkan, selalu kecil apabila v²/c² kecil dibandingkan dengan 1. Suku pertama mc² tidak mengandung kecepatan, jadi tidak ikut dipertimbangkan apabila persoalannya hanya bagaimana energi suatu titik massa bergantung pada kecepatan. Makna prinsipilnya akan dibicarakan kemudian."
+  },
+  {
+   "id": "EIN-5.10",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Das wichtigste Ergebnis allgemeiner Art, zu dem die spezielle Relativitätstheorie geführt hat, betrifft den Begriff der Masse. Die vorrelativistische Physik kennt zwei Erhaltungssätze von grundlegender Bedeutung, nämlich den Satz von der Erhaltung der Energie und den Satz von der Erhaltung der Masse; diese beiden Fundamentalsätze erscheinen als ganz unabhängig voneinander. Durch die Relativitätstheorie werden sie zu einem Satze verschmolzen. Wie dies kam, und wie diese Verschmelzung aufzufassen ist, soll nun kurz dargelegt werden.",
+   "indonesian": "Hasil terpenting yang bersifat umum, yang dicapai teori relativitas khusus, menyangkut pengertian massa. Fisika prarelativistik mengenal dua hukum kekekalan yang bermakna mendasar, yaitu hukum kekekalan energi dan hukum kekekalan massa; kedua hukum dasar ini tampak sepenuhnya bebas satu sama lain. Melalui teori relativitas keduanya dilebur menjadi satu hukum. Bagaimana hal ini terjadi, dan bagaimana peleburan ini harus dipahami, akan diuraikan singkat sekarang."
+  },
+  {
+   "id": "EIN-5.11",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Das Relativitätsprinzip fordert, daß der Satz von der Erhaltung der Energie nicht nur bezüglich eines Koordinatensystems _K_ gelte, sondern bezüglich eines jeden Koordinatensystems _K′_, das relativ zu _K_ sich in gleichförmiger Translationsbewegung befindet (kurz gesagt, bezüglich jedes „Galileischen“ Koordinatensystems). Für den Übergang zwischen zwei solchen Systemen ist im Gegensatz zur klassischen Mechanik die Lorentz-Transformation maßgebend.",
+   "indonesian": "Prinsip relativitas menuntut agar hukum kekekalan energi berlaku bukan hanya terhadap suatu sistem koordinat K, melainkan terhadap setiap sistem koordinat K′ yang bergerak translasi beraturan relatif terhadap K (singkatnya, terhadap setiap sistem koordinat “Galilei”). Untuk peralihan antara dua sistem semacam itu, berbeda dengan mekanika klasik, transformasi Lorentz-lah yang menentukan."
+  },
+  {
+   "id": "EIN-5.12",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Aus diesen Prämissen in Verbindung mit den Grundgleichungen der +Maxwell+schen Elektrodynamik kann man mit zwingender Notwendigkeit durch verhältnismäßig einfache Betrachtungen folgenden Schluß ziehen: Ein mit der Geschwindigkeit _v_ fliegender Körper, der in Form von Strahlung die Energie _E₀_ aufnimmt[10], ohne hierbei seine Geschwindigkeit zu ändern, erfährt dabei eine Zunahme seiner Energie um den Betrag:",
+   "indonesian": "Dari premis-premis ini, digabungkan dengan persamaan-persamaan dasar elektrodinamika Maxwell, orang dapat menarik kesimpulan berikut dengan keniscayaan yang memaksa melalui pertimbangan-pertimbangan yang relatif sederhana: Suatu benda yang terbang dengan kecepatan v, yang dalam bentuk radiasi menerima energi E₀[10], tanpa mengubah kecepatannya dalam hal ini, mengalami pertambahan energinya sebesar:"
+  },
+  {
+   "id": "EIN-5.13",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "E₀ / sqrt(1−v²/c²).",
+   "indonesian": "E₀ / sqrt(1−v²/c²)."
+  },
+  {
+   "id": "EIN-5.14",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Die gesuchte Energie des Körpers ist also dann mit Rücksicht auf den vorher angegebenen Ausdruck für die kinetische Energie gegeben durch:",
+   "indonesian": "Jadi energi benda yang dicari itu, dengan memperhatikan ungkapan energi kinetik yang telah diberikan sebelumnya, diberikan oleh:"
+  },
+  {
+   "id": "EIN-5.15",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "(m + E₀ / c²) c² / sqrt(1−v²/c²).",
+   "indonesian": "(m + E₀ / c²) c² / sqrt(1−v²/c²)."
+  },
+  {
+   "id": "EIN-5.16",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Der Körper hat also dann dieselbe Energie wie ein mit der Geschwindigkeit _v_ bewegter Körper von der Masse _m + E₀ / c²_. Man kann also sagen: Nimmt ein Körper die Energie _E₀_ auf, so wächst seine träge Masse um _E₀/c²_; die träge Masse eines Körpers ist keine Konstante, sondern nach Maßgabe seiner Energieänderung veränderlich. Die träge Masse eines Körpersystems kann geradezu als Maß für seine Energie angesehen werden. Der Satz von der Erhaltung der Masse eines Systems fällt mit dem Satze von der Erhaltung der Energie zusammen und gilt nur insoweit, als das System keine Energie aufnimmt und abgibt. Schreibt man den Ausdruck für eine kinetische Energie in der Form",
+   "indonesian": "Benda itu jadi mempunyai energi yang sama seperti benda yang bergerak dengan kecepatan v dan bermassa m + E₀ / c². Jadi orang dapat berkata: Jika suatu benda menerima energi E₀, massa lembamnya bertambah sebesar E₀/c²; massa lembam suatu benda bukanlah konstanta, melainkan berubah-ubah menurut perubahan energinya. Massa lembam suatu sistem benda dapat langsung dipandang sebagai ukuran energinya. Hukum kekekalan massa suatu sistem berimpit dengan hukum kekekalan energi dan hanya berlaku sejauh sistem itu tidak menerima dan tidak melepaskan energi. Jika ungkapan untuk energi kinetik ditulis dalam bentuk"
+  },
+  {
+   "id": "EIN-5.17",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "mc² + E₀ / sqrt(1−v²/c²)",
+   "indonesian": "mc² + E₀ / sqrt(1−v²/c²)"
+  },
+  {
+   "id": "EIN-5.18",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "so sieht man, daß die Form _mc²_, die uns schon vorhin auffiel, nichts anderes ist als die Energie, welche der Körper schon besaß[11], bevor er die Energie _E₀_ aufgenommen hatte.",
+   "indonesian": "maka terlihat bahwa bentuk mc², yang sudah menarik perhatian kita sebelumnya, tidak lain adalah energi yang sudah dimiliki benda itu[11] sebelum ia menerima energi E₀."
+  },
+  {
+   "id": "EIN-5.19",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Der direkte Vergleich dieses Satzes mit der Erfahrung scheitert vorläufig daran, daß die Energieänderungen _E₀_, welche wir einem System erteilen können, nicht groß genug sind, um sich als Änderung der trägen Masse des Systems bemerkbar zu machen. _E₀/c²_ ist zu klein im Vergleich zu der Masse _m_, die vor der Energieänderung vorhanden war. Auf diesem Umstande beruht es, daß ein Satz von der Erhaltung der Masse von selbständiger Geltung mit Erfolg aufgestellt werden konnte.",
+   "indonesian": "Perbandingan langsung hukum ini dengan pengalaman untuk sementara gagal karena perubahan-perubahan energi E₀ yang dapat kita berikan kepada suatu sistem tidak cukup besar untuk tampak sebagai perubahan massa lembam sistem itu. E₀/c² terlalu kecil dibandingkan dengan massa m yang ada sebelum perubahan energi. Pada keadaan inilah berlandaskan kenyataan bahwa hukum kekekalan massa yang berlaku mandiri dapat dikemukakan dengan berhasil."
+  },
+  {
+   "id": "EIN-5.20",
+   "section": "§ 15. Hasil-hasil umum teori",
+   "english": "Noch eine letzte Bemerkung prinzipieller Natur. Der Erfolg der +Faraday-Maxwell+schen Deutung der elektromagnetischen Fernwirkung durch intermediäre Vorgänge mit endlicher Ausbreitungsgeschwindigkeit brachte es mit sich, daß bei den Physikern sich die Überzeugung Bahn brach, daß es unvermittelte, momentane Fernwirkungen vom Typus des +Newton+schen Gravitationsgesetzes nicht gebe. Nach der Relativitätstheorie tritt an die Stelle der Momentanwirkung in die Ferne bzw. der Fernwirkung mit unendlicher Ausbreitungsgeschwindigkeit stets die Fernwirkung mit Lichtgeschwindigkeit. Es hängt dies zusammen mit der prinzipiellen Rolle, welche die Geschwindigkeit _c_ in dieser Theorie spielt. Im zweiten Teile wird sich zeigen, in welcher Weise dies Ergebnis in der allgemeinen Relativitätstheorie modifiziert wird.",
+   "indonesian": "Masih satu catatan terakhir yang bersifat prinsipil. Keberhasilan penafsiran Faraday-Maxwell atas aksi elektromagnetik jarak jauh melalui proses-proses perantara dengan kecepatan rambat berhingga menyebabkan para fisikawan diliputi keyakinan bahwa tidak ada aksi jarak jauh seketika tanpa perantara dari jenis hukum gravitasi Newton. Menurut teori relativitas, sebagai pengganti aksi seketika jarak jauh, atau aksi jarak jauh dengan kecepatan rambat tak berhingga, selalu tampil aksi jarak jauh dengan kecepatan cahaya. Hal ini berkaitan dengan peran prinsipil yang dimainkan kecepatan c dalam teori ini. Pada bagian kedua akan tampak dengan cara apa hasil ini dimodifikasi dalam teori relativitas umum."
+  },
+  {
+   "id": "EIN-5.21",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "§ 16. Spezielle Relativitätstheorie und Erfahrung.",
+   "indonesian": "§ 16. Teori relativitas khusus dan pengalaman."
+  },
+  {
+   "id": "EIN-5.22",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "Die Beantwortung der Frage, inwieweit die spezielle Relativitätstheorie durch die Erfahrung gestützt wird, ist nicht einfach zu beantworten aus einem Grunde, der schon bei Gelegenheit des Fundamentalversuches von +Fizeau+ erwähnt ist. Die spezielle Relativitätstheorie ist aus der +Maxwell-Lorentz+schen Theorie der elektromagnetischen Erscheinungen auskristallisiert. Somit stützen alle Erfahrungstatsachen die Relativitätstheorie, welche jene elektromagnetische Theorie stützen. Ich erwähne hier als besonders wichtig, daß die Relativitätstheorie in überaus einfacher Weise in Übereinstimmung mit der Erfahrung die Einflüsse abzuleiten gestattet, welche das von den Fixsternen zu uns gesandte Licht durch die Relativbewegung der Erde gegen jene Fixsterne erfährt. Es ist dies die jährliche Wanderung des scheinbaren Ortes der Fixsterne infolge der Erdbewegung um die Sonne (Aberration) und der Einfluß der Radialkomponente der Relativbewegungen der Fixsterne gegen die Erde auf die Farbe des zu uns gelangenden Lichtes; der letztere Einfluß äußert sich in einer kleinen Verschiebung der Spektrallinien des von einem Fixstern zu uns gelangenden Lichtes gegenüber der spektralen Lage der gleichen, mit einer irdischen Lichtquelle erzeugten Spektrallinie (+Doppler+sches Prinzip). Die experimentellen Argumente zugunsten der +Maxwell-Lorentz+schen Theorie, welche alle zugleich Argumente zugunsten der Relativitätstheorie sind, sind zu zahlreich, um hier dargelegt zu werden. Sie engen tatsächlich die theoretischen Möglichkeiten derart ein, daß sich keine andere Theorie als die +Maxwell-Lorentz+sche der Erfahrung gegenüber hat behaupten können.",
+   "indonesian": "Jawaban atas pertanyaan sejauh mana teori relativitas khusus didukung oleh pengalaman tidak mudah diberikan karena satu alasan yang sudah disebutkan pada kesempatan percobaan dasar Fizeau. Teori relativitas khusus telah mengkristal keluar dari teori Maxwell-Lorentz tentang gejala-gejala elektromagnetik. Dengan demikian semua fakta pengalaman yang mendukung teori elektromagnetik itu mendukung teori relativitas. Di sini saya sebutkan sebagai sangat penting bahwa teori relativitas memungkinkan penurunan, dengan cara yang luar biasa sederhana dan selaras dengan pengalaman, pengaruh-pengaruh yang dialami cahaya yang dikirim bintang-bintang tetap kepada kita akibat gerak relatif Bumi terhadap bintang-bintang tetap itu. Itu adalah pengembaraan tahunan tempat semu bintang-bintang tetap akibat gerak Bumi mengelilingi Matahari (aberasi) dan pengaruh komponen radial gerak-gerak relatif bintang-bintang tetap terhadap Bumi pada warna cahaya yang sampai kepada kita; pengaruh terakhir ini menyatakan diri dalam pergeseran kecil garis-garis spektrum cahaya yang dikirim suatu bintang tetap kepada kita dibandingkan dengan kedudukan spektral garis spektrum yang sama yang dihasilkan dengan sumber cahaya di Bumi (prinsip Doppler). Argumen-argumen eksperimental yang mendukung teori Maxwell-Lorentz, yang semuanya sekaligus merupakan argumen yang mendukung teori relativitas, terlalu banyak untuk diuraikan di sini. Argumen-argumen itu sungguh mempersempit kemungkinan-kemungkinan teoretis sedemikian rupa sehingga tidak ada teori lain selain teori Maxwell-Lorentz yang dapat bertahan menghadapi pengalaman."
+  },
+  {
+   "id": "EIN-5.23",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "Zwei Klassen von bisher ermittelten experimentellen Tatsachen aber gibt es, welche die +Maxwell-Lorentz+sche Theorie nur durch Hinzuziehung einer Hilfshypothese darstellen kann, die an sich — d. h. ohne Benutzung der Relativitätstheorie — befremdlich erscheint.",
+   "indonesian": "Namun ada dua kelas fakta eksperimental yang telah ditemukan hingga kini, yang hanya dapat digambarkan teori Maxwell-Lorentz dengan menarik hipotesis bantu, yang pada dirinya — yaitu tanpa memakai teori relativitas — tampak mengherankan."
+  },
+  {
+   "id": "EIN-5.24",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "Es ist bekannt, daß die Kathodenstrahlen und die von radioaktiven Substanzen ausgesandten sogenannten β-Strahlen aus negativ elektrischen Körperchen (Elektronen) von sehr geringer Trägheit und großer Geschwindigkeit bestehen. Dadurch, daß man die Ablenkung dieser Strahlungen unter dem Einfluß elektrischer und magnetischer Felder untersucht, kann man das Bewegungsgesetz dieser Körperchen sehr genau studieren.",
+   "indonesian": "Diketahui bahwa sinar katode dan apa yang disebut sinar β yang dipancarkan zat-zat radioaktif terdiri atas benda-benda kecil bermuatan listrik negatif (elektron) dengan kelembaman sangat kecil dan kecepatan besar. Dengan meneliti pembelokan radiasi-radiasi ini di bawah pengaruh medan listrik dan magnetik, orang dapat mempelajari hukum gerak benda-benda kecil ini dengan sangat tepat."
+  },
+  {
+   "id": "EIN-5.25",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "Bei der theoretischen Behandlung dieser Elektronen hat man mit der Schwierigkeit zu kämpfen, daß die Elektrodynamik allein von ihrer Natur keine Rechenschaft zu geben vermag. Denn da elektrische Massen eines Vorzeichens sich abstoßen, müßten die das Elektron konstituierenden negativen elektrischen Massen unter dem Einfluß ihrer Wechselwirkung auseinander getrieben werden, wenn nicht noch Kräfte anderer Art zwischen ihnen wirksam wären, deren Natur uns bisher dunkel ist. Nimmt man nun an, daß die relativen Abstände der das Elektron konstituierenden elektrischen Massen bei den Bewegungen des Elektrons ungeändert bleiben (starre Verbindung im Sinne der klassischen Mechanik), so gelangt man zu einem Bewegungsgesetz des Elektrons, welches mit der Erfahrung nicht übereinstimmt. +H. A. Lorentz+ hat als Erster, geführt durch rein formale Gesichtspunkte, die Hypothese eingeführt, daß der Körper des Elektrons durch die Bewegung eine Kontraktion in der Bewegungsrichtung erfahre, proportional dem Ausdruck sqrt(1−v²/c²). Diese Hypothese, welche sich elektrodynamisch durch nichts rechtfertigen läßt, liefert dann dasjenige Bewegungsgesetz, welches die Erfahrung mit großer Präzision in den letzten Jahren bestätigt hat.",
+   "indonesian": "Pada perlakuan teoretis elektron-elektron ini orang harus berjuang dengan kesulitan bahwa elektrodinamika saja tidak mampu memberikan pertanggungjawaban tentang hakikatnya. Sebab karena massa-massa listrik yang bertanda sama saling menolak, massa-massa listrik negatif yang membentuk elektron, di bawah pengaruh interaksi timbal baliknya, haruslah tercerai-berai, jika tidak ada gaya-gaya jenis lain yang bekerja di antara mereka, yang hakikatnya hingga kini gelap bagi kita. Jika kini diasumsikan bahwa jarak-jarak relatif massa-massa listrik yang membentuk elektron tetap tak berubah pada gerak-gerak elektron (hubungan kaku dalam arti mekanika klasik), orang sampai pada hukum gerak elektron yang tidak selaras dengan pengalaman. H. A. Lorentz adalah yang pertama, dipandu sudut-sudut pandang yang murni formal, memasukkan hipotesis bahwa tubuh elektron oleh geraknya mengalami kontraksi dalam arah gerak, sebanding dengan ungkapan sqrt(1−v²/c²). Hipotesis ini, yang secara elektrodinamik tidak dapat dibenarkan oleh apa pun, kemudian memberikan hukum gerak yang telah dibuktikan pengalaman dengan ketepatan besar dalam tahun-tahun terakhir."
+  },
+  {
+   "id": "EIN-5.26",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "Die Relativitätstheorie liefert dasselbe Bewegungsgesetz, ohne daß sie irgendeiner speziellen Hypothese über den Bau und das Verhalten des Elektrons bedürfte. Analog liegen die Dinge, wie wir in § 13 gesehen haben, bei dem Versuch von +Fizeau+, dessen Ergebnis die Relativitätstheorie lieferte, ohne daß Hypothesen über die physikalische Natur der Flüssigkeit gemacht werden mußten.",
+   "indonesian": "Teori relativitas memberikan hukum gerak yang sama, tanpa memerlukan hipotesis khusus apa pun tentang bangunan dan perilaku elektron. Keadaannya serupa, sebagaimana telah kita lihat dalam § 13, pada percobaan Fizeau, yang hasilnya diberikan teori relativitas tanpa hipotesis tentang hakikat fisis cairan harus dibuat."
+  },
+  {
+   "id": "EIN-5.27",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "Die zweite Klasse von Tatsachen, auf die hier hingewiesen ist, bezieht sich auf die Frage, ob bei Versuchen auf der Erde deren Bewegung im Weltenraume sich bemerkbar mache. Es wurde schon in § 5 bemerkt, daß alle derartigen Bemühungen ein negatives Resultat lieferten. Vor der Aufstellung der Relativitätstheorie hatte es die Wissenschaft schwer, sich mit diesem negativen Befunde auseinanderzusetzen; die Sachlage war nämlich folgende. Die überkommenen Vorurteile über Zeit und Raum ließen keinen Zweifel darüber aufkommen, daß die Galilei-Transformation für den Übergang von einem Bezugskörper zu einem anderen maßgebend sei. Angenommen nun, die +Maxwell-Lorentz+schen Gleichungen gelten für einen Bezugskörper _K_, so findet man, daß sie nicht gelten für einen relativ zu _K_ gleichförmig bewegten Bezugskörper _K′_, wenn man annimmt, daß zwischen den Koordinaten von _K_ und _K′_ die Beziehungen der Galilei-Transformation bestehen. Dadurch scheint es, daß von allen Galileischen Koordinatensystemen eines (_K_) von bestimmtem Bewegungszustande physikalisch ausgezeichnet sei. Physikalisch interpretierte man dies Ergebnis dahin, daß man _K_ als relativ zu einem hypothetischen Lichtäther ruhend ansah. Dagegen sollten alle gegen _K_ bewegten Koordinatensysteme _K′_ gegen den Äther bewegt sein. Dieser Bewegung von _K′_ gegen den Äther („Ätherwind“ relativ zu _K′_) schrieb man die komplizierteren Gesetze zu, welche relativ zu _K′_ gelten sollten. Auch relativ zur Erde mußte folgerichtig ein solcher Ätherwind angenommen werden, und das Bestreben der Physiker war lange darauf gerichtet, diesen nachzuweisen.",
+   "indonesian": "Kelas kedua fakta yang ditunjuk di sini menyangkut pertanyaan apakah pada percobaan-percobaan di Bumi geraknya di ruang dunia dapat terasa. Sudah disebutkan dalam § 5 bahwa semua usaha semacam itu memberikan hasil negatif. Sebelum teori relativitas dikemukakan, ilmu pengetahuan sukar berurusan dengan temuan negatif ini; keadaannya adalah sebagai berikut. Prasangka-prasangka yang diwariskan tentang waktu dan ruang tidak membiarkan keraguan muncul bahwa transformasi Galilei menentukan bagi peralihan dari satu benda acuan ke benda acuan lain. Andaikan kini persamaan-persamaan Maxwell-Lorentz berlaku untuk suatu benda acuan K, ditemukan bahwa persamaan-persamaan itu tidak berlaku untuk benda acuan K′ yang bergerak beraturan relatif terhadap K, jika diasumsikan bahwa antara koordinat-koordinat K dan K′ berlaku hubungan-hubungan transformasi Galilei. Dengan itu tampak bahwa dari semua sistem koordinat Galilei satu sistem (K) dengan keadaan gerak tertentu teristimewa secara fisis. Secara fisis hasil ini ditafsirkan sedemikian rupa bahwa K dipandang diam relatif terhadap eter cahaya hipotetis. Sebaliknya semua sistem koordinat K′ yang bergerak terhadap K seharusnya bergerak terhadap eter. Kepada gerak K′ terhadap eter ini (“angin eter” relatif terhadap K′) orang mengaitkan hukum-hukum yang lebih rumit, yang seharusnya berlaku relatif terhadap K′. Juga relatif terhadap Bumi, secara konsisten angin eter semacam itu harus diasumsikan, dan usaha para fisikawan lama diarahkan untuk membuktikannya."
+  },
+  {
+   "id": "EIN-5.28",
+   "section": "§ 16. Teori relativitas khusus dan pengalaman",
+   "english": "Hierfür hatte +Michelson+ einen Weg gefunden, der nicht fehlschlagen zu können schien. Man denke sich an einem starren Körper zwei Spiegel angeordnet, welche einander die reflektierende Seite zukehren. Ein Lichtstrahl braucht eine ganz bestimmte Zeit _T_, um von einem Spiegel zum anderen und wieder zurück zu gelangen, falls dies ganze System gegen den Lichtäther ruht. Man findet für diesen Vorgang aber eine etwas andere Zeit _T′_, wenn der Körper nebst Spiegeln relativ zum Äther bewegt ist. Ja noch mehr! Die Rechnung ergibt, daß diese Zeit _T′_ bei gegebener Geschwindigkeit _v_ gegen den Äther eine andere sei, wenn der Körper senkrecht zu den Spiegelebenen bewegt ist, als wenn er parallel zu den Spiegelebenen bewegt ist. So winzig die so berechnete Differenz zwischen diesen beiden Zeitdauern auch sich ergab, +Michelson+ und +Morley+ führten ein Interferenzexperiment aus, bei welchem die Differenz deutlich hätte in Erscheinung treten müssen. Das Experiment fiel aber negativ aus, zur großen Verlegenheit der Physiker. +Lorentz+ und +FitzGerald+ zogen die Theorie aus dieser Verlegenheit, indem sie annahmen, daß die Bewegung des Körpers gegen den Äther eine Kontraktion in der Bewegungsrichtung bewirke, welche das Verschwinden der genannten Zeitdifferenz gerade bewirken sollte. Ein Vergleich mit den Darlegungen des § 12 zeigt, daß dieser Ausweg auch vom Standpunkt der Relativitätstheorie der richtige war. Die Auffassung der Sachlage ist aber nach der Relativitätstheorie eine unvergleichlich befriedigendere. Nach ihr gibt es kein bevorzugtes Koordinatensystem, welches zur Einführung der Ätheridee Anlaß gibt, mithin auch keinen Ätherwind und kein Experiment, um einen solchen in Evidenz zu setzen. Die Kontraktion bewegter Körper folgt hier ohne besondere Hypothesen aus den beiden Grundprinzipien der Theorie; und zwar ergibt sich als maßgebend für diese Kontraktion nicht die Bewegung an sich, welcher wir keinen Sinn beizulegen vermögen, sondern die Bewegung gegen den jeweilen gewählten Bezugskörper. So ist also für ein mit der Erde bewegtes Bezugssystem der Spiegelkörper von +Michelson+ und +Morley+ nicht verkürzt, wohl aber für ein relativ zur Sonne ruhendes Bezugssystem.",
+   "indonesian": "Untuk itu Michelson telah menemukan jalan yang tampaknya tidak mungkin gagal. Bayangkan pada suatu benda kaku dua cermin dipasang, yang saling menghadapkan sisi pemantulnya. Suatu sinar cahaya memerlukan waktu yang sangat tertentu T untuk sampai dari satu cermin ke cermin lain dan kembali lagi, apabila seluruh sistem ini diam terhadap eter cahaya. Namun untuk proses ini ditemukan waktu yang agak lain T′, apabila benda beserta cermin-cerminnya bergerak relatif terhadap eter. Bahkan lebih dari itu! Perhitungan memberikan bahwa waktu T′ ini, pada kecepatan v yang diberikan terhadap eter, berlainan apabila benda digerakkan tegak lurus terhadap bidang-bidang cermin dibandingkan apabila ia digerakkan sejajar dengan bidang-bidang cermin. Betapa kecil pun perbedaan yang dihitung demikian antara kedua lama waktu ini, Michelson dan Morley melaksanakan eksperimen interferensi, yang padanya perbedaan itu harus tampak jelas. Namun eksperimen itu hasilnya negatif, sangat memalukan para fisikawan. Lorentz dan FitzGerald mengeluarkan teori dari keadaan memalukan ini dengan mengasumsikan bahwa gerak benda terhadap eter menyebabkan kontraksi dalam arah gerak, yang justru harus menyebabkan lenyapnya perbedaan waktu yang disebutkan. Perbandingan dengan uraian-uraian § 12 menunjukkan bahwa jalan keluar ini juga dari sudut pandang teori relativitas adalah yang benar. Namun pemahaman keadaan menurut teori relativitas tidak terbandingkan lebih memuaskan. Menurutnya tidak ada sistem koordinat teristimewa yang memberi alasan untuk memasukkan gagasan eter, dengan demikian juga tidak ada angin eter dan tidak ada eksperimen untuk membuktikannya. Kontraksi benda-benda bergerak mengikuti di sini tanpa hipotesis-hipotesis khusus dari dua prinsip dasar teori; dan yang menentukan bagi kontraksi ini bukanlah gerak itu sendiri, yang kepadanya kita tidak mampu memberikan makna, melainkan gerak terhadap benda acuan yang dipilih pada setiap kali. Jadi untuk sistem acuan yang bergerak bersama Bumi, benda cermin Michelson dan Morley tidak diperpendek, tetapi untuk sistem acuan yang diam relatif terhadap Matahari ia diperpendek."
+  },
+  {
+   "id": "EIN-5.29",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "§ 17. +Minkowski+s vierdimensionaler Raum.",
+   "indonesian": "§ 17. Ruang empat dimensi Minkowski."
+  },
+  {
+   "id": "EIN-5.30",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "Ein mystischer Schauer ergreift den Nichtmathematiker, wenn er von „vierdimensional“ hört, ein Gefühl, das dem vom Theatergespenst erzeugten nicht unähnlich ist. Und doch ist keine Aussage banaler als die, daß unsere gewohnte Welt ein vierdimensionales zeiträumliches Kontinuum ist.",
+   "indonesian": "Getaran mistis mencengkeram bukan-matematikawan apabila ia mendengar tentang “empat dimensi”, perasaan yang tidak terlalu berbeda dari perasaan yang ditimbulkan hantu teater. Namun tidak ada pernyataan yang lebih banal daripada bahwa dunia kita yang biasa adalah kontinum ruang-waktu empat dimensi."
+  },
+  {
+   "id": "EIN-5.31",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "Der +Raum+ ist ein dreidimensionales Kontinuum. Dies will sagen, daß es möglich ist, die Lage eines (ruhenden) Punktes durch drei Zahlen (Koordinaten), _x_, _y_, _z_, zu beschreiben, und daß es zu jedem Punkte beliebig „benachbarte“ Punkte gibt, deren Lage durch solche Koordinatenwerte (Koordinaten) _x₁_, _y₁_, _z₁_ beschrieben werden kann, die den Koordinaten _x_, _y_, _z_ des erstgenannten beliebig nahe kommen. Wegen der letzteren Eigenschaft sprechen wir von „Kontinuum“, wegen der Dreizahl der Koordinaten von „dreidimensional“.",
+   "indonesian": "Ruang adalah kontinum tiga dimensi. Ini berarti bahwa mungkin menggambarkan kedudukan suatu titik (yang diam) dengan tiga bilangan (koordinat), x, y, z, dan bahwa untuk setiap titik ada titik-titik “bertetangga” sekehendak, yang kedudukannya dapat digambarkan dengan nilai-nilai koordinat semacam itu (koordinat) x₁, y₁, z₁ yang dapat mendekati sekehendak koordinat-koordinat x, y, z titik yang disebut pertama. Karena sifat terakhir ini kita berbicara tentang “kontinum”, karena jumlah tiga koordinat tentang “tiga dimensi”."
+  },
+  {
+   "id": "EIN-5.32",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "Analog ist die Welt des physikalischen Geschehens, von +Minkowski+ kurz „Welt“ genannt, natürlich vierdimensional in zeiträumlichem Sinne. Denn sie setzt sich aus Einzelereignissen zusammen, deren jedes durch vier Zahlen, nämlich drei räumliche Koordinaten _x_, _y_, _z_ und eine zeitliche Koordinate, den Zeitwert _t_ beschrieben ist. Die „Welt“ ist in diesem Sinne auch ein Kontinuum; denn es gibt zu jedem Ereignis beliebig „benachbarte“ (realisierte oder doch denkbare) Ereignisse, deren Koordinaten _x₁_, _y₁_, _z₁_, _t₁_ sich von denen des ursprünglich betrachteten Ereignisses _x_, _y_, _z_, _t_ beliebig wenig unterscheiden. Daß wir nicht daran gewöhnt sind, die Welt in diesem Sinne als vierdimensionales Kontinuum aufzufassen, liegt darin, daß die Zeit in der vorrelativistischen Physik gegenüber den räumlichen Koordinaten eine verschiedene, mehr selbständige Rolle spielt. Darum haben wir uns daran gewöhnt, die Zeit als ein selbständiges Kontinuum zu behandeln. In der Tat ist die Zeit gemäß der klassischen Physik absolut, d. h. von der Lage und dem +Bewegungszustande+ des Bezugssystems unabhängig. Dies kommt in der letzten Gleichung der Galilei-Transformation (_t′ = t_) zum Ausdruck.",
+   "indonesian": "Secara analog dunia kejadian fisis, oleh Minkowski singkat disebut “dunia”, secara alami empat dimensi dalam arti ruang-waktu. Sebab ia tersusun atas kejadian-kejadian tunggal, yang masing-masing digambarkan oleh empat bilangan, yaitu tiga koordinat ruang x, y, z dan satu koordinat waktu, nilai waktu t. “Dunia” dalam arti ini juga suatu kontinum; sebab untuk setiap kejadian ada kejadian-kejadian “bertetangga” sekehendak (yang terealisasi atau setidaknya dapat dipikirkan), yang koordinat-koordinatnya x₁, y₁, z₁, t₁ berbeda sesedikit sekehendak dari koordinat-koordinat kejadian yang semula ditinjau x, y, z, t. Bahwa kita tidak terbiasa memandang dunia dalam arti ini sebagai kontinum empat dimensi terletak pada kenyataan bahwa waktu dalam fisika prarelativistik, dibandingkan dengan koordinat-koordinat ruang, memainkan peran yang berlainan, lebih mandiri. Karena itu kita terbiasa memperlakukan waktu sebagai kontinum mandiri. Sesungguhnya waktu menurut fisika klasik adalah mutlak, yaitu bebas dari kedudukan dan keadaan gerak sistem acuan. Ini dinyatakan dalam persamaan terakhir transformasi Galilei (t′ = t)."
+  },
+  {
+   "id": "EIN-5.33",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "Durch die Relativitätstheorie ist die vierdimensionale Betrachtungsweise der „Welt“ geboten, da ja gemäß dieser Theorie die Zeit ihrer Selbständigkeit beraubt wird, wie die vierte der Gleichungen der Lorentz-Transformation",
+   "indonesian": "Melalui teori relativitas cara pandang empat dimensi atas “dunia” dituntut, sebab menurut teori ini waktu dirampas kemandiriannya, sebagaimana diajarkan persamaan keempat transformasi Lorentz"
+  },
+  {
+   "id": "EIN-5.34",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "t′ = (t − v x/c²) / sqrt(1−v²/c²)",
+   "indonesian": "t′ = (t − v x/c²) / sqrt(1−v²/c²)"
+  },
+  {
+   "id": "EIN-5.35",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "lehrt. Denn nach dieser Gleichung verschwindet die Zeitdifferenz _Δt′_ zweier Ereignisse in bezug auf _K′_ auch dann im allgemeinen nicht, wenn die Zeitdifferenz _Δt_ derselben in bezug auf _K_ verschwindet. Rein räumliche Distanz zweier Ereignisse in bezug auf _K_ hat zeitliche Distanz derselben in bezug auf _K′_ zur Folge. Auch hierin liegt nicht +Minkowski+s für die formale Entwicklung der Relativitätstheorie wichtige Entdeckung. Diese liegt vielmehr in der Erkenntnis, daß das vierdimensionale zeiträumliche Kontinuum der Relativitätstheorie in seinen maßgebenden formalen Eigenschaften die weitgehendste Verwandtschaft zeigt zu dem dreidimensionalen Kontinuum des Euklidischen geometrischen Raumes. Um diese Verwandtschaft ganz hervortreten zu lassen, muß man allerdings statt der üblichen Zeitkoordinate _t_ die ihr proportionale imaginäre Größe sqrt(−1) _ct_ einführen. Dann aber nehmen die den Forderungen der (speziellen) Relativitätstheorie genügenden Naturgesetze mathematische Formen an, in denen die Zeitkoordinate genau dieselbe Rolle spielt wie die drei räumlichen Koordinaten. Diese vier Koordinaten entsprechen formal genau den drei räumlichen Koordinaten der Euklidischen Geometrie. Es muß auch dem Nichtmathematiker einleuchten, daß durch diese rein formale Erkenntnis die Theorie außerordentlich an Übersichtlichkeit gewinnen mußte.",
+   "indonesian": "Sebab menurut persamaan ini perbedaan waktu Δt′ dua kejadian terhadap K′ pada umumnya juga tidak lenyap apabila perbedaan waktu Δt kejadian-kejadian yang sama terhadap K lenyap. Jarak yang murni ruang antara dua kejadian terhadap K berakibat jarak waktu antara kejadian-kejadian yang sama terhadap K′. Juga di sini bukan terletak penemuan Minkowski yang penting bagi pengembangan formal teori relativitas. Penemuan itu terletak lebih pada pengenalan bahwa kontinum ruang-waktu empat dimensi teori relativitas dalam sifat-sifat formalnya yang menentukan menunjukkan kekerabatan terjauh dengan kontinum tiga dimensi ruang geometri Euklides. Untuk membuat kekerabatan ini tampak sepenuhnya, orang memang harus, sebagai pengganti koordinat waktu biasa t, memasukkan besaran imajiner yang sebanding dengannya sqrt(−1) ct. Namun kemudian hukum-hukum alam yang memenuhi tuntutan-tuntutan teori relativitas (khusus) mengambil bentuk-bentuk matematis yang di dalamnya koordinat waktu memainkan peran yang tepat sama seperti tiga koordinat ruang. Empat koordinat ini secara formal tepat bersesuaian dengan tiga koordinat ruang geometri Euklides. Juga bagi bukan-matematikawan harus jelas bahwa melalui pengenalan yang murni formal ini teori harus memperoleh kejelasan yang luar biasa."
+  },
+  {
+   "id": "EIN-5.36",
+   "section": "§ 17. Ruang empat dimensi Minkowski",
+   "english": "Diese dürftigen Andeutungen geben dem Leser nur eine vage Idee von dem wichtigen Gedanken +Minkowski+s, ohne den die im folgenden in ihren Grundgedanken entwickelte allgemeine Relativitätstheorie vielleicht in den Windeln stecken geblieben wäre. Da aber ein exakteres Erfassen dieses für den mathematisch nichtgeübten Leser zweifellos schwer zugänglichen Gegenstandes für das Verständnis der Grundgedanken weder der speziellen noch der allgemeinen Relativitätstheorie nötig ist, so will ich denselben hier verlassen, um erst in den letzten Darlegungen dieses Büchleins wieder darauf zurückzukommen.",
+   "indonesian": "Petunjuk-petunjuk yang miskin ini hanya memberikan kepada pembaca gagasan yang samar tentang pikiran penting Minkowski, tanpa mana teori relativitas umum, yang dalam pikiran-pikiran dasarnya dikembangkan berikut ini, mungkin tetap terperangkap dalam bedung. Namun karena penangkapan yang lebih tepat atas pokok ini, yang bagi pembaca yang tidak terlatih secara matematis tentu sukar dijangkau, tidak perlu untuk memahami pikiran-pikiran dasar baik teori relativitas khusus maupun umum, saya ingin meninggalkannya di sini, untuk baru kembali kepadanya dalam uraian-uraian terakhir buku kecil ini."
+  },
+  {
+   "id": "EIN-5.37",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[2] Damit ist auch der geraden Linie ein Naturobjekt zugeordnet. Drei Punkte eines starren Körpers _A_, _B_, _C_ liegen dann in einer Geraden, wenn bei gegebenen Punkten _A_ und _C_ der Punkt _B_ so gewählt ist, daß die Summe der Entfernungen _A͞B_ und _B͞C_ möglichst gering wird. Diese lückenhafte Andeutung mag in diesem Zusammenhange genügen.",
+   "indonesian": "[2] Dengan itu juga kepada garis lurus dikaitkan suatu objek alam. Tiga titik suatu benda kaku A, B, C terletak dalam satu garis lurus apabila, pada titik-titik A dan C yang diberikan, titik B dipilih sedemikian rupa sehingga jumlah jarak-jarak A͞B dan B͞C menjadi sekecil mungkin. Petunjuk yang berlubang ini mungkin cukup dalam hubungan ini."
+  },
+  {
+   "id": "EIN-5.38",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[3] Dabei ist allerdings angenommen, daß die Messung aufgehe, d. h. eine ganze Zahl ergebe. Von dieser Schwierigkeit befreit man sich durch die Anwendung geteilter Maßstäbe, deren Einführung keine prinzipiell neue Methode verlangt.",
+   "indonesian": "[3] Dalam hal ini memang diasumsikan bahwa pengukuran itu pas, yaitu menghasilkan bilangan bulat. Dari kesulitan ini orang membebaskan diri dengan memakai mistar-mistar terbagi, yang pengenalannya tidak menuntut metode yang secara prinsipil baru."
+  },
+  {
+   "id": "EIN-5.39",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[4] Eine weitere Untersuchung darüber, was hier „räumliche Koinzidenz“ bedeutet, ist hier nicht nötig; denn dieser Begriff ist insofern klar, als im einzelnen realen Falle Meinungsverschiedenheiten darüber, ob er zutreffe oder nicht, kaum auftreten dürften.",
+   "indonesian": "[4] Penelitian lebih lanjut tentang apa arti “koinsidensi ruang” di sini tidak perlu; sebab pengertian ini jelas dalam hal bahwa dalam kasus nyata tunggal perbedaan pendapat tentang apakah ia berlaku atau tidak hampir tidak akan muncul."
+  },
+  {
+   "id": "EIN-5.40",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[5] Erst durch die im zweiten Teil des Büchleins behandelte allgemeine Relativitätstheorie wird eine Verfeinerung und Änderung dieser Auffassungen nötig.",
+   "indonesian": "[5] Baru melalui teori relativitas umum, yang dibahas dalam bagian kedua buku kecil ini, penghalusan dan perubahan pandangan-pandangan ini menjadi perlu."
+  },
+  {
+   "id": "EIN-5.41",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[6] Wir nehmen ferner an, daß, wenn drei Ereignisse _A_, _B_, _C_ derartig an verschiedenen Orten stattfinden, daß, wenn _A_ gleichzeitig mit _B_ und _B_ gleichzeitig mit _C_ ist (gleichzeitig im Sinne obiger Definition), das Kriterium der Gleichzeitigkeit auch für das Ereignispaar _A_—_C_ erfüllt sei. Diese Annahme ist eine physikalische Hypothese über das Ausbreitungsgesetz des Lichtes; sie muß unbedingt erfüllt sein, wenn es möglich sein soll, an dem Gesetz von der Konstanz der Vakuum-Lichtgeschwindigkeit festzuhalten.",
+   "indonesian": "[6] Kita mengasumsikan selanjutnya bahwa, apabila tiga kejadian A, B, C berlangsung di tempat-tempat yang berlainan sedemikian rupa sehingga, apabila A serentak dengan B dan B serentak dengan C (serentak dalam arti definisi di atas), kriteria keserentakan juga dipenuhi untuk pasangan kejadian A—C. Asumsi ini adalah hipotesis fisis tentang hukum rambat cahaya; ia harus dipenuhi tanpa syarat apabila mungkin mempertahankan hukum ketetapan kecepatan cahaya dalam vakum."
+  },
+  {
+   "id": "EIN-5.42",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[7] Vom Fahrdamm aus beurteilt!",
+   "indonesian": "[7] Dinilai dari tanggul rel!"
+  },
+  {
+   "id": "EIN-5.43",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[8] Etwa die Mitte des 1. und 100. Wagens.",
+   "indonesian": "[8] Kira-kira tengah gerbong ke-1 dan ke-100."
+  },
+  {
+   "id": "EIN-5.44",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[9] +Fizeau+ fand W = w + v(1−1/n²), wobei n = c/w der Brechungsexponent der Flüssigkeit ist. Andererseits kann für (B) wegen der Kleinheit von vw/c² gegenüber 1 zunächst W = (w + v)(1−vw/c²), oder mit der gleichen Näherung w + v(1−1/n²) gesetzt werden, was mit +Fizeau+s Resultat übereinstimmt.",
+   "indonesian": "[9] Fizeau menemukan W = w + v(1−1/n²), dengan n = c/w adalah indeks bias cairan itu. Di pihak lain untuk (B), karena kecilnya vw/c² dibandingkan dengan 1, mula-mula dapat diletakkan W = (w + v)(1−vw/c²), atau dengan pendekatan yang sama w + v(1−1/n²), yang selaras dengan hasil Fizeau."
+  },
+  {
+   "id": "EIN-5.45",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[10] _E₀_ ist die aufgenommene Energie, von einem mit dem Körper bewegten Koordinatensystem aus beurteilt.",
+   "indonesian": "[10] E₀ adalah energi yang diterima, dinilai dari sistem koordinat yang bergerak bersama benda."
+  },
+  {
+   "id": "EIN-5.46",
+   "section": "Catatan kaki Bagian Pertama",
+   "english": "[11] Von einem mitbewegten Koordinatensystem aus beurteilt.",
+   "indonesian": "[11] Dinilai dari sistem koordinat yang ikut bergerak."
+  }
+ ],
+ "syarah": {
+  "global_meaning": "Tiga paragraf penutup Bagian Pertama ini melakukan tiga pekerjaan berbeda. § 15 menarik kesimpulan: relativitas khusus lahir dari elektrodinamika dan optik, tetapi akibat terdalamnya justru mengubah mekanika dan pengertian massa. Energi kinetik tidak lagi cukup ditulis mv²/2; ungkapan relativistiknya membesar tanpa batas ketika v mendekati c, sehingga benda bermassa tidak dapat dipercepat sampai kecepatan cahaya betapa besar energi yang diberikan. Deret mc² + mv²/2 + … memperlihatkan mengapa mekanika lama tetap bekerja sangat baik pada kecepatan sehari-hari: suku mv²/2 yang dikenal muncul kembali, suku koreksi berikutnya kecil, dan suku mc² yang tetap semula tampak misterius. Misteri itu terjawab ketika benda yang menyerap radiasi E₀ tanpa berubah kecepatan ternyata bertambah massa lembamnya sebesar E₀/c². Massa bukan lagi besaran kekal yang berdiri sendiri; ia adalah ukuran kandungan energi, dan kekekalan massa melebur ke dalam kekekalan energi. § 16 lalu bertanya apakah pengalaman mendukung bangunan ini. Jawabannya berlapis: semua keberhasilan elektrodinamika Maxwell–Lorentz ikut mendukungnya, termasuk aberasi cahaya bintang dan pergeseran Doppler garis spektrum. Dua kelas fakta yang dulu memerlukan hipotesis bantu—gerak elektron cepat dan hasil negatif pencarian angin eter—kini mengikuti dari prinsip tanpa tambalan tentang susunan elektron atau pemendekan khusus demi eter. § 17 memberi bahasa geometrisnya: kejadian ditentukan x, y, z, t; karena keserentakan bergantung pada sistem acuan, waktu tidak lagi panggung mutlak yang terpisah dari ruang. Minkowski menunjukkan keempat koordinat dapat diperlakukan secara formal setara, sehingga teori menjadi jauh lebih jernih dan jalan menuju relativitas umum terbuka. Catatan kaki yang terkumpul pada akhir unit memperlihatkan ketelitian definisi yang menopang bangunan itu: garis lurus dikaitkan pada objek alam melalui benda kaku, pengukuran diandaikan pas atau dibantu mistar terbagi, koinsidensi ruang dianggap cukup jelas dalam kasus nyata, dan keserentakan berantai dinyatakan sebagai hipotesis fisis tentang rambat cahaya, bukan kebenaran pengertian belaka.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "die Zahl der voneinander unabhängigen Hypothesen",
+    "heading": "Lebih sedikit hipotesis bebas",
+    "explanation": "Einstein menilai teori bukan hanya dari cocoknya dengan data, melainkan dari hematnya andaian. Relativitas menyederhanakan penurunan hukum dan mengurangi hipotesis yang harus diterima terpisah; kesederhanaan semacam ini adalah kekuatan penjelasan, bukan hiasan."
+   },
+   {
+    "arabic_phrase": "Es muß also die Geschwindigkeit stets kleiner als _c_ bleiben",
+    "heading": "Batas kecepatan cahaya",
+    "explanation": "Karena energi yang dibutuhkan membesar tanpa batas saat v mendekati c, benda bermassa tidak dapat mencapai, apalagi melampaui, kecepatan cahaya hanya dengan menambah tenaga pendorong. Ini batas struktur hukum fisika, bukan sekadar keterbatasan mesin masa kini."
+   },
+   {
+    "arabic_phrase": "Durch die Relativitätstheorie werden sie zu einem Satze verschmolzen",
+    "heading": "Dua kekekalan menjadi satu",
+    "explanation": "Kekekalan energi dan kekekalan massa yang tampak bebas dilebur menjadi satu hukum. Massa yang berubah ketika energi diserap atau dilepas bukan pelanggaran kekekalan, melainkan tanda kedua besaran itu terhubung."
+   },
+   {
+    "arabic_phrase": "die träge Masse eines Körpers ist keine Konstante",
+    "heading": "Massa lembam berubah",
+    "explanation": "Benda yang menerima energi E₀ bertambah massa lembamnya sebesar E₀/c². Dalam kehidupan sehari-hari perubahan itu sangat kecil karena c² sangat besar, sehingga hukum kekekalan massa lama tampak berhasil."
+   },
+   {
+    "arabic_phrase": "mithin auch keinen Ätherwind",
+    "heading": "Tidak ada angin eter",
+    "explanation": "Hasil negatif Michelson–Morley tidak lagi diselamatkan dengan mengandaikan benda memendek karena bergerak menembus eter. Tanpa sistem acuan teristimewa, gagasan eter dan anginnya kehilangan alasan, dan kontraksi mengikuti prinsip dasar."
+   },
+   {
+    "arabic_phrase": "unsere gewohnte Welt ein vierdimensionales zeiträumliches Kontinuum ist",
+    "heading": "Dunia empat dimensi",
+    "explanation": "Empat dimensi di sini bukan dimensi ruang tersembunyi untuk makhluk gaib. Setiap kejadian perlu tiga koordinat tempat dan satu koordinat waktu; yang baru ialah waktu ikut berubah menurut sistem acuan, tidak mutlak terpisah."
+   }
+  ],
+  "benefits": [
+   "Memahami mengapa rumus energi klasik tetap berguna pada kecepatan rendah, tetapi gagal mendekati kecepatan cahaya.",
+   "Melihat mc² bukan slogan lepas, melainkan suku energi diam yang muncul dari penurunan Einstein sendiri.",
+   "Membedakan dukungan pengalaman yang luas dari dua kelas fakta yang dulu memerlukan hipotesis bantu.",
+   "Mengerti hasil negatif Michelson–Morley sebagai bukti yang bermakna, bukan eksperimen yang gagal tanpa hasil.",
+   "Menjelaskan kontraksi benda bergerak sebagai hubungan terhadap sistem acuan, bukan pemampatan mutlak oleh eter.",
+   "Membaca ruang-waktu empat dimensi sebagai kerangka kejadian x, y, z, t, bukan dunia mistis.",
+   "Menilai teori dari pengurangan andaian bebas, bukan hanya dari banyaknya rumus yang dihafal."
+  ],
+  "youth_application": [
+   "Untuk pelajar muda, kerjakan perbandingan sederhana: pada kecepatan sepeda, mobil, bahkan roket, v²/c² sangat kecil, sehingga suku koreksi relativistik nyaris tak terasa dan fisika Newton sangat memadai. Einstein tidak membuang fisika lama; ia menunjukkan batas berlakunya. Kebiasaan yang dapat ditiru ialah bertanya pada setiap rumus: dalam keadaan apa rumus ini berlaku, suku apa yang diabaikan, dan seberapa besar galatnya? Pertanyaan yang sama menolong membaca klaim teknologi dan berita sains: jangan menerima kata “relatif” sebagai izin menyimpulkan apa saja, periksa besaran, sistem acuan, dan bukti pengalamannya."
+  ],
+  "misconceptions": "Pertama, relativitas bukan relativisme moral dan bukan ajaran bahwa semua relatif; hukum alam dan kecepatan cahaya dalam vakum justru tetap sama bagi sistem-sistem Galilei, dan kesimpulan diuji pengalaman. Kedua, massa yang bertambah ketika menyerap energi tidak berarti benda sehari-hari tampak membengkak; E₀/c² amat kecil untuk perubahan energi biasa. Ketiga, empat dimensi Minkowski bukan dimensi ruang keempat yang dapat dimasuki seperti kamar rahasia; dimensi keempatnya adalah waktu dalam kontinum kejadian. Keempat, edisi 1917 ini belum memuat lampiran kosmologi edisi kemudian, sehingga jangan membaca tambahan belakangan seolah sudah ada dalam teks sumber unit ini. Terakhir, ini sains tahun 1916/1917: kesimpulan dan angkanya adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya; jangan membacanya sebagai fisika mutakhir tanpa buku fisika modern.",
+  "references": [
+   "Albert Einstein, Über die spezielle und die allgemeine Relativitätstheorie (Gemeinverständlich) (Braunschweig: Friedr. Vieweg & Sohn, 1917), Project Gutenberg #77850 — teks Jerman sumber unit ini; diperiksa melalui katalog Gutenberg.",
+   "Hermann Minkowski, “Raum und Zeit”, ceramah di Köln 21 September 1908, diterbitkan dalam Physikalische Zeitschrift 10 (1909) — latar ruang-waktu empat dimensi § 17; diperiksa melalui pencarian web.",
+   "Albert A. Michelson dan Edward W. Morley, “On the Relative Motion of the Earth and the Luminiferous Ether”, American Journal of Science 34 (1887) — laporan hasil negatif yang dibahas § 16; diperiksa melalui pencarian web."
+  ]
+ },
+ "glossary": [
+  {
+   "term": "elektrodinamika",
+   "definition": "Teori gejala listrik dan magnetik serta rambatannya; bersama optik menjadi tanah kelahiran relativitas khusus menurut Einstein."
+  },
+  {
+   "term": "massa lembam (träge Masse)",
+   "definition": "Ukuran kelembaman benda, yaitu perlawanannya terhadap perubahan gerak; dalam § 15 bertambah sebesar E₀/c² bila benda menerima energi E₀."
+  },
+  {
+   "term": "mc²",
+   "definition": "Suku energi yang sudah dimiliki benda bermassa m sebelum menerima energi tambahan; muncul dalam pengembangan deret energi relativistik."
+  },
+  {
+   "term": "aberasi",
+   "definition": "Pengembaraan tahunan tempat semu bintang tetap akibat gerak Bumi mengelilingi Matahari."
+  },
+  {
+   "term": "prinsip Doppler",
+   "definition": "Di sini, pengaruh komponen radial gerak relatif bintang terhadap Bumi pada warna atau kedudukan garis spektrum cahaya yang diterima."
+  },
+  {
+   "term": "sinar katode dan sinar β",
+   "definition": "Aliran elektron berkecepatan besar dan berkelembaman kecil, yang pembelokannya dalam medan listrik dan magnetik menguji hukum gerak relativistik."
+  },
+  {
+   "term": "eter cahaya (Lichtäther)",
+   "definition": "Medium hipotetis yang dulu dianggap menjadi pembawa cahaya dan penanda diam mutlak; relativitas menghilangkan kebutuhan akan sistem teristimewa itu."
+  },
+  {
+   "term": "angin eter (Ätherwind)",
+   "definition": "Gerak semu terhadap eter yang dicari percobaan-percobaan di Bumi, termasuk Michelson–Morley, dengan hasil negatif."
+  },
+  {
+   "term": "kontinum ruang-waktu",
+   "definition": "Keseluruhan kejadian yang masing-masing ditentukan tiga koordinat ruang dan satu koordinat waktu, dengan kejadian-kejadian bertetangga sedekat dikehendaki."
+  },
+  {
+   "term": "koinsidensi ruang",
+   "definition": "Berimpitnya kedudukan dalam ruang; catatan kaki [4] menyatakan pengertiannya cukup jelas untuk kasus nyata tunggal."
+  }
+ ],
+ "reflection_questions": [
+  "Mengapa deret mc² + mv²/2 + … sekaligus menjelaskan keberhasilan mekanika klasik dan menunjukkan batasnya?",
+  "Apa beda dukungan pengalaman dari aberasi dan Doppler dengan dukungan dari gerak elektron serta hasil Michelson–Morley?",
+  "Jika kontraksi benda bergerak bergantung pada benda acuan yang dipilih, mengapa ia bukan sekadar khayalan pengamat?",
+  "Mengapa menyebut dunia empat dimensi tidak sama dengan mengklaim ada dimensi ruang tersembunyi?"
+ ],
+ "translator_notes": [
+  "Sumber Jerman Project Gutenberg #77850, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich) karya Albert Einstein, edisi pertama (Braunschweig: Friedr. Vieweg & Sohn, 1917; kata pengantar Desember 1916). Terjemahan Indonesia ini dibuat baru langsung dari teks Jerman 1917 itu, bukan dari terjemahan Inggris Robert W. Lawson (1920), dan hal itu dinyatakan terbuka. Unit 5 memuat 46 paragraf sejajar Jerman–Indonesia 1:1 (EIN-5.01–EIN-5.46); penanda cetak +…+ dan _…_ sumber dipertahankan pada sisi Jerman dan dibersihkan pada sisi Indonesia, rumus dipertahankan sebagai teks, dan gambar hanya ditandai [Gambar: …]. Istilah dikunci: Bezugskörper benda acuan, Bahndamm tanggul rel, Gleichzeitigkeit keserentakan, träge Masse massa lembam, schwere Masse massa berat, Bezugsmolluske moluska acuan, Bogensekunden detik busur. Kolasi cetakan fisik 1917 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek.",
+  "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya.",
+  "Pagar baca: ini penjelasan populer Einstein tahun 1916/1917, dokumen sejarah sains, bukan klaim fisika mutakhir. Relativitas di sini adalah teori fisika tentang hukum alam, ruang, waktu, dan gravitasi — bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif. Angka dan kesimpulan teks (mis. kelengkungan cahaya 1,7 detik busur dan pergeseran perihelion Merkurius 43 detik busur per abad) adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya seperti alam semesta mengembang, gelombang gravitasi, lubang hitam, dan pemakaian jam atom/GPS; baca dengan buku fisika modern untuk pemahaman sekarang."
+ ],
+ "range": {
+  "sections": [
+   "§ 15. Hasil-hasil umum teori",
+   "§ 16. Teori relativitas khusus dan pengalaman",
+   "§ 17. Ruang empat dimensi Minkowski",
+   "Catatan kaki Bagian Pertama"
+  ],
+  "first_paragraph_id": "EIN-5.01",
+  "last_paragraph_id": "EIN-5.46",
+  "paragraph_count": 46,
+  "opening_indonesian": "§ 15. Hasil-hasil umum teori.",
+  "closing_indonesian": "[11] Dinilai dari sistem koordinat yang ikut bergerak."
+ },
+ "source": {
+  "name": "Project Gutenberg #77850 — Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), Albert Einstein, edisi pertama Jerman (Braunschweig: Friedr. Vieweg & Sohn, 1917) (§ 15. Hasil-hasil umum teori; § 16. Teori relativitas khusus dan pengalaman; § 17. Ruang empat dimensi Minkowski; Catatan kaki Bagian Pertama unit ini; Kata Pengantar dan § 1–29 dalam 8 unit)",
+  "url": "https://www.gutenberg.org/ebooks/77850",
+  "text_url": "https://www.gutenberg.org/files/77850/77850-0.txt",
+  "note": "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya. Terjemahan Indonesia baru langsung dari Jerman 1917, bukan dari Inggris Lawson."
+ },
+ "source_name": "Project Gutenberg #77850 — Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), Albert Einstein, edisi pertama Jerman (Braunschweig: Friedr. Vieweg & Sohn, 1917)",
+ "source_url": "https://www.gutenberg.org/ebooks/77850",
+ "colophon": "Teks dasar Jerman Project Gutenberg #77850, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich) karya Albert Einstein, edisi pertama 1917. Terjemahan Indonesia baru langsung dari Jerman itu, bukan dari Inggris Lawson, dinyatakan terbuka. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya.",
+ "rights_status": "Teks Jerman Albert Einstein (1879–1955, wafat 18 April 1955), Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), edisi pertama Braunschweig: Friedr. Vieweg & Sohn, 1917 (kata pengantar Desember 1916; penyunting seri Karl Scheel, 1866–1936), bebas hak cipta di Indonesia: menurut UU No. 28 Tahun 2014 Pasal 58 ayat (1) perlindungan hidup pencipta + 70 tahun terhitung 1 Januari tahun berikutnya, sehingga masa hak Einstein berakhir 31 Desember 2025 dan karyanya bebas sejak 1 Januari 2026. Terjemahan Indonesia dan syarah adalah tulisan baru proyek langsung dari teks Jerman 1917 itu (Project Gutenberg #77850), bukan terjemahan dari terjemahan: terjemahan Inggris Robert W. Lawson (1920; Lawson wafat 1960, sehingga terjemahannya masih terlindung di Indonesia sampai 31 Desember 2030) tidak dipakai dan tidak disalin. Bagian Ketiga (§§ 30–32) serta Lampiran I–V yang baru muncul pada edisi-edisi kemudian (1918, 1920, 1946, 1954) tidak dimuat. Editor, penerjemah, dan komentar modern tidak disalin; gambar Fig. 1–3 hanya ditandai [Gambar: …] tanpa gambarnya.",
+ "status": "Dapat dibaca",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "translation_license": "Menunggu keputusan proyek",
+ "mode_key": "pkt-relativity-einstein-mode",
+ "done_key": "pkt-relativity-einstein-unit-5-done",
+ "meta_description": "Relativitas: Teori Khusus dan Teori Umum Albert Einstein Unit 5 — § 15–17 — Hasil Umum, Pengalaman, dan Ruang Empat Dimensi Minkowski — terjemahan Indonesia baru langsung dari teks Jerman edisi pertama 1917, Project Gutenberg #77850, bukan dari Inggris Lawson; sains historis 1916/1917, bukan relativisme moral dan bukan fisika mutakhir.",
+ "division_note": "Unit 5 — § 15–17 — Hasil Umum, Pengalaman, dan Ruang Empat Dimensi Minkowski: 46 paragraf sejajar Jerman–Indonesia 1:1 (EIN-5.01–EIN-5.46); pembagian unit usulan pola pengerjaan, bukan pembagian resmi pengarang.",
+ "quality": {
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "independent_human_editor_review": false,
+  "note": "Belum melalui editor manusia independen."
+ }
+}

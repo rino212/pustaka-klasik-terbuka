@@ -1,0 +1,972 @@
+{
+ "id": "tractatus-unit-1",
+ "slug": "tractatus-unit-1",
+ "page_slug": "tractatus-unit-1",
+ "number": 1,
+ "id_number": 1,
+ "sort_order": 1,
+ "title_id": "Unit 1 — Kata Pengantar dan Proposisi 1–2 — Dunia sebagai Keseluruhan Fakta dan Gambaran",
+ "title_original": "Logisch-philosophische Abhandlung",
+ "kicker_label": "Unit 1 — Kata Pengantar dan Proposisi 1–2 — Dunia sebagai Keseluruhan Fakta dan Gambaran",
+ "nav_label": "Unit 1 — Kata Pengantar dan Proposisi 1–2 — Dunia sebagai Keseluruhan Fakta dan Gambaran",
+ "toc_label": "Unit 1 — Kata Pengantar dan Proposisi 1–2 — Dunia sebagai Keseluruhan Fakta dan Gambaran",
+ "collection": "Klasik Dunia",
+ "author_name": "Ludwig Wittgenstein",
+ "book_id": "tractatus-logico-philosophicus",
+ "book_slug": "tractatus-logico-philosophicus",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman Logisch-philosophische Abhandlung (1921)"
+ },
+ "intro": "Unit 1 memuat Kata Pengantar dan Proposisi 1–2 beserta catatannya. Kata Pengantar memasang tujuan buku: menarik batas bukan bagi pemikiran, melainkan bagi ungkapan pikiran, di dalam bahasa; apa yang dapat dikatakan hendak dikatakan dengan jelas, dan selebihnya disebut omong kosong (Unsinn) atau dihadapi dengan diam. Proposisi 1 lalu menyatakan dunia adalah keseluruhan fakta, bukan benda, dan Proposisi 2 menguraikan fakta sebagai adanya keadaan-keadaan hal, objek-objek sederhana sebagai substansi dunia, dan gambaran (Bild) sebagai model kenyataan yang benar atau salah menurut kesesuaiannya dengan kenyataan. Bacalah unit ini sebagai fondasi: istilah fakta, keadaan hal, objek, ruang logis, dan gambaran akan memikul seluruh bangunan berikutnya. Ini bukan manual mistik dan bukan ajakan menganggap diam sebagai jawaban mudah; diam di sini adalah batas yang ditarik setelah kerja logika bahasa dilakukan, dan tangga 6.54 pada akhir buku kelak akan memaksa pembaca menimbang kembali status proposisi-proposisi itu sendiri.",
+ "paragraphs": [
+  {
+   "id": "TRA-1.01",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Vorwort",
+   "indonesian": "Kata Pengantar"
+  },
+  {
+   "id": "TRA-1.02",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Dieses Buch wird vielleicht nur der verstehen, der die Gedanken, die darin ausgedrückt sind - oder doch ähnliche Gedanken - schon selbst einmal gedacht hat. - Es ist also kein Lehrbuch. - Sein Zweck wäre er reicht, wenn es einem, der es mit Verständnis liest, Vergnügen bereitete.",
+   "indonesian": "Buku ini mungkin hanya akan dipahami oleh orang yang pikiran-pikiran yang diungkapkan di dalamnya — atau pikiran-pikiran yang serupa — sudah pernah ia pikirkan sendiri. — Jadi buku ini bukan buku pelajaran. — Tujuannya akan tercapai jika buku ini memberi kesenangan kepada seseorang yang membacanya dengan pemahaman."
+  },
+  {
+   "id": "TRA-1.03",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Das Buch behandelt die philosophischen Probleme und zeigt - wie ich glaube - daß die Fragestellung dieser Probleme auf dem Mißverständnis der Lo gik unserer Sprache beruht. Man könnte den gan zen Sinn des Buches etwa in die Worte fassen: Was sich überhaupt sagen läßt, läßt sich klar sagen; und wovon man nicht reden kann, darüber muß man schweigen. Das Buch will also dem Denken eine Grenze ziehen, oder vielmehr - nicht dem Den ken, sondern dem Ausdruck der Gedanken: Denn um dem Denken eine Grenze zu ziehen, müßten wir beide Seiten dieser Grenze denken können (wir müßten also denken können, was sich nicht denken läßt).",
+   "indonesian": "Buku ini membahas masalah-masalah filsafat dan menunjukkan — sebagaimana saya yakini — bahwa perumusan masalah-masalah itu bertumpu pada kesalahpahaman terhadap logika bahasa kita. Seluruh makna buku ini kira-kira dapat diringkas dalam kata-kata: Apa yang dapat dikatakan sama sekali, dapat dikatakan dengan jelas; dan tentang apa yang tidak dapat dibicarakan, kita harus diam. Buku ini dengan demikian hendak menarik batas bagi pemikiran, atau lebih tepat — bukan bagi pemikiran, melainkan bagi ungkapan pikiran-pikiran: Sebab untuk menarik batas bagi pemikiran, kita harus dapat memikirkan kedua sisi batas itu (kita harus dapat memikirkan apa yang tidak dapat dipikirkan)."
+  },
+  {
+   "id": "TRA-1.04",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Die Grenze wird also nur in der Sprache gezogen werden können und was jenseits der Grenze liegt, wird einfach Unsinn sein.",
+   "indonesian": "Batas itu karena itu hanya akan dapat ditarik di dalam bahasa, dan apa yang terletak di seberang batas itu akan semata-mata menjadi omong kosong (Unsinn)."
+  },
+  {
+   "id": "TRA-1.05",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Wieweit meine Bestrebungen mit denen anderer Philosophen zusammenfallen, will ich nicht beurtei len. Ja, was ich hier geschrieben habe, macht im Ein zelnen überhaupt nicht den Anspruch auf Neuheit; und darum gebe ich auch keine Quellen an, weil es mir",
+   "indonesian": "Sejauh mana usaha saya bertepatan dengan usaha para filsuf lain, tidak ingin saya nilai. Ya, apa yang saya tulis di sini, dalam perinciannya, sama sekali tidak mengklaim kebaruan; dan karena itu saya juga tidak memberi sumber, sebab bagi saya"
+  },
+  {
+   "id": "TRA-1.06",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "gleichgültig ist, ob das was ich gedacht habe, vor mir schon ein anderer gedacht hat.",
+   "indonesian": "tidak penting apakah apa yang saya pikirkan sudah pernah dipikirkan orang lain sebelum saya."
+  },
+  {
+   "id": "TRA-1.07",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Nur das will ich erwähnen, daß ich den großartigen Werken Freges und den Arbeiten meines Freundes Herrn Bertrand Russell einen großen Teil der Anre gung zu meinen Gedanken schulde.",
+   "indonesian": "Hanya ini yang ingin saya sebutkan, bahwa saya berutang sebagian besar dorongan bagi pikiran-pikiran saya kepada karya-karya agung Frege dan kepada pekerjaan sahabat saya, Tuan Bertrand Russell."
+  },
+  {
+   "id": "TRA-1.08",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Wenn diese Arbeit einen Wert hat, so besteht er in Zweierlei. Erstens darin, daß in ihr Gedanken aus gedrückt sind, und dieser Wert wird umso größer sein, je besser die Gedanken ausgedrückt sind. - Hier bin ich mir bewußt, weit hinter dem Möglichen zurückge blieben zu sein. Einfach darum, weil meine Kraft zur Bewältigung der Aufgabe zu gering ist. - Mögen an dere kommen und es besser machen.",
+   "indonesian": "Jika karya ini mempunyai nilai, nilai itu terdiri atas dua hal. Pertama, bahwa di dalamnya pikiran-pikiran diungkapkan, dan nilai ini akan semakin besar semakin baik pikiran-pikiran itu diungkapkan. — Di sini saya sadar telah tertinggal jauh di belakang yang mungkin. Semata-mata karena kekuatan saya untuk menaklukkan tugas ini terlalu kecil. — Semoga orang lain datang dan melakukannya dengan lebih baik."
+  },
+  {
+   "id": "TRA-1.09",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Dagegen scheint mir die Wahrheit der hier mit geteilten Gedanken unantastbar und definitiv. Ich bin also der Meinung, die Probleme im Wesentlichen endgültig gelöst zu haben. Und wenn ich mich hierin nicht irre, so besteht nun der Wert dieser Arbeit zwei tens darin, daß sie zeigt, wie wenig damit getan ist, daß die Probleme gelöst sind.",
+   "indonesian": "Sebaliknya, kebenaran pikiran-pikiran yang disampaikan di sini tampaknya bagi saya tak tergugat dan definitif. Saya karena itu berpendapat telah menyelesaikan masalah-masalah itu pada hakikatnya secara tuntas. Dan jika saya tidak keliru dalam hal ini, maka nilai karya ini kedua terdiri atas bahwa karya ini menunjukkan betapa sedikit yang telah dicapai dengan terselesaikannya masalah-masalah itu."
+  },
+  {
+   "id": "TRA-1.10",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Wien, 1918",
+   "indonesian": "Wina, 1918"
+  },
+  {
+   "id": "TRA-1.11",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "L.W.",
+   "indonesian": "L.W."
+  },
+  {
+   "id": "TRA-1.12",
+   "section": "Kata Pengantar (Vorwort)",
+   "english": "Tractatus logico-philosophicus",
+   "indonesian": "Tractatus logico-philosophicus"
+  },
+  {
+   "id": "TRA-1.13",
+   "section": "Proposisi 1",
+   "english": "1 Die Welt ist alles, was der Fall ist.",
+   "indonesian": "1 Dunia adalah segala sesuatu yang merupakan halnya (was der Fall ist)."
+  },
+  {
+   "id": "TRA-1.14",
+   "section": "Catatan kaki proposisi 1",
+   "english": "1 Die Dezimalzahlen als Nummern der einzelnen Sätze deuten das logische Gewicht der Sätze an, den Nachdruck, der auf ihnen in meiner Darstellung liegt. Die Sätze n.i, n.z, n.3, etc., sind Bemerkun gen zum Satze No. n; die Sätze n.mi, n.m2, etc. Be merkungen zum Satze No. n.m; und so weiter.",
+   "indonesian": "1 Angka-angka desimal sebagai nomor proposisi-proposisi (Sätze) tersendiri menunjukkan bobot logis proposisi-proposisi itu, tekanan yang terletak padanya dalam penyajian saya. Proposisi n.1, n.2, n.3, dan seterusnya, adalah catatan atas proposisi No. n; proposisi n.m1, n.m2, dan seterusnya, catatan atas proposisi No. n.m; dan seterusnya."
+  },
+  {
+   "id": "TRA-1.15",
+   "section": "Proposisi 1",
+   "english": "1.1 Die Welt ist die Gesamtheit der Tatsachen, nicht der Dinge.",
+   "indonesian": "1.1 Dunia adalah keseluruhan fakta-fakta, bukan benda-benda."
+  },
+  {
+   "id": "TRA-1.16",
+   "section": "Proposisi 1",
+   "english": "1.11 Die Welt ist durch die Tatsachen bestimmt und dadurch, daß es alle Tatsachen sind.",
+   "indonesian": "1.11 Dunia ditentukan oleh fakta-fakta dan oleh kenyataan bahwa fakta-fakta itulah semuanya."
+  },
+  {
+   "id": "TRA-1.17",
+   "section": "Proposisi 1",
+   "english": "1.12 Denn, die Gesamtheit der Tatsachen be stimmt, was der Fall ist und auch, was alles nicht der Fall ist.",
+   "indonesian": "1.12 Sebab, keseluruhan fakta-fakta menentukan apa yang merupakan halnya dan juga apa saja yang bukan halnya."
+  },
+  {
+   "id": "TRA-1.18",
+   "section": "Proposisi 1",
+   "english": "1.13 Die Tatsachen im logischen Raum sind die Welt.",
+   "indonesian": "1.13 Fakta-fakta di dalam ruang logis adalah dunia."
+  },
+  {
+   "id": "TRA-1.19",
+   "section": "Proposisi 1",
+   "english": "1.2 Die Welt zerfällt in Tatsachen.",
+   "indonesian": "1.2 Dunia terurai menjadi fakta-fakta."
+  },
+  {
+   "id": "TRA-1.20",
+   "section": "Proposisi 1",
+   "english": "1.21 Eines kann der Fall sein oder nicht der Fall sein und alles übrige gleich bleiben.",
+   "indonesian": "1.21 Sesuatu dapat merupakan halnya atau bukan halnya, dan segala sesuatu lainnya tetap sama."
+  },
+  {
+   "id": "TRA-1.21",
+   "section": "Proposisi 2",
+   "english": "2 Was der Fall ist, die Tatsache, ist das Beste",
+   "indonesian": "2 Apa yang merupakan halnya, fakta itu, adalah ber-"
+  },
+  {
+   "id": "TRA-1.22",
+   "section": "Proposisi 2",
+   "english": "hen von Sachverhalten.",
+   "indonesian": "adanya keadaan-keadaan hal (Sachverhalte)."
+  },
+  {
+   "id": "TRA-1.23",
+   "section": "Proposisi 2",
+   "english": "2.01 Der Sachverhalt ist eine Verbindung von Gegenständen (Sachen, Dingen).",
+   "indonesian": "2.01 Keadaan hal adalah gabungan objek-objek (benda-benda, hal-hal)."
+  },
+  {
+   "id": "TRA-1.24",
+   "section": "Proposisi 2",
+   "english": "2.011 Es ist dem Ding wesentlich, der Bestandteil eines Sachverhaltes sein zu können.",
+   "indonesian": "2.011 Bagi benda itu hakiki bahwa ia dapat menjadi bagian penyusun suatu keadaan hal."
+  },
+  {
+   "id": "TRA-1.25",
+   "section": "Proposisi 2",
+   "english": "2.012 In der Logik ist nichts zufällig: Wenn das Ding im Sachverhalt Vorkommen kann, so",
+   "indonesian": "2.012 Di dalam logika tidak ada yang kebetulan: Jika benda itu dapat muncul dalam keadaan hal, maka"
+  },
+  {
+   "id": "TRA-1.26",
+   "section": "Proposisi 2",
+   "english": "muß die Möglichkeit des Sachverhaltes im Ding bereits präjudiziert sein.",
+   "indonesian": "kemungkinan keadaan hal itu harus sudah terpraputuskan di dalam benda itu."
+  },
+  {
+   "id": "TRA-1.27",
+   "section": "Proposisi 2",
+   "english": "2.0121 Es erschiene gleichsam als Zufall, wenn dem Ding, das allein für sich bestehen könnte, nachträglich eine Sachlage passen würde.",
+   "indonesian": "2.0121 Akan tampak seolah-olah sebagai kebetulan jika pada benda, yang dapat berdiri sendiri untuk dirinya, belakangan suatu situasi (Sachlage) cocok."
+  },
+  {
+   "id": "TRA-1.28",
+   "section": "Proposisi 2",
+   "english": "Wenn die Dinge in Sachverhalten Vorkom men können, so muß dies schon in ihnen liegen.",
+   "indonesian": "Jika benda-benda dapat muncul dalam keadaan-keadaan hal, maka hal ini harus sudah terletak di dalam benda-benda itu."
+  },
+  {
+   "id": "TRA-1.29",
+   "section": "Proposisi 2",
+   "english": "(Etwas Logisches kann nicht nur-möglich sein. Die Logik handelt von jeder Möglich keit, und alle Möglichkeiten sind ihre Tat sachen.)",
+   "indonesian": "(Sesuatu yang logis tidak dapat hanya-mungkin. Logika membahas setiap kemungkinan, dan semua kemungkinan adalah fakta-faktanya.)"
+  },
+  {
+   "id": "TRA-1.30",
+   "section": "Proposisi 2",
+   "english": "Wie wir uns räumliche Gegenstände über haupt nicht außerhalb des Raumes, zeitliche nicht außerhalb der Zeit denken können, so können wir uns keinen Gegenstand außer halb der Möglichkeit seiner Verbindung mit anderen denken.",
+   "indonesian": "Sebagaimana kita sama sekali tidak dapat memikirkan objek-objek ruang di luar ruang, objek-objek waktu di luar waktu, demikian pula kita tidak dapat memikirkan objek apa pun di luar kemungkinan gabungannya dengan objek-objek lain."
+  },
+  {
+   "id": "TRA-1.31",
+   "section": "Proposisi 2",
+   "english": "Wenn ich mir den Gegenstand im Verbände des Sachverhalts denken kann, so kann ich ihn nicht außerhalb der Möglichkeit dieses Verbandes denken.",
+   "indonesian": "Jika saya dapat memikirkan objek itu dalam ikatan keadaan hal, maka saya tidak dapat memikirkannya di luar kemungkinan ikatan ini."
+  },
+  {
+   "id": "TRA-1.32",
+   "section": "Proposisi 2",
+   "english": "2.0122 Das Ding ist selbständig, insofern es in al len möglichen Sachlagen Vorkommen kann, aber diese Form der Selbständigkeit ist eine Form des Zusammenhangs mit dem Sach verhalt, eine Form der Unselbständigkeit. (Es ist unmöglich, daß Worte in zwei ver schiedenen Weisen auftreten, allein und im Satz.)",
+   "indonesian": "2.0122 Benda itu mandiri sejauh ia dapat muncul dalam semua situasi yang mungkin, tetapi bentuk kemandirian ini adalah suatu bentuk keterkaitan dengan keadaan hal, suatu bentuk ketidakmandirian. (Mustahil bahwa kata-kata muncul dalam dua cara yang berbeda, sendirian dan dalam proposisi.)"
+  },
+  {
+   "id": "TRA-1.33",
+   "section": "Proposisi 2",
+   "english": "2.0123 Wenn ich den Gegenstand kenne, so kenne",
+   "indonesian": "2.0123 Jika saya mengenal objek itu, maka saya mengenal"
+  },
+  {
+   "id": "TRA-1.34",
+   "section": "Proposisi 2",
+   "english": "ich auch sämtliche Möglichkeiten seines Vor kommens in Sachverhalten.",
+   "indonesian": "juga semua kemungkinan kemunculannya dalam keadaan-keadaan hal."
+  },
+  {
+   "id": "TRA-1.35",
+   "section": "Proposisi 2",
+   "english": "(Jede solche Möglichkeit muß in der Natur des Gegenstandes liegen.)",
+   "indonesian": "(Setiap kemungkinan semacam itu harus terletak dalam kodrat objek itu.)"
+  },
+  {
+   "id": "TRA-1.36",
+   "section": "Proposisi 2",
+   "english": "Es kann nicht nachträglich eine neue Mög lichkeit gefunden werden.",
+   "indonesian": "Kemungkinan baru tidak dapat ditemukan belakangan."
+  },
+  {
+   "id": "TRA-1.37",
+   "section": "Proposisi 2",
+   "english": "2.01231 Um einen Gegenstand zu kennen, muß ich zwar nicht seine externen - aber ich muß alle seine internen Eigenschaften ken nen.",
+   "indonesian": "2.01231 Untuk mengenal suatu objek, saya memang tidak harus mengenal sifat-sifat eksternalnya — tetapi saya harus mengenal semua sifat internalnya."
+  },
+  {
+   "id": "TRA-1.38",
+   "section": "Proposisi 2",
+   "english": "2.0124 Sind alle Gegenstände gegeben, so sind da mit auch alle möglichen Sachverhalte ge geben.",
+   "indonesian": "2.0124 Jika semua objek diberikan, maka dengan itu semua keadaan hal yang mungkin juga diberikan."
+  },
+  {
+   "id": "TRA-1.39",
+   "section": "Proposisi 2",
+   "english": "2.013 Jedes Ding ist, gleichsam, in einem Raume möglicher Sachverhalte. Diesen Raum kann ich mir leer denken, nicht aber das Ding ohne den Raum.",
+   "indonesian": "2.013 Setiap benda, seolah-olah, berada dalam suatu ruang keadaan-keadaan hal yang mungkin. Ruang ini dapat saya pikirkan kosong, tetapi benda itu tidak dapat saya pikirkan tanpa ruang itu."
+  },
+  {
+   "id": "TRA-1.40",
+   "section": "Proposisi 2",
+   "english": "2.0131 Der räumliche Gegenstand muß im unend lichen Raume liegen. (Der Raumpunkt ist eine Argumentstelle.)",
+   "indonesian": "2.0131 Objek ruang harus terletak dalam ruang tak berhingga. (Titik ruang adalah tempat argumen.)"
+  },
+  {
+   "id": "TRA-1.41",
+   "section": "Proposisi 2",
+   "english": "Der Fleck im Gesichtsfeld muß zwar nicht rot sein, aber eine Farbe muß er haben: er hat sozusagen den Farbenraum um sich. Der Ton muß eine Flöhe haben, der Gegenstand des Tastsinnes eine Härte usw.",
+   "indonesian": "Noda dalam medan penglihatan memang tidak harus merah, tetapi ia harus mempunyai suatu warna: ia mempunyai, boleh dikatakan, ruang warna di sekelilingnya. Nada harus mempunyai tinggi, objek indra peraba suatu kekerasan, dan seterusnya."
+  },
+  {
+   "id": "TRA-1.42",
+   "section": "Proposisi 2",
+   "english": "2.014 Die Gegenstände enthalten die Möglichkeit",
+   "indonesian": "2.014 Objek-objek mengandung kemungkinan"
+  },
+  {
+   "id": "TRA-1.43",
+   "section": "Proposisi 2",
+   "english": "aller Sachlagen.",
+   "indonesian": "semua situasi."
+  },
+  {
+   "id": "TRA-1.44",
+   "section": "Proposisi 2",
+   "english": "2.0141 Die Möglichkeit seines Vorkommens in Sach verhalten ist die Form des Gegenstandes.",
+   "indonesian": "2.0141 Kemungkinan kemunculannya dalam keadaan-keadaan hal adalah bentuk objek itu."
+  },
+  {
+   "id": "TRA-1.45",
+   "section": "Proposisi 2",
+   "english": "2.02 Der Gegenstand ist einfach.",
+   "indonesian": "2.02 Objek itu sederhana."
+  },
+  {
+   "id": "TRA-1.46",
+   "section": "Proposisi 2",
+   "english": "2.0201 Jede Aussage über Komplexe läßt sich in eine Aussage über deren Bestandteile und in",
+   "indonesian": "2.0201 Setiap pernyataan tentang yang kompleks dapat diuraikan menjadi suatu pernyataan tentang bagian-bagian penyusunnya dan menjadi"
+  },
+  {
+   "id": "TRA-1.47",
+   "section": "Proposisi 2",
+   "english": "diejenigen Sätze zerlegen, welche die Kom plexe vollständig beschreiben.",
+   "indonesian": "proposisi-proposisi yang menggambarkan yang kompleks itu secara lengkap."
+  },
+  {
+   "id": "TRA-1.48",
+   "section": "Proposisi 2",
+   "english": "2.021 Die Gegenstände bilden die Substanz der Welt. Darum können sie nicht zusammen gesetzt sein.",
+   "indonesian": "2.021 Objek-objek membentuk substansi dunia. Karena itu objek-objek tidak dapat tersusun."
+  },
+  {
+   "id": "TRA-1.49",
+   "section": "Proposisi 2",
+   "english": "2.0211 Hätte die Welt keine Substanz, so würde, ob ein Satz Sinn hat, davon abhängen, ob ein anderer Satz wahr ist.",
+   "indonesian": "2.0211 Jika dunia tidak mempunyai substansi, maka apakah suatu proposisi mempunyai makna akan bergantung pada apakah proposisi lain benar."
+  },
+  {
+   "id": "TRA-1.50",
+   "section": "Proposisi 2",
+   "english": "2.0212 Es wäre dann unmöglich, ein Bild der Welt (wahr oder falsch) zu entwerfen.",
+   "indonesian": "2.0212 Maka mustahil merancang suatu gambaran (Bild) dunia (benar atau salah)."
+  },
+  {
+   "id": "TRA-1.51",
+   "section": "Proposisi 2",
+   "english": "2.022 Es ist offenbar, daß auch eine von der wirk lichen noch so verschieden gedachte Welt Etwas - eine Form - mit der wirklichen ge mein haben muß.",
+   "indonesian": "2.022 Jelas bahwa juga suatu dunia yang dipikirkan betapa pun berbedanya dari dunia nyata harus mempunyai Sesuatu — suatu bentuk — yang sama dengan dunia nyata."
+  },
+  {
+   "id": "TRA-1.52",
+   "section": "Proposisi 2",
+   "english": "2.023 Diese feste Form besteht eben aus den Ge genständen.",
+   "indonesian": "2.023 Bentuk yang tetap ini justru terdiri atas objek-objek."
+  },
+  {
+   "id": "TRA-1.53",
+   "section": "Proposisi 2",
+   "english": "2.0231 Die Substanz der Welt kann nur eine Form und keine materiellen Eigenschaften bestim men. Denn diese werden erst durch die Sätze dargestellt - erst durch die Konfiguration der Gegenstände gebildet.",
+   "indonesian": "2.0231 Substansi dunia hanya dapat menentukan suatu bentuk dan tidak dapat menentukan sifat-sifat material. Sebab sifat-sifat itu baru digambarkan oleh proposisi-proposisi — baru dibentuk oleh konfigurasi objek-objek."
+  },
+  {
+   "id": "TRA-1.54",
+   "section": "Proposisi 2",
+   "english": "2.0232 Beiläufig gesprochen: Die Gegenstände sind farblos.",
+   "indonesian": "2.0232 Sambil lalu dikatakan: Objek-objek itu tidak berwarna."
+  },
+  {
+   "id": "TRA-1.55",
+   "section": "Proposisi 2",
+   "english": "2.0233 Zwei Gegenstände von der gleichen logi schen Form sind - abgesehen von ihren ex ternen Eigenschaften - von einander nur dadurch unterschieden, daß sie verschieden sind.",
+   "indonesian": "2.0233 Dua objek dengan bentuk logis yang sama — terlepas dari sifat-sifat eksternalnya — hanya dibedakan satu sama lain oleh kenyataan bahwa keduanya berbeda."
+  },
+  {
+   "id": "TRA-1.56",
+   "section": "Proposisi 2",
+   "english": "2.02331 Entweder ein Ding hat Eigenschaften, die kein anderes hat, dann kann man es ohne weiteres durch eine Beschreibung aus den anderen herausheben, und darauf hinwei-",
+   "indonesian": "2.02331 Entah suatu benda mempunyai sifat-sifat yang tidak dimiliki benda lain, maka benda itu tanpa kesulitan dapat diangkat keluar dari benda-benda lain melalui suatu gambaran dan ditunjuk—"
+  },
+  {
+   "id": "TRA-1.57",
+   "section": "Proposisi 2",
+   "english": "2.024",
+   "indonesian": "2.024"
+  },
+  {
+   "id": "TRA-1.58",
+   "section": "Proposisi 2",
+   "english": "2.025",
+   "indonesian": "2.025"
+  },
+  {
+   "id": "TRA-1.59",
+   "section": "Proposisi 2",
+   "english": "2.0251",
+   "indonesian": "2.0251"
+  },
+  {
+   "id": "TRA-1.60",
+   "section": "Proposisi 2",
+   "english": "2.026",
+   "indonesian": "2.026"
+  },
+  {
+   "id": "TRA-1.61",
+   "section": "Proposisi 2",
+   "english": "2.027",
+   "indonesian": "2.027"
+  },
+  {
+   "id": "TRA-1.62",
+   "section": "Proposisi 2",
+   "english": "2.0271",
+   "indonesian": "2.0271"
+  },
+  {
+   "id": "TRA-1.63",
+   "section": "Proposisi 2",
+   "english": "2.0272",
+   "indonesian": "2.0272"
+  },
+  {
+   "id": "TRA-1.64",
+   "section": "Proposisi 2",
+   "english": "2.03",
+   "indonesian": "2.03"
+  },
+  {
+   "id": "TRA-1.65",
+   "section": "Proposisi 2",
+   "english": "2.031",
+   "indonesian": "2.031"
+  },
+  {
+   "id": "TRA-1.66",
+   "section": "Proposisi 2",
+   "english": "2.032",
+   "indonesian": "2.032"
+  },
+  {
+   "id": "TRA-1.67",
+   "section": "Proposisi 2",
+   "english": "2.033",
+   "indonesian": "2.033"
+  },
+  {
+   "id": "TRA-1.68",
+   "section": "Proposisi 2",
+   "english": "2.034",
+   "indonesian": "2.034"
+  },
+  {
+   "id": "TRA-1.69",
+   "section": "Proposisi 2",
+   "english": "sen; oder aber, es gibt mehrere Dinge, die ihre sämtlichen Eigenschaften gemeinsam haben, dann ist es überhaupt unmöglich auf eines von ihnen zu zeigen.",
+   "indonesian": "—kan; atau ada beberapa benda yang mempunyai semua sifatnya bersama, maka sama sekali mustahil menunjuk salah satu darinya."
+  },
+  {
+   "id": "TRA-1.70",
+   "section": "Proposisi 2",
+   "english": "Denn, ist das Ding durch nichts hervorge hoben, so kann ich es nicht hervorheben, denn sonst ist es eben hervorgehoben.",
+   "indonesian": "Sebab, jika benda itu tidak ditonjolkan oleh apa pun, maka saya tidak dapat menonjolkannya, sebab jika demikian benda itu justru ditonjolkan."
+  },
+  {
+   "id": "TRA-1.71",
+   "section": "Proposisi 2",
+   "english": "Die Substanz ist das, was unabhängig von dem was der Fall ist, besteht.",
+   "indonesian": "Substansi adalah apa yang ada secara bebas dari apa yang merupakan halnya. [2.024]"
+  },
+  {
+   "id": "TRA-1.72",
+   "section": "Proposisi 2",
+   "english": "Sie ist Form und Inhalt.",
+   "indonesian": "Ia adalah bentuk dan isi. [2.025]"
+  },
+  {
+   "id": "TRA-1.73",
+   "section": "Proposisi 2",
+   "english": "Raum, Zeit und Farbe (Farbigkeit) sind Formen der Gegenstände.",
+   "indonesian": "Ruang, waktu, dan warna (keberwarnaan) adalah bentuk-bentuk objek-objek. [2.0251]"
+  },
+  {
+   "id": "TRA-1.74",
+   "section": "Proposisi 2",
+   "english": "Nur wenn es Gegenstände gibt, kann es eine feste Form der Welt geben.",
+   "indonesian": "Hanya jika ada objek-objek, dapat ada suatu bentuk dunia yang tetap. [2.026]"
+  },
+  {
+   "id": "TRA-1.75",
+   "section": "Proposisi 2",
+   "english": "Das Feste, das Bestehende und der Gegen stand sind Eins.",
+   "indonesian": "Yang tetap, yang ada, dan objek adalah Satu. [2.027]"
+  },
+  {
+   "id": "TRA-1.76",
+   "section": "Proposisi 2",
+   "english": "Der Gegenstand ist das Feste, Bestehende; die Konfiguration ist das Wechselnde, Un beständige.",
+   "indonesian": "Objek adalah yang tetap, yang ada; konfigurasi adalah yang berubah, yang tidak tetap. [2.0271]"
+  },
+  {
+   "id": "TRA-1.77",
+   "section": "Proposisi 2",
+   "english": "Die Konfiguration der Gegenstände bildet den Sachverhalt.",
+   "indonesian": "Konfigurasi objek-objek membentuk keadaan hal. [2.0272]"
+  },
+  {
+   "id": "TRA-1.78",
+   "section": "Proposisi 2",
+   "english": "Im Sachverhalt hängen die Gegenstände in einander, wie die Glieder einer Kette.",
+   "indonesian": "Dalam keadaan hal objek-objek saling bergantung satu sama lain, seperti mata-mata rantai. [2.03]"
+  },
+  {
+   "id": "TRA-1.79",
+   "section": "Proposisi 2",
+   "english": "Im Sachverhalt verhalten sich die Gegen stände in bestimmter Art und Weise zuein ander.",
+   "indonesian": "Dalam keadaan hal objek-objek berperilaku satu terhadap yang lain dalam cara tertentu. [2.031]"
+  },
+  {
+   "id": "TRA-1.80",
+   "section": "Proposisi 2",
+   "english": "Die Art und Weise, wie die Gegenstände im Sachverhalt Zusammenhängen, ist die Struktur des Sachverhaltes.",
+   "indonesian": "Cara bagaimana objek-objek dalam keadaan hal saling terkait adalah struktur keadaan hal. [2.032]"
+  },
+  {
+   "id": "TRA-1.81",
+   "section": "Proposisi 2",
+   "english": "Die Form ist die Möglichkeit der Struktur. Die Struktur der Tatsache besteht aus den Strukturen der Sachverhalte.",
+   "indonesian": "Bentuk adalah kemungkinan struktur. Struktur fakta terdiri atas struktur-struktur keadaan-keadaan hal. [2.033–2.034]"
+  },
+  {
+   "id": "TRA-1.82",
+   "section": "Proposisi 2",
+   "english": "2.04 Die Gesamtheit der bestehenden Sachver halte ist die Welt.",
+   "indonesian": "2.04 Keseluruhan keadaan-keadaan hal yang ada adalah dunia."
+  },
+  {
+   "id": "TRA-1.83",
+   "section": "Proposisi 2",
+   "english": "2.05 Die Gesamtheit der bestehenden Sachver halte bestimmt auch, welche Sachverhalte nicht bestehen.",
+   "indonesian": "2.05 Keseluruhan keadaan-keadaan hal yang ada juga menentukan keadaan-keadaan hal mana yang tidak ada."
+  },
+  {
+   "id": "TRA-1.84",
+   "section": "Proposisi 2",
+   "english": "2.06 Das Bestehen und Nichtbestehen von Sach verhalten ist die Wirklichkeit.",
+   "indonesian": "2.06 Adanya dan tidak adanya keadaan-keadaan hal adalah kenyataan (Wirklichkeit)."
+  },
+  {
+   "id": "TRA-1.85",
+   "section": "Proposisi 2",
+   "english": "(Das Bestehen von Sachverhalten nennen wir auch eine positive, das Nichtbestehen eine negative Tatsache.)",
+   "indonesian": "(Adanya keadaan-keadaan hal kita sebut juga fakta positif, tidak adanya fakta negatif.)"
+  },
+  {
+   "id": "TRA-1.86",
+   "section": "Proposisi 2",
+   "english": "2.061 Die Sachverhalte sind von einander unab hängig.",
+   "indonesian": "2.061 Keadaan-keadaan hal bebas satu sama lain."
+  },
+  {
+   "id": "TRA-1.87",
+   "section": "Proposisi 2",
+   "english": "2.062 Aus dem Bestehen oder Nichtbestehen eines Sachverhaltes kann nicht auf das Bestehen oder Nichtbestehen eines anderen geschlos sen werden.",
+   "indonesian": "2.062 Dari adanya atau tidak adanya suatu keadaan hal tidak dapat disimpulkan adanya atau tidak adanya keadaan hal lain."
+  },
+  {
+   "id": "TRA-1.88",
+   "section": "Proposisi 2",
+   "english": "2.063 Die gesamte Wirklichkeit ist die Welt.",
+   "indonesian": "2.063 Seluruh kenyataan adalah dunia."
+  },
+  {
+   "id": "TRA-1.89",
+   "section": "Proposisi 2",
+   "english": "2.1 Wir machen uns Bilder der Tatsachen.",
+   "indonesian": "2.1 Kita membuat gambaran-gambaran (Bilder) fakta-fakta bagi diri kita."
+  },
+  {
+   "id": "TRA-1.90",
+   "section": "Proposisi 2",
+   "english": "2.11 Das Bild stellt die Sachlage im logischen Raume, das Bestehen und Nichtbestehen von Sachverhalten vor.",
+   "indonesian": "2.11 Gambaran itu menggambarkan situasi dalam ruang logis, adanya dan tidak adanya keadaan-keadaan hal."
+  },
+  {
+   "id": "TRA-1.91",
+   "section": "Proposisi 2",
+   "english": "2.12 Das Bild ist ein Modell der Wirklichkeit.",
+   "indonesian": "2.12 Gambaran adalah model kenyataan."
+  },
+  {
+   "id": "TRA-1.92",
+   "section": "Proposisi 2",
+   "english": "2.13 Den Gegenständen entsprechen imBilde die Elemente des Bildes.",
+   "indonesian": "2.13 Kepada objek-objek bersesuaian dalam gambaran unsur-unsur gambaran."
+  },
+  {
+   "id": "TRA-1.93",
+   "section": "Proposisi 2",
+   "english": "2.131 Die Elemente des Bildes vertreten im Bild die Gegenstände.",
+   "indonesian": "2.131 Unsur-unsur gambaran mewakili objek-objek dalam gambaran."
+  },
+  {
+   "id": "TRA-1.94",
+   "section": "Proposisi 2",
+   "english": "2.14 Das Bild besteht darin, daß sich seine Ele mente in bestimmter Art und Weise zu ein ander verhalten.",
+   "indonesian": "2.14 Gambaran terdiri atas bahwa unsur-unsurnya berperilaku satu terhadap yang lain dalam cara tertentu."
+  },
+  {
+   "id": "TRA-1.95",
+   "section": "Proposisi 2",
+   "english": "2.141 Das Bild ist eine Tatsache.",
+   "indonesian": "2.141 Gambaran adalah suatu fakta."
+  },
+  {
+   "id": "TRA-1.96",
+   "section": "Proposisi 2",
+   "english": "2.15 Daß sich die Elemente des Bildes in be stimmter Art und Weise zu einander ver-",
+   "indonesian": "2.15 Bahwa unsur-unsur gambaran berperilaku satu terhadap yang lain dalam cara tertentu—"
+  },
+  {
+   "id": "TRA-1.97",
+   "section": "Proposisi 2",
+   "english": "2.151",
+   "indonesian": "2.151"
+  },
+  {
+   "id": "TRA-1.98",
+   "section": "Proposisi 2",
+   "english": "2.1511, 2.1512, 2.15121",
+   "indonesian": "2.1511, 2.1512, 2.15121"
+  },
+  {
+   "id": "TRA-1.99",
+   "section": "Proposisi 2",
+   "english": "2.1513",
+   "indonesian": "2.1513"
+  },
+  {
+   "id": "TRA-1.100",
+   "section": "Proposisi 2",
+   "english": "2.1514",
+   "indonesian": "2.1514"
+  },
+  {
+   "id": "TRA-1.101",
+   "section": "Proposisi 2",
+   "english": "2.1515",
+   "indonesian": "2.1515"
+  },
+  {
+   "id": "TRA-1.102",
+   "section": "Proposisi 2",
+   "english": "2.16, 2.161",
+   "indonesian": "2.16, 2.161"
+  },
+  {
+   "id": "TRA-1.103",
+   "section": "Proposisi 2",
+   "english": "2.17",
+   "indonesian": "2.17"
+  },
+  {
+   "id": "TRA-1.104",
+   "section": "Proposisi 2",
+   "english": "halten, stellt vor, daß sich die Sachen so zu einander verhalten.",
+   "indonesian": "—menggambarkan bahwa benda-benda berperilaku demikian satu terhadap yang lain."
+  },
+  {
+   "id": "TRA-1.105",
+   "section": "Proposisi 2",
+   "english": "Dieser Zusammenhang der Elemente des Bildes heiße seine Struktur und ihre Mög lichkeit seine Form der Abbildung.",
+   "indonesian": "Keterkaitan unsur-unsur gambaran ini disebut strukturnya dan kemungkinannya bentuk penggambarannya. [2.151]"
+  },
+  {
+   "id": "TRA-1.106",
+   "section": "Proposisi 2",
+   "english": "Die Form der Abbildung ist die Möglich keit, daß sich die Dinge so zu einander ver halten, wie die Elemente des Bildes.",
+   "indonesian": "Bentuk penggambaran adalah kemungkinan bahwa benda-benda berperilaku satu terhadap yang lain sebagaimana unsur-unsur gambaran. [2.1511]"
+  },
+  {
+   "id": "TRA-1.107",
+   "section": "Proposisi 2",
+   "english": "Das Bild ist so mit der Wirklichkeit ver knüpft; es reicht bis zu ihr.",
+   "indonesian": "Gambaran dengan demikian terikat dengan kenyataan; ia menjangkau sampai kepadanya. [2.1512]"
+  },
+  {
+   "id": "TRA-1.108",
+   "section": "Proposisi 2",
+   "english": "Es ist wie ein Maßstab an die Wirklichkeit angelegt.",
+   "indonesian": "Ia seperti mistar ukur yang diletakkan pada kenyataan. [2.15121]"
+  },
+  {
+   "id": "TRA-1.109",
+   "section": "Proposisi 2",
+   "english": "Nur die äußersten Punkte der Teilstriche berühren den zu messenden Gegenstand. Nach dieser Auffassung gehört also zum Bilde auch noch die abbildende Beziehung, die es zum Bild macht.",
+   "indonesian": "Hanya titik-titik terluar garis-garis pembagi yang menyentuh objek yang hendak diukur. Menurut pandangan ini, jadi, kepada gambaran juga termasuk hubungan penggambaran yang menjadikannya gambaran. [2.1513]"
+  },
+  {
+   "id": "TRA-1.110",
+   "section": "Proposisi 2",
+   "english": "Die abbildende Beziehung besteht aus den Zuordnungen der Elemente des Bildes und der Sachen.",
+   "indonesian": "Hubungan penggambaran terdiri atas pengaitan unsur-unsur gambaran dan benda-benda. [2.1514]"
+  },
+  {
+   "id": "TRA-1.111",
+   "section": "Proposisi 2",
+   "english": "Diese Zuordnungen sind gleichsam die Füh ler der Bildelemente, mit denen das Bild die Wirklichkeit berührt.",
+   "indonesian": "Pengaitan-pengaitan ini seolah-olah adalah sungut peraba unsur-unsur gambaran, yang dengannya gambaran menyentuh kenyataan. [2.1515]"
+  },
+  {
+   "id": "TRA-1.112",
+   "section": "Proposisi 2",
+   "english": "Die Tatsache muß, um Bild zu sein, etwas mit dem Abgebildeten gemeinsam haben.",
+   "indonesian": "Fakta, untuk menjadi gambaran, harus mempunyai sesuatu yang sama dengan yang digambarkan. [2.16]"
+  },
+  {
+   "id": "TRA-1.113",
+   "section": "Proposisi 2",
+   "english": "In Bild und Abgebildetem muß etwas iden tisch sein, damit das eine überhaupt ein Bild des anderen sein kann.",
+   "indonesian": "Dalam gambaran dan yang digambarkan harus ada sesuatu yang identik, agar yang satu sama sekali dapat menjadi gambaran yang lain. [2.161]"
+  },
+  {
+   "id": "TRA-1.114",
+   "section": "Proposisi 2",
+   "english": "Was das Bild mit der Wirklichkeit gemein haben muß, um sie auf seine Art und Weise - richtig oder falsch - abbilden zu können, ist seine Form der Abbildung.",
+   "indonesian": "Apa yang harus dimiliki bersama oleh gambaran dengan kenyataan, untuk dapat menggambarkannya — dengan benar atau salah — menurut caranya, adalah bentuk penggambarannya. [2.17]"
+  },
+  {
+   "id": "TRA-1.115",
+   "section": "Proposisi 2",
+   "english": "2.171 Das Bild kann jede Wirklichkeit abbilden, deren Form es hat.",
+   "indonesian": "2.171 Gambaran dapat menggambarkan setiap kenyataan yang bentuknya ia miliki."
+  },
+  {
+   "id": "TRA-1.116",
+   "section": "Proposisi 2",
+   "english": "Das räumliche Bild alles Räumliche, das farbige alles Farbige, etc.",
+   "indonesian": "Gambaran ruang segala yang ruang, gambaran berwarna segala yang berwarna, dan seterusnya."
+  },
+  {
+   "id": "TRA-1.117",
+   "section": "Proposisi 2",
+   "english": "2.172 Seine Form der Abbildung aber kann das Bild nicht abbilden; es weist sie auf.",
+   "indonesian": "2.172 Akan tetapi bentuk penggambarannya sendiri tidak dapat digambarkan oleh gambaran; ia menunjukkannya (weist sie auf)."
+  },
+  {
+   "id": "TRA-1.118",
+   "section": "Proposisi 2",
+   "english": "2.173 Das Bild stellt sein Objekt von außerhalb dar (sein Standpunkt ist seine Form der Darstellung), darum stellt das Bild sein Ob jekt richtig oder falsch dar.",
+   "indonesian": "2.173 Gambaran menggambarkan objeknya dari luar (sudut pandangnya adalah bentuk penggambarannya), karena itu gambaran menggambarkan objeknya dengan benar atau salah."
+  },
+  {
+   "id": "TRA-1.119",
+   "section": "Proposisi 2",
+   "english": "2.174 Das Bild kann sich aber nicht außerhalb seiner Form der Darstellung stellen.",
+   "indonesian": "2.174 Akan tetapi gambaran tidak dapat menempatkan dirinya di luar bentuk penggambarannya."
+  },
+  {
+   "id": "TRA-1.120",
+   "section": "Proposisi 2",
+   "english": "2.18 Was jedes Bild, welcher Form immer, mit der Wirklichkeit gemein haben muß, um sie überhaupt - richtig oder falsch - abbilden zu können, ist die logische Form, das ist, die Form der Wirklichkeit.",
+   "indonesian": "2.18 Apa yang harus dimiliki bersama oleh setiap gambaran, apa pun bentuknya, dengan kenyataan, untuk dapat menggambarkannya sama sekali — dengan benar atau salah — adalah bentuk logis, yaitu bentuk kenyataan."
+  },
+  {
+   "id": "TRA-1.121",
+   "section": "Proposisi 2",
+   "english": "2.181 Ist die Form der Abbildung die logische Form, so heißt das Bild das logische Bild.",
+   "indonesian": "2.181 Jika bentuk penggambaran adalah bentuk logis, maka gambaran disebut gambaran logis."
+  },
+  {
+   "id": "TRA-1.122",
+   "section": "Proposisi 2",
+   "english": "2.182 Jedes Bild ist auch ein logisches. (Dagegen ist z. B. nicht jedes Bild ein räumliches.)",
+   "indonesian": "2.182 Setiap gambaran juga adalah gambaran logis. (Sebaliknya, misalnya, tidak setiap gambaran adalah gambaran ruang.)"
+  },
+  {
+   "id": "TRA-1.123",
+   "section": "Proposisi 2",
+   "english": "2.19 Das logische Bild kann die Welt abbilden.",
+   "indonesian": "2.19 Gambaran logis dapat menggambarkan dunia."
+  },
+  {
+   "id": "TRA-1.124",
+   "section": "Proposisi 2",
+   "english": "2.2 Das Bild hat mit dem Abgebildeten die lo gische Form der Abbildung gemein.",
+   "indonesian": "2.2 Gambaran mempunyai bentuk logis penggambaran yang sama dengan yang digambarkan."
+  },
+  {
+   "id": "TRA-1.125",
+   "section": "Proposisi 2",
+   "english": "2.201 Das Bild bildet die Wirklichkeit ab, indem es eine Möglichkeit des Bestehens und Nicht bestehens von Sachverhalten darstellt.",
+   "indonesian": "2.201 Gambaran menggambarkan kenyataan dengan menggambarkan suatu kemungkinan adanya dan tidak adanya keadaan-keadaan hal."
+  },
+  {
+   "id": "TRA-1.126",
+   "section": "Proposisi 2",
+   "english": "2.202 Das Bild stellt eine mögliche Sachlage im logischen Raume dar.",
+   "indonesian": "2.202 Gambaran menggambarkan suatu situasi yang mungkin dalam ruang logis."
+  },
+  {
+   "id": "TRA-1.127",
+   "section": "Proposisi 2",
+   "english": "2.203 Das Bild enthält die Möglichkeit der Sach lage, die es darstellt.",
+   "indonesian": "2.203 Gambaran mengandung kemungkinan situasi yang digambarkannya."
+  },
+  {
+   "id": "TRA-1.128",
+   "section": "Proposisi 2",
+   "english": "2.21 Das Bild stimmt mit der Wirklichkeit über-",
+   "indonesian": "2.21 Gambaran bersesuaian dengan kenyataan atau—"
+  },
+  {
+   "id": "TRA-1.129",
+   "section": "Proposisi 2",
+   "english": "ein oder nicht; es ist richtig oder unrichtig, wahr oder falsch.",
+   "indonesian": "—tidak; ia benar atau tidak benar, benar atau salah."
+  },
+  {
+   "id": "TRA-1.130",
+   "section": "Proposisi 2",
+   "english": "2.22 Das Bild stellt dar, was es darstellt, unab hängig von seiner Wahr- oder Falschheit, durch die Form der Abbildung.",
+   "indonesian": "2.22 Gambaran menggambarkan apa yang digambarkannya, bebas dari benar- atau salahnya, melalui bentuk penggambaran."
+  },
+  {
+   "id": "TRA-1.131",
+   "section": "Proposisi 2",
+   "english": "2.221 Was das Bild darstellt, ist sein Sinn.",
+   "indonesian": "2.221 Apa yang digambarkan gambaran adalah maknanya (Sinn)."
+  },
+  {
+   "id": "TRA-1.132",
+   "section": "Proposisi 2",
+   "english": "2.222 In der Übereinstimmung oder Nichtüber einstimmung seines Sinnes mit der Wirk lichkeit besteht seine Wahrheit oder Falsch heit.",
+   "indonesian": "2.222 Dalam kesesuaian atau ketidaksesuaian maknanya dengan kenyataan terletak kebenaran atau kesalahannya."
+  },
+  {
+   "id": "TRA-1.133",
+   "section": "Proposisi 2",
+   "english": "2.223 Um zu erkennen, ob das Bild wahr oder falsch ist, müssen wir es mit der Wirklich keit vergleichen.",
+   "indonesian": "2.223 Untuk mengenali apakah gambaran benar atau salah, kita harus membandingkannya dengan kenyataan."
+  },
+  {
+   "id": "TRA-1.134",
+   "section": "Proposisi 2",
+   "english": "2.224 A us dem Bild allein ist nicht zu erkennen, ob es wahr oder falsch ist.",
+   "indonesian": "2.224 Dari gambaran saja tidak dapat dikenali apakah ia benar atau salah."
+  },
+  {
+   "id": "TRA-1.135",
+   "section": "Proposisi 2",
+   "english": "2.225 Ein a priori wahres Bild gibt es nicht.",
+   "indonesian": "2.225 Gambaran yang benar secara a priori tidak ada."
+  }
+ ],
+ "syarah": {
+  "global_meaning": "Unit ini bergerak dalam tiga langkah. Kata Pengantar menyatakan masalah filsafat lahir dari kesalahpahaman terhadap logika bahasa kita, sehingga buku ini menarik batas ungkapan pikiran di dalam bahasa: yang dapat dikatakan dikatakan dengan jelas, yang di seberang batas adalah Unsinn, omong kosong atau tak bermakna. Proposisi 1 kemudian menolak gambaran dunia sebagai tumpukan benda; dunia adalah keseluruhan fakta, dan fakta-fakta itu berada dalam ruang logis, yakni ruang kemungkinan apa yang merupakan halnya dan apa yang bukan. Proposisi 2 menguraikan fakta sebagai adanya keadaan hal, gabungan objek-objek sederhana yang membentuk substansi dunia yang tetap, sedangkan konfigurasi objek berubah. Dari situ Wittgenstein memperkenalkan gambaran: kita membuat gambaran fakta, gambaran adalah model kenyataan, unsur-unsurnya mewakili objek, dan strukturnya menggambarkan kemungkinan situasi. Gambaran tidak dapat menggambarkan bentuk penggambarannya sendiri, melainkan menunjukkannya; di sinilah benih perbedaan zeigen, menunjukkan, dan sagen, mengatakan, yang akan menentukan seluruh Tractatus. Kebenaran gambaran pun bukan terletak pada gambaran itu sendiri, melainkan pada perbandingannya dengan kenyataan, dan tidak ada gambaran yang benar secara a priori. Dengan fondasi ini, bahasa kelak akan dipahami sebagai gambaran logis dunia, dan batas bahasa menjadi batas apa yang dapat dikatakan secara bermakna. Karena itu unit ini tidak boleh dibaca terburu-buru: setiap nomor adalah anak tangga kecil yang menahan beban nomor berikutnya, dan kekeliruan memahami fakta, keadaan hal, atau gambaran sejak awal akan mengaburkan seluruh argumen tentang pikiran, proposisi, logika, dan diam pada unit-unit sesudahnya.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Was sich überhaupt sagen läßt, läßt sich klar sagen",
+    "heading": "Yang dapat dikatakan, dikatakan dengan jelas",
+    "explanation": "Kalimat Kata Pengantar ini adalah janji sekaligus tuntutan buku. Kejelasan bukan hiasan gaya, melainkan tanda bahwa suatu ungkapan sungguh mengatakan sesuatu. Jika suatu rumusan filsafat tidak dapat dibuat jelas, kecurigaannya bukan sekadar kurang rapi, melainkan mungkin melanggar logika bahasa. Namun kejelasan di sini diukur menurut kerangka Tractatus sendiri, bukan menurut selera pembaca modern."
+   },
+   {
+    "arabic_phrase": "Die Welt ist die Gesamtheit der Tatsachen, nicht der Dinge",
+    "heading": "Dunia adalah keseluruhan fakta, bukan benda",
+    "explanation": "Proposisi 1.1 membalik kebiasaan berpikir: dunia bukan daftar benda, melainkan keseluruhan fakta, yakni bagaimana benda-benda terkonfigurasi. Benda saja belum mengatakan apa-apa; fakta menyatakan bahwa sesuatu merupakan halnya. Perbedaan Tatsache, fakta, dan Ding, benda, menjadi kunci agar pembaca tidak menyamakan dunia dengan inventaris barang."
+   },
+   {
+    "arabic_phrase": "Der Sachverhalt ist eine Verbindung von Gegenständen",
+    "heading": "Keadaan hal sebagai gabungan objek",
+    "explanation": "Sachverhalt diterjemahkan keadaan hal: gabungan objek-objek yang mungkin ada atau tidak ada. Fakta adalah adanya keadaan hal semacam itu. Istilah ini teknis dan tidak sama dengan peristiwa sehari-hari atau situasi kabur; Sachlage, situasi, dipakai Wittgenstein berdekatan, tetapi Sachverhalt memikul beban gabungan objek yang menjadi satuan analisis logis."
+   },
+   {
+    "arabic_phrase": "Der Gegenstand ist einfach",
+    "heading": "Objek yang sederhana dan substansi dunia",
+    "explanation": "Objek dalam 2.02 sederhana dan membentuk substansi dunia yang tetap, sedangkan konfigurasinya berubah. Ini bukan klaim fisika tentang atom yang dapat ditunjuk di laboratorium; Wittgenstein tidak memberi contoh objek sederhana. Fungsinya logis: tanpa yang sederhana, makna proposisi akan bergantung pada kebenaran proposisi lain, dan gambaran dunia menjadi mustahil."
+   },
+   {
+    "arabic_phrase": "Wir machen uns Bilder der Tatsachen",
+    "heading": "Kita membuat gambaran fakta",
+    "explanation": "Bild diterjemahkan gambaran, bukan sekadar gambar visual, karena gambaran ruang, warna, dan akhirnya gambaran logis semuanya termasuk. Gambaran adalah model kenyataan: unsur-unsurnya mewakili objek dan susunannya menggambarkan kemungkinan situasi. Di sinilah teori gambaran dimulai, yang kelak diterapkan pada pikiran dan proposisi (Satz)."
+   },
+   {
+    "arabic_phrase": "Seine Form der Abbildung aber kann das Bild nicht abbilden; es weist sie auf",
+    "heading": "Bentuk yang ditunjukkan, bukan digambarkan",
+    "explanation": "Gambaran tidak dapat menggambarkan bentuk penggambarannya sendiri; ia menunjukkannya. Ini benih perbedaan zeigen, menunjukkan, dan sagen, mengatakan: ada yang tampak dalam struktur bahasa tetapi tidak dapat dikatakan sebagai fakta lain. Pagarnya penting: menunjukkan bukan izin mengarang doktrin tersembunyi, melainkan batas yang harus dibaca bersama tangga 6.54 di akhir buku."
+   }
+  ],
+  "benefits": [
+   "Melatih membedakan benda, fakta, dan keadaan hal sebelum menilai suatu klaim.",
+   "Memberi kosakata dasar Tractatus: Satz, Sachverhalt, Tatsache, Bild, zeigen, sagen, Unsinn, dan Schweigen.",
+   "Menunjukkan mengapa kejelasan bahasa menjadi soal logika, bukan sekadar gaya menulis.",
+   "Menyiapkan pembaca memahami teori gambaran yang menjadi poros Proposisi 3 dan 4.",
+   "Mengajarkan kehati-hatian terhadap kata besar yang belum jelas apa yang digambarkannya.",
+   "Membantu membaca proposisi bernomor desimal sebagai arsitektur argumen, bukan aforisme lepas.",
+   "Menanamkan pagar tafsir: diam Wittgenstein bukan manual mistik, melainkan batas ungkapan setelah analisis bahasa."
+  ],
+  "youth_application": [
+   "Untuk pelajar muda, pakai unit ini sebagai latihan memilah kalimat sebelum ikut berdebat di media sosial. Ambil satu klaim ramai, lalu tanyakan: benda apa saja yang disebut, fakta apa yang diklaim merupakan halnya, keadaan hal apa yang digambarkan, dan bagaimana kita membandingkannya dengan kenyataan? Jika kalimat itu hanya menumpuk kata besar tanpa menggambarkan kemungkinan yang dapat benar atau salah, tandai sebagai belum jelas, bukan langsung sebagai mendalam. Latihan sebaliknya juga penting: jangan memakai kata Unsinn untuk membungkam pertanyaan etika, agama, atau hidup yang tidak muat dalam kerangka Tractatus; Wittgenstein awal sedang menarik batas ungkapan menurut teorinya, dan Wittgenstein akhir kelak mengubah pandangannya tentang bahasa. Sikap yang dilatih di sini adalah jernih, sabar, dan berani diam sejenak ketika kata-kata kita belum mengatakan apa-apa."
+  ],
+  "misconceptions": "Kesalahpahaman pertama: Tractatus adalah manual mistik yang menyuruh pembaca diam tentang segala hal penting. Tidak; Kata Pengantar menarik batas ungkapan pikiran di dalam bahasa menurut logika bahasa, dan buku ini bekerja keras menganalisis proposisi sebelum sampai pada diam; tangga 6.54 kelak bahkan menyebut proposisi-proposisinya sendiri harus dilampaui. Kesalahpahaman kedua: objek sederhana adalah atom fisika dan fakta adalah benda yang terlihat. Wittgenstein tidak memberi contoh objek, dan fakta adalah adanya keadaan hal, bukan barang. Kesalahpahaman ketiga: Russell dan Frege sekadar nama hiasan. Keduanya konteks nyata: Wittgenstein berutang dorongan kepada karya Frege dan pekerjaan Russell, tetapi juga mengkritik dan menyimpang dari mereka, sehingga membaca Tractatus sebagai salinan logika Russell akan menyesatkan. Kesalahpahaman keempat: Wittgenstein awal sama dengan Wittgenstein akhir. Karya kemudian mengkritik teori gambaran dan gagasan bahasa yang kaku; proyek ini menyajikan teks 1921 apa adanya tanpa mencampurnya.",
+  "references": [
+   "Ludwig Wittgenstein, Logisch-philosophische Abhandlung (1921), teks Jerman asli melalui archive.org wittgenstein_logisch_philosophische_abhandlung (cetakan Suhrkamp, matan sama); terjemahan Inggris Ogden tidak dipakai.",
+   "Encyclopaedia Britannica, “Tractatus Logico-Philosophicus” — terbit dalam bahasa Jerman sebagai Logisch-philosophische Abhandlung pada 1921 dan dalam bahasa Inggris pada 1922, memuat teori gambaran makna. https://www.britannica.com/topic/Tractatus-Logico-Philosophicus",
+   "Wikipedia, “Tractatus Logico-Philosophicus” — riwayat penulisan masa Perang Dunia I, penerbitan Jerman 1921, dan edisi Inggris 1922. https://en.wikipedia.org/wiki/Tractatus_Logico-Philosophicus"
+  ]
+ },
+ "glossary": [
+  {
+   "term": "Satz",
+   "definition": "Proposisi atau kalimat; dalam Tractatus terutama proposisi yang menggambarkan kemungkinan keadaan hal. Terjemahan memilih proposisi dan mencatat arti kalimatnya."
+  },
+  {
+   "term": "Sachverhalt",
+   "definition": "Keadaan hal: gabungan objek-objek yang mungkin ada atau tidak ada; adanya adalah fakta."
+  },
+  {
+   "term": "Tatsache",
+   "definition": "Fakta: apa yang merupakan halnya, yakni adanya keadaan-keadaan hal."
+  },
+  {
+   "term": "Bild",
+   "definition": "Gambaran: model kenyataan yang unsur-unsurnya mewakili objek dan strukturnya menggambarkan situasi yang mungkin."
+  },
+  {
+   "term": "Gegenstand",
+   "definition": "Objek: yang sederhana, tetap, dan membentuk substansi dunia; bukan contoh benda laboratorium."
+  },
+  {
+   "term": "zeigen / sagen",
+   "definition": "Menunjukkan / mengatakan: bentuk logis ditunjukkan dalam struktur, sedangkan fakta dikatakan oleh proposisi."
+  },
+  {
+   "term": "Unsinn",
+   "definition": "Omong kosong atau tak bermakna: ungkapan di seberang batas bahasa menurut kerangka Tractatus."
+  },
+  {
+   "term": "Schweigen",
+   "definition": "Diam: sikap terhadap apa yang tidak dapat dibicarakan menurut batas yang ditarik Kata Pengantar."
+  },
+  {
+   "term": "logischer Raum",
+   "definition": "Ruang logis: ruang kemungkinan fakta dan situasi yang mungkin digambarkan."
+  }
+ ],
+ "reflection_questions": [
+  "Apa beda dunia sebagai keseluruhan fakta dan dunia sebagai tumpukan benda dalam pengalaman sehari-harimu?",
+  "Klaim apa yang pernah kamu anggap mendalam padahal belum jelas keadaan hal apa yang digambarkannya?",
+  "Mengapa gambaran tidak dapat menggambarkan bentuk penggambarannya sendiri, dan apa akibatnya bagi bahasa?",
+  "Di mana batas antara diam yang jujur karena kata belum jelas dan diam yang menghindar dari pertanyaan penting?",
+  "Bagaimana utang Wittgenstein kepada Frege dan Russell sekaligus kritiknya kepada mereka memengaruhi caramu membaca buku ini?"
+ ],
+ "translator_notes": [
+  "Teks dasar adalah Jerman asli Logisch-philosophische Abhandlung 1921 (Wittgenstein wafat 1951) melalui archive.org wittgenstein_logisch_philosophische_abhandlung, cetakan Suhrkamp dengan matan sama; terjemahan Inggris Ogden tidak dipakai dan terjemahan Indonesia dibuat baru dari Jerman. Field german dipertahankan persis seperti unit-1-source.json, termasuk fragmen patahan halaman, nomor halaman, kolom nomor proposisi 2.024–2.034 dan 2.151–2.17 yang teksnya menyusul, serta kekeliruan OCR seperti “Lo gik”, “2.0$”, “2.x 1”, “Flöhe”, dan “a - OI 3”; kekeliruan itu tidak dikarang ulang dalam field german, melainkan dijelaskan dalam kurung pada terjemahan. Nomor proposisi dipertahankan di awal terjemahan; untuk fragmen yang nomornya terpisah dalam kolom sumber, nomor induk ditambahkan dalam kurung siku pada fragmen teksnya agar urutan tetap terbaca. Istilah kunci: Satz diterjemahkan proposisi (juga berarti kalimat, dicatat dalam glosarium), Sachverhalt keadaan hal, Tatsache fakta, Bild gambaran, zeigen menunjukkan, sagen mengatakan, Unsinn omong kosong/tak bermakna, Schweigen diam. Kolasi cetakan fisik 1921 belum dilakukan; label unit dipertahankan persis.",
+  "Catatan audit Ren: paragraf nomor halaman sumber dibuang dari teks bacaan; glyph nomor proposisi yang rusak oleh OCR dinormalkan menurut urutan/konteks (antara lain 3.21, 3.251, 3.31, 3.315, 4.015, 4.05, 4.1122, 4.115, 4.121, 4.42, 6.001, 6.002, 6.01, 6.125, 6.1251, 6.32, 6.35, 6.36111, 6.37, 6.373, 6.45, 6.52); kalimat akhir 5.641 yang tersesat di awal unit 5 dipindahkan kembali ke 5.641 di unit 4; pergeseran sejajar terjemahan pada 5.523–5.5261 diluruskan; catatan kaki proposisi 1 dipindahkan ke sesudah proposisi 1; keterangan meta dalam kurung siku pada teks bacaan unit 1 dibuang (isi kejanggalannya tetap dicatat di sini). Pemenggalan kata dan fragmen rumus OCR yang tersisa tidak dikarang ulang; kolasi cetakan fisik 1921 masih terbuka."
+ ],
+ "range": {
+  "sections": [
+   "Kata Pengantar (Vorwort)",
+   "Proposisi 1",
+   "Catatan kaki proposisi 1",
+   "Proposisi 2"
+  ],
+  "first_paragraph_id": "TRA-1.01",
+  "last_paragraph_id": "TRA-1.135",
+  "paragraph_count": 135,
+  "opening_indonesian": "Kata Pengantar",
+  "closing_indonesian": "2.225 Gambaran yang benar secara a priori tidak ada."
+ },
+ "source": {
+  "name": "Logisch-philosophische Abhandlung (1921), teks Jerman asli Wittgenstein melalui archive.org wittgenstein_logisch_philosophische_abhandlung (cetakan Suhrkamp menurut catatan paket, matan sama)",
+  "url": "https://archive.org/details/wittgenstein_logisch_philosophische_abhandlung",
+  "text_url": "",
+  "note": "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar Wittgenstein (Wina, 1918), catatan kaki proposisi 1, dan seluruh proposisi 1–7 sampai kalimat penutup proposisi 7. Yang tidak dimuat ialah pengantar Bertrand Russell untuk edisi Inggris 1922 dan terjemahan Inggris Ogden/Ramsey. Teks Jerman sumber berupa hasil OCR cetakan modern: nomor halaman sumber telah dibuang pada audit, glyph nomor proposisi yang rusak dinormalkan, tetapi pemenggalan kata akhir baris serta sebagian rumus, skema W/F, dan diagram kebenaran masih janggal sebagaimana sumber dan dinyatakan terbuka; kolasi cetakan fisik 1921 belum dilakukan."
+ },
+ "source_name": "Logisch-philosophische Abhandlung (1921), teks Jerman asli Wittgenstein melalui archive.org wittgenstein_logisch_philosophische_abhandlung (cetakan Suhrkamp menurut catatan paket, matan sama)",
+ "source_url": "https://archive.org/details/wittgenstein_logisch_philosophische_abhandlung",
+ "colophon": "Teks dasar Jerman Logisch-philosophische Abhandlung (1921) karya Ludwig Wittgenstein melalui archive.org wittgenstein_logisch_philosophische_abhandlung. Terjemahan Indonesia dibuat baru langsung dari Jerman; terjemahan Inggris Ogden/Ramsey 1922 dan pengantar Russell tidak dipakai. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar Wittgenstein (Wina, 1918), catatan kaki proposisi 1, dan seluruh proposisi 1–7 sampai kalimat penutup proposisi 7. Yang tidak dimuat ialah pengantar Bertrand Russell untuk edisi Inggris 1922 dan terjemahan Inggris Ogden/Ramsey. Teks Jerman sumber berupa hasil OCR cetakan modern: nomor halaman sumber telah dibuang pada audit, glyph nomor proposisi yang rusak dinormalkan, tetapi pemenggalan kata akhir baris serta sebagian rumus, skema W/F, dan diagram kebenaran masih janggal sebagaimana sumber dan dinyatakan terbuka; kolasi cetakan fisik 1921 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek.",
+ "rights_status": "Teks Jerman Ludwig Wittgenstein (1889–1951, wafat 29 April 1951; Logisch-philosophische Abhandlung terbit 1921) bebas hak cipta di Indonesia: masa hidup+70 berakhir akhir 2021, bebas sejak 1 Januari 2022. Terjemahan Indonesia dan syarah adalah tulisan baru proyek langsung dari teks Jerman itu. Terjemahan Inggris 1922 yang dikreditkan kepada C. K. Ogden (1889–1957; pekerjaan penerjemahan terutama F. P. Ramsey, 1903–1930) tidak dipakai dan tidak direproduksi; pengantar Bertrand Russell (1872–1970) untuk edisi 1922 tidak dimuat. Edisi/komentar modern tidak disalin.",
+ "status": "Dapat dibaca",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "translation_license": "Menunggu keputusan proyek",
+ "mode_key": "pkt-tractatus-logico-philosophicus-mode",
+ "done_key": "pkt-tractatus-unit-1-done",
+ "meta_description": "Tractatus Logico-Philosophicus Ludwig Wittgenstein Unit 1 — Kata Pengantar dan Proposisi 1–2 — Dunia sebagai Keseluruhan Fakta dan Gambaran — terjemahan Indonesia baru dari teks Jerman asli Logisch-philosophische Abhandlung (1921), berdampingan teks Jerman.",
+ "division_note": "Unit 1 — Kata Pengantar dan Proposisi 1–2 — Dunia sebagai Keseluruhan Fakta dan Gambaran: 135 paragraf sejajar Jerman–Indonesia 1:1 (TRA-1.01–TRA-1.135); pembagian unit usulan pola pengerjaan, bukan pembagian resmi pengarang.",
+ "quality": {
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "independent_human_editor_review": false,
+  "note": "Belum melalui editor manusia independen."
+ },
+ "project_intro": "Ludwig Wittgenstein (1889–1951) adalah filsuf Austria yang belajar logika di Cambridge, antara lain bersama Bertrand Russell, dan menulis catatan-catatan yang menjadi Tractatus selama Perang Dunia I; Kata Pengantar unit ini bertarikh Wina, 1918. Teks Jerman Logisch-philosophische Abhandlung terbit pada 1921; edisi Inggris 1922 dikenal sebagai Tractatus Logico-Philosophicus. Proyek ini menerjemahkan langsung dari Jerman asli dan tidak memakai terjemahan Inggris Ogden, agar istilah kunci seperti Satz, Sachverhalt, Tatsache, dan Bild dapat ditimbang dari kata Jermannya sendiri. Buku ini sangat ringkas dan tersusun sebagai proposisi-proposisi bernomor desimal: nomor menunjukkan bobot logis dan kedudukan catatan terhadap proposisi induknya, sebagaimana dijelaskan catatan kaki dalam unit ini. Karena itu pembaca diminta membaca perlahan, nomor demi nomor, bukan mengejar ringkasan. Wittgenstein awal dalam Tractatus juga harus dibedakan dari Wittgenstein akhir yang kelak mengkritik banyak gagasan bukunya sendiri; unit-unit proyek ini mengikuti teks 1921 apa adanya, dengan pagar tafsir pada syarah, bukan mencampurnya dengan karya kemudian. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar Wittgenstein (Wina, 1918), catatan kaki proposisi 1, dan seluruh proposisi 1–7 sampai kalimat penutup proposisi 7. Yang tidak dimuat ialah pengantar Bertrand Russell untuk edisi Inggris 1922 dan terjemahan Inggris Ogden/Ramsey. Teks Jerman sumber berupa hasil OCR cetakan modern: nomor halaman sumber telah dibuang pada audit, glyph nomor proposisi yang rusak dinormalkan, tetapi pemenggalan kata akhir baris serta sebagian rumus, skema W/F, dan diagram kebenaran masih janggal sebagaimana sumber dan dinyatakan terbuka; kolasi cetakan fisik 1921 belum dilakukan. Teks Jerman Ludwig Wittgenstein (1889–1951, wafat 29 April 1951; Logisch-philosophische Abhandlung terbit 1921) bebas hak cipta di Indonesia: masa hidup+70 berakhir akhir 2021, bebas sejak 1 Januari 2022. Terjemahan Indonesia dan syarah adalah tulisan baru proyek langsung dari teks Jerman itu. Terjemahan Inggris 1922 yang dikreditkan kepada C. K. Ogden (1889–1957; pekerjaan penerjemahan terutama F. P. Ramsey, 1903–1930) tidak dipakai dan tidak direproduksi; pengantar Bertrand Russell (1872–1970) untuk edisi 1922 tidak dimuat. Edisi/komentar modern tidak disalin. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek."
+}

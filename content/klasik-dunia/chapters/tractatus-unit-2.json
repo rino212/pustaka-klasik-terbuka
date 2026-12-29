@@ -1,0 +1,900 @@
+{
+ "id": "tractatus-unit-2",
+ "slug": "tractatus-unit-2",
+ "page_slug": "tractatus-unit-2",
+ "number": 2,
+ "id_number": 2,
+ "sort_order": 2,
+ "title_id": "Unit 2 — Proposisi 3 — Pikiran, Tanda Proposisi, dan Nama",
+ "title_original": "Logisch-philosophische Abhandlung",
+ "kicker_label": "Unit 2 — Proposisi 3 — Pikiran, Tanda Proposisi, dan Nama",
+ "nav_label": "Unit 2 — Proposisi 3 — Pikiran, Tanda Proposisi, dan Nama",
+ "toc_label": "Unit 2 — Proposisi 3 — Pikiran, Tanda Proposisi, dan Nama",
+ "collection": "Klasik Dunia",
+ "author_name": "Ludwig Wittgenstein",
+ "book_id": "tractatus-logico-philosophicus",
+ "book_slug": "tractatus-logico-philosophicus",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman Logisch-philosophische Abhandlung (1921)"
+ },
+ "intro": "Unit ini memuat Proposisi 3 beserta seluruh anak proposisinya sampai 3.5, diterjemahkan baru langsung dari teks Jerman Logisch-philosophische Abhandlung (1921) sebagaimana disediakan sumber proyek; terjemahan Inggris Ogden tidak dipakai. Wittgenstein bergerak dari pikiran sebagai gambaran logis fakta-fakta menuju tanda proposisi yang dapat ditangkap indra, lalu ke nama-nama sederhana hasil analisis lengkap, ungkapan dan simbol, sintaksis logis, kritik atas Theory of types Russell, dan ruang logis. Nomor proposisi dipertahankan di awal terjemahan. Karena field german mempertahankan hasil OCR sumber apa adanya — termasuk kata terpotong akhir baris dan fragmen rumus yang janggal — terjemahan mengikuti potongan yang sama agar kesejajaran 1:1 terjaga; nomor halaman sumber dibuang pada audit, glyph nomor proposisi dinormalkan, dan kejanggalan yang tersisa dijelaskan dalam catatan penerjemah, bukan dikarang ulang.",
+ "paragraphs": [
+  {
+   "id": "TRA-2.01",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3 Das logische Bild der Tatsachen ist der Ge",
+   "indonesian": "3 Gambaran logis fakta-fakta adalah pi-"
+  },
+  {
+   "id": "TRA-2.02",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "danke.",
+   "indonesian": "kiran."
+  },
+  {
+   "id": "TRA-2.03",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.001 »Ein Sachverhalt ist denkbar« heißt: Wir können uns ein Bild von ihm machen.",
+   "indonesian": "3.001 »Suatu keadaan hal dapat dipikirkan« berarti: Kita dapat membuat suatu gambaran tentangnya bagi diri kita."
+  },
+  {
+   "id": "TRA-2.04",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.01 Die Gesamtheit der wahren Gedanken sind ein Bild der Welt.",
+   "indonesian": "3.01 Keseluruhan pikiran-pikiran yang benar adalah suatu gambaran dunia."
+  },
+  {
+   "id": "TRA-2.05",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.02 Der Gedanke enthält die Möglichkeit der Sachlage, die er denkt. Was denkbar ist, ist auch möglich.",
+   "indonesian": "3.02 Pikiran mengandung kemungkinan keadaan yang dipikirkannya. Apa yang dapat dipikirkan juga mungkin."
+  },
+  {
+   "id": "TRA-2.06",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.03 Wir können nichts Unlogisches denken, weil wir sonst unlogisch denken müßten.",
+   "indonesian": "3.03 Kita tidak dapat memikirkan apa pun yang taklogis, karena kalau begitu kita harus berpikir secara taklogis."
+  },
+  {
+   "id": "TRA-2.07",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.031 Man sagte einmal, daß Gott alles schaffen könne, nur nichts, was den logischen Ge setzen zuwider wäre. - Wir könnten näm lich von einer »unlogischen« Welt nicht sa gen, wie sie aussähe.",
+   "indonesian": "3.031 Dahulu dikatakan bahwa Allah dapat menciptakan segala sesuatu, hanya tidak sesuatu yang bertentangan dengan hukum-hukum logika. - Sebab kita tidak dapat mengatakan, tentang suatu dunia yang »taklogis«, bagaimana rupanya."
+  },
+  {
+   "id": "TRA-2.08",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.032 Etwas >der Logik Widersprechendes« in der Sprache darstellen, kann man ebensowenig, wie in der Geometrie eine den Gesetzen des Raumes widersprechende Figur durch ihre Koordinaten darstellen; oder die Koordi naten eines Punktes angeben, welcher nicht existiert.",
+   "indonesian": "3.032 Menyajikan dalam bahasa sesuatu yang »bertentangan dengan logika« sama tidak mungkinnya dengan menyajikan dalam geometri, melalui koordinatnya, suatu bangun yang bertentangan dengan hukum-hukum ruang; atau memberikan koordinat suatu titik yang tidak ada."
+  },
+  {
+   "id": "TRA-2.09",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.0321 Wohl können wir einen Sachverhalt räum lich darstellen, welcher den Gesetzen der Physik, aber keinen, der den Gesetzen der Geometrie zuwiderliefe.",
+   "indonesian": "3.0321 Kita memang dapat menyajikan secara ruang suatu keadaan hal yang bertentangan dengan hukum-hukum fisika, tetapi tidak satu pun yang bertentangan dengan hukum-hukum geometri."
+  },
+  {
+   "id": "TRA-2.10",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.04 Ein a priori richtiger Gedanke wäre ein solcher, dessen Möglichkeit seine Wahrheit bedingte.",
+   "indonesian": "3.04 Suatu pikiran yang benar secara a priori akanlah pikiran yang kemungkinannya menentukan kebenarannya."
+  },
+  {
+   "id": "TRA-2.11",
+   "section": "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "english": "3.05 Nur so könnten wir a priori wissen, daß ein Gedanke wahr ist, wenn aus dem Gedan ken selbst (ohne Vergleichsobjekt) seine Wahrheit zu erkennen wäre.",
+   "indonesian": "3.05 Hanya dengan cara demikian kita dapat mengetahui secara a priori bahwa suatu pikiran benar, apabila dari pikiran itu sendiri (tanpa objek pembanding) kebenarannya dapat dikenali."
+  },
+  {
+   "id": "TRA-2.12",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.1 Im Satz drückt sich der Gedanke sinnlich wahrnehmbar aus.",
+   "indonesian": "3.1 Dalam proposisi, pikiran mengungkapkan diri secara dapat ditangkap indra."
+  },
+  {
+   "id": "TRA-2.13",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.11 Wir benützen das sinnlich wahrnehmbare Zeichen (Laut- oder Schriftzeichen etc.) des Satzes als Projektion der möglichen Sach lage.",
+   "indonesian": "3.11 Kita menggunakan tanda proposisi yang dapat ditangkap indra (tanda bunyi atau tulisan, dsb.) sebagai proyeksi keadaan yang mungkin."
+  },
+  {
+   "id": "TRA-2.14",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Die Projektionsmethode ist das Denken des Satz-Sinnes.",
+   "indonesian": "Metode proyeksi adalah pemikiran makna proposisi."
+  },
+  {
+   "id": "TRA-2.15",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.12 Das Zeichen, durch welches wir den Ge danken ausdrücken, nenne ich das Satzzei chen. Und der Satz ist das Satzzeichen in seiner projektiven Beziehung zur Welt.",
+   "indonesian": "3.12 Tanda yang dengannya kita mengungkapkan pikiran kunamai tanda proposisi. Dan proposisi adalah tanda proposisi dalam hubungan projektifnya dengan dunia."
+  },
+  {
+   "id": "TRA-2.16",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.13 Zum Satz gehört alles, was zur Projektion gehört; aber nicht das Projizierte.",
+   "indonesian": "3.13 Segala yang termasuk proyeksi termasuk proposisi; tetapi tidak yang diproyeksikan."
+  },
+  {
+   "id": "TRA-2.17",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Also die Möglichkeit des Projizierten, aber nicht dieses selbst.",
+   "indonesian": "Jadi kemungkinan yang diproyeksikan, tetapi bukan itu sendiri."
+  },
+  {
+   "id": "TRA-2.18",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Im Satz ist also sein Sinn noch nicht ent halten, wohl aber die Möglichkeit, ihn aus zudrücken.",
+   "indonesian": "Dalam proposisi, maknanya jadi belum terkandung, tetapi kemungkinan untuk mengungkapkannya terkandung."
+  },
+  {
+   "id": "TRA-2.19",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "(»Der Inhalt des Satzes« heißt der Inhalt des sinnvollen Satzes.)",
+   "indonesian": "(»Isi proposisi« berarti isi proposisi yang bermakna.)"
+  },
+  {
+   "id": "TRA-2.20",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Im Satz ist die Form seines Sinnes enthal ten, aber nicht dessen Inhalt.",
+   "indonesian": "Dalam proposisi terkandung bentuk maknanya, tetapi bukan isinya."
+  },
+  {
+   "id": "TRA-2.21",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.14 Das Satzzeichen besteht darin, daß sich seine Elemente, die Wörter, in ihm auf be stimmte Art und Weise zueinander ver halten.",
+   "indonesian": "3.14 Tanda proposisi terdiri atas unsur-unsurnya, kata-kata, yang berhubungan satu sama lain di dalamnya dengan cara tertentu."
+  },
+  {
+   "id": "TRA-2.22",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Das Satzzeichen ist eine Tatsache.",
+   "indonesian": "Tanda proposisi adalah suatu fakta."
+  },
+  {
+   "id": "TRA-2.23",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.141 Der Satz ist kein Wörtergemisch. - (Wie das musikalische Thema kein Gemisch von Tonen.)",
+   "indonesian": "3.141 Proposisi bukanlah campuran kata. - (Sebagaimana tema musikal bukanlah campuran nada.)"
+  },
+  {
+   "id": "TRA-2.24",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Der Satz ist artikuliert.",
+   "indonesian": "Proposisi terartikulasi."
+  },
+  {
+   "id": "TRA-2.25",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.142 Nur Tatsachen können einen Sinn aus- drücken, eine Klasse von Namen kann es nicht.",
+   "indonesian": "3.142 Hanya fakta yang dapat mengungkapkan suatu makna, suatu kelas nama tidak dapat."
+  },
+  {
+   "id": "TRA-2.26",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.143 Daß das Satzzeichen eine Tatsache ist, wird durch die gewöhnliche Ausdrucksform der Schrift oder des Druckes verschleiert.",
+   "indonesian": "3.143 Bahwa tanda proposisi adalah suatu fakta disamarkan oleh bentuk ungkapan biasa dalam tulisan atau cetakan."
+  },
+  {
+   "id": "TRA-2.27",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Denn im gedruckten Satz z.B. sieht das Satzzeichen nicht wesentlich verschieden aus vom Wort.",
+   "indonesian": "Sebab dalam proposisi tercetak misalnya, tanda proposisi tidak tampak berbeda secara esensial dari kata."
+  },
+  {
+   "id": "TRA-2.28",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "(So war es möglich, daß Frege den Satz einen zusammengesetzten Namen nannte.) 3.1431 Sehr klar wird das Wesen des Satzzeichens, wenn wir es uns, statt aus Schriftzei chen, aus räumlichen Gegenständen (etwa",
+   "indonesian": "(Dengan demikian mungkinlah Frege menyebut proposisi suatu nama majemuk.) 3.1431 Hakikat tanda proposisi menjadi sangat jelas apabila kita membayangkannya tersusun bukan dari tanda-tanda tulisan, melainkan dari benda-benda ruang (misalnya"
+  },
+  {
+   "id": "TRA-2.29",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Tischen, Stühlen, Büchern) zusammengesetzt denken.",
+   "indonesian": "meja, kursi, buku)."
+  },
+  {
+   "id": "TRA-2.30",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "Die gegenseitige räumliche Lage dieser Din ge drückt dann den Sinn des Satzes aus.",
+   "indonesian": "Letak ruang benda-benda ini satu terhadap yang lain kemudian mengungkapkan makna proposisi."
+  },
+  {
+   "id": "TRA-2.31",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.1432 Nicht: »Das komplexe Zeichen >aRb< sagt, daß a in der Beziehung R zu b steht«, son dern: Daß »a« in einer gewissen Beziehung zu »b« steht, sagt, daß aRb.",
+   "indonesian": "3.1432 Bukan: »Tanda kompleks ‘aRb’ mengatakan bahwa a berada dalam hubungan R dengan b«, melainkan: Bahwa »a« berada dalam hubungan tertentu dengan »b«, mengatakan bahwa aRb."
+  },
+  {
+   "id": "TRA-2.32",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "3.144 Sachlagen kann man beschreiben, nicht be nennen.",
+   "indonesian": "3.144 Keadaan-keadaan dapat dideskripsikan, tidak dinamai."
+  },
+  {
+   "id": "TRA-2.33",
+   "section": "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "english": "(Namen gleichen Punkten, Sätze Pfeilen, sie haben Sinn.)",
+   "indonesian": "(Nama menyerupai titik, proposisi panah, mereka mempunyai makna.)"
+  },
+  {
+   "id": "TRA-2.34",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.2 Im Satze kann der Gedanke so ausgedrückt sein, daß den Gegenständen des Gedankens Elemente des Satzzeichens entsprechen.",
+   "indonesian": "3.2 Dalam proposisi pikiran dapat diungkapkan sedemikian rupa sehingga unsur-unsur tanda proposisi bersesuaian dengan objek-objek pikiran."
+  },
+  {
+   "id": "TRA-2.35",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.201 Diese Elemente nenne ich »einfache Zei chen« und den Satz »vollständig analy siert«.",
+   "indonesian": "3.201 Unsur-unsur ini kunamai »tanda-tanda sederhana« dan proposisinya »teranalisis sepenuhnya«."
+  },
+  {
+   "id": "TRA-2.36",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.202 Die im Satze angewandten einfachen Zei chen heißen Namen.",
+   "indonesian": "3.202 Tanda-tanda sederhana yang digunakan dalam proposisi dinamai nama."
+  },
+  {
+   "id": "TRA-2.37",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.203 Der Name bedeutet den Gegenstand. Der Gegenstand ist seine Bedeutung. (»A« ist dasselbe Zeichen wie »A«.)",
+   "indonesian": "3.203 Nama mengacu pada objek. Objek adalah rujukannya (Bedeutung). (»A« adalah tanda yang sama dengan »A«.)"
+  },
+  {
+   "id": "TRA-2.38",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.21 Der Konfiguration der einfachen Zeichen im Satzzeichen entspricht die Konfigura tion der Gegenstände in der Sachlage.",
+   "indonesian": "3.21 Konfigurasi tanda-tanda sederhana dalam tanda proposisi bersesuaian dengan konfigurasi objek-objek dalam keadaan."
+  },
+  {
+   "id": "TRA-2.39",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.22 Der Name vertritt im Satz den Gegenstand.",
+   "indonesian": "3.22 Nama mewakili objek dalam proposisi."
+  },
+  {
+   "id": "TRA-2.40",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.221 Die Gegenstände kann ich nur nennen. Zei chen vertreten sie. Ich kann nur von ihnen sprechen, sie aussprechen kann ich nicht. Ein Satz kann nur sagen, wie ein Ding ist, nicht was es ist.",
+   "indonesian": "3.221 Objek hanya dapat kunamai. Tanda-tanda mewakilinya. Aku hanya dapat berbicara tentangnya, mengucapkannya tidak dapat. Suatu proposisi hanya dapat mengatakan bagaimana suatu benda, bukan apa benda itu."
+  },
+  {
+   "id": "TRA-2.41",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.23 Die Forderung der Möglichkeit der einfa chen Zeichen ist die Forderung der Be stimmtheit des Sinnes.",
+   "indonesian": "3.23 Tuntutan kemungkinan tanda-tanda sederhana adalah tuntutan ketertentuan makna."
+  },
+  {
+   "id": "TRA-2.42",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.24 Der Satz, welcher vom Komplex handelt, steht in interner Beziehung zum Satze, der von dessen Bestandteil handelt.",
+   "indonesian": "3.24 Proposisi yang membahas kompleks berada dalam hubungan internal dengan proposisi yang membahas bagian penyusunnya."
+  },
+  {
+   "id": "TRA-2.43",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "Der Komplex kann nur durch seine Be schreibung gegeben sein, und diese wird stimmen oder nicht stimmen. Der Satz, in welchem von einem Komplex die Rede ist, wird, wenn dieser nicht existiert, nicht un sinnig, sondern einfach falsch sein.",
+   "indonesian": "Kompleks hanya dapat diberikan melalui deskripsinya, dan deskripsi ini akan cocok atau tidak cocok. Proposisi yang di dalamnya dibicarakan suatu kompleks, apabila kompleks ini tidak ada, tidak akan menjadi omong kosong/tak bermakna, melainkan semata-mata salah."
+  },
+  {
+   "id": "TRA-2.44",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "Daß ein Satzelement einen Komplex be zeichnet, kann man aus seiner Unbestimmt heit in den Sätzen sehen, worin es vor kommt. Wir wissen, durch diesen Satz ist noch nicht alles bestimmt. (Die Allgemein heitsbezeichnung enthält ja ein Urbild.) Die Zusammenfassung des Symbols eines Komplexes in ein einfaches Symbol kann durch eine Definition ausgedrückt werden.",
+   "indonesian": "Bahwa suatu unsur proposisi menandakan suatu kompleks dapat dilihat dari ketidaktertentuannya dalam proposisi-proposisi tempatnya muncul. Kita tahu, melalui proposisi ini belum semuanya ditentukan. (Penandaan umum memang mengandung suatu gambaran asal.) Penggabungan simbol suatu kompleks menjadi satu simbol sederhana dapat diungkapkan melalui suatu definisi."
+  },
+  {
+   "id": "TRA-2.45",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.25 Es gibt eine und nur eine vollständige Ana lyse des Satzes.",
+   "indonesian": "3.25 Ada satu dan hanya satu analisis proposisi yang lengkap."
+  },
+  {
+   "id": "TRA-2.46",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.251 Der Satz drückt auf bestimmte, klar angeb-",
+   "indonesian": "3.251 Proposisi mengungkapkan, dengan cara tertentu yang dapat ditunjuk-"
+  },
+  {
+   "id": "TRA-2.47",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "bare Weise aus, was er ausdrückt: Der Satz ist artikuliert.",
+   "indonesian": "kan dengan jelas, apa yang diungkapkannya: Proposisi terartikulasi."
+  },
+  {
+   "id": "TRA-2.48",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.26 Der Name ist durch keine Definition weiter zu zergliedern: er ist ein Urzeichen.",
+   "indonesian": "3.26 Nama tidak dapat diuraikan lebih lanjut oleh definisi apa pun: ia adalah tanda asal."
+  },
+  {
+   "id": "TRA-2.49",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.261 Jedes definierte Zeichen bezeichnet über jene Zeichen, durch welche es definiert wurde; und die Definitionen weisen den Weg.",
+   "indonesian": "3.261 Setiap tanda terdefinisi menandakan melalui tanda-tanda yang dengannya ia didefinisikan; dan definisi-definisi menunjukkan jalannya."
+  },
+  {
+   "id": "TRA-2.50",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "Zwei Zeichen, ein Urzeichen, und ein durch Urzeichen definiertes, können nicht auf die selbe Art und Weise bezeichnen. Namen kann man nicht durch Definitionen ausein anderlegen. (Kein Zeichen, welches allein, selbständig eine Bedeutung hat.)",
+   "indonesian": "Dua tanda, satu tanda asal dan satu yang didefinisikan melalui tanda-tanda asal, tidak dapat menandakan dengan cara yang sama. Nama tidak dapat diuraikan melalui definisi. (Tidak ada tanda yang sendirian, secara mandiri, mempunyai rujukan.)"
+  },
+  {
+   "id": "TRA-2.51",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.262 Was in den Zeichen nicht zum Ausdruck kommt, das zeigt ihre Anwendung. Was die Zeichen verschlucken, das spricht ihre An wendung aus.",
+   "indonesian": "3.262 Apa yang tidak terungkap dalam tanda-tanda ditunjukkan oleh penggunaannya. Apa yang ditelan tanda-tanda diucapkan oleh penggunaannya."
+  },
+  {
+   "id": "TRA-2.52",
+   "section": "Proposisi 3.2 — Nama, objek, dan analisis",
+   "english": "3.263 Die Bedeutung von Urzeichen kön nen durch Erläuterungen erklärt werden. Erläuterungen sind Sätze, welche die Urzeichen enthalten. Sie können also nur verstanden werden, wenn die Be deutungen dieser Zeichen bereits bekannt sind.",
+   "indonesian": "3.263 Rujukan tanda-tanda asal dapat dijelaskan melalui penjelasan. Penjelasan adalah proposisi-proposisi yang mengandung tanda-tanda asal. Jadi penjelasan hanya dapat dipahami apabila rujukan tanda-tanda ini sudah dikenal."
+  },
+  {
+   "id": "TRA-2.53",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.3 Nur der Satz hat Sinn; nur im Zusammen hang des Satzes hat ein Name Bedeutung.",
+   "indonesian": "3.3 Hanya proposisi yang mempunyai makna; hanya dalam konteks proposisi nama mempunyai rujukan."
+  },
+  {
+   "id": "TRA-2.54",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.31 Jeden Teil des Satzes, der seinen Sinn cha rakterisiert, nenne ich einen Ausdruck (ein Symbol).",
+   "indonesian": "3.31 Setiap bagian proposisi yang mencirikan maknanya kunamai suatu ungkapan (suatu simbol)."
+  },
+  {
+   "id": "TRA-2.55",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "(Der Satz selbst ist ein Ausdruck.) Ausdruck ist alles, für den Sinn des Satzes Wesentliche, was Sätze miteinander gemein haben können.",
+   "indonesian": "(Proposisi itu sendiri adalah suatu ungkapan.) Ungkapan adalah segala yang esensial bagi makna proposisi, yang dapat dimiliki bersama oleh proposisi-proposisi."
+  },
+  {
+   "id": "TRA-2.56",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Der Ausdruck kennzeichnet eine Form und einen Inhalt.",
+   "indonesian": "Ungkapan menandai suatu bentuk dan suatu isi."
+  },
+  {
+   "id": "TRA-2.57",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.311 Der Ausdruck setzt die Formen aller Sätze voraus, in welchen er Vorkommen kann. Er ist das gemeinsame charakteristische Merk mal einer Klasse von Sätzen.",
+   "indonesian": "3.311 Ungkapan mengandaikan bentuk-bentuk semua proposisi tempatnya dapat muncul. Ia adalah ciri khas bersama suatu kelas proposisi."
+  },
+  {
+   "id": "TRA-2.58",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.312 Er wird also dargestellt durch die allge meine Form der Sätze, die er charakteri siert.",
+   "indonesian": "3.312 Jadi ia disajikan oleh bentuk umum proposisi-proposisi yang dicirikannya."
+  },
+  {
+   "id": "TRA-2.59",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Und zwar wird in dieser Form der Aus druck konstant und alles übrige variabel sein.",
+   "indonesian": "Dan dalam bentuk ini ungkapan akan konstan dan segala sisanya variabel."
+  },
+  {
+   "id": "TRA-2.60",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.313 Der Ausdruck wird also durch eine Variable dargestellt, deren Werte die Sätze sind, die den Ausdruck enthalten.",
+   "indonesian": "3.313 Jadi ungkapan disajikan oleh suatu variabel yang nilai-nilainya adalah proposisi-proposisi yang mengandung ungkapan itu."
+  },
+  {
+   "id": "TRA-2.61",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "(Im Grenzfall wird die Variable zur Kon stanten, der Ausdruck zum Satz.)",
+   "indonesian": "(Dalam kasus batas variabel menjadi konstanta, ungkapan menjadi proposisi.)"
+  },
+  {
+   "id": "TRA-2.62",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Ich nenne eine solche Variable »Satzvaria ble«.",
+   "indonesian": "Variabel semacam itu kunamai »variabel proposisi«."
+  },
+  {
+   "id": "TRA-2.63",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.314 Der Ausdruck hat nur im Satz Bedeutung. Jede Variable läßt sich als Satzvariable auf fassen.",
+   "indonesian": "3.314 Ungkapan hanya mempunyai rujukan dalam proposisi. Setiap variabel dapat dipahami sebagai variabel proposisi."
+  },
+  {
+   "id": "TRA-2.64",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "(Auch der variable Name.)",
+   "indonesian": "(Juga nama variabel.)"
+  },
+  {
+   "id": "TRA-2.65",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.315 Verwandeln wir einen Bestandteil eines Satzes in eine Variable, so gibt es eine Klasse von Sätzen, welche sämtlich Werte des so entstandenen variablen Satzes sind. Diese Klasse hängt im allgemeinen noch davon ab, was wir, nach willkürlicher Überein kunft, mit Teilen jenes Satzes meinen. Ver wandeln wir aber alle jene Zeichen, deren Bedeutung willkürlich bestimmt wurde, in Variable, so gibt es nun noch immer eine solche Klasse. Diese aber ist nun von keiner Übereinkunft abhängig, sondern nur noch von der Natur des Satzes. Sie entspricht einer logischen Form - einem logischen Ur bild.",
+   "indonesian": "3.315 Apabila kita mengubah suatu bagian penyusun proposisi menjadi variabel, ada suatu kelas proposisi yang semuanya adalah nilai proposisi variabel yang dengan demikian terbentuk. Kelas ini pada umumnya masih bergantung pada apa yang, menurut kesepakatan sewenang-wenang, kita maksudkan dengan bagian-bagian proposisi itu. Tetapi apabila kita mengubah semua tanda yang rujukannya ditentukan secara sewenang-wenang menjadi variabel, maka masih tetap ada kelas semacam itu. Namun kelas ini kini tidak bergantung pada kesepakatan apa pun, melainkan hanya pada hakikat proposisi. Ia bersesuaian dengan suatu bentuk logis — suatu gambaran asal logis."
+  },
+  {
+   "id": "TRA-2.66",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.316 Welche Werte die Satzvariable annehmen darf, wird festgesetzt.",
+   "indonesian": "3.316 Nilai apa saja yang boleh diambil variabel proposisi ditetapkan."
+  },
+  {
+   "id": "TRA-2.67",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Die Festsetzung der Werte ist die Variable.",
+   "indonesian": "Penetapan nilai-nilai adalah variabel itu."
+  },
+  {
+   "id": "TRA-2.68",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.317 Die Festsetzung der Werte der Satzvaria blen ist die Angabe der Sätze, deren gemein sames Merkmal die Variable ist.",
+   "indonesian": "3.317 Penetapan nilai-nilai variabel proposisi adalah pemberian proposisi-proposisi yang ciri bersamanya adalah variabel itu."
+  },
+  {
+   "id": "TRA-2.69",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Die Festsetzung ist eine Beschreibung dieser Sätze.",
+   "indonesian": "Penetapan adalah deskripsi proposisi-proposisi ini."
+  },
+  {
+   "id": "TRA-2.70",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Die Festsetzung wird also nur von Symbo len, nicht von deren Bedeutung handeln. Und nur dies ist der Festsetzung wesentlich, daß sie nur eine Beschreibung von Symbo len ist und nichts über das Bezeichnete aus sagt.",
+   "indonesian": "Jadi penetapan hanya akan membahas simbol-simbol, bukan rujukannya. Dan hanya inilah yang esensial bagi penetapan: bahwa ia hanya deskripsi simbol-simbol dan tidak mengatakan apa pun tentang yang ditandakan."
+  },
+  {
+   "id": "TRA-2.71",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Wie die Beschreibung der Sätze geschieht, ist unwesentlich,",
+   "indonesian": "Bagaimana deskripsi proposisi-proposisi terjadi tidak esensial,"
+  },
+  {
+   "id": "TRA-2.72",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.318 Den Satz fasse ich - wieFrege und Russell - als Funktion der in ihm enthaltenen Aus drücke auf.",
+   "indonesian": "3.318 Proposisi kupahami — seperti Frege dan Russell — sebagai fungsi ungkapan-ungkapan yang terkandung di dalamnya."
+  },
+  {
+   "id": "TRA-2.73",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.32 Das Zeichen ist das sinnlich Wahrnehmbare am Symbol.",
+   "indonesian": "3.32 Tanda adalah yang dapat ditangkap indra pada simbol."
+  },
+  {
+   "id": "TRA-2.74",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.321 Zwei verschiedene Symbole können also das Zeichen (Schriftzeichen oder Lautzei chen etc.) miteinander gemein haben-siebe zeichnen dann auf verschiedene Art und Weise.",
+   "indonesian": "3.321 Dua simbol berbeda jadi dapat mempunyai tanda yang sama (tanda tulisan atau bunyi dsb.) — keduanya kemudian menandakan dengan cara berbeda."
+  },
+  {
+   "id": "TRA-2.75",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.322 Es kann nie das gemeinsameMerkmal zweier Gegenstände anzeigen, daß wir sie mit dem selben Zeichen, aber durch zwei verschie dene Bezeichnungsweisen bezeichnen. Denn das Zeichen ist ja willkürlich. Man könnte also audizwei verschiedene Zeichen wählen,",
+   "indonesian": "3.322 Tidak pernah dapat ditunjukkan ciri bersama dua objek oleh fakta bahwa kita menandakannya dengan tanda yang sama, tetapi melalui dua cara penandaan berbeda. Sebab tanda memang sewenang-wenang. Kita jadi juga dapat memilih dua tanda berbeda,"
+  },
+  {
+   "id": "TRA-2.76",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "und wo bliebe dann das Gemeinsame in der Bezeichnung.",
+   "indonesian": "dan di manakah kemudian yang bersama dalam penandaan?"
+  },
+  {
+   "id": "TRA-2.77",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.323 In der Umgangssprache kommt esungemein häufig vor, daß dasselbe Wort auf verschie dene Art und Weise bezeichnet - also ver schiedenen Symbolen angehört oder, daß zwei Wörter, die auf verschiedene Art und Weise bezeichnen, äußerlich in der gleichen Weise im Satze angewandt werden.",
+   "indonesian": "3.323 Dalam bahasa sehari-hari sangat sering terjadi bahwa kata yang sama menandakan dengan cara berbeda — jadi termasuk simbol-simbol berbeda — atau bahwa dua kata yang menandakan dengan cara berbeda digunakan secara lahiriah dengan cara sama dalam proposisi."
+  },
+  {
+   "id": "TRA-2.78",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "So erscheint das Wort »ist« als Kopula, als Gleichheitszeichen und als Ausdruck der Existenz; »existieren« als intransitives Zeit wort wie »gehen«; »identisch« als Eigen schaftswort; wir reden von Etwas, aber auch davon, daß etwas geschieht.",
+   "indonesian": "Demikian kata »adalah« muncul sebagai kopula, sebagai tanda kesamaan, dan sebagai ungkapan eksistensi; »ada« sebagai kata kerja intransitif seperti »pergi«; »identik« sebagai kata sifat; kita berbicara tentang sesuatu, tetapi juga tentang bahwa sesuatu terjadi."
+  },
+  {
+   "id": "TRA-2.79",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "(Im Satze »Grün ist grün« - wo das erste Wort ein Personenname, das letzte ein Eigenschaftswort ist - haben diese Worte nicht einfach verschiedene Bedeutung, son dern es sind verschiedene Symbole.)",
+   "indonesian": "(Dalam proposisi »Hijau adalah hijau« — di mana kata pertama adalah nama orang, kata terakhir kata sifat — kata-kata ini tidak sekadar mempunyai rujukan berbeda, melainkan adalah simbol-simbol berbeda.)"
+  },
+  {
+   "id": "TRA-2.80",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.324 So entstehen leicht die fundamentalsten Verwechslungen (deren die ganze Philoso phie voll ist).",
+   "indonesian": "3.324 Dengan demikian mudah timbul kekeliruan-kekeliruan paling mendasar (yang dipenuhi seluruh filsafat)."
+  },
+  {
+   "id": "TRA-2.81",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.325 Um diesen Irrtümern zu entgehen, müssen wir eine Zeichensprache verwenden, welche sie ausschließt, indem sie nicht das gleiche Zeichen in verschiedenen Symbolen, und Zeichen, welche auf verschiedene Art be zeichnen, nicht äußerlich auf die gleiche Art verwendet. Eine Zeichensprache also, die der logischen Grammatik - der logischen Syntax - gehorcht.",
+   "indonesian": "3.325 Untuk menghindari kekeliruan ini, kita harus menggunakan bahasa tanda yang mengecualikannya, dengan tidak menggunakan tanda yang sama dalam simbol-simbol berbeda, dan tidak menggunakan secara lahiriah dengan cara sama tanda-tanda yang menandakan dengan cara berbeda. Jadi suatu bahasa tanda yang mematuhi tata bahasa logis — sintaksis logis."
+  },
+  {
+   "id": "TRA-2.82",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "(Die Begriffsschrift Freges und Russells ist eine solche Sprache, die allerdings noch nicht alle Fehler ausschließt.)",
+   "indonesian": "(Begriffsschrift Frege dan Russell adalah bahasa semacam itu, yang memang belum mengecualikan semua kekeliruan.)"
+  },
+  {
+   "id": "TRA-2.83",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.326 Um das Symbol am Zeichen zu erkeh- nen, muß man auf den sinnvollen Gebrauch achten.",
+   "indonesian": "3.326 Untuk mengenali simbol pada tanda, orang harus memperhatikan penggunaan yang bermakna."
+  },
+  {
+   "id": "TRA-2.84",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.327 Das Zeichen bestimmt erst mit seiner lo gisch-syntaktischen Verwendung zusammen eine logische Form.",
+   "indonesian": "3.327 Tanda baru menentukan suatu bentuk logis bersama dengan penggunaan logis-sintaktisnya."
+  },
+  {
+   "id": "TRA-2.85",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.328 Wird ein Zeichen nicht gebraucht, so ist es bedeutungslos. Das ist der Sinn der Devise Occams.",
+   "indonesian": "3.328 Apabila suatu tanda tidak digunakan, ia tak bermakna. Inilah makna semboyan Occam."
+  },
+  {
+   "id": "TRA-2.86",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "(Wenn sich alles so verhält als hätte ein Zei chen Bedeutung, dann hat es auch Bedeu tung.)",
+   "indonesian": "(Apabila segalanya berperilaku seolah-olah suatu tanda mempunyai rujukan, maka ia juga mempunyai rujukan.)"
+  },
+  {
+   "id": "TRA-2.87",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.33 In der logischen Syntax darf nie die Be deutung eines Zeichens eine Rolle spielen; sie muß sich aufstellen lassen, ohne daß da bei von der Bedeutung eines Zeichens die Rede wäre, sie darf nur die Beschreibung der Ausdrücke voraussetzen.",
+   "indonesian": "3.33 Dalam sintaksis logis, rujukan suatu tanda tidak pernah boleh memainkan peran; sintaksis logis harus dapat disusun tanpa membicarakan rujukan suatu tanda, ia hanya boleh mengandaikan deskripsi ungkapan-ungkapan."
+  },
+  {
+   "id": "TRA-2.88",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.331 Von dieser Bemerkung sehen wir in Russells »Theory of types« hinüber: Der Irrtum Russells zeigt sich darin, daß er bei der Auf stellung der Zeichenregeln von der Bedeu tung der Zeichen reden mußte.",
+   "indonesian": "3.331 Dari catatan ini kita melihat ke »Theory of types« Russell: Kekeliruan Russell tampak dalam hal bahwa ia, ketika menyusun aturan-aturan tanda, harus membicarakan rujukan tanda-tanda."
+  },
+  {
+   "id": "TRA-2.89",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.332 Kein Satz kann etwas über sich selbst aus- sagen, weil das Satzzeichen nicht in sich selbst enthalten sein kann, (das ist die ganze »Theory of types«),",
+   "indonesian": "3.332 Tidak ada proposisi yang dapat mengatakan sesuatu tentang dirinya sendiri, karena tanda proposisi tidak dapat terkandung dalam dirinya sendiri, (inilah seluruh »Theory of types«),"
+  },
+  {
+   "id": "TRA-2.90",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.333 Eine Funktion kann darum nicht ihr eige nes Argument sein, weil das Funktionszei-",
+   "indonesian": "3.333 Suatu fungsi karena itu tidak dapat menjadi argumennya sendiri, karena tanda fung-"
+  },
+  {
+   "id": "TRA-2.91",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "chen bereits das Urbild seines Arguments enthält und es sich nicht selbst enthalten kann.",
+   "indonesian": "si sudah mengandung gambaran asal argumennya dan tidak dapat mengandung dirinya sendiri."
+  },
+  {
+   "id": "TRA-2.92",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Nehmen wir nämlich an, die Funktion F (fx) könnte ihr eigenes Argument sein; dann gäbe es also einen Satz: »F(F(fx))« und in diesem müssen die äußere Funktion F und die innere Funktion F verschiedene Be deutungen haben, denn die innere hat die Form cp(fx), die äußere die Form i})(cp(fx)). Gemeinsam ist den beiden Funktionen nur der Buchstabe »F«, der aber allein nichts bezeichnet.",
+   "indonesian": "Sebab anggaplah fungsi F (fx) dapat menjadi argumennya sendiri; maka akan ada suatu proposisi: »F(F(fx))« dan di dalamnya fungsi luar F dan fungsi dalam F harus mempunyai rujukan berbeda, sebab yang dalam mempunyai bentuk cp(fx), yang luar bentuk i})(cp(fx)). Yang bersama bagi kedua fungsi hanyalah huruf »F«, yang sendirian tidak menandakan apa pun."
+  },
+  {
+   "id": "TRA-2.93",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Dies wird sofort klar, wenn wir statt »F(F(u))« schreiben »( 3 cp):F(cpu) .ijni = Fu«. Hiermit erledigt sich Russells Paradox.",
+   "indonesian": "Hal ini segera jelas apabila, alih-alih »F(F(u))«, kita menulis »( 3 cp):F(cpu) .ijni = Fu«. Dengan ini paradoks Russell terselesaikan."
+  },
+  {
+   "id": "TRA-2.94",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.334 Die Regeln der logischen Syntax müs sen sich von selbst verstehen, wenn man nur weiß, wie ein jedes Zeichen bezeich net.",
+   "indonesian": "3.334 Aturan-aturan sintaksis logis harus dipahami dengan sendirinya apabila orang hanya tahu bagaimana setiap tanda menandakan."
+  },
+  {
+   "id": "TRA-2.95",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.34 Der Satz besitzt wesentliche und zufällige Züge.",
+   "indonesian": "3.34 Proposisi mempunyai ciri esensial dan kebetulan."
+  },
+  {
+   "id": "TRA-2.96",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Zufällig sind die Züge, die von der beson deren Art der Hervorbringung des Satz zeichens herrühren. Wesentlich diejenigen, welche allein den Satz befähigen, seinen Sinn auszudrücken.",
+   "indonesian": "Yang kebetulan adalah ciri yang berasal dari cara khusus menghasilkan tanda proposisi. Yang esensial adalah ciri yang sendirian memungkinkan proposisi mengungkapkan maknanya."
+  },
+  {
+   "id": "TRA-2.97",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.341 Das Wesentliche am Satz ist also das, was allen Sätzen, welche den gleichen Sinn aus- drücken können, gemeinsam ist.",
+   "indonesian": "3.341 Jadi yang esensial pada proposisi adalah yang bersama bagi semua proposisi yang dapat mengungkapkan makna yang sama."
+  },
+  {
+   "id": "TRA-2.98",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die",
+   "indonesian": "Dan demikian pula secara umum yang esensial pada simbol adalah yang bersama bagi semua simbol yang"
+  },
+  {
+   "id": "TRA-2.99",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.341",
+   "indonesian": "3.341"
+  },
+  {
+   "id": "TRA-2.100",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.342",
+   "indonesian": "3.342"
+  },
+  {
+   "id": "TRA-2.101",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.3421",
+   "indonesian": "3.3421"
+  },
+  {
+   "id": "TRA-2.102",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.343",
+   "indonesian": "3.343"
+  },
+  {
+   "id": "TRA-2.103",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.344",
+   "indonesian": "3.344"
+  },
+  {
+   "id": "TRA-2.104",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.3441",
+   "indonesian": "3.3441"
+  },
+  {
+   "id": "TRA-2.105",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "denselben Zweck erfüllen können, gemein sam haben.",
+   "indonesian": "dapat memenuhi tujuan yang sama."
+  },
+  {
+   "id": "TRA-2.106",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Man könnte also sagen: Der eigentliche Na me ist das, was alle Symbole, die den Ge genstand bezeichnen, gemeinsam haben. Es würde sich so successive ergeben, daß kei nerlei Zusammensetzung für den Namen wesentlich ist.",
+   "indonesian": "Orang jadi dapat mengatakan: Nama yang sebenarnya adalah yang bersama bagi semua simbol yang menandakan objek. Dengan demikian berturut-turut akan tampak bahwa tidak ada komposisi apa pun yang esensial bagi nama."
+  },
+  {
+   "id": "TRA-2.107",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "An unseren Notationen ist zwar etwas will kürlich, aber das ist nicht willkürlich: Daß, wenn wir etwas willkürlich bestimmt ha ben, dann etwas anderes der Fall sein muß. (Dies hängt von dem Wesen der Notation ab.)",
+   "indonesian": "Pada notasi kita memang ada yang sewenang-wenang, tetapi ini tidak sewenang-wenang: Bahwa, apabila kita telah menentukan sesuatu secara sewenang-wenang, maka sesuatu lain haruslah demikian halnya. (Ini bergantung pada hakikat notasi.)"
+  },
+  {
+   "id": "TRA-2.108",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Eine besondere Bezeichnungsweise mag un wichtig sein, aber wichtig ist es immer, daß diese eine mögliche Bezeichnungsweise ist. Und so verhält es sich in der Philosophie überhaupt: Das Einzelne erweist sich im mer wieder als unwichtig, aber die Mög lichkeit jedes Einzelnen gibt uns einen Auf schluß über das Wesen der Welt. Definitionen sind Regeln der Übersetzung von einer Sprache in eine andere. Jede rich tige Zeichensprache muß sich in jede an dere nach solchen Regeln übersetzen lassen: Dies ist, was sie alle gemeinsam haben.",
+   "indonesian": "Suatu cara penandaan khusus mungkin tidak penting, tetapi selalu penting bahwa ini adalah suatu cara penandaan yang mungkin. Dan demikianlah halnya dalam filsafat pada umumnya: Yang tunggal berulang kali ternyata tidak penting, tetapi kemungkinan setiap yang tunggal memberi kita pencerahan tentang hakikat dunia. Definisi adalah aturan penerjemahan dari satu bahasa ke bahasa lain. Setiap bahasa tanda yang benar harus dapat diterjemahkan ke setiap bahasa lain menurut aturan semacam itu: Inilah yang bersama bagi semuanya."
+  },
+  {
+   "id": "TRA-2.109",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Das, was am Symbol bezeichnet, ist das Gemeinsame aller jener Symbole, durch die das erste den Regeln der logischen Syn tax zufolge ersetzt werden kann.",
+   "indonesian": "Apa yang menandakan pada simbol adalah yang bersama bagi semua simbol yang dengannya simbol pertama dapat digantikan menurut aturan sintaksis logis."
+  },
+  {
+   "id": "TRA-2.110",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "Man kann z.B. das Gemeinsame aller No-",
+   "indonesian": "Orang misalnya dapat mengungkapkan yang bersama bagi semua no-"
+  },
+  {
+   "id": "TRA-2.111",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "tationen für die Wahrheitsfunktionen so ausdrücken: Es ist ihnen gemeinsam, daß sich alle - z. B. - durch die Notation von »~p« (»nicht p«) und »pvq« (»p oder q«) ersetzen lassen.",
+   "indonesian": "tasi untuk fungsi-fungsi kebenaran demikian: Bersama bagi semuanya bahwa semuanya — misalnya — dapat digantikan oleh notasi »~p« (»bukan p«) dan »pvq« (»p atau q«)."
+  },
+  {
+   "id": "TRA-2.112",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "(Hiermit ist die Art und Weise gekenn zeichnet, wie eine spezielle mögliche Nota tion uns allgemeine Aufschlüsse geben kann.)",
+   "indonesian": "(Dengan ini ditandai cara suatu notasi khusus yang mungkin dapat memberi kita pencerahan umum.)"
+  },
+  {
+   "id": "TRA-2.113",
+   "section": "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "english": "3.3442 Das Zeichen des Komplexes löst sich auch bei der Analyse nicht willkürlich auf, so daß etwa seine Auflösung in jedem Satz gefüge eine andere wäre.",
+   "indonesian": "3.3442 Tanda kompleks juga pada analisis tidak terurai secara sewenang-wenang, sehingga penguraiannya misalnya dalam setiap susunan proposisi akan berbeda."
+  },
+  {
+   "id": "TRA-2.114",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "3.4 Der Satz bestimmt einen Ort im logischen Raum. Die Existenz dieses logischen Ortes ist durch die Existenz der Bestandteile al lein verbürgt, durch die Existenz des sinn vollen Satzes.",
+   "indonesian": "3.4 Proposisi menentukan suatu tempat dalam ruang logis. Eksistensi tempat logis ini dijamin hanya oleh eksistensi bagian-bagian penyusunnya, oleh eksistensi proposisi yang bermakna."
+  },
+  {
+   "id": "TRA-2.115",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "3.41 Das Satzzeichen und die logischen Koordi naten: Das ist der logische Ort.",
+   "indonesian": "3.41 Tanda proposisi dan koordinat-koordinat logis: Itulah tempat logis."
+  },
+  {
+   "id": "TRA-2.116",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "3.411 Der geometrische und der logische Ort stimmen darin überein, daß beide die Mög lichkeit einer Existenz sind.",
+   "indonesian": "3.411 Tempat geometris dan tempat logis bersesuaian dalam hal keduanya adalah kemungkinan suatu eksistensi."
+  },
+  {
+   "id": "TRA-2.117",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "3.42 Obwohl der Satz nur einen Ort des logi schen Raumes bestimmen darf, so muß doch durch ihn schon der ganze logische Raum gegeben sein.",
+   "indonesian": "3.42 Meskipun proposisi hanya boleh menentukan satu tempat ruang logis, melalui proposisi itu seluruh ruang logis sudah harus diberikan."
+  },
+  {
+   "id": "TRA-2.118",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "(Sonst würden durch die Verneinung, die logische Summe, das logische Produkt, etc. immer neue Elemente - in Koordination - eingeführt.)",
+   "indonesian": "(Kalau tidak, melalui peniadaan, jumlah logis, hasil kali logis, dsb., selalu unsur-unsur baru — dalam koordinasi — akan diperkenalkan.)"
+  },
+  {
+   "id": "TRA-2.119",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "(Das logische Gerüst um das Bild herum",
+   "indonesian": "(Kerangka logis di sekeliling gambaran"
+  },
+  {
+   "id": "TRA-2.120",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "bestimmt den logisdien Raum. Der Satz durchgreift den ganzen logischen Raum.)",
+   "indonesian": "menentukan ruang logis. Proposisi menembus seluruh ruang logis.)"
+  },
+  {
+   "id": "TRA-2.121",
+   "section": "Proposisi 3.4–3.5 — Ruang logis dan pikiran",
+   "english": "3.5 Das angewandte, gedachte Satzzeichen ist der Gedanke.",
+   "indonesian": "3.5 Tanda proposisi yang digunakan, yang dipikirkan, adalah pikiran."
+  }
+ ],
+ "syarah": {
+  "global_meaning": "Proposisi 3 adalah jembatan dari dunia dan fakta menuju bahasa. Setelah Proposisi 1–2 menetapkan dunia sebagai keseluruhan fakta dan gambaran sebagai model kemungkinan keadaan hal, Wittgenstein kini mengatakan pikiran adalah gambaran logis fakta-fakta (3). Pikiran bukan bayangan batin yang bebas: apa yang dapat dipikirkan adalah apa yang mungkin secara logis (3.02), dan yang taklogis tidak dapat dipikirkan sama sekali (3.03–3.032). Dalam proposisi (Satz), pikiran menjadi dapat ditangkap indra melalui tanda proposisi (3.1–3.12). Tanda itu sendiri adalah fakta yang terartikulasi, bukan tumpukan kata (3.14–3.142): susunan unsurnya yang mengatakan bagaimana benda-benda berhubungan, seperti letak meja, kursi, dan buku dalam model ruang (3.1431–3.1432). Analisis lengkap berakhir pada nama-nama sederhana yang mewakili objek (3.2–3.221), dengan tuntutan makna yang tertentu (3.23) dan satu analisis lengkap (3.25). Namun nama hanya mempunyai rujukan dalam konteks proposisi, dan hanya proposisi yang mempunyai makna (3.3). Dari sini Wittgenstein membedakan tanda yang lahiriah dari simbol yang bekerja dalam penggunaan bermakna (3.32–3.328), menuntut bahasa tanda yang mematuhi sintaksis logis agar kekeliruan bahasa sehari-hari — kata »adalah« yang berfungsi ganda, misalnya — tidak melahirkan masalah filsafat semu (3.323–3.325). Kritiknya kepada Frege dan Russell bersifat teknis: sintaksis logis tidak boleh bergantung pada rujukan tanda, dan dari sinilah ia menyerang Theory of types Russell serta paradoksnya (3.33–3.333). Unit ditutup dengan gagasan ruang logis: setiap proposisi bermakna menentukan satu tempat, tetapi sekaligus mengandaikan seluruh ruang kemungkinan (3.4–3.42),  dan tanda proposisi yang digunakan serta dipikirkan adalah pikiran itu sendiri (3.5). Perlu dicatat urutan penomoran desimalnya: anak proposisi bukan bab baru, melainkan penjabaran bertingkat dari proposisi induknya, sehingga 3.1432 memperdalam 3.1431, yang memperdalam 3.14, dan seterusnya sampai kembali ke 3. Membaca unit ini dengan mengikuti tangga nomor itu membantu melihat mana tesis utama dan mana penjelasan, contoh, atau bantahan terhadap Frege dan Russell. Ketegangan yang menggerakkan seluruh unit adalah antara yang sewenang-wenang dan yang niscaya: tanda dan notasi dipilih bebas, tetapi begitu pilihan dibuat, kemungkinan susunan dan akibat logisnya tidak lagi bebas (3.342–3.344).",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Das logische Bild der Tatsachen",
+    "heading": "Gambaran logis fakta-fakta",
+    "explanation": "Bild di sini bukan foto atau citra mental, melainkan model yang unsur-unsurnya berkorespondensi dengan objek dan susunannya menunjukkan kemungkinan keadaan hal. Kata logische menegaskan yang bersama antara gambaran dan yang digambarkan adalah bentuk logis, bukan kemiripan rupa."
+   },
+   {
+    "arabic_phrase": "Der Satz ist artikuliert.",
+    "heading": "Proposisi terartikulasi.",
+    "explanation": "Proposisi mempunyai sendi-sendi: unsur-unsurnya berhubungan dengan cara tertentu dan hubungan itulah yang bermakna. Karena itu proposisi bukan campuran kata, sebagaimana tema musik bukan campuran nada lepas (3.141)."
+   },
+   {
+    "arabic_phrase": "Nur der Satz hat Sinn",
+    "heading": "Hanya proposisi yang mempunyai makna",
+    "explanation": "Ini prinsip konteks Wittgenstein: nama tidak berdiri sendiri bermakna penuh, melainkan hanya dalam proposisi. Pembedaan Sinn (makna proposisi) dan Bedeutung (rujukan nama) menjaga agar nama tidak diperlakukan seperti proposisi kecil."
+   },
+   {
+    "arabic_phrase": "muß man auf den sinnvollen Gebrauch achten",
+    "heading": "Orang harus memperhatikan penggunaan yang bermakna",
+    "explanation": "Tanda lahiriah yang sama dapat menjadi simbol berbeda. Untuk tahu simbol apa yang bekerja, lihat penggunaannya dalam proposisi bermakna (3.326), bukan bentuk huruf atau bunyinya semata."
+   },
+   {
+    "arabic_phrase": "Der Satz bestimmt einen Ort im logischen Raum",
+    "heading": "Proposisi menentukan suatu tempat dalam ruang logis",
+    "explanation": "Setiap proposisi menandai satu kemungkinan di antara seluruh kemungkinan yang dibuka bentuk logisnya. Negasi dan gabungan logis tidak menambah ruang baru; kerangka logisnya sudah diberikan bersama proposisi (3.42)."
+   },
+   {
+    "arabic_phrase": "Das angewandte, gedachte Satzzeichen ist der Gedanke",
+    "heading": "Tanda proposisi yang digunakan, yang dipikirkan, adalah pikiran",
+    "explanation": "Penutup unit mengikat kembali awalnya: pikiran bukan benda batin terpisah di belakang tanda, melainkan tanda proposisi yang sungguh digunakan dalam hubungan projektifnya dengan dunia (3.5, bandingkan 3.12)."
+   }
+  ],
+  "benefits": [
+   "Membedakan makna proposisi (Sinn) dari rujukan nama (Bedeutung).",
+   "Melihat proposisi sebagai susunan terartikulasi, bukan tumpukan kata.",
+   "Menguji apakah suatu kalimat sungguh menggambarkan kemungkinan keadaan hal.",
+   "Mengenali kata berfungsi ganda, seperti »adalah«, sebagai sumber kekeliruan.",
+   "Memahami mengapa analisis menuntut nama sederhana dan makna tertentu.",
+   "Membaca kritik kepada Frege dan Russell sebagai soal sintaksis logis.",
+   "Mengaitkan pikiran, tanda, dan ruang kemungkinan logis dalam satu kerangka."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini melatih kebiasaan memeriksa kalimat sebelum memperdebatkannya. Di media sosial, slogan sering terdengar dalam tetapi tidak jelas keadaan apa yang digambarkannya, kata apa yang berfungsi ganda, dan bagian mana yang hanya nama tanpa proposisi. Bertanya »kemungkinan apa yang dinyatakan kalimat ini, dan bagaimana kita tahu benar atau salahnya?« adalah latihan Tractatus yang praktis. Kebiasaan yang sama berguna dalam menulis esai, membaca berita, dan berdiskusi: susun unsur kalimat dengan jelas, definisikan istilah yang kabur, dan jangan mengira bunyi yang meyakinkan sama dengan makna yang tertentu."
+  ],
+  "misconceptions": "Beberapa pagar perlu dijaga. Pertama, Tractatus bukan manual mistik: gambaran, nama, dan sintaksis logis di unit ini adalah teori bahasa yang ketat, dan pembicaraan tentang yang tak terkatakan baru memperoleh tempatnya lewat keseluruhan buku, termasuk tangga 6.54 yang akhirnya harus dibuang pembaca. Kedua, Wittgenstein awal dalam Tractatus berbeda dari Wittgenstein akhir dalam Philosophical Investigations, yang kelak mengkritik teori gambaran dan nama sederhana ini; jangan mencampur keduanya. Ketiga, Satz berarti proposisi sekaligus kalimat; terjemahan memilih »proposisi« untuk menekankan satuan bermakna, bukan sekadar deretan kata gramatikal. Keempat, nama dalam 3.202 bukan kata benda biasa dalam bahasa sehari-hari, melainkan tanda sederhana hasil analisis lengkap. Kelima, kritik kepada Russell dan Frege adalah kritik dalam konteks logika zamannya — soal Theory of types, Begriffsschrift, dan paradoks — bukan penolakan menyeluruh atas karya mereka. Terakhir, »ruang logis« dan »proyeksi« adalah istilah teknis teori ini, bukan klaim tentang ruang fisik atau proses psikologis di kepala pembicara; membacanya sebagai metafora bebas akan mengaburkan ketepatan yang justru dituntut Wittgenstein dari bahasa tanda yang baik.",
+  "references": [
+   "Stanford Encyclopedia of Philosophy, »Wittgenstein's Logical Atomism« — https://plato.stanford.edu/archives/spr2020/entries/wittgenstein-atomism/ (dicek web untuk nama, objek, dan analisis).",
+   "The Ludwig Wittgenstein Project, Tractatus Logico-Philosophicus — https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_PDF (dicek web untuk penomoran dan konteks proposisi 3)."
+  ]
+ },
+ "glossary": [
+  {
+   "term": "Satz",
+   "definition": "Proposisi; juga berarti kalimat. Di sini dipilih »proposisi«: satuan bermakna yang menggambarkan kemungkinan keadaan hal, bukan sekadar deretan kata."
+  },
+  {
+   "term": "Sachverhalt",
+   "definition": "Keadaan hal; gabungan objek-objek yang mungkin terjadi, yang digambarkan proposisi elementer."
+  },
+  {
+   "term": "Sachlage",
+   "definition": "Keadaan/situasi; keadaan yang dipikirkan atau diproyeksikan proposisi, lebih umum daripada Sachverhalt."
+  },
+  {
+   "term": "Tatsache",
+   "definition": "Fakta; apa yang sungguh terjadi, yaitu beradanya keadaan-keadaan hal."
+  },
+  {
+   "term": "Bild",
+   "definition": "Gambaran; model yang unsur dan susunannya berkorespondensi dengan objek dan kemungkinan keadaannya, bukan foto atau citra mental."
+  },
+  {
+   "term": "Sinn",
+   "definition": "Makna; milik proposisi, yaitu kemungkinan keadaan yang ditunjukkannya."
+  },
+  {
+   "term": "Bedeutung",
+   "definition": "Rujukan; milik nama, yaitu objek yang diwakilinya dalam proposisi."
+  },
+  {
+   "term": "Satzzeichen",
+   "definition": "Tanda proposisi; tanda yang dapat ditangkap indra yang dengannya pikiran diungkapkan, dalam hubungan projektif dengan dunia."
+  },
+  {
+   "term": "Urzeichen",
+   "definition": "Tanda asal; nama sederhana yang tidak dapat diuraikan lebih lanjut oleh definisi."
+  },
+  {
+   "term": "logischer Raum",
+   "definition": "Ruang logis; keseluruhan kemungkinan yang dibuka bentuk logis, tempat setiap proposisi menentukan satu tempat."
+  },
+  {
+   "term": "zeigen / sagen",
+   "definition": "Menunjukkan / mengatakan; yang ditunjukkan penggunaan dan bentuk tidak selalu dapat dikatakan dalam proposisi (3.262)."
+  },
+  {
+   "term": "Unsinn",
+   "definition": "Omong kosong/tak bermakna; dalam unit ini muncul sebagai unsinnig pada 3.24 untuk proposisi tentang kompleks yang tidak ada — yang menurut Wittgenstein semata-mata salah, bukan tak bermakna."
+  }
+ ],
+ "reflection_questions": [
+  "Mengapa hanya proposisi yang mempunyai makna, sedangkan nama hanya mempunyai rujukan dalam konteks proposisi (3.3)?",
+  "Apa beda tanda dan simbol, dan mengapa penggunaan bermakna menentukan simbol apa yang bekerja (3.32–3.327)?",
+  "Berikan contoh kata berfungsi ganda dalam bahasa Indonesia sehari-hari seperti »adalah« pada 3.323, dan tunjukkan kekeliruan yang dapat timbul.",
+  "Mengapa proposisi tentang kompleks yang tidak ada semata-mata salah, bukan omong kosong (3.24)?",
+  "Apa arti proposisi menentukan satu tempat dalam ruang logis tetapi sekaligus mengandaikan seluruh ruang itu (3.4–3.42)?"
+ ],
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman Logisch-philosophische Abhandlung (1921; Wittgenstein wafat 1951) sebagaimana disediakan sumber proyek dari cetakan Suhrkamp melalui archive.org; terjemahan Inggris Ogden tidak dipakai dan tidak direproduksi. Field german dipertahankan persis dari unit-2-source.json, termasuk OCR yang memotong kata di akhir baris (misalnya Ge/danke pada TRA-2.01–02, angeb-/bare pada 3.251), nomor halaman sumber 19–30 yang berdiri sebagai paragraf tersendiri, serta »2J« dan »3i« yang terbaca dari nomor halaman 25 dan 31. Nomor proposisi janggal dipertahankan apa adanya dan tidak dikarang: »3.2x« (dalam urutan sesudah 3.203), »3.2j1«, »3.3 1«, dan »3.3ij«; nomor-nomor »3 - 341 *« sampai »3 - 344 1« (TRA-2.110–115) tampak tergeser ke margin oleh OCR sementara teksnya menyusul pada paragraf berikutnya, sehingga terjemahan mempertahankannya sebagai paragraf nomor saja. Rumus dipertahankan apa adanya: aRb, F (fx), F(F(fx)), bentuk OCR »cp(fx)«, »i})(cp(fx))«, »( 3 cp):F(cpu) .ijni = Fu«, serta »~p« dan »pvq«; huruf Yunani dan simbol kuantor pada bagian itu tidak direkonstruksi karena OCR sumber janggal. Istilah dikunci: Satz proposisi (juga berarti kalimat, dicatat di glosarium), Sachverhalt keadaan hal, Sachlage keadaan, Tatsache fakta, Bild gambaran, Sinn makna, Bedeutung rujukan, zeigen menunjukkan, sagen mengatakan, Unsinn omong kosong/tak bermakna, Schweigen diam (belum muncul di unit ini). Kolasi cetakan fisik 1921 belum dilakukan. Label: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek.",
+  "Catatan audit Ren: paragraf nomor halaman sumber dibuang dari teks bacaan; glyph nomor proposisi yang rusak oleh OCR dinormalkan menurut urutan/konteks (antara lain 3.21, 3.251, 3.31, 3.315, 4.015, 4.05, 4.1122, 4.115, 4.121, 4.42, 6.001, 6.002, 6.01, 6.125, 6.1251, 6.32, 6.35, 6.36111, 6.37, 6.373, 6.45, 6.52); kalimat akhir 5.641 yang tersesat di awal unit 5 dipindahkan kembali ke 5.641 di unit 4; pergeseran sejajar terjemahan pada 5.523–5.5261 diluruskan; catatan kaki proposisi 1 dipindahkan ke sesudah proposisi 1; keterangan meta dalam kurung siku pada teks bacaan unit 1 dibuang (isi kejanggalannya tetap dicatat di sini). Pemenggalan kata dan fragmen rumus OCR yang tersisa tidak dikarang ulang; kolasi cetakan fisik 1921 masih terbuka."
+ ],
+ "range": {
+  "sections": [
+   "Proposisi 3 — Pikiran sebagai gambaran logis",
+   "Proposisi 3.1 — Tanda proposisi dan proyeksi",
+   "Proposisi 3.2 — Nama, objek, dan analisis",
+   "Proposisi 3.3 — Ungkapan, simbol, dan sintaksis logis",
+   "Proposisi 3.4–3.5 — Ruang logis dan pikiran"
+  ],
+  "first_paragraph_id": "TRA-2.01",
+  "last_paragraph_id": "TRA-2.121",
+  "paragraph_count": 121,
+  "opening_indonesian": "3 Gambaran logis fakta-fakta adalah pi-",
+  "closing_indonesian": "3.5 Tanda proposisi yang digunakan, yang dipikirkan, adalah pikiran."
+ },
+ "source": {
+  "name": "Logisch-philosophische Abhandlung (1921), teks Jerman asli Wittgenstein melalui archive.org wittgenstein_logisch_philosophische_abhandlung (cetakan Suhrkamp menurut catatan paket, matan sama)",
+  "url": "https://archive.org/details/wittgenstein_logisch_philosophische_abhandlung",
+  "text_url": "",
+  "note": "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar Wittgenstein (Wina, 1918), catatan kaki proposisi 1, dan seluruh proposisi 1–7 sampai kalimat penutup proposisi 7. Yang tidak dimuat ialah pengantar Bertrand Russell untuk edisi Inggris 1922 dan terjemahan Inggris Ogden/Ramsey. Teks Jerman sumber berupa hasil OCR cetakan modern: nomor halaman sumber telah dibuang pada audit, glyph nomor proposisi yang rusak dinormalkan, tetapi pemenggalan kata akhir baris serta sebagian rumus, skema W/F, dan diagram kebenaran masih janggal sebagaimana sumber dan dinyatakan terbuka; kolasi cetakan fisik 1921 belum dilakukan."
+ },
+ "source_name": "Logisch-philosophische Abhandlung (1921), teks Jerman asli Wittgenstein melalui archive.org wittgenstein_logisch_philosophische_abhandlung (cetakan Suhrkamp menurut catatan paket, matan sama)",
+ "source_url": "https://archive.org/details/wittgenstein_logisch_philosophische_abhandlung",
+ "colophon": "Teks dasar Jerman Logisch-philosophische Abhandlung (1921) karya Ludwig Wittgenstein melalui archive.org wittgenstein_logisch_philosophische_abhandlung. Terjemahan Indonesia dibuat baru langsung dari Jerman; terjemahan Inggris Ogden/Ramsey 1922 dan pengantar Russell tidak dipakai. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar Wittgenstein (Wina, 1918), catatan kaki proposisi 1, dan seluruh proposisi 1–7 sampai kalimat penutup proposisi 7. Yang tidak dimuat ialah pengantar Bertrand Russell untuk edisi Inggris 1922 dan terjemahan Inggris Ogden/Ramsey. Teks Jerman sumber berupa hasil OCR cetakan modern: nomor halaman sumber telah dibuang pada audit, glyph nomor proposisi yang rusak dinormalkan, tetapi pemenggalan kata akhir baris serta sebagian rumus, skema W/F, dan diagram kebenaran masih janggal sebagaimana sumber dan dinyatakan terbuka; kolasi cetakan fisik 1921 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek.",
+ "rights_status": "Teks Jerman Ludwig Wittgenstein (1889–1951, wafat 29 April 1951; Logisch-philosophische Abhandlung terbit 1921) bebas hak cipta di Indonesia: masa hidup+70 berakhir akhir 2021, bebas sejak 1 Januari 2022. Terjemahan Indonesia dan syarah adalah tulisan baru proyek langsung dari teks Jerman itu. Terjemahan Inggris 1922 yang dikreditkan kepada C. K. Ogden (1889–1957; pekerjaan penerjemahan terutama F. P. Ramsey, 1903–1930) tidak dipakai dan tidak direproduksi; pengantar Bertrand Russell (1872–1970) untuk edisi 1922 tidak dimuat. Edisi/komentar modern tidak disalin.",
+ "status": "Dapat dibaca",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "translation_license": "Menunggu keputusan proyek",
+ "mode_key": "pkt-tractatus-logico-philosophicus-mode",
+ "done_key": "pkt-tractatus-unit-2-done",
+ "meta_description": "Tractatus Logico-Philosophicus Ludwig Wittgenstein Unit 2 — Proposisi 3 — Pikiran, Tanda Proposisi, dan Nama — terjemahan Indonesia baru dari teks Jerman asli Logisch-philosophische Abhandlung (1921), berdampingan teks Jerman.",
+ "division_note": "Unit 2 — Proposisi 3 — Pikiran, Tanda Proposisi, dan Nama: 121 paragraf sejajar Jerman–Indonesia 1:1 (TRA-2.01–TRA-2.121); pembagian unit usulan pola pengerjaan, bukan pembagian resmi pengarang.",
+ "quality": {
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "independent_human_editor_review": false,
+  "note": "Belum melalui editor manusia independen."
+ },
+ "project_intro": "Ludwig Wittgenstein (1889–1951) adalah filsuf Austria yang belajar logika di Cambridge, antara lain bersama Bertrand Russell, dan menulis catatan-catatan yang menjadi Tractatus selama Perang Dunia I; Kata Pengantar unit ini bertarikh Wina, 1918. Teks Jerman Logisch-philosophische Abhandlung terbit pada 1921; edisi Inggris 1922 dikenal sebagai Tractatus Logico-Philosophicus. Proyek ini menerjemahkan langsung dari Jerman asli dan tidak memakai terjemahan Inggris Ogden, agar istilah kunci seperti Satz, Sachverhalt, Tatsache, dan Bild dapat ditimbang dari kata Jermannya sendiri. Buku ini sangat ringkas dan tersusun sebagai proposisi-proposisi bernomor desimal: nomor menunjukkan bobot logis dan kedudukan catatan terhadap proposisi induknya, sebagaimana dijelaskan catatan kaki dalam unit ini. Karena itu pembaca diminta membaca perlahan, nomor demi nomor, bukan mengejar ringkasan. Wittgenstein awal dalam Tractatus juga harus dibedakan dari Wittgenstein akhir yang kelak mengkritik banyak gagasan bukunya sendiri; unit-unit proyek ini mengikuti teks 1921 apa adanya, dengan pagar tafsir pada syarah, bukan mencampurnya dengan karya kemudian. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar Wittgenstein (Wina, 1918), catatan kaki proposisi 1, dan seluruh proposisi 1–7 sampai kalimat penutup proposisi 7. Yang tidak dimuat ialah pengantar Bertrand Russell untuk edisi Inggris 1922 dan terjemahan Inggris Ogden/Ramsey. Teks Jerman sumber berupa hasil OCR cetakan modern: nomor halaman sumber telah dibuang pada audit, glyph nomor proposisi yang rusak dinormalkan, tetapi pemenggalan kata akhir baris serta sebagian rumus, skema W/F, dan diagram kebenaran masih janggal sebagaimana sumber dan dinyatakan terbuka; kolasi cetakan fisik 1921 belum dilakukan. Teks Jerman Ludwig Wittgenstein (1889–1951, wafat 29 April 1951; Logisch-philosophische Abhandlung terbit 1921) bebas hak cipta di Indonesia: masa hidup+70 berakhir akhir 2021, bebas sejak 1 Januari 2022. Terjemahan Indonesia dan syarah adalah tulisan baru proyek langsung dari teks Jerman itu. Terjemahan Inggris 1922 yang dikreditkan kepada C. K. Ogden (1889–1957; pekerjaan penerjemahan terutama F. P. Ramsey, 1903–1930) tidak dipakai dan tidak direproduksi; pengantar Bertrand Russell (1872–1970) untuk edisi 1922 tidak dimuat. Edisi/komentar modern tidak disalin. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek."
+}

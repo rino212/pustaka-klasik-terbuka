@@ -1,0 +1,424 @@
+{
+ "id": "relativity-einstein-unit-6",
+ "slug": "relativity-einstein-unit-6",
+ "page_slug": "relativity-einstein-unit-6",
+ "number": 6,
+ "id_number": 6,
+ "sort_order": 6,
+ "title_id": "Unit 6 — Bagian Kedua § 18–21 — Prinsip Umum, Medan Gravitasi, dan Kotak yang Dipercepat",
+ "title_original": "Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich)",
+ "kicker_label": "Unit 6 — Bagian Kedua § 18–21 — Prinsip Umum, Medan Gravitasi, dan Kotak yang Dipercepat",
+ "nav_label": "Unit 6 — Bagian Kedua § 18–21 — Prinsip Umum, Medan Gravitasi, dan Kotak yang Dipercepat",
+ "toc_label": "Unit 6 — Bagian Kedua § 18–21 — Prinsip Umum, Medan Gravitasi, dan Kotak yang Dipercepat",
+ "collection": "Klasik Dunia",
+ "author_name": "Albert Einstein",
+ "book_id": "relativity-einstein",
+ "book_slug": "relativity-einstein",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman edisi 1917 (Project Gutenberg #77850)"
+ },
+ "intro": "Bagian Kedua dibuka dengan pertanyaan yang menggerakkan seluruh relativitas umum: mengapa hanya benda acuan Galilei yang bergerak lurus beraturan yang diistimewakan? Einstein membedakan gerak relatif yang sudah jelas sejak lama dari prinsip relativitas yang jauh lebih kuat, lalu merumuskan prinsip umum bahwa semua benda acuan, apa pun keadaan geraknya, setara untuk merumuskan hukum alam. Gravitasi kemudian dipahami melalui medan, bukan aksi seketika jarak jauh, dan kesamaan massa berat dengan massa lembam—yang dalam mekanika lama hanya dicatat—menjadi kunci. Kotak lapang yang ditarik dipercepat di ruang kosong memperlihatkan pengamat di dalamnya berhak menafsirkan keadaannya sebagai diam dalam medan berat; dari situlah perluasan prinsip relativitas memperoleh argumen kuatnya, tanpa berarti setiap medan gravitasi dapat dihilangkan dengan memilih acuan lain. Unit ditutup dengan kegelisahan Newton dan Mach atas pengistimewaan sistem acuan tertentu. Pagar baca: relativitas di sini adalah teori fisika tentang hukum alam, gerak, ruang, waktu, dan gravitasi; ia bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif atau semua pendapat sama benar. Edisi Jerman 1917 yang menjadi sumber belum memuat lampiran-lampiran kosmologi dan tambahan edisi-edisi kemudian, jadi tambahan itu tidak disisipkan ke dalam teks. Kolasi terhadap cetakan fisik 1917 belum dilakukan. Pagar baca: ini penjelasan populer Einstein tahun 1916/1917, dokumen sejarah sains, bukan klaim fisika mutakhir. Relativitas di sini adalah teori fisika tentang hukum alam, ruang, waktu, dan gravitasi — bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif. Angka dan kesimpulan teks (mis. kelengkungan cahaya 1,7 detik busur dan pergeseran perihelion Merkurius 43 detik busur per abad) adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya seperti alam semesta mengembang, gelombang gravitasi, lubang hitam, dan pemakaian jam atom/GPS; baca dengan buku fisika modern untuk pemahaman sekarang.",
+ "paragraphs": [
+  {
+   "id": "EIN-6.01",
+   "section": "Bagian Kedua",
+   "english": "Zweiter Teil.",
+   "indonesian": "Bagian Kedua."
+  },
+  {
+   "id": "EIN-6.02",
+   "section": "Bagian Kedua",
+   "english": "Über die allgemeine Relativitätstheorie.",
+   "indonesian": "Tentang Teori Relativitas Umum."
+  },
+  {
+   "id": "EIN-6.03",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "§ 18. Spezielles und allgemeines Relativitätsprinzip.",
+   "indonesian": "§ 18. Prinsip relativitas khusus dan umum."
+  },
+  {
+   "id": "EIN-6.04",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Die Grundthese, um welche sich alle bisherigen Ausführungen drehten, war das +spezielle+ Relativitätsprinzip, d. h. das Prinzip von der physikalischen Relativität aller +gleichförmigen+ Bewegung. Analysieren wir noch einmal genau seinen Inhalt!",
+   "indonesian": "Tesis dasar, yang menjadi poros semua uraian hingga kini, adalah prinsip relativitas khusus, yaitu prinsip relativitas fisis semua gerak beraturan. Marilah kita menganalisis sekali lagi dengan tepat isinya!"
+  },
+  {
+   "id": "EIN-6.05",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Daß jegliche Bewegung ihrem Begriff nach nur als +relative+ Bewegung gedacht werden muß, war zu allen Zeiten einleuchtend. Bei unserem viel benutzten Beispiel vom Bahndamm und vom Eisenbahnwagen kann z. B. die Tatsache der hier stattfindenden Bewegung mit gleichem Rechte in den beiden Formen ausgesprochen werden:",
+   "indonesian": "Bahwa setiap gerak menurut pengertiannya hanya harus dipikirkan sebagai gerak relatif, pada segala zaman sudah jelas. Pada contoh kita yang banyak dipakai tentang tanggul rel dan gerbong kereta api, misalnya fakta gerak yang berlangsung di sini dapat dinyatakan dengan hak yang sama dalam dua bentuk:"
+  },
+  {
+   "id": "EIN-6.06",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "a) Der Wagen bewegt sich relativ zum Bahndamm,",
+   "indonesian": "a) Gerbong bergerak relatif terhadap tanggul rel,"
+  },
+  {
+   "id": "EIN-6.07",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "b) Der Bahndamm bewegt sich relativ zum Wagen.",
+   "indonesian": "b) Tanggul rel bergerak relatif terhadap gerbong."
+  },
+  {
+   "id": "EIN-6.08",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Im Falle a) dient bei dieser Aussage der Bahndamm, im Falle b) der Wagen als Bezugskörper. Bei der bloßen Feststellung bzw. Beschreibung der Bewegung ist es prinzipiell gleichgültig, auf was für einen Bezugskörper man die Bewegung bezieht. Dies ist, wie gesagt, selbstverständlich und darf nicht mit der viel weitergehenden Aussage verwechselt werden, welche wir „Relativitätsprinzip“ genannt und unseren Untersuchungen zugrunde gelegt haben.",
+   "indonesian": "Dalam kasus a) pada pernyataan ini tanggul rel, dalam kasus b) gerbong berfungsi sebagai benda acuan. Pada penetapan belaka atau penggambaran gerak, secara prinsipil tidak penting terhadap benda acuan apa gerak itu dihubungkan. Ini, sebagaimana dikatakan, sudah jelas dengan sendirinya dan tidak boleh dicampuradukkan dengan pernyataan yang jauh lebih luas, yang kita sebut “prinsip relativitas” dan kita jadikan landasan penelitian-penelitian kita."
+  },
+  {
+   "id": "EIN-6.09",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Das von uns benutzte Prinzip behauptet nicht nur, daß man für die Beschreibung jeglichen Geschehens ebensowohl den Wagen wie den Bahndamm als Bezugskörper wählen könne (denn auch dies ist selbstverständlich). Unser Prinzip behauptet vielmehr: Formuliert man die allgemeinen Naturgesetze, wie sie sich aus der Erfahrung ergeben, indem man sich",
+   "indonesian": "Prinsip yang kita pakai tidak hanya menyatakan bahwa untuk menggambarkan kejadian apa pun orang dapat memilih gerbong sama baiknya dengan tanggul rel sebagai benda acuan (sebab ini juga sudah jelas dengan sendirinya). Prinsip kita lebih menyatakan: Jika hukum-hukum alam umum, sebagaimana diperoleh dari pengalaman, dirumuskan dengan memakai"
+  },
+  {
+   "id": "EIN-6.10",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "a) des Bahndammes als Bezugskörpers bedient,",
+   "indonesian": "a) tanggul rel sebagai benda acuan,"
+  },
+  {
+   "id": "EIN-6.11",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "b) des Wagens als Bezugskörpers bedient,",
+   "indonesian": "b) gerbong sebagai benda acuan,"
+  },
+  {
+   "id": "EIN-6.12",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "so lauten diese allgemeinen Naturgesetze (z. B. die Gesetze der Mechanik oder das Gesetz der Lichtausbreitung im Vakuum) genau gleich in beiden Fällen. Man kann das auch so ausdrücken: Für die +physikalische+ Beschreibung der Naturvorgänge ist keiner der Bezugskörper _K_, _K′_ vor dem anderen ausgezeichnet. Diese letztere Aussage muß nicht a priori notwendig zutreffen wie die erstere; sie ist nicht in den Begriffen „Bewegung“ und „Bezugskörper“ enthalten und aus ihnen ableitbar, sondern über ihre Richtigkeit oder Unrichtigkeit kann nur die +Erfahrung+ entscheiden.",
+   "indonesian": "maka hukum-hukum alam umum ini (misalnya hukum-hukum mekanika atau hukum rambat cahaya dalam vakum) berbunyi tepat sama dalam kedua kasus. Orang dapat juga menyatakannya demikian: Untuk penggambaran fisis proses-proses alam tidak ada benda acuan K, K′ yang teristimewa di atas yang lain. Pernyataan terakhir ini tidak harus berlaku niscaya secara a priori seperti pernyataan pertama; ia tidak terkandung dalam pengertian-pengertian “gerak” dan “benda acuan” dan tidak dapat diturunkan darinya, melainkan tentang benar atau salahnya hanya pengalaman yang dapat memutuskan."
+  },
+  {
+   "id": "EIN-6.13",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Wir haben nun aber bisher keineswegs die Gleichwertigkeit aller Bezugskörper _K_ mit Bezug auf die Formulierung der Naturgesetze behauptet. Unser Weg war vielmehr folgender. Wir gingen zunächst von der Annahme aus, daß es einen Bezugskörper _K_ von solchem Bewegungszustande gebe, daß relativ zu ihm der +Galilei+sche Grundsatz gilt: Ein sich selbst überlassener, von allen übrigen hinlänglich entfernter Massenpunkt bewegt sich gleichförmig und geradlinig. Auf _K_ (+Galilei+scher Bezugskörper) bezogen sollten die Naturgesetze möglichst einfache sein. Außer _K_ sollten aber alle diejenigen Bezugskörper _K′_ in diesem Sinne bevorzugt und mit _K_ für die Formulierung der Naturgesetze genau gleichwertig sein, welche relativ zu _K_ eine +geradlinig gleichförmige, rotationsfreie Bewegung+ ausführen; alle diese Bezugskörper werden als +Galilei+sche Bezugskörper angesehen. Nur für diese Bezugskörper wurde die Gültigkeit des Relativitätsprinzips angenommen, für andere (anders bewegte) nicht. In diesem Sinne sprechen wir vom +speziellen+ Relativitätsprinzip bzw. spezieller Relativitätstheorie.",
+   "indonesian": "Namun hingga kini kita sama sekali belum menyatakan kesetaraan semua benda acuan K berkenaan dengan perumusan hukum-hukum alam. Jalan kita lebih adalah sebagai berikut. Kita mula-mula berangkat dari asumsi bahwa ada benda acuan K dengan keadaan gerak sedemikian rupa sehingga relatif terhadapnya berlaku prinsip dasar Galilei: Suatu titik massa yang dibiarkan pada dirinya sendiri, cukup jauh dari semua titik lain, bergerak beraturan dan lurus. Dihubungkan dengan K (benda acuan Galilei) hukum-hukum alam seharusnya sesederhana mungkin. Namun selain K, semua benda acuan K′ yang relatif terhadap K melaksanakan gerak lurus beraturan, bebas rotasi, seharusnya dalam arti ini diistimewakan dan tepat setara dengan K untuk perumusan hukum-hukum alam; semua benda acuan ini dipandang sebagai benda acuan Galilei. Hanya untuk benda-benda acuan ini keberlakuan prinsip relativitas diasumsikan, untuk yang lain (yang bergerak lain) tidak. Dalam arti ini kita berbicara tentang prinsip relativitas khusus atau teori relativitas khusus."
+  },
+  {
+   "id": "EIN-6.14",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Im Gegensatz hierzu wollen wir unter „allgemeinem Relativitätsprinzip“ die Behauptung verstehen: Alle Bezugskörper _K_, _K′_ usw. sind für die Naturbeschreibung (Formulierung der allgemeinen Naturgesetze) gleichwertig, welches auch deren Bewegungszustand sein mag. Es sei aber gleich bemerkt, daß diese Formulierung später durch eine abstraktere ersetzt werden muß aus Gründen, die erst später zutage treten werden.",
+   "indonesian": "Berlawanan dengan ini, yang kita maksud dengan “prinsip relativitas umum” adalah pernyataan: Semua benda acuan K, K′ dan seterusnya setara untuk penggambaran alam (perumusan hukum-hukum alam umum), apa pun keadaan geraknya. Namun segera dicatat bahwa perumusan ini kemudian harus diganti dengan perumusan yang lebih abstrak karena alasan-alasan yang baru akan tampak kemudian."
+  },
+  {
+   "id": "EIN-6.15",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Nachdem sich die Einführung des speziellen Relativitätsprinzips bewährt hat, muß es jedem nach Verallgemeinerung strebenden Geiste verlockend erscheinen, den Schritt zum allgemeinen Relativitätsprinzip zu wagen. Aber eine einfache, scheinbar ganz zuverlässige Betrachtung läßt einen solchen Versuch zunächst aussichtslos erscheinen. Der Leser denke sich in den schon so oft betrachteten, gleichförmig fahrenden Eisenbahnwagen versetzt. Solange der Wagen gleichförmig fährt, ist für den Insassen nichts vom Fahren des Wagens zu merken. Daher kommt es auch, daß der Insasse den Tatbestand ohne inneres Widerstreben dahin deuten kann, daß der Wagen ruhe, der Bahndamm aber bewegt sei. Diese Interpretation ist übrigens nach dem speziellen Relativitätsprinzip auch physikalisch ganz berechtigt.",
+   "indonesian": "Setelah pengenalan prinsip relativitas khusus terbukti berhasil, bagi setiap pikiran yang berjuang menuju perumuman harus menggoda untuk memberanikan diri mengambil langkah ke prinsip relativitas umum. Namun suatu pertimbangan sederhana, yang tampaknya sepenuhnya dapat dipercaya, membuat usaha semacam itu mula-mula tampak tanpa harapan. Pembaca bayangkan dirinya dipindahkan ke gerbong kereta api yang berjalan beraturan, yang sudah begitu sering ditinjau. Selama gerbong berjalan beraturan, bagi penumpangnya tidak ada yang terasa dari perjalanan gerbong. Karena itu pula penumpang dapat menafsirkan fakta itu tanpa perlawanan batin sedemikian rupa bahwa gerbong diam, tetapi tanggul rel bergerak. Penafsiran ini, lagi pula, menurut prinsip relativitas khusus juga sepenuhnya dibenarkan secara fisis."
+  },
+  {
+   "id": "EIN-6.16",
+   "section": "§ 18. Prinsip relativitas khusus dan umum",
+   "english": "Wird nun aber die Bewegung des Wagens etwa dadurch in eine ungleichförmige verwandelt, daß der Wagen kräftig gebremst wird, so erhält der Insasse einen entsprechend kräftigen Ruck nach vorne. Die beschleunigte Bewegung des Wagens äußert sich in dem mechanischen Verhalten der Körper relativ zu ihm; das mechanische Verhalten ist ein anderes als im vorhin betrachteten Falle, und es erscheint deshalb ausgeschlossen zu sein, daß relativ zum ungleichförmig bewegten Wagen die gleichen mechanischen Gesetze gelten, wie relativ zum ruhenden bzw. gleichförmig bewegten Wagen. Jedenfalls ist klar, daß relativ zum ungleichförmig bewegten Wagen der +Galilei+sche Grundsatz nicht gilt. Wir fühlen uns daher zunächst genötigt, entgegen dem allgemeinen Relativitätsprinzip der ungleichförmigen Bewegung eine Art absolute physikalische Realität zuzusprechen. Im folgenden werden wir aber bald sehen, daß dieser Schluß nicht stichhaltig ist.",
+   "indonesian": "Namun jika gerak gerbong diubah menjadi gerak tidak beraturan, misalnya dengan gerbong direm kuat-kuat, penumpang menerima sentakan yang sama kuatnya ke depan. Gerak dipercepat gerbong menyatakan diri dalam perilaku mekanis benda-benda relatif terhadapnya; perilaku mekanis itu lain daripada dalam kasus yang ditinjau sebelumnya, dan karena itu tampaknya mustahil bahwa relatif terhadap gerbong yang bergerak tidak beraturan berlaku hukum-hukum mekanis yang sama seperti relatif terhadap gerbong yang diam atau bergerak beraturan. Bagaimanapun jelas bahwa relatif terhadap gerbong yang bergerak tidak beraturan prinsip dasar Galilei tidak berlaku. Karena itu kita mula-mula merasa terpaksa, berlawanan dengan prinsip relativitas umum, memberikan kepada gerak tidak beraturan semacam realitas fisis mutlak. Namun berikut ini kita akan segera melihat bahwa kesimpulan ini tidak kokoh."
+  },
+  {
+   "id": "EIN-6.17",
+   "section": "§ 19. Medan gravitasi",
+   "english": "§ 19. Das Gravitationsfeld.",
+   "indonesian": "§ 19. Medan gravitasi."
+  },
+  {
+   "id": "EIN-6.18",
+   "section": "§ 19. Medan gravitasi",
+   "english": "Auf die Frage: „Warum fällt ein Stein, den wir emporheben und darauf loslassen, zur Erde?“ antwortet man gewöhnlich: „Weil er von der Erde angezogen wird.“ Die moderne Physik formuliert die Antwort etwas anders aus folgendem Grunde. Durch genaueres Studium der elektromagnetischen Erscheinungen ist man zu der Auffassung gekommen, daß es eine unvermittelte Wirkung in die Ferne nicht gebe. Zieht z. B. ein Magnet ein Stück Eisen an, so darf man sich nicht mit der Auffassung zufrieden geben, daß der Magnet durch den leeren Zwischenraum hindurch auf das Eisen direkt einwirke, sondern man stellt sich nach +Faraday+ vor, daß der Magnet in dem ihn umgebenden Raume etwas physikalisch Reales stets hervorrufe, was man als „magnetisches Feld“ bezeichnet. Dies magnetische Feld wirkt seinerseits wieder auf das Eisenstück ein, so daß es sich zum Magneten zu bewegen strebt. Die Berechtigung dieses an sich willkürlichen Zwischenbegriffes wollen wir hier nicht erörtern. Es sei nur bemerkt, daß man mit seiner Hilfe die elektromagnetischen Erscheinungen, insbesondere die Ausbreitung der elektromagnetischen Wellen, viel befriedigender theoretisch darstellen kann als ohne denselben. Analog faßt man auch die Wirkungen der Gravitation auf.",
+   "indonesian": "Atas pertanyaan: “Mengapa batu, yang kita angkat dan kemudian kita lepaskan, jatuh ke Bumi?” orang biasanya menjawab: “Karena ia ditarik oleh Bumi.” Fisika modern merumuskan jawaban itu agak lain karena alasan berikut. Melalui studi yang lebih tepat atas gejala-gejala elektromagnetik orang sampai pada pandangan bahwa tidak ada aksi jarak jauh tanpa perantara. Jika misalnya magnet menarik sepotong besi, orang tidak boleh puas dengan pandangan bahwa magnet melalui ruang antara yang kosong bekerja langsung pada besi, melainkan orang membayangkan menurut Faraday bahwa magnet dalam ruang yang mengelilinginya selalu menimbulkan sesuatu yang nyata secara fisis, yang disebut “medan magnetik”. Medan magnetik ini pada gilirannya bekerja pada potongan besi itu, sehingga ia berupaya bergerak menuju magnet. Pembenaran pengertian antara yang pada dirinya sewenang-wenang ini tidak akan kita bahas di sini. Hanya dicatat bahwa dengan bantuannya gejala-gejala elektromagnetik, khususnya rambatan gelombang-gelombang elektromagnetik, dapat digambarkan secara teoretis jauh lebih memuaskan daripada tanpa pengertian itu. Secara analog orang juga memandang aksi-aksi gravitasi."
+  },
+  {
+   "id": "EIN-6.19",
+   "section": "§ 19. Medan gravitasi",
+   "english": "Die Einwirkung der Erde auf den Stein kommt indirekt zustande. Die Erde erzeugt in ihrer Umgebung ein Gravitationsfeld. Dieses wirkt auf den Stein und veranlaßt seine Fallbewegung. Die Stärke der Einwirkung auf einen Körper nimmt erfahrungsgemäß ab, wenn man sich mehr und mehr von der Erde entfernt, nach einem ganz bestimmten Gesetze. Dies heißt in unserer Auffassungsweise: Das Gesetz, welches die räumlichen Eigenschaften des Gravitationsfeldes beherrscht, muß ein ganz bestimmtes sein, um die Abnahme der Gravitationswirkung mit der Entfernung vom wirksamen Körper richtig darzustellen. Man stellt sich etwa vor, der Körper erzeuge direkt das Feld in seiner unmittelbaren Nähe; Stärke und Richtung des Feldes in größerer Entfernung sind dann hieraus durch das Gesetz bestimmt, welches die räumlichen Eigenschaften der Gravitationsfelder selbst beherrscht.",
+   "indonesian": "Aksi Bumi pada batu terjadi secara tidak langsung. Bumi menghasilkan di lingkungannya suatu medan gravitasi. Medan ini bekerja pada batu dan menyebabkan gerak jatuhnya. Kekuatan aksi pada suatu benda, menurut pengalaman, berkurang apabila orang semakin menjauhi Bumi, menurut hukum yang sangat tertentu. Ini berarti dalam cara pandang kita: Hukum yang menguasai sifat-sifat ruang medan gravitasi harus sangat tertentu, untuk menggambarkan dengan benar berkurangnya aksi gravitasi dengan jarak dari benda yang bekerja. Orang membayangkan kira-kira benda menghasilkan langsung medan di dekatnya yang terdekat; kekuatan dan arah medan pada jarak yang lebih besar kemudian ditentukan darinya oleh hukum yang menguasai sifat-sifat ruang medan-medan gravitasi itu sendiri."
+  },
+  {
+   "id": "EIN-6.20",
+   "section": "§ 19. Medan gravitasi",
+   "english": "Das Gravitationsfeld weist im Gegensatz zum elektrischen und magnetischen Felde eine höchst merkwürdige Eigenschaft auf, welche für das Folgende von fundamentaler Bedeutung ist. Körper, die sich unter ausschließlicher Wirkung des Schwerefeldes bewegen, erfahren eine Beschleunigung, +welche weder vom Material noch vom physikalischen Zustande des Körpers im geringsten abhängt+. Ein Stück Blei und ein Stück Holz fallen beispielsweise im Schwerefelde (im luftleeren Raume) genau gleich, wenn man sie ohne bzw. mit gleicher Anfangsgeschwindigkeit fallen läßt. Man kann dies äußerst genau gültige Gesetz auch noch anders formulieren auf Grund folgender Erwägung.",
+   "indonesian": "Medan gravitasi, berlawanan dengan medan listrik dan magnetik, menunjukkan sifat yang sangat mengherankan, yang bagi uraian berikut bermakna mendasar. Benda-benda yang bergerak di bawah aksi eksklusif medan berat mengalami percepatan yang sama sekali tidak bergantung pada bahan maupun keadaan fisis benda. Sepotong timbal dan sepotong kayu misalnya jatuh dalam medan berat (dalam ruang hampa udara) tepat sama, apabila keduanya dijatuhkan tanpa kecepatan awal atau dengan kecepatan awal yang sama. Hukum yang berlaku sangat tepat ini dapat juga dirumuskan lain berdasarkan pertimbangan berikut."
+  },
+  {
+   "id": "EIN-6.21",
+   "section": "§ 19. Medan gravitasi",
+   "english": "Nach +Newton+s Bewegungsgesetz ist",
+   "indonesian": "Menurut hukum gerak Newton adalah"
+  },
+  {
+   "id": "EIN-6.22",
+   "section": "§ 19. Medan gravitasi",
+   "english": "(Kraft) = (träge Masse) . (Beschleunigung),",
+   "indonesian": "(Kraft) = (träge Masse) . (Beschleunigung),"
+  },
+  {
+   "id": "EIN-6.23",
+   "section": "§ 19. Medan gravitasi",
+   "english": "wobei die „träge Masse“ eine charakteristische Konstante des beschleunigten Körpers ist. Ist nun die beschleunigende Kraft die Schwere, so ist andererseits",
+   "indonesian": "dengan “massa lembam” adalah konstanta khas benda yang dipercepat. Jika kini gaya yang mempercepat adalah berat, maka di pihak lain"
+  },
+  {
+   "id": "EIN-6.24",
+   "section": "§ 19. Medan gravitasi",
+   "english": "(Kraft) = (schwere Masse) . (Intensität des Schwerefeldes),",
+   "indonesian": "(Kraft) = (schwere Masse) . (Intensität des Schwerefeldes),"
+  },
+  {
+   "id": "EIN-6.25",
+   "section": "§ 19. Medan gravitasi",
+   "english": "wobei die „schwere Masse“ ebenfalls eine für den Körper charakteristische Konstante ist. Aus beiden Relationen folgt:",
+   "indonesian": "dengan “massa berat” juga konstanta yang khas bagi benda. Dari kedua hubungan itu mengikuti:"
+  },
+  {
+   "id": "EIN-6.26",
+   "section": "§ 19. Medan gravitasi",
+   "english": "(Beschleunigung) = (schwere Masse) / (träge Masse) . (Intensität des Schwerefeldes)",
+   "indonesian": "(Beschleunigung) = (schwere Masse) / (träge Masse) . (Intensität des Schwerefeldes)"
+  },
+  {
+   "id": "EIN-6.27",
+   "section": "§ 19. Medan gravitasi",
+   "english": "Soll nun, wie die Erfahrung ergibt, bei gegebenem Schwerefelde die Beschleunigung unabhängig von der Natur und dem Zustande des Körpers stets dieselbe sein, so muß das Verhältnis der schweren zur trägen Masse ebenfalls für alle Körper gleich sein. Man kann also dies Verhältnis bei passender Wahl der Einheiten zu 1 machen; dann gilt der Satz: Die +schwere+ und die +träge+ Masse eines Körpers sind einander gleich.",
+   "indonesian": "Jika kini, sebagaimana dihasilkan pengalaman, pada medan berat yang diberikan percepatan, bebas dari hakikat dan keadaan benda, selalu sama, maka perbandingan massa berat terhadap massa lembam juga harus sama untuk semua benda. Jadi orang dapat, dengan pilihan satuan yang cocok, membuat perbandingan ini menjadi 1; maka berlaku hukum: Massa berat dan massa lembam suatu benda sama satu sama lain."
+  },
+  {
+   "id": "EIN-6.28",
+   "section": "§ 19. Medan gravitasi",
+   "english": "Die bisherige Mechanik hat diesen wichtigen Satz zwar +registriert+, aber nicht +interpretiert+. Eine befriedigende Interpretation kann nur so zustande kommen, daß man einsieht: +Dieselbe+ Qualität des Körpers äußert sich je nach Umständen als „Trägheit“ oder als „Schwere“. Inwiefern dies tatsächlich der Fall ist, und wie diese Frage mit dem allgemeinen Relativitätspostulat zusammenhängt, wird im nächsten Paragraphen dargelegt werden.",
+   "indonesian": "Mekanika hingga kini memang telah mencatat hukum penting ini, tetapi tidak menafsirkannya. Penafsiran yang memuaskan hanya dapat terjadi dengan menyadari: Kualitas yang sama dari benda menyatakan diri menurut keadaan sebagai “kelembaman” atau sebagai “berat”. Sejauh mana ini sungguh terjadi, dan bagaimana pertanyaan ini berkaitan dengan postulat relativitas umum, akan diuraikan dalam paragraf berikut."
+  },
+  {
+   "id": "EIN-6.29",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "§ 20. Die Gleichheit der trägen und schweren Masse als Argument für das allgemeine Relativitätspostulat.",
+   "indonesian": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum."
+  },
+  {
+   "id": "EIN-6.30",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Wir denken uns ein geräumiges Stück leeren Weltraumes, so weit weg von Sternen und erheblichen Massen, daß wir mit erheblicher Genauigkeit den Fall vor uns haben, der im +Galilei+schen Grundgesetz vorgesehen ist. Es ist dann möglich, für diesen Teil Welt einen +Galilei+schen Bezugskörper zu wählen, relativ zu dem ruhende Punkte ruhend bleiben, bewegte dauernd in geradlinig gleichförmiger Bewegung verharren. Als Bezugskörper denken wir uns einen geräumigen Kasten von der Gestalt eines Zimmers; darin befinde sich ein mit Apparaten ausgestatteter Beobachter. Für diesen gibt es natürlich keine Schwere. Er muß sich mit Schnüren am Boden befestigen, wenn er nicht beim leisesten Stoß gegen den Boden langsam gegen die Decke des Zimmers entschweben will.",
+   "indonesian": "Kita membayangkan sepotong ruang dunia kosong yang lapang, begitu jauh dari bintang-bintang dan massa-massa yang berarti sehingga dengan ketepatan yang berarti kita menghadapi kasus yang disediakan dalam hukum dasar Galilei. Maka mungkin untuk bagian dunia ini memilih benda acuan Galilei, yang relatif terhadapnya titik-titik yang diam tetap diam, titik-titik yang bergerak bertahan terus dalam gerak lurus beraturan. Sebagai benda acuan kita bayangkan kotak lapang berbentuk kamar; di dalamnya terdapat pengamat yang dilengkapi peralatan. Baginya tentu tidak ada berat. Ia harus mengikatkan diri dengan tali pada lantai jika ia tidak ingin, pada sentuhan paling ringan terhadap lantai, perlahan melayang menjauh menuju langit-langit kamar."
+  },
+  {
+   "id": "EIN-6.31",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "In der Mitte der Kastendecke sei außen ein Haken mit Seil befestigt und an diesem fange nun ein Wesen von uns gleichgültiger Art mit konstanter Kraft zu ziehen an. Dann beginnt der Kasten samt dem Beobachter in gleichförmig beschleunigtem Fluge nach „oben“ zu fliegen. Seine Geschwindigkeit wird im Laufe der Zeit ins Phantastische zunehmen — falls wir all dies beurteilen von einem anderen Bezugskörper aus, an dem nicht mit einem Stricke gezogen wird.",
+   "indonesian": "Di tengah langit-langit kotak di luar dipasang kait dengan tali dan pada tali ini suatu makhluk, yang jenisnya tidak penting bagi kita, kini mulai menarik dengan gaya tetap. Maka kotak beserta pengamat mulai terbang dalam penerbangan dipercepat beraturan ke “atas”. Kecepatannya dalam perjalanan waktu akan bertambah sampai fantastis — apabila kita menilai semua ini dari benda acuan lain, yang tidak ditarik dengan tali."
+  },
+  {
+   "id": "EIN-6.32",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Wie beurteilt aber der Mann im Kasten den Vorgang? Die Beschleunigung des Kastens wird vom Boden desselben durch Gegendruck auf ihn übertragen. Er muß also diesen Druck mittels seiner Beine aufnehmen, wenn er nicht seiner ganzen Länge nach den Boden berühren will. Er steht dann im Kasten genau wie einer in einem Zimmer eines Hauses auf unserer Erde steht. Läßt er einen Körper los, den er vorher in der Hand hatte, so wird auf diesen die Beschleunigung des Kastens nicht mehr übertragen; der Körper wird sich daher in beschleunigter Relativbewegung dem Boden des Kastens nähern. Der Beobachter wird sich ferner überzeugen, +daß die Beschleunigung des Körpers gegen den Boden immer gleich groß ist, mit was für einem Körper er auch den Versuch ausführen mag+.",
+   "indonesian": "Namun bagaimana orang dalam kotak menilai proses itu? Percepatan kotak diteruskan oleh lantai kotak melalui tekanan lawan kepadanya. Jadi ia harus menampung tekanan ini dengan kakinya, jika ia tidak ingin menyentuh lantai sepanjang tubuhnya. Maka ia berdiri dalam kotak tepat seperti seseorang berdiri dalam kamar suatu rumah di Bumi kita. Jika ia melepaskan benda yang sebelumnya dipegangnya di tangan, percepatan kotak tidak lagi diteruskan kepada benda itu; karena itu benda akan mendekati lantai kotak dalam gerak relatif dipercepat. Pengamat selanjutnya akan meyakinkan diri bahwa percepatan benda terhadap lantai selalu sama besar, dengan benda apa pun ia melaksanakan percobaan itu."
+  },
+  {
+   "id": "EIN-6.33",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Der Mann im Kasten wird also, gestützt auf seine Kenntnisse vom Schwerefelde, wie wir sie im letzten Paragraphen besprochen, zu dem Ergebnis kommen, daß er samt dem Kasten sich in einem zeitlich konstanten Schwerefelde befinde. Er wird allerdings einen Augenblick verwundert sein darüber, daß der Kasten in diesem Schwerefelde nicht falle. Da entdeckt er aber den Haken in der Mitte der Decke und das an demselben befestigte gespannte Seil, und er kommt folgerichtig zu dem Ergebnis, daß der Kasten in dem Schwerefelde ruhend aufgehängt sei.",
+   "indonesian": "Orang dalam kotak jadi, bersandar pada pengetahuannya tentang medan berat, sebagaimana telah kita bahas dalam paragraf terakhir, akan sampai pada hasil bahwa ia beserta kotak berada dalam medan berat yang tetap menurut waktu. Memang ia sesaat akan heran bahwa kotak dalam medan berat ini tidak jatuh. Namun di situ ia menemukan kait di tengah langit-langit dan tali tegang yang terpasang padanya, dan ia secara konsisten sampai pada hasil bahwa kotak tergantung diam dalam medan berat."
+  },
+  {
+   "id": "EIN-6.34",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Dürfen wir über den Mann lächeln und sagen, er befinde sich mit seiner Auffassung im Irrtum? Ich glaube, wir dürfen das nicht, wenn wir konsequent bleiben wollen, sondern wir müssen zugeben, daß seine Auffassungsweise weder gegen die Vernunft noch gegen die bekannten mechanischen Gesetze verstößt. Wir können den Kasten, wenn er auch gegen den zuerst betrachteten „+Galilei+schen Raum“ beschleunigt ist, dennoch als ruhend ansehen. Wir haben also guten Grund, das Relativitätsprinzip auszudehnen auf relativ zueinander beschleunigte Bezugskörper und haben so ein kräftiges Argument für ein verallgemeinertes Relativitätspostulat gewonnen.",
+   "indonesian": "Bolehkah kita tersenyum atas orang itu dan berkata ia dengan pandangannya berada dalam kekeliruan? Saya kira kita tidak boleh, jika kita ingin tetap konsisten, melainkan kita harus mengakui bahwa cara pandangnya tidak melanggar akal maupun hukum-hukum mekanis yang dikenal. Kita dapat memandang kotak, walaupun ia dipercepat terhadap “ruang Galilei” yang mula-mula ditinjau, tetap sebagai diam. Jadi kita mempunyai alasan baik untuk memperluas prinsip relativitas kepada benda-benda acuan yang dipercepat relatif satu sama lain dan dengan demikian telah memperoleh argumen kuat untuk postulat relativitas yang diperumum."
+  },
+  {
+   "id": "EIN-6.35",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Man beachte wohl, daß die Möglichkeit dieser Auffassungsweise auf der fundamentalen Eigenschaft des Schwerefeldes beruht, allen Körpern dieselbe Beschleunigung zu erteilen, oder, was dasselbe bedeutet, auf dem Satz von der Gleichheit der trägen und schweren Masse. Würde dies Naturgesetz nicht bestehen, so würde der Mann im beschleunigten Kasten das Verhalten der Körper seiner Umgebung nicht durch die Voraussetzung eines Gravitationsfeldes deuten können, und er wäre auf Grund keiner Erfahrung berechtigt, seinen Bezugskörper als einen „ruhenden“ vorauszusetzen.",
+   "indonesian": "Perhatikan baik-baik bahwa kemungkinan cara pandang ini berlandaskan sifat mendasar medan berat, memberikan percepatan yang sama kepada semua benda, atau, yang berarti sama, pada hukum kesamaan massa lembam dan massa berat. Seandainya hukum alam ini tidak ada, orang dalam kotak yang dipercepat tidak akan dapat menafsirkan perilaku benda-benda lingkungannya dengan mengasumsikan medan gravitasi, dan ia berdasarkan pengalaman apa pun tidak berhak mengasumsikan benda acuannya sebagai benda yang “diam”."
+  },
+  {
+   "id": "EIN-6.36",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Der Mann im Kasten befestige an der Innenseite der Kastendecke ein Seil und an dessen freiem Ende einen Körper. Durch diesen wird bewirkt werden, daß das Seil in gespanntem Zustande „vertikal“ herabhängt. Wir fragen nach der Ursache der Spannung des Seiles. Der Mann im Kasten wird sagen: „Der aufgehängte Körper erfährt in dem Schwerefelde eine Kraft nach unten, welcher durch die Seilspannung das Gleichgewicht gehalten wird; maßgebend für die Größe der Seilspannung ist die +schwere Masse+ des aufgehängten Körpers.“ Andererseits wird aber ein Beurteiler, der frei im Raume schwebt, den Zustand so beurteilen: „Das Seil ist gezwungen, die beschleunigte Bewegung des Kastens mitzumachen und überträgt diese auf den daran befestigten Körper. Die Seilspannung ist so groß, daß sie die Beschleunigung des letzteren gerade zu bewirken vermag. Maßgebend für die Größe der Spannung im Seile ist die +träge Masse+ des Körpers.“ Wir sehen aus diesem Beispiele, daß unsere Erweiterung des Relativitätsprinzips den Satz von der Gleichheit der trägen und schweren Masse als +notwendig+ erscheinen läßt. Damit ist eine physikalische Interpretation dieses Satzes gewonnen.",
+   "indonesian": "Orang dalam kotak memasang pada sisi dalam langit-langit kotak suatu tali dan pada ujung bebasnya suatu benda. Oleh benda ini akan disebabkan tali dalam keadaan tegang tergantung “vertikal” ke bawah. Kita bertanya tentang penyebab ketegangan tali. Orang dalam kotak akan berkata: “Benda yang tergantung mengalami dalam medan berat gaya ke bawah, yang diseimbangkan oleh ketegangan tali; yang menentukan besar ketegangan tali adalah massa berat benda yang tergantung.” Di pihak lain penilai yang melayang bebas di ruang akan menilai keadaan demikian: “Tali dipaksa ikut melaksanakan gerak dipercepat kotak dan meneruskannya kepada benda yang terpasang padanya. Ketegangan tali begitu besar sehingga ia tepat mampu menyebabkan percepatan benda terakhir itu. Yang menentukan besar ketegangan dalam tali adalah massa lembam benda.” Kita melihat dari contoh ini bahwa perluasan prinsip relativitas kita membuat hukum kesamaan massa lembam dan massa berat tampak niscaya. Dengan itu diperoleh penafsiran fisis hukum ini."
+  },
+  {
+   "id": "EIN-6.37",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Aus der Betrachtung des beschleunigten Kastens sieht man, daß eine allgemeine Relativitätstheorie wichtige Ergebnisse über die Gesetze der Gravitation liefern muß. Tatsächlich hat die konsequente Verfolgung des allgemeinen Relativitätsgedankens die Gesetze geliefert, denen das Gravitationsfeld genügt. Ich muß jedoch schon hier den Leser vor einem Mißverständnis warnen, das durch diese Überlegungen nahegelegt wird. Für den Mann im Kasten existiert ein Gravitationsfeld, trotzdem für das zuerst gewählte Koordinatensystem ein solches nicht vorhanden war. Man könnte nun leicht meinen, daß die Existenz eines Gravitationsfeldes stets eine nur +scheinbare+ sei. Man könnte denken, daß, was auch immer für ein Gravitationsfeld vorhanden sein mag, man immer einen anderen Bezugskörper so wählen könne, daß in bezug auf ihn +kein+ Gravitationsfeld existiert. Dies trifft aber keineswegs für alle Gravitationsfelder zu, sondern nur für solche von ganz speziellem Bau. So ist es beispielsweise unmöglich, einen Bezugskörper so zu wählen, daß von ihm aus beurteilt das Gravitationsfeld der Erde (in seiner ganzen Ausdehnung) verschwindet.",
+   "indonesian": "Dari pertimbangan kotak yang dipercepat terlihat bahwa teori relativitas umum harus memberikan hasil-hasil penting tentang hukum-hukum gravitasi. Sesungguhnya penelusuran konsisten pikiran relativitas umum telah memberikan hukum-hukum yang dipatuhi medan gravitasi. Namun saya harus sudah di sini memperingatkan pembaca terhadap kesalahpahaman yang disarankan oleh pertimbangan-pertimbangan ini. Bagi orang dalam kotak ada medan gravitasi, walaupun untuk sistem koordinat yang mula-mula dipilih medan semacam itu tidak ada. Orang kini mudah mengira bahwa keberadaan medan gravitasi selalu hanya semu. Orang dapat mengira bahwa, medan gravitasi apa pun yang mungkin ada, orang selalu dapat memilih benda acuan lain sedemikian rupa sehingga terhadapnya tidak ada medan gravitasi. Namun ini sama sekali tidak berlaku untuk semua medan gravitasi, melainkan hanya untuk medan dengan bangunan yang sangat khusus. Misalnya mustahil memilih benda acuan sedemikian rupa sehingga, dinilai darinya, medan gravitasi Bumi (dalam seluruh bentangannya) lenyap."
+  },
+  {
+   "id": "EIN-6.38",
+   "section": "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "english": "Wir bemerken jetzt, warum das gegen das allgemeine Relativitätsprinzip am Ende des § 18 vorgebrachte Argument nicht beweisend ist. Es ist wohl richtig, daß der im gebremsten Eisenbahnwagen befindliche Beobachter infolge der Bremsung einen Ruck nach vorn empfindet und daß er daran die Ungleichförmigkeit (Beschleunigung) des Wagens merkt. Aber niemand zwingt ihn, den Ruck auf eine „wirkliche“ Beschleunigung des Wagens zurückzuführen. Er kann sein Erlebnis auch so interpretieren: „Mein Bezugskörper (der Wagen) bleibt dauernd in Ruhe. Es herrscht aber (während der Bremsungsperiode) in bezug auf denselben ein nach vorn gerichtetes, zeitlich veränderliches Schwerefeld. Unter dem Einfluß des letzteren bewegt sich der Bahndamm samt der Erde ungleichförmig derart, daß dessen ursprüngliche, nach rückwärts gerichtete Geschwindigkeit immer mehr abnimmt.“",
+   "indonesian": "Kita kini menyadari mengapa argumen yang dikemukakan pada akhir § 18 melawan prinsip relativitas umum tidak membuktikan. Memang benar bahwa pengamat yang berada dalam gerbong kereta api yang direm, akibat pengereman, merasakan sentakan ke depan dan bahwa ia dari situ merasakan ketidakberaturan (percepatan) gerbong. Namun tidak ada yang memaksanya mengembalikan sentakan itu kepada percepatan “nyata” gerbong. Ia dapat juga menafsirkan pengalamannya demikian: “Benda acuanku (gerbong) tetap terus-menerus diam. Namun (selama periode pengereman) terhadapnya berkuasa medan berat yang mengarah ke depan, berubah menurut waktu. Di bawah pengaruh medan terakhir ini tanggul rel beserta Bumi bergerak tidak beraturan sedemikian rupa sehingga kecepatan asalnya yang mengarah ke belakang semakin berkurang.”"
+  },
+  {
+   "id": "EIN-6.39",
+   "section": "§ 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan?",
+   "english": "§ 21. Inwiefern sind die Grundlagen der klassischen Mechanik und der speziellen Relativitätstheorie unbefriedigend?",
+   "indonesian": "§ 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan?"
+  },
+  {
+   "id": "EIN-6.40",
+   "section": "§ 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan?",
+   "english": "Wie schon mehrfach erwähnt, geht die klassische Mechanik von dem Satze aus: Von anderen materiellen Punkten hinreichend entfernte materielle Punkte bewegen sich geradlinig gleichförmig oder verharren im Ruhezustande. Wir haben auch mehrfach hervorgehoben, daß das Grundgesetz nur gültig sein kann für Bezugskörper _K_ von gewissen ausgezeichneten Bewegungszuständen, welche relativ zueinander sich in gleichförmiger Translationsbewegung befinden. Relativ zu anderen Bezugskörpern _K_ gilt der Satz nicht. Sowohl in der klassischen Mechanik wie in der speziellen Relativitätstheorie unterscheidet man demgemäß zwischen Bezugskörpern _K_, relativ zu denen die Naturgesetze gültig sind, und zwischen Bezugskörpern _K_, relativ zu welchen die Naturgesetze nicht gelten.",
+   "indonesian": "Sebagaimana sudah berkali-kali disebutkan, mekanika klasik berangkat dari hukum: Titik-titik materi yang cukup jauh dari titik-titik materi lain bergerak lurus beraturan atau bertahan dalam keadaan diam. Kita juga berkali-kali menekankan bahwa hukum dasar itu hanya dapat berlaku untuk benda-benda acuan K dengan keadaan-keadaan gerak teristimewa tertentu, yang relatif satu sama lain berada dalam gerak translasi beraturan. Relatif terhadap benda-benda acuan K lain hukum itu tidak berlaku. Baik dalam mekanika klasik maupun dalam teori relativitas khusus orang karena itu membedakan antara benda-benda acuan K, yang relatif terhadapnya hukum-hukum alam berlaku, dan antara benda-benda acuan K, yang relatif terhadapnya hukum-hukum alam tidak berlaku."
+  },
+  {
+   "id": "EIN-6.41",
+   "section": "§ 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan?",
+   "english": "Mit dieser Sachlage kann sich aber kein konsequent denkender Mensch zufrieden geben. Er fragt: „Wie ist es möglich, daß gewisse Bezugskörper (bzw. deren Bewegungszustände) vor anderen Bezugskörpern (bzw. deren Bewegungszuständen) ausgezeichnet sind? +Welches ist der Grund für diese Bevorzugung?+“ Um deutlich zu zeigen, was ich mit dieser Frage meine, will ich mich eines Vergleichs bedienen.",
+   "indonesian": "Namun dengan keadaan ini tidak ada manusia yang berpikir konsisten dapat merasa puas. Ia bertanya: “Bagaimana mungkin benda-benda acuan tertentu (atau keadaan-keadaan geraknya) teristimewa di atas benda-benda acuan lain (atau keadaan-keadaan geraknya)? Apakah alasan pengistimewaan ini?” Untuk menunjukkan dengan jelas apa yang saya maksud dengan pertanyaan ini, saya ingin memakai perbandingan."
+  },
+  {
+   "id": "EIN-6.42",
+   "section": "§ 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan?",
+   "english": "Ich stehe vor einem Gasherde. Auf demselben stehen nebeneinander zwei Kochtöpfe, die einander zum Verwechseln ähnlich sind. Beide sind zur Hälfte mit Wasser gefüllt. Ich nehme wahr, daß aus dem einen unaufhörlich Dampf entweicht, aus dem anderen nicht. Hierüber wundere ich mich, auch wenn mir ein Gasherd und ein Kochtopf noch nie zu Gesicht gekommen ist. Nehme ich nun unter dem ersteren Kochtopfe ein bläulich leuchtendes Etwas wahr, unter dem letzteren nicht, so schwindet meine Verwunderung auch dann, wenn ich noch nie eine Gasflamme wahrgenommen habe. Denn ich kann nur sagen, daß dieses bläuliche Etwas das Entweichen des Dampfes verursachen wird, oder wenigstens +möglicherweise+ verursacht. Nehme ich aber bei keinem Topfe das bläuliche Etwas wahr, und sehe ich, daß der eine unaufhörlich dampft, der andere nicht, so bin ich so lange verwundert und unbefriedigt, bis ich irgendeinen Umstand wahrgenommen habe, den ich für das verschiedene Verhalten beider Töpfe verantwortlich machen kann.",
+   "indonesian": "Saya berdiri di depan kompor gas. Di atasnya berdampingan dua panci masak, yang serupa sampai membingungkan. Keduanya terisi air sampai separuh. Saya menyadari bahwa dari yang satu uap terus-menerus keluar, dari yang lain tidak. Tentang ini saya heran, juga apabila kompor gas dan panci masak belum pernah saya lihat. Jika saya menyadari di bawah panci pertama sesuatu yang bercahaya kebiruan, di bawah yang terakhir tidak, keheranan saya lenyap juga apabila saya belum pernah menyadari nyala gas. Sebab saya hanya dapat berkata bahwa sesuatu yang kebiruan ini akan menyebabkan keluarnya uap, atau setidaknya mungkin menyebabkannya. Namun jika pada kedua panci saya tidak menyadari sesuatu yang kebiruan itu, dan saya melihat yang satu terus-menerus menguap, yang lain tidak, saya heran dan tidak puas selama itu sampai saya menyadari keadaan apa pun yang dapat saya jadikan bertanggung jawab atas perilaku berlainan kedua panci."
+  },
+  {
+   "id": "EIN-6.43",
+   "section": "§ 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan?",
+   "english": "Analog suche ich in der klassischen Mechanik (bzw. in der speziellen Relativitätstheorie) vergeblich nach einem realen Etwas, auf das ich das verschiedene Verhalten der Körper gegenüber den Bezugssystemen _K_ und _K′_ zurückführen könnte[12]. Diesen Mangel fühlte schon +Newton+ und suchte ihn vergeblich zu entkräften. Am klarsten hat ihn aber E. +Mach+ erkannt und seinetwegen gefordert, daß die Mechanik auf eine neue Grundlage gestellt werden müsse. Dieser Einwand läßt sich nur durch eine Physik vermeiden, welche dem allgemeinen Relativitätsprinzip entspricht. Denn die Gleichungen einer solchen Theorie gelten für jeden Bezugskörper, in was für einem Bewegungszustande derselbe auch sein mag.",
+   "indonesian": "Secara analog saya dalam mekanika klasik (atau dalam teori relativitas khusus) mencari sia-sia sesuatu yang nyata, yang kepadanya saya dapat mengembalikan perilaku berlainan benda-benda terhadap sistem-sistem acuan K dan K′[12]. Kekurangan ini sudah dirasakan Newton dan sia-sia ia berusaha melemahkannya. Namun paling jelas E. Mach telah mengenalinya dan karenanya menuntut agar mekanika diletakkan di atas dasar baru. Keberatan ini hanya dapat dihindari oleh fisika yang bersesuaian dengan prinsip relativitas umum. Sebab persamaan-persamaan teori semacam itu berlaku untuk setiap benda acuan, dalam keadaan gerak apa pun ia berada."
+  }
+ ],
+ "syarah": {
+  "global_meaning": "Unit ini adalah jembatan dari relativitas khusus ke umum, dan Einstein membangunnya dengan sangat hati-hati. § 18 mula-mula mencegah campur aduk: bahwa gerbong bergerak relatif terhadap tanggul atau tanggul relatif terhadap gerbong adalah kebenaran pengertian yang sudah lama jelas. Prinsip relativitas khusus menyatakan jauh lebih banyak, yaitu hukum-hukum alam berbunyi sama entah dirumuskan dengan tanggul atau gerbong yang bergerak beraturan sebagai benda acuan; benar-salahnya hanya diputuskan pengalaman, bukan diturunkan dari kata “gerak”. Namun prinsip khusus masih mengistimewakan benda acuan Galilei. Prinsip umum menuntut kesetaraan semua benda acuan apa pun keadaan geraknya. Sentakan penumpang ketika gerbong direm tampaknya membantah tuntutan itu, sebab gerak dipercepat terasa dan prinsip Galilei gagal terhadap gerbong yang direm. § 19 menyiapkan jalan keluar melalui gravitasi: Bumi tidak menarik batu secara seketika melintasi kekosongan, melainkan menghasilkan medan gravitasi di sekitarnya, sebagaimana magnet menghasilkan medan magnetik. Medan berat mempunyai sifat mengherankan: semua benda, timbal atau kayu, dipercepat sama tanpa bergantung bahan dan keadaannya. Dari hukum Newton mengikuti perbandingan massa berat dan massa lembam harus sama untuk semua benda, sehingga keduanya dapat disamakan; mekanika lama mencatat kesamaan ini tanpa menafsirkannya. § 20 memberi tafsirnya lewat kotak yang ditarik dipercepat jauh dari bintang: pengamat di dalam berdiri, benda yang dilepas jatuh ke lantai dengan percepatan yang sama untuk semua benda, dan tali berbeban tegang—persis seperti diam dalam medan berat. Menertawakan pengamat itu sebagai keliru akan melanggar konsistensi; perluasan prinsip relativitas kepada acuan yang dipercepat jadi beralasan, dan kesamaan kedua massa tampak niscaya. Einstein segera memberi pagar: medan gravitasi Bumi dalam seluruh bentangannya tidak dapat dihilangkan hanya dengan berganti acuan. § 21 menutup dengan pertanyaan dasar: alasan apa yang membenarkan pengistimewaan sistem tertentu, kegelisahan yang dirasakan Newton dan paling jelas dikenali Mach?",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "nur als +relative+ Bewegung gedacht werden muß",
+    "heading": "Gerak relatif yang sudah jelas",
+    "explanation": "Mengatakan gerbong bergerak terhadap tanggul atau sebaliknya hanyalah soal memilih benda acuan untuk menggambarkan gerak. Einstein menegaskan kebenaran lama ini jangan dicampur dengan prinsip relativitas yang jauh lebih kuat."
+   },
+   {
+    "arabic_phrase": "nur die +Erfahrung+ entscheiden",
+    "heading": "Pengalaman yang memutuskan",
+    "explanation": "Kesamaan hukum alam dalam sistem-sistem yang bergerak beraturan tidak terkandung dalam pengertian gerak dan tidak dapat diturunkan secara a priori. Ia adalah pernyataan fisis yang benar-salahnya diuji pengalaman."
+   },
+   {
+    "arabic_phrase": "Alle Bezugskörper _K_, _K′_ usw. sind für die Naturbeschreibung",
+    "heading": "Rumusan prinsip umum",
+    "explanation": "Prinsip relativitas umum menuntut semua benda acuan setara untuk merumuskan hukum alam umum, apa pun keadaan geraknya. Einstein mencatat rumusan ini kelak perlu diganti bentuk yang lebih abstrak."
+   },
+   {
+    "arabic_phrase": "+welche weder vom Material noch vom physikalischen Zustande des Körpers im geringsten abhängt+",
+    "heading": "Semua benda jatuh sama",
+    "explanation": "Percepatan dalam medan berat tidak bergantung bahan atau keadaan benda. Kesemestaan jatuh bebas inilah sifat khas gravitasi yang membedakannya dari medan listrik dan magnetik, dan menjadi fondasi langkah berikutnya."
+   },
+   {
+    "arabic_phrase": "Die +schwere+ und die +träge+ Masse eines Körpers sind einander gleich",
+    "heading": "Dua massa yang sama",
+    "explanation": "Massa berat menentukan gaya gravitasi yang dialami benda, massa lembam menentukan perlawanannya terhadap percepatan. Kesamaannya menjelaskan mengapa semua benda jatuh dengan percepatan yang sama dalam medan yang sama."
+   },
+   {
+    "arabic_phrase": "daß seine Auffassungsweise weder gegen die Vernunft noch gegen die bekannten mechanischen Gesetze verstößt",
+    "heading": "Pengamat kotak tidak keliru",
+    "explanation": "Pengamat dalam kotak yang dipercepat menafsirkan dirinya diam dalam medan berat. Tafsir itu tidak melanggar akal atau hukum mekanika yang dikenal, sehingga kotak boleh dipandang diam dan prinsip relativitas diperluas."
+   }
+  ],
+  "benefits": [
+   "Membedakan gerak relatif sebagai soal pengertian dari prinsip relativitas sebagai pernyataan hukum alam yang diuji pengalaman.",
+   "Memahami mengapa pengistimewaan benda acuan Galilei terasa tidak memuaskan dan menuntut perumuman.",
+   "Melihat medan sebagai perantara aksi gravitasi, menggantikan tarikan seketika melintasi ruang kosong.",
+   "Menurunkan kesamaan massa berat dan massa lembam dari kesemestaan percepatan jatuh bebas.",
+   "Mengikuti eksperimen pikiran kotak yang dipercepat sebagai argumen, bukan sekadar cerita ilustratif.",
+   "Menjaga pagar Einstein: tidak setiap medan gravitasi dapat dihilangkan dengan memilih benda acuan lain.",
+   "Mengenal kegelisahan Newton dan Mach yang melatarbelakangi pencarian dasar mekanika yang baru."
+  ],
+  "youth_application": [
+   "Untuk pelajar muda, rasakan bedanya di kendaraan: saat bus berjalan lurus dengan kecepatan tetap, bola di lantai berperilaku seperti di ruangan diam; saat bus direm, tubuhmu terdorong ke depan. Einstein bertanya apakah sentakan itu harus selalu dibaca sebagai percepatan “nyata” bus, ataukah dapat dibaca sebagai medan berat sesaat yang mengarah ke depan terhadap bus yang dipandang diam. Latihan berpikirnya bukan menyangkal pengalaman tubuh, melainkan memeriksa tafsir mana yang konsisten dengan hukum dan pengamatan di dalam sistem. Kebiasaan memeriksa sistem acuan ini berguna jauh melampaui fisika: sebutkan dari sudut mana suatu gerak, perubahan, atau perbandingan dinilai sebelum menarik kesimpulan."
+  ],
+  "misconceptions": "Pertama, prinsip relativitas umum bukan relativisme moral dan bukan dalil bahwa semua pandangan sama benar; ia menuntut hukum alam dirumuskan setara untuk semua benda acuan, dan tuntutan itu diuji pengalaman. Kedua, pengamat dalam kotak tidak sedang ditipu perasaan: tafsir medan beratnya konsisten selama medan itu seragam dalam kotak, tetapi medan gravitasi Bumi yang membentang luas tidak dapat dihilangkan seluruhnya dengan berganti acuan. Ketiga, massa berat dan massa lembam bukan dua benda atau dua zat dalam tubuh; keduanya adalah dua peran kualitas yang sama menurut keadaan. Keempat, teks sumber edisi 1917 belum memuat lampiran kosmologi edisi kemudian, jadi jangan mencampurkan tambahan belakangan ke dalam argumen § 18–21 ini. Terakhir, ini sains tahun 1916/1917: kesimpulan dan angkanya adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya; jangan membacanya sebagai fisika mutakhir tanpa buku fisika modern.",
+  "references": [
+   "Albert Einstein, Über die spezielle und die allgemeine Relativitätstheorie (Gemeinverständlich) (Braunschweig: Friedr. Vieweg & Sohn, 1917), Project Gutenberg #77850 — teks Jerman sumber Bagian Kedua § 18–21; diperiksa melalui katalog Gutenberg.",
+   "Ernst Mach, Die Mechanik in ihrer Entwickelung, historisch-kritisch dargestellt (Leipzig: Brockhaus, 1883) — kritik atas ruang mutlak Newton yang disinggung § 21; diperiksa melalui pencarian web.",
+   "Albert Einstein, Über die spezielle und die allgemeine Relativitätstheorie (1917), § 20 — eksperimen pikiran kotak yang dipercepat dan kesamaan massa lembam–massa berat; diperiksa melalui teks sumber Gutenberg #77850."
+  ]
+ },
+ "glossary": [
+  {
+   "term": "benda acuan (Bezugskörper)",
+   "definition": "Benda yang terhadapnya gerak dan hukum alam dirumuskan, misalnya tanggul jalan kereta, gerbong, atau kotak yang dipercepat."
+  },
+  {
+   "term": "benda acuan Galilei",
+   "definition": "Benda acuan yang relatif terhadapnya titik massa bebas bergerak lurus beraturan atau diam, dan hukum alam dirumuskan sesederhana mungkin."
+  },
+  {
+   "term": "prinsip relativitas khusus",
+   "definition": "Kesetaraan benda-benda acuan Galilei yang bergerak lurus beraturan tanpa rotasi satu sama lain untuk perumusan hukum alam."
+  },
+  {
+   "term": "prinsip relativitas umum",
+   "definition": "Tuntutan bahwa semua benda acuan setara untuk penggambaran alam, apa pun keadaan geraknya; rumusannya kelak dibuat lebih abstrak."
+  },
+  {
+   "term": "medan gravitasi",
+   "definition": "Keadaan fisis nyata di sekitar benda bermassa yang bekerja pada benda lain dan menyebabkan gerak jatuhnya, menggantikan aksi seketika jarak jauh."
+  },
+  {
+   "term": "massa berat (schwere Masse)",
+   "definition": "Konstanta khas benda yang menentukan gaya berat yang dialaminya dalam medan berat dengan intensitas tertentu."
+  },
+  {
+   "term": "massa lembam (träge Masse)",
+   "definition": "Konstanta khas benda yang menentukan percepatannya di bawah gaya tertentu; sama dengan massa beratnya."
+  },
+  {
+   "term": "kotak yang dipercepat",
+   "definition": "Eksperimen pikiran § 20: kamar-kotak jauh dari massa berarti, ditarik dengan gaya tetap, yang pengamatnya menafsirkan keadaan sebagai medan berat."
+  },
+  {
+   "term": "postulat relativitas umum",
+   "definition": "Perluasan prinsip relativitas kepada benda-benda acuan yang dipercepat relatif satu sama lain, yang didukung kesamaan kedua massa."
+  },
+  {
+   "term": "pengistimewaan sistem acuan",
+   "definition": "Keadaan tidak memuaskan dalam mekanika klasik dan relativitas khusus bahwa hanya sistem tertentu yang hukumnya berlaku, tanpa alasan nyata yang ditunjuk."
+  }
+ ],
+ "reflection_questions": [
+  "Apa beda tepatnya antara mengatakan gerak selalu relatif dan menyatakan prinsip relativitas khusus?",
+  "Mengapa sentakan saat gerbong direm mula-mula tampak membantah prinsip relativitas umum, dan bagaimana § 20 menjawabnya?",
+  "Bagaimana kesamaan massa berat dan massa lembam mengikuti dari jatuhnya semua benda dengan percepatan yang sama?",
+  "Mengapa medan gravitasi dalam kotak dapat dipandang semu, sedangkan medan gravitasi Bumi seluruhnya tidak dapat dihilangkan?"
+ ],
+ "translator_notes": [
+  "Sumber Jerman Project Gutenberg #77850, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich) karya Albert Einstein, edisi pertama (Braunschweig: Friedr. Vieweg & Sohn, 1917; kata pengantar Desember 1916). Terjemahan Indonesia ini dibuat baru langsung dari teks Jerman 1917 itu, bukan dari terjemahan Inggris Robert W. Lawson (1920), dan hal itu dinyatakan terbuka. Unit 6 memuat 43 paragraf sejajar Jerman–Indonesia 1:1 (EIN-6.01–EIN-6.43); penanda cetak +…+ dan _…_ sumber dipertahankan pada sisi Jerman dan dibersihkan pada sisi Indonesia, rumus dipertahankan sebagai teks, dan gambar hanya ditandai [Gambar: …]. Istilah dikunci: Bezugskörper benda acuan, Bahndamm tanggul rel, Gleichzeitigkeit keserentakan, träge Masse massa lembam, schwere Masse massa berat, Bezugsmolluske moluska acuan, Bogensekunden detik busur. Kolasi cetakan fisik 1917 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek.",
+  "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya.",
+  "Pagar baca: ini penjelasan populer Einstein tahun 1916/1917, dokumen sejarah sains, bukan klaim fisika mutakhir. Relativitas di sini adalah teori fisika tentang hukum alam, ruang, waktu, dan gravitasi — bukan relativisme moral dan bukan dalil bahwa segala sesuatu relatif. Angka dan kesimpulan teks (mis. kelengkungan cahaya 1,7 detik busur dan pergeseran perihelion Merkurius 43 detik busur per abad) adalah keadaan pengetahuan saat itu, sebelum gerhana 1919 dan perkembangan sesudahnya seperti alam semesta mengembang, gelombang gravitasi, lubang hitam, dan pemakaian jam atom/GPS; baca dengan buku fisika modern untuk pemahaman sekarang."
+ ],
+ "range": {
+  "sections": [
+   "Bagian Kedua",
+   "§ 18. Prinsip relativitas khusus dan umum",
+   "§ 19. Medan gravitasi",
+   "§ 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum",
+   "§ 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan?"
+  ],
+  "first_paragraph_id": "EIN-6.01",
+  "last_paragraph_id": "EIN-6.43",
+  "paragraph_count": 43,
+  "opening_indonesian": "Bagian Kedua.",
+  "closing_indonesian": "hanya dapat dihindari oleh fisika yang bersesuaian dengan prinsip relativitas umum. Sebab persamaan-persamaan teori semacam itu berlaku untuk setiap benda acuan, dalam keadaan gerak apa pun ia berada."
+ },
+ "source": {
+  "name": "Project Gutenberg #77850 — Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), Albert Einstein, edisi pertama Jerman (Braunschweig: Friedr. Vieweg & Sohn, 1917) (Bagian Kedua; § 18. Prinsip relativitas khusus dan umum; § 19. Medan gravitasi; § 20. Kesamaan massa lembam dan massa berat sebagai argumen untuk postulat relativitas umum; § 21. Sejauh mana dasar-dasar mekanika klasik dan teori relativitas khusus tidak memuaskan? unit ini; Kata Pengantar dan § 1–29 dalam 8 unit)",
+  "url": "https://www.gutenberg.org/ebooks/77850",
+  "text_url": "https://www.gutenberg.org/files/77850/77850-0.txt",
+  "note": "Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya. Terjemahan Indonesia baru langsung dari Jerman 1917, bukan dari Inggris Lawson."
+ },
+ "source_name": "Project Gutenberg #77850 — Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), Albert Einstein, edisi pertama Jerman (Braunschweig: Friedr. Vieweg & Sohn, 1917)",
+ "source_url": "https://www.gutenberg.org/ebooks/77850",
+ "colophon": "Teks dasar Jerman Project Gutenberg #77850, Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich) karya Albert Einstein, edisi pertama 1917. Terjemahan Indonesia baru langsung dari Jerman itu, bukan dari Inggris Lawson, dinyatakan terbuka. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar (Desember 1916), Bagian Pertama § 1–17, Bagian Kedua § 18–29, dan catatan kaki [1]–[15] edisi pertama Jerman 1917, tamat sampai kalimat penutup § 29. Yang tidak dimuat ialah Bagian Ketiga §§ 30–32 tentang alam semesta sebagai keseluruhan dan Lampiran I–V, yang baru ditambahkan pada edisi-edisi kemudian (Bagian Ketiga serta Lampiran I–II pada edisi Jerman ketiga 1918, Lampiran III pada edisi Inggris pertama 1920, Lampiran IV pada 1946, Lampiran V “Relativity and the Problem of Space” pada edisi Inggris kelima belas 1954); jadi ini edisi 1917 yang utuh, bukan buku edisi kemudian yang utuh. Kolasi cetakan fisik 1917 belum dilakukan, dan gambar Fig. 1–3 serta satu gambar § 13 hanya ditandai [Gambar: …] tanpa gambarnya.",
+ "rights_status": "Teks Jerman Albert Einstein (1879–1955, wafat 18 April 1955), Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich), edisi pertama Braunschweig: Friedr. Vieweg & Sohn, 1917 (kata pengantar Desember 1916; penyunting seri Karl Scheel, 1866–1936), bebas hak cipta di Indonesia: menurut UU No. 28 Tahun 2014 Pasal 58 ayat (1) perlindungan hidup pencipta + 70 tahun terhitung 1 Januari tahun berikutnya, sehingga masa hak Einstein berakhir 31 Desember 2025 dan karyanya bebas sejak 1 Januari 2026. Terjemahan Indonesia dan syarah adalah tulisan baru proyek langsung dari teks Jerman 1917 itu (Project Gutenberg #77850), bukan terjemahan dari terjemahan: terjemahan Inggris Robert W. Lawson (1920; Lawson wafat 1960, sehingga terjemahannya masih terlindung di Indonesia sampai 31 Desember 2030) tidak dipakai dan tidak disalin. Bagian Ketiga (§§ 30–32) serta Lampiran I–V yang baru muncul pada edisi-edisi kemudian (1918, 1920, 1946, 1954) tidak dimuat. Editor, penerjemah, dan komentar modern tidak disalin; gambar Fig. 1–3 hanya ditandai [Gambar: …] tanpa gambarnya.",
+ "status": "Dapat dibaca",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "translation_license": "Menunggu keputusan proyek",
+ "mode_key": "pkt-relativity-einstein-mode",
+ "done_key": "pkt-relativity-einstein-unit-6-done",
+ "meta_description": "Relativitas: Teori Khusus dan Teori Umum Albert Einstein Unit 6 — Bagian Kedua § 18–21 — Prinsip Umum, Medan Gravitasi, dan Kotak yang Dipercepat — terjemahan Indonesia baru langsung dari teks Jerman edisi pertama 1917, Project Gutenberg #77850, bukan dari Inggris Lawson; sains historis 1916/1917, bukan relativisme moral dan bukan fisika mutakhir.",
+ "division_note": "Unit 6 — Bagian Kedua § 18–21 — Prinsip Umum, Medan Gravitasi, dan Kotak yang Dipercepat: 43 paragraf sejajar Jerman–Indonesia 1:1 (EIN-6.01–EIN-6.43); pembagian unit usulan pola pengerjaan, bukan pembagian resmi pengarang.",
+ "quality": {
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "independent_human_editor_review": false,
+  "note": "Belum melalui editor manusia independen."
+ }
+}
