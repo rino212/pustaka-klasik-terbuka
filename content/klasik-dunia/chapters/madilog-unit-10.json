@@ -1,0 +1,2121 @@
+{
+  "author_name": "Tan Malaka",
+  "book_id": "madilog",
+  "book_slug": "madilog",
+  "collection": "Klasik Dunia",
+  "colophon": "Teks dasar Tan Malaka, Madilog (ditulis 1942–1943; Sejarah Madilog 1946; terbit Widjaya, Jakarta, 1951), dari transkripsi Marxists Internet Archive; Bab III transkripsi itu dari terbitan Pusat Data Indikator, 1999, dan ejaan transkripsi telah diedit kontributor MIA. Kolom teks asli mempertahankan transkripsi apa adanya, kolom Indonesia adalah bacaan ejaan kini tulisan proyek. Kolasi terhadap cetakan fisik 1951 belum dilakukan, dinyatakan terbuka.",
+  "division_note": "Unit 10 — Pembalikan, Perlipatan, Silogisme, dan Sebab-Akibat: 328 blok paragraf sejajar teks transkripsi–ejaan kini 1:1 (MAD-10.01–MAD-10.328); pembagian unit usulan pola pengerjaan.",
+  "done_key": "pkt-madilog-unit-10-done",
+  "glossary": [
+    {
+      "definition": "Menukar pokok menjadi sebutan dan sebutan menjadi pokok dengan kebenaran yang sama.",
+      "term": "pembalikan (conversion)"
+    },
+    {
+      "definition": "Mengubah kualitas simpulan dan mengganti sebutan dengan lawan penuhnya, misalnya P menjadi tak-P.",
+      "term": "perlipatan (obversion)"
+    },
+    {
+      "definition": "Melipat simpulan lebih dahulu, kemudian membalikkan hasil lipatan itu.",
+      "term": "perlipatan-terbalik (contraposition)"
+    },
+    {
+      "definition": "Bentuk deduksi tiga simpulan: premis besar, premis kecil, dan akibat, dihubungkan kata persamaan.",
+      "term": "silogisme"
+    },
+    {
+      "definition": "Istilah tengah yang hadir pada kedua premis dan hilang pada kesimpulan, misalnya manusia pada contoh Socrates.",
+      "term": "kata persamaan"
+    },
+    {
+      "definition": "Diagram lingkaran S dan P untuk melihat hubungan masuk, sebagian, atau terpisah; dalam transkripsi gambarnya hilang.",
+      "term": "gambaran Euler"
+    },
+    {
+      "definition": "Daerah yang lebih luas dan bagian yang lebih sempit di dalamnya, misalnya hewan dan manusia.",
+      "term": "genus dan spesies"
+    },
+    {
+      "definition": "Sifat pembeda yang memisahkan sesuatu dari benda lain dalam kelas yang sama.",
+      "term": "diferensia"
+    },
+    {
+      "definition": "Sifat kebetulan yang tidak menentukan nama atau sifat khas benda, misalnya tukang besi yang juga pandai memancing.",
+      "term": "aksiden"
+    },
+    {
+      "definition": "Perkara yang mendahului akibat dan menjadi calon sebab yang harus diperiksa.",
+      "term": "antecedent"
+    }
+  ],
+  "id": "madilog-unit-10",
+  "id_number": 10,
+  "intro": "Unit ini adalah latihan logika formal yang paling padat. Pembalikan perkara B dan C sah sebagai pembalikan biasa, sedangkan perkara D tidak mempunyai pembalikan karena kuantitas istilahnya berubah. Perlipatan mengganti sebutan dengan lawannya, perlipatan-terbalik menggabungkan perlipatan dan pembalikan, lalu silogisme menyusun simpulan besar, simpulan kecil, dan akibat melalui kata persamaan. Tan Malaka memakai contoh haji, kafir, murtad, riba, puasa, surga, dan neraka untuk menguji bentuk berpikir; contoh-contoh itu dibaca historis sebagai bahan latihan 1943, bukan vonis proyek atas agama masa kini. Bagian akhir beralih ke genus, spesies, diferensia, aksiden, sebab-akibat, dan jalan persamaan dengan contoh malaria dan nyamuk Anopheles. Kritik mistika dan agama dibaca dalam konteks kolonial/Jepang, dan sains 1943 sebagian usang. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek.",
+  "kicker_label": "Unit 10 — Pembalikan, Perlipatan, Silogisme, dan Sebab-Akibat",
+  "meta_description": "Madilog Tan Malaka Unit 10 — Pembalikan, Perlipatan, Silogisme, dan Sebab-Akibat — teks transkripsi Widjaya 1951 sejajar bacaan ejaan kini",
+  "mode_key": "pkt-madilog-mode",
+  "nav_label": "Unit 10 — Pembalikan, Perlipatan, Silogisme, dan Sebab-Akibat",
+  "number": 10,
+  "original_language": {
+    "code": "id",
+    "label": "Teks Indonesia asli Tan Malaka (Madilog, 1943; transkripsi MIA dari Widjaya 1951)"
+  },
+  "page_slug": "madilog-unit-10",
+  "paragraphs": [
+    {
+      "english": "Simpulan Asal : Tak ada S masuk P.",
+      "id": "MAD-10.01",
+      "indonesian": "Simpulan (proposisi) Asal: Tak ada S masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Tak ada P masuk S",
+      "id": "MAD-10.02",
+      "indonesian": "Pembalikan (konversi): Tak ada P masuk S",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Gambaran Euler: S P",
+      "id": "MAD-10.03",
+      "indonesian": "Gambaran Euler: S P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Disini nampak tak ada S masuk ke daerah P dan dalam pembalikannya tak ada P meliputi S. keduanya tak tahu menahu. Kedua kalimat sama nilai dan kedudukannya). Pembalikan ini dinamai “pembalikan biasa” (Conversion simply).",
+      "id": "MAD-10.04",
+      "indonesian": "(Di sini nampak tak ada S masuk ke daerah P dan dalam pembalikannya tak ada P meliputi S. Keduanya tak tahu menahu. Kedua kalimat sama nilai dan kedudukannya). Pembalikan (konversi) ini dinamai “pembalikan (konversi) biasa” (Konversi simply).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perkara C, yakni sebagian S masuk P.",
+      "id": "MAD-10.05",
+      "indonesian": "Perkara C, yakni sebagian S masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Ump: Sebagian orang Nippon beragama Budha.",
+      "id": "MAD-10.06",
+      "indonesian": "Ump: Sebagian orang Jepang (Nippon) beragama Buddha.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikannya: Sebagian dari yang beragama Budha ialah orang Nippon.",
+      "id": "MAD-10.07",
+      "indonesian": "Pembalikannya: Sebagian dari yang beragama Buddha ialah orang Jepang (Nippon).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Jadi tidak umumnya yang beragama Budha itu orang Nippon, orang Birma, Thai, Annam, dan Cylon banyak yang beragama Budha).",
+      "id": "MAD-10.08",
+      "indonesian": "(Jadi tidak umumnya yang beragama Buddha itu orang Jepang (Nippon), orang Burma, Thai, Annam, dan Seylon banyak yang beragama Buddha).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dengan formule:",
+      "id": "MAD-10.09",
+      "indonesian": "Dengan rumus:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan asal : Sebagian S masuk P.",
+      "id": "MAD-10.10",
+      "indonesian": "Simpulan (proposisi) asal: Sebagian S masuk P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Sebagian P masuk S.",
+      "id": "MAD-10.11",
+      "indonesian": "Pembalikan (konversi): Sebagian P masuk S.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Gambaran Euler: S P",
+      "id": "MAD-10.12",
+      "indonesian": "Gambaran Euler: S P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kelihatan cuma sebagian dari S yang diliputi oleh P. Dan sebaliknya juga sebagian dari P yang diliputi oleh S. tetapi kebenaran tidak terperkosa. Pembalikan semacam ini dinanami “pembalikan biasa”, seperti perkara B diatas. Perkara D, terakhir tiada dengan begitu saja bisa dibereskan. Simpulan D ini tidak mempunyai pembalikan.",
+      "id": "MAD-10.13",
+      "indonesian": "Kelihatan cuma sebagian dari S yang diliputi oleh P. Dan sebaliknya juga sebagian dari P yang diliputi oleh S. Tetapi kebenaran tidak terperkosa. Pembalikan (konversi) semacam ini dinanami “pembalikan (konversi) biasa”, seperti perkara B di atas. Perkara D, terakhir tidak ada dengan begitu saja bisa dibereskan. Simpulan (proposisi) D ini tidak mempunyai pembalikan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dalam hal balik-membalik itu, kita tidak saja mesti tukar tempat pokok dengan sebutan dan sebutan dengan pokok. Tetapi kita mesti awasi dua undang dalam balik-membalikkan. Kalau undang ini terlanggar, tiadalah syah pembalikan itu. Berlainanlah makna simpulan yang kita peroleh.",
+      "id": "MAD-10.14",
+      "indonesian": "Dalam hal balik-membalik itu, kita tidak saja mesti tukar tempat pokok (subjek) dengan sebutan (predikat) dan sebutan dengan pokok. Tetapi kita mesti awasi dua undang (hukum/kaidah) dalam balik-membalikkan. Kalau undang ini terlanggar, tidaklah sah pembalikan (konversi) itu. Berlainanlah makna simpulan (proposisi) yang kita peroleh.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Undang pertama: Quality, “ya atau tidak” mesti tetap. Jadi ya atau tidak, syah atau betul pada “simpulan asal” mesti syah atau batal, ya atau tidak juga pada pembalikan. Dalam pembalikan kita diatas A, B, C undang itu ada diikuti. (Periksalah).",
+      "id": "MAD-10.15",
+      "indonesian": "Undang (hukum/kaidah) pertama: Kualitas (quality), “ya atau tidak” mesti tetap. Jadi ya atau tidak, sah atau betul pada “simpulan (proposisi) asal” mesti sah atau batal, ya atau tidak juga pada pembalikan (konversi). Dalam pembalikan kita di atas A, B, C undang (hukum/kaidah) itu ada diikuti. (Periksalah).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Undang kedua: Quantity mesti tetap pula. Tak boleh dimasukkan “term” berhubung dengan pokok atau sebutan kalimat atau simpulan! Kepada Pembalikan kalau term itu tak ada dalam simpulan asal. Sekarang kita periksa perkara D.",
+      "id": "MAD-10.16",
+      "indonesian": "Undang (hukum/kaidah) kedua: Kuantitas (quantity) mesti tetap pula. Tak boleh dimasukkan “term” berhubungan dengan pokok (subjek) atau sebutan (predikat) kalimat atau simpulan (proposisi)! Kepada Pembalikan (konversi) kalau term itu tak ada dalam simpulan asal. Sekarang kita periksa perkara D.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Umpamanya: Simpulan Asal: Sebagian orang beragama itu tidak (bukan) orang Islam.",
+      "id": "MAD-10.17",
+      "indonesian": "Umpamanya: Simpulan (proposisi) Asal: Sebagian orang beragama itu tidak (bukan) orang Islam.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan: Sebagian orang Islam itu tidak beragama.",
+      "id": "MAD-10.18",
+      "indonesian": "Pembalikan (konversi): Sebagian orang Islam itu tidak beragama.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Teranglah salahnya pembalikan itu, karena tidak ada bagian atau seorangpun dari Kaum Muslimin yang tidak beragama Islam. Islam itu artinya Agama. Sebagian orang Islam artinya orang beragama Islam. Kalau orang beragama Islam itu dikatakan tidak beragama, maka simpulan semacam itu bertentangan dengan dirinya sendiri. Undang apakah yang dilanggar dalam pembalikan (D) ini? (Lihat kembali pembalikan diatas!).",
+      "id": "MAD-10.19",
+      "indonesian": "Teranglah salahnya pembalikan (konversi) itu, karena tidak ada bagian atau seorangpun dari Kaum Muslimin yang tidak beragama Islam. Islam itu artinya Agama. Sebagian orang Islam artinya orang beragama Islam. Kalau orang beragama Islam itu dikatakan tidak beragama, maka simpulan (proposisi) semacam itu bertentangan dengan dirinya sendiri. Undang (hukum/kaidah) apakah yang dilanggar dalam pembalikan (D) ini? (Lihat kembali pembalikan di atas!).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Quality, ya atau tidaknya, memang tidak dilanggar. Pada simpulan Asal kita dapati kata “tidak” dan pada pembatalan juga kata “tidak”. Jadi kedua simpulan berdasarkan negative, bertidak. Begitulah undang pertama tidak dilanggar.",
+      "id": "MAD-10.20",
+      "indonesian": "Kualitas (quality), ya atau tidaknya, memang tidak dilanggar. Pada simpulan (proposisi) Asal kita dapati kata “tidak” dan pada pembatalan juga kata “tidak”. Jadi kedua simpulan berdasarkan negatif, bertidak. Begitulah undang (hukum/kaidah) pertama tidak dilanggar.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Undang kedua: Quantity. Pada simpulan Asal, kita lihat orang Islam sebagai sebutan (predicate) itu dimaksudkan semua orang Islam. Tetapi pada pembalikan orang Islam yang dimaksudkan itu cuma sebagian saja. Disinilah pelanggarannya terjadi, yaitu pada Undang kedua Quantity, banyak bilangan. Menurut undang bilangannya term (istilah) itu mesti tetap jumlahnya.",
+      "id": "MAD-10.21",
+      "indonesian": "Undang (hukum/kaidah) kedua: Kuantitas (quantity). Pada simpulan (proposisi) Asal, kita lihat orang Islam sebagai sebutan (predikat) (predicate) itu dimaksudkan semua orang Islam. Tetapi pada pembalikan (konversi) orang Islam yang dimaksudkan itu cuma sebagian saja. Disinilah pelanggarannya terjadi, yaitu pada Undang kedua Kuantitas (quantity), banyak bilangan. Menurut undang (hukum/kaidah) bilangannya term (istilah) itu mesti tetap jumlahnya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dengan Formula, maka pembalikan itu juga tidak bisa dinyatakan dengan pasti, karena memang dalam pembalikan itu boleh jadi: (1) tak ada yang P masuk S (2) semua P itu S atau (3) sebagian P = sebagian S.",
+      "id": "MAD-10.22",
+      "indonesian": "Dengan Rumus, maka pembalikan (konversi) itu juga tidak bisa dinyatakan dengan pasti, karena memang dalam pembalikan itu boleh jadi: (1) tak ada yang P masuk S (2) semua P itu S atau (3) sebagian P = sebagian S.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S P S P S P",
+      "id": "MAD-10.23",
+      "indonesian": "S P S P S P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(1) (2) (3)",
+      "id": "MAD-10.24",
+      "indonesian": "(1) (2) (3)",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Keterangan:",
+      "id": "MAD-10.25",
+      "indonesian": "Keterangan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada gambar 1. P dan S tak ada bersangkutan satu sama lainnya.",
+      "id": "MAD-10.26",
+      "indonesian": "Pada gambar 1. P dan S tak ada bersangkutan satu sama lainnya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada gambar 2 Semua P menutupi S.",
+      "id": "MAD-10.27",
+      "indonesian": "Pada gambar 2 Semua P menutupi S.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada gambar 3 Sebagian P menutupi sebagian S.",
+      "id": "MAD-10.28",
+      "indonesian": "Pada gambar 3 Sebagian P menutupi sebagian S.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tiga kemungkinan semacam itu tidak bisa dipastikan dengan ya atau tidak saja dalam satu simpulan. Kalau berbuat begitu makna mesti terperkosa. Walaupun “conversion” itu sudah dicatat diatas, tak ada salahnya kalau disini kita kasih definisi cukup. Pembalikan ialah: Satu proses atau perubahan, dimana pokok pada simpulan (proposition) asal jadi sebutan pada pembalikan dan sebutan pada simpulan asal menjadi pokok pada pembalikan, pembalikan mana sama kebenarannya dengan simpulan asal.",
+      "id": "MAD-10.29",
+      "indonesian": "Tiga kemungkinan semacam itu tidak bisa dipastikan dengan ya atau tidak saja dalam satu simpulan (proposisi). Kalau berbuat begitu makna mesti terperkosa. Walaupun “konversi” itu sudah dicatat di atas, tak ada salahnya kalau di sini kita kasih definisi cukup. Pembalikan (konversi) ialah: Satu proses atau perubahan, di mana pokok (subjek) pada simpulan (proposisi) asal jadi sebutan (predikat) pada pembalikan (konversi) dan sebutan pada simpulan asal menjadi pokok pada pembalikan, pembalikan mana sama kebenarannya dengan simpulan asal.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembentukan semangat Revolusi Perancis tahun 1754, Rousseau mahaguru Filsafat Hegel dan Bapa Historical Materialis Marx banyak sekali menggunakan pembalikan itu. Dengan begitu daerah penyelidikan mereka bertambah dalam, arti bertambah luas dan bunyi bertambah merdu.",
+      "id": "MAD-10.30",
+      "indonesian": "Pembentukan semangat Revolusi Perancis tahun 1754, Rousseau mahaguru Filsafat Hegel dan Bapa Historical Materialis Marx banyak sekali menggunakan pembalikan (konversi) itu. Dengan begitu daerah penyelidikan mereka bertambah dalam, arti bertambah luas dan bunyi bertambah merdu.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 4. OBVERSION (PERLIPATAN).",
+      "id": "MAD-10.31",
+      "indonesian": "Pasal 4. OBVERSI (PERLIPATAN (OBVERSI)).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Permulaan kata, conversion, kata technical yang mengandung seluk-beluk yang dalam itu, saya terjemahkan dengan “pembalikan”. Kata obversion dengan “perlipatan”. Kalau kita membalikkan sesuatu barang, kain umpamanya, muka di bawah terbalik ke atas. Tetapi kalau melipat cuma sebagian kain saja yang terbalik.",
+      "id": "MAD-10.32",
+      "indonesian": "Permulaan kata, konversi, kata teknis yang mengandung seluk-beluk yang dalam itu, saya terjemahkan dengan “pembalikan (konversi)”. Kata obversi dengan “perlipatan (obversi)”. Kalau kita membalikkan sesuatu barang, kain umpamanya, muka di bahwa terbalik ke atas. Tetapi kalau melipat cuma sebagian kain saja yang terbalik.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan kalau di-definisikan: ialah perubahan bentuk (bukan arti!) satu simpulan kepada simpulan lain, dimana “sebutan”pada simpulan asal bertukar jadi “sebutan yang berlawanan arti” pada perlipatan. Perlipatan juga mempunyai Undang: “Sebutan pada perlipatan itu mesti berlainan dengan arti sebutan pada simpulan asal”. A mesti ditukar dengan non-A. Tak boleh dipakai arti setengah-setengah, yang mengandung kompromis, permufakatan pada kedua belah pihak yang berlawanan.",
+      "id": "MAD-10.33",
+      "indonesian": "Perlipatan (obversi) kalau di-definisikan: ialah perubahan bentuk (bukan arti!) satu simpulan (proposisi) kepada simpulan lain, di mana “sebutan (predikat)”pada simpulan asal bertukar jadi “sebutan yang berlawanan arti” pada perlipatan (obversi). Perlipatan juga mempunyai Undang (hukum/kaidah): “Sebutan (predikat) pada perlipatan itu mesti berlainan dengan arti sebutan pada simpulan asal”. A mesti ditukar dengan non-A. Tak boleh dipakai arti setengah-setengah, yang mengandung kompromis, permufakatan pada kedua belah pihak yang berlawanan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kita periksa sekarang 4 perkara yang sudah kita kenal .",
+      "id": "MAD-10.34",
+      "indonesian": "Kita periksa sekarang 4 perkara yang sudah kita kenal.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal. Misal: Semua Haji pernah ke Mekah.",
+      "id": "MAD-10.35",
+      "indonesian": "Simpulan (proposisi) Asal. Misal: Semua Haji pernah ke Mekah.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan: Tak satu Haji yang tak pernah ke Mekah.",
+      "id": "MAD-10.36",
+      "indonesian": "Perlipatan (obversi): Tak satu Haji yang tak pernah ke Mekah.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kata “semua” dan “tak satu” bukan berlawanan pokok, melainkan berhubungan dengan kalimat seluruhnya. Kalau berlawan dengan pokok, yakni Haji, mestinya berbunyi semua tak Haji, jadi yang bukan Haji. Jadi perlipatan dari A ialah B.",
+      "id": "MAD-10.37",
+      "indonesian": "Kata “semua” dan “tak satu” bukan berlawanan pokok (subjek), melainkan berhubungan dengan kalimat seluruhnya. Kalau berlawan dengan pokok, yakni Haji, mestinya berbunyi semua tak Haji, jadi yang bukan Haji. Jadi perlipatan (obversi) dari A ialah B.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal, Misal: Tak satu Kafir yang suci.",
+      "id": "MAD-10.38",
+      "indonesian": "Simpulan (proposisi) Asal, Misal: Tak satu Kafir yang suci.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan: Semua kafir tak suci (berdosa).",
+      "id": "MAD-10.39",
+      "indonesian": "Perlipatan (obversi): Semua kafir tak suci (berdosa).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Tak ada dan semua juga berhubungan dengan kalimat seluruhnya tidak melawan pokok simpulan! “Tak suci” itu ialah kata majemuk! Maksud saya dengan kafir bukan Kafir menurut Islam saja, tetapi Kafir dipandang dari penjuru tiap-tiap agama. Jadi perlipatan dari B itu ialah A.",
+      "id": "MAD-10.40",
+      "indonesian": "(Tak ada dan semua juga berhubungan dengan kalimat seluruhnya tidak melawan pokok (subjek) simpulan (proposisi)! “Tak suci” itu ialah kata majemuk! Maksud saya dengan kafir bukan Kafir menurut Islam saja, tetapi Kafir dipandang dari penjuru tiap-tiap agama. Jadi perlipatan (obversi) dari B itu ialah A.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal. Misal: Sebagian orang Islam itu murtad.",
+      "id": "MAD-10.41",
+      "indonesian": "Simpulan (proposisi) Asal. Misal: Sebagian orang Islam itu murtad.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan: Sebagian orang Islam itu bukan tak murtad.",
+      "id": "MAD-10.42",
+      "indonesian": "Perlipatan (obversi): Sebagian orang Islam itu bukan tak murtad.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(“Tak murtad” itu berarti takluk pada undang Islam. Jadi “bukan murtad” itu berarti dan takluk lagi. Begitulah arti perlipatan tiada berlawanan dengan arti simpulan asal. Dalam Algebra negative (-) dari negative itu jadi positive (+). Perlipatan C jadinya D.",
+      "id": "MAD-10.43",
+      "indonesian": "(“Tak murtad” itu berarti takluk pada undang (hukum/kaidah) Islam. Jadi “bukan murtad” itu berarti dan takluk lagi. Begitulah arti perlipatan (obversi) tidak ada berlawanan dengan arti simpulan (proposisi) asal. Dalam aljabar negatif (-) dari negatif itu jadi positive (+). Perlipatan (obversi) C jadinya D.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal, Misal: Sebagian orang Islam itu tidak jujur.",
+      "id": "MAD-10.44",
+      "indonesian": "Simpulan (proposisi) Asal, Misal: Sebagian orang Islam itu tidak jujur.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan: Sebagian orang Islam itu tak jujur (munafik).",
+      "id": "MAD-10.45",
+      "indonesian": "Perlipatan (obversi): Sebagian orang Islam itu tak jujur (munafik).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Tak jujur” dan “Tak-jujur” dalam Logika terkhusus ini tiada sama. Tak jujur itu disambungkan dengan “-“ jadi kata majemuk. Artinya sama dengan munafik, ialah tak jujur terhadap undang agamanya. Diluar lain dari di dalam. “Haram riba” itu kata pada umum, tetapi riba lebih dari 1800% setahun diterima juga, malah jadi penghidupan bagi golongannya turun temurun. Perlipatan D ialah C.",
+      "id": "MAD-10.46",
+      "indonesian": "“Tak jujur” dan “Tak-jujur” dalam Logika terkhusus ini tidak ada sama. Tak jujur itu disambungkan dengan “-“ jadi kata majemuk. Artinya sama dengan munafik, ialah tak jujur terhadap undang (hukum/kaidah) agamanya. Diluar lain dari di dalam. “Haram riba” itu kata pada umum, tetapi riba lebih dari 1800% setahun diterima juga, malah jadi penghidupan bagi golongannya turun temurun. Perlipatan (obversi) D ialah C.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jumlah ujian: Perlipatan A ialah B, Perlipatan B ialah A, perlipatan C ialah D dan perlipatan D ialah C. Dengan lipat-melipat ini sekarang marilah kita hadapi Alam (universe) ini. Semua di Alam ini ialah Islam atau tak Islam. (Islam dipakai sebagai nama sifat), menurut filsafat Islam atau tidak, betul atau salah, P atau Non-P. Apa yang P bukan masuk non-P. Formulanya: P atau tak P. (Non-P)",
+      "id": "MAD-10.47",
+      "indonesian": "Jumlah ujian: Perlipatan (obversi) A ialah B, Perlipatan B ialah A, perlipatan (obversi) C ialah D dan perlipatan D ialah C. Dengan lipat-melipat ini sekarang marilah kita hadapi Alam (alam semesta (universe)) ini. Semua di Alam ini ialah Islam atau tak Islam. (Islam dipakai sebagai nama sifat), menurut filsafat Islam atau tidak, betul atau salah, P atau Non-P. Apa yang P bukan masuk non-P. Formulanya: P atau tak P. (Non-P)",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kalau “S itu P” maka “S itu bukan tak-P”; kalau S itu berada dikiri, maka S itu tidak dikanan. Sebaliknya kalau “S tak P” maka S itu tidak P; kalau tidak di kanan, maka ia dikiri.",
+      "id": "MAD-10.48",
+      "indonesian": "Kalau “S itu P” maka “S itu bukan tak-P”; kalau S itu berada di kiri, maka S itu tidak di kanan. Sebaliknya kalau “S tak P” maka S itu tidak P; kalau tidak di kanan, maka ia di kiri.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Di Eulerkan.",
+      "id": "MAD-10.49",
+      "indonesian": "Di Eulerkan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kalau S-P : maka S itu tidak masuk tak P",
+      "id": "MAD-10.50",
+      "indonesian": "Kalau S-P: maka S itu tidak masuk tak P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "bukan:",
+      "id": "MAD-10.51",
+      "indonesian": "Bukan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S tak P",
+      "id": "MAD-10.52",
+      "indonesian": "S tak P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kalau S – tak P : maka S itu tidak P",
+      "id": "MAD-10.53",
+      "indonesian": "Kalau S – tak P: maka S itu tidak P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "bukan:",
+      "id": "MAD-10.54",
+      "indonesian": "Bukan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S P",
+      "id": "MAD-10.55",
+      "indonesian": "S P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sekarang kita sebentar balik kepada conversion, pembalikan. Tadi kita katakan D itu tidak bisa dibalikkan. Tetapi dengan memakai cara perlipatan, kita bisa mendapatkan hasil. Marilah kita ambil contoh yang dahulu:",
+      "id": "MAD-10.56",
+      "indonesian": "Sekarang kita sebentar balik kepada konversi, pembalikan (konversi). Tadi kita katakan D itu tidak bisa dibalikkan. Tetapi dengan memakai cara perlipatan (obversi), kita bisa mendapatkan hasil. Marilah kita ambil contoh yang dahulu:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan : Sebagian orang beragama itu tidak orang Islam.",
+      "id": "MAD-10.57",
+      "indonesian": "Simpulan (proposisi): Sebagian orang beragama itu tidak orang Islam.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Sebagian orang Islam itu tidak beragama.",
+      "id": "MAD-10.58",
+      "indonesian": "Pembalikan (konversi): Sebagian orang Islam itu tidak beragama.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kita ingat pembalikan itu salah.",
+      "id": "MAD-10.59",
+      "indonesian": "Kita ingat pembalikan (konversi) itu salah.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sekarang kita jadikan, tidak orang Islam itu kata majemuk seperti tak P. Kita peroleh sebagai ganti, tidak orang Islam itu kata majemuk tak Islam. Simpulan Asal sekarang kita tukar bentuknya dengan tidak menukar artinya. Kita dapati:",
+      "id": "MAD-10.60",
+      "indonesian": "Sekarang kita jadikan, tidak orang Islam itu kata majemuk seperti tak P. Kita peroleh sebagai ganti, tidak orang Islam itu kata majemuk tak Islam. Simpulan (proposisi) Asal sekarang kita tukar bentuknya dengan tidak menukar artinya. Kita dapati:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal : Sebagian orang beragama itu tak Islam (non-Islam).",
+      "id": "MAD-10.61",
+      "indonesian": "Simpulan (proposisi) Asal: Sebagian orang beragama itu tak Islam (non-Islam).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Sebagian tak Islam (non-Islam) itu orang beragama.",
+      "id": "MAD-10.62",
+      "indonesian": "Pembalikan (konversi): Sebagian tak Islam (non-Islam) itu orang beragama.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Ini benar! Sebagian tak Islam, bukan Islam itu, seperti orang Kristen dan Yahudi memang dianggap beragama juga, walaupun oleh kaum Muslimin sendiri meskipun Kafir Nasrani dan Yahudi itu dianggap oleh Muslimin Cuma Kafir Kitabi, ialah memperkosa makna Kitab Injil dan Kitab Talmud masing-masing.",
+      "id": "MAD-10.63",
+      "indonesian": "Ini benar! Sebagian tak Islam, bukan Islam itu, seperti orang Kristen dan Yahudi memang dianggap beragama juga, walaupun oleh kaum Muslimin sendiri meskipun Kafir Nasrani dan Yahudi itu dianggap oleh Muslimin Cuma Kafir Kitabi, ialah memperkosa makna Kitab Injil dan Kitab Talmud masing-masing.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Formulanya:",
+      "id": "MAD-10.64",
+      "indonesian": "Formulanya:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal : Sebagian S itu tidak P. Ini sama dengan sebagian S itu tak P.",
+      "id": "MAD-10.65",
+      "indonesian": "Simpulan (proposisi) Asal: Sebagian S itu tidak P. Ini sama dengan sebagian S itu tak P.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Sebagian tak-P itu S",
+      "id": "MAD-10.66",
+      "indonesian": "Pembalikan (konversi): Sebagian tak-P itu S",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Eulernya :",
+      "id": "MAD-10.67",
+      "indonesian": "Eulernya:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S tak P",
+      "id": "MAD-10.68",
+      "indonesian": "S tak P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Kelihatan sebagian dari S ditutupi oleh sebagian tak-P).",
+      "id": "MAD-10.69",
+      "indonesian": "(Kelihatan sebagian dari S ditutupi oleh sebagian tak-P).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Seperti pembalikan, maka perlipatan juga banyak dipakai oleh para pujangga yang jaya dan bergemilang.",
+      "id": "MAD-10.70",
+      "indonesian": "Seperti pembalikan (konversi), maka perlipatan (obversi) juga banyak dipakai oleh para pujangga yang jaya dan bergemilang.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 5. CONTRAPOSITION (PERLIPATAN-TERBALIK).",
+      "id": "MAD-10.71",
+      "indonesian": "Pasal 5. KONTRAPOSISI (PERLIPATAN-TERBALIK (KONTRAPOSISI)).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Menurut pelipatan terbalik itu suatu simpulan lebih dahulu, mesti kita lipat, kemudian lipatan itu kita balikkan. Pemeriksaan:",
+      "id": "MAD-10.72",
+      "indonesian": "Menurut pelipatan terbalik itu suatu simpulan (proposisi) lebih dahulu, mesti kita lipat, kemudian lipatan itu kita balikkan. Pemeriksaan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "A. Misal:",
+      "id": "MAD-10.73",
+      "indonesian": "A. Misal:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal : Tak ada barang di Alam ini yang tak berubah.",
+      "id": "MAD-10.74",
+      "indonesian": "Simpulan (proposisi) Asal: Tak ada barang di Alam ini yang tak berubah.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan : Semua barang yang di Alam ini berubah.",
+      "id": "MAD-10.75",
+      "indonesian": "Perlipatan (obversi): Semua barang yang di Alam ini berubah.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Eulernya :",
+      "id": "MAD-10.76",
+      "indonesian": "Eulernya:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikannya: Sebagian dari yang berubah di Alam ini, ialah barang.",
+      "id": "MAD-10.77",
+      "indonesian": "Pembalikannya: Sebagian dari yang berubah di Alam ini, ialah barang.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "B. Misal:",
+      "id": "MAD-10.78",
+      "indonesian": "B. Misal:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal : Tak ada Muslim yang makan riba.",
+      "id": "MAD-10.79",
+      "indonesian": "Simpulan (proposisi) Asal: Tak ada Muslim yang makan riba.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan : Semua Muslim tak makan riba.",
+      "id": "MAD-10.80",
+      "indonesian": "Perlipatan (obversi): Semua Muslim tak makan riba.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Di-Eulerkan :",
+      "id": "MAD-10.81",
+      "indonesian": "Di-Eulerkan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Sebagian dari yang tak makan riba itu ialah Muslimin.",
+      "id": "MAD-10.82",
+      "indonesian": "Pembalikan (konversi): Sebagian dari yang tak makan riba itu ialah Muslimin.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "{Simpulan (Pembalikan) ini rupanya ganjil tetapi benar. Bermacam-macam golongan di Indonesia kita saja masih sederhana sekali hidupnya. Umpamanya orang Papua dan Dayak. Mereka belum tahu memakai uang. Jangankan lagi memakan riba. Jadi di Indonesia ini saja Cuma sebagian saja yang Muslimin, ialah yang tak makan riba; ....andaikata, semuanya Muslimin, juga termasuk Muslimin dari Hadramatu, tak makan riba}",
+      "id": "MAD-10.83",
+      "indonesian": "{Simpulan (proposisi) (Pembalikan (konversi)) ini rupanya ganjil tetapi benar. Bermacam-macam golongan di Indonesia kita saja masih sederhana sekali hidupnya. Umpamanya orang Papua dan Dayak. Mereka belum tahu memakai uang. Jangankan lagi memakan riba. Jadi di Indonesia ini saja Cuma sebagian saja yang Muslimin, ialah yang tak makan riba;....andaikata, semuanya Muslimin, juga termasuk Muslimin dari Hadramaut, tak makan riba}",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "C. Misal : Simpulan Asal : Sebagian Muslimin tidak bisa tak Sembayang.",
+      "id": "MAD-10.84",
+      "indonesian": "C. Misal: Simpulan (proposisi) Asal: Sebagian Muslimin tidak bisa tak sembahyang.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan : Sebagian Muslimin sembayang.",
+      "id": "MAD-10.85",
+      "indonesian": "Perlipatan (obversi): Sebagian Muslimin sembahyang.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "{Disini kita berjumpa dengan dua tidak, ialah ,tidak tak sembayang”.",
+      "id": "MAD-10.86",
+      "indonesian": "{Di sini kita berjumpa dengan dua tidak, ialah,tidak tak sembahyang”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "{Belum pernah kita berjumpa dengan dua tidak (negative) dalam rangkaian begini}.",
+      "id": "MAD-10.87",
+      "indonesian": "{Belum pernah kita berjumpa dengan dua tidak (negatif) dalam rangkaian begini}.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Yang tak sembayang itu tidak sebagian Muslimin. Ini",
+      "id": "MAD-10.88",
+      "indonesian": "Pembalikan (konversi): Yang tak sembahyang itu tidak sebagian Muslimin. Ini",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan tidak bisa di artikan atau di Eulerkan. Tiada ada",
+      "id": "MAD-10.89",
+      "indonesian": "Simpulan (proposisi) tidak bisa di artikan atau di Eulerkan. Tidak ada",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sedikit juga kepastian di dalamnya.",
+      "id": "MAD-10.90",
+      "indonesian": "Sedikit juga kepastian di dalamnya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebutan simpulan ialah, tidak sebagian Muslimin ”Boleh jadi kalimat itu berarti, semuanya” Muslimin. Jadi pembalikan boleh jadi berarti: Yang tidak sembayang itu ialah semuanya. Ini tentulah bertentangan dengan arti Simpulan Asal. Tentulah juga melanggar filsafat Islam. Dalam Logika C itu juga dianggap sebagai simpulan yang tiada bisa dilipat-balik-kan.",
+      "id": "MAD-10.91",
+      "indonesian": "Sebutan (predikat) simpulan (proposisi) ialah, tidak sebagian Muslimin ”Boleh jadi kalimat itu berarti, semuanya” Muslimin. Jadi pembalikan (konversi) boleh jadi berarti: Yang tidak sembahyang itu ialah semuanya. Ini tentulah bertentangan dengan arti Simpulan (proposisi) Asal. Tentulah juga melanggar filsafat Islam. Dalam Logika C itu juga dianggap sebagai simpulan yang tidak ada bisa dilipat-balik-kan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "D. Misal:",
+      "id": "MAD-10.92",
+      "indonesian": "D. Misal:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Asal : Sebagian Muslimin tak puasa.",
+      "id": "MAD-10.93",
+      "indonesian": "Simpulan (proposisi) Asal: Sebagian Muslimin tak puasa.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perlipatan: Sebagian Muslim itu puasa.",
+      "id": "MAD-10.94",
+      "indonesian": "Perlipatan (obversi): Sebagian Muslim itu puasa.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "DiEulerkan :",
+      "id": "MAD-10.95",
+      "indonesian": "DiEulerkan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "M P",
+      "id": "MAD-10.96",
+      "indonesian": "M P",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pembalikan : Sebagian yang berpuasa itu ialah sebagian Muslim.",
+      "id": "MAD-10.97",
+      "indonesian": "Pembalikan (konversi): Sebagian yang berpuasa itu ialah sebagian Muslim.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Kebenarannya nyata. Bukan saja kaum Muslimin, tetapi diantara Yahudi, Pendeta Hindu, atau Budha, ada juga yang berpuasa. Dan tidak semuanya Muslimin itu berpuasa).",
+      "id": "MAD-10.98",
+      "indonesian": "(Kebenarannya nyata. Bukan saja kaum Muslimin, tetapi diantara Yahudi, Pendeta Hindu, atau Buddha, ada juga yang berpuasa. Dan tidak semuanya Muslimin itu berpuasa).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 6. SYLLOGISM.",
+      "id": "MAD-10.99",
+      "indonesian": "Pasal 6. SILOGISME.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bagian 1. PASANGAN SIMPULAN BESAR DAN KECIL.",
+      "id": "MAD-10.100",
+      "indonesian": "Bagian 1. PASANGAN SIMPULAN (PROPOSISI) BESAR DAN KECIL.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bermula diperingatkan yang sudah di uraikan lebih dahulu: Induction, ialah cara berpikir, “dari beberapa bukti naik ke undang”. Kawannya ialah Deduction, yakni cara “dari undang turun ke bukti”. Pada Geometry, cara berpikir Deduction ini mendapat lapang yang luas sekali. Juga dalam Ilmu Kodrat & Co, Deduction mendapat lapang yang luas sekali.",
+      "id": "MAD-10.101",
+      "indonesian": "Bermula diperingatkan yang sudah di uraikan lebih dahulu: Induksi, ialah cara berpikir, “dari beberapa bukti naik ke undang (hukum/kaidah)”. Kawannya ialah Deduksi, yakni cara “dari undang turun ke bukti”. Pada Geometri, cara berpikir Deduksi ini mendapat lapang yang luas sekali. Juga dalam Ilmu Kodrat & Co, Deduksi mendapat lapang yang luas sekali.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Satu bentuk dari cara berpikir menurun dari undang ke bukti itu, yakni satu bentuk “penglaksanaan”, dalam Logika dinamai SYLLOGISM. Jadi SYLLOGISM ini Cuma bentuk lain dari berpikir menurut cara Deduction.",
+      "id": "MAD-10.102",
+      "indonesian": "Satu bentuk dari cara berpikir menurun dari undang (hukum/kaidah) ke bukti itu, yakni satu bentuk “penglaksanaan (penerapan deduksi)”, dalam Logika dinamai SILOGISME. Jadi SILOGISME ini Cuma bentuk lain dari berpikir menurut cara Deduksi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perhatikanlah bentuk berpikir dibawah ini:",
+      "id": "MAD-10.103",
+      "indonesian": "Perhatikanlah bentuk berpikir di bahwa ini:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua manusia bakal mati.",
+      "id": "MAD-10.104",
+      "indonesian": "Semua manusia bakal mati.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Socrates manusia juga.",
+      "id": "MAD-10.105",
+      "indonesian": "Socrates manusia juga.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Socrates itu bakal mati.",
+      "id": "MAD-10.106",
+      "indonesian": "Socrates itu bakal mati.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Lebih dari 2000 tahun Simpulan tiga serangkai semacam ini tercantum dalam kebanyakan buku Logika, sebagian jatuh dari aliran pikiran menurut SYLLOGISM. Sebagai peringatan dan kehormatan pada maha guru yang maha satria, maka suci dan maha mulia, maha para ahli Logika, dari abad ke abad terus-menerus memegang nama Socrates, guru dari Plato dan Aristoteles itu dalam simpulan tiga serangkai tadi.",
+      "id": "MAD-10.107",
+      "indonesian": "Lebih dari 2000 tahun Simpulan (proposisi) tiga serangkai semacam ini tercantum dalam kebanyakan buku Logika, sebagian jatuh dari aliran pikiran menurut SILOGISME. Sebagai peringatan dan kehormatan pada maha guru yang maha satria, maka suci dan maha mulia, maha para ahli Logika, dari abad ke abad terus-menerus memegang nama Socrates, guru dari Plato dan Aristoteles itu dalam simpulan (proposisi) tiga serangkai tadi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Semua manusia bakal mati”, dinamai mayor-premise, simpulan besar.",
+      "id": "MAD-10.108",
+      "indonesian": "“Semua manusia bakal mati”, dinamai premis mayor, simpulan (proposisi) besar.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Socrates manusia juga”, dinamai minor-premise, simpulan kecil.",
+      "id": "MAD-10.109",
+      "indonesian": "“Socrates manusia juga”, dinamai premis minor, simpulan (proposisi) kecil.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Socrates itu bakal mati”, dinamai conclusion, simpulan akibat.",
+      "id": "MAD-10.110",
+      "indonesian": "“Socrates itu bakal mati”, dinamai kesimpulan, simpulan (proposisi) akibat.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Akibat, yakni simpulan ketiga, menurun dari kedua simpulan dahulu, ialah simpulan besar, (1) dan simpulan kecil, (2) Kedua simpulan dibelakang ini (1 dan 2) pasti dipasang menurut hukum yang tetap. Simpulan 1 dan 2 ada mempunyai term (yakni salah satu dari pokok atau sebutan) yang bersamaan, bernama Commonterm atau middle-term yakni term bersama, kata persamaan. Pada simpulan 1 dan 2 kita lihat term kata yang bersamaan itu ialah kata “manusia”.",
+      "id": "MAD-10.111",
+      "indonesian": "Akibat, yakni simpulan (proposisi) ketiga, menurun dari kedua simpulan dahulu, ialah simpulan besar, (1) dan simpulan kecil, (2) Kedua simpulan di belakang ini (1 dan 2) pasti dipasang menurut hukum yang tetap. Simpulan (proposisi) 1 dan 2 ada mempunyai term (yakni salah satu dari pokok (subjek) atau sebutan (predikat)) yang bersamaan, bernama istilah tengah (common term) atau istilah tengah (middle term) yakni term bersama, kata persamaan. Pada simpulan 1 dan 2 kita lihat term kata yang bersamaan itu ialah kata “manusia”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada akibat kata persamaan itu hilang, tak ada lagi. Kita lihat pula, bahwa simpulan pertama mengandung bukti lebih besar, lebih luas dari yang kedua. Pada simpulan pertama, kita berjumpa “semua” manusia, sedangkan pada simpulan kedua kita berjumpa dengan satu manusia saja, ialah Socrates. Sebab (luas artinya) umumnya simpulan pertama itu, maka ia dinamai dalam Logika, simpulan besar yang mengenai seorang saja, ialah simpulan 2 dinamai simpulan kecil.",
+      "id": "MAD-10.112",
+      "indonesian": "Pada akibat kata persamaan itu hilang, tak ada lagi. Kita lihat pula, bahwa simpulan (proposisi) pertama mengandung bukti lebih besar, lebih luas dari yang kedua. Pada simpulan pertama, kita berjumpa “semua” manusia, sedangkan pada simpulan kedua kita berjumpa dengan satu manusia saja, ialah Socrates. Sebab (luas artinya) umumnya simpulan pertama itu, maka ia dinamai dalam Logika, simpulan besar yang mengenai seorang saja, ialah simpulan 2 dinamai simpulan kecil.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasangan tiga serangkai mesti takluk pada hukum dibawah ini:",
+      "id": "MAD-10.113",
+      "indonesian": "Pasangan tiga serangkai mesti takluk pada hukum di bahwa ini:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan Umum (Universal proposition) mesti dipakai sebagai simpulan besar (mayor premise).",
+      "id": "MAD-10.114",
+      "indonesian": "Simpulan (proposisi) Umum (Universal proposisi) mesti dipakai sebagai simpulan (proposisi) besar (mayor premis).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kata persamaan (common-term) mesti jadi sebutan dari simpulan kecil (minor-premise).",
+      "id": "MAD-10.115",
+      "indonesian": "Kata persamaan (istilah tengah (common term)) mesti jadi sebutan (predikat) dari simpulan (proposisi) kecil (premis minor).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kalau “kata persamaan” (dalam hal ini manusia) kita pendekkan saja dengan huruf M, sembarang huruf pun boleh. Dan bakal mati dengan huruf B, akhirnya Socrates dengan S, maka formula yang kita peroleh:",
+      "id": "MAD-10.116",
+      "indonesian": "Kalau “kata persamaan” (dalam hal ini manusia) kita pendekkan saja dengan huruf M, sembarang huruf pun boleh. Dan bakal mati dengan huruf B, akhirnya Socrates dengan S, maka rumus yang kita peroleh:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua M B",
+      "id": "MAD-10.117",
+      "indonesian": "Semua M B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S M",
+      "id": "MAD-10.118",
+      "indonesian": "S M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jadi S B",
+      "id": "MAD-10.119",
+      "indonesian": "Jadi S B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Di Eulerkan :",
+      "id": "MAD-10.120",
+      "indonesian": "Di Eulerkan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Perhatikanlah SYLLOGISM dibawah ini:",
+      "id": "MAD-10.121",
+      "indonesian": "Perhatikanlah SILOGISME di bahwa ini:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua manusia itu berakal.",
+      "id": "MAD-10.122",
+      "indonesian": "Semua manusia itu berakal.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tetangga saya berpikir morat-marit.",
+      "id": "MAD-10.123",
+      "indonesian": "Tetangga saya berpikir morat-marit.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tetangga saya ini berakal.",
+      "id": "MAD-10.124",
+      "indonesian": "Tetangga saya ini berakal.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Benarkah akibat dari SYLLOGISM ini?",
+      "id": "MAD-10.125",
+      "indonesian": "Benarkah akibat dari SILOGISME ini?",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Marilah kita pasang satu persatu simpulan menurut hukum",
+      "id": "MAD-10.126",
+      "indonesian": "Marilah kita pasang satu persatu simpulan (proposisi) menurut hukum",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "M B",
+      "id": "MAD-10.127",
+      "indonesian": "M B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua manusia itu berakal. M",
+      "id": "MAD-10.128",
+      "indonesian": "Semua manusia itu berakal. M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tetangga saya, yang berpikir morat-marit ini, ialah manusia.",
+      "id": "MAD-10.129",
+      "indonesian": "Tetangga saya, yang berpikir morat-marit ini, ialah manusia.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tetangga saya, yang berpikir morat-marit ini (S) ialah berakal (B).",
+      "id": "MAD-10.130",
+      "indonesian": "Tetangga saya, yang berpikir morat-marit ini (S) ialah berakal (B).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jadi cocok dengan formula:",
+      "id": "MAD-10.131",
+      "indonesian": "Jadi cocok dengan rumus:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua M B",
+      "id": "MAD-10.132",
+      "indonesian": "Semua M B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S M",
+      "id": "MAD-10.133",
+      "indonesian": "S M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jadi S B",
+      "id": "MAD-10.134",
+      "indonesian": "Jadi S B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Rupanya salah, tetapi sebetulnya benar dan pasangan simpulan bisa dibetulkan. Orang boleh berpikir morat-marit. Tetapi bagaimana juga ia masuk golongan (binatang) berakal. Kalau tidak begitu, berapa bagian manusia diatas bumi kita yang berpikir menurut Logika Mistika, kaki ke atas, kepala ke bawah, yang mesti kita keluarkan dari golongan “berakal”. Dalam arti umumnya, bulat, in the board sense, memang semua manusia itu berakal. Tetapi pada arti terkhususnya, in the narrow sense, ada diantara manusia itu yang mempunyai akal miring dari akal sempurna.",
+      "id": "MAD-10.135",
+      "indonesian": "Rupanya salah, tetapi sebetulnya benar dan pasangan simpulan (proposisi) bisa dibetulkan. Orang boleh berpikir morat-marit. Tetapi bagaimana juga ia masuk golongan (binatang) berakal. Kalau tidak begitu, berapa bagian manusia di atas bumi kita yang berpikir menurut Logika Mistika, kaki ke atas, kepala ke bahwa, yang mesti kita keluarkan dari golongan “berakal”. Dalam arti umumnya, bulat, in the broad sense, memang semua manusia itu berakal. Tetapi pada arti terkhususnya, in the narrow sense, ada diantara manusia itu yang mempunyai akal miring dari akal sempurna.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bagian 2. PASANGAN 2 SIMPULAN BESAR.",
+      "id": "MAD-10.136",
+      "indonesian": "Bagian 2. PASANGAN 2 SIMPULAN (PROPOSISI) BESAR.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Misal (saja) : Semua Muslimin mesti sabar (terima nasib dari Tuhan).",
+      "id": "MAD-10.137",
+      "indonesian": "Misal (saja): Semua Muslimin mesti sabar (terima nasib dari Tuhan).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua orang sabar mesti juga terima kezaliman.",
+      "id": "MAD-10.138",
+      "indonesian": "Semua orang sabar mesti juga terima kezaliman.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Diatas ada dua simpulan besar, mayor premise, bagiamana kita mesti susun?",
+      "id": "MAD-10.139",
+      "indonesian": "Di atas ada dua simpulan (proposisi) besar, mayor premis, bagiamana kita mesti susun?",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dalam hal ini kita mesti cari pasangan yang bisa menimbulkan akibat. Hukuman yang pertama tiada bisa kita jalankan, karena kedua simpulan itu tidak berbesar dan berkecil, melainkan keduanya besar. Jadi kita mesti lari kehukum kedua.",
+      "id": "MAD-10.140",
+      "indonesian": "Dalam hal ini kita mesti cari pasangan yang bisa menimbulkan akibat. Hukuman yang pertama tidak ada bisa kita jalankan, karena kedua simpulan (proposisi) itu tidak berbesar dan berkecil, melainkan keduanya besar. Jadi kita mesti lari kehukum kedua.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Lebih baik kita formulakan lebih dahulu, supaya mudah ditinjau. Semua Muslimin dipendekkan jadi B, sabar dengan M dan penerima kedaliman C.",
+      "id": "MAD-10.141",
+      "indonesian": "Lebih baik kita formulakan lebih dahulu, supaya mudah ditinjau. Semua Muslimin dipendekkan jadi B, sabar dengan M dan penerima kezaliman C.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kita peroleh formula:",
+      "id": "MAD-10.142",
+      "indonesian": "Kita peroleh rumus:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua B M",
+      "id": "MAD-10.143",
+      "indonesian": "Semua B M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua M C",
+      "id": "MAD-10.144",
+      "indonesian": "Semua M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Di Eulerkan:",
+      "id": "MAD-10.145",
+      "indonesian": "Di Eulerkan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua C M Semua M C",
+      "id": "MAD-10.146",
+      "indonesian": "Semua C M Semua M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bagaimana perhubungan C sama B?",
+      "id": "MAD-10.147",
+      "indonesian": "Bagaimana perhubungan C sama B?",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada formula itu kita tak bisa lihat perhubungan C dengan B. Pada gambaran Euler perhubungan itu nyata sekali.",
+      "id": "MAD-10.148",
+      "indonesian": "Pada rumus itu kita tak bisa lihat perhubungan C dengan B. Pada gambaran Euler perhubungan itu nyata sekali.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada Euler, kelihatan dikiri B masuk M, dan dikanan M masuk C. Jadi B mestinya masuk C, yang terbesar diantara itu. Jadi akibat boleh di Eulerkan dengan:",
+      "id": "MAD-10.149",
+      "indonesian": "Pada Euler, kelihatan di kiri B masuk M, dan di kanan M masuk C. Jadi B mestinya masuk C, yang terbesar diantara itu. Jadi akibat boleh di Eulerkan dengan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Apakah sebabnya maka pada formule kita tak bisa mengambil akibatnya?",
+      "id": "MAD-10.150",
+      "indonesian": "Apakah sebabnya maka pada rumus kita tak bisa mengambil akibatnya?",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jawab: Sebab kita melanggar hukum kedua, yang berbunyi:",
+      "id": "MAD-10.151",
+      "indonesian": "Jawab: Sebab kita melanggar hukum kedua, yang berbunyi:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kata persamaan (common term) mesti jadi “sebutan” dari simpulan kecil.",
+      "id": "MAD-10.152",
+      "indonesian": "Kata persamaan (common term) mesti jadi “sebutan (predikat)” dari simpulan (proposisi) kecil.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebab disini tak ada simpulan kecil, maka simpulan kedua mesti kita anggap sebagai simpulan kecil, yakni semua M masuk C.",
+      "id": "MAD-10.153",
+      "indonesian": "Sebab di sini tak ada simpulan (proposisi) kecil, maka simpulan kedua mesti kita anggap sebagai simpulan kecil, yakni semua M masuk C.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Mudah sekali mendapat pasangan menurut hukum kedua itu. Kalau simpulan pertama kita jadikan yang kedua dan sebaliknya, maka kita peroleh:",
+      "id": "MAD-10.154",
+      "indonesian": "Mudah sekali mendapat pasangan menurut hukum kedua itu. Kalau simpulan (proposisi) pertama kita jadikan yang kedua dan sebaliknya, maka kita peroleh:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua M C",
+      "id": "MAD-10.155",
+      "indonesian": "Semua M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua B M",
+      "id": "MAD-10.156",
+      "indonesian": "Semua B M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jadi Semua B C",
+      "id": "MAD-10.157",
+      "indonesian": "Jadi Semua B C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kembali kepada simpulan tiga serangkai, ialah umpama tadi, maka kita mendapat:",
+      "id": "MAD-10.158",
+      "indonesian": "Kembali kepada simpulan (proposisi) tiga serangkai, ialah umpama tadi, maka kita mendapat:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua penyabar mesti juga terima kezaliman.",
+      "id": "MAD-10.159",
+      "indonesian": "Semua penyabar mesti juga terima kezaliman.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua Muslimin mesti penyabar.",
+      "id": "MAD-10.160",
+      "indonesian": "Semua Muslimin mesti penyabar.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua Muslimin mesti terima kezaliman.",
+      "id": "MAD-10.161",
+      "indonesian": "Semua Muslimin mesti terima kezaliman.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Ini betul menurut Logika, Tetapi apakah betul menurut hukum Islam? Itu terserah pada para Muslimin. Kewajiban saya pada pasal ini Cuma buat menguraikan Logika saja.",
+      "id": "MAD-10.162",
+      "indonesian": "Ini betul menurut Logika, Tetapi apakah betul menurut hukum Islam? Itu terserah pada para Muslimin. Kewajiban saya pada pasal ini Cuma buat menguraikan Logika saja.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Satu Contoh lagi:",
+      "id": "MAD-10.163",
+      "indonesian": "Satu Contoh lagi:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "B M",
+      "id": "MAD-10.164",
+      "indonesian": "B M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Cuma calon surga itu Muslimin.",
+      "id": "MAD-10.165",
+      "indonesian": "Cuma calon surga itu Muslimin.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "M C",
+      "id": "MAD-10.166",
+      "indonesian": "M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada Muslimin yang Kafir.",
+      "id": "MAD-10.167",
+      "indonesian": "Tak ada Muslimin yang Kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Formulenya.",
+      "id": "MAD-10.168",
+      "indonesian": "Rumusnya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua B M",
+      "id": "MAD-10.169",
+      "indonesian": "Semua B M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada M C",
+      "id": "MAD-10.170",
+      "indonesian": "Tak ada M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada formula inipun kita tak bisa mengambil akibat. Sebabnya karena ia melanggar hukum 2. Jadi formula inipun mesti di balikkan, seperti diatas tadi, yang pertama menjadi yang kedua dan sebaliknya.",
+      "id": "MAD-10.171",
+      "indonesian": "Pada rumus inipun kita tak bisa mengambil akibat. Sebabnya karena ia melanggar hukum 2. Jadi rumus inipun mesti di balikkan, seperti di atas tadi, yang pertama menjadi yang kedua dan sebaliknya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kita peroleh :",
+      "id": "MAD-10.172",
+      "indonesian": "Kita peroleh:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "1. Tak ada M C",
+      "id": "MAD-10.173",
+      "indonesian": "1. Tak ada M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "2. Semua B M",
+      "id": "MAD-10.174",
+      "indonesian": "2. Semua B M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Di Eulerkan:",
+      "id": "MAD-10.175",
+      "indonesian": "Di Eulerkan:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "1 2",
+      "id": "MAD-10.176",
+      "indonesian": "1 2",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sekarang akibat bisa ditarik, yakni:",
+      "id": "MAD-10.177",
+      "indonesian": "Sekarang akibat bisa ditarik, yakni:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada B C (Lihat peng-Euler-an!)",
+      "id": "MAD-10.178",
+      "indonesian": "Tak ada B C (Lihat peng-Euler-an!)",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bentukan sempurna: Tak ada calon surga yang kafir.",
+      "id": "MAD-10.179",
+      "indonesian": "Bentukan sempurna: Tak ada calon surga yang kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kembali pada tiga Serangkai sebagai umpama diatas kita bisa bentuk:",
+      "id": "MAD-10.180",
+      "indonesian": "Kembali pada tiga Serangkai sebagai umpama di atas kita bisa bentuk:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada Muslim yang kafir.",
+      "id": "MAD-10.181",
+      "indonesian": "Tak ada Muslim yang kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua calon surga itu Muslimin.",
+      "id": "MAD-10.182",
+      "indonesian": "Semua calon surga itu Muslimin.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada calon surga yang kafir.",
+      "id": "MAD-10.183",
+      "indonesian": "Tak ada calon surga yang kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Menurut hukum pembalikan, maka yang diatas ini bisa pula kita balikkan dengan tiada mengubah artinya: Tak ada kafir yang calon surga.",
+      "id": "MAD-10.184",
+      "indonesian": "Menurut hukum pembalikan (konversi), maka yang di atas ini bisa pula kita balikkan dengan tidak ada mengubah artinya: Tak ada kafir yang calon surga.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bukan sebagai foya-foya, melainkan sebagai “pelaksanaan” Logika, dan buat dipikirkan dengan tenang seksama, kita persilahkan pembaca menyelidiki susunan simpulan yang dibawah ini:",
+      "id": "MAD-10.185",
+      "indonesian": "Bukan sebagai foya-foya, melainkan sebagai “pelaksanaan” Logika, dan buat dipikirkan dengan tenang seksama, kita persilahkan pembaca menyelidiki susunan simpulan (proposisi) yang di bahwa ini:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada Muslimin yang kafir.",
+      "id": "MAD-10.186",
+      "indonesian": "Tak ada Muslimin yang kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua calon surga itu Muslimin.",
+      "id": "MAD-10.187",
+      "indonesian": "Semua calon surga itu Muslimin.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada calon surga itu yang kafir.",
+      "id": "MAD-10.188",
+      "indonesian": "Tak ada calon surga itu yang kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada kafir itu bisa masuk surga.",
+      "id": "MAD-10.189",
+      "indonesian": "Tak ada kafir itu bisa masuk surga.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "1.800.000.000 manusia yang hidup sekarang kafir.",
+      "id": "MAD-10.190",
+      "indonesian": "1.800.000.000 manusia yang hidup sekarang kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "1.800.000.000 manusia sekarang calon neraka.",
+      "id": "MAD-10.191",
+      "indonesian": "1.800.000.000 manusia sekarang calon neraka.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebelum Islam masuk ke Indonesia, maka semua orang Indonesia itu kafir.",
+      "id": "MAD-10.192",
+      "indonesian": "Sebelum Islam masuk ke Indonesia, maka semua orang Indonesia itu kafir.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Ribuan juta orang Indonesia dalam sejarah manusia yang + 500.000 tahun itu semuanya kafir. Ribuan juta Indonesia dizaman sebelum Islam itu masuk neraka.",
+      "id": "MAD-10.193",
+      "indonesian": "Ribuan juta orang Indonesia dalam sejarah manusia yang + 500.000 tahun itu semuanya kafir. Ribuan juta Indonesia dizaman sebelum Islam itu masuk neraka.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Billiunan, Milliunan, juta-jutaan manusia diatas bumi sebelum dan sesudah Nabi Muhammad SAW lahir, terhitung kafir. Jadi billiunan-billiunan anusia masuk neraka. Tuhan Allah itu Maha Kuasa, Maha Suci, Maha Mulia, Maha Tahu, hadir pada semua Tempo dan pada semua tempat. Jadi pada tiap-tiap detik dan tempat bisa betulkan hati dan laku mahluk-Nya dan terutama Dia Maha-Pengasih.",
+      "id": "MAD-10.194",
+      "indonesian": "Miliaran, jutaan, juta-jutaan manusia di atas bumi sebelum dan sesudah Nabi Muhammad SAW lahir, terhitung kafir. Jadi billiunan-billiunan manusia masuk neraka. Tuhan Allah itu Maha Kuasa, Maha Suci, Maha Mulia, Maha Tahu, hadir pada semua Tempo dan pada semua tempat. Jadi pada tiap-tiap detik dan tempat bisa betulkan hati dan laku mahluk-Nya dan terutama Dia Maha-Pengasih.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Ergo.",
+      "id": "MAD-10.195",
+      "indonesian": "Ergo.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jadi Tuhan Allah, sarwa sekalian Alam, yang Maha Pengasih itu akan sampai hati berabad-abad melihatkan ribu-jutaan hambanya yang lemah dan fana itu diazab dibakar api neraka, berkali-kalis sesudah dijadikan sebesar gunung! Allahu Akbar!",
+      "id": "MAD-10.196",
+      "indonesian": "Jadi Tuhan Allah, sarwa sekalian Alam, yang Maha Pengasih itu akan sampai hati berabad-abad melihatkan ribu-jutaan hambanya yang lemah dan fana itu diazab dibakar api neraka, berkali-kalis sesudah dijadikan sebesar gunung! Allahu Akbar!",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bandingkanlah dengan Logika.",
+      "id": "MAD-10.197",
+      "indonesian": "Bandingkanlah dengan Logika.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Ingatlah sama definisi Ueberweg, pertanyaan yang pasti yang berarti pasti, apakah satu sifat termasuk pada satu benda? Mesti dijawab dengan pasti: A = A, A bukan non-A.",
+      "id": "MAD-10.198",
+      "indonesian": "Ingatlah sama definisi Ueberweg, pertanyaan yang pasti yang berarti pasti, apakah satu sifat termasuk pada satu benda? Mesti dijawab dengan pasti: A = A, A bukan non-A.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Apakah Tuhan itu Maha Kasih atau Maha Kejam. Kalau Tuhan itu Maha Kejam, dia tak bisa Maha Kasih (Ingat perkataan maha, yakni sempurna). Kalau Tuhan itu Maha Kasih, maka DIA tak bisa Maha Kejam.",
+      "id": "MAD-10.199",
+      "indonesian": "Apakah Tuhan itu Maha Kasih atau Maha Kejam. Kalau Tuhan itu Maha Kejam, dia tak bisa Maha Kasih (Ingat perkataan maha, yakni sempurna). Kalau Tuhan itu Maha Kasih, maka DIA tak bisa Maha Kejam.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kalau satu detik saja, satu manusia saja DIA biarkan dimakan api Neraka yang Maha Panas itu, Tuhan tidak lagi Maha Kasih. Jangankan lagi kalau sekiranya DIA membiarkan juta-jutaan manusia dibakar berabad-abad!!",
+      "id": "MAD-10.200",
+      "indonesian": "Kalau satu detik saja, satu manusia saja DIA biarkan dimakan api Neraka yang Maha Panas itu, Tuhan tidak lagi Maha Kasih. Jangankan lagi kalau sekiranya DIA membiarkan juta-jutaan manusia dibakar berabad-abad!!",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 7. SEMUA BENTUK SYLLOGISM.",
+      "id": "MAD-10.201",
+      "indonesian": "Pasal 7. SEMUA BENTUK SILOGISME.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tiadalah akan saya terangkan dan laksanakan semua bentuk Syllogism. Beberapa bentuk yang sudah dimajukan dan dilaksanakan sampai sekarang sudah cukup untuk pembaca buat memeriksa dan melaksanakan semua bentuk yang dibawah ini akan terlampau panjang sekali kalau saya mesti periksa semua bentuk dibawah satu persatunya.",
+      "id": "MAD-10.202",
+      "indonesian": "Tidaklah akan saya terangkan dan laksanakan semua bentuk Silogisme. Beberapa bentuk yang sudah dimajukan dan dilaksanakan sampai sekarang sudah cukup untuk pembaca buat memeriksa dan melaksanakan semua bentuk yang di bahwa ini akan terlampau panjang sekali kalau saya mesti periksa semua bentuk di bahwa satu persatunya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bukan maksud saya bahwa semua bentuk itu tiada penting. Seperti dahulu saya anjurkan pada pemuda buat melatih otak dengan Matematika, maka tiada kurang kerasnya permohonan saya pada pemuda melatih otak dengan persoalan Logika.",
+      "id": "MAD-10.203",
+      "indonesian": "Bukan maksud saya bahwa semua bentuk itu tidak ada penting. Seperti dahulu saya anjurkan pada pemuda buat melatih otak dengan Matematika, maka tidak ada kurang kerasnya permohonan saya pada pemuda melatih otak dengan persoalan Logika.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tiap-tiap buku Logika biasanya mempunyai persoalan yang mesti diselesaikan oleh muridnya. Menyelesaikan itu artinya tidak saja menegapkan pengertian yang sudah ada, tetapi juga menambah kecerdikan dan kecepatan menyelesaikan sesuatu persoalan yang berhubungan dengan Logika. Terutama dalam satu perdebatan latihan semacam itu akan nyata sekali memberi keuntungan besar. Karena sesuatu pendekatan menuntut jawab yang “tepat dengan cepat”. Jawaban semacam itu bisa mendiamkan lawan seperti kilat dan petus.",
+      "id": "MAD-10.204",
+      "indonesian": "Tiap-tiap buku Logika biasanya mempunyai persoalan yang mesti diselesaikan oleh muridnya. Menyelesaikan itu artinya tidak saja menegapkan pengertian yang sudah ada, tetapi juga menambah kecerdikan dan kecepatan menyelesaikan sesuatu persoalan yang berhubungan dengan Logika. Terutama dalam satu perdebatan latihan semacam itu akan nyata sekali memberi keuntungan besar. Karena sesuatu pendekatan menuntut jawab yang “tepat dengan cepat”. Jawaban semacam itu bisa mendiamkan lawan seperti kilat dan petus.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Petunjuk: Periksalah semua bentuk Syllogism dibawah ini satu persatu dengan cara Euler. Sesudah nyata kebenarannya, cobalah cari contoh yang hangat).",
+      "id": "MAD-10.205",
+      "indonesian": "(Petunjuk: Periksalah semua bentuk Silogisme di bahwa ini satu persatu dengan cara Euler. Sesudah nyata kebenarannya, cobalah cari contoh yang hangat).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kadang-kadang semua bentuk itu dibagi atas 4, dan kadang-kadang atas 3 golongan. Semua bentuk itu dari masa Aristoteles, Ahli Logika Luhur itu, sampai sekarang hampir tiada berubah. Pembagian dibawah ini dijalankan oleh John Stuart Mill. Ingatlah lebih dahulu kedua hukum Logika, dan ingatlah bahwa pada contoh dibawah ini “kata-persamaan” common-term itu, ialah B, bukannya M lagi.",
+      "id": "MAD-10.206",
+      "indonesian": "Kadang-kadang semua bentuk itu dibagi atas 4, dan kadang-kadang atas 3 golongan. Semua bentuk itu dari masa Aristoteles, Ahli Logika Luhur itu, sampai sekarang hampir tidak ada berubah. Pembagian di bahwa ini dijalankan oleh John Stuart Mill. Ingatlah lebih dahulu kedua hukum Logika, dan ingatlah bahwa pada contoh di bahwa ini “kata-persamaan” istilah tengah (common term) itu, ialah B, bukannya M lagi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "è artinya “masuk” ...artinya “jadi” atau “sebab itu”.",
+      "id": "MAD-10.207",
+      "indonesian": "È artinya “masuk”...artinya “jadi” atau “sebab itu”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "BENTUK PERTAMA",
+      "id": "MAD-10.208",
+      "indonesian": "BENTUK PERTAMA",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua B C Tak ada B C Semua B C",
+      "id": "MAD-10.209",
+      "indonesian": "Semua B C Tak ada B C Semua B C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "1 º Semua A B 2 º Semua A B 3 º Sebagian A B",
+      "id": "MAD-10.210",
+      "indonesian": "1 º Semua A B 2 º Semua A B 3 º Sebagian A B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Jadi)",
+      "id": "MAD-10.211",
+      "indonesian": "(Jadi)",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua A C Tak ada A C Sebagian A C",
+      "id": "MAD-10.212",
+      "indonesian": "Semua A C Tak ada A C Sebagian A C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada A C",
+      "id": "MAD-10.213",
+      "indonesian": "Tak ada A C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "4 º Sebagian A B",
+      "id": "MAD-10.214",
+      "indonesian": "4 º Sebagian A B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Seb. A tak C",
+      "id": "MAD-10.215",
+      "indonesian": "Seb. A tak C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "BENTUK KEDUA",
+      "id": "MAD-10.216",
+      "indonesian": "BENTUK KEDUA",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada C B Semua C B Tak ada C B",
+      "id": "MAD-10.217",
+      "indonesian": "Tak ada C B Semua C B Tak ada C B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "5 º Semua A B 6 º Tak ada A B 7 º Sebagian A B",
+      "id": "MAD-10.218",
+      "indonesian": "5 º Semua A B 6 º Tak ada A B 7 º Sebagian A B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": ".. .. ..",
+      "id": "MAD-10.219",
+      "indonesian": "......",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada A C Tak ada A C Seb. A tak C",
+      "id": "MAD-10.220",
+      "indonesian": "Tak ada A C Tak ada A C Seb. A tak C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua C B",
+      "id": "MAD-10.221",
+      "indonesian": "Semua C B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "8 º Seb. A tak B",
+      "id": "MAD-10.222",
+      "indonesian": "8 º Seb. A tak B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Seb. A tak C",
+      "id": "MAD-10.223",
+      "indonesian": "Seb. A tak C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "BENTUK KETIGA",
+      "id": "MAD-10.224",
+      "indonesian": "BENTUK KETIGA",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua B C Tak ada B C Sebagian B C",
+      "id": "MAD-10.225",
+      "indonesian": "Semua B C Tak ada B C Sebagian B C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "9 º Semua B A 10 º Semua B A 11 º Semua B A",
+      "id": "MAD-10.226",
+      "indonesian": "9 º Semua B A 10 º Semua B A 11 º Semua B A",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": ".. .. ..",
+      "id": "MAD-10.227",
+      "indonesian": "......",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebagian A C Sebagian A C Sebagian A C",
+      "id": "MAD-10.228",
+      "indonesian": "Sebagian A C Sebagian A C Sebagian A C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua B C Seb. B tak C Tak ada B C",
+      "id": "MAD-10.229",
+      "indonesian": "Semua B C Seb. B tak C Tak ada B C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "12 Sebagian B A 13 Semua B A 14 Sebagian B",
+      "id": "MAD-10.230",
+      "indonesian": "12 Sebagian B A 13 Semua B A 14 Sebagian B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": ".. .. ..",
+      "id": "MAD-10.231",
+      "indonesian": "......",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebagian A C Sebagian A C Seb. A tak C",
+      "id": "MAD-10.232",
+      "indonesian": "Sebagian A C Sebagian A C Seb. A tak C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "BENTUK KEEMPAT",
+      "id": "MAD-10.233",
+      "indonesian": "BENTUK KEEMPAT",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua C B Semua C B Sebagian C B",
+      "id": "MAD-10.234",
+      "indonesian": "Semua C B Semua C B Sebagian C B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "15 º Semua B A 16 º Tak ada B A 17 º Semua B A",
+      "id": "MAD-10.235",
+      "indonesian": "15 º Semua B A 16 º Tak ada B A 17 º Semua B A",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": ".. .. ..",
+      "id": "MAD-10.236",
+      "indonesian": "......",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebagian A C Seb. A tak C Sebagian A C",
+      "id": "MAD-10.237",
+      "indonesian": "Sebagian A C Seb. A tak C Sebagian A C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tak ada C B Tak ada C B",
+      "id": "MAD-10.238",
+      "indonesian": "Tak ada C B Tak ada C B",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "18 Semua B A 18 Sebagian B A",
+      "id": "MAD-10.239",
+      "indonesian": "18 Semua B A 18 Sebagian B A",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": ".. ..",
+      "id": "MAD-10.240",
+      "indonesian": "....",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Seb. A tak C Seb A tak C",
+      "id": "MAD-10.241",
+      "indonesian": "Seb. A tak C Seb A tak C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 8 “C U M A”.",
+      "id": "MAD-10.242",
+      "indonesian": "Pasal 8 “C U M A”.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Umpamanya: “Cuma” orang Arab yang jadi tukang jual mahal dan beli murah barang gadaian orang tersempit.",
+      "id": "MAD-10.243",
+      "indonesian": "Umpamanya: “Cuma” orang Arab yang jadi tukang jual mahal dan beli murah barang gadaian orang tersempit.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan semacam ini berarti: Semua orang yang jual mahal dan beli murah barang gadaian orang tersempit itu, ialah orang Arab.",
+      "id": "MAD-10.244",
+      "indonesian": "Simpulan (proposisi) semacam ini berarti: Semua orang yang jual mahal dan beli murah barang gadaian orang tersempit itu, ialah orang Arab.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "(Sekarang Oktober 1942).",
+      "id": "MAD-10.245",
+      "indonesian": "(Sekarang Oktober 1942).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Simpulan yang berupa “Cuma” ini tiada satu dua kali kita berjumpa. Simpulan semacam ini boleh rubah bentuknya dan susun menjadi Syllogism biasa:",
+      "id": "MAD-10.246",
+      "indonesian": "Simpulan (proposisi) yang berupa “Cuma” ini tidak ada satu dua kali kita berjumpa. Simpulan semacam ini boleh rubah bentuknya dan susun menjadi Silogisme biasa:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Misal : Simpulan Besar : Cuma kaum Nasrani yang balas jahat dengan baik “kalau orang",
+      "id": "MAD-10.247",
+      "indonesian": "Misal: Simpulan (proposisi) Besar: Cuma kaum Nasrani yang balas jahat dengan baik “kalau orang",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "tampar pipi kirimu, kasihkanlah pipi kananmu”, kata Nabi",
+      "id": "MAD-10.248",
+      "indonesian": "Tampar pipi kirimu, kasihkanlah pipi kananmu”, kata Nabi",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Yesus.",
+      "id": "MAD-10.249",
+      "indonesian": "Yesus.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "SK : cuma pembalasan jahat yang bisa bikin manusia berdamai. Dijadikan Syllogism biasa.",
+      "id": "MAD-10.250",
+      "indonesian": "SK: cuma pembalasan jahat yang bisa bikin manusia berdamai. Dijadikan Silogisme biasa.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Akibat : cuma kaum Nasrani yang bisa bikin manusia berdamai. Dijadikan Syllogism biasa.",
+      "id": "MAD-10.251",
+      "indonesian": "Akibat: cuma kaum Nasrani yang bisa bikin manusia berdamai. Dijadikan Silogisme biasa.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "M C",
+      "id": "MAD-10.252",
+      "indonesian": "M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "SB : Semua orang yang membalas jahat dengan baik itu, ialah kaum Nasrani.",
+      "id": "MAD-10.253",
+      "indonesian": "SB: Semua orang yang membalas jahat dengan baik itu, ialah kaum Nasrani.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "B M",
+      "id": "MAD-10.254",
+      "indonesian": "B M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "SK : Semua manusia berdamai itu, ialah orang pembalas jahat dengan baik",
+      "id": "MAD-10.255",
+      "indonesian": "SK: Semua manusia berdamai itu, ialah orang pembalas jahat dengan baik",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "B C",
+      "id": "MAD-10.256",
+      "indonesian": "B C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Akibat: Semua manusia berdamai itu ialah kaum Nasrani.",
+      "id": "MAD-10.257",
+      "indonesian": "Akibat: Semua manusia berdamai itu ialah kaum Nasrani.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Formulanya.",
+      "id": "MAD-10.258",
+      "indonesian": "Formulanya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S B : Semua M C",
+      "id": "MAD-10.259",
+      "indonesian": "S B: Semua M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S K : Semua B M",
+      "id": "MAD-10.260",
+      "indonesian": "S K: Semua B M",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "A : Semua B C",
+      "id": "MAD-10.261",
+      "indonesian": "A: Semua B C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Cuma lawan Cuma: “Cuma” yang diatas boleh dibalas dengan ”Cuma” pula.",
+      "id": "MAD-10.262",
+      "indonesian": "Cuma lawan Cuma: “Cuma” yang di atas boleh dibalas dengan ”Cuma” pula.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S B : Cuma Negara Nasrani yang menjajah dan menimbulkan Perang Dunia.",
+      "id": "MAD-10.263",
+      "indonesian": "S B: Cuma Negara Nasrani yang menjajah dan menimbulkan Perang Dunia.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S K : Cuma penjajahan dan perang dunia yang memusnahkan harta dan jiwa seluruh dunia.",
+      "id": "MAD-10.264",
+      "indonesian": "S K: Cuma penjajahan dan perang dunia yang memusnahkan harta dan jiwa seluruh dunia.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Akibat : Cuma Negara Nasrani yang memusnahkan harta dan jiwa seluruh dunia (Nasrani, Kapitalist, Imperialist, ialah mesti dianggap sebagai Tiga Serangkai Pula).",
+      "id": "MAD-10.265",
+      "indonesian": "Akibat: Cuma Negara Nasrani yang memusnahkan harta dan jiwa seluruh dunia (Nasrani, Kapitalis, Imperialist, ialah mesti dianggap sebagai Tiga Serangkai Pula).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Syllogism biasa:",
+      "id": "MAD-10.266",
+      "indonesian": "Silogisme biasa:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "M C",
+      "id": "MAD-10.267",
+      "indonesian": "M C",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S B : Semua penjajahan dan Perang Dunia ditimbulkan oleh Negara Nasrani.",
+      "id": "MAD-10.268",
+      "indonesian": "S B: Semua penjajahan dan Perang Dunia ditimbulkan oleh Negara Nasrani.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "S K : Semua pemusnahan harta dan jiwa ditimbulkan oleh penjajahan dan perang dunia.",
+      "id": "MAD-10.269",
+      "indonesian": "S K: Semua pemusnahan harta dan jiwa ditimbulkan oleh penjajahan dan perang dunia.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Akibat: Semua pemusnahan harta dan jiwa diseluruh dunia itu ditimbulkan oleh Negara Nasrani.",
+      "id": "MAD-10.270",
+      "indonesian": "Akibat: Semua pemusnahan harta dan jiwa diseluruh dunia itu ditimbulkan oleh Negara Nasrani.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Formule dan Eulernya seperti diatas juga!",
+      "id": "MAD-10.271",
+      "indonesian": "Rumus dan Eulernya seperti di atas juga!",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "KETERANGAN:",
+      "id": "MAD-10.272",
+      "indonesian": "KETERANGAN:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Contoh diambil terutama sebagai bahan buat pelaksanaan saja.",
+      "id": "MAD-10.273",
+      "indonesian": "Contoh diambil terutama sebagai bahan buat pelaksanaan saja.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Yang dimaksud dengan menjajah, ialah perbuatan Negara Barat, resminya beragama Nasrani dan berdasarkan kapitalis serta imperialistis dalam arti modern terhadap bangsa yang tinggal di Afrika, Asia, Australia, dan Amerika!",
+      "id": "MAD-10.274",
+      "indonesian": "Yang dimaksud dengan menjajah, ialah perbuatan Negara Barat, resminya beragama Nasrani dan berdasarkan kapitalis serta imperialistis dalam arti modern terhadap bangsa yang tinggal di Afrika, Asia, Australia, dan Amerika!",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jepang tak turut, tentu akan turut nasib satu jajahan, kalau ia kalah dan turut menjajah kalau menang.",
+      "id": "MAD-10.275",
+      "indonesian": "Jepang tak turut, tentu akan turut nasib satu jajahan, kalau ia kalah dan turut menjajah kalau menang.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tapi yang dimaksudkan dengan Perang Dunia, ialah peperangan yang meliputi seluruh dunia dalam arti sebenarnya. Contoh yang tepat ialah, peperangan tahun 1914 – 1918 dan peperangan 1939 – 1945.",
+      "id": "MAD-10.276",
+      "indonesian": "Tapi yang dimaksudkan dengan Perang Dunia, ialah peperangan yang meliputi seluruh dunia dalam arti sebenarnya. Contoh yang tepat ialah, peperangan tahun 1914 – 1918 dan peperangan 1939 – 1945.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 9. SEBAB DAN AKIBAT DLL.",
+      "id": "MAD-10.277",
+      "indonesian": "Pasal 9. SEBAB DAN AKIBAT DLL.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Mulanya akan dibicarakan sedikit “dll” itu Ariestoteles meninggalkan beberapa kata Logika sebagai pusaka yang sampai sekarang berurat berakar dalam science. Diantaranya ialah genus dan species; differentia dan accident. Perkara ini sedikit akan diraba karena penting buat membikin definisi genus dan species. Dalam kalimat “Manusia itu termasuk hewan”, maka hewan itu dinamai “genus” dan manusia itu dinamai “species”. Kalau genus itu kita terjemahkan bangsa, maka species itu boleh di terjemahkan jenis. Tetapi boleh juga genus itu kita terjemahkan jenis, dan dalam hal ini manusia itu diterjemahkan ragam atau macam. Pendeknya genus lebih luas daerahnya dari pada species, seperti rumah lebih luas daerahnya dari pada bilik, ialah bagian dari rumah; kaum dari golongan dsb. Yang genus itu pada satu perhubungan boleh jadi species menurut perhubungan lain. Sebab itu diatas tidak saya terjemahkan. Pentingnya menentukan daerah yang lebih luas itu sudah nyata, kalau kita ingat bagaimana kita membikin definisi. Pertama kita cari daerah yang lebih luas dari barang yang mau didefinisikan itu (Ingat juga gambaran Euler!) kemudian kita cari differentia, perbedaan.",
+      "id": "MAD-10.278",
+      "indonesian": "Mulanya akan dibicarakan sedikit “dll” itu Ariestoteles meninggalkan beberapa kata Logika sebagai pusaka yang sampai sekarang berurat berakar dalam sains. Diantaranya ialah genus dan spesies; diferensia dan aksiden (sifat kebetulan). Perkara ini sedikit akan diraba karena penting buat membikin definisi genus dan spesies. Dalam kalimat “Manusia itu termasuk hewan”, maka hewan itu dinamai “genus” dan manusia itu dinamai “spesies”. Kalau genus itu kita terjemahkan bangsa, maka spesies itu boleh di terjemahkan jenis. Tetapi boleh juga genus itu kita terjemahkan jenis, dan dalam hal ini manusia itu diterjemahkan ragam atau macam. Pendeknya genus lebih luas daerahnya daripada spesies, seperti rumah lebih luas daerahnya daripada bilik, ialah bagian dari rumah; kaum dari golongan dsb. Yang genus itu pada satu perhubungan boleh jadi spesies menurut perhubungan lain. Sebab itu di atas tidak saya terjemahkan. Pentingnya menentukan daerah yang lebih luas itu sudah nyata, kalau kita ingat bagaimana kita membikin definisi. Pertama kita cari daerah yang lebih luas dari barang yang mau didefinisikan itu (Ingat juga gambaran Euler!) kemudian kita cari diferensia, perbedaan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Differentia, ialah sifat atau jumlah beberapa sifat itu termasuk pada satu benda, sifat atau jumlah sifat mana memisahkan benda itu dari benda lain yang sama klasnya dengan benda tadi.",
+      "id": "MAD-10.279",
+      "indonesian": "Differentia, ialah sifat atau jumlah beberapa sifat itu termasuk pada satu benda, sifat atau jumlah sifat mana memisahkan benda itu dari benda lain yang sama klasnya dengan benda tadi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Accident, kebetulan, ialah sifat atau jumlah sifat yang tiada berkenaan dengan namanya benda itu, ataupun dengan sifat terkhususnya dari benda itu. Yang menamai seseorang “tukang besi” umpamanya, ialah kepandaiannya mengerjakan barang besi. Kalau selainnya dari pada itu dia juga pandai memancing ikan atau bertukang kayu, maka hal dibelakang ini Cuma accident saja, sifat kebetulan saja buat dia sebagai yang umum namai tukang besi.",
+      "id": "MAD-10.280",
+      "indonesian": "Accident, kebetulan, ialah sifat atau jumlah sifat yang tidak ada berkenaan dengan namanya benda itu, ataupun dengan sifat terkhususnya dari benda itu. Yang menamai seseorang “tukang besi” umpamanya, ialah kepandaiannya mengerjakan barang besi. Kalau selainnya daripada itu dia juga pandai memancing ikan atau bertukang kayu, maka hal di belakang ini Cuma aksiden (sifat kebetulan) saja, sifat kebetulan saja buat dia sebagai yang umum namai tukang besi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bagian 1. SEBAB DAN AKIBAT.",
+      "id": "MAD-10.281",
+      "indonesian": "Bagian 1. SEBAB DAN AKIBAT.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebab dan Akibat, cause and effect, causality, oorzaak en gevolg. Ini memang bikin repot ahli filsafat kolot dan lebih-lebih ahli agama yang mau mencemarkan kaki pula pada Dunia Filsafat atau Ilmu Bukti. Science, jaman sekarang tiada bayak lagi memusingkan kepala seperti ahli filasfat kolot dan ahli agama itu.",
+      "id": "MAD-10.282",
+      "indonesian": "Sebab dan Akibat, sebab (cause) and akibat (effect), kausalitas, oorzaak en gevolg. Ini memang bikin repot ahli filsafat kolot dan lebih-lebih ahli agama yang mau mencemarkan kaki pula pada Dunia Filsafat atau Ilmu Bukti. Sains, jaman sekarang tidak ada bayak lagi memusingkan kepala seperti ahli filasfat kolot dan ahli agama itu.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Marilah sebentar kita takjub! Layangkan pikiran keratusan ribu tahun kebelakang. Perhatikanlah nenek dari nenek moyang kita yang tinggal di gua batu atau diatas pohon kayu. Pada satu hari ia patahkan dahan kayu dan pisahkan ranting dan daunnya.",
+      "id": "MAD-10.283",
+      "indonesian": "Marilah sebentar kita takjub! Layangkan pikiran keratusan ribu tahun kebelakang. Perhatikanlah nenek dari nenek moyang kita yang tinggal di gua batu atau di atas pohon kayu. Pada satu hari ia patahkan dahan kayu dan pisahkan ranting dan daunnya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sekarang pekerjaan semacam itu kita sebut “dia membikin tongkat”. Dengan tongkat ini dia pukul kepala ular, menjangan atau monyet buat dimakan. Berkali-kali dia membuat tongkat dan membunuh binatang dengan tongkat itu, dari bapak turun keanak dan cucu.",
+      "id": "MAD-10.284",
+      "indonesian": "Sekarang pekerjaan semacam itu kita sebut “dia membikin tongkat”. Dengan tongkat ini dia pukul kepala ular, menjangan atau monyet buat dimakan. Berkali-kali dia membuat tongkat dan membunuh binatang dengan tongkat itu, dari bapak turun keanak dan cucu.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sesudah kerja dan makan, nenek kita itu sering kita juga melayangkan mata dan pikirannya ke horizon, cakrawala batas pemandangan dan kelangit. Ajaib semuanya! “Siapa yang bikin?” Inilah pertanyaan yang timbul padanya: Cocok dengan pekerjaan buat penghidupan sehari-hari dan barangkali juga sudah termasuk kedalam “bahasanya”, dia pikir, bahwa semuanya itu ada mempunyai “pangkal dan ujung” seperti tongkatnya. Berkepala dan berekor seperti ular makannya. Ada pikiran dan pembikinnya, seperti dia dan tongkatnya. Ada bersebab dan akibatnya: seperti ular mati karena pukulannya.",
+      "id": "MAD-10.285",
+      "indonesian": "Sesudah kerja dan makan, nenek kita itu sering kita juga melayangkan mata dan pikirannya ke horizon, cakrawala batas pemandangan dan kelangit. Ajaib semuanya! “Siapa yang bikin?” Inilah pertanyaan yang timbul padanya: Cocok dengan pekerjaan buat penghidupan sehari-hari dan barangkali juga sudah termasuk kedalam “bahasanya”, dia pikir, bahwa semuanya itu ada mempunyai “pangkal dan ujung” seperti tongkatnya. Berkepala dan berekor seperti ular makannya. Ada pikiran dan pembikinnya, seperti dia dan tongkatnya. Ada bersebab dan akibatnya: seperti ular mati karena pukulannya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Semua di Alam ini” katanya ada bersebab dan berakibat. “Yang bikin Alam ini, ialah pohon sagu” katanya, pada satu tempat dan pada satu tempo. “Yang bikin Alam ini Naga” katanya pada lain tempat dan lain tempo. Berlain-lain “pembikin” creator itu, ialah menurut keadaan perkakas dan pencahariannya. Tetapi semua “pemikir” diantara nenek moyang kita yakin, bahwa mesti ada yang bikin alam ini seperti dia “bikin” tongkat. Mesti ada asal, sebab, dari “semua” ini, seperti ular tadi mati sebab pukulannya.",
+      "id": "MAD-10.286",
+      "indonesian": "“Semua di Alam ini” katanya ada bersebab dan berakibat. “Yang bikin Alam ini, ialah pohon sagu” katanya, pada satu tempat dan pada satu tempo. “Yang bikin Alam ini Naga” katanya pada lain tempat dan lain tempo. Berlain-lain “pembikin” pencipta (creator) itu, ialah menurut keadaan perkakas (alat produksi) dan pencahariannya. Tetapi semua “pemikir” diantara nenek moyang kita yakin, bahwa mesti ada yang bikin alam ini seperti dia “bikin” tongkat. Mesti ada asal, sebab, dari “semua” ini, seperti ular tadi mati sebab pukulannya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Semua itu pasti “menurut pikirannya”. Sebab atau asal dari tongkat tadi, ialah dia sendiri. pasti yang menjadi sebab matinya ular tadi, ialah pukulannya. Pasti sebab dari alam ini ialah pokok sagu atau Naga.",
+      "id": "MAD-10.287",
+      "indonesian": "Semua itu pasti “menurut pikirannya”. Sebab atau asal dari tongkat tadi, ialah dia sendiri. Pasti yang menjadi sebab matinya ular tadi, ialah pukulannya. Pasti sebab dari alam ini ialah pokok (subjek) sagu atau Naga.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Atas rel aliran pikiran semacam itu juga, sebetulnya selang belum berapa lama, cuma beberapa ribu tahun saja, sedangkan sejarah manusia sudah 500.000 tahun dan di Egypt lahir ahli filsafat, yang pikir, bahwa Dewa Ra bikin langit, udara, bintang, bumi, sungai Nil dan Sahara dibikin dengan satu perkataan saja: P t a h, lebih cepat dari nenek moyang kita membikin tongkat. Lebih besar Kodratnya “pembikin” baru ini dari pada nenek moyang kita dalam 500.000 tahun dikumpulkan jadi satu.",
+      "id": "MAD-10.288",
+      "indonesian": "Atas rel aliran pikiran semacam itu juga, sebetulnya selang belum berapa lama, cuma beberapa ribu tahun saja, sedangkan sejarah manusia sudah 500.000 tahun dan di Egypt lahir ahli filsafat, yang pikir, bahwa Dewa Ra bikin langit, udara, bintang, bumi, sungai Nil dan Sahara dibikin dengan satu perkataan saja: P t a h, lebih cepat dari nenek moyang kita membikin tongkat. Lebih besar Kodratnya “pembikin” baru ini daripada nenek moyang kita dalam 500.000 tahun dikumpulkan jadi satu.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Sebab dan akibat” itu tak bisa bercerai lagi semenjak zaman Ptah ini. sebab dan Akibat ini masuk theology, ilmu ketuhanan. Tuhanlah yang asal dari semua ini: Bintang dan Bumi, Air dan Udara, Manusia dan Hewan, lembu dan ular, Malaikat dan setan, Kapitalis dan Buruh, bajingan dan mangsanya.",
+      "id": "MAD-10.289",
+      "indonesian": "“Sebab dan akibat” itu tak bisa bercerai lagi semenjak zaman Ptah ini. Sebab dan Akibat ini masuk teologi, ilmu ketuhanan. Tuhanlah yang asal dari semua ini: Bintang dan Bumi, Air dan Udara, Manusia dan Hewan, lembu dan ular, Malaikat dan setan, Kapitalis dan Buruh, bajingan dan mangsanya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebab itu mestinya punya sebab pula. Sifatnya sendiri dari causality (sebab dan akiba) itu ialah: Semua akibat (barang atau kejadian) itu mesti mempunyai sebab. Tetapi kalau ditanya kepada ahli ketuhanan tadi, siapa atau apa sebabnya Tuhan itu, dengan perkataan lain, siapa pembuat itu, maka jawabnya: “Tuhan sendiri”. jadi pada jawab ini semua filsafat yang berdasarkan “semua akibat itu mesti ada sebab” berhenti sama sekali. Disini sebab tak mempunyai sebab lagi. Disini dasar “akibat ber-sebab” tadi membatalkan dirinya sendiri.",
+      "id": "MAD-10.290",
+      "indonesian": "Sebab itu mestinya punya sebab pula. Sifatnya sendiri dari kausalitas (sebab dan akiba) itu ialah: Semua akibat (barang atau kejadian) itu mesti mempunyai sebab. Tetapi kalau ditanya kepada ahli ketuhanan tadi, siapa atau apa sebabnya Tuhan itu, dengan perkataan lain, siapa pembuat itu, maka jawabnya: “Tuhan sendiri”. Jadi pada jawab ini semua filsafat yang berdasarkan “semua akibat itu mesti ada sebab” berhenti sama sekali. Di sini sebab tak mempunyai sebab lagi. Di sini dasar “akibat ber-sebab” tadi membatalkan dirinya sendiri.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sebab itulah kita katakan diatas ahli-agama itu ”mencemarkan” kaki pada dunia kotor, zat nyata, ialah filsafat, science. Kepercayaan itu baiklah tinggal pada daerahnya saja, yakni kepercayaan. Kepercayaan itu adalah perkara masing-masing orang. Disini paksaan tidak berguna dan tak boleh dijalankan. Yang dipercaya itu tak perlu dibuktikan, diuji lagi. Itulah bedanya kepercayaan dengan Ilmu Bukti. Kepercayaan boleh dikatakan daerah pada perasaan “feeling” semata-mata. Dialektika dan Logika ialah perkakas otak, tak bisa dimasukkan pada daerah kepercayaan itu.",
+      "id": "MAD-10.291",
+      "indonesian": "Sebab itulah kita katakan di atas ahli-agama itu ”mencemarkan” kaki pada dunia kotor, zat nyata, ialah filsafat, sains. Kepercayaan itu baiklah tinggal pada daerahnya saja, yakni kepercayaan. Kepercayaan itu adalah perkara masing-masing orang. Di sini paksaan tidak berguna dan tak boleh dijalankan. Yang dipercaya itu tak perlu dibuktikan, diuji lagi. Itulah bedanya kepercayaan dengan Ilmu Bukti. Kepercayaan boleh dikatakan daerah pada perasaan “perasaan (feeling)” semata-mata. Dialektika dan Logika ialah perkakas (alat produksi) otak, tak bisa dimasukkan pada daerah kepercayaan itu.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kalau ada orang yang percaya pada Naga, Setan atau Tuhan, itu tanggungan masing-masing. Percaya itu tak perlu pula consequence dan consistent, yakni: Akibat mesti terus cocok dengan undang. Jadi kalau dijadikan dasar, bahwa semua akibat ada sebabnya, dasar ini mesti juga diteruskan dengan consequen, bahwa sebetulnya Tuhan, sebagai sebab terakhir itu tidak ada. Karena semua sebab mesti mempunyai sebab pula: jadi Tuhan itu mesti punya pembikinnya pula. Pendeknya barang yang terakhir itu tak ada, dalam “semua akibat mesti punya sebab”, pangkal.",
+      "id": "MAD-10.292",
+      "indonesian": "Kalau ada orang yang percaya pada Naga, Setan atau Tuhan, itu tanggungan masing-masing. Percaya itu tak perlu pula konsekuensi dan konsisten, yakni: Akibat mesti terus cocok dengan undang (hukum/kaidah). Jadi kalau dijadikan dasar, bahwa semua akibat ada sebabnya, dasar ini mesti juga diteruskan dengan consequen, bahwa sebetulnya Tuhan, sebagai sebab terakhir itu tidak ada. Karena semua sebab mesti mempunyai sebab pula: jadi Tuhan itu mesti punya pembikinnya pula. Pendeknya barang yang terakhir itu tak ada, dalam “semua akibat mesti punya sebab”, pangkal.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Lagi! Ahli filsafat mentah, pada zaman nenek moyang kita itu tak bisa disalahkn benar, kalau dia pandang “pembikin” tongkat itu sebagai “sebab” dari tongkat semata-mata. Tongkat itu sebaliknya sebagai “akibat” semata-mata. Tetapi kalau sekejap mata saja kita layangkan Dialektika dimata kita, nyatalah sebab itu cuma sebab dipandang dari satu penjuru, jadi relative. Kalau dipandang dari penjuru lain, maka sebab tadi menjadi akibat. Kita mesti juga insyaf, bahwa tongkat yang dianggap akibat bikinan itu, sebetulnya juga sebab, ialah pembikin hidupnya nenek kita tadi. Dari penjuru penghidupan, maka tongkat perkakas tadi jadi sebab. Begitu juga nenek kita sebagai sebab matinya ular tadi, menjadi akibat kalau dipandang dari penjuru hidupnya. Ular mati itu jadi sebab hidupnya si nenek, ialah makanan si nenek. Demikianlah sebab dan akibat itu masing-masing sebagai terdiri sendirinya, tetap, pasti absolute, dalam Dialektika tak ada.",
+      "id": "MAD-10.293",
+      "indonesian": "Lagi! Ahli filsafat mentah, pada zaman nenek moyang kita itu tak bisa disalahkn benar, kalau dia pandang “pembikin” tongkat itu sebagai “sebab” dari tongkat semata-mata. Tongkat itu sebaliknya sebagai “akibat” semata-mata. Tetapi kalau sekejap mata saja kita layangkan Dialektika dimata kita, nyatalah sebab itu cuma sebab dipandang dari satu penjuru, jadi relatif. Kalau dipandang dari penjuru lain, maka sebab tadi menjadi akibat. Kita mesti juga insaf, bahwa tongkat yang dianggap akibat bikinan itu, sebetulnya juga sebab, ialah pembikin hidupnya nenek kita tadi. Dari penjuru penghidupan, maka tongkat perkakas (alat produksi) tadi jadi sebab. Begitu juga nenek kita sebagai sebab matinya ular tadi, menjadi akibat kalau dipandang dari penjuru hidupnya. Ular mati itu jadi sebab hidupnya si nenek, ialah makanan si nenek. Demikianlah sebab dan akibat itu masing-masing sebagai terdiri sendirinya, tetap, pasti absolut, dalam Dialektika tak ada.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Akhirnya ahli filsafat mentah tadi menganggap nenek kita tadi sebagai sebab yang tunggal, tak berseluk-beluk, kena-mengena dengan yang lain, seperti menurut penganggapan Dialektika. Betul dahan kayu bertukar menjadi tongkat. Dalam hal ini si nenek mesti mempunyai kekuatan cukup buat mematahkan dahan tadi. Dan tak bisa dilupakan, bahwa masyarakat si-nenek mesti sudah sampai ketingkat membuat perkakas semacam itu. Ketiga, dahan kayu mesti ada. Kalau tidak tongkat juga tak bisa dibentuk, walaupun kedua syarat yang pertama ada. Jadi kalau si nenek pindah ke gurun pasir dan kutub utara, bagaimanapun juga si-nenek tak akan bisa bikin tongkat. Tentu banyak perkara lain yang “serta” menjadi sebab, antecedent namanya dalam hal ini ialah perkara yang mendahului akibat.",
+      "id": "MAD-10.294",
+      "indonesian": "Akhirnya ahli filsafat mentah tadi menganggap nenek kita tadi sebagai sebab yang tunggal, tak berseluk-beluk, kena-mengena dengan yang lain, seperti menurut penganggapan Dialektika. Betul dahan kayu bertukar menjadi tongkat. Dalam hal ini si nenek mesti mempunyai kekuatan cukup buat mematahkan dahan tadi. Dan tak bisa dilupakan, bahwa masyarakat si-nenek mesti sudah sampai ketingkat membuat perkakas (alat produksi) semacam itu. Ketiga, dahan kayu mesti ada. Kalau tidak tongkat juga tak bisa dibentuk, walaupun kedua syarat yang pertama ada. Jadi kalau si nenek pindah ke gurun pasir dan kutub utara, bagaimanapun juga si-nenek tak akan bisa bikin tongkat. Tentu banyak perkara lain yang “serta” menjadi sebab, antecedent (calon sebab) namanya dalam hal ini ialah perkara yang mendahului akibat.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Science tentulah sudah insyaf akan hal diatas. Sebab atau cause itu tidak lagi diartikan dengan arti sempit seperti diartikan oleh ahli filsafat mentah atau ahli ketuhanan. Sebab itu sudah dianggap seperti salah satu dari beberapa sebab, seperti lebih dahulu sudah saya bilang sebagai alat adanya, sebagai condition saja.",
+      "id": "MAD-10.295",
+      "indonesian": "Sains tentulah sudah insaf akan hal di atas. Sebab atau sebab (cause) itu tidak lagi diartikan dengan arti sempit seperti diartikan oleh ahli filsafat mentah atau ahli ketuhanan. Sebab itu sudah dianggap seperti salah satu dari beberapa sebab, seperti lebih dahulu sudah saya bilang sebagai alat adanya, sebagai syarat adanya (condition) saja.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kita lihat saja satu “weather forescast”, pengarian hari. Disini perkataan mesti itu sudah tak ada lagi; diganti dengan mungkin (possible) dan boleh jadi (probably). Karena bukan satu perkara, antecedent yang berada disini, melainkan bermacam-macam, seperti: panas, tekanan-udara, angin, hujan dll. Ilmu hari, tak berani berkata, mesti hujan atau mesti panas. Beberapa perkara tadi masing-masingnya bisa jadi “sebab”. Pada satu macam susunan dari beberapa antecedent atau dari beberapa perkara tadi, hujan itu mesti jatuh. Pada susunan lain tak mungkin atau cuma boleh jadi jatuh. Apalagi political “forecast” pengiraan politik (bukan dimaksud nujum seperti nujum pa Belalang atau Joyoboyo), karena pengiraan diatas mesti berdasrakan ekonomi, masyarakat, dalam dan luar negeri, lebih susah dicari cause, sebab itu, lebih aman dipakai sebab dalam arti luas sekali, ialah condition alat adanya, salah satu alat saja.",
+      "id": "MAD-10.296",
+      "indonesian": "Kita lihat saja satu “cuaca ramalan (ramalan (forecast))”, pengarian hari. Di sini perkataan mesti itu sudah tak ada lagi; diganti dengan mungkin (mungkin (possible)) dan boleh jadi (barangkali (probably)). Karena bukan satu perkara, antecedent (calon sebab) yang berada di sini, melainkan bermacam-macam, seperti: panas, tekanan-udara, angin, hujan dll. Ilmu hari, tak berani berkata, mesti hujan atau mesti panas. Beberapa perkara tadi masing-masingnya bisa jadi “sebab”. Pada satu macam susunan dari beberapa antecedent (calon sebab) atau dari beberapa perkara tadi, hujan itu mesti jatuh. Pada susunan lain tak mungkin atau cuma boleh jadi jatuh. Apalagi politik “ramalan (forecast)” pengiraan politik (bukan dimaksud nujum seperti nujum pa Belalang atau Joyoboyo), karena pengiraan di atas mesti berdasrakan ekonomi, masyarakat, dalam dan luar negeri, lebih susah dicari sebab (cause), sebab itu, lebih aman dipakai sebab dalam arti luas sekali, ialah syarat adanya (condition) alat adanya, salah satu alat saja.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Oleh ahli Logika Mill, antecedent yang mesti menerbitkan akibat itu dinamai cause, sebab: beberapa antecendet lain yang menyertai saja, dia namai conditions.",
+      "id": "MAD-10.297",
+      "indonesian": "Oleh ahli Logika Mill, antecedent (calon sebab) yang mesti menerbitkan akibat itu dinamai sebab (cause), sebab: beberapa antecedent (calon sebab) lain yang menyertai saja, dia namai conditions.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Tetapi menurut pikiran saya, arti terkhusus dari sebab ini jarang didapat pada dunia bukti ini. kalau saya hempitkan jari saya pada semut ini dan pada saat ini juga semut itu mati, maka jari saya, menurut Mill, dan lain-lain, betul sebab dari matinya semut tadi. Kalau saya tidak hempitkan jari saya, memang semut tak mati pada saat itu. Kecuali kalau memang si-semut sudah sakit dan kebutulan mati pada saat itu juga. Tetapi kalau sesudah saya hempitkan jari saya, saya kasih lepas semut tadi barang satu detik saja. Jadi sudah ada tempo antara pekerjaan saya yang buas tadi dengan matinya semut, mungkin satu atau beberapa antecedent, perkara lain mencampuri.",
+      "id": "MAD-10.298",
+      "indonesian": "Tetapi menurut pikiran saya, arti terkhusus dari sebab ini jarang didapat pada dunia bukti ini. Kalau saya hempitkan jari saya pada semut ini dan pada saat ini juga semut itu mati, maka jari saya, menurut Mill, dan lain-lain, betul sebab dari matinya semut tadi. Kalau saya tidak hempitkan jari saya, memang semut tak mati pada saat itu. Kecuali kalau memang si-semut sudah sakit dan kebutulan mati pada saat itu juga. Tetapi kalau sesudah saya hempitkan jari saya, saya kasih lepas semut tadi barang satu detik saja. Jadi sudah ada tempo antara pekerjaan saya yang buas tadi dengan matinya semut, mungkin satu atau beberapa antecedent (calon sebab), perkara lain mencampuri.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Begitulah ringkasnya kalau kita pandang dengan mata Dialektika, kalau sebab itu kita perhubungkan dengan tempo, kena-mengenanya, pertentangan dan gerakan barang, maka arti mentah dari sebab tadi melayang keudara ether, kosong, seperti Logika Mistika sendiri.",
+      "id": "MAD-10.299",
+      "indonesian": "Begitulah ringkasnya kalau kita pandang dengan mata Dialektika, kalau sebab itu kita perhubungkan dengan tempo, kena-mengenanya, pertentangan dan gerakan barang, maka arti mentah dari sebab tadi melayang keudara eter, kosong, seperti Logika Mistika sendiri.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Begitulah science zaman kini berjaga-jaga, mengartikan dan melaknakan sebab itu. Tidak lagi sebab itu dianggap “barang terakhir” yang tak mempunyai sebab lagi. Tiadalah pula dianggap barang yang absolute, tungal sendirinya. Melainkan kena-mengena dengan akibat. Akhirnya tidak tunggal, melainkan disertai oleh sebab, yakni antecendent yang lain-lain.",
+      "id": "MAD-10.300",
+      "indonesian": "Begitulah sains zaman kini berjaga-jaga, mengartikan dan melaknakan sebab itu. Tidak lagi sebab itu dianggap “barang terakhir” yang tak mempunyai sebab lagi. Tidaklah pula dianggap barang yang absolut, tungal sendirinya. Melainkan kena-mengena dengan akibat. Akhirnya tidak tunggal, melainkan disertai oleh sebab, yakni antecendent yang lain-lain.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Demikianlah sering science, tak jawab lagi pertayaan why? Apa sebab, melainkan how? Bagaimana? Karena apa sebab tadi terus-menerus menerbitkan “apa sebab” pula.",
+      "id": "MAD-10.301",
+      "indonesian": "Demikianlah sering sains, tak jawab lagi pertayaan mengapa (why)? Apa sebab, melainkan bagaimana (how)? Bagaimana? Karena apa sebab tadi terus-menerus menerbitkan “apa sebab” pula.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dalam Ilmu Jiwa (Perkara pikiran, Kemauan dan Perasaan), maka sebab dan akibat itu juga diganti dengan “drive and mechanism”, penumpu (seperti gasoline atau listrik) dan mesinnya. Tetapi kedunya pun ada perlantunannya.",
+      "id": "MAD-10.302",
+      "indonesian": "Dalam Ilmu Jiwa (Perkara pikiran, Kemauan dan Perasaan), maka sebab dan akibat itu juga diganti dengan “dorongan (drive) and mekanisme”, penumpu (seperti gasoline atau listrik) dan mesinnya. Tetapi kedunya pun ada perlantunannya.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Cocok dengan pemandangan diatas, saya baca pada salah satu tempat science menetapkan maksudnya, sebab itu: buat mendapat pemandangan (peninjauan) pada sistem (susunan) yang diperiksa, baik dalam umumnya ataupun terkhususnya dengan memperingatkan persamaan dan perbedaan, atau undangnya beberapa Bukti dalam sistem tadi, supaya dengan begitu bulatnya susunan bukti tadi bisa dipahamkan dengan secara teratur, tersusun. Jadi cause itu cuma buat mengadakan pemandangan bulat saja; buat sementara saja. Seperti sudah dibicarakan pada Induction dahulu, buat menyusun beberapa bukti yang kacau-balau. Berkenaan dengan hukum, Law, maksdunya ialah satu general statement, pengumuman, penyusunan saja. Hukum ini bisa dipakai sebagai “working hypothesse”, pekerjaan periksa-memeriksa saja, kalau perlu boleh ditukar. Bukanlah maksudnya buat mencari “ultimate cause” sebab yang penghabisan atau “permanent cause”, sebab yang tetap.",
+      "id": "MAD-10.303",
+      "indonesian": "Cocok dengan pemandangan di atas, saya baca pada salah satu tempat sains menetapkan maksudnya, sebab itu: buat mendapat pemandangan (peninjauan) pada sistem (susunan) yang diperiksa, baik dalam umumnya ataupun terkhususnya dengan memperingatkan persamaan dan perbedaan, atau undangnya beberapa Bukti dalam sistem tadi, supaya dengan begitu bulatnya susunan bukti tadi bisa dipahamkan dengan secara teratur, tersusun. Jadi sebab (cause) itu cuma buat mengadakan pemandangan bulat saja; buat sementara saja. Seperti sudah dibicarakan pada Induksi dahulu, buat menyusun beberapa bukti yang kacau-balau. Berkenaan dengan hukum, hukum (law), maksdunya ialah satu umum (general) pernyataan, pengumuman, penyusunan saja. Hukum ini bisa dipakai sebagai “kerja hipotesis”, pekerjaan periksa-memeriksa saja, kalau perlu boleh ditukar. Bukanlah maksudnya buat mencari “terakhir (ultimate) sebab (cause)” sebab yang penghabisan atau “tetap (permanent) sebab (cause)”, sebab yang tetap.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dengan arti inilah kita maknakan “sebab”, kalau kita uraikan pasal berikut.",
+      "id": "MAD-10.304",
+      "indonesian": "Dengan arti inilah kita maknakan “sebab”, kalau kita uraikan pasal berikut.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pasal 10. LIMA METODE PERALAMAN.",
+      "id": "MAD-10.305",
+      "indonesian": "Pasal 10. LIMA METODE PERCOBAAN.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "“Apa sebab maka bandanku terapung, kalau saya mandi”, beginilah kira-kira pertanyaan yang mendengung-dengung ditelinga Archimedes sebelum ia mendapatkan hukumnya. Sebab ialah karena badannya ditolak keatas oleh air.",
+      "id": "MAD-10.306",
+      "indonesian": "“Apa sebab maka bandanku terapung, kalau saya mandi”, beginilah kira-kira pertanyaan yang mendengung-dengung ditelinga Archimedes sebelum ia mendapatkan hukumnya. Sebab ialah karena badannya ditolak ke atas oleh air.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Begitulah, dahulu cara “Induction” dari Bukti naik ke Hukum, kita laksanakan pada Ilmu Alam, dengan mengambil Archimedes sebagai contoh.",
+      "id": "MAD-10.307",
+      "indonesian": "Begitulah, dahulu cara “Induksi” dari Bukti naik ke Hukum, kita laksanakan pada Ilmu Alam, dengan mengambil Archimedes sebagai contoh.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Memang Induction mencari sebab dari akibat. Archimedes mencari sebab dari akibat: badannya terapung dalam air”. Memang pula Ilmu Alam (Ilmu Kodrat, Ilmu Kimia) dengan jalan pengalaman (experiment) bisa jitu memperlihatkan perhubungan sebab dan akibat.",
+      "id": "MAD-10.308",
+      "indonesian": "Memang Induksi mencari sebab dari akibat. Archimedes mencari sebab dari akibat: badannya terapung dalam air”. Memang pula Ilmu Alam (Ilmu Kodrat, Ilmu Kimia) dengan jalan pengalaman (experiment) bisa jitu memperlihatkan perhubungan sebab dan akibat.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Mencari sebab – dengan arti luas ialah alat adanya – dilaukan oleh Ahli peralaman dengan 5 jalan: (1) Jalan persamaan, method of agreement, (2) Jalan Perbedaan, method of Difference, (3) Jalan sisa, Residue, (4) Jalan perubahan bersama, Concomitant variation, (5) Jalan paduan, Joint Method.",
+      "id": "MAD-10.309",
+      "indonesian": "Mencari sebab – dengan arti luas ialah alat adanya – dilaukan oleh Ahli peralaman (percobaan) dengan 5 jalan: (1) Jalan persamaan, metode of persamaan (agreement), (2) Jalan Perbedaan, metode of perbedaan (perbedaan (difference)), (3) Jalan sisa, residu, (4) Jalan perubahan bersama, perubahan bersama (concomitant) variation, (5) Jalan paduan, paduan (joint) Method.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jalan Persamaan.",
+      "id": "MAD-10.310",
+      "indonesian": "Jalan Persamaan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Si Pemeriksa, si Pengalaman mau tahu umpamanya apa yang jadi sebab, ialah salah satu sebab, walaupun terpenting, dari adanya penyakit malaria.",
+      "id": "MAD-10.311",
+      "indonesian": "Si Pemeriksa, si Pengalaman mau tahu umpamanya apa yang jadi sebab, ialah salah satu sebab, walaupun terpenting, dari adanya penyakit malaria.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dia baca buku lama dan baru, tanya dokter dan dukun! Dia peroleh beberapa perkara (atecendet) yang mungkin jadi sebab. Kemudian semua perkara itu dia susun menurut jalan persamaan.",
+      "id": "MAD-10.312",
+      "indonesian": "Dia baca buku lama dan baru, tanya dokter dan dukun! Dia peroleh beberapa perkara (antecedent) yang mungkin jadi sebab. Kemudian semua perkara itu dia susun menurut jalan persamaan.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Bagaimanakah kedudukannya jalan persamaan itu?",
+      "id": "MAD-10.313",
+      "indonesian": "Bagaimanakah kedudukannya jalan persamaan itu?",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Persamaan diantara beberapa bukti atau kejadian itulah yang barangkali menjadi sebab: dari beberapa bukti atau kejadian tadi.",
+      "id": "MAD-10.314",
+      "indonesian": "Persamaan diantara beberapa bukti atau kejadian itulah yang barangkali menjadi sebab: dari beberapa bukti atau kejadian tadi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Si Pemeriksa, menyususn beberapa bukti, yang diperolehnya tadi.",
+      "id": "MAD-10.315",
+      "indonesian": "Si Pemeriksa, menyususn beberapa bukti, yang diperolehnya tadi.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pertama: Nyamuk Anopheles, teguran hantu, makan rujak, semuanya disangka berkumpul dan disangka menimbulkan demam (dingin-panas).",
+      "id": "MAD-10.316",
+      "indonesian": "Pertama: Nyamuk Anopheles, teguran hantu, makan rujak, semuanya disangka berkumpul dan disangka menimbulkan demam (dingin-panas).",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Mana yang menjadi sebab dari akibat, belum diketahui. Dia main formula: Nyamuk Anopheles itu dia pendekkan dengan huruf A dan akibatnya a (dia belum tahu, bahwa akibatnya itu demam). Teguran hantu dirimba atau ketika mandi hari panas itu H dan akibatnya h, makan rujak itu R dan akibatnya r.",
+      "id": "MAD-10.317",
+      "indonesian": "Mana yang menjadi sebab dari akibat, belum diketahui. Dia main rumus: Nyamuk Anopheles itu dia pendekkan dengan huruf A dan akibatnya a (dia belum tahu, bahwa akibatnya itu demam). Teguran hantu dirimba atau ketika mandi hari panas itu H dan akibatnya h, makan rujak itu R dan akibatnya r.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kedua: Nyamuk Anopheles, Angin Malam, melangkahi kubur orang keramat, semuanyaberkumpul pula menimbulkan demam (panas). Mana yan jadi sebab, belum diketahui. Dia bikin formula lagi: Nyamuk seperti pada barisan ke 1 juga terus bernama A dan akibatnya yang belum diketahui itu terus bernama a. Angin Malam, calon sebab yang baru dia namai M dan akibatnya m. melangkahi kuburan orang keramat itu, dinamai K dan akibatnya k. Dua barisan (1 dan 2) dari calon sebab tadi dan akibatnya dia diajarkan pada dua baris ditinjau:",
+      "id": "MAD-10.318",
+      "indonesian": "Kedua: Nyamuk Anopheles, Angin Malam, melangkahi kubur orang keramat, semuanyaberkumpul pula menimbulkan demam (panas). Mana yan jadi sebab, belum diketahui. Dia bikin rumus lagi: Nyamuk seperti pada barisan ke 1 juga terus bernama A dan akibatnya yang belum diketahui itu terus bernama a. Angin Malam, calon sebab yang baru dia namai M dan akibatnya m. Melangkahi kuburan orang keramat itu, dinamai K dan akibatnya k. Dua barisan (1 dan 2) dari calon sebab tadi dan akibatnya dia diajarkan pada dua baris ditinjau:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pertama : A H R akibatnya a h r: a itu ialah: demam, panas, dingin dan h r masing-masing",
+      "id": "MAD-10.319",
+      "indonesian": "Pertama: A H R akibatnya a h r: a itu ialah: demam, panas, dingin dan h r masing-masing",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "penyakit satu.",
+      "id": "MAD-10.320",
+      "indonesian": "Penyakit satu.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Kedua : A M K akibatnya a m k: a itu ialah demam, panas, dingin juga dan m k penyakit",
+      "id": "MAD-10.321",
+      "indonesian": "Kedua: A M K akibatnya a m k: a itu ialah demam, panas, dingin juga dan m k penyakit",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Satu-satu",
+      "id": "MAD-10.322",
+      "indonesian": "Satu-satu",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Pada dua jajar itu kita lihat akibat ialah demam selalu ada dan A diantara tiga antecedent, yakni para calon-sebab juga, selalu ada.",
+      "id": "MAD-10.323",
+      "indonesian": "Pada dua jajar (rangkaian kasus) itu kita lihat akibat ialah demam selalu ada dan A diantara tiga antecedent (calon sebab), yakni para calon sebab juga, selalu ada.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Sekarang dia periksa mulai dari akibat: demam panas (a) tak bisa disebabkan oleh H dan R, karena pada jajar kedua H/R tidak ada, tetapi akibatnya yakni demam itu sebaliknya ada. Juga M/K tidak bisa menerbitkan demam, karena pada jajar pertama M/K itu tidak ada, sedangkan sebaliknya demam-panas itu ada. Jadi nyatalah A yakni nyamuk Anopheles yang jadi sebab. Bukan H, hantu, R, rujak, M, angin malam atau K, yakni kuburan Sang Keramat. H/R dan M/K pada dua jajar itu boleh dibuang dengan tiada menggangu akibat.",
+      "id": "MAD-10.324",
+      "indonesian": "Sekarang dia periksa mulai dari akibat: demam panas (a) tak bisa disebabkan oleh H dan R, karena pada jajar (rangkaian kasus) kedua H/R tidak ada, tetapi akibatnya yakni demam itu sebaliknya ada. Juga M/K tidak bisa menerbitkan demam, karena pada jajar pertama M/K itu tidak ada, sedangkan sebaliknya demam-panas itu ada. Jadi nyatalah A yakni nyamuk Anopheles yang jadi sebab. Bukan H, hantu, R, rujak, M, angin malam atau K, yakni kuburan Sang Keramat. H/R dan M/K pada dua jajar itu boleh dibuang dengan tidak ada menggangu akibat.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Dalam peralaman, experiment, dimana si Pemeriksa ingin tahu akibat dari beberapa calon sebab, maka ia mulai dari sebab:",
+      "id": "MAD-10.325",
+      "indonesian": "Dalam peralaman (percobaan), experiment, di mana si Pemeriksa ingin tahu akibat dari beberapa calon sebab, maka ia mulai dari sebab:",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "A pada jajar kesatu tidak bisa menimbulkan hr, karena pada jajar kedua A juga ada tetapi hr tak ada.",
+      "id": "MAD-10.326",
+      "indonesian": "A pada jajar (rangkaian kasus) kesatu tidak bisa menimbulkan hr, karena pada jajar kedua A juga ada tetapi hr tak ada.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "A pada jajar kedua tak bisa menimbulkan mk, karena jajar kesatu A juga da tetapi MK tak ada.",
+      "id": "MAD-10.327",
+      "indonesian": "A pada jajar (rangkaian kasus) kedua tak bisa menimbulkan mk, karena jajar kesatu A juga da tetapi MK tak ada.",
+      "section": "Bab VI — Logika"
+    },
+    {
+      "english": "Jadi akibat dari A yang hadir pada dua jajar itu, mesti juga hadir pada dua jajar. Dia itu tak lain, malinkan a, yakni demam, dingin, panas. Ini gampang saja dari pemeriksaan science, buat memberi pemandangan sederhana saja.",
+      "id": "MAD-10.328",
+      "indonesian": "Jadi akibat dari A yang hadir pada dua jajar (rangkaian kasus) itu, mesti juga hadir pada dua jajar. Dia itu tak lain, malinkan a, yakni demam, dingin, panas. Ini gampang saja dari pemeriksaan sains, buat memberi pemandangan sederhana saja.",
+      "section": "Bab VI — Logika"
+    }
+  ],
+  "project_intro": "Tan Malaka (1897–1949) menulis Madilog pada 1942–1943 di Rawajati, Jakarta, pada masa pendudukan Jepang, setelah lebih dari dua puluh tahun hidup dalam pembuangan dan pelarian. Judulnya gabungan suku kata materialisme, dialektika, dan logika. Buku ini terutama menawarkan cara berpikir: mulai dari benda dan bukti yang nyata, memperhatikan pertentangan serta perubahan, dan menertibkan penalaran dengan logika. Sasaran pertamanya ialah kaum pekerja dan rakyat Indonesia yang, menurut Tan Malaka, memerlukan bacaan yang dekat dengan paham mereka sekarang sebagai jembatan menuju filsafat yang lebih maju. Edisi sejajar ini menyajikan teks transkripsi apa adanya di samping bacaan ejaan kini, agar pembaca dapat memeriksa sendiri kata-kata penulis dan membedakannya dari penjelasan editor. Kritiknya atas mistika dibaca dalam konteks kolonial dan pendudukan Jepang, bukan sebagai vonis proyek atas agama masa kini; contoh sainsnya dari 1943 sebagian sudah usang. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "closing_indonesian": "alinkan a, yakni demam, dingin, panas. Ini gampang saja dari pemeriksaan sains, buat memberi pemandangan sederhana saja.",
+    "first_paragraph_id": "MAD-10.01",
+    "last_paragraph_id": "MAD-10.328",
+    "opening_indonesian": "Simpulan (proposisi) Asal: Tak ada S masuk P.",
+    "paragraph_count": 328,
+    "sections": [
+      "Bab VI — Logika"
+    ]
+  },
+  "reflection_questions": [
+    "Kalimat semua atau cuma apa yang pernah kamu dengar, dan apa hasil pembalikannya?",
+    "Premis apa dalam sebuah debat yang bentuknya rapi tetapi kebenarannya belum kamu periksa?",
+    "Mengapa sebagian tidak boleh diam-diam berubah menjadi semua dalam pembalikan?",
+    "Calon sebab apa saja yang perlu dibandingkan sebelum menyimpulkan penyebab suatu penyakit atau kegagalan?"
+  ],
+  "rights_status": "Tan Malaka (1897–1949) wafat 1949; hak cipta Madilog berakhir di Indonesia 70 tahun setelah kematian pengarang, bebas sejak 1 Januari 2020. Yang dipakai teks Tan Malaka dari transkripsi MIA terbitan Widjaya 1951; suntingan ejaan kontributor MIA dinyatakan terbuka dan kolasi cetakan fisik 1951 belum dilakukan. Bacaan ejaan kini dan syarah tulisan baru proyek.",
+  "slug": "madilog-unit-10",
+  "sort_order": 10,
+  "source": {
+    "name": "Transkripsi Marxists Internet Archive (MIA) dari terbitan Widjaya, Jakarta, 1951 (Bab III dari terbitan Pusat Data Indikator, 1999); ejaan transkripsi diedit kontributor MIA; kolasi cetakan fisik 1951 belum dilakukan, dinyatakan terbuka",
+    "url": ""
+  },
+  "source_name": "Transkripsi Marxists Internet Archive (MIA) dari terbitan Widjaya, Jakarta, 1951 (Bab III dari terbitan Pusat Data Indikator, 1999); ejaan transkripsi diedit kontributor MIA; kolasi cetakan fisik 1951 belum dilakukan, dinyatakan terbuka",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Membedakan pembalikan yang sah dan yang mengubah kuantitas istilah secara diam-diam.",
+      "Memakai perlipatan dan perlipatan-terbalik tanpa mengkhianati arti simpulan asal.",
+      "Menyusun silogisme dengan premis besar, premis kecil, kata persamaan, dan akibat.",
+      "Membedakan kesahan bentuk logika dari kebenaran premis yang dipakai.",
+      "Mengubah simpulan cuma menjadi bentuk yang dapat diuji dengan silogisme biasa.",
+      "Memahami sebab sebagai syarat yang berhubungan, bukan sebab tunggal yang mutlak.",
+      "Mengasingkan calon sebab dengan jalan persamaan pada contoh malaria."
+    ],
+    "global_meaning": "Tan Malaka memperlakukan logika sebagai perkakas otak yang harus dilatih seperti matematika. Pembalikan mengajarkan bahwa menukar pokok dan sebutan tidak selalu mempertahankan kebenaran: semua Muslim wajib puasa tidak berarti semua yang wajib puasa adalah Muslim. Dua undang menjaga latihan itu, kualitas ya atau tidak harus tetap dan kuantitas istilah tidak boleh diam-diam berubah. Perlipatan dan perlipatan-terbalik menunjukkan cara lain mengubah bentuk tanpa mengkhianati arti, asal lawan istilah dipakai penuh, bukan setengah-setengah. Silogisme kemudian merangkai dua simpulan menjadi akibat melalui kata persamaan yang hilang pada kesimpulan. Di sinilah contoh keagamaan menjadi tajam: bentuk yang sah dapat menghasilkan akibat yang menggelisahkan apabila premisnya diterima tanpa diperiksa, misalnya soal siapa calon surga dan neraka. Tan Malaka memaksa pembaca membedakan kesahan bentuk dari kebenaran premis. Akhir unit membuka sebab-akibat secara dialektis: sebab tunggal yang mutlak runtuh, diganti syarat-syarat yang saling berhubungan, dan jalan persamaan mulai mengasingkan calon sebab malaria. Latihan yang tampak kering ini sebenarnya mempunyai maksud pembebasan. Orang terjajah yang hanya menerima simpulan dari penguasa, guru, atau pemuka tanpa memeriksa pokok, sebutan, dan kata persamaannya akan mudah digiring oleh kalimat yang berwibawa. Tan Malaka memberi contoh yang dekat dengan hidup pembacanya, puasa, haji, riba, surga, dan neraka, agar logika tidak tinggal di buku Eropa. Kedekatan itu membuat latihannya terasa menusuk, tetapi juga menuntut pembaca masa kini berhati-hati: yang diuji adalah bentuk dan premis simpulan, bukan martabat pemeluk agama. Peralihan ke sebab-akibat pada akhir unit menunjukkan batas logika formal. Bentuk yang sah belum cukup; dunia nyata menuntut pemeriksaan syarat, antecedent, dan hubungan yang berubah. Di titik itu jalan persamaan menjadi pintu masuk metode peralaman unit berikutnya.",
+    "misconceptions": "Kesalahpahaman utama ialah menganggap silogisme yang bentuknya sah pasti kesimpulannya benar. Tan Malaka sendiri menunjukkan akibat soal surga dan neraka untuk mengguncang premis yang diterima begitu saja; itu kritik historis atas cara berpikir, bukan vonis proyek atas agama masa kini. Kedua, contoh Nasrani, Muslim, kafir, Arab, Papua, dan Dayak adalah contoh zamannya yang kasar dan sebagian stereotipis; nilai latihannya terletak pada bentuk simpulan, bukan pada generalisasi tentang kelompok masa kini. Ketiga, gambaran Euler dalam transkripsi hanya tersisa huruf S dan P, sehingga lingkaran aslinya tidak dapat dipulihkan dari teks ini. Keempat, sebab dalam sains modern tidak sesederhana satu calon sebab; Tan Malaka pun menggesernya menjadi syarat dan kondisi. Kelima, tabel bentuk silogisme dalam transkripsi rusak oleh pemecahan baris dan hilangnya gambar Euler, sehingga pembaca tidak boleh mengarang bentuk yang tidak terbaca. Keenam, kata kafir, murtad, dan munafik dalam contoh adalah istilah simpulan zamannya; mengulanginya sebagai cap atas orang masa kini bertentangan dengan maksud latihan dan pagar proyek. Ketujuh, jalan persamaan pada malaria adalah awal pemeriksaan, bukan bukti final tanpa jalan perbedaan dan pengetahuan kedokteran masa kini.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "pembalikan biasa",
+        "explanation": "Nama untuk pembalikan yang mempertahankan kebenaran, misalnya tak ada S masuk P menjadi tak ada P masuk S, dan sebagian S masuk P menjadi sebagian P masuk S. Kuncinya bukan sekadar tukar tempat, melainkan kualitas dan kuantitas yang tetap."
+      },
+      {
+        "arabic_phrase": "Quality, “ya atau tidak” mesti tetap",
+        "explanation": "Undang pertama pembalikan. Simpulan yang mengesahkan tidak boleh berubah menjadi membatalkan, atau sebaliknya, hanya karena pokok dan sebutan ditukar. Pelanggaran undang ini mengubah makna dan membuat pembalikan tidak sah."
+      },
+      {
+        "arabic_phrase": "Semua Haji pernah ke Mekah",
+        "explanation": "Contoh perlipatan: semua haji pernah ke Mekah dilipat menjadi tak satu haji yang tak pernah ke Mekah. Yang dilawankan adalah sebutannya, pernah menjadi tak pernah, sedangkan pokok haji tetap. Contoh agama dipakai sebagai latihan bentuk, bukan penilaian atas haji masa kini."
+      },
+      {
+        "arabic_phrase": "Semua manusia bakal mati",
+        "explanation": "Premis mayor silogisme klasik dengan Socrates sebagai premis minor dan kesimpulan. Kata persamaan manusia menghubungkan keduanya lalu hilang pada akibat. Contoh tua ini menunjukkan bentuk deduksi dari undang umum turun ke bukti khusus."
+      },
+      {
+        "arabic_phrase": "Cuma Negara Nasrani yang menjajah",
+        "explanation": "Contoh kata cuma yang dibalik dengan cuma pula, lalu diubah menjadi silogisme biasa. Keterangan penulis membatasi maksudnya pada negara Barat resmi Nasrani, kapitalis, dan imperialis dalam arti modern, serta perang dunia 1914–1918 dan 1939–1945. Ia dibaca sebagai argumen antiimperialis zamannya, bukan vonis atas umat Nasrani masa kini."
+      },
+      {
+        "arabic_phrase": "A yakni nyamuk Anopheles yang jadi sebab",
+        "explanation": "Kesimpulan jalan persamaan pada contoh malaria: calon sebab yang selalu hadir bersama demam adalah Anopheles, sedangkan hantu, rujak, angin malam, dan kuburan keramat gugur karena tidak selalu hadir. Ini contoh metode, dan pengetahuan malaria masa kini jauh lebih rinci daripada rumusan 1943."
+      }
+    ],
+    "references": [
+      "Tan Malaka, Madilog (Materialisme, Dialektika, Logika), transkripsi Marxists Internet Archive dari terbitan Widjaya, Jakarta (1951 (ditulis 1942–1943)). Teks dasar unit ini; Bab III menurut catatan transkripsi diambil dari Pusat Data Indikator 1999, ejaan diedit kontributor. Dicek melalui arsip MIA dan ringkasan sejarah Madilog.",
+      "AU Press, Critical Thinking, Logic, and Argument, Chapter 11: Categorical Equivalence (diakses 2026). Penjelasan modern konversi, obversi, dan kontraposisi proposisi kategoris untuk membandingkan istilah Tan Malaka: pembalikan, perlipatan, dan perlipatan-terbalik.",
+      "John Stuart Mill, A System of Logic, Ratiocinative and Inductive (1843). Sumber klasik lima metode induksi yang diolah Tan Malaka sebagai jalan persamaan, perbedaan, sisa, perubahan bersama, dan paduan; dicek melalui Britannica, 'Mill's methods'."
+    ],
+    "youth_application": [
+      "Bagi anak muda, unit ini adalah latihan melawan kalimat yang terdengar meyakinkan di media sosial. Saat membaca semua, sebagian, tak ada, dan cuma, tuliskan pokok dan sebutannya, lalu coba balikkan kalimat itu. Periksa apakah ya-tidaknya berubah dan apakah sebagian diam-diam menjadi semua. Dalam debat, susun premis lawan menjadi silogisme dan tanyakan premis mana yang sebenarnya belum terbukti. Untuk persoalan sehari-hari seperti penyakit, nilai turun, atau konflik kelompok, jangan berhenti pada satu sebab yang paling ramai dibicarakan. Kumpulkan calon sebab, bandingkan kasus yang berakibat sama, dan lihat faktor apa yang selalu hadir. Latihan ini membuat keberanian berpendapat disertai ketepatan, bukan sekadar kecepatan menjawab. Cobalah menulis tiga kalimat dari pengumuman, ceramah, atau unggahan yang kamu temui, lalu ubah menjadi bentuk semua, sebagian, tak ada, atau cuma. Balikkan kalimat itu, lipat sebutannya, dan susun silogisme sederhana dari premis yang tersembunyi. Tanyakan kepada temanmu premis mana yang paling lemah. Latihan lima belas menit ini lebih berguna daripada menghafal istilah Latin, karena ia melatih mata melihat lompatan kuantitas dan kata yang bergeser. Simpan hasilnya dalam catatan kecil agar kamu dapat melihat pola kesilapan yang paling sering kamu temui."
+    ]
+  },
+  "title_id": "Unit 10 — Pembalikan, Perlipatan, Silogisme, dan Sebab-Akibat",
+  "title_original": "Madilog",
+  "toc_label": "Unit 10 — Pembalikan, Perlipatan, Silogisme, dan Sebab-Akibat",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Sumber transkripsi MIA marxists.org dari Widjaya 1951 (Bab III Pusat Data Indikator 1999), ejaan diedit kontributor; dinyatakan terbuka dan kolasi cetak 1951 belum dilakukan. Bacaan modern menyesuaikan ejaan kini secara setia dan menjelaskan istilah lama, tanpa memperbaiki diam-diam kesalahan contoh atau angka penulis. Gambaran Euler dan tabel bentuk silogisme terpecah oleh transkripsi; huruf, tanda, dan urutan dipertahankan sebisa mungkin dan kehilangan gambar dinyatakan terbuka. Contoh agama, bangsa, dan kelompok dibaca historis dalam konteks kolonial/Jepang 1942–1943, bukan vonis proyek atas agama atau kelompok masa kini; sains sebab-akibat dan malaria 1943 sebagian usang. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek."
+  ]
+}
