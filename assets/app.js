@@ -1391,6 +1391,22 @@ const books = [
     "uploadOrder": 231,
     "readUrl": "baca/risalah-ahlussunnah-wal-jamaah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "madame-bovary",
+    "title": "Madame Bovary",
+    "original": "Madame Bovary",
+    "author": "Gustave Flaubert",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — 21 unit dapat dibaca (Dedikasi dan Bagian I–III, 35 bab), novel tamat",
+    "minutes": 630,
+    "color": "linear-gradient(150deg,#7e22ce,#2e1065)",
+    "description": "Novel Gustave Flaubert (1821–1880), terbit berseri di Revue de Paris pada 1856, diadili atas tuduhan melanggar kesusilaan dan dibebaskan pada 1857, lalu terbit sebagai buku pada 1857: Dedikasi kepada Marie-Antoine-Jules Senard dan Bagian I–III (9+15+11=35 bab) dalam 21 unit, 2.816 paragraf Inggris–Indonesia sejajar, novel utuh tamat sampai kalimat terakhir tentang Homais yang baru menerima salib Legiun Kehormatan. Emma Rouault menikah dengan Charles Bovary, dokter desa yang baik tetapi terbatas, lalu mencari dalam bacaan romantis, pesta dansa Vaubyessard, Léon Dupuis, Rodolphe Boulanger, barang-barang kredit Lheureux, dan perjalanan Kamis ke Rouen kehidupan lain yang selalu tampak lebih hidup daripada rumahnya di Tostes dan Yonville; utang, kebohongan, dan rasa malu menutup jalan pulangnya sampai kematian yang menyakitkan, duka Charles, nasib Berthe, dan kenaikan Homais menutup novel dengan ironi yang dingin. Terjemahan Indonesia ini BARU dari teks Inggris Eleanor Marx-Aveling (1855–1898, terbit 1886) dalam Project Gutenberg #2413, bukan langsung dari bahasa Prancis Flaubert, dan dinyatakan terbuka sebagai terjemahan dari terjemahan; nuansa yang bergeser dalam Inggris 1886 dapat ikut terbawa, kolasi edisi Prancis 1857 dan cetakan Marx-Aveling belum dilakukan. Bacalah dengan pagar yang jelas: perselingkuhan Emma dengan Rodolphe dan Léon bukan romantisasi, bukan pembenaran, dan bukan panduan hubungan—teks memperlihatkan perhitungan, ketimpangan kuasa, kebohongan, kelelahan, dan akibatnya bagi Charles serta Berthe, tanpa menjadikan Emma karikatur perempuan jahat atau Charles bahan ejekan. Bunuh diri Emma dengan arsenik diberi penanda isi pada unitnya dan tidak disajikan sebagai jalan keluar yang damai atau heroik; pembaca yang tertekan diarahkan berhenti, mencari pendampingan, dan menghubungi layanan darurat Indonesia 119 (ekstensi 8 untuk dukungan kesehatan jiwa/SEJIWA-Healing119), Halo Kemenkes 1500-567, atau 112 bila bahaya segera. Utang dan konsumsi kredit Lheureux dibaca kritis sebagai jeratan wesel, komisi, dan gengsi yang dibeli di atas kemampuan, bukan teladan hidup. Kedudukan perempuan provinsi abad ke-19—pendidikan biara, perkawinan sebagai jalan hidup, akses uang dan reputasi yang sempit—dikontekskan untuk memahami tekanan Emma tanpa menghapus tanggung jawab pilihannya. Agama, klise borjuis, dan kesombongan Homais serta keterbatasan Bournisien dibaca adil dalam konteks zamannya: ironi Flaubert atas bahasa siap pakai, kemajuan yang dipamerkan, dan kesalehan yang dipakai sebagai slogan bukan vonis proyek atas iman atau ilmu masa kini. Bedakan suara narator, wacana tak langsung bebas yang menyatu dengan pikiran Emma atau tokoh lain, dan satire Flaubert atas masyarakatnya. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek; pembagian 21 unit adalah usulan pola pengerjaan, bukan pembagian resmi pengarang.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 232,
+    "readUrl": "baca/madame-bovary.html",
+    "readLabel": "Baca"
   }
 ];
 
