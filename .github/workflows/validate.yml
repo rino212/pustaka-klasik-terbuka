@@ -13,7 +13,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      # Generator dulu, baru validator: baca/ ter-commit boleh tertinggal
+      # dari generator (mis. tautan Data terstruktur lama sesudah
+      # perampingan artifact); yang divalidasi adalah hasil bangun ulang
+      # dari content/, sama seperti yang diterbitkan Pages.
+      - name: Bangun ulang halaman dari content/
+        run: node tools/build.mjs
       - name: Validasi struktur isi
         run: node tools/validate.mjs
-      - name: Pastikan halaman hasil generator mutakhir
+      - name: Pastikan hasil generator stabil (idempoten)
         run: node tools/build.mjs --check
