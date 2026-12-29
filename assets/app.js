@@ -1375,6 +1375,22 @@ const books = [
     "uploadOrder": 230,
     "readUrl": "baca/adab-al-alim-wa-al-mutaallim.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "risalah-ahlussunnah-wal-jamaah",
+    "title": "Risalah Ahlussunnah wal Jama'ah",
+    "original": "رسالة أهل السنة والجماعة",
+    "author": "K.H. Muhammad Hasyim Asy'ari",
+    "collection": "Khazanah Islam",
+    "category": "Pemikiran Islam Nusantara",
+    "status": "Selesai — 6 unit dapat dibaca (Khutbah dan Fasal 1–10), kitab tamat; harakat belum lengkap dan kolasi fisik belum dilakukan, dinyatakan terbuka",
+    "minutes": 160,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Risalah berbahasa Arab karya K.H. Muhammad Hasyim Asy'ari (1871–1947), pengasuh Pesantren Tebuireng, Jombang, dan pendiri Jam'iyyah Nahdlatul Ulama — disebut sebagai fakta sejarah, bukan menjadikan kitab ini kitab organisasi atau partai dan bukan vonis atas muslim di luar NU. Judul lengkapnya Risalah Ahl al-Sunnah wa al-Jama'ah fi Hadits al-Mawta wa Asyrath as-Sa'ah wa Bayan Mafhum as-Sunnah wa al-Bid'ah. Khutbah dan sepuluh fasalnya tamat dalam 6 unit, 105 paragraf: pengertian sunah dan bid'ah dengan tiga timbangan dan pembagian lima hukum, masyarakat Jawa dan munculnya kelompok-kelompok baru sejak 1330 H, garis salaf dan sawad a'zham serta empat mazhab, wajibnya taqlid bagi yang bukan mujtahid, kehati-hatian mengambil ilmu, terangkatnya ilmu, dosa mengajak kesesatan, perpecahan umat menjadi tujuh puluh tiga golongan, tanda-tanda dekatnya kiamat, dan hadis orang mati sampai kembalinya ruh, ditutup kalimat akhir kitab wa hadza akhir al-kitab, wallahu a'lam bish-shawab. Kitab ini polemik Ahlussunnah Nusantara awal abad ke-20 dan dibaca dengan pagar tegas: sebutan bid'ah, sesat, Rafidhah, Ibāhiyyah, hulul, dan nama golongan klasik kitab firaq adalah bahasa penulis dan kutipan ulama zamannya, bukan takfir proyek, bukan vonis atas orang atau kelompok masa kini, dan bukan izin kekerasan, diskriminasi, atau pengucilan siapa pun. Perbedaan cabang fikih secara eksplisit dikeluarkan dari celaan hadis tujuh puluh tiga golongan oleh at-Tamimi yang dikutip penulis, tanpa takfir dan tanpa tafsiq. Gambaran kasar tanda kiamat dan barzakh adalah peringatan teks, bukan sensasi, bukan merendahkan perempuan, dan bukan ramalan proyek tentang masa kini. Matn Arab bebas hak cipta di Indonesia sejak 1 Januari 2018 (penulis wafat 1947, hidup ditambah 70 tahun); yang tidak disalin ialah mukadimah wa tamhid K.H. Ishom Hadziq pada cetakan Maktabah at-Turats al-Islami Tebuireng 1418 H, makna pegon pesantren, tahqiq dan tasykil modern, serta terjemahan Indonesia modern yang beredar, antara lain terjemahan Ngabdurrohman al-Jawi edisi LTM-PBNU 2011 dan terjemahan Bahrudin Achmad 2021. Terjemahan Indonesia dan syarah tulisan baru proyek langsung dari teks Arab melalui pindaian archive.org 20210617_20210617_0824. Dua batas dinyatakan terbuka: kolasi fisik cetakan Tebuireng 1418 H belum dilakukan dan beberapa bacaan pindaian janggal, serta harakat teks Arab belum dipertahankan lengkap — pembaca yang membutuhkan bacaan berharakat penuh menunggu kolasi dan vokalisasi proyek. Hadis dan atsar yang dihimpun penulis campur sahih, hasan, diperselisihkan, dan lemah sampai sangat lemah; dua nisbat diluruskan terbuka dalam audit kutipan, yakni hadis tujuh puluh tiga golongan yang menggabungkan redaksi beberapa riwayat di bawah nisbat Abu Hurairah dan tujuh puluh pendusta yang bukan riwayat al-Bukhari. Derajatnya dinyatakan jujur di audit kutipan tiap unit, bukan diklaim sahih semua.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 231,
+    "readUrl": "baca/risalah-ahlussunnah-wal-jamaah.html",
+    "readLabel": "Baca"
   }
 ];
 
