@@ -8,6 +8,10 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+// Tautan "Data terstruktur" menunjuk berkas JSON yang sama di repo GitHub,
+// bukan salinan di situs terbit: artifact Pages hanya berkas pembaca
+// (content/ tidak diterbitkan) agar situs tidak menerbitkan isi dua kali.
+const DATA_REPO = 'https://github.com/rino212/pustaka-klasik-terbuka/blob/main/';
 const check = process.argv.includes('--check');
 const outputs = new Map();
 const readJSON = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -525,7 +529,7 @@ ${nav}`,
       panel('panel-reflect', 'Untuk direnungkan', 'Untuk direnungkan',
         `<ol>${(ch.reflection_questions || []).map(q => `<li>${inline(q)}</li>`).join('')}</ol>`) +
       panel('panel-source', 'Kolofon sumber', 'Kolofon sumber',
-        md(ch.colophon) + `<p><strong>Data terstruktur:</strong> <a href="../${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
+        md(ch.colophon) + `<p><strong>Data terstruktur:</strong> <a href="${DATA_REPO}${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
   }));
 }
 
@@ -598,7 +602,7 @@ ${nav}`,
       panel('panel-source', 'Takhrij dan sumber', 'Takhrij dan sumber',
         `<h3>Takhrij dan kedudukan hadis</h3><p>${esc(h.takhrij?.grading || '')}</p><ul>${takhrijSources.map(src => `<li>${inline(src)}</li>`).join('')}</ul><p class="small">${esc(h.takhrij?.numbering_note || '')}</p>` +
         `<h3>Catatan sumber dan audit hak</h3><ul><li>${inline(h.source_audit?.text_basis || '')} ${(h.source_audit?.shamela_urls || []).map(u => `<a href="${esc(u)}">${esc(u)}</a>`).join(' · ')}</li><li>${esc(h.source_audit?.shamela_role || '')}</li><li>${esc(h.source_audit?.rights || '')}</li><li>${esc(h.source_audit?.original_writing || '')}</li><li><strong>Label kualitas:</strong> ${esc(h.quality_status)}</li><li><strong>Lisensi:</strong> ${esc(h.translation_license)}</li></ul>` +
-        `<p><strong>Data terstruktur:</strong> <a href="../${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
+        `<p><strong>Data terstruktur:</strong> <a href="${DATA_REPO}${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
   }));
 }
 
@@ -713,7 +717,7 @@ ${nav}`,
       panel('panel-source', 'Audit kutipan dan sumber', 'Audit kutipan dan sumber',
         `<h3>Audit ayat, hadis, atsar, kisah, dan syair</h3><ul>${audit}</ul>` +
         `<h3>Catatan sumber dan audit hak</h3><ul><li>${inline(u.source_audit?.text_basis || '')} ${(u.source_audit?.shamela_urls || []).map(x => `<a href="${esc(x)}">${esc(x)}</a>`).join(' · ')}</li><li>${esc(u.source_audit?.shamela_role || '')}</li><li>${esc(u.source_audit?.rights || '')}</li><li>${esc(u.source_audit?.original_writing || '')}</li><li><strong>Label kualitas:</strong> ${esc(u.quality_status)}</li><li><strong>Lisensi:</strong> ${esc(u.translation_license)}</li></ul>` +
-        `<p><strong>Data terstruktur:</strong> <a href="../${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
+        `<p><strong>Data terstruktur:</strong> <a href="${DATA_REPO}${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
   }));
 }
 

@@ -74,6 +74,24 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
     err('tools/build.mjs: penanda sesi penghitung harus ditulis sebelum hit dikirim (timeout tidak boleh menghitung ganda)');
   if (!(buildSrc.indexOf('visitorCount') > -1 && buildSrc.indexOf('visitorCount') < buildSrc.indexOf('Urutan "Paling banyak dibaca"')))
     err('tools/build.mjs: penghitung pengunjung harus jalan sebelum permintaan urutan populer agar tidak antre kehabisan timeout');
+  // Artifact Pages ramping: tautan Data terstruktur ke repo GitHub,
+  // content/ tidak diterbitkan di situs (isi tidak terbit dua kali).
+  if (!buildSrc.includes("const DATA_REPO = 'https://github.com/rino212/pustaka-klasik-terbuka/blob/main/';")) err('tools/build.mjs: DATA_REPO tautan data terstruktur ke GitHub hilang');
+  if (buildSrc.includes('href="../${esc(file)}"')) err('tools/build.mjs: tautan Data terstruktur tidak boleh relatif ke ../content/ (content/ tidak diterbitkan di artifact Pages)');
+  const pagesYml = readFileSync(join(root, '.github/workflows/pages.yml'), 'utf8');
+  if (!pagesYml.includes('path: _site')) err('.github/workflows/pages.yml: artifact Pages harus folder _site berisi berkas pembaca saja, bukan seluruh repo');
+  if (/path:\s*\.\s*$/m.test(pagesYml)) err('.github/workflows/pages.yml: artifact Pages tidak boleh path: . (content/ ikut terbit, situs membengkak dua kali)');
+  // CI bangun ulang dulu, baru validasi: baca/ ter-commit boleh tertinggal
+  // dari generator (push inti perampingan), yang diterbitkan/divalidasi
+  // adalah hasil bangun ulang dari content/.
+  const buildFirst = (yml) => {
+    const b = yml.indexOf('node tools/build.mjs');
+    const v = yml.indexOf('node tools/validate.mjs');
+    return b > -1 && v > -1 && b < v;
+  };
+  if (!buildFirst(pagesYml)) err('.github/workflows/pages.yml: generator harus jalan sebelum validator (CI bangun ulang baca/ dari content/ dulu)');
+  const validateYml = readFileSync(join(root, '.github/workflows/validate.yml'), 'utf8');
+  if (!buildFirst(validateYml)) err('.github/workflows/validate.yml: generator harus jalan sebelum validator (CI bangun ulang baca/ dari content/ dulu)');
   const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
   if (adminCfg.includes('GANTI-DENGAN-URL-WORKER-ANDA')) err('admin/config.yml: base_url tidak boleh kembali ke penanda placeholder');
   if (!adminCfg.includes('base_url: https://pustaka-klasik-terbuka-auth.rino-rinaldi2.workers.dev')) err('admin/config.yml: base_url harus Worker OAuth aktif');
@@ -228,6 +246,7 @@ for (const dir of ['.', 'baca', 'halaman']) {
     for (const m of html.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)) {
       const href = m[1];
       if (/^(https?:|mailto:|data:)/.test(href)) continue;
+      if (/(^|\/)content\//.test(href)) { err(`${dir}/${f}: tautan relatif ke content/ tidak boleh ada (content/ tidak diterbitkan; tautan data harus ke GitHub) -> ${href}`); continue; }
       const target = join(root, dir, href.split('?')[0]);
       if (!existsSync(target)) err(`${dir}/${f}: tautan relatif tidak ada -> ${href}`);
     }
