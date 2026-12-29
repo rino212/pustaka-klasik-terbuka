@@ -1759,6 +1759,38 @@ const books = [
     "uploadOrder": 254,
     "readUrl": "baca/tractatus-logico-philosophicus.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "kitab-at-tauhid-ibn-abd-al-wahhab",
+    "title": "Kitab at-Tauhid Ibnu Abdul Wahhab",
+    "original": "كِتَابُ التَّوْحِيدِ",
+    "author": "Muhammad bin Abdul Wahhab",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Selesai — 67 unit dapat dibaca (bab pembuka dan bab 1–66 penomoran cetakan, sampai bab penutup wa maa qadarullah haqqa qadrih), matn tamat menurut redaksi sumber yang dipakai",
+    "minutes": 720,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Kitab at-Tauhid karya Muhammad bin Abdul Wahhab (wafat 1206 H/1792 M), ulama Najd abad ke-12 Hijriah, adalah matn ringkas tauhid yang menyusun ayat, hadis, dan atsar dalam bab pembuka dan 66 bab bernomor (67 unit, 674 blok), tiap bab ditutup daftar masalah (masa'il) hasil istinbath pengarang: hak Allah atas hamba, keutamaan dan perwujudan tauhid, takut terhadap syirik, dakwah kepada syahadat, jimat dan ruqyah, tabarruk, sembelihan, nazar, istighathah, syafaat, ghuluw terhadap orang saleh dan kubur, sihir, dukun, tathayyur, tanjim, cinta dan takut, tawakal, riya, ketaatan kepada ulama dan pemimpin, nama dan sifat Allah, adab ucapan dan sumpah, takdir, gambar, dzimmah, sampai bab penutup pengagungan Allah (az-Zumar 67). Disajikan utuh dengan teks Arab berharakat lengkap editorial proyek, terjemahan Indonesia tulisan baru per blok, dan syarah mendalam. Kitab ini berbeda dari Kitab at-Tauhid karya Abu Mansur al-Maturidi (wafat 333 H) yang juga ada di pustaka ini. PAGAR TEGAS: isi kitab adalah pandangan teologis pengarang dalam konteks historis abad ke-18 M, disajikan apa adanya dan adil terhadap tradisi Asy'ariyah, Maturidiyah, tasawuf, dan mazhab-mazhab fikih; ia bukan fatwa, bukan vonis takfir atas umat, kelompok, atau pribadi masa kini, dan tidak untuk mengkafirkan, menyerang, menghancurkan, atau membenarkan kekerasan terhadap siapa pun. Penilaian atas orang tertentu memerlukan ilmu, syarat, penghalang, dan keadilan, dan bukan wewenang pembaca sepihak. Hadis dan atsar yang dhaif atau diperselisihkan dinyatakan terbuka pada audit kutipan tiap unit. Dinyatakan terbuka: redaksi mengikuti teks Syamilah edisi Mu'allafat asy-Syaikh juz 1 (Universitas Imam Muhammad bin Saud) dengan kelanjutan beberapa bab dari cermin edisi yang sama (Alsunniah), teks berharakat Mashkula, atau cuplikan pencarian karena batas laju Syamilah (429); kolasi langsung ke cetakan untuk unit-unit itu belum dilakukan. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 255,
+    "readUrl": "baca/kitab-at-tauhid-ibn-abd-al-wahhab.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "decline-of-the-west",
+    "title": "Kemunduran Barat",
+    "original": "Der Untergang des Abendlandes",
+    "author": "Oswald Spengler",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 49 unit dapat dibaca (Jilid I 1918 dan Jilid II 1922 tamat sampai kalimat penutup Latin; iklan penerbit dan stempel perpustakaan salinan OCR tidak dimuat, dinyatakan terbuka; kepala halaman dan catatan kaki dipertahankan); terjemahan Indonesia baru langsung dari Jerman asli, bukan dari Inggris Atkinson",
+    "minutes": 1440,
+    "color": "linear-gradient(150deg,#44403c,#1c1917)",
+    "description": "Kemunduran Barat (Der Untergang des Abendlandes) karya Oswald Spengler (1880–1936) terbit dalam dua jilid: Jilid I, Gestalt und Wirklichkeit (Bentuk dan Kenyataan, 1918), dan Jilid II, Welthistorische Perspektiven (Perspektif Sejarah Dunia, 1922). Pustaka Klasik Terbuka menyajikan karya filsafat sejarah yang berpengaruh sekaligus kontroversial ini dalam pola terjemahan sejajar: teks Jerman asli kedua jilid di satu sisi dan terjemahan Indonesia baru langsung dari bahasa Jerman di sisi lain, paragraf demi paragraf, dengan pengantar, syarah, glosarium, dan pertanyaan refleksi tiap unit; terjemahan Inggris Charles Francis Atkinson tidak dipakai. Spengler membaca sejarah bukan sebagai satu garis kemajuan, melainkan morfologi kebudayaan-kebudayaan besar — Mesir, Antikuitas, Arab/Magian, Barat/Faustian, dan lainnya — yang masing-masing lahir, mekar sebagai Kultur (kebudayaan), lalu mengeras menjadi Zivilisation (peradaban) kota dunia dengan uang, teknik, dan Caesarisme; dari skema itulah ia meramalkan kemunduran Barat. Pagar baca: determinisme siklus kebudayaan, bahasa ras dan darah, pujian ekspansi dan kolonialisme, stereotip atas bangsa, umat, dan gender, serta penolakan demokrasi dalam buku ini adalah posisi Spengler, pemikir Jerman awal abad ke-20, yang dibaca kritis historis sebagai dokumen zamannya; bukan ajaran proyek, bukan ramalan ilmiah yang disahkan, dan bukan vonis atas bangsa, umat, ras, atau orang mana pun masa kini. Cakupan dinyatakan terbuka: yang dimuat ialah teks utama kedua jilid, Jilid I dari Pendahuluan sampai kalimat penutup dan \"Ende des ersten Bandes\" (Unit 1–23, termasuk daftar isi rencana Jilid II yang tercetak di akhir Jilid I) dan Jilid II dari \"Das Kosmische und der Mikrokosmos\"/Asal dan Lanskap sampai kalimat penutup Latin \"Ducunt fata volentem, nolentem trahunt\" (Unit 24–49). Iklan penerbit C. H. Beck dan stempel perpustakaan yang tercetak sesudah teks Jilid I dalam salinan OCR tidak dimuat (dibuang saat audit, dinyatakan di sini). Kepala halaman, nomor halaman, dan catatan kaki Spengler dipertahankan sebagai paragraf sejajar; tabel morfologi dinyatakan sebagai tabel dengan penanda [Tabel] dan kolom OCR-nya banyak terpotong. Kolasi terhadap cetakan fisik belum dilakukan; ejaan lama, tanda hubung akhir baris, dan kejanggalan OCR dipertahankan pada sisi Jerman dan diterjemahkan menurut konteks.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 256,
+    "readUrl": "baca/decline-of-the-west.html",
+    "readLabel": "Baca"
   }
 ];
 
