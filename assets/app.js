@@ -1647,6 +1647,54 @@ const books = [
     "uploadOrder": 247,
     "readUrl": "baca/twenty-thousand-leagues.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "al-ajurumiyah",
+    "title": "Al-Ajurumiyah",
+    "original": "المقدمة الآجرومية في علم النحو",
+    "author": "Ibnu Ajurrum",
+    "collection": "Khazanah Islam",
+    "category": "Nahwu",
+    "status": "Selesai — 18 unit dapat dibaca (Bab Kalam sampai Bab Makhfudhat al-Asma'), matn tamat; penutup adalah keterangan penerbit cetakan 1324 H",
+    "minutes": 180,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Al-Ajurumiyah (al-Muqaddimah al-Ajurumiyah fi 'Ilm an-Nahw) karya Ibnu Ajurrum, Muhammad bin Muhammad bin Dawud ash-Shanhaji (wafat 723 H), matn nahwu pemula paling masyhur: kalam dan pembagiannya, i'rab dan tanda-tandanya, mu'rabat, fi'il, marfu'at, fa'il dan na'ib fa'il, mubtada' dan khabar, 'awamil kana, inna, dan zhanna, na'at, 'athaf, taukid, badal, manshubat, maf'ul bih, mashdar, zharaf, hal, tamyiz, istitsna', la, munada, maf'ul min ajlih, maf'ul ma'ah, dan makhfudhat. Tamat dalam 18 unit dari Bab Kalam sampai Bab Makhfudhat al-Asma', ditutup keterangan penerbit cetakan 1324 H yang dinyatakan bukan matn pengarang. Matn Arab berharakat lengkap (harakat editorial proyek), terjemahan Indonesia tulisan baru per paragraf, dan syarah mendalam untuk pembaca muda. Bacaan transkripsi sumber web yang menyimpang dari redaksi lazim matn diluruskan dan dinyatakan terbuka pada audit tiap unit; basmalah tidak dimuat mengikuti sumber utama, sebagian cetakan memuatnya. Kolasi terhadap cetakan atau syarah klasik lama belum dilakukan.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 248,
+    "readUrl": "baca/al-ajurumiyah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "aqidatul-awam",
+    "title": "Aqidatul Awam",
+    "original": "عَقِيدَةُ الْعَوَامِ",
+    "author": "Ahmad al-Marzuqi",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Selesai — 11 unit dapat dibaca (bait 1–57), nazham tamat menurut redaksi 57 bait; redaksi pembanding 51 bait dinyatakan terbuka",
+    "minutes": 120,
+    "color": "linear-gradient(150deg,#166534,#052e16)",
+    "description": "Nazham akidah ringkas karya Ahmad al-Marzuqi al-Maliki (disusun 1258 H) yang dihafal pemula di pesantren dan majelis ilmu: mukadimah, dua puluh sifat wajib Allah, sifat jaiz dan mustahil, sifat para rasul, hitungan lima puluh sifat, dua puluh lima nabi dan rasul, sepuluh malaikat, kitab-kitab yang diturunkan, iman kepada Hari Akhir, lalu riwayat Nabi Muhammad — nasab, ibu, kelahiran, umur, anak, istri, kerabat, Isra Mikraj — ditutup khatimah berisi nama kitab dan tahun penyusunan dalam hitungan jumal. Edisi ini mengikuti redaksi 57 bait dan menyajikannya dalam 11 unit dengan teks Arab berharakat lengkap editorial proyek, terjemahan Indonesia baru prosa puitis per bait (rima rajaz tidak dipertahankan), dan syarah mendalam. Kitab ini menyajikan akidah Asy'ariyah sebagaimana dirumuskan pengarangnya; perbedaan ulama tentang perincian sifat, takwil, keutamaan nabi atas malaikat, dan ru'yah pada malam Mikraj dicatat adil sebagai perbedaan ijtihad keilmuan, bukan bahan takfir, vonis sesat, atau kebencian kepada siapa pun. Dinyatakan terbuka: redaksi pembanding yang beredar berjumlah 51 bait (tanpa bait 5, 14–15, 29, 56–57 menurut penomoran edisi ini) sehingga nomor bait dapat berbeda dari hafalan atau cetakan lain, dan kolasi terhadap manuskrip atau cetakan kritis belum dilakukan. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 249,
+    "readUrl": "baca/aqidatul-awam.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "interpretation-of-dreams",
+    "title": "Penafsiran Mimpi",
+    "original": "The Interpretation of Dreams",
+    "author": "Sigmund Freud",
+    "collection": "Klasik Dunia",
+    "category": "Psikologi",
+    "status": "Selesai — 30 unit dapat dibaca (Kata Pengantar Freud, Kata Pengantar Edisi Kedua dan Ketiga, Bab I–VII tamat); Kata Pengantar Penerjemah, Bab VIII Indeks Literatur, Indeks, dan teks catatan kaki tidak dimuat, dinyatakan terbuka; dari terjemahan Inggris A. A. Brill 1913, bukan langsung Jerman, dinyatakan terbuka",
+    "minutes": 855,
+    "color": "linear-gradient(150deg,#312e81,#0f172a)",
+    "description": "The Interpretation of Dreams karya Sigmund Freud terbit dalam bahasa Jerman sebagai Die Traumdeutung pada November 1899 dengan halaman judul bertahun 1900, lalu direvisi berkali-kali; edisi ketiga menjadi dasar terjemahan Inggris A. A. Brill yang diterbitkan Macmillan di New York pada 1913. Pustaka Klasik Terbuka menyajikan buku berpengaruh sekaligus kontroversial ini dalam pola terjemahan sejajar: teks Inggris Brill di satu sisi dan terjemahan Indonesia baru di sisi lain, paragraf demi paragraf, dengan pengantar, syarah, glosarium, dan pertanyaan refleksi tiap unit. Terjemahan Indonesia dibuat baru dari Inggris Brill 1913 (edisi ketiga), bukan langsung dari bahasa Jerman Freud, dan hal itu dinyatakan terbuka agar pembaca tidak mengira ini kolasi Jerman; pilihan ini berarti pergeseran Brill dapat ikut terbawa dan istilah seperti psychic, presentation, dan wish mengikuti Brill. Pembagian unit adalah usulan pola pengerjaan, bukan pembagian resmi pengarang, dan dapat diubah ara/Ren sesudah audit. Pagar baca: ini teori historis Freud yang banyak dikritik ilmu modern, bukan diagnosis, bukan terapi, dan bukan panduan menafsirkan mimpi diri atau orang lain. Mimpi dalam buku ini bukan ramalan masa depan. Pembahasan seksualitas anak dan Oedipus di bagian-bagian lain buku adalah klaim klinis-historis Freud yang harus dibaca hati-hati dan kritis, bukan fakta perkembangan anak yang mapan dan bukan pembenaran apa pun terhadap anak. Jika mimpi, kecemasan, atau gejala mengganggu hidup, carilah tenaga kesehatan jiwa yang berwenang, bukan tafsir buku ini. Pembaca diminta membaca Freud sebagai dokumen sejarah psikoanalisis dan sejarah ilmu: pertanyaannya tentang makna mimpi mengubah budaya abad ke-20, tetapi banyak klaimnya—terutama universalitas pemenuhan hasrat, simbolisme tetap, seksualitas anak, dan Oedipus—dikritik falsifiabilitas, bias contoh, dan riset tidur modern. Nama dikunci ejaannya dan catatan kaki Brill/Freud dalam teks sumber dipertahankan penanda kurungnya. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi: Menunggu keputusan proyek. Cek terbuka: kolasi cetakan fisik Brill 1913 dan teks Jerman edisi ketiga belum dilakukan. Pagar kesehatan jiwa: teori psikoanalisis dalam buku ini historis dan banyak dikritik; ia bukan diagnosis, bukan terapi, bukan ramalan, dan bukan panduan menafsirkan mimpi diri atau orang lain, termasuk soal seksualitas dan anak. Jika Anda atau orang terdekat berada dalam krisis atau memiliki pikiran menyakiti diri, hubungi layanan darurat Indonesia 119 (ekstensi 8 untuk dukungan kesehatan jiwa/SEJIWA-Healing119) atau Halo Kemenkes 1500-567 untuk informasi dan rujukan; jika bahaya segera, hubungi 112. Cakupan dinyatakan terbuka: yang dimuat ialah Kata Pengantar Freud, Kata Pengantar Edisi Kedua dan Ketiga, dan teks utama Bab I–VII sampai kalimat penutup Bab VII. Yang tidak dimuat dari buku Gutenberg #66048 ialah Kata Pengantar Penerjemah Brill, Bab VIII Indeks Literatur, Indeks, dan teks catatan kaki (penanda catatan kaki dalam teks utama dipertahankan apa adanya, sebagian penanda yang hilang di sisi Indonesia dipulihkan); kolasi teks Jerman dan cetakan fisik 1913 belum dilakukan, dan tiga gambar skema Bab VII hanya ditandai [Ilustrasi: GAMBAR 1–3] tanpa gambarnya. Lisensi terjemahan menunggu keputusan proyek; pembagian unit adalah usulan pola pengerjaan.",
+    "updatedAt": "2026-12-29",
+    "uploadOrder": 250,
+    "readUrl": "baca/interpretation-of-dreams.html",
+    "readLabel": "Baca"
   }
 ];
 
