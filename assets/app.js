@@ -2143,6 +2143,22 @@ const books = [
     "uploadOrder": 278,
     "readUrl": "baca/fabel-aesop.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "enchiridion",
+    "title": "Enchiridion",
+    "original": "Enchiridion",
+    "author": "Epiktetos",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 3 unit dapat dibaca (Bab I–LI), tamat",
+    "minutes": 60,
+    "color": "linear-gradient(150deg,#0f766e,#123f3a)",
+    "description": "Buku pegangan Stoik Epiktetos, disusun Arrianus: Bab I–LI tamat dalam 3 unit, 124 paragraf Inggris–Indonesia sejajar dari terjemahan Inggris Thomas Wentworth Higginson, Project Gutenberg #45109; terjemahan Indonesia baru dari Inggris itu, bukan langsung Yunani, dinyatakan terbuka. Pagar: kematian, sakit, perbudakan, dan Bab XL soal perempuan 14 tahun dibaca kritis sebagai teks kuno, bukan teladan masa kini. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 279,
+    "readUrl": "baca/enchiridion.html",
+    "readLabel": "Baca"
   }
 ];
 
