@@ -1,6 +1,7 @@
 // Alat enkripsi Ruang Khusus — HANYA dijalankan di mesin admin (Ren),
 // TIDAK PERNAH di CI/generator. Generator CI tidak memegang kunci dan
-// hanya menyalin ciphertext apa adanya ke data/ruang-khusus.json.
+// hanya menyalin ciphertext apa adanya: indeks ke data/ruang-khusus.json
+// dan bagian per buku ke data/ruang-khusus/paket-rk-*.json.
 //
 // Pakai:
 //   node tools/enkripsi-ruang-khusus.mjs \
@@ -20,16 +21,19 @@
 //                    "notes": "..." } ]
 //   } ] }
 //
-// Hasil paket.json hanya berisi ciphertext: id buram acak, salt acak per
-// buku, IV acak per muatan. Judul/pengarang/alasan pun terenkripsi di
+// Hasilnya terpecah: paket.json hanya INDEKS (id buram acak, salt, meta
+// terenkripsi, daftar bagian) dan paket-rk-<id>-NN.json memuat unit
+// terenkripsi per buku, tiap berkas <= MAX_PART_BYTES agar jauh di bawah
+// batas unggah konektor. Judul/pengarang/alasan pun terenkripsi di
 // muatan "meta"; isi tiap unit terenkripsi sendiri-sendiri.
 // Kriptografi: PBKDF2-SHA256 600.000 iterasi -> AES-256-GCM (WebCrypto
 // di browser pembaca membuka dengan frasa kunci dari admin).
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { randomBytes, pbkdf2Sync, createCipheriv } from 'node:crypto';
 
 export const ITERATIONS = 600000;
+export const MAX_PART_BYTES = 1000000; // jauh di bawah batas konektor 8.351.190 byte
 const args = process.argv.slice(2);
 const opt = (name) => { const i = args.indexOf(name); return i > -1 ? args[i + 1] : ''; };
 
@@ -42,7 +46,7 @@ export function encryptPayload(passphrase, salt, plaintextObj) {
   return { iv: iv.toString('base64'), ciphertext: Buffer.concat([ct, tag]).toString('base64') };
 }
 
-export function encryptBooks(passphrase, books) {
+function encryptBooksV1(passphrase, books) {
   return {
     version: 1,
     kdf: { name: 'PBKDF2', hash: 'SHA-256', iterations: ITERATIONS },
@@ -77,6 +81,38 @@ export function encryptBooks(passphrase, books) {
   };
 }
 
+// Pecah paket v1 (satu berkas) menjadi indeks v2 + bagian per buku.
+// Ciphertext/salt/IV dipertahankan persis — tidak ada dekripsi ulang.
+export function splitPaket(paket) {
+  const parts = new Map();
+  const index = {
+    version: 2,
+    kdf: paket.kdf,
+    cipher: paket.cipher,
+    books: (paket.books || []).map((b) => {
+      const groups = [];
+      let cur = [], curSize = 200;
+      for (const u of b.units || []) {
+        const size = JSON.stringify(u).length + 2;
+        if (cur.length && curSize + size > MAX_PART_BYTES) { groups.push(cur); cur = []; curSize = 200; }
+        cur.push(u); curSize += size;
+      }
+      if (cur.length) groups.push(cur);
+      const names = groups.map((units, i) => {
+        const name = `paket-${b.id}-${String(i + 1).padStart(2, '0')}.json`;
+        parts.set(name, { version: 2, book: b.id, part: i + 1, units });
+        return name;
+      });
+      return { id: b.id, salt: b.salt, meta: b.meta, unit_count: (b.units || []).length, parts: names };
+    }),
+  };
+  return { index, parts };
+}
+
+export function encryptBooks(passphrase, books) {
+  return splitPaket(encryptBooksV1(passphrase, books));
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const masuk = opt('--masuk'), kunciFile = opt('--kunci-file');
   const keluar = opt('--keluar') || 'content/ruang-khusus/paket.json';
@@ -86,8 +122,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     process.exit(1);
   }
   const data = JSON.parse(readFileSync(masuk, 'utf8'));
-  const paket = encryptBooks(passphrase, data.books || []);
-  mkdirSync(dirname(keluar), { recursive: true });
-  writeFileSync(keluar, JSON.stringify(paket, null, 2) + '\n');
-  console.log(`Terenkripsi ${paket.books.length} buku -> ${keluar} (hanya ciphertext; plaintext tetap di ${masuk})`);
+  const { index, parts } = encryptBooks(passphrase, data.books || []);
+  const dir = dirname(keluar);
+  mkdirSync(dir, { recursive: true });
+  // Buang bagian lama agar tidak ada ciphertext yatim dari paket sebelumnya.
+  for (const f of readdirSync(dir)) {
+    if (/^paket-rk-[0-9a-f]{16}-\d{2}\.json$/.test(f) && !parts.has(f)) rmSync(`${dir}/${f}`);
+  }
+  for (const [name, part] of parts) writeFileSync(`${dir}/${name}`, JSON.stringify(part, null, 2) + '\n');
+  writeFileSync(keluar, JSON.stringify(index, null, 2) + '\n');
+  console.log(`Terenkripsi ${index.books.length} buku -> ${keluar} + ${parts.size} berkas bagian (hanya ciphertext; plaintext tetap di ${masuk})`);
 }

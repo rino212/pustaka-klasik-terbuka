@@ -13,11 +13,15 @@ frasa kunci admin. Ini bukan lagi sekadar penghalang tampilan.
   `tools/enkripsi-ruang-khusus.mjs`: PBKDF2-SHA256 600.000 iterasi
   menurunkan kunci AES-256-GCM dari frasa kunci admin; salt acak
   16 byte per buku, IV acak 12 byte per muatan (meta + tiap unit).
-- Hasilnya `content/ruang-khusus/paket.json` — hanya `id` buram
-  (`rk-…`), salt, IV, dan ciphertext. Berkas inilah satu-satunya yang
-  masuk repo.
+- Hasilnya terpecah: `content/ruang-khusus/paket.json` hanya **indeks**
+  (`id` buram `rk-…`, salt, meta terenkripsi, daftar bagian) dan
+  `content/ruang-khusus/paket-rk-<id>-NN.json` memuat unit terenkripsi
+  per buku. Tiap berkas ≤ ±1 MB, jauh di bawah batas unggah konektor
+  (8.351.190 byte) yang pernah menggagalkan paket satu berkas 8,4 MB.
 - Generator (`tools/build.mjs`) dan CI **tidak memegang kunci**;
-  generator menyalin paket apa adanya ke `data/ruang-khusus.json`.
+  generator menyalin indeks apa adanya ke `data/ruang-khusus.json` dan
+  tiap bagian ke `data/ruang-khusus/paket-rk-*.json`. Browser memuat
+  indeks + semua bagian lalu menggabungkan unit menurut urutan bagian.
 - Browser pembaca (`assets/ruang-khusus.js`, WebCrypto) membuka
   sandi sesudah peringatan isi + konfirmasi 18+ dan frasa kunci yang
   diminta pembaca kepada admin. Kunci salah gagal bersih tanpa
@@ -25,9 +29,10 @@ frasa kunci admin. Ini bukan lagi sekadar penghalang tampilan.
 - Frasa kunci tersimpan hanya selama sesi peramban
   (`sessionStorage`); tombol **Kunci kembali** menghapusnya.
 - Validator menolak: buku `restricted: true` di katalog (plaintext),
-  field plaintext apa pun di paket, berkas lain di
-  `content/ruang-khusus/`, KDF/cipher di bawah standar, dan paket
-  hasil generate yang tidak sama persis dengan sumbernya.
+  field plaintext apa pun di indeks/bagian, berkas lain di
+  `content/ruang-khusus/`, berkas Ruang Khusus di atas 2 MB, bagian
+  yatim/tidak dirujuk, KDF/cipher di bawah standar, dan salinan hasil
+  generate yang tidak sama persis dengan sumbernya.
 
 ## Cara admin memberi kunci
 
@@ -52,10 +57,12 @@ pernah** masuk repo publik — termasuk katalog, daftar isi, dan HTML.
 2. Jalankan di mesin admin:
    `node tools/enkripsi-ruang-khusus.mjs --masuk <plaintext-privat.json> --kunci-file <kunci-admin.txt> --keluar content/ruang-khusus/paket.json`
    (bila menambah buku, berkas masuk harus memuat **semua** buku
-   Ruang Khusus, karena paket ditulis ulang utuh).
+   Ruang Khusus, karena paket ditulis ulang utuh; alat enkripsi
+   membuang berkas bagian lama yang tidak lagi dirujuk).
 3. `node tools/build.mjs && node tools/validate.mjs`, lalu unggah
-   paket + hasil generate. Periksa tidak ada plaintext judul/isi di
-   berkas yang didorong.
+   indeks + berkas bagian + hasil generate dalam beberapa bagian
+   manifest, tiap bagian jauh di bawah batas unggah. Periksa tidak ada
+   plaintext judul/isi di berkas yang didorong.
 
 ## Mengganti kunci
 

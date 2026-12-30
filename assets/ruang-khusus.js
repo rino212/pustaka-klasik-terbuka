@@ -1,5 +1,7 @@
 /* Ruang Khusus terenkripsi: daftar + isi buku hanya ciphertext di
-   data/ruang-khusus.json. Browser menurunkan kunci PBKDF2-SHA256 dari
+   data/ruang-khusus.json (indeks) + data/ruang-khusus/paket-rk-*.json
+   (bagian per buku). Browser memuat semua bagian, menggabungkan unit
+   menurut urutan bagian, lalu menurunkan kunci PBKDF2-SHA256 dari
    frasa kunci admin lalu membuka AES-256-GCM dengan WebCrypto.
    Frasa kunci tersimpan hanya selama sesi (sessionStorage). */
 (function () {
@@ -188,8 +190,32 @@
     else show(keyBox);
   }
 
-  fetch('../data/ruang-khusus.json', { cache: 'no-cache' })
-    .then(function (r) { return r.json(); })
+  function loadPaket() {
+    return fetch('../data/ruang-khusus.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('indeks'); return r.json(); })
+      .then(function (index) {
+        if (index.version !== 2) return index; // paket lama satu berkas
+        return Promise.all((index.books || []).map(function (b) {
+          return Promise.all((b.parts || []).map(function (part) {
+            return fetch('../data/ruang-khusus/' + part, { cache: 'no-cache' })
+              .then(function (r) { if (!r.ok) throw new Error(part); return r.json(); });
+          })).then(function (parts) {
+            parts.sort(function (a, z) { return a.part - z.part; });
+            var units = [];
+            parts.forEach(function (pt) {
+              if (pt.book !== b.id) throw new Error('bagian tidak cocok');
+              units = units.concat(pt.units || []);
+            });
+            if (b.unit_count != null && units.length !== b.unit_count) throw new Error('unit tidak lengkap');
+            return { id: b.id, salt: b.salt, meta: b.meta, units: units };
+          });
+        })).then(function (books) {
+          return { version: index.version, kdf: index.kdf, cipher: index.cipher, books: books };
+        });
+      });
+  }
+
+  loadPaket()
     .then(function (data) {
       paket = data;
       var ageOk = false;

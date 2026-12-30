@@ -84,9 +84,11 @@ const originalLang = (ch) => {
 };
 // Ruang Khusus terenkripsi: buku restricted TIDAK masuk katalog dan
 // TIDAK ada plaintext-nya di repo — hanya ciphertext AES-256-GCM di
-// content/ruang-khusus/paket.json (dibuat tools/enkripsi-ruang-khusus.mjs
-// di mesin admin; generator CI tidak memegang kunci). Generator hanya
-// menyalin paket apa adanya ke data/ruang-khusus.json; browser membuka
+// content/ruang-khusus/paket.json (indeks) + paket-rk-*.json (bagian
+// per buku, masing-masing jauh di bawah batas unggah; dibuat
+// tools/enkripsi-ruang-khusus.mjs di mesin admin; generator CI tidak
+// memegang kunci). Generator hanya menyalin indeks ke
+// data/ruang-khusus.json dan tiap bagian ke data/ruang-khusus/; browser membuka
 // dengan frasa kunci admin (assets/ruang-khusus.js). Penanda lama
 // restricted:true di katalog kini DITOLAK validator karena katalog
 // adalah plaintext. Gerbang di bawah hanya sisa jalur lama.
@@ -904,10 +906,23 @@ ${nav}`,
 // kunci yang diminta pembaca kepada admin.
 {
   const paketPath = join(root, 'content/ruang-khusus/paket.json');
-  const paketRaw = existsSync(paketPath) ? readFileSync(paketPath, 'utf8') : '{"version":1,"kdf":{"name":"PBKDF2","hash":"SHA-256","iterations":600000},"cipher":{"name":"AES-GCM","key_bits":256},"books":[]}\n';
+  const paketRaw = existsSync(paketPath) ? readFileSync(paketPath, 'utf8') : '{"version":2,"kdf":{"name":"PBKDF2","hash":"SHA-256","iterations":600000},"cipher":{"name":"AES-GCM","key_bits":256},"books":[]}\n';
   outputs.set('data/ruang-khusus.json', paketRaw.endsWith('\n') ? paketRaw : paketRaw + '\n');
+  // Bagian ciphertext per buku disalin apa adanya; browser memuat
+  // semuanya lalu menggabungkan unit menurut urutan bagian.
+  let paketIndex = null;
+  try { paketIndex = JSON.parse(paketRaw); } catch {}
+  for (const b of paketIndex?.books || []) {
+    for (const part of b.parts || []) {
+      if (!/^paket-rk-[0-9a-f]{16}-\d{2}\.json$/.test(part)) continue;
+      const partPath = join(root, 'content/ruang-khusus', part);
+      if (!existsSync(partPath)) continue;
+      const partRaw = readFileSync(partPath, 'utf8');
+      outputs.set(`data/ruang-khusus/${part}`, partRaw.endsWith('\n') ? partRaw : partRaw + '\n');
+    }
+  }
   outputs.set('halaman/ruang-khusus.html', `<!doctype html>
-<!-- Dihasilkan oleh tools/build.mjs — daftar buku terenkripsi di data/ruang-khusus.json, jangan edit manual. -->
+<!-- Dihasilkan oleh tools/build.mjs — daftar buku terenkripsi di data/ruang-khusus.json + data/ruang-khusus/paket-rk-*.json, jangan edit manual. -->
 <html lang="id">
 <head>
   <meta charset="utf-8">

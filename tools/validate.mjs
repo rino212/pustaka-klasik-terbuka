@@ -147,14 +147,17 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
 
 
 // Ruang Khusus TERENKRIPSI: buku restricted hanya boleh ciphertext
-// AES-256-GCM di content/ruang-khusus/paket.json (judul pun terenkripsi).
+// AES-256-GCM di content/ruang-khusus/paket.json (indeks) +
+// paket-rk-*.json (bagian per buku, tiap berkas jauh di bawah batas
+// unggah konektor 8.351.190 byte). Judul pun terenkripsi.
 // Plaintext restricted di mana pun yang didorong = gagal: penanda lama
 // restricted:true di katalog (katalog adalah plaintext), field plaintext
-// di paket, atau berkas lain di content/ruang-khusus/ selain paket.json.
+// di paket/bagian, atau berkas lain di content/ruang-khusus/.
 {
   const buildSrc = readFileSync(join(root, 'tools/build.mjs'), 'utf8');
   for (const marker of ['const publicCatalog = catalog.filter',
-      "outputs.set('data/ruang-khusus.json'", "outputs.set('halaman/ruang-khusus.html'",
+      "outputs.set('data/ruang-khusus.json'", 'data/ruang-khusus/${part}',
+      "outputs.set('halaman/ruang-khusus.html'",
       'data-rk-gate', 'data-rk-key-input', 'assets/ruang-khusus.js',
       'noindex, nofollow', 'Ruang Khusus']) {
     if (!buildSrc.includes(marker)) err(`tools/build.mjs: mekanisme Ruang Khusus terenkripsi hilang (${marker})`);
@@ -176,9 +179,12 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   }
   // Paket ciphertext: struktur + whitelist field (anti plaintext).
   const paketDir = join(root, 'content/ruang-khusus');
+  const partNameOk = (f) => /^paket-rk-[0-9a-f]{16}-\d{2}\.json$/.test(f);
+  const MAX_RK_BYTES = 2000000; // jauh di bawah batas konektor 8.351.190 byte
   if (existsSync(paketDir)) {
     for (const f of readdirSync(paketDir)) {
-      if (f !== 'paket.json') err(`content/ruang-khusus/${f}: hanya paket.json ciphertext yang boleh ada di repo (plaintext restricted dilarang)`);
+      if (f !== 'paket.json' && !partNameOk(f)) err(`content/ruang-khusus/${f}: hanya paket.json (indeks) + paket-rk-*.json (bagian ciphertext) yang boleh ada di repo (plaintext restricted dilarang)`);
+      else if (statSync(join(paketDir, f)).size > MAX_RK_BYTES) err(`content/ruang-khusus/${f}: ${statSync(join(paketDir, f)).size} byte melebihi batas aman ${MAX_RK_BYTES} byte — pecah paket per buku/unit`);
     }
   }
   const paket = readJSON('content/ruang-khusus/paket.json');
@@ -188,33 +194,72 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   };
   if (paket) {
     onlyKeys(paket, ['version', 'kdf', 'cipher', 'books'], 'paket Ruang Khusus');
-    if (paket.version !== 1) err('paket Ruang Khusus: version harus 1');
+    if (paket.version !== 2) err('paket Ruang Khusus: version harus 2 (indeks + bagian per buku)');
     if (paket.kdf?.name !== 'PBKDF2' || paket.kdf?.hash !== 'SHA-256' || !(paket.kdf?.iterations >= 600000)) {
       err('paket Ruang Khusus: KDF wajib PBKDF2-SHA256 iterasi >= 600000');
     }
     if (paket.cipher?.name !== 'AES-GCM' || paket.cipher?.key_bits !== 256) err('paket Ruang Khusus: cipher wajib AES-GCM 256 bit');
     if (!Array.isArray(paket.books)) err('paket Ruang Khusus: books harus array ciphertext');
     const ids = new Set();
+    const referencedParts = new Set();
+    const payloadOk = (pl, where) => {
+      onlyKeys(pl, ['iv', 'ciphertext'], where);
+      if (b64len(pl?.iv) !== 12) err(`${where}: IV AES-GCM harus 12 byte acak`);
+      if (b64len(pl?.ciphertext) < 17) err(`${where}: ciphertext kosong/terlalu pendek (restricted tanpa ciphertext?)`);
+    };
     for (const b of paket.books || []) {
-      onlyKeys(b, ['id', 'salt', 'meta', 'units'], `paket Ruang Khusus buku ${b.id || '?'}`);
+      onlyKeys(b, ['id', 'salt', 'meta', 'unit_count', 'parts'], `paket Ruang Khusus buku ${b.id || '?'}`);
       if (!/^rk-[0-9a-f]{16}$/.test(b.id || '')) err(`paket Ruang Khusus: id buku harus buram rk-<16 hex>, bukan slug/judul (${b.id})`);
       if (ids.has(b.id)) err(`paket Ruang Khusus: id ganda ${b.id}`);
       ids.add(b.id);
       if (b64len(b.salt) < 16) err(`paket Ruang Khusus ${b.id}: salt acak minimal 16 byte`);
-      const payloadOk = (pl, where) => {
-        onlyKeys(pl, ['iv', 'ciphertext'], where);
-        if (b64len(pl?.iv) !== 12) err(`${where}: IV AES-GCM harus 12 byte acak`);
-        if (b64len(pl?.ciphertext) < 17) err(`${where}: ciphertext kosong/terlalu pendek (restricted tanpa ciphertext?)`);
-      };
       payloadOk(b.meta, `paket Ruang Khusus ${b.id} meta`);
-      if (!Array.isArray(b.units) || !b.units.length) err(`paket Ruang Khusus ${b.id}: units ciphertext wajib tidak kosong`);
-      (b.units || []).forEach((u, i) => payloadOk(u, `paket Ruang Khusus ${b.id} unit ${i + 1}`));
+      if (!Array.isArray(b.parts) || !b.parts.length) err(`paket Ruang Khusus ${b.id}: parts ciphertext wajib tidak kosong`);
+      let unitTotal = 0;
+      (b.parts || []).forEach((part, pi) => {
+        if (!partNameOk(part) || !part.startsWith(`paket-${b.id}-`)) {
+          err(`paket Ruang Khusus ${b.id}: nama bagian tidak sah (${part})`); return;
+        }
+        if (referencedParts.has(part)) err(`paket Ruang Khusus: bagian dirujuk ganda ${part}`);
+        referencedParts.add(part);
+        const partData = readJSON(`content/ruang-khusus/${part}`);
+        if (!partData) return;
+        onlyKeys(partData, ['version', 'book', 'part', 'units'], `paket Ruang Khusus ${part}`);
+        if (partData.version !== 2 || partData.book !== b.id || partData.part !== pi + 1) {
+          err(`paket Ruang Khusus ${part}: version/book/part tidak cocok indeks`);
+        }
+        if (!Array.isArray(partData.units) || !partData.units.length) err(`paket Ruang Khusus ${part}: units ciphertext wajib tidak kosong`);
+        (partData.units || []).forEach((u, i) => payloadOk(u, `paket Ruang Khusus ${part} unit ${i + 1}`));
+        unitTotal += (partData.units || []).length;
+        // Salinan hasil generate harus persis + di bawah batas aman.
+        const dataPart = join(root, 'data/ruang-khusus', part);
+        if (!existsSync(dataPart)) err(`data/ruang-khusus/${part} belum ada — jalankan generator`);
+        else {
+          if (statSync(dataPart).size > MAX_RK_BYTES) err(`data/ruang-khusus/${part}: melebihi batas aman ${MAX_RK_BYTES} byte — pecah paket`);
+          if (readFileSync(dataPart, 'utf8').trim() !== readFileSync(join(paketDir, part), 'utf8').trim()) {
+            err(`data/ruang-khusus/${part} harus salinan persis content/ruang-khusus/${part}`);
+          }
+        }
+      });
+      if (b.unit_count !== unitTotal) err(`paket Ruang Khusus ${b.id}: unit_count ${b.unit_count} != total unit bagian ${unitTotal}`);
+    }
+    if (existsSync(paketDir)) {
+      for (const f of readdirSync(paketDir)) {
+        if (partNameOk(f) && !referencedParts.has(f)) err(`content/ruang-khusus/${f}: bagian yatim tidak dirujuk indeks paket.json`);
+      }
+    }
+    const dataRkDir = join(root, 'data/ruang-khusus');
+    if (existsSync(dataRkDir)) {
+      for (const f of readdirSync(dataRkDir)) {
+        if (!referencedParts.has(f)) err(`data/ruang-khusus/${f}: berkas yatim tidak dirujuk indeks — hapus/jalankan ulang generator bersih`);
+      }
     }
     // Hasil generate harus salinan persis paket (generator tanpa kunci).
     const dataPath = join(root, 'data/ruang-khusus.json');
     if (!existsSync(dataPath)) err('data/ruang-khusus.json belum ada — jalankan generator');
+    else if (statSync(dataPath).size > MAX_RK_BYTES) err('data/ruang-khusus.json: indeks melebihi batas aman — isi harus di berkas bagian');
     else if (readFileSync(dataPath, 'utf8').trim() !== readFileSync(join(root, 'content/ruang-khusus/paket.json'), 'utf8').trim()) {
-      err('data/ruang-khusus.json harus salinan persis content/ruang-khusus/paket.json (generator tidak mengubah ciphertext)');
+      err('data/ruang-khusus.json harus salinan persis indeks content/ruang-khusus/paket.json (generator tidak mengubah ciphertext)');
     }
     if (!(paket.books || []).length && !readFileSync(join(root, 'assets/ruang-khusus.js'), 'utf8').includes('Belum ada judul yang ditempatkan di Ruang Khusus')) {
       err('assets/ruang-khusus.js: keadaan kosong harus dinyatakan jujur');
@@ -222,12 +267,13 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   }
   const rkJs = readFileSync(join(root, 'assets/ruang-khusus.js'), 'utf8');
   for (const marker of ['crypto.subtle', 'PBKDF2', 'AES-GCM', 'sessionStorage',
-      'pkt-ruang-khusus-kunci', 'Kunci kembali', 'Kunci tidak cocok', 'Berdampingan']) {
+      'pkt-ruang-khusus-kunci', 'Kunci kembali', 'Kunci tidak cocok', 'Berdampingan',
+      'data/ruang-khusus/', 'loadPaket', 'b.parts']) {
     if (!rkJs.includes(marker)) err(`assets/ruang-khusus.js: mekanisme dekripsi hilang (${marker})`);
   }
   if (rkJs.includes('localStorage')) err('assets/ruang-khusus.js: kunci hanya boleh sessionStorage, bukan localStorage');
   const enkripsiTool = readFileSync(join(root, 'tools/enkripsi-ruang-khusus.mjs'), 'utf8');
-  for (const marker of ['aes-256-gcm', 'pbkdf2Sync', '600000', 'randomBytes(16)', 'randomBytes(12)']) {
+  for (const marker of ['aes-256-gcm', 'pbkdf2Sync', '600000', 'randomBytes(16)', 'randomBytes(12)', 'MAX_PART_BYTES', 'splitPaket']) {
     if (!enkripsiTool.includes(marker)) err(`tools/enkripsi-ruang-khusus.mjs: parameter enkripsi hilang (${marker})`);
   }
   if (!readFileSync(join(root, 'assets/styles.css'), 'utf8').includes('.rk-para{')) err('assets/styles.css: gaya pembaca Ruang Khusus (.rk-para) harus ada');
