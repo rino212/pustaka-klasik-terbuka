@@ -2271,38 +2271,6 @@ const books = [
     "uploadOrder": 286,
     "readUrl": "baca/origin-of-species.html",
     "readLabel": "Baca"
-  },
-  {
-    "slug": "amir-hamzah",
-    "title": "Nyanyi Sunyi dan Buah Rindu",
-    "original": "Nyanyi Sunyi (1937) dan Buah Rindu (1941)",
-    "author": "Amir Hamzah",
-    "collection": "Klasik Dunia",
-    "category": "Sastra Nusantara",
-    "status": "Selesai — 3 unit dapat dibaca (55 sajak Nyanyi Sunyi dan Buah Rindu, kolasi cetakan pertama belum dilakukan)",
-    "minutes": 90,
-    "color": "linear-gradient(150deg,#0f766e,#042f2e)",
-    "description": "Dua kumpulan sajak Amir Hamzah, penyair religius Melayu dari Langkat: Nyanyi Sunyi (1937) dalam dua unit dan Buah Rindu (1941) dalam satu unit, seluruhnya 55 sajak dan keping pembuka-penutup dalam 187 blok bahasa arkais–ejaan modern sejajar. Padamu Jua, Hanya Satu, Sebab Dikau, Doa, Astana Rela, dan Berdiri Aku termasuk di dalamnya. Dinyatakan terbuka: urutan mengikuti kumpulan aslinya menurut daftar isi yang terverifikasi dan teks ditranskrip dari sumber bebas, tetapi kolasi bait demi bait terhadap cetakan pertama Poedjangga Baroe belum dilakukan, beberapa bacaan berbeda antar sumber, dan dedikasi penutup Buah Rindu dikeluarkan karena tidak terverifikasi cukup; susunan dan catatan H.B. Jassin tidak disalin. Pagar: kerinduan ilahi adalah bahasa puisi seorang hamba yang merindu, bukan klaim wahyu, dan akidah penyair tidak divonis. Draf AI disunting Ren, belum ditinjau ahli independen.",
-    "updatedAt": "2026-12-30",
-    "uploadOrder": 287,
-    "readUrl": "baca/amir-hamzah.html",
-    "readLabel": "Baca"
-  },
-  {
-    "slug": "chairil-anwar",
-    "title": "Puisi-Puisi Chairil Anwar",
-    "original": "Deru Campur Debu dan Kerikil Tajam (1949)",
-    "author": "Chairil Anwar",
-    "collection": "Klasik Dunia",
-    "category": "Sastra Nusantara",
-    "status": "Selesai — 4 unit dapat dibaca (37 puisi pilihan, 187 blok)",
-    "minutes": 120,
-    "color": "linear-gradient(150deg,#b91c1c,#450a0a)",
-    "description": "Pilihan 37 puisi Chairil Anwar dari Deru Campur Debu dan Kerikil Tajam (1949) dalam 4 unit kronologis-tematik, 187 blok bait: ejaan asli sebagaimana sumber Wikisumber berdampingan ejaan modern. Dinyatakan terbuka: tidak semua puisi kedua kumpulan dimuat, susunan dibuat sendiri, dan puisi saduran/terjemahan tidak dimuat kecuali Karawang-Bekasi yang status sadurannya dinyatakan. Pagar: “binatang jalang” bukan ajaran memberontak membabi buta, puisi perang dan maut dibaca dalam konteks revolusi, kematian muda tidak diromantisasi, dan Isa/Di Mesjid/Doa dibaca hormat lintas iman. Draf AI disunting Ren, belum ditinjau ahli independen.",
-    "updatedAt": "2026-12-30",
-    "uploadOrder": 288,
-    "readUrl": "baca/chairil-anwar.html",
-    "readLabel": "Baca"
   }
 ];
 
@@ -2383,15 +2351,23 @@ function renderTitleList() {
   }).join('');
   emptyState.hidden = visible.length !== 0;
   catalogCount.textContent = visible.length + ' dari ' + books.length + ' judul';
-  let buttons = '<button type="button" class="page-button" data-page="' + (currentPage - 1) + '"'
-    + (currentPage === 1 ? ' disabled' : '') + '>← Sebelumnya</button>';
+  // Pagination ringkas: ‹ 1 … 4 5 6 … 10 › — jendela sekitar halaman aktif,
+  // halaman pertama & terakhir selalu tampil, celah jadi elipsis.
+  const pageWindow = [];
   for (let page = 1; page <= totalPages; page++) {
+    if (totalPages <= 7 || page === 1 || page === totalPages || Math.abs(page - currentPage) <= 1) pageWindow.push(page);
+    else if (pageWindow[pageWindow.length - 1] !== '…') pageWindow.push('…');
+  }
+  let buttons = '<button type="button" class="page-button page-arrow" data-page="' + (currentPage - 1) + '" aria-label="Halaman sebelumnya"'
+    + (currentPage === 1 ? ' disabled' : '') + '>‹</button>';
+  for (const page of pageWindow) {
+    if (page === '…') { buttons += '<span class="page-ellipsis" aria-hidden="true">…</span>'; continue; }
     buttons += '<button type="button" class="page-button' + (page === currentPage ? ' active' : '')
       + '" data-page="' + page + '" aria-label="Halaman ' + page + '"'
       + (page === currentPage ? ' aria-current="page"' : '') + '>' + page + '</button>';
   }
-  buttons += '<button type="button" class="page-button" data-page="' + (currentPage + 1) + '"'
-    + (currentPage === totalPages ? ' disabled' : '') + '>Berikutnya →</button>';
+  buttons += '<button type="button" class="page-button page-arrow" data-page="' + (currentPage + 1) + '" aria-label="Halaman berikutnya"'
+    + (currentPage === totalPages ? ' disabled' : '') + '>›</button>';
   pagination.innerHTML = totalPages > 1 ? buttons : '';
   pagination.hidden = totalPages <= 1;
 }

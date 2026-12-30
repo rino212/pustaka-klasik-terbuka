@@ -114,6 +114,9 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (css.includes('.book-body')) err('assets/styles.css: .book-body harus dihapus (kartu katalog satu panel)');
   if (css.includes('.pill')) err('assets/styles.css: .pill status kartu harus dihapus');
   if (!css.includes('.title-read{')) err('assets/styles.css: tombol Baca baris daftar semua judul (.title-read) harus ada');
+  if (!buildSrc.includes('pageWindow') || !buildSrc.includes('page-ellipsis')) err('tools/build.mjs: pagination katalog harus ringkas (jendela halaman + elipsis)');
+  if (buildSrc.includes('← Sebelumnya') || buildSrc.includes('Berikutnya →')) err('tools/build.mjs: tombol pagination katalog harus simbol ‹ › saja');
+  if (!css.includes('.page-ellipsis{')) err('assets/styles.css: gaya elipsis pagination (.page-ellipsis) harus ada');
   if (css.includes('.title-arrow')) err('assets/styles.css: .title-arrow lama harus dihapus (baris daftar memakai tombol Baca)');
   if (!css.includes('.floating-book strong{font-family:Georgia,serif;font-size:clamp(1.02rem,3vw,1.38rem)')) err('assets/styles.css: judul sampul hero harus kecil responsif clamp agar tidak keluar kartu');
   if (!css.includes('overflow-wrap:anywhere;hyphens:auto')) err('assets/styles.css: teks sampul hero harus wrap/hyphen di dalam kartu');

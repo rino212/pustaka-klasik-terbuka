@@ -65,7 +65,9 @@ a.title-row:hover{background:color-mix(in srgb,var(--sage) 45%,transparent)}
 .title-read{flex:0 0 auto;padding:.45rem .95rem;border:1px solid var(--teal);border-radius:999px;color:var(--teal);font-weight:900;font-size:.9rem;line-height:1.2}
 a.title-row:hover .title-read{background:var(--teal);color:#fff}
 .title-soon{flex:0 0 auto;color:var(--muted);font-size:.85rem;font-style:italic}
-.pagination{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:center;margin-top:1.4rem}
+.pagination{display:flex;flex-wrap:nowrap;align-items:center;gap:.35rem;justify-content:center;margin-top:1.4rem}
+.page-ellipsis{color:var(--muted,#8a7a63);font-weight:800;padding:0 .1rem}
+.page-arrow{font-size:1.15rem;line-height:1;padding:.55rem .85rem}
 .page-button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:.6rem 1rem;font:inherit;font-weight:800;cursor:pointer}
 .page-button:hover:not(:disabled){border-color:var(--teal);color:var(--teal)}
 .page-button.active{background:var(--teal);border-color:var(--teal);color:#fff}

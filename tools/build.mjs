@@ -181,15 +181,23 @@ function renderTitleList() {
   }).join('');
   emptyState.hidden = visible.length !== 0;
   catalogCount.textContent = visible.length + ' dari ' + books.length + ' judul';
-  let buttons = '<button type="button" class="page-button" data-page="' + (currentPage - 1) + '"'
-    + (currentPage === 1 ? ' disabled' : '') + '>← Sebelumnya</button>';
+  // Pagination ringkas: ‹ 1 … 4 5 6 … 10 › — jendela sekitar halaman aktif,
+  // halaman pertama & terakhir selalu tampil, celah jadi elipsis.
+  const pageWindow = [];
   for (let page = 1; page <= totalPages; page++) {
+    if (totalPages <= 7 || page === 1 || page === totalPages || Math.abs(page - currentPage) <= 1) pageWindow.push(page);
+    else if (pageWindow[pageWindow.length - 1] !== '…') pageWindow.push('…');
+  }
+  let buttons = '<button type="button" class="page-button page-arrow" data-page="' + (currentPage - 1) + '" aria-label="Halaman sebelumnya"'
+    + (currentPage === 1 ? ' disabled' : '') + '>‹</button>';
+  for (const page of pageWindow) {
+    if (page === '…') { buttons += '<span class="page-ellipsis" aria-hidden="true">…</span>'; continue; }
     buttons += '<button type="button" class="page-button' + (page === currentPage ? ' active' : '')
       + '" data-page="' + page + '" aria-label="Halaman ' + page + '"'
       + (page === currentPage ? ' aria-current="page"' : '') + '>' + page + '</button>';
   }
-  buttons += '<button type="button" class="page-button" data-page="' + (currentPage + 1) + '"'
-    + (currentPage === totalPages ? ' disabled' : '') + '>Berikutnya →</button>';
+  buttons += '<button type="button" class="page-button page-arrow" data-page="' + (currentPage + 1) + '" aria-label="Halaman berikutnya"'
+    + (currentPage === totalPages ? ' disabled' : '') + '>›</button>';
   pagination.innerHTML = totalPages > 1 ? buttons : '';
   pagination.hidden = totalPages <= 1;
 }
