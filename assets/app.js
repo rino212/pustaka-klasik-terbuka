@@ -33,6 +33,54 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "arbain-nawawiyah",
+    "title": "Al-Arba‘in an-Nawawiyah",
+    "original": "الأربعون النووية",
+    "author": "Imam an-Nawawi",
+    "collection": "Khazanah Islam",
+    "category": "Hadis",
+    "status": "Selesai — Hadis 1–42 dapat dibaca",
+    "minutes": 180,
+    "color": "linear-gradient(150deg,#b7791f,#6b4210)",
+    "description": "Empat puluh dua hadis pokok dengan terjemahan dan syarah mendalam.",
+    "updatedAt": "2026-12-22",
+    "uploadOrder": 3,
+    "readUrl": "baca/arbain-nawawiyah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "talim-mutaallim-zarnuji",
+    "title": "Ta‘lim al-Muta‘allim Thariq at-Ta‘allum",
+    "original": "تعليم المتعلم طريق التعلم",
+    "author": "Burhanuddin az-Zarnuji",
+    "collection": "Khazanah Islam",
+    "category": "Adab belajar",
+    "status": "Selesai — Muqaddimah dan Fasal 1–13 dapat dibaca",
+    "minutes": 120,
+    "color": "linear-gradient(150deg,#15803d,#14532d)",
+    "description": "Adab menuntut ilmu untuk pelajar masa kini: hakikat ilmu, niat, guru, kesungguhan, dan tawakal, dengan syarah mendalam.",
+    "updatedAt": "2026-12-22",
+    "uploadOrder": 4,
+    "readUrl": "baca/talim-al-mutaallim.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "tsalatsat-al-ushul",
+    "title": "Tsalatsat al-Ushul wa Adillatuha",
+    "original": "ثلاثة الأصول وأدلتها",
+    "author": "Muhammad bin Abdul Wahhab",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Selesai — Muqaddimah dan Tiga Landasan dapat dibaca",
+    "minutes": 60,
+    "color": "linear-gradient(150deg,#0e7490,#164e63)",
+    "description": "Tiga landasan dan dalilnya: mengenal Rabb, agama Islam, dan Nabi Muhammad ﷺ, dengan syarah mendalam.",
+    "updatedAt": "2026-12-23",
+    "uploadOrder": 5,
+    "readUrl": "baca/tsalatsat-al-ushul.html",
+    "readLabel": "Baca"
+  },
+  {
     "slug": "phaedo-plato",
     "title": "Phaidon",
     "original": "Phaedo",
@@ -193,86 +241,6 @@ const books = [
     "readLabel": "Baca"
   },
   {
-    "slug": "frankenstein-shelley",
-    "title": "Frankenstein",
-    "original": "Frankenstein",
-    "author": "Mary Shelley",
-    "collection": "Klasik Dunia",
-    "category": "Novel",
-    "status": "Selesai — Surat 1–4 dan Bab 1–24 dapat dibaca",
-    "minutes": 480,
-    "color": "linear-gradient(150deg,#334155,#0f172a)",
-    "description": "Ambisi mencipta kehidupan — dan tanggung jawab yang ditinggalkan.",
-    "updatedAt": "2026-12-24",
-    "uploadOrder": 23,
-    "readUrl": "baca/frankenstein.html",
-    "readLabel": "Baca"
-  },
-  {
-    "slug": "injil-barnabas",
-    "title": "Injil Barnabas",
-    "original": "Vero euangelio di essu chiamato chrissto",
-    "author": "Anonim (dinisbatkan kepada Barnabas)",
-    "collection": "Klasik Dunia",
-    "category": "Teks apokrif",
-    "status": "Selesai — Bab 1–221 dapat dibaca",
-    "minutes": 900,
-    "color": "linear-gradient(150deg,#7c2d12,#431407)",
-    "description": "Kitab 221 bab isi (numeral terakhir CCXXII) dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
-    "updatedAt": "2026-12-24",
-    "uploadOrder": 80,
-    "readUrl": "baca/injil-barnabas.html",
-    "readLabel": "Baca"
-  },
-  {
-    "slug": "arbain-nawawiyah",
-    "title": "Al-Arba‘in an-Nawawiyah",
-    "original": "الأربعون النووية",
-    "author": "Imam an-Nawawi",
-    "collection": "Khazanah Islam",
-    "category": "Hadis",
-    "status": "Selesai — Hadis 1–42 dapat dibaca",
-    "minutes": 180,
-    "color": "linear-gradient(150deg,#b7791f,#6b4210)",
-    "description": "Empat puluh dua hadis pokok dengan terjemahan dan syarah mendalam.",
-    "updatedAt": "2026-12-22",
-    "uploadOrder": 3,
-    "readUrl": "baca/arbain-nawawiyah.html",
-    "readLabel": "Baca"
-  },
-  {
-    "slug": "talim-mutaallim-zarnuji",
-    "title": "Ta‘lim al-Muta‘allim Thariq at-Ta‘allum",
-    "original": "تعليم المتعلم طريق التعلم",
-    "author": "Burhanuddin az-Zarnuji",
-    "collection": "Khazanah Islam",
-    "category": "Adab belajar",
-    "status": "Selesai — Muqaddimah dan Fasal 1–13 dapat dibaca",
-    "minutes": 120,
-    "color": "linear-gradient(150deg,#15803d,#14532d)",
-    "description": "Adab menuntut ilmu untuk pelajar masa kini: hakikat ilmu, niat, guru, kesungguhan, dan tawakal, dengan syarah mendalam.",
-    "updatedAt": "2026-12-22",
-    "uploadOrder": 4,
-    "readUrl": "baca/talim-al-mutaallim.html",
-    "readLabel": "Baca"
-  },
-  {
-    "slug": "tsalatsat-al-ushul",
-    "title": "Tsalatsat al-Ushul wa Adillatuha",
-    "original": "ثلاثة الأصول وأدلتها",
-    "author": "Muhammad bin Abdul Wahhab",
-    "collection": "Khazanah Islam",
-    "category": "Akidah",
-    "status": "Selesai — Muqaddimah dan Tiga Landasan dapat dibaca",
-    "minutes": 60,
-    "color": "linear-gradient(150deg,#0e7490,#164e63)",
-    "description": "Tiga landasan dan dalilnya: mengenal Rabb, agama Islam, dan Nabi Muhammad ﷺ, dengan syarah mendalam.",
-    "updatedAt": "2026-12-23",
-    "uploadOrder": 5,
-    "readUrl": "baca/tsalatsat-al-ushul.html",
-    "readLabel": "Baca"
-  },
-  {
     "slug": "shaid-al-khatir",
     "title": "Shaid al-Khatir",
     "original": "صيد الخاطر",
@@ -286,22 +254,6 @@ const books = [
     "updatedAt": "2026-12-23",
     "uploadOrder": 16,
     "readUrl": "baca/shaid-al-khatir.html",
-    "readLabel": "Baca"
-  },
-  {
-    "slug": "al-hikam-ibn-athaillah",
-    "title": "Al-Hikam",
-    "original": "الحكم العطائية",
-    "author": "Ibn ‘Atha’illah as-Sakandari",
-    "collection": "Khazanah Islam",
-    "category": "Tasawuf",
-    "status": "Selesai — Hikmah 1–264, Risalah 265–267, dan Munajat 268–270 dapat dibaca",
-    "minutes": 648,
-    "color": "linear-gradient(150deg,#0e7490,#164e63)",
-    "description": "Hikmah pendek tentang hati, tawakal, dan perjalanan menuju Allah.",
-    "updatedAt": "2026-12-24",
-    "uploadOrder": 19,
-    "readUrl": "baca/al-hikam-ibn-athaillah.html",
     "readLabel": "Baca"
   },
   {
@@ -334,6 +286,38 @@ const books = [
     "updatedAt": "2026-12-24",
     "uploadOrder": 18,
     "readUrl": "baca/meditations.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "al-hikam-ibn-athaillah",
+    "title": "Al-Hikam",
+    "original": "الحكم العطائية",
+    "author": "Ibn ‘Atha’illah as-Sakandari",
+    "collection": "Khazanah Islam",
+    "category": "Tasawuf",
+    "status": "Selesai — Hikmah 1–264, Risalah 265–267, dan Munajat 268–270 dapat dibaca",
+    "minutes": 648,
+    "color": "linear-gradient(150deg,#0e7490,#164e63)",
+    "description": "Hikmah pendek tentang hati, tawakal, dan perjalanan menuju Allah.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 19,
+    "readUrl": "baca/al-hikam-ibn-athaillah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "frankenstein-shelley",
+    "title": "Frankenstein",
+    "original": "Frankenstein",
+    "author": "Mary Shelley",
+    "collection": "Klasik Dunia",
+    "category": "Novel",
+    "status": "Selesai — Surat 1–4 dan Bab 1–24 dapat dibaca",
+    "minutes": 480,
+    "color": "linear-gradient(150deg,#334155,#0f172a)",
+    "description": "Ambisi mencipta kehidupan — dan tanggung jawab yang ditinggalkan.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 23,
+    "readUrl": "baca/frankenstein.html",
     "readLabel": "Baca"
   },
   {
@@ -417,6 +401,22 @@ const books = [
     "readLabel": "Baca"
   },
   {
+    "slug": "injil-barnabas",
+    "title": "Injil Barnabas",
+    "original": "Vero euangelio di essu chiamato chrissto",
+    "author": "Anonim (dinisbatkan kepada Barnabas)",
+    "collection": "Klasik Dunia",
+    "category": "Teks apokrif",
+    "status": "Selesai — Bab 1–221 dapat dibaca",
+    "minutes": 900,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Kitab 221 bab isi (numeral terakhir CCXXII) dari naskah Italia akhir abad ke-16; sejarah dan keasliannya dinyatakan jujur.",
+    "updatedAt": "2026-12-24",
+    "uploadOrder": 80,
+    "readUrl": "baca/injil-barnabas.html",
+    "readLabel": "Baca"
+  },
+  {
     "slug": "matsnawi-rumi",
     "title": "Matsnawi Ma'nawi",
     "original": "مثنوی معنوی",
@@ -433,22 +433,6 @@ const books = [
     "readLabel": "Baca"
   },
   {
-    "slug": "muqaddimah-ibnu-khaldun",
-    "title": "Muqaddimah Ibnu Khaldun",
-    "original": "المقدمة",
-    "author": "Ibnu Khaldun",
-    "collection": "Khazanah Islam",
-    "category": "Sejarah dan Peradaban",
-    "status": "Selesai — 417 unit dapat dibaca (Muqaddimah penulis 00.01–00.23 potongan berelipsis hlm. 5–53 + Bab 1 unit 01.01–01.48 hlm. 54–148 + Bab 2 unit 02.01–02.22 hlm. 149–192 + Bab 3 unit 03.01–03.116 hlm. 193–424 + Bab 4 unit 04.01–04.25 hlm. 425–474 + Bab 5 unit 05.01–05.33 hlm. 475–540 + Bab 6 unit 06.01–06.150 hlm. 541–840); kitab selesai sampai Khatimah dan kolofon penulis, sebagai potongan berelipsis bukan matn utuh",
-    "minutes": 5004,
-    "color": "linear-gradient(150deg,#92400e,#451a03)",
-    "description": "Pengantar Kitab al-'Ibar dan karya perintis ilmu 'umran: kritik penukilan sejarah, 'ashabiyyah, dan lahir-runtuhnya negara. Teori sosial-historis yang dibaca berimbang dan kontekstual — bukan hukum mutlak, ramalan, atau fatwa, dan 'ashabiyyah bukan rasisme. Selesai 417 unit potongan berelipsis: Muqaddimah penulis 00.01–00.23 (hlm. 5–53) + Bab 1 unit 01.01–01.48 (hlm. 54–148) + Bab 2 unit 02.01–02.22 (hlm. 149–192) + Bab 3 unit 03.01–03.116 (hlm. 193–424, tamat) + Bab 4 unit 04.01–04.25 (hlm. 425–474, tamat) + Bab 5 unit 05.01–05.33 (hlm. 475–540, tamat) + Bab 6 unit 06.01–06.150 (hlm. 541–840, tamat dengan Khatimah dan kolofon penulis); bukan matn utuh.",
-    "updatedAt": "2026-12-25",
-    "uploadOrder": 119,
-    "readUrl": "baca/muqaddimah-ibnu-khaldun.html",
-    "readLabel": "Baca"
-  },
-  {
     "slug": "divina-commedia-dante",
     "title": "Komedi Ilahi",
     "original": "La Divina Commedia",
@@ -462,6 +446,22 @@ const books = [
     "updatedAt": "2026-12-25",
     "uploadOrder": 99,
     "readUrl": "baca/divina-commedia-dante.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "muqaddimah-ibnu-khaldun",
+    "title": "Muqaddimah Ibnu Khaldun",
+    "original": "المقدمة",
+    "author": "Ibnu Khaldun",
+    "collection": "Khazanah Islam",
+    "category": "Sejarah dan Peradaban",
+    "status": "Selesai — 417 unit dapat dibaca (Muqaddimah penulis 00.01–00.23 potongan berelipsis hlm. 5–53 + Bab 1 unit 01.01–01.48 hlm. 54–148 + Bab 2 unit 02.01–02.22 hlm. 149–192 + Bab 3 unit 03.01–03.116 hlm. 193–424 + Bab 4 unit 04.01–04.25 hlm. 425–474 + Bab 5 unit 05.01–05.33 hlm. 475–540 + Bab 6 unit 06.01–06.150 hlm. 541–840); kitab selesai sampai Khatimah dan kolofon penulis, sebagai potongan berelipsis bukan matn utuh",
+    "minutes": 5004,
+    "color": "linear-gradient(150deg,#92400e,#451a03)",
+    "description": "Pengantar Kitab al-'Ibar dan karya perintis ilmu 'umran: kritik penukilan sejarah, 'ashabiyyah, dan lahir-runtuhnya negara. Teori sosial-historis yang dibaca berimbang dan kontekstual — bukan hukum mutlak, ramalan, atau fatwa, dan 'ashabiyyah bukan rasisme. Selesai 417 unit potongan berelipsis: Muqaddimah penulis 00.01–00.23 (hlm. 5–53) + Bab 1 unit 01.01–01.48 (hlm. 54–148) + Bab 2 unit 02.01–02.22 (hlm. 149–192) + Bab 3 unit 03.01–03.116 (hlm. 193–424, tamat) + Bab 4 unit 04.01–04.25 (hlm. 425–474, tamat) + Bab 5 unit 05.01–05.33 (hlm. 475–540, tamat) + Bab 6 unit 06.01–06.150 (hlm. 541–840, tamat dengan Khatimah dan kolofon penulis); bukan matn utuh.",
+    "updatedAt": "2026-12-25",
+    "uploadOrder": 119,
+    "readUrl": "baca/muqaddimah-ibnu-khaldun.html",
     "readLabel": "Baca"
   },
   {
@@ -513,22 +513,6 @@ const books = [
     "readLabel": "Baca"
   },
   {
-    "slug": "analek-konfusius",
-    "title": "Analek",
-    "original": "論語",
-    "author": "Konfusius (Kongzi) dan murid-muridnya",
-    "collection": "Klasik Dunia",
-    "category": "Filsafat",
-    "status": "Selesai — Bab 1–20 dapat dibaca",
-    "minutes": 290,
-    "color": "linear-gradient(150deg,#365314,#1a2e05)",
-    "description": "Dua puluh bab ucapan Konfusius yang dihimpun murid-muridnya: belajar dan melatihnya, berbakti sebagai akar kemanusiaan (ren), tata krama (li), junzi yang terbentuk budi pekertinya, sampai pemerintahan yang hemat dan mencintai manusia. Terjemahan Indonesia dibuat langsung dari teks Tionghoa klasik 論語 berdampingan aksaranya; pembanding James Legge (1815–1897) 1861 domain publik, terjemahan modern berhak cipta tidak disalin. Analek bukan tulisan tangan Konfusius, melainkan ajarannya yang dihimpun dan disusun murid-muridnya serta generasi sesudahnya. Bab 1–20 dapat dibaca seluruhnya.",
-    "updatedAt": "2026-12-26",
-    "uploadOrder": 165,
-    "readUrl": "baca/analek-konfusius.html",
-    "readLabel": "Baca"
-  },
-  {
     "slug": "al-muwaththa",
     "title": "al-Muwaththa' Imam Malik",
     "original": "الموطأ",
@@ -574,6 +558,22 @@ const books = [
     "updatedAt": "2026-12-25",
     "uploadOrder": 147,
     "readUrl": "baca/sirah-ibnu-ishaq.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "analek-konfusius",
+    "title": "Analek",
+    "original": "論語",
+    "author": "Konfusius (Kongzi) dan murid-muridnya",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — Bab 1–20 dapat dibaca",
+    "minutes": 290,
+    "color": "linear-gradient(150deg,#365314,#1a2e05)",
+    "description": "Dua puluh bab ucapan Konfusius yang dihimpun murid-muridnya: belajar dan melatihnya, berbakti sebagai akar kemanusiaan (ren), tata krama (li), junzi yang terbentuk budi pekertinya, sampai pemerintahan yang hemat dan mencintai manusia. Terjemahan Indonesia dibuat langsung dari teks Tionghoa klasik 論語 berdampingan aksaranya; pembanding James Legge (1815–1897) 1861 domain publik, terjemahan modern berhak cipta tidak disalin. Analek bukan tulisan tangan Konfusius, melainkan ajarannya yang dihimpun dan disusun murid-muridnya serta generasi sesudahnya. Bab 1–20 dapat dibaca seluruhnya.",
+    "updatedAt": "2026-12-26",
+    "uploadOrder": 165,
+    "readUrl": "baca/analek-konfusius.html",
     "readLabel": "Baca"
   },
   {
@@ -2271,6 +2271,134 @@ const books = [
     "uploadOrder": 286,
     "readUrl": "baca/origin-of-species.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "amir-hamzah",
+    "title": "Nyanyi Sunyi dan Buah Rindu",
+    "original": "Nyanyi Sunyi (1937) dan Buah Rindu (1941)",
+    "author": "Amir Hamzah",
+    "collection": "Klasik Dunia",
+    "category": "Sastra Nusantara",
+    "status": "Selesai — 3 unit dapat dibaca (55 sajak Nyanyi Sunyi dan Buah Rindu, kolasi cetakan pertama belum dilakukan)",
+    "minutes": 90,
+    "color": "linear-gradient(150deg,#0f766e,#042f2e)",
+    "description": "Dua kumpulan sajak Amir Hamzah, penyair religius Melayu dari Langkat: Nyanyi Sunyi (1937) dalam dua unit dan Buah Rindu (1941) dalam satu unit, seluruhnya 55 sajak dan keping pembuka-penutup dalam 187 blok bahasa arkais–ejaan modern sejajar. Padamu Jua, Hanya Satu, Sebab Dikau, Doa, Astana Rela, dan Berdiri Aku termasuk di dalamnya. Dinyatakan terbuka: urutan mengikuti kumpulan aslinya menurut daftar isi yang terverifikasi dan teks ditranskrip dari sumber bebas, tetapi kolasi bait demi bait terhadap cetakan pertama Poedjangga Baroe belum dilakukan, beberapa bacaan berbeda antar sumber, dan dedikasi penutup Buah Rindu dikeluarkan karena tidak terverifikasi cukup; susunan dan catatan H.B. Jassin tidak disalin. Pagar: kerinduan ilahi adalah bahasa puisi seorang hamba yang merindu, bukan klaim wahyu, dan akidah penyair tidak divonis. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 287,
+    "readUrl": "baca/amir-hamzah.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "chairil-anwar",
+    "title": "Puisi-Puisi Chairil Anwar",
+    "original": "Deru Campur Debu dan Kerikil Tajam (1949)",
+    "author": "Chairil Anwar",
+    "collection": "Klasik Dunia",
+    "category": "Sastra Nusantara",
+    "status": "Selesai — 4 unit dapat dibaca (37 puisi pilihan, 187 blok)",
+    "minutes": 120,
+    "color": "linear-gradient(150deg,#b91c1c,#450a0a)",
+    "description": "Pilihan 37 puisi Chairil Anwar dari Deru Campur Debu dan Kerikil Tajam (1949) dalam 4 unit kronologis-tematik, 187 blok bait: ejaan asli sebagaimana sumber Wikisumber berdampingan ejaan modern. Dinyatakan terbuka: tidak semua puisi kedua kumpulan dimuat, susunan dibuat sendiri, dan puisi saduran/terjemahan tidak dimuat kecuali Karawang-Bekasi yang status sadurannya dinyatakan. Pagar: “binatang jalang” bukan ajaran memberontak membabi buta, puisi perang dan maut dibaca dalam konteks revolusi, kematian muda tidak diromantisasi, dan Isa/Di Mesjid/Doa dibaca hormat lintas iman. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 288,
+    "readUrl": "baca/chairil-anwar.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "sirah-ibnu-hisyam",
+    "title": "Sirah Ibnu Hisyam",
+    "original": "As-Sirah an-Nabawiyah",
+    "author": "Ibnu Hisyam",
+    "collection": "Khazanah Islam",
+    "category": "Sirah Nabawiyah",
+    "status": "Tamat — 354 unit dapat dibaca (13.396 blok, nasab sampai ratapan Hassan bin Tsabit dan kolofon akhir kitab; kolasi cetakan tahqiq belum dilakukan)",
+    "minutes": 2220,
+    "color": "linear-gradient(150deg,#713f12,#3f2205)",
+    "description": "As-Sirah an-Nabawiyah karya Ibnu Hisyam (w. 213/218 H) adalah suntingan atas sirah Ibnu Ishaq (w. 151 H) melalui riwayat al-Bakka'i: Ibnu Hisyam memangkas sebagian bahan, menambah penjelasan bahasa dan nasab, dan menandai suaranya sendiri dengan 'qala Ibnu Hisyam'. Disajikan tamat dalam 354 unit (13.396 blok) dari nasab Nabi sampai Adam, Arab sebelum Islam, kelahiran dan kenabian, dakwah Makkah, hijrah, Madinah, Badar, Uhud, Khandaq, Hudaibiyah, Khaibar, Fathu Makkah, Hunain, Tabuk, haji wada', sakit dan wafat Nabi, sampai ratapan Hassan bin Tsabit dan kolofon akhir kitab. Matn Arab berharakat editorial, terjemahan Indonesia, transliterasi, dan syarah mendalam per unit; rujukan surah:ayat dari teks digital dipertahankan. PAGAR TEGAS: perang, penawanan, perbudakan, hukuman, dan polemik abad ke-7 dibaca dalam konteks sejarahnya, bukan izin kekerasan, bukan takfir, dan bukan vonis atas Yahudi, Nasrani, Quraisy, atau siapa pun masa kini; riwayat lemah, Israiliyat, kisah yang diperselisihkan, angka pasukan/korban, dan syair yang nisbatnya diragukan dilabeli jujur di tiap unit, bukan fakta mutlak. Kisah gharaniq tidak dimuat Ibnu Hisyam dalam redaksi ini. Dinyatakan terbuka: kolasi cetakan tahqiq/naskah, ketepatan i'rab per kata (terutama unit 121-140 yang harakatnya dikoreksi massal), takhrij dan nisbat syair rinci belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 289,
+    "readUrl": "baca/sirah-ibnu-hisyam.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "wealth-of-nations",
+    "title": "Kekayaan Bangsa-Bangsa",
+    "original": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+    "author": "Adam Smith",
+    "collection": "Klasik Dunia",
+    "category": "Ekonomi dan Politik",
+    "status": "Selesai — 50 unit dapat dibaca (Pengantar dan Rencana Karya serta Buku I–V tamat; 2.192 blok paragraf sejajar Inggris–Indonesia; daftar isi Gutenberg tidak dimuat, tabel direproduksi angkanya persis dengan label tabel, dan kolasi cetakan fisik 1776 belum dilakukan, dinyatakan terbuka)",
+    "minutes": 2600,
+    "color": "linear-gradient(150deg,#854d0e,#422006)",
+    "description": "Adam Smith (1723–1790), filsuf moral Skotlandia, bertanya mengapa sebagian bangsa makmur dan sebagian miskin, lalu menjawabnya lewat pembagian kerja, uang dan harga, upah, keuntungan, dan sewa (Buku I), stok dan akumulasi modal (Buku II), kemajuan kota dan pedesaan (Buku III), kritik atas sistem merkantil dan pertanian termasuk koloni dan perdagangan bebas (Buku IV), serta pendapatan dan utang negara (Buku V). Pengantar dan Rencana Karya serta Buku I–V tamat dalam 50 unit, 2.192 blok paragraf sejajar Inggris–Indonesia. Dinyatakan terbuka: daftar isi Project Gutenberg tidak dimuat; tabel harga gandum dan tabel pajak direproduksi angkanya persis dengan label tabel karena susunan kolom teks digitalnya runtuh; paragraf raksasa East India Company dipecah per kelompok kalimat; kolasi cetakan fisik 1776 belum dilakukan. Pagar isi: bahasa zaman Smith tentang bangsa 'biadab/barbar', perbudakan, kolonialisme dan East India Company, gereja negara, serta peran perempuan dipertahankan apa adanya dan dibaca kritis historis, bukan ajaran proyek; kemakmuran dagang abad ke-18 bertumpu juga pada perbudakan dan perampasan tanah. Gagasan pasar Smith tidak disederhanakan menjadi doktrin tanpa negara: ia sendiri memberi negara tugas pertahanan, keadilan, pekerjaan publik, dan pendidikan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 290,
+    "readUrl": "baca/wealth-of-nations.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "vindication-rights-of-woman",
+    "title": "Pembelaan Hak-Hak Perempuan",
+    "original": "A Vindication of the Rights of Woman",
+    "author": "Mary Wollstonecraft",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat dan Politik",
+    "status": "Selesai — 11 unit dapat dibaca (Dedikasi, Pengantar, dan Bab 1–13 tamat; 809 blok paragraf sejajar Inggris–Indonesia; sketsa biografi editorial dan daftar isi Gutenberg tidak dimuat dan kolasi cetakan fisik 1792 belum dilakukan, dinyatakan terbuka)",
+    "minutes": 760,
+    "color": "linear-gradient(150deg,#9d174d,#500724)",
+    "description": "Mary Wollstonecraft (1759–1797) menulis pembelaan hak perempuan yang paling berpengaruh pada abad ke-18: perempuan adalah manusia berakal, sehingga pendidikan, kebajikan, dan hak tidak boleh dibedakan berdasarkan jenis kelamin. Dedikasi kepada Talleyrand-Périgord, Pengantar, dan Bab 1–13 tamat dalam 11 unit, 809 blok paragraf sejajar Inggris–Indonesia, termasuk kritik atas Rousseau, Fordyce, dan Gregory serta usul pendidikan nasional bersama. Dinyatakan terbuka: sketsa biografi editorial dan daftar isi Project Gutenberg tidak dimuat, catatan kaki sumber dipertahankan sejajar, dan kolasi cetakan fisik 1792 belum dilakukan. Pagar isi: pandangan zamannya sendiri — inferioritas fisik perempuan, bahasa tentang Islam dan seraglio, perbudakan sebagai metafora, kelas, keibuan, dan kesucian seksual — dipertahankan setia dan dibaca kritis historis, bukan ajaran proyek; kritiknya atas perempuan adalah kritik atas pendidikan dan penindasan, bukan vonis atas perempuan masa kini. Penanda kekerasan dan arahan bantuan dimuat di unit terkait. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 291,
+    "readUrl": "baca/vindication-rights-of-woman.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "common-sense",
+    "title": "Akal Sehat",
+    "original": "Common Sense",
+    "author": "Thomas Paine",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat dan Politik",
+    "status": "Selesai — 3 unit dapat dibaca (Pengantar, Bagian I–IV, Appendix, dan Alamat kepada Orang yang Disebut Quaker edisi Bradford 14 Februari 1776 tamat sampai F I N I S; 199 blok paragraf sejajar Inggris–Indonesia; halaman judul dan kutipan editorial sesudah FINIS tidak dimuat dan kolasi cetakan fisik 1776 belum dilakukan, dinyatakan terbuka)",
+    "minutes": 200,
+    "color": "linear-gradient(150deg,#1e40af,#172554)",
+    "description": "Thomas Paine (1737–1809) menerbitkan Common Sense secara anonim di Philadelphia pada Januari 1776 dan mengubah perdebatan koloni Amerika: bukan rekonsiliasi dengan Britania, melainkan kemerdekaan. Pengantar, Bagian I–IV, Appendix, dan Alamat kepada Orang yang Disebut Quaker dari edisi baru Bradford 14 Februari 1776 tamat dalam 3 unit, 199 blok paragraf sejajar Inggris–Indonesia sampai F I N I S. Dinyatakan terbuka: halaman judul dan kutipan editorial sesudah FINIS tidak dimuat, tabel biaya kapal susunan kolomnya runtuh dalam teks digital sehingga angkanya dipertahankan apa adanya, dan kolasi cetakan fisik Bradford 1776 belum dilakukan. Pagar isi: ini pamflet perang dan persuasi politik, bukan risalah netral; seruan angkat senjata, serangan terhadap raja, Inggris, dan Quaker, serta bahasa agama dan zamannya dibaca kritis historis, bukan ajaran proyek atau panduan kekerasan masa kini. Klaim Paine adalah argumen seorang partisan, dan keheningan besarnya tentang perbudakan orang Afrika dan penduduk asli Amerika dicatat terbuka. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 292,
+    "readUrl": "baca/common-sense.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "muqaddimah-qanun-asasi",
+    "title": "Muqaddimah Qanun Asasi",
+    "original": "مُقَدِّمَةُ الْقَانُونِ الْأَسَاسِيِّ لِجَمْعِيَّةِ نَهْضَةِ الْعُلَمَاءِ",
+    "author": "K.H. Muhammad Hasyim Asy'ari",
+    "collection": "Khazanah Islam",
+    "category": "Sejarah Islam Nusantara",
+    "status": "Selesai — Tamat — 4 unit dapat dibaca (67 blok, hamdalah dan ayat fondasi sampai ajakan masuk Nahdlatul Ulama dan doa penutup; kolasi cetakan pertama 1926 belum dilakukan)",
+    "minutes": 120,
+    "color": "linear-gradient(150deg,#166534,#052e16)",
+    "description": "Muqaddimah al-Qanun al-Asasi li Jam'iyyah Nahdlatul Ulama karya K.H. Muhammad Hasyim Asy'ari (1871–1947) adalah khotbah pendirian Nahdlatul Ulama pada 1926: hamdalah rangkaian potongan ayat, ayat-ayat fondasi dakwah, ilmu, persatuan, dan bahaya perpecahan, lalu suara pengarang sendiri tentang umat laksana tubuh, seruan kepada para ulama Ahlussunnah wal Jamaah pengikut empat mazhab, ajakan masuk Jam'iyyah Nahdlatul Ulama, dan doa penutup. Disajikan tamat dalam 4 unit (67 blok) dengan matn Arab berharakat lengkap editorial, terjemahan Indonesia baru, transliterasi sederhana, dan syarah mendalam. PAGAR TEGAS: khotbah pendirian Nahdlatul Ulama 1926 ini adalah dokumen historis dan pandangan zamannya, bukan fatwa masa kini, bukan takfir, dan bukan vonis atas golongan Islam lain atau pribadi masa kini; kritik pengarang terhadap pelaku bid'ah dibaca dalam konteks Hindia Belanda dan tidak dijadikan bahan perpecahan. Dinyatakan terbuka: saksi yang dibuka adalah cetakan Maktabah at-Turats al-Islami Tebuireng (hlm. 18–27) ber-glos makna gandul dan salinan PBNU tiga bahasa sebagai pembanding redaksi Arab; glos, terjemahan PBNU/modern, dan aparat penerbit tidak disalin; kolasi terhadap naskah/cetakan pertama 1926, ketepatan i'rab harakat, dan penilaian hadis/atsar yang diperselisihkan belum dilakukan ahli independen; beberapa ayat dikutip sebagian sesuai matn dan nomor ayat cetakan yang keliru diluruskan terbuka dalam unit. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 293,
+    "readUrl": "baca/muqaddimah-qanun-asasi.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "narrative-frederick-douglass",
+    "title": "Narasi Kehidupan Frederick Douglass",
+    "original": "Narrative of the Life of Frederick Douglass, an American Slave",
+    "author": "Frederick Douglass",
+    "collection": "Klasik Dunia",
+    "category": "Sejarah",
+    "status": "Selesai — 6 unit dapat dibaca (Kata Pengantar Garrison, Surat Phillips, Bab I–XI, Lampiran, dan A Parody sampai THE END tamat; 219 blok paragraf sejajar Inggris–Indonesia; ringkasan biografi editorial Gutenberg tidak dimuat dan kolasi cetakan fisik 1845 belum dilakukan, dinyatakan terbuka)",
+    "minutes": 360,
+    "color": "linear-gradient(150deg,#7f1d1d,#1c0a0a)",
+    "description": "Frederick Douglass (sekitar 1818–1895), lahir Frederick Augustus Washington Bailey dalam perbudakan di Maryland, menerbitkan Narrative of the Life of Frederick Douglass, an American Slave di Boston pada 1845 sesudah melarikan diri dan menjadi penceramah abolisionis. Kata Pengantar William Lloyd Garrison dan Surat Wendell Phillips adalah pengesahan abolisionis, bukan teks Douglass; Bab I–XI, Lampiran, dan A Parody tamat dalam 6 unit (219 blok paragraf sejajar Inggris–Indonesia). PAGAR TEGAS: perbudakan adalah kejahatan dan kekerasan sistemik—manusia dijadikan harta benda, keluarga dipisahkan, tubuh dan jiwa dikuasai pemilik; seluruh buku memuat pencambukan, pembunuhan tanpa pengadilan, kekerasan seksual dan pemerkosaan, kelaparan, serta bunuh diri dan keinginan mati, dibaca sebagai kesaksian korban yang tidak pernah disalahkan dan tidak diromantisasi; istilah rasial zaman dipertahankan historis di teks Inggris, bukan kata proyek; kritik Douglass atas gereja pemilik budak dibedakan tegas dari Kekristenan Kristus sebagaimana ia jelaskan sendiri. Bila bacaan menimbulkan distress atau pembaca mengalami kekerasan: darurat 119/112, SAPA 129, Halo Kemenkes 1500-567. Dinyatakan terbuka: ringkasan biografi editorial sesudah surat Phillips dalam berkas Gutenberg bukan teks 1845 dan tidak dimuat; halaman judul dan daftar isi Gutenberg tidak dimuat sebagai blok; kolasi cetakan fisik 1845 belum dilakukan; rincian cara pelarian tidak ditambahkan karena Douglass sengaja menyembunyikannya. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 294,
+    "readUrl": "baca/narrative-frederick-douglass.html",
+    "readLabel": "Baca"
   }
 ];
 
@@ -2351,23 +2479,15 @@ function renderTitleList() {
   }).join('');
   emptyState.hidden = visible.length !== 0;
   catalogCount.textContent = visible.length + ' dari ' + books.length + ' judul';
-  // Pagination ringkas: ‹ 1 … 4 5 6 … 10 › — jendela sekitar halaman aktif,
-  // halaman pertama & terakhir selalu tampil, celah jadi elipsis.
-  const pageWindow = [];
+  let buttons = '<button type="button" class="page-button" data-page="' + (currentPage - 1) + '"'
+    + (currentPage === 1 ? ' disabled' : '') + '>← Sebelumnya</button>';
   for (let page = 1; page <= totalPages; page++) {
-    if (totalPages <= 7 || page === 1 || page === totalPages || Math.abs(page - currentPage) <= 1) pageWindow.push(page);
-    else if (pageWindow[pageWindow.length - 1] !== '…') pageWindow.push('…');
-  }
-  let buttons = '<button type="button" class="page-button page-arrow" data-page="' + (currentPage - 1) + '" aria-label="Halaman sebelumnya"'
-    + (currentPage === 1 ? ' disabled' : '') + '>‹</button>';
-  for (const page of pageWindow) {
-    if (page === '…') { buttons += '<span class="page-ellipsis" aria-hidden="true">…</span>'; continue; }
     buttons += '<button type="button" class="page-button' + (page === currentPage ? ' active' : '')
       + '" data-page="' + page + '" aria-label="Halaman ' + page + '"'
       + (page === currentPage ? ' aria-current="page"' : '') + '>' + page + '</button>';
   }
-  buttons += '<button type="button" class="page-button page-arrow" data-page="' + (currentPage + 1) + '" aria-label="Halaman berikutnya"'
-    + (currentPage === totalPages ? ' disabled' : '') + '>›</button>';
+  buttons += '<button type="button" class="page-button" data-page="' + (currentPage + 1) + '"'
+    + (currentPage === totalPages ? ' disabled' : '') + '>Berikutnya →</button>';
   pagination.innerHTML = totalPages > 1 ? buttons : '';
   pagination.hidden = totalPages <= 1;
 }
