@@ -139,6 +139,23 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (!buildSrc.includes('const originalLang') || !buildSrc.includes("nl: 'Belanda'") || !buildSrc.includes("de: 'Jerman'")) err('tools/build.mjs: normalisasi label bahasa per buku (originalLang) hilang — teks Belanda/Jerman akan terlabel Inggris');
   if (buildSrc.includes("original_language?.label || 'Teks Inggris'")) err('tools/build.mjs: label menu bahasa tidak boleh jatuh ke bawaan Teks Inggris (data string polos seperti "Belanda" harus dinormalkan)');
   if (!buildSrc.includes("['en', originalLang(ch).label]")) err('tools/build.mjs: panel Tampilan baca harus memakai originalLang(ch).label');
+  // Anti-regresi Voynich: code "und" (undetermined) adalah transkripsi
+  // EVA atas bahasa yang belum terpecahkan — label menu wajib
+  // "Transkripsi EVA — bahasa belum terpecahkan", tidak boleh jatuh
+  // ke bawaan "Teks Inggris" lewat LANG_NAME[code] || 'Inggris'.
+  if (!buildSrc.includes("und: 'Transkripsi EVA — bahasa belum terpecahkan'")) err('tools/build.mjs: label khusus code und (Transkripsi EVA — bahasa belum terpecahkan) hilang — Naskah Voynich akan terlabel Teks Inggris');
+  if (!buildSrc.includes('if (LANG_LABEL[code]) return { code, label: LANG_LABEL[code] };')) err('tools/build.mjs: originalLang harus memakai LANG_LABEL[code] sebelum bawaan Teks Inggris agar code und tidak terlabel Inggris');
+  if (catalogSlugs.has('naskah-voynich')) {
+    const voyPages = existsSync(join(root, 'baca'))
+      ? readdirSync(join(root, 'baca')).filter(f => /^naskah-voynich-unit-\d+\.html$/.test(f)).sort()
+      : [];
+    if (!voyPages.length) err('baca/naskah-voynich-unit-*.html belum ada — jalankan generator');
+    for (const f of voyPages) {
+      const html = readFileSync(join(root, 'baca', f), 'utf8');
+      if (!html.includes('Transkripsi EVA — bahasa belum terpecahkan')) err(`baca/${f}: label menu bahasa harus "Transkripsi EVA — bahasa belum terpecahkan" (code und), bukan label bahasa lain — jalankan generator`);
+      if (html.includes('>Teks Inggris</button>')) err(`baca/${f}: label menu bahasa Voynich (code und) tidak boleh "Teks Inggris"`);
+    }
+  }
   for (const [slug, label] of [['gulistan', 'Persia'], ['matsnawi-rumi', 'Persia'], ['tarjuman-al-mustafid', 'Matn Jawi'], ['mantiq-ath-thayr', 'Persia'], ['ash-shirath-al-mustaqim', 'Matn Jawi']]) {
     const book = readJSON(`content/khazanah-islam/books/${slug}.json`);
     if (book?.matn_label !== label) err(`content/khazanah-islam/books/${slug}.json: matn_label harus "${label}" agar menu bahasa tidak menyebut Arab`);

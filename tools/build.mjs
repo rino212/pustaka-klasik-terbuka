@@ -71,15 +71,22 @@ const pairedKhazanah = (arabic, indonesian, arabCls, idCls, lang = 'ar') => {
 // (semua yang kosong terverifikasi teks Inggris). Keterangan sumber panjang
 // tetap hidup di kolofon/deskripsi, bukan di tombol menu.
 const LANG_NAME = { en: 'Inggris', de: 'Jerman', nl: 'Belanda', it: 'Italia', la: 'Latin', grc: 'Yunani', zh: 'Tionghoa', ru: 'Rusia', id: 'Indonesia', ms: 'Melayu', enm: 'Inggris Pertengahan', fa: 'Persia', ar: 'Arab', fr: 'Prancis' };
+// Label utuh khusus yang bukan pola "Teks <bahasa>": code "und"
+// (undetermined) adalah Naskah Voynich — transkripsi EVA atas bahasa
+// yang belum terpecahkan, BUKAN teks Inggris. Jangan jatuhkan ke
+// bawaan "Teks Inggris" (dikunci validator anti-regresi).
+const LANG_LABEL = { und: 'Transkripsi EVA — bahasa belum terpecahkan' };
 const LANG_BY_NAME = { Inggris: 'en', Jerman: 'de', Belanda: 'nl', Italia: 'it', Latin: 'la', Yunani: 'grc', Tionghoa: 'zh', Rusia: 'ru', Indonesia: 'id', Melayu: 'ms', Persia: 'fa', Arab: 'ar', Prancis: 'fr' };
 const originalLang = (ch) => {
   const ol = ch.original_language;
   if (ch.book_slug === 'profil-fazlur-rahman') return { code: 'en', label: 'Istilah Inggris' };
   if (typeof ol === 'string') {
+    if (/^(und\b|Transkripsi EVA)/i.test(ol)) return { code: 'und', label: LANG_LABEL.und };
     const name = Object.keys(LANG_BY_NAME).find(n => ol.startsWith(n)) || 'Inggris';
     return { code: LANG_BY_NAME[name], label: `Teks ${name}` };
   }
   const code = ol?.code || 'en';
+  if (LANG_LABEL[code]) return { code, label: LANG_LABEL[code] };
   return { code, label: `Teks ${LANG_NAME[code] || 'Inggris'}` };
 };
 // Ruang Khusus terenkripsi: buku restricted TIDAK masuk katalog dan
