@@ -2399,6 +2399,70 @@ const books = [
     "uploadOrder": 294,
     "readUrl": "baca/narrative-frederick-douglass.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "azab-dan-sengsara",
+    "title": "Azab dan Sengsara",
+    "original": "Azab dan Sengsara (1920)",
+    "author": "Merari Siregar",
+    "collection": "Klasik Dunia",
+    "category": "Sastra Nusantara",
+    "status": "Selesai — 12 unit dapat dibaca (9 bab asli tamat sampai kata SELESAI, kolasi cetakan pertama 1920 belum dilakukan)",
+    "minutes": 420,
+    "color": "linear-gradient(150deg,#92400e,#451a03)",
+    "description": "Roman pertama Balai Pustaka (1920) karya Merari Siregar dari Sipirok, Tapanuli: Mariamin yang jatuh miskin sesudah ayahnya menghabiskan harta dalam perkara waris, cintanya dengan Aminuddin yang ditolak Baginda Diatas karena perbedaan kekayaan dan ramalan datu, perkawinannya dengan Kasibun di Medan yang berpenyakit kelamin dan menyiksanya, pengaduannya ke polisi, perceraian, dan kematiannya dalam derita. Sembilan bab asli dalam dua belas unit, teks sumber dan ejaan modern sejajar per paragraf. Dinyatakan terbuka: teks ditranskrip dari Wikisumber bahasa Indonesia yang tidak menyebut cetakan asal yang disalinnya, ejaannya bukan ejaan Melayu 1920, dan kolasi terhadap cetakan pertama 1920 belum dilakukan; aparat edisi modern Balai Pustaka tidak disalin. Pagar: kritik pengarang atas adat kawin paksa dan kesombongan kekayaan zamannya, bukan vonis atas adat Sipirok atau Batak masa kini; kekerasan dalam rumah tangga dan penyakit kelamin disebut apa adanya dengan sopan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 295,
+    "readUrl": "baca/azab-dan-sengsara.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "student-hidjo",
+    "title": "Student Hidjo",
+    "original": "Student Hidjo (1918/1919)",
+    "author": "Mas Marco Kartodikromo",
+    "collection": "Klasik Dunia",
+    "category": "Sastra Nusantara",
+    "status": "Belum selesai — 4 unit dapat dibaca (Bab I–IV saja, 143 paragraf; Bab V seterusnya belum ada di Wikisumber, novel belum tamat di sini)",
+    "minutes": 150,
+    "color": "linear-gradient(150deg,#1d4ed8,#172554)",
+    "description": "Student Hidjo (serial Sinar Hindia 1918; buku Masman & Stroink, Semarang, 1919), novel Melayu Mas Marco Kartodikromo yang ditulis ketika ia dipenjara pemerintah Hindia Belanda, tentang pelajar Jawa di Delft yang tergoda pergaulan Eropa dan jauh dari Biru serta Wungu di Jawa, dengan alur sejajar Controleur Walter dan perdebatan antikolonialnya. Yang dimuat di sini hanya Bab I–IV dalam 4 unit, 143 paragraf ejaan sumber–ejaan modern sejajar, karena Wikisumber bahasa Indonesia hanya memuat empat bab itu dan Bab V 'Raden Hidjo Ketemu dengan Raden Ajeng Biru' masih tautan merah tanpa isi; novel ini BELUM tamat di sini, kelanjutannya tidak direka dari ringkasan atau edisi modern, dan aparat edisi modern tidak disalin. Pagar: perlawanan antikolonial dibaca dalam konteks zamannya, gambaran Belanda dan Jawa adalah kritik atas struktur kolonial bukan vonis kelompok masa kini, dan asmara Hidjo–Betje serta bayangan Biru dan Wungu dibahas secara sopan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 296,
+    "readUrl": "baca/student-hidjo.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "sengsara-membawa-nikmat",
+    "title": "Sengsara Membawa Nikmat",
+    "original": "Sengsara Membawa Nikmat (1929)",
+    "author": "Tulis Sutan Sati",
+    "collection": "Klasik Dunia",
+    "category": "Sastra Nusantara",
+    "status": "Selesai — 11 unit dapat dibaca (15 bab utuh sampai tamat, kolasi cetakan pertama belum dilakukan)",
+    "minutes": 540,
+    "color": "linear-gradient(150deg,#15803d,#052e16)",
+    "description": "Novel Minangkabau Tulis Sutan Sati (Balai Pustaka, 1929) dalam sebelas unit yang memuat kelima belas bab utuh sampai tamat: Midun yang alim dan pandai silat melawan dendam Kacak kemenakan Tuanku Laras, dihukum di kantor, difitnah di pacuan kuda Bukittinggi, dipenjarakan di Padang, menolong Halimah, merantau ke Bogor dan Betawi, ditipu Syekh Abdullah, lalu menjadi polisi, asisten demang, dan Datuk Paduka Raja. Dinyatakan terbuka: teks ditranskrip dari Wikibuku bahasa Indonesia bersumber cetakan 1972 dan disilangkan dengan Wikisumber serta OCR Taratsa/MasasilaM, ejaan sumber sudah dimodernkan, salah OCR yang jelas dibersihkan, dan kolasi kata demi kata terhadap cetakan pertama 1929 belum dilakukan; aparat edisi modern tidak disalin. Pagar: adat Minangkabau dan perantauan adalah konteks zaman kolonial, bukan vonis masa kini, dan penjara serta kerja paksa kolonial dibaca kritis. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 297,
+    "readUrl": "baca/sengsara-membawa-nikmat.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "habis-gelap-terbitlah-terang",
+    "title": "Habis Gelap Terbitlah Terang",
+    "original": "Door Duisternis tot Licht (1911)",
+    "author": "R.A. Kartini",
+    "collection": "Klasik Dunia",
+    "category": "Sastra Nusantara",
+    "status": "Selesai — 16 unit dapat dibaca (surat 25 Mei 1899–7 September 1904, Gedachten, puisi, dan Nota 1903; 2.371 paragraf)",
+    "minutes": 900,
+    "color": "linear-gradient(150deg,#be185d,#500724)",
+    "description": "Surat-surat R.A. Kartini (1899–1904) dalam Door Duisternis tot Licht, pilihan dan suntingan J.H. Abendanon (1911; cetakan ketiga 1912), dalam 16 unit dan 2.371 paragraf Belanda asli berdampingan terjemahan Indonesia baru langsung dari Belanda, ditambah catatan penyunting penutup, Gedachten, puisi Aan onze vrienden, dan Nota Januari 1903 “Geef den Javaan opvoeding!”. Dinyatakan terbuka: buku ini PILIHAN surat Abendanon dengan tujuan politik etis dan pendirian sekolah Kartini, bukan seluruh surat Kartini; surat lain tidak diterbitkan di sini dan sebagian baru terbit kemudian, suara Kartini tersaring pilihan penyunting dan dibaca kritis. Inleiding Abendanon, Voorwoord, daftar penerima (diringkas di pengantar proyek), dan Register tidak dimuat; catatan kaki dan penanda ilustrasi edisi dipertahankan dan ditandai suara edisi. Terjemahan Armijn Pane serta susunan dan catatan penyusun modern tidak disalin; judul Indonesia Habis Gelap Terbitlah Terang adalah sebutan lazim karya ini, bukan tanda terjemahannya yang dipakai. Pagar: Kartini aristokrat Jawa yang menulis dalam bahasa penjajah kepada sahabat Belanda, bukan wakil semua perempuan Indonesia; pujian dan kritiknya atas Belanda, Eropa, Islam, adat, poligami, dan pingitan dibaca historis, bukan vonis atas kelompok atau agama masa kini, dan ia dibaca hormat tanpa hagiografi. Kolasi cetakan fisik 1911/1912 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 298,
+    "readUrl": "baca/habis-gelap-terbitlah-terang.html",
+    "readLabel": "Baca"
   }
 ];
 
@@ -2479,15 +2543,23 @@ function renderTitleList() {
   }).join('');
   emptyState.hidden = visible.length !== 0;
   catalogCount.textContent = visible.length + ' dari ' + books.length + ' judul';
-  let buttons = '<button type="button" class="page-button" data-page="' + (currentPage - 1) + '"'
-    + (currentPage === 1 ? ' disabled' : '') + '>← Sebelumnya</button>';
+  // Pagination ringkas: ‹ 1 … 4 5 6 … 10 › — jendela sekitar halaman aktif,
+  // halaman pertama & terakhir selalu tampil, celah jadi elipsis.
+  const pageWindow = [];
   for (let page = 1; page <= totalPages; page++) {
+    if (totalPages <= 7 || page === 1 || page === totalPages || Math.abs(page - currentPage) <= 1) pageWindow.push(page);
+    else if (pageWindow[pageWindow.length - 1] !== '…') pageWindow.push('…');
+  }
+  let buttons = '<button type="button" class="page-button page-arrow" data-page="' + (currentPage - 1) + '" aria-label="Halaman sebelumnya"'
+    + (currentPage === 1 ? ' disabled' : '') + '>‹</button>';
+  for (const page of pageWindow) {
+    if (page === '…') { buttons += '<span class="page-ellipsis" aria-hidden="true">…</span>'; continue; }
     buttons += '<button type="button" class="page-button' + (page === currentPage ? ' active' : '')
       + '" data-page="' + page + '" aria-label="Halaman ' + page + '"'
       + (page === currentPage ? ' aria-current="page"' : '') + '>' + page + '</button>';
   }
-  buttons += '<button type="button" class="page-button" data-page="' + (currentPage + 1) + '"'
-    + (currentPage === totalPages ? ' disabled' : '') + '>Berikutnya →</button>';
+  buttons += '<button type="button" class="page-button page-arrow" data-page="' + (currentPage + 1) + '" aria-label="Halaman berikutnya"'
+    + (currentPage === totalPages ? ' disabled' : '') + '>›</button>';
   pagination.innerHTML = totalPages > 1 ? buttons : '';
   pagination.hidden = totalPages <= 1;
 }
