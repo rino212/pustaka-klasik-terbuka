@@ -2463,6 +2463,54 @@ const books = [
     "uploadOrder": 298,
     "readUrl": "baca/habis-gelap-terbitlah-terang.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "der-antichrist",
+    "title": "Sang Antikristus",
+    "original": "Der Antichrist. Fluch auf das Christentum",
+    "author": "Friedrich Nietzsche",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 4 unit dapat dibaca (Kata Pengantar dan §1–62, 213 paragraf)",
+    "minutes": 240,
+    "color": "linear-gradient(150deg,#7f1d1d,#1c0a0a)",
+    "description": "Der Antichrist. Fluch auf das Christentum (Sang Antikristus: Kutukan atas Kekristenan) karya Friedrich Nietzsche (1844–1900), ditulis 1888 dan terbit anumerta 1895: Kata Pengantar dan §1–62 tamat dalam 4 unit, 213 paragraf Jerman–Indonesia sejajar, terjemahan Indonesia baru langsung dari Jerman asli edisi Karl Schlechta (Werke in drei Bänden, Band 2, Hanser, 1954) melalui Zeno.org, berakhir “Umwertung aller Werte!”. PAGAR KUAT: kritik agama Nietzsche ini dibaca historis-kritis sebagai polemik 1888, BUKAN ajaran Pustaka Klasik Terbuka dan bukan vonis atas umat beragama masa kini; seruan yang lemah harus binasa, bahasa ras/zaman/kasta, hinaan atas Kekristenan, Yahudi, Islam, Buddhisme, dan perempuan dipertahankan setia agar dibaca kritis, bukan disetujui diam-diam, dan penyalahgunaan Nazi atas Nietzsche dicatat. Pengantar/catatan editorial Schlechta tidak disalin; kolasi cetakan fisik 1954/1895 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 299,
+    "readUrl": "baca/der-antichrist.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "ecce-homo",
+    "title": "Ecce Homo",
+    "original": "Ecce Homo. Wie man wird, was man ist",
+    "author": "Friedrich Nietzsche",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 5 unit dapat dibaca (Kata Pengantar sampai Mengapa Aku adalah Suatu Nasib §9, 294 paragraf Jerman–Indonesia; teks dasar Schlechta/1908, celah naskah dan kolasi dinyatakan terbuka)",
+    "minutes": 180,
+    "color": "linear-gradient(150deg,#334155,#020617)",
+    "description": "Ecce Homo. Wie man wird, was man ist karya Friedrich Nietzsche (1844–1900), otobiografi intelektual yang ditulis akhir 1888 dan terbit anumerta 1908, dalam 5 unit dan 294 paragraf Jerman–Indonesia sejajar; terjemahan Indonesia baru langsung dari teks Jerman bentuk edisi awal sebagaimana dicetak edisi Karl Schlechta (Werke in drei Bänden Bd. 2, Hanser, 1954) via Zeno.org, bukan dari terjemahan modern. Nietzsche menafsirkan ulang hidup dan buku-bukunya — dari Kelahiran Tragedi sampai Senjakala Berhala-Berhala — dengan gaya megah, jenaka, dan provokatif, berakhir pada pertentangan Dionysos melawan Yang Tersalib. Dinyatakan terbuka: teks dasar ini tidak memuat bagian naskah tentang ibu dan saudari Nietzsche yang ditahan edisi awal dan dipulihkan edisi kritis Colli–Montinari, puisi Ruhm und Ewigkeit edisi Richter 1908 tidak dimuat, dan kolasi cetakan 1908/Colli–Montinari belum dilakukan. Pagar kesehatan jiwa dan megalomania (tegas): klaim-klaim megah Nietzsche dalam buku ini — misalnya menyebut dirinya nasib, dinamit, atau manusia terpenting — adalah suara otobiografi intelektual akhir 1888 yang dibaca historis-kritis, bukan ajaran proyek, bukan bukti kebesaran siapa pun, dan bukan diagnosis kesehatan jiwa Nietzsche atau pembaca; keruntuhannya sesudah 1888 tidak didiagnosis pasti di sini. Bahasa lemah, binasa, merosot, dan hierarki manusia dalam teks tidak boleh dipakai memvonis orang sakit, orang dengan gangguan jiwa, atau kelompok mana pun masa kini, dan pengagungan diri serta serangan Nietzsche tidak untuk ditiru. Bila bacaan ini menimbulkan tekanan, kegelisahan, atau dorongan menyakiti diri, berhentilah membaca, bicaralah dengan orang tepercaya, dan carilah bantuan ahli — psikolog, psikiater, atau dokter; dalam keadaan darurat hubungi 119 atau 112, atau Halo Kemenkes 1500-567. Kritik agama/moral, misogini, bahasa ras/zaman dan lemah-binasa dipertahankan setia untuk dibaca kritis, bukan disetujui atau dijadikan vonis masa kini; penyalahgunaan Nazi dicatat sebagai sejarah penerimaan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 300,
+    "readUrl": "baca/ecce-homo.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "senjakala-berhala",
+    "title": "Senjakala Berhala",
+    "original": "Götzen-Dämmerung (1889)",
+    "author": "Friedrich Nietzsche",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 5 unit dapat dibaca (Kata Pengantar sampai Palu Berbicara tamat; 313 paragraf Jerman–Indonesia)",
+    "minutes": 150,
+    "color": "linear-gradient(150deg,#7c2d12,#1c0a00)",
+    "description": "Senjakala Berhala (Götzen-Dämmerung oder Wie man mit dem Hammer philosophirt, ditulis 1888, terbit 1889) karya Friedrich Nietzsche (1844–1900) dalam 5 unit dan 313 paragraf Jerman asli sejajar terjemahan Indonesia baru langsung dari Jerman: Kata Pengantar, Pepatah dan Anak Panah, Masalah Sokrates, “Akal Budi” dalam Filsafat, Bagaimana “Dunia Sejati” Akhirnya Menjadi Dongeng, Moral sebagai Anti-Alam, Empat Kekeliruan Besar, Para “Penyempurna” Umat Manusia, Apa yang Kurang pada Orang Jerman, Jelajah Orang Tak Tepat Zaman §1–51, Apa yang Kuhutang pada Orang Kuno, dan Palu Berbicara, tamat sampai “Werdet hart!”. Teks dasar melalui Zeno.org berdasarkan edisi Karl Schlechta, Werke in drei Bänden Bd. 2 (Hanser, 1954); hanya teks Nietzsche yang dipakai, penanda halaman dan aparatus penyunting dibuang/tidak disalin, dan terjemahan Inggris atau Indonesia modern tidak dipakai. PAGAR KUAT: kritik agama dan moral Nietzsche dibaca historis-kritis sebagai dokumen pemikiran Eropa abad ke-19, BUKAN ajaran proyek dan bukan vonis atas umat beragama, perempuan, Yahudi, Jerman, atau bangsa mana pun masa kini; bahasa lemah-binasa, ras dan zaman, misogini, serangan agama, dan bagian “Moral bagi Dokter”/eutanasia (§36, dengan penanda dan arahan bantuan) dipertahankan setia agar dapat dibaca kritis, bukan disetujui diam-diam. Penyalahgunaan Nietzsche oleh Nazi dicatat sebagai peringatan sejarah. Kolasi cetakan fisik 1889 dan edisi kritis Colli–Montinari belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 301,
+    "readUrl": "baca/senjakala-berhala.html",
+    "readLabel": "Baca"
   }
 ];
 
