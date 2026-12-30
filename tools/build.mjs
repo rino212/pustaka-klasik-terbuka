@@ -52,6 +52,19 @@ const panel = (id, label, title, body) =>
 const displayPanel = (modes) => panel('panel-display', 'Tampilan baca', 'Tampilan baca',
   `<p class="panel-label">Bahasa</p><div class="choice-row">${modes.map(([m, l]) => `<button class="choice" type="button" data-set-mode="${m}" aria-pressed="false">${esc(l)}</button>`).join('')}</div>` +
   `<p class="panel-label">Ukuran huruf · <span data-size-label>Sedang</span></p><div class="choice-row"><button class="choice" type="button" data-action="font-minus" aria-label="Perkecil huruf">A−</button><button class="choice" type="button" data-action="font-plus" aria-label="Perbesar huruf">A+</button></div>`);
+// Pasangan paragraf Khazanah Islam: satu baris .kpara berisi Indonesia
+// (kiri) dan matn Arab/Persia/Jawi (kanan). Mode bawaan "both" tetap
+// seperti semula — seluruh matn di atas, lalu seluruh Indonesia di bawah
+// (CSS order) — mode "side" menampilkannya berdampingan kiri-kanan per
+// paragraf seperti Klasik Dunia, "id"/"arab" menyembunyikan pasangannya.
+const splitParas = (text) => String(text || '').split(/\n{2,}/).map(b => b.trim()).filter(Boolean);
+const paraHtml = (block) => block.split('\n').map(line => esc(line.trim())).join('<br>');
+const pairedKhazanah = (arabic, indonesian, arabCls, idCls, lang = 'ar') => {
+  const ars = splitParas(arabic), ids = splitParas(indonesian);
+  const n = Math.max(ars.length, ids.length);
+  return Array.from({ length: n }, (_, i) =>
+    `<div class="kpara"><p class="${idCls} k-id${ids[i] ? '' : ' k-empty'}"${ids[i] ? '' : ' aria-hidden="true"'}>${ids[i] ? paraHtml(ids[i]) : ''}</p><p class="${arabCls} k-ar${ars[i] ? '' : ' k-empty'}" lang="${esc(lang)}" dir="rtl"${ars[i] ? '' : ' aria-hidden="true"'}>${ars[i] ? paraHtml(ars[i]) : ''}</p></div>`).join('\n');
+};
 // Label menu bahasa = bahasa teks pendamping yang sebenarnya, pendek:
 // "Teks Belanda", "Teks Jerman", dst. Data lama tidak seragam: ada objek
 // {code,label panjang}, ada string polos ("Belanda"), ada yang kosong
@@ -603,9 +616,8 @@ for (const { file, data: h } of hadiths) {
     main: `<p class="kicker">${esc(h.author_name)} · Al-Arba‘in · Hadis ${h.number}</p>
 <h1 class="chapter-title">${esc(h.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
-<div class="text">
-<p class="hadith-arabic" id="hadith-arabic" lang="ar" dir="rtl">${esc(h.arabic_vocalized)}</p>
-<p class="hadith-translation" id="hadith-translation">${esc(h.indonesian)}</p>
+<div class="text k-text">
+${pairedKhazanah(h.arabic_vocalized, h.indonesian, 'hadith-arabic', 'hadith-translation')}
 </div>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>
 ${nav}`,
@@ -613,8 +625,8 @@ ${nav}`,
       { info: 'Pengantar dan transliterasi', notes: 'Syarah hadis', source: 'Takhrij dan sumber' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
-        md(h.intro) + `<p class="panel-label">Transliterasi</p><p><em>${esc(h.transliteration)}</em></p><div class="choice-row"><button class="choice" type="button" data-copy-target="hadith-arabic">Salin teks Arab</button><button class="choice" type="button" data-copy-target="hadith-translation">Salin terjemahan</button></div>`) +
-      displayPanel([['both', 'Arab + Indonesia'], ['id', 'Indonesia saja'], ['arab', 'Arab saja']]) +
+        md(h.intro) + `<p class="panel-label">Transliterasi</p><p><em>${esc(h.transliteration)}</em></p><div class="choice-row"><button class="choice" type="button" data-copy-selector=".k-ar">Salin teks Arab</button><button class="choice" type="button" data-copy-selector=".k-id">Salin terjemahan</button></div>`) +
+      displayPanel([['both', 'Arab + Indonesia'], ['side', 'Berdampingan'], ['id', 'Indonesia saja'], ['arab', 'Arab saja']]) +
       panel('panel-notes', 'Syarah', 'Syarah',
         (h.syarah?.global_meaning ? `<h3>Makna global</h3>${md(h.syarah.global_meaning)}` : '') +
         `<h3>Syarah per frasa</h3>` + explanation +
@@ -713,13 +725,8 @@ for (const { file, data: u } of matnUnits) {
     main: `<p class="kicker">${esc(u.author_name)} · ${esc(book.title_id || u.book)} · ${esc(unitLabel(u, book))}</p>
 <h1 class="chapter-title">${esc(u.title_id)}</h1>
 <div class="ornament" aria-hidden="true">❦</div>
-<div class="text">${labels.matnFull ? `\n<p class="text-label">${esc(labels.matnFull)}</p>` : ''}
-<div id="matn-arabic">
-${matnParas(u.arabic_vocalized, 'matn-arabic', `lang="${esc(labels.matnLang)}" dir="rtl"`)}
-</div>${labels.translationFull ? `\n<p class="text-label">${esc(labels.translationFull)}</p>` : ''}
-<div id="matn-translation">
-${matnParas(u.indonesian, 'matn-translation')}
-</div>
+<div class="text k-text">${labels.matnFull ? `\n<p class="text-label text-label-matn">${esc(labels.matnFull)}</p>` : ''}${labels.translationFull ? `\n<p class="text-label text-label-translation">${esc(labels.translationFull)}</p>` : ''}
+${pairedKhazanah(u.arabic_vocalized, u.indonesian, 'matn-arabic', 'matn-translation', labels.matnLang)}
 </div>
 <div class="endmark" aria-hidden="true">· ❦ ·</div>
 ${nav}`,
@@ -728,8 +735,8 @@ ${nav}`,
         : { info: book.hide_transliteration ? 'Pengantar' : 'Pengantar dan transliterasi', notes: 'Syarah', source: 'Audit kutipan dan sumber' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
-        md(u.intro) + (book.hide_transliteration ? '' : `<p class="panel-label">Transliterasi frasa penting</p><p><em>${esc(u.transliteration)}</em></p>`) + `<div class="choice-row"><button class="choice" type="button" data-copy-target="matn-arabic">${esc(labels.copyMatn)}</button><button class="choice" type="button" data-copy-target="matn-translation">${esc(labels.copyTranslation)}</button></div>`) +
-      displayPanel([['both', `${labels.matnShort} + ${labels.translationShort}`], ['id', `${labels.translationShort} saja`], ['arab', `${labels.matnShort} saja`]]) +
+        md(u.intro) + (book.hide_transliteration ? '' : `<p class="panel-label">Transliterasi frasa penting</p><p><em>${esc(u.transliteration)}</em></p>`) + `<div class="choice-row"><button class="choice" type="button" data-copy-selector=".k-ar">${esc(labels.copyMatn)}</button><button class="choice" type="button" data-copy-selector=".k-id">${esc(labels.copyTranslation)}</button></div>`) +
+      displayPanel([['both', `${labels.matnShort} + ${labels.translationShort}`], ['side', 'Berdampingan'], ['id', `${labels.translationShort} saja`], ['arab', `${labels.matnShort} saja`]]) +
       (u.pure_text_edition ? '' : panel('panel-notes', 'Syarah', 'Syarah',
         `<h3>Makna global</h3>${md(u.syarah?.global_meaning || '')}` +
         `<h3>Syarah per frasa</h3>` + explanation +

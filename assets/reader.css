@@ -61,6 +61,27 @@ body[data-mode="id"] .hadith-arabic{display:none}
 .matn-translation{margin:0 0 1.4rem}
 body[data-mode="arab"] .matn-translation{display:none}
 body[data-mode="id"] .matn-arabic{display:none}
+/* Khazanah Islam berdampingan: pasangan paragraf .kpara (Indonesia kiri,
+   matn kanan). Bawaan "both" persis tampilan lama — seluruh matn di atas,
+   seluruh Indonesia di bawah — lewat order pada kolom flex. "side"
+   berdampingan kiri-kanan per paragraf; "id"/"arab" satu bahasa saja. */
+.k-text{display:flex;flex-direction:column}
+.kpara{display:contents}
+.kpara[hidden]{display:none!important}
+.k-text .text-label-matn{order:1}
+.k-text .k-ar{order:2}
+.k-text .text-label-translation{order:3}
+.k-text .k-id{order:4}
+.k-empty{display:none}
+body[data-mode="id"] .text-label-matn,body[data-mode="arab"] .text-label-translation{display:none}
+body[data-mode="side"] .k-text{display:block}
+body[data-mode="side"] .text-label{display:none}
+body[data-mode="side"] .kpara{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.4rem;
+  margin-bottom:1.15em;padding-bottom:1.15em;border-bottom:1px solid color-mix(in srgb,var(--hair) 55%,transparent)}
+body[data-mode="side"] .kpara[hidden]{display:none!important}
+body[data-mode="side"] .k-id{grid-column:1;grid-row:1;margin:0}
+body[data-mode="side"] .k-ar{grid-column:2;grid-row:1;margin:0;font-size:calc(var(--arab-size)*.82);line-height:2}
+body[data-mode="side"] .k-empty{display:block}
 /* Bilah ikon */
 .iconbar{position:fixed;left:50%;transform:translateX(-50%);bottom:max(1rem,env(safe-area-inset-bottom));z-index:50;
   display:flex;gap:.15rem;padding:.35rem;border-radius:999px;background:var(--bar);backdrop-filter:blur(14px);
@@ -114,6 +135,10 @@ body[data-mode="id"] .matn-arabic{display:none}
 @media(max-width:900px){.para::before{display:none}}
 @media(max-width:760px){
   body[data-mode="side"] .para{grid-template-columns:minmax(0,1fr);gap:.45rem}
+  body[data-mode="side"] .kpara{grid-template-columns:minmax(0,1fr);gap:.45rem}
+  body[data-mode="side"] .k-ar{grid-column:1;grid-row:1}
+  body[data-mode="side"] .k-id{grid-column:1;grid-row:2}
+  body[data-mode="side"] .k-empty{display:none}
   .text{text-align:justify;hyphens:auto}
   .para + .para{text-indent:1.35em}
   .para.quote{margin-inline:.6em}

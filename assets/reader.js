@@ -96,11 +96,14 @@
   });
 
   /* Salin teks */
-  document.querySelectorAll('[data-copy-target]').forEach(function (btn) {
+  document.querySelectorAll('[data-copy-target],[data-copy-selector]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var el = document.getElementById(btn.getAttribute('data-copy-target'));
-      if (!el || !navigator.clipboard) return;
-      navigator.clipboard.writeText(el.textContent.trim()).then(function () {
+      var sel = btn.getAttribute('data-copy-selector');
+      var text = sel
+        ? Array.prototype.map.call(document.querySelectorAll('.k-text ' + sel), function (el) { return el.textContent.trim(); }).filter(Boolean).join('\n\n')
+        : (document.getElementById(btn.getAttribute('data-copy-target')) || {}).textContent;
+      if (!text || !navigator.clipboard) return;
+      navigator.clipboard.writeText(text.trim()).then(function () {
         var old = btn.textContent;
         btn.textContent = 'Tersalin ✓';
         setTimeout(function () { btn.textContent = old; }, 1600);
@@ -117,7 +120,8 @@
   if (textEl) {
     var blocks = [];
     Array.prototype.forEach.call(textEl.children, function (child) {
-      if (child.tagName === 'DIV' && child.children.length) {
+      if (child.classList && child.classList.contains('text-label')) return;
+      if (child.tagName === 'DIV' && child.children.length && !child.classList.contains('kpara')) {
         Array.prototype.forEach.call(child.children, function (c) { blocks.push(c); });
       } else { blocks.push(child); }
     });
@@ -138,10 +142,11 @@
       var nextBtn = pager.querySelector('[data-page-next]');
 
       function blockWords(el) {
-        var idSpan = el.querySelector('.t-id');
+        var idSpan = el.querySelector('.t-id,.k-id');
         var txt = (idSpan ? idSpan.textContent : el.textContent) || '';
         var n = txt.trim().split(/\s+/).filter(Boolean).length;
         if (/arabic/.test(el.className)) n = Math.round(n * 1.7); /* huruf Arab besar */
+        if (el.classList && el.classList.contains('kpara') && body.getAttribute('data-mode') === 'arab') n = Math.round(n * 1.7);
         return Math.max(n, 1);
       }
       function targetWords() {

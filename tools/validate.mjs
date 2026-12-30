@@ -105,6 +105,11 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (!readerCss.includes('.text{font-size:var(--reader-size);line-height:1.92;text-align:justify')) err('assets/reader.css: teks bacaan harus rata kiri-kanan (justify)');
   if (readerCss.includes('.text{text-align:left')) err('assets/reader.css: teks bacaan mobile tidak boleh rata kiri');
   if (!readerCss.includes('.toc-lead{text-align:justify')) err('assets/reader.css: pengantar daftar isi harus rata kiri-kanan');
+  // Khazanah Islam: bawaan "both" atas-bawah seperti semula, pilihan
+  // "Berdampingan" kiri-kanan per paragraf, Indonesia saja, Arab saja.
+  if (!readerCss.includes('body[data-mode="side"] .kpara{display:grid') || !readerCss.includes('.k-text .k-ar{order:2}')) err('assets/reader.css: mode Berdampingan Khazanah Islam (.kpara grid + bawaan atas-bawah) harus ada');
+  if (!buildSrc.includes("['side', 'Berdampingan']") || !buildSrc.includes('pairedKhazanah')) err('tools/build.mjs: panel Khazanah Islam harus menawarkan Berdampingan dengan pasangan paragraf pairedKhazanah');
+  if (!buildSrc.includes('data-mode="both"')) err('tools/build.mjs: bawaan Khazanah Islam harus tetap data-mode="both" (atas-bawah seperti semula)');
   if (!readerCss.includes('.hadith-arabic{') || !readerCss.includes('direction:rtl;text-align:justify')) err('assets/reader.css: teks Arab RTL harus rata kiri-kanan wajar');
   if (readerJs.includes('‹ Sebelumnya') || readerJs.includes('Berikutnya ›')) err('assets/reader.js: tombol halaman harus simbol ‹ › saja, tanpa kata Sebelumnya/Berikutnya');
   if (!readerJs.includes('>‹</button>') || !readerJs.includes('>›</button>')) err('assets/reader.js: tombol halaman simbol ‹ dan › harus ada');
