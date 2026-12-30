@@ -36,6 +36,37 @@
   applySize();
   var repaginateHook = null;
 
+  /* Halaman matn lama ter-commit sebelum mode Berdampingan: pasangkan
+     paragraf matn–Indonesia menjadi .kpara dan sisipkan tombolnya,
+     agar semua unit Arab/Persia/Jawi punya Berdampingan tanpa
+     mendorong ulang ribuan halaman. Halaman baru sudah ber-.kpara. */
+  (function pasangBerdampinganLama() {
+    var ars = document.querySelectorAll('.text .matn-arabic:not(.k-ar), .text .hadith-arabic:not(.k-ar)');
+    var ids = document.querySelectorAll('.text .matn-translation:not(.k-id), .text .hadith-translation:not(.k-id)');
+    if (!ars.length || !ids.length) return;
+    var wadah = ars[0].parentElement;
+    wadah.classList.add('k-text');
+    var n = Math.max(ars.length, ids.length);
+    for (var i = 0; i < n; i++) {
+      var bungkus = document.createElement('div');
+      bungkus.className = 'kpara';
+      wadah.insertBefore(bungkus, ars[i] || ids[i]);
+      if (ids[i]) { ids[i].classList.add('k-id'); bungkus.appendChild(ids[i]); }
+      if (ars[i]) { ars[i].classList.add('k-ar'); bungkus.appendChild(ars[i]); }
+    }
+    if (!document.querySelector('[data-set-mode="side"]')) {
+      var both = document.querySelector('[data-set-mode="both"]');
+      if (both) {
+        var btn = document.createElement('button');
+        btn.className = 'choice'; btn.type = 'button';
+        btn.setAttribute('data-set-mode', 'side');
+        btn.setAttribute('aria-pressed', 'false');
+        btn.textContent = 'Berdampingan';
+        both.parentElement.insertBefore(btn, both.nextSibling);
+      }
+    }
+  })();
+
   /* Mode bahasa */
   var modeKey = body.getAttribute('data-mode-key');
   function applyMode(mode) {

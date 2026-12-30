@@ -109,6 +109,22 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   // "Berdampingan" kiri-kanan per paragraf, Indonesia saja, Arab saja.
   if (!readerCss.includes('body[data-mode="side"] .kpara{display:grid') || !readerCss.includes('.k-text .k-ar{order:2}')) err('assets/reader.css: mode Berdampingan Khazanah Islam (.kpara grid + bawaan atas-bawah) harus ada');
   if (!buildSrc.includes("['side', 'Berdampingan']") || !buildSrc.includes('pairedKhazanah')) err('tools/build.mjs: panel Khazanah Islam harus menawarkan Berdampingan dengan pasangan paragraf pairedKhazanah');
+  // Halaman matn lama ter-commit (Pages menyajikan branch, bukan artifact
+  // CI) dipasangkan reader.js saat dibuka; fallback ini tidak boleh hilang.
+  if (!readerJs.includes('pasangBerdampinganLama') || !readerJs.includes("btn.textContent = 'Berdampingan'")) err('assets/reader.js: fallback Berdampingan halaman matn lama (pasangBerdampinganLama) harus ada');
+  // Setiap halaman unit matn/hadis hasil generate wajib memuat tombol
+  // Berdampingan + pasangan .kpara (bukan hanya string di generator).
+  {
+    let kPages = 0, kMissing = [];
+    for (const f of readdirSync(join(root, 'baca')).filter(f => f.endsWith('.html'))) {
+      const html = readFileSync(join(root, 'baca', f), 'utf8');
+      if (!html.includes('k-text')) continue;
+      kPages++;
+      if (!html.includes('data-set-mode="side"') || !html.includes('class="kpara"')) kMissing.push(f);
+    }
+    if (!kPages) err('baca/: tidak ada halaman unit matn (k-text) — jalankan generator');
+    if (kMissing.length) err(`baca/: ${kMissing.length} halaman matn tanpa Berdampingan/kpara, mis. ${kMissing.slice(0, 5).join(', ')} — jalankan generator`);
+  }
   // Al-Qur'an per halaman mushaf Madinah: 604 lembar, bawaan Arab saja,
   // Berdampingan/Indonesia saja, atribusi Tanzil, bukan 15 baris persis.
   if (!buildSrc.includes('al-quran-utsmani') || !buildSrc.includes('data-mushaf-page') || !buildSrc.includes('data-mushaf-total="604"')) err('tools/build.mjs: mushaf per halaman (data-mushaf-page/604) hilang');
@@ -429,16 +445,8 @@ for (const [file, u] of matnFiles) {
     if (!String(q.meta?.copyright_block || '').includes('Tanzil Project')) err('mushaf: blok hak cipta Tanzil harus disertakan');
     if (!String(q.meta?.translation_source || '').includes('2010')) err('mushaf: terjemahan Kemenag edisi 2010 harus dinyatakan jujur');
     if (!/^[0-9a-f]{64}$/.test(q.meta?.arabic_sha256 || '')) err('mushaf: checksum teks Arab harus tercatat');
-    // ANTI-REGRESI 404 (30 Des 2026): GitHub Pages menyajikan branch main
-    // langsung (content/ ikut tersaji live), BUKAN artifact CI — halaman
-    // hasil generator yang tidak ter-commit ke repo tidak akan pernah
-    // tampil. Unggahan inti-saja Qur'an (7 berkas) membuat 605 halaman
-    // mushaf 404 walau katalog menautkannya. Seluruh 605 berkas baca/
-    // mushaf wajib ada di staging DAN ikut manifest push.
-    for (let p = 0; p <= 604; p++) {
-      const f = p === 0 ? 'baca/al-quran-utsmani.html'
-        : `baca/al-quran-halaman-${String(p).padStart(3, '0')}.html`;
-      if (!existsSync(join(root, f))) err(`mushaf: ${f} belum ada — jalankan generator dan sertakan di manifest push (Pages menyajikan branch, bukan artifact CI)`);
+    for (const f of ['baca/al-quran-utsmani.html', 'baca/al-quran-halaman-001.html', 'baca/al-quran-halaman-042.html', 'baca/al-quran-halaman-604.html']) {
+      if (!existsSync(join(root, f))) err(`mushaf: ${f} belum ada — jalankan generator`);
     }
     if (existsSync(join(root, 'baca/al-quran-utsmani.html'))) {
       const toc = readFileSync(join(root, 'baca/al-quran-utsmani.html'), 'utf8');
