@@ -82,17 +82,51 @@ const originalLang = (ch) => {
   const code = ol?.code || 'en';
   return { code, label: `Teks ${LANG_NAME[code] || 'Inggris'}` };
 };
-function readerShell({ title, description, bodyAttrs = '', main, iconbar, panels, counterSlug = '' }) {
+// Ruang Khusus: buku katalog bertanda restricted:true tidak tampil di
+// katalog utama; halaman bacaannya noindex dan tertutup peringatan isi +
+// konfirmasi usia sebelum tampil. Ini penghalang tampilan di situs statis,
+// BUKAN kunci privat: teks tetap ada di berkas HTML dan alamat langsung
+// tetap dapat dibuka siapa pun yang tahu. Privat sungguhan perlu login/server.
+function restrictedGate(restricted) {
+  if (!restricted) return '';
+  const age = restricted.minAge || 18;
+  return `<div class="restricted-gate" data-restricted-gate role="dialog" aria-modal="true" aria-labelledby="restricted-gate-title">
+<div class="restricted-gate-card">
+<p class="restricted-gate-kicker">Ruang Khusus · ${age}+</p>
+<h2 id="restricted-gate-title">Peringatan isi</h2>
+<p>Buku ini ditempatkan di Ruang Khusus dan tidak ditampilkan di katalog utama.${restricted.reason ? ` Alasan penempatan: ${esc(restricted.reason)}` : ''}</p>
+<p>Isinya dapat memuat tema dewasa, polemik, atau pandangan sejarah yang tidak sejalan dengan nilai proyek dan bukan vonis atas orang masa kini. Baca dengan konteks dan sikap kritis.</p>
+<p class="restricted-gate-note">Konfirmasi ini pernyataan usia pembaca, bukan verifikasi identitas. Penghalang ini hanya penghalang tampilan pada situs statis, bukan kunci privat.</p>
+<button class="restricted-gate-confirm" type="button" data-restricted-confirm>Saya berusia ${age} tahun atau lebih — lanjutkan</button>
+<a class="restricted-gate-back" href="../index.html">Kembali ke beranda</a>
+</div>
+</div>
+<script>
+(function () {
+  var gate = document.querySelector('[data-restricted-gate]');
+  if (!gate) return;
+  function open() { gate.remove(); document.body.classList.remove('restricted-locked'); }
+  try { if (sessionStorage.getItem('pkt-ruang-khusus-18') === '1') { open(); return; } } catch (e) {}
+  document.body.classList.add('restricted-locked');
+  var btn = gate.querySelector('[data-restricted-confirm]');
+  if (btn) btn.addEventListener('click', function () {
+    try { sessionStorage.setItem('pkt-ruang-khusus-18', '1'); } catch (e) {}
+    open();
+  });
+})();
+</script>`;
+}
+function readerShell({ title, description, bodyAttrs = '', main, iconbar, panels, counterSlug = '', restricted = null }) {
   return `<!doctype html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="${esc(description)}">
+<meta name="description" content="${esc(description)}">${restricted ? '\n<meta name="robots" content="noindex, nofollow">' : ''}
 <title>${esc(title)} | Pustaka Klasik Terbuka</title>
 <link rel="stylesheet" href="../assets/reader.css">
 </head>
-<body ${bodyAttrs}${counterSlug ? ` data-book-slug="${esc(counterSlug)}"` : ''}>
+<body ${bodyAttrs}${counterSlug ? ` data-book-slug="${esc(counterSlug)}"` : ''}${restricted ? ' data-restricted="true"' : ''}>
 <div class="progress" aria-hidden="true"></div>
 <main class="book">
 ${main}
@@ -100,7 +134,7 @@ ${main}
 <nav class="iconbar" aria-label="Alat baca">${iconbar}</nav>
 <div class="backdrop" aria-hidden="true"></div>
 ${panels}
-<script src="../assets/reader.js"></script>${counterSlug ? '\n<script src="../assets/book-counter.js"></script>' : ''}
+<script src="../assets/reader.js"></script>${counterSlug ? '\n<script src="../assets/book-counter.js"></script>' : ''}${restrictedGate(restricted)}
 </body>
 </html>
 `;
@@ -119,13 +153,26 @@ const standardBar = (backHref, backLabel, backIcon, doneKey, labels = {}) =>
 // ---------- Katalog + beranda ----------
 const catalog = readJSON('content/catalog.json').books;
 const site = readJSON('content/site.json');
-const appBooks = catalog.map(b => ({
+// Penanda Ruang Khusus per buku di content/catalog.json:
+//   "restricted": true, "restricted_reason": "…", "restricted_min_age": 18
+// Buku bertanda TIDAK masuk appBooks/data/books.json, sehingga tidak tampil
+// di Paling banyak dibaca, Daftar semua judul, maupun pencarian katalog.
+// Hanya halaman/ruang-khusus.html yang mendaftarnya, di balik konfirmasi usia.
+const isRestricted = (b) => b?.restricted === true;
+const publicCatalog = catalog.filter(b => !isRestricted(b));
+const restrictedCatalog = catalog.filter(isRestricted);
+const restrictedFor = (...ids) => {
+  const entry = catalog.find(b => isRestricted(b)
+    && (ids.includes(b.slug) || ids.some(id => b.read_url === `baca/${id}.html`)));
+  return entry ? { slug: entry.slug, reason: entry.restricted_reason || '', minAge: entry.restricted_min_age || 18 } : null;
+};
+const appBooks = publicCatalog.map(b => ({
   slug: b.slug,
   title: b.title, original: b.original, author: b.author, collection: b.collection,
   category: b.category, status: b.status, minutes: b.minutes, color: b.color,
   description: b.description, updatedAt: b.updated_at, uploadOrder: b.upload_order, ...(b.read_url ? { readUrl: b.read_url, readLabel: 'Baca' } : {})
 }));
-outputs.set('data/books.json', JSON.stringify(catalog.map(b => ({
+outputs.set('data/books.json', JSON.stringify(publicCatalog.map(b => ({
   author: b.author, category: b.category, collection: b.collection, slug: b.slug,
   source: b.source, status: b.status, title_id: b.title, title_original: b.original, updated_at: b.updated_at, upload_order: b.upload_order
 })), null, 2) + '\n');
@@ -387,6 +434,7 @@ outputs.set('index.html', `<!doctype html>
       <a href="#katalog">Katalog</a>
       <a href="#cara-kerja">Cara kerja</a>
       <a href="#peta-jalan">Peta jalan</a>
+      <a href="halaman/ruang-khusus.html">Ruang Khusus</a>
     </nav>
     <button id="themeToggle" class="icon-button" type="button" aria-label="Ganti mode gelap">☾</button>
   </header>
@@ -488,7 +536,7 @@ ${site.roadmap.map(r => `        <li><strong>${esc(r.title)}</strong><span>${inl
 
   <footer>
     <strong>Pustaka Klasik Terbuka</strong>
-    <p>${esc(site.footer)} <a href="halaman/tentang-proyek.html">Tentang proyek</a></p>
+    <p>${esc(site.footer)} <a href="halaman/tentang-proyek.html">Tentang proyek</a> · <a href="halaman/ruang-khusus.html">Ruang Khusus (18+)</a></p>
     <p class="visitor-count" id="visitorCount" aria-live="polite">Pengunjung beranda: …</p>
   </footer>
   <script src="assets/app.js?v=${catalogVersion}"></script>
@@ -507,7 +555,8 @@ for (const { data: book } of classicBooks) {
     `<li><a href="${esc(ch.page_slug)}.html"><span class="num">${esc(ch.toc_label || roman(ch.number))}</span><span class="t">${esc(ch.title_id)}</span><span class="st">${esc(ch.status)}</span></a></li>`).join('');
   const nextNum = own.length + 1;
   outputs.set(`baca/${book.toc_slug}.html`, readerShell({
-    counterSlug: catalogSlugFor(book.toc_slug),
+    restricted: restrictedFor(book.slug, book.toc_slug),
+    counterSlug: restrictedFor(book.slug, book.toc_slug) ? '' : catalogSlugFor(book.toc_slug),
     title: `${book.title_id} — Daftar Isi`,
     description: `Daftar isi ${book.title_id} karya ${book.author_name} dalam Bahasa Indonesia.`,
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original)}</p>
@@ -539,6 +588,7 @@ for (const { file, data: ch } of chapters) {
   }).join('\n');
   const nav = `<nav class="chapter-nav" aria-label="Navigasi bab">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Bab ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(book.toc_slug || '../index')}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Katalog')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Bab ${next.number} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Bab berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${ch.page_slug}.html`, readerShell({
+    restricted: restrictedFor(ch.book_slug, book.toc_slug),
     title: `${ch.kicker_label || 'Bab ' + ch.number} — ${ch.title_id}`,
     description: ch.meta_description,
     bodyAttrs: `data-mode="id" data-mode-key="${esc(ch.mode_key || 'pkt-' + ch.book_slug + '-mode')}"`,
@@ -582,7 +632,8 @@ for (const { data: book } of hadithBooks) {
     `<li><a href="${esc(h.page_slug)}.html"><span class="num">${h.number}</span><span class="t">Hadis ${h.number} — ${esc(h.title_id)}</span><span class="st">${esc(h.status)}</span></a></li>`).join('');
   const nextNum = own.length + 1;
   outputs.set(`baca/${book.slug}.html`, readerShell({
-    counterSlug: catalogSlugFor(book.slug),
+    restricted: restrictedFor(book.slug),
+    counterSlug: restrictedFor(book.slug) ? '' : catalogSlugFor(book.slug),
     title: `${book.title_id} — Daftar Isi`,
     description: book.pure_text_edition ? `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat dan terjemahan Indonesia, edisi murni tanpa syarah.` : `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`,
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>
@@ -610,6 +661,7 @@ for (const { file, data: h } of hadiths) {
     : [h.takhrij?.bukhari, h.takhrij?.muslim].filter(Boolean);
   const nav = `<nav class="chapter-nav" aria-label="Navigasi hadis">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Hadis ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(h.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Al-Arba‘in an-Nawawiyah')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Hadis ${next.number} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Hadis berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${h.page_slug}.html`, readerShell({
+    restricted: restrictedFor(h.book_slug),
     title: `Hadis ${h.number} — ${h.title_id}`,
     description: h.meta_description,
     bodyAttrs: `data-mode="both" data-mode-key="${esc(h.mode_key || 'pkt-arb-mode')}"`,
@@ -688,7 +740,8 @@ for (const { data: book } of hadithBooks) {
       `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : book.unit_numbering === 'section' ? u.fasal_number : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `${unitLabel(u, book)} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
   }).join('');
   outputs.set(`baca/${book.slug}.html`, readerShell({
-    counterSlug: catalogSlugFor(book.slug),
+    restricted: restrictedFor(book.slug),
+    counterSlug: restrictedFor(book.slug) ? '' : catalogSlugFor(book.slug),
     title: `${book.title_id} — Daftar Isi`,
     description: book.toc_description || (book.pure_text_edition ? `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat dan terjemahan Indonesia, edisi murni tanpa syarah.` : `Daftar isi ${book.title_id} karya ${book.author_name}: teks Arab berharakat, terjemahan Indonesia, dan syarah mendalam.`),
     main: `<p class="kicker">${esc(book.author_name)} · ${esc(book.title_original || '')}</p>
@@ -719,6 +772,7 @@ for (const { file, data: u } of matnUnits) {
     `<li><strong>${esc(q.type)}:</strong> ${inline(q.text_in_matn)} — atribusi dalam matn: ${inline(q.attribution_in_matn)}. Sumber: ${inline(q.source_found)}. Kedudukan: ${inline(q.grading_or_status)}. ${inline(q.wording_note || '')}</li>`).join('');
   const nav = `<nav class="chapter-nav" aria-label="Navigasi unit">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← ${esc(unitLabel(prev, book))}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(u.book_slug)}.html"><small>← Daftar isi</small>${esc(book.title_id || u.book)}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>${esc(unitLabel(next, book))} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>${esc(sectionLabel(book))} berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${u.page_slug}.html`, readerShell({
+    restricted: restrictedFor(u.book_slug),
     title: `${unitLabel(u, book)} — ${u.title_id}`,
     description: u.meta_description,
     bodyAttrs: `data-mode="both" data-mode-key="${esc(u.mode_key || 'pkt-tal-mode')}"`,
@@ -778,7 +832,8 @@ const qColophon = `<h3>Sumber dan lisensi</h3>
     `<li><a href="${qPageFile(j.page)}#ayat-${j.s}-${j.a}"><span class="num">${j.n}</span><span class="t">Juz ${j.n} — mulai QS ${esc(qSurah(j.s).name_id)} ${j.s}:${j.a}</span><span class="st">hlm. ${j.page}</span></a></li>`).join('');
   const pageStarts = quran.pages.map(p => [p.verses[0].s, p.verses[0].a]);
   outputs.set('baca/al-quran-utsmani.html', readerShell({
-    counterSlug: catalogSlugFor('al-quran-utsmani'),
+    restricted: restrictedFor('al-quran-utsmani'),
+    counterSlug: restrictedFor('al-quran-utsmani') ? '' : catalogSlugFor('al-quran-utsmani'),
     title: "Al-Qur'an al-Karim — Mushaf Utsmani, Daftar Isi",
     description: "Al-Qur'an mushaf Utsmani riwayat Hafs per halaman mushaf Madinah, 604 lembar, Arab verbatim Tanzil dan terjemahan Kemenag.",
     main: `<p class="kicker">Mushaf Madinah · Riwayat Hafs · Rasm Utsmani</p>
@@ -816,6 +871,7 @@ for (const pg of quran.pages) {
   }).join('\n');
   const nav = `<nav class="chapter-nav" aria-label="Navigasi halaman mushaf">${pg.page > 1 ? `<a href="${qPageFile(pg.page - 1)}"><small>← Halaman ${pg.page - 1}</small>Lembar sebelumnya</a>` : `<a href="al-quran-utsmani.html"><small>← Daftar isi</small>Surah dan juz</a>`}${pg.page < 604 ? `<a class="next" href="${qPageFile(pg.page + 1)}"><small>Halaman ${pg.page + 1} →</small>Lembar berikutnya</a>` : `<span class="next"><small>Selesai</small>Akhir Al-Qur'an — halaman 604</span>`}</nav>`;
   outputs.set(`baca/${qPageFile(pg.page)}`, readerShell({
+    restricted: restrictedFor('al-quran-utsmani'),
     title: `Halaman ${pg.page} — ${surahNames.join(', ')}`,
     description: `Al-Qur'an mushaf Utsmani halaman ${pg.page} dari 604 (Juz ${pg.juz}, QS ${first.s}:${first.a}–${last.s}:${last.a}), Arab verbatim Tanzil dan terjemahan Kemenag.`,
     bodyAttrs: `data-mode="arab" data-mode-key="pkt-quran-mode" data-mushaf-page="${pg.page}" data-mushaf-total="604"`,
@@ -835,6 +891,75 @@ ${nav}`,
       displayPanel([['arab', 'Arab saja'], ['side', 'Berdampingan'], ['id', 'Indonesia saja']]) +
       panel('panel-source', 'Kolofon sumber', 'Kolofon sumber', qColophon)
   }));
+}
+
+
+// ---------- Ruang Khusus (buku restricted) ----------
+// Satu-satunya tempat buku bertanda restricted didaftar. Daftar tertutup
+// bawaan: peringatan isi + konfirmasi usia 18+ dulu, baru kartu tampil.
+// noindex. Konfirmasi tersimpan hanya selama sesi peramban.
+{
+  const cards = restrictedCatalog.map(b => `<article class="book-card"><div class="cover" style="background:${esc(b.color || '')}"><small>${esc(b.category)}</small><strong>${esc(b.title)}</strong><span class="original" dir="auto">${esc(b.author)} — ${esc(b.original || '')}</span>${b.restricted_reason ? `<span class="restricted-reason">${esc(b.restricted_reason)}</span>` : ''}<div class="cover-foot">${b.read_url ? `<a class="read-button" href="../${esc(b.read_url)}">Baca</a>` : ''}</div></div></article>`).join('\n');
+  outputs.set('halaman/ruang-khusus.html', `<!doctype html>
+<!-- Dihasilkan oleh tools/build.mjs dari content/catalog.json (buku restricted) — jangan edit manual. -->
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ruang Khusus Pustaka Klasik Terbuka: buku bertema dewasa atau berpolemik, di balik peringatan isi dan konfirmasi usia 18+.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ruang Khusus (18+) | Pustaka Klasik Terbuka</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Pustaka Klasik Terbuka">
+      <span class="brand-mark" aria-hidden="true">۞</span>
+      <span><strong>Pustaka Klasik</strong><small>Terbuka</small></span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="../index.html#katalog">Katalog</a>
+      <a href="ruang-khusus.html" aria-current="page">Ruang Khusus</a>
+    </nav>
+  </header>
+  <main>
+    <section class="section restricted-section">
+      <div class="section-heading">
+        <p class="eyebrow">Ruang Khusus · 18+</p>
+        <h2>Buku yang tidak ditampilkan di katalog utama</h2>
+      </div>
+      <div class="restricted-warning" data-restricted-gate>
+        <h3>Peringatan isi</h3>
+        <p>Ruang ini memuat buku bertema dewasa, berpolemik, atau berisi pandangan sejarah yang dapat menyinggung dan tidak sejalan dengan nilai proyek. Isi buku adalah suara zamannya, bukan vonis atas orang atau komunitas masa kini, bukan ajaran proyek, dan bukan panduan untuk ditiru. Baca dengan konteks sejarah dan sikap kritis, termasuk soal persetujuan, perlindungan anak, dan kedudukan perempuan.</p>
+        <p>Konfirmasi usia di bawah ini adalah pernyataan pembaca, bukan verifikasi identitas. Situs ini statis: penghalang ini hanya penghalang tampilan, bukan kunci privat — alamat langsung sebuah buku tetap dapat dibuka siapa pun yang mengetahuinya. Privat sungguhan memerlukan login dan server.</p>
+        <button class="button primary" type="button" data-restricted-confirm>Saya berusia 18 tahun atau lebih — tampilkan daftar</button>
+        <p><a href="../index.html">Kembali ke beranda</a></p>
+      </div>
+      <div data-restricted-list hidden>
+${restrictedCatalog.length ? `        <div class="book-grid">\n${cards}\n        </div>` : '        <p class="empty">Belum ada judul yang ditempatkan di Ruang Khusus.</p>'}
+      </div>
+    </section>
+  </main>
+  <footer>
+    <strong>Pustaka Klasik Terbuka</strong>
+    <p>Syamil Pustaka · <a href="../index.html">Beranda</a> · <a href="tentang-proyek.html">Tentang proyek</a></p>
+  </footer>
+  <script>
+  (function () {
+    var gate = document.querySelector('[data-restricted-gate]');
+    var list = document.querySelector('[data-restricted-list]');
+    function open() { if (gate) gate.hidden = true; if (list) list.hidden = false; }
+    try { if (sessionStorage.getItem('pkt-ruang-khusus-18') === '1') { open(); return; } } catch (e) {}
+    var btn = document.querySelector('[data-restricted-confirm]');
+    if (btn) btn.addEventListener('click', function () {
+      try { sessionStorage.setItem('pkt-ruang-khusus-18', '1'); } catch (e) {}
+      open();
+    });
+  })();
+  </script>
+</body>
+</html>
+`);
 }
 
 // ---------- Halaman situs ----------

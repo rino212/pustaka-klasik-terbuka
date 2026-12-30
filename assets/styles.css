@@ -73,3 +73,10 @@ a.title-row:hover .title-read{background:var(--teal);color:#fff}
 .page-button.active{background:var(--teal);border-color:var(--teal);color:#fff}
 .page-button:disabled{opacity:.45;cursor:default}
 @media(max-width:560px){.title-collection{display:none}.title-row{gap:.7rem}.title-num{flex-basis:1.5rem}}
+
+/* Ruang Khusus: buku restricted di balik peringatan isi + konfirmasi 18+ */
+.restricted-warning{max-width:760px;padding:1.6rem;border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:0 18px 18px 0;background:var(--surface);box-shadow:var(--shadow)}
+.restricted-warning h3{font-family:Georgia,serif;font-size:1.5rem}
+.restricted-warning p{color:var(--muted)}
+.restricted-warning .button{border:0;cursor:pointer;font:inherit}
+.restricted-reason{font-size:.85rem;opacity:.92}

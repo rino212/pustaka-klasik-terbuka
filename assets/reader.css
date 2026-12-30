@@ -232,3 +232,14 @@ body[data-mode="side"] .q-ar{grid-column:2;grid-row:1;font-size:calc(var(--arab-
   body[data-mode="side"] .q-ar{grid-column:1;grid-row:1}
   body[data-mode="side"] .q-id{grid-column:1;grid-row:2}
 }
+
+/* Ruang Khusus: gerbang peringatan isi + konfirmasi usia pada bacaan restricted.
+   Penghalang tampilan saja (situs statis), bukan kunci privat. */
+body.restricted-locked{overflow:hidden}
+.restricted-gate{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:1rem;background:var(--paper,#fff8ec);color:var(--ink,#2b2620);overflow:auto}
+.restricted-gate-card{max-width:620px;padding:1.8rem;border:1px solid var(--hair,#e7dcc9);border-radius:22px;background:var(--panel,#fffdf8);box-shadow:0 18px 45px rgba(42,64,54,.18)}
+.restricted-gate-kicker{text-transform:uppercase;letter-spacing:.16em;font-weight:900;font-size:.78rem;color:var(--gold,#b7791f)}
+.restricted-gate-card h2{font-family:Georgia,serif;margin:.2rem 0 1rem}
+.restricted-gate-note{font-size:.9rem;opacity:.8}
+.restricted-gate-confirm{display:block;width:100%;margin:1.2rem 0 .8rem;padding:.9rem 1.25rem;border:0;border-radius:999px;background:var(--teal,#0f766e);color:#fff;font:inherit;font-weight:900;cursor:pointer}
+.restricted-gate-back{display:block;text-align:center;font-weight:700}

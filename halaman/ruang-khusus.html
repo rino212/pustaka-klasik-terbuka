@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- Dihasilkan oleh tools/build.mjs dari content/catalog.json (buku restricted) — jangan edit manual. -->
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ruang Khusus Pustaka Klasik Terbuka: buku bertema dewasa atau berpolemik, di balik peringatan isi dan konfirmasi usia 18+.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ruang Khusus (18+) | Pustaka Klasik Terbuka</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Pustaka Klasik Terbuka">
+      <span class="brand-mark" aria-hidden="true">۞</span>
+      <span><strong>Pustaka Klasik</strong><small>Terbuka</small></span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="../index.html#katalog">Katalog</a>
+      <a href="ruang-khusus.html" aria-current="page">Ruang Khusus</a>
+    </nav>
+  </header>
+  <main>
+    <section class="section restricted-section">
+      <div class="section-heading">
+        <p class="eyebrow">Ruang Khusus · 18+</p>
+        <h2>Buku yang tidak ditampilkan di katalog utama</h2>
+      </div>
+      <div class="restricted-warning" data-restricted-gate>
+        <h3>Peringatan isi</h3>
+        <p>Ruang ini memuat buku bertema dewasa, berpolemik, atau berisi pandangan sejarah yang dapat menyinggung dan tidak sejalan dengan nilai proyek. Isi buku adalah suara zamannya, bukan vonis atas orang atau komunitas masa kini, bukan ajaran proyek, dan bukan panduan untuk ditiru. Baca dengan konteks sejarah dan sikap kritis, termasuk soal persetujuan, perlindungan anak, dan kedudukan perempuan.</p>
+        <p>Konfirmasi usia di bawah ini adalah pernyataan pembaca, bukan verifikasi identitas. Situs ini statis: penghalang ini hanya penghalang tampilan, bukan kunci privat — alamat langsung sebuah buku tetap dapat dibuka siapa pun yang mengetahuinya. Privat sungguhan memerlukan login dan server.</p>
+        <button class="button primary" type="button" data-restricted-confirm>Saya berusia 18 tahun atau lebih — tampilkan daftar</button>
+        <p><a href="../index.html">Kembali ke beranda</a></p>
+      </div>
+      <div data-restricted-list hidden>
+        <p class="empty">Belum ada judul yang ditempatkan di Ruang Khusus.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <strong>Pustaka Klasik Terbuka</strong>
+    <p>Syamil Pustaka · <a href="../index.html">Beranda</a> · <a href="tentang-proyek.html">Tentang proyek</a></p>
+  </footer>
+  <script>
+  (function () {
+    var gate = document.querySelector('[data-restricted-gate]');
+    var list = document.querySelector('[data-restricted-list]');
+    function open() { if (gate) gate.hidden = true; if (list) list.hidden = false; }
+    try { if (sessionStorage.getItem('pkt-ruang-khusus-18') === '1') { open(); return; } } catch (e) {}
+    var btn = document.querySelector('[data-restricted-confirm]');
+    if (btn) btn.addEventListener('click', function () {
+      try { sessionStorage.setItem('pkt-ruang-khusus-18', '1'); } catch (e) {}
+      open();
+    });
+  })();
+  </script>
+</body>
+</html>

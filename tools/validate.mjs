@@ -145,6 +145,79 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   }
 }
 
+
+// Ruang Khusus: buku katalog restricted:true tidak boleh bocor ke katalog
+// utama (beranda, Paling banyak dibaca, Daftar semua judul, pencarian —
+// semuanya bersumber dari assets/app.js), tidak masuk data/books.json,
+// hanya didaftar di halaman/ruang-khusus.html di balik peringatan isi +
+// konfirmasi usia 18+, dan halaman bacaannya noindex + bergate.
+// Penghalang tampilan situs statis, bukan kunci privat (lihat docs/RUANG-KHUSUS.md).
+{
+  const buildSrc = readFileSync(join(root, 'tools/build.mjs'), 'utf8');
+  for (const marker of ['const publicCatalog = catalog.filter', 'const restrictedCatalog = catalog.filter',
+      'const appBooks = publicCatalog.map', "outputs.set('data/books.json', JSON.stringify(publicCatalog.map",
+      "outputs.set('halaman/ruang-khusus.html'", 'data-restricted-gate', 'data-restricted-confirm',
+      "sessionStorage.getItem('pkt-ruang-khusus-18')", 'noindex, nofollow', 'Ruang Khusus']) {
+    if (!buildSrc.includes(marker)) err(`tools/build.mjs: mekanisme Ruang Khusus hilang (${marker})`);
+  }
+  if (buildSrc.includes('const appBooks = catalog.map')) err('tools/build.mjs: appBooks tidak boleh dari katalog utuh (buku restricted bocor ke beranda/pencarian)');
+  const restrictedBooks = (catalog?.books || []).filter(b => b.restricted === true);
+  for (const b of catalog?.books || []) {
+    if (b.restricted !== undefined && typeof b.restricted !== 'boolean') err(`katalog ${b.slug}: restricted harus boolean`);
+    if (b.restricted === true && !(b.restricted_reason || '').trim()) err(`katalog ${b.slug}: restricted wajib restricted_reason (alasan penempatan Ruang Khusus)`);
+    if (b.restricted_min_age !== undefined && (!Number.isInteger(b.restricted_min_age) || b.restricted_min_age < 18)) err(`katalog ${b.slug}: restricted_min_age harus bilangan bulat >= 18`);
+  }
+  const appJs = readFileSync(join(root, 'assets/app.js'), 'utf8');
+  const indexHtml = readFileSync(join(root, 'index.html'), 'utf8');
+  const booksJson = readFileSync(join(root, 'data/books.json'), 'utf8');
+  if (!indexHtml.includes('halaman/ruang-khusus.html')) err('index.html hasil generate: menu Ruang Khusus hilang — jalankan generator');
+  const ruangPath = join(root, 'halaman/ruang-khusus.html');
+  if (!existsSync(ruangPath)) err('halaman/ruang-khusus.html belum ada — jalankan generator');
+  const ruangHtml = existsSync(ruangPath) ? readFileSync(ruangPath, 'utf8') : '';
+  for (const marker of ['noindex, nofollow', 'data-restricted-gate', 'data-restricted-confirm', 'data-restricted-list hidden', 'Peringatan isi', '18 tahun atau lebih']) {
+    if (!ruangHtml.includes(marker)) err(`halaman/ruang-khusus.html: penanda gerbang hilang (${marker}) — jalankan generator`);
+  }
+  if (!restrictedBooks.length && !ruangHtml.includes('Belum ada judul yang ditempatkan di Ruang Khusus')) err('halaman/ruang-khusus.html: keadaan kosong harus dinyatakan jujur');
+  for (const b of restrictedBooks) {
+    for (const [name, text] of [['assets/app.js', appJs], ['data/books.json', booksJson], ['index.html', indexHtml]]) {
+      if (text.includes(`"${b.slug}"`) || (b.read_url && text.includes(b.read_url))) err(`${name}: buku restricted ${b.slug} bocor ke katalog utama`);
+    }
+    if (b.read_url && !ruangHtml.includes(`../${b.read_url}`)) err(`halaman/ruang-khusus.html: buku restricted ${b.slug} tidak didaftar`);
+    if (b.read_url && existsSync(join(root, b.read_url))) {
+      const toc = readFileSync(join(root, b.read_url), 'utf8');
+      if (!toc.includes('noindex, nofollow') || !toc.includes('data-restricted-gate')) err(`${b.read_url}: daftar isi buku restricted harus noindex + gerbang Ruang Khusus`);
+      if (toc.includes('book-counter.js')) err(`${b.read_url}: buku restricted tidak boleh ikut penghitung Paling banyak dibaca`);
+    }
+  }
+  // Bab/unit buku restricted juga bergate + noindex (alamat langsung).
+  const bookFiles = [...list('content/klasik-dunia/books'), ...list('content/khazanah-islam/books')].map(([, b]) => b).filter(Boolean);
+  const restrictedBookSlugs = new Set();
+  for (const b of bookFiles) {
+    const entry = (catalog?.books || []).find(c => c.slug === b.slug || c.read_url === `baca/${b.toc_slug || b.slug}.html`);
+    if (entry?.restricted === true) restrictedBookSlugs.add(b.slug);
+  }
+  const gateCheck = (pageSlug, where) => {
+    const path = join(root, 'baca', `${pageSlug}.html`);
+    if (!existsSync(path)) return;
+    const html = readFileSync(path, 'utf8');
+    if (!html.includes('noindex, nofollow') || !html.includes('data-restricted-gate')) err(`${where}: halaman baca/${pageSlug}.html buku restricted harus noindex + gerbang Ruang Khusus`);
+  };
+  for (const dir of ['content/klasik-dunia/chapters', 'content/khazanah-islam/hadith']) {
+    for (const [file, ch] of list(dir)) if (ch && restrictedBookSlugs.has(ch.book_slug)) gateCheck(ch.page_slug, file);
+  }
+  const matnDir = 'content/khazanah-islam/matn';
+  if (existsSync(join(root, matnDir))) {
+    for (const d of readdirSync(join(root, matnDir))) {
+      for (const [file, u] of list(`${matnDir}/${d}`)) if (u && restrictedBookSlugs.has(u.book_slug)) gateCheck(u.page_slug, file);
+    }
+  }
+  if (restrictedBooks.some(b => b.slug === 'al-quran-utsmani')) gateCheck('al-quran-halaman-001', 'mushaf');
+  if (!readFileSync(join(root, 'assets/reader.css'), 'utf8').includes('.restricted-gate{')) err('assets/reader.css: gaya gerbang Ruang Khusus (.restricted-gate) harus ada');
+  if (!readFileSync(join(root, 'assets/styles.css'), 'utf8').includes('.restricted-warning{')) err('assets/styles.css: gaya peringatan Ruang Khusus (.restricted-warning) harus ada');
+  const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
+  if (!adminCfg.includes('name: restricted') || !adminCfg.includes('name: restricted_reason')) err('admin/config.yml: field restricted/restricted_reason katalog harus ada agar editor bisa menandai Ruang Khusus');
+}
+
 const bookSlugs = new Set();
 for (const dir of ['content/klasik-dunia/books', 'content/khazanah-islam/books']) {
   for (const [file, b] of list(dir)) {
