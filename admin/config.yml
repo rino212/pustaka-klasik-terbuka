@@ -517,20 +517,6 @@ collections:
         widget: string
         required: false
         default: Baca
-      - name: restricted
-        label: Ruang Khusus (sembunyikan dari katalog utama, 18+)
-        widget: boolean
-        required: false
-        default: false
-      - name: restricted_reason
-        label: Alasan Ruang Khusus (wajib bila restricted)
-        widget: string
-        required: false
-      - name: restricted_min_age
-        label: Usia minimum Ruang Khusus (18)
-        widget: number
-        required: false
-        default: 18
       summary: '{{fields.title}} — {{fields.status}}'
   - name: beranda
     label: Teks Beranda

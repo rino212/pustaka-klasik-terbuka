@@ -1,64 +1,79 @@
-# Ruang Khusus — buku sensitif/berpolemik di luar katalog utama
+# Ruang Khusus — buku terenkripsi, kunci diminta kepada admin
 
-Menu **Ruang Khusus** (`halaman/ruang-khusus.html`) menampung buku yang
-keputusannya ditempatkan di luar katalog utama karena tema dewasa,
-polemik, atau pandangan sejarah yang dapat menyinggung. Buku di ruang ini
-dibaca dengan konteks sejarah dan sikap kritis; isinya bukan vonis atas
-orang atau komunitas masa kini, bukan ajaran proyek, dan bukan panduan
-untuk ditiru.
+Menu **Ruang Khusus** (`halaman/ruang-khusus.html`) menampung buku
+bertema dewasa/berpolemik di luar katalog utama. Sejak keputusan admin
+30 Desember 2026, buku di ruang ini **terenkripsi sungguhan**: yang
+tersimpan di repositori dan situs hanya teks sandi (ciphertext).
+Judul, pengarang, alasan penempatan, dan isi buku tidak terbaca tanpa
+frasa kunci admin. Ini bukan lagi sekadar penghalang tampilan.
 
-## Cara menandai sebuah buku
+## Mekanisme
 
-Di entri buku pada `content/catalog.json` tambahkan:
+- Enkripsi dilakukan **di mesin admin** dengan
+  `tools/enkripsi-ruang-khusus.mjs`: PBKDF2-SHA256 600.000 iterasi
+  menurunkan kunci AES-256-GCM dari frasa kunci admin; salt acak
+  16 byte per buku, IV acak 12 byte per muatan (meta + tiap unit).
+- Hasilnya `content/ruang-khusus/paket.json` — hanya `id` buram
+  (`rk-…`), salt, IV, dan ciphertext. Berkas inilah satu-satunya yang
+  masuk repo.
+- Generator (`tools/build.mjs`) dan CI **tidak memegang kunci**;
+  generator menyalin paket apa adanya ke `data/ruang-khusus.json`.
+- Browser pembaca (`assets/ruang-khusus.js`, WebCrypto) membuka
+  sandi sesudah peringatan isi + konfirmasi 18+ dan frasa kunci yang
+  diminta pembaca kepada admin. Kunci salah gagal bersih tanpa
+  menampilkan isi apa pun.
+- Frasa kunci tersimpan hanya selama sesi peramban
+  (`sessionStorage`); tombol **Kunci kembali** menghapusnya.
+- Validator menolak: buku `restricted: true` di katalog (plaintext),
+  field plaintext apa pun di paket, berkas lain di
+  `content/ruang-khusus/`, KDF/cipher di bawah standar, dan paket
+  hasil generate yang tidak sama persis dengan sumbernya.
 
-```json
-"restricted": true,
-"restricted_reason": "Alasan singkat penempatan, tampil pada peringatan isi.",
-"restricted_min_age": 18
-```
+## Cara admin memberi kunci
 
-`restricted_reason` wajib bila `restricted: true` (validator menolak
-tanpa alasan); `restricted_min_age` boleh dikosongkan (bawaan 18) dan
-tidak boleh di bawah 18. Field yang sama tersedia di panel editor
-(`admin/config.yml`, koleksi Katalog & Beranda). Penandaan adalah
-keputusan admin proyek — generator tidak menandai buku apa pun sendiri.
+1. Pembaca meminta kunci kepada admin (mis. lewat pesan pribadi).
+2. Admin menilai peminta: dewasa, paham konteks isi, bukan murid
+   yang belum cukup umur.
+3. Admin menyampaikan frasa kunci lewat saluran pribadi, tidak di
+   tempat publik, dan mengingatkan: jangan diteruskan, isi sesudah
+   dibuka bisa disalin — kepercayaan adalah pagar terakhirnya.
+4. Bila kunci bocor/terlalu menyebar: **ganti kunci** (di bawah).
 
-Lalu jalankan `node tools/build.mjs` dan `node tools/validate.mjs`.
+## Menambah buku dari inbox privat
 
-## Apa yang terjadi pada buku bertanda
+Plaintext buku restricted tetap di inbox privat/mesin admin, **tidak
+pernah** masuk repo publik — termasuk katalog, daftar isi, dan HTML.
 
-- Tidak masuk `assets/app.js` dan `data/books.json`, sehingga tidak
-  tampil di **Paling banyak dibaca**, **Daftar semua judul**, hitungan
-  judul katalog, maupun **pencarian katalog** di beranda.
-- Hanya didaftar di `halaman/ruang-khusus.html`, tertutup bawaan:
-  peringatan isi dan konfirmasi usia 18+ dulu, baru daftar tampil.
-  Konfirmasi tersimpan hanya selama sesi peramban
-  (`sessionStorage`, kunci `pkt-ruang-khusus-18`).
-- Daftar isi dan setiap bab/unit bacaannya memuat
-  `<meta name="robots" content="noindex, nofollow">` dan gerbang yang
-  sama, jadi alamat langsung pun membuka dengan peringatan dulu.
-- Tidak ikut penghitung kunjungan per buku (tidak bisa naik ke
-  Paling banyak dibaca).
-- Validator mengunci semuanya: buku bertanda yang bocor ke
-  `assets/app.js`, `data/books.json`, atau `index.html`, halaman
-  bacaan tanpa `noindex`/gerbang, atau penandaan tanpa alasan membuat
-  validasi gagal.
+1. Siapkan berkas plaintext lokal berbentuk
+   `{ "books": [ { title, author, original, category, reason,
+   description, color, units: [ { title, original_label,
+   original_lang, original_dir, paragraphs: [{original, indonesian}],
+   notes } ] } ] }`.
+2. Jalankan di mesin admin:
+   `node tools/enkripsi-ruang-khusus.mjs --masuk <plaintext-privat.json> --kunci-file <kunci-admin.txt> --keluar content/ruang-khusus/paket.json`
+   (bila menambah buku, berkas masuk harus memuat **semua** buku
+   Ruang Khusus, karena paket ditulis ulang utuh).
+3. `node tools/build.mjs && node tools/validate.mjs`, lalu unggah
+   paket + hasil generate. Periksa tidak ada plaintext judul/isi di
+   berkas yang didorong.
 
-## Batas jujurnya — ini bukan privat sungguhan
+## Mengganti kunci
 
-Situs ini statis (GitHub Pages, tanpa server dan tanpa login pembaca).
-Ruang Khusus adalah **penghalang tampilan**, bukan kunci:
+Ganti kunci = enkripsi ulang: buat frasa kunci baru, jalankan alat
+enkripsi lagi atas plaintext privat yang sama dengan kunci baru,
+unggah paket baru. Kunci lama langsung tidak bisa membuka paket
+baru. Sampaikan kunci baru hanya kepada peminta yang masih disetujui.
 
-- Teks buku tetap ada di berkas HTML dan di repositori terbuka; siapa
-  pun yang tahu alamat langsungnya dapat membukanya, dan konfirmasi
-  usia adalah pernyataan pembaca, bukan verifikasi identitas.
-- `noindex` meminta mesin pencari tidak mengindeks; kepatuhannya
-  sukarela dan tidak menghapus alamat dari riwayat/tautan orang lain.
-- Tidak ada PIN: PIN pada situs statis hanya rasa aman semu karena
-  pemeriksaannya berjalan di peramban pembaca.
+## Batas jujurnya
 
-Privat sungguhan — hanya pembaca terdaftar yang bisa membuka —
-memerlukan login dan server (mis. VPS/hosting dinamis), bukan sekadar
-menu tersembunyi. Selama situs statis, perlakukan penempatan di Ruang
-Khusus sebagai keputusan editorial "tidak ditampilkan di katalog
-utama", bukan kerahasiaan.
+- Kunci bisa diteruskan pemegangnya kepada orang lain; tidak ada
+  cara teknis mencegahnya pada situs statis.
+- Sesudah dibuka di browser, isi bisa disalin/diunduh pembaca.
+- Konfirmasi 18+ adalah pernyataan pembaca, bukan verifikasi
+  identitas; yang sungguh menjaga adalah keputusan admin memberi
+  kunci.
+- Ciphertext memang publik (repo/situs terbuka): keamanannya
+  bertumpu pada kekuatan frasa kunci + PBKDF2 600.000 iterasi.
+  Jangan memakai kunci pendek/tertebak.
+- `noindex` tetap terpasang agar mesin pencari tidak mengindeks
+  halaman Ruang Khusus.

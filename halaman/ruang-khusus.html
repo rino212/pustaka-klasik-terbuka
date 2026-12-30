@@ -1,10 +1,10 @@
 <!doctype html>
-<!-- Dihasilkan oleh tools/build.mjs dari content/catalog.json (buku restricted) — jangan edit manual. -->
+<!-- Dihasilkan oleh tools/build.mjs — daftar buku terenkripsi di data/ruang-khusus.json, jangan edit manual. -->
 <html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ruang Khusus Pustaka Klasik Terbuka: buku bertema dewasa atau berpolemik, di balik peringatan isi dan konfirmasi usia 18+.">
+  <meta name="description" content="Ruang Khusus Pustaka Klasik Terbuka: buku bertema dewasa atau berpolemik, terenkripsi dan hanya terbuka dengan kunci admin sesudah peringatan isi dan konfirmasi usia 18+.">
   <meta name="robots" content="noindex, nofollow">
   <title>Ruang Khusus (18+) | Pustaka Klasik Terbuka</title>
   <link rel="stylesheet" href="../assets/styles.css">
@@ -23,37 +23,35 @@
   <main>
     <section class="section restricted-section">
       <div class="section-heading">
-        <p class="eyebrow">Ruang Khusus · 18+</p>
+        <p class="eyebrow">Ruang Khusus · 18+ · terenkripsi</p>
         <h2>Buku yang tidak ditampilkan di katalog utama</h2>
       </div>
-      <div class="restricted-warning" data-restricted-gate>
+      <div class="restricted-warning" data-rk-gate data-restricted-gate>
         <h3>Peringatan isi</h3>
         <p>Ruang ini memuat buku bertema dewasa, berpolemik, atau berisi pandangan sejarah yang dapat menyinggung dan tidak sejalan dengan nilai proyek. Isi buku adalah suara zamannya, bukan vonis atas orang atau komunitas masa kini, bukan ajaran proyek, dan bukan panduan untuk ditiru. Baca dengan konteks sejarah dan sikap kritis, termasuk soal persetujuan, perlindungan anak, dan kedudukan perempuan.</p>
-        <p>Konfirmasi usia di bawah ini adalah pernyataan pembaca, bukan verifikasi identitas. Situs ini statis: penghalang ini hanya penghalang tampilan, bukan kunci privat — alamat langsung sebuah buku tetap dapat dibuka siapa pun yang mengetahuinya. Privat sungguhan memerlukan login dan server.</p>
-        <button class="button primary" type="button" data-restricted-confirm>Saya berusia 18 tahun atau lebih — tampilkan daftar</button>
+        <p>Judul dan isi buku di ruang ini <strong>terenkripsi</strong> (AES-256-GCM). Sesudah konfirmasi usia, masukkan <strong>kunci yang kamu minta kepada admin</strong> untuk membuka daftarnya. Tanpa kunci, yang tersimpan di situs dan repositori hanya teks sandi yang tidak terbaca. Konfirmasi usia adalah pernyataan pembaca, bukan verifikasi identitas.</p>
+        <button class="button primary" type="button" data-rk-confirm data-restricted-confirm>Saya berusia 18 tahun atau lebih — lanjutkan</button>
         <p><a href="../index.html">Kembali ke beranda</a></p>
       </div>
-      <div data-restricted-list hidden>
-        <p class="empty">Belum ada judul yang ditempatkan di Ruang Khusus.</p>
+      <div class="restricted-warning rk-keybox" data-rk-keybox hidden>
+        <h3>Masukkan kunci admin</h3>
+        <p>Kunci diminta kepada admin Pustaka. Kunci tersimpan hanya selama sesi peramban ini; tombol “Kunci kembali” menghapusnya.</p>
+        <form data-rk-key-form>
+          <label class="rk-key-label">Frasa kunci
+            <input type="password" data-rk-key-input autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="kata-kata kunci dari admin">
+          </label>
+          <button class="button primary" type="submit">Buka Ruang Khusus</button>
+        </form>
       </div>
+      <p class="rk-status" data-rk-status aria-live="polite"></p>
+      <div data-rk-list data-restricted-list hidden></div>
+      <article data-rk-reader hidden></article>
     </section>
   </main>
   <footer>
     <strong>Pustaka Klasik Terbuka</strong>
     <p>Syamil Pustaka · <a href="../index.html">Beranda</a> · <a href="tentang-proyek.html">Tentang proyek</a></p>
   </footer>
-  <script>
-  (function () {
-    var gate = document.querySelector('[data-restricted-gate]');
-    var list = document.querySelector('[data-restricted-list]');
-    function open() { if (gate) gate.hidden = true; if (list) list.hidden = false; }
-    try { if (sessionStorage.getItem('pkt-ruang-khusus-18') === '1') { open(); return; } } catch (e) {}
-    var btn = document.querySelector('[data-restricted-confirm]');
-    if (btn) btn.addEventListener('click', function () {
-      try { sessionStorage.setItem('pkt-ruang-khusus-18', '1'); } catch (e) {}
-      open();
-    });
-  })();
-  </script>
+  <script src="../assets/ruang-khusus.js"></script>
 </body>
 </html>

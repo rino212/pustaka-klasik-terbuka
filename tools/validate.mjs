@@ -146,76 +146,93 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
 }
 
 
-// Ruang Khusus: buku katalog restricted:true tidak boleh bocor ke katalog
-// utama (beranda, Paling banyak dibaca, Daftar semua judul, pencarian —
-// semuanya bersumber dari assets/app.js), tidak masuk data/books.json,
-// hanya didaftar di halaman/ruang-khusus.html di balik peringatan isi +
-// konfirmasi usia 18+, dan halaman bacaannya noindex + bergate.
-// Penghalang tampilan situs statis, bukan kunci privat (lihat docs/RUANG-KHUSUS.md).
+// Ruang Khusus TERENKRIPSI: buku restricted hanya boleh ciphertext
+// AES-256-GCM di content/ruang-khusus/paket.json (judul pun terenkripsi).
+// Plaintext restricted di mana pun yang didorong = gagal: penanda lama
+// restricted:true di katalog (katalog adalah plaintext), field plaintext
+// di paket, atau berkas lain di content/ruang-khusus/ selain paket.json.
 {
   const buildSrc = readFileSync(join(root, 'tools/build.mjs'), 'utf8');
-  for (const marker of ['const publicCatalog = catalog.filter', 'const restrictedCatalog = catalog.filter',
-      'const appBooks = publicCatalog.map', "outputs.set('data/books.json', JSON.stringify(publicCatalog.map",
-      "outputs.set('halaman/ruang-khusus.html'", 'data-restricted-gate', 'data-restricted-confirm',
-      "sessionStorage.getItem('pkt-ruang-khusus-18')", 'noindex, nofollow', 'Ruang Khusus']) {
-    if (!buildSrc.includes(marker)) err(`tools/build.mjs: mekanisme Ruang Khusus hilang (${marker})`);
+  for (const marker of ['const publicCatalog = catalog.filter',
+      "outputs.set('data/ruang-khusus.json'", "outputs.set('halaman/ruang-khusus.html'",
+      'data-rk-gate', 'data-rk-key-input', 'assets/ruang-khusus.js',
+      'noindex, nofollow', 'Ruang Khusus']) {
+    if (!buildSrc.includes(marker)) err(`tools/build.mjs: mekanisme Ruang Khusus terenkripsi hilang (${marker})`);
   }
   if (buildSrc.includes('const appBooks = catalog.map')) err('tools/build.mjs: appBooks tidak boleh dari katalog utuh (buku restricted bocor ke beranda/pencarian)');
-  const restrictedBooks = (catalog?.books || []).filter(b => b.restricted === true);
+  // Plaintext restricted dilarang: katalog tidak boleh memuat restricted.
   for (const b of catalog?.books || []) {
-    if (b.restricted !== undefined && typeof b.restricted !== 'boolean') err(`katalog ${b.slug}: restricted harus boolean`);
-    if (b.restricted === true && !(b.restricted_reason || '').trim()) err(`katalog ${b.slug}: restricted wajib restricted_reason (alasan penempatan Ruang Khusus)`);
-    if (b.restricted_min_age !== undefined && (!Number.isInteger(b.restricted_min_age) || b.restricted_min_age < 18)) err(`katalog ${b.slug}: restricted_min_age harus bilangan bulat >= 18`);
+    if (b.restricted === true) err(`katalog ${b.slug}: restricted:true plaintext DILARANG — buku Ruang Khusus wajib ciphertext di content/ruang-khusus/paket.json (tools/enkripsi-ruang-khusus.mjs), bukan entri katalog`);
   }
-  const appJs = readFileSync(join(root, 'assets/app.js'), 'utf8');
   const indexHtml = readFileSync(join(root, 'index.html'), 'utf8');
-  const booksJson = readFileSync(join(root, 'data/books.json'), 'utf8');
   if (!indexHtml.includes('halaman/ruang-khusus.html')) err('index.html hasil generate: menu Ruang Khusus hilang — jalankan generator');
   const ruangPath = join(root, 'halaman/ruang-khusus.html');
   if (!existsSync(ruangPath)) err('halaman/ruang-khusus.html belum ada — jalankan generator');
   const ruangHtml = existsSync(ruangPath) ? readFileSync(ruangPath, 'utf8') : '';
-  for (const marker of ['noindex, nofollow', 'data-restricted-gate', 'data-restricted-confirm', 'data-restricted-list hidden', 'Peringatan isi', '18 tahun atau lebih']) {
-    if (!ruangHtml.includes(marker)) err(`halaman/ruang-khusus.html: penanda gerbang hilang (${marker}) — jalankan generator`);
+  for (const marker of ['noindex, nofollow', 'data-rk-gate', 'data-rk-confirm', 'data-rk-key-input',
+      'data-rk-list', 'data-rk-reader', 'Peringatan isi', '18 tahun atau lebih',
+      'terenkripsi', 'kunci yang kamu minta kepada admin', 'assets/ruang-khusus.js']) {
+    if (!ruangHtml.includes(marker)) err(`halaman/ruang-khusus.html: penanda gerbang/kunci hilang (${marker}) — jalankan generator`);
   }
-  if (!restrictedBooks.length && !ruangHtml.includes('Belum ada judul yang ditempatkan di Ruang Khusus')) err('halaman/ruang-khusus.html: keadaan kosong harus dinyatakan jujur');
-  for (const b of restrictedBooks) {
-    for (const [name, text] of [['assets/app.js', appJs], ['data/books.json', booksJson], ['index.html', indexHtml]]) {
-      if (text.includes(`"${b.slug}"`) || (b.read_url && text.includes(b.read_url))) err(`${name}: buku restricted ${b.slug} bocor ke katalog utama`);
-    }
-    if (b.read_url && !ruangHtml.includes(`../${b.read_url}`)) err(`halaman/ruang-khusus.html: buku restricted ${b.slug} tidak didaftar`);
-    if (b.read_url && existsSync(join(root, b.read_url))) {
-      const toc = readFileSync(join(root, b.read_url), 'utf8');
-      if (!toc.includes('noindex, nofollow') || !toc.includes('data-restricted-gate')) err(`${b.read_url}: daftar isi buku restricted harus noindex + gerbang Ruang Khusus`);
-      if (toc.includes('book-counter.js')) err(`${b.read_url}: buku restricted tidak boleh ikut penghitung Paling banyak dibaca`);
+  // Paket ciphertext: struktur + whitelist field (anti plaintext).
+  const paketDir = join(root, 'content/ruang-khusus');
+  if (existsSync(paketDir)) {
+    for (const f of readdirSync(paketDir)) {
+      if (f !== 'paket.json') err(`content/ruang-khusus/${f}: hanya paket.json ciphertext yang boleh ada di repo (plaintext restricted dilarang)`);
     }
   }
-  // Bab/unit buku restricted juga bergate + noindex (alamat langsung).
-  const bookFiles = [...list('content/klasik-dunia/books'), ...list('content/khazanah-islam/books')].map(([, b]) => b).filter(Boolean);
-  const restrictedBookSlugs = new Set();
-  for (const b of bookFiles) {
-    const entry = (catalog?.books || []).find(c => c.slug === b.slug || c.read_url === `baca/${b.toc_slug || b.slug}.html`);
-    if (entry?.restricted === true) restrictedBookSlugs.add(b.slug);
-  }
-  const gateCheck = (pageSlug, where) => {
-    const path = join(root, 'baca', `${pageSlug}.html`);
-    if (!existsSync(path)) return;
-    const html = readFileSync(path, 'utf8');
-    if (!html.includes('noindex, nofollow') || !html.includes('data-restricted-gate')) err(`${where}: halaman baca/${pageSlug}.html buku restricted harus noindex + gerbang Ruang Khusus`);
+  const paket = readJSON('content/ruang-khusus/paket.json');
+  const b64len = (s) => { try { return Buffer.from(String(s || ''), 'base64').length; } catch { return 0; } };
+  const onlyKeys = (obj, allowed, where) => {
+    for (const k of Object.keys(obj || {})) if (!allowed.includes(k)) err(`${where}: field "${k}" tidak diizinkan di paket ciphertext (plaintext restricted?)`);
   };
-  for (const dir of ['content/klasik-dunia/chapters', 'content/khazanah-islam/hadith']) {
-    for (const [file, ch] of list(dir)) if (ch && restrictedBookSlugs.has(ch.book_slug)) gateCheck(ch.page_slug, file);
-  }
-  const matnDir = 'content/khazanah-islam/matn';
-  if (existsSync(join(root, matnDir))) {
-    for (const d of readdirSync(join(root, matnDir))) {
-      for (const [file, u] of list(`${matnDir}/${d}`)) if (u && restrictedBookSlugs.has(u.book_slug)) gateCheck(u.page_slug, file);
+  if (paket) {
+    onlyKeys(paket, ['version', 'kdf', 'cipher', 'books'], 'paket Ruang Khusus');
+    if (paket.version !== 1) err('paket Ruang Khusus: version harus 1');
+    if (paket.kdf?.name !== 'PBKDF2' || paket.kdf?.hash !== 'SHA-256' || !(paket.kdf?.iterations >= 600000)) {
+      err('paket Ruang Khusus: KDF wajib PBKDF2-SHA256 iterasi >= 600000');
+    }
+    if (paket.cipher?.name !== 'AES-GCM' || paket.cipher?.key_bits !== 256) err('paket Ruang Khusus: cipher wajib AES-GCM 256 bit');
+    if (!Array.isArray(paket.books)) err('paket Ruang Khusus: books harus array ciphertext');
+    const ids = new Set();
+    for (const b of paket.books || []) {
+      onlyKeys(b, ['id', 'salt', 'meta', 'units'], `paket Ruang Khusus buku ${b.id || '?'}`);
+      if (!/^rk-[0-9a-f]{16}$/.test(b.id || '')) err(`paket Ruang Khusus: id buku harus buram rk-<16 hex>, bukan slug/judul (${b.id})`);
+      if (ids.has(b.id)) err(`paket Ruang Khusus: id ganda ${b.id}`);
+      ids.add(b.id);
+      if (b64len(b.salt) < 16) err(`paket Ruang Khusus ${b.id}: salt acak minimal 16 byte`);
+      const payloadOk = (pl, where) => {
+        onlyKeys(pl, ['iv', 'ciphertext'], where);
+        if (b64len(pl?.iv) !== 12) err(`${where}: IV AES-GCM harus 12 byte acak`);
+        if (b64len(pl?.ciphertext) < 17) err(`${where}: ciphertext kosong/terlalu pendek (restricted tanpa ciphertext?)`);
+      };
+      payloadOk(b.meta, `paket Ruang Khusus ${b.id} meta`);
+      if (!Array.isArray(b.units) || !b.units.length) err(`paket Ruang Khusus ${b.id}: units ciphertext wajib tidak kosong`);
+      (b.units || []).forEach((u, i) => payloadOk(u, `paket Ruang Khusus ${b.id} unit ${i + 1}`));
+    }
+    // Hasil generate harus salinan persis paket (generator tanpa kunci).
+    const dataPath = join(root, 'data/ruang-khusus.json');
+    if (!existsSync(dataPath)) err('data/ruang-khusus.json belum ada — jalankan generator');
+    else if (readFileSync(dataPath, 'utf8').trim() !== readFileSync(join(root, 'content/ruang-khusus/paket.json'), 'utf8').trim()) {
+      err('data/ruang-khusus.json harus salinan persis content/ruang-khusus/paket.json (generator tidak mengubah ciphertext)');
+    }
+    if (!(paket.books || []).length && !readFileSync(join(root, 'assets/ruang-khusus.js'), 'utf8').includes('Belum ada judul yang ditempatkan di Ruang Khusus')) {
+      err('assets/ruang-khusus.js: keadaan kosong harus dinyatakan jujur');
     }
   }
-  if (restrictedBooks.some(b => b.slug === 'al-quran-utsmani')) gateCheck('al-quran-halaman-001', 'mushaf');
-  if (!readFileSync(join(root, 'assets/reader.css'), 'utf8').includes('.restricted-gate{')) err('assets/reader.css: gaya gerbang Ruang Khusus (.restricted-gate) harus ada');
-  if (!readFileSync(join(root, 'assets/styles.css'), 'utf8').includes('.restricted-warning{')) err('assets/styles.css: gaya peringatan Ruang Khusus (.restricted-warning) harus ada');
+  const rkJs = readFileSync(join(root, 'assets/ruang-khusus.js'), 'utf8');
+  for (const marker of ['crypto.subtle', 'PBKDF2', 'AES-GCM', 'sessionStorage',
+      'pkt-ruang-khusus-kunci', 'Kunci kembali', 'Kunci tidak cocok', 'Berdampingan']) {
+    if (!rkJs.includes(marker)) err(`assets/ruang-khusus.js: mekanisme dekripsi hilang (${marker})`);
+  }
+  if (rkJs.includes('localStorage')) err('assets/ruang-khusus.js: kunci hanya boleh sessionStorage, bukan localStorage');
+  const enkripsiTool = readFileSync(join(root, 'tools/enkripsi-ruang-khusus.mjs'), 'utf8');
+  for (const marker of ['aes-256-gcm', 'pbkdf2Sync', '600000', 'randomBytes(16)', 'randomBytes(12)']) {
+    if (!enkripsiTool.includes(marker)) err(`tools/enkripsi-ruang-khusus.mjs: parameter enkripsi hilang (${marker})`);
+  }
+  if (!readFileSync(join(root, 'assets/styles.css'), 'utf8').includes('.rk-para{')) err('assets/styles.css: gaya pembaca Ruang Khusus (.rk-para) harus ada');
   const adminCfg = readFileSync(join(root, 'admin/config.yml'), 'utf8');
-  if (!adminCfg.includes('name: restricted') || !adminCfg.includes('name: restricted_reason')) err('admin/config.yml: field restricted/restricted_reason katalog harus ada agar editor bisa menandai Ruang Khusus');
+  if (adminCfg.includes('name: restricted')) err('admin/config.yml: field restricted katalog harus dihapus — buku Ruang Khusus lewat enkripsi lokal, bukan panel katalog plaintext');
 }
 
 const bookSlugs = new Set();

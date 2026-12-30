@@ -80,3 +80,24 @@ a.title-row:hover .title-read{background:var(--teal);color:#fff}
 .restricted-warning p{color:var(--muted)}
 .restricted-warning .button{border:0;cursor:pointer;font:inherit}
 .restricted-reason{font-size:.85rem;opacity:.92}
+/* Ruang Khusus terenkripsi: kunci admin + pembaca berdampingan */
+.rk-keybox form{display:grid;gap:.9rem;margin-top:1rem}
+.rk-key-label{display:grid;gap:.4rem;font-weight:700}
+.rk-key-label input{font:inherit;padding:.8rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--bg,#fff);color:inherit}
+.rk-status{min-height:1.4em;color:var(--coral);font-weight:700}
+.rk-list-head,.rk-reader-bar,.rk-nav{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0}
+.rk-list-head h3{margin-right:auto;font-family:Georgia,serif}
+.rk-mode-on{outline:2px solid var(--teal,#0f766e);font-weight:900}
+.rk-title{font-family:Georgia,serif}
+.rk-author,.rk-desc{color:var(--muted)}
+.rk-text{font-size:1.08rem;line-height:1.85;text-align:justify}
+.rk-para{margin:0 0 1rem}
+.rk-mode-side .rk-para{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.rk-mode-both .rk-original{order:2}
+.rk-mode-both .rk-para{display:flex;flex-direction:column}
+.rk-mode-id .rk-original,.rk-mode-original .rk-id{display:none}
+.rk-original{opacity:.92}
+.rk-notes{border-top:1px solid var(--line);margin-top:1.4rem;padding-top:.6rem}
+.rk-nav{justify-content:center}
+.rk-pos{font-weight:700}
+@media (max-width:700px){.rk-mode-side .rk-para{grid-template-columns:1fr}}
