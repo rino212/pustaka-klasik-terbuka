@@ -191,3 +191,44 @@ body[data-mode="side"] .k-empty{display:block}
 .toc li[hidden]{display:none}
 
 .text-label{font-family:ui-sans-serif,system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--gold);margin:0 0 .35rem;text-align:left}
+
+/* Al-Qur'an per halaman mushaf Madinah: satu lembar sekali geser.
+   Bawaan Arab saja mengalir RTL seperti mushaf; Berdampingan per ayat
+   Indonesia kiri Arab kanan dalam lembar yang sama; Indonesia saja. */
+.quran-text{border:1px solid var(--hair);border-radius:14px;padding:clamp(1.1rem,4vw,2rem);
+  background:color-mix(in srgb,var(--panel) 72%,transparent);box-shadow:var(--shadow)}
+.quran-page-title{font-size:clamp(1.5rem,4vw,2rem)}
+.q-surah-head{text-align:center;border:1px solid var(--gold);outline:3px double color-mix(in srgb,var(--gold) 55%,transparent);
+  outline-offset:-7px;border-radius:8px;padding:.9rem 1rem .7rem;margin:1.6rem 0 1.1rem;direction:ltr}
+.q-surah-head:first-child{margin-top:0}
+.q-surah-ar{display:block;font-family:"Scheherazade New",serif;font-size:calc(var(--arab-size)*1.05);line-height:1.7;color:var(--teal)}
+.q-surah-head small{display:block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:.72rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.2rem}
+.q-basmalah{font-family:"Scheherazade New",serif;font-size:calc(var(--arab-size)*1.02);line-height:2;
+  text-align:center;margin:0 0 .8rem;direction:rtl}
+body[data-mode="id"] .q-basmalah{display:none}
+.q-ar{font-family:"Scheherazade New",serif;font-size:calc(var(--arab-size)*1.04);line-height:2.35;direction:rtl;text-align:justify;margin:0}
+.q-end{color:var(--gold);white-space:nowrap}
+.q-sajdah{color:var(--teal)}
+.q-ref{font-family:ui-sans-serif,system-ui,sans-serif;font-size:.72rem;font-weight:800;color:var(--gold);letter-spacing:.06em}
+.q-id{margin:0}
+body[data-mode="arab"] .quran-text{direction:rtl}
+body[data-mode="arab"] .qpara{display:inline}
+body[data-mode="arab"] .q-ar{display:inline}
+body[data-mode="arab"] .q-id{display:none}
+body[data-mode="id"] .qpara{display:block;margin-bottom:1em}
+body[data-mode="id"] .q-ar{display:none}
+body[data-mode="side"] .qpara{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.4rem;
+  margin-bottom:1.15em;padding-bottom:1.15em;border-bottom:1px solid color-mix(in srgb,var(--hair) 55%,transparent)}
+body[data-mode="side"] .q-id{grid-column:1;grid-row:1}
+body[data-mode="side"] .q-ar{grid-column:2;grid-row:1;font-size:calc(var(--arab-size)*.86);line-height:2.1}
+.qpara:target{background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:8px}
+.quran-resume{text-align:center;margin:0 0 1.4rem}
+.quran-resume a{color:var(--teal);font-weight:700;text-decoration:none}
+.quran-resume a:hover{text-decoration:underline}
+.quran-toc-heading{text-align:center;font-weight:500;color:var(--gold);margin:2.2rem 0 .4rem}
+@media(max-width:760px){
+  body[data-mode="side"] .qpara{grid-template-columns:minmax(0,1fr);gap:.45rem}
+  body[data-mode="side"] .q-ar{grid-column:1;grid-row:1}
+  body[data-mode="side"] .q-id{grid-column:1;grid-row:2}
+}

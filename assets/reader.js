@@ -100,7 +100,7 @@
     btn.addEventListener('click', function () {
       var sel = btn.getAttribute('data-copy-selector');
       var text = sel
-        ? Array.prototype.map.call(document.querySelectorAll('.k-text ' + sel), function (el) { return el.textContent.trim(); }).filter(Boolean).join('\n\n')
+        ? Array.prototype.map.call(document.querySelectorAll('.k-text ' + sel + ', .quran-text ' + sel), function (el) { return el.textContent.trim(); }).filter(Boolean).join('\n\n')
         : (document.getElementById(btn.getAttribute('data-copy-target')) || {}).textContent;
       if (!text || !navigator.clipboard) return;
       navigator.clipboard.writeText(text.trim()).then(function () {
@@ -112,10 +112,88 @@
   });
 
 
+  /* Al-Qur'an per halaman mushaf: satu lembar = satu halaman Madinah,
+     tidak dipecah lagi. Geser ke kanan = lembar berikutnya, ke kiri =
+     sebelumnya; indikator "42 dari 604"; posisi terakhir tersimpan. */
+  var mushafPage = parseInt(body.getAttribute('data-mushaf-page') || '0', 10);
+  var mushafTotal = parseInt(body.getAttribute('data-mushaf-total') || '604', 10);
+  if (mushafPage > 0) {
+    store.set('pkt-quran-last-page', String(mushafPage));
+    var mBook = document.querySelector('.book');
+    var mPager = document.createElement('nav');
+    mPager.className = 'pager';
+    mPager.setAttribute('aria-label', 'Navigasi halaman mushaf');
+    var mFile = function (n) { return 'al-quran-halaman-' + ('00' + n).slice(-3) + '.html'; };
+    mPager.innerHTML = '<button type="button" class="pager-btn" data-mushaf-prev aria-label="Halaman mushaf sebelumnya">‹</button>' +
+      '<span class="pager-info" aria-live="polite">' + mushafPage + ' dari ' + mushafTotal + '</span>' +
+      '<button type="button" class="pager-btn" data-mushaf-next aria-label="Halaman mushaf berikutnya">›</button>';
+    mBook.parentNode.insertBefore(mPager, mBook.nextSibling);
+    var mPrev = mPager.querySelector('[data-mushaf-prev]');
+    var mNext = mPager.querySelector('[data-mushaf-next]');
+    mPrev.disabled = mushafPage <= 1;
+    mNext.disabled = mushafPage >= mushafTotal;
+    function mushafGo(delta) {
+      var n = mushafPage + delta;
+      if (n < 1 || n > mushafTotal) return;
+      location.href = mFile(n);
+    }
+    mPrev.addEventListener('click', function () { mushafGo(-1); });
+    mNext.addEventListener('click', function () { mushafGo(1); });
+    var mBar = document.querySelector('.progress');
+    if (mBar) mBar.style.width = (mushafPage / mushafTotal * 100) + '%';
+    var mTouchX = null, mTouchY = null;
+    mBook.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1 || openPanel) { mTouchX = null; return; }
+      mTouchX = e.touches[0].clientX; mTouchY = e.touches[0].clientY;
+    }, { passive: true });
+    mBook.addEventListener('touchend', function (e) {
+      if (mTouchX === null || openPanel) return;
+      var dx = e.changedTouches[0].clientX - mTouchX;
+      var dy = e.changedTouches[0].clientY - mTouchY;
+      mTouchX = null;
+      if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.4) mushafGo(dx > 0 ? 1 : -1);
+    }, { passive: true });
+    document.addEventListener('keydown', function (e) {
+      if (openPanel || e.altKey || e.ctrlKey || e.metaKey) return;
+      var tag = (e.target && e.target.tagName) || '';
+      if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); mushafGo(1); }
+      else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); mushafGo(-1); }
+    });
+  }
+
+  /* Daftar isi mushaf: lanjutkan lembar terakhir + lompat ke ayat "2:255" */
+  var resumeLink = document.querySelector('[data-quran-resume]');
+  if (resumeLink) {
+    var lastPage = parseInt(store.get('pkt-quran-last-page', '0'), 10);
+    if (lastPage > 1 && lastPage <= 604) {
+      resumeLink.href = 'al-quran-halaman-' + ('00' + lastPage).slice(-3) + '.html';
+      resumeLink.textContent = 'Lanjutkan halaman ' + lastPage + ' dari 604';
+    }
+  }
+  var ayatInput = document.querySelector('[data-ayat-search]');
+  var pageStartsEl = document.getElementById('quran-page-starts');
+  if (ayatInput && pageStartsEl) {
+    var pageStarts = [];
+    try { pageStarts = JSON.parse(pageStartsEl.textContent); } catch (e) {}
+    var ayatMeta = document.querySelector('[data-ayat-meta]');
+    ayatInput.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter') return;
+      var m = ayatInput.value.trim().match(/^(\d{1,3})\s*[:.\s]\s*(\d{1,3})$/);
+      if (!m) { if (ayatMeta) ayatMeta.textContent = 'Tulis surah:ayat, mis. 2:255'; return; }
+      var sNum = Number(m[1]), aNum = Number(m[2]), pg = 0;
+      pageStarts.forEach(function (st, i) {
+        if (st[0] < sNum || (st[0] === sNum && st[1] <= aNum)) pg = i + 1;
+      });
+      if (!pg || sNum < 1 || sNum > 114) { if (ayatMeta) ayatMeta.textContent = 'Ayat tidak ditemukan'; return; }
+      location.href = 'al-quran-halaman-' + ('00' + pg).slice(-3) + '.html#ayat-' + sNum + '-' + aNum;
+    });
+  }
+
   /* Mode halaman geser: teks dibagi halaman nyaman mata; geser ke kanan =
      halaman berikutnya (kiri-ke-kanan sesuai cara baca Indonesia),
      geser ke kiri = sebelumnya. Pinch zoom tidak diblokir. */
-  var textEl = document.querySelector('.book .text');
+  var textEl = mushafPage > 0 ? null : document.querySelector('.book .text');
   var pagerState = null;
   if (textEl) {
     var blocks = [];

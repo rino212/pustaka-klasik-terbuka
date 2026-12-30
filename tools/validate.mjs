@@ -109,6 +109,13 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   // "Berdampingan" kiri-kanan per paragraf, Indonesia saja, Arab saja.
   if (!readerCss.includes('body[data-mode="side"] .kpara{display:grid') || !readerCss.includes('.k-text .k-ar{order:2}')) err('assets/reader.css: mode Berdampingan Khazanah Islam (.kpara grid + bawaan atas-bawah) harus ada');
   if (!buildSrc.includes("['side', 'Berdampingan']") || !buildSrc.includes('pairedKhazanah')) err('tools/build.mjs: panel Khazanah Islam harus menawarkan Berdampingan dengan pasangan paragraf pairedKhazanah');
+  // Al-Qur'an per halaman mushaf Madinah: 604 lembar, bawaan Arab saja,
+  // Berdampingan/Indonesia saja, atribusi Tanzil, bukan 15 baris persis.
+  if (!buildSrc.includes('al-quran-utsmani') || !buildSrc.includes('data-mushaf-page') || !buildSrc.includes('data-mushaf-total="604"')) err('tools/build.mjs: mushaf per halaman (data-mushaf-page/604) hilang');
+  if (!buildSrc.includes('data-mode="arab" data-mode-key="pkt-quran-mode"')) err('tools/build.mjs: bawaan mushaf harus Arab saja seperti mushaf');
+  if (!buildSrc.includes("['side', 'Berdampingan']") || !buildSrc.includes('https://tanzil.net/')) err('tools/build.mjs: mushaf harus menawarkan Berdampingan dan atribusi tautan Tanzil');
+  if (!readerJs.includes('pkt-quran-last-page') || !readerJs.includes('data-ayat-search')) err('assets/reader.js: posisi lembar mushaf tersimpan + lompat ayat hilang');
+  if (!readerCss.includes('.quran-text{') || !readerCss.includes('.q-surah-head{')) err('assets/reader.css: gaya lembar mushaf/kepala surah hilang');
   if (!buildSrc.includes('data-mode="both"')) err('tools/build.mjs: bawaan Khazanah Islam harus tetap data-mode="both" (atas-bawah seperti semula)');
   if (!readerCss.includes('.hadith-arabic{') || !readerCss.includes('direction:rtl;text-align:justify')) err('assets/reader.css: teks Arab RTL harus rata kiri-kanan wajar');
   if (readerJs.includes('‹ Sebelumnya') || readerJs.includes('Berikutnya ›')) err('assets/reader.js: tombol halaman harus simbol ‹ › saja, tanpa kata Sebelumnya/Berikutnya');
@@ -249,6 +256,42 @@ for (const [file, u] of matnFiles) {
   if (!Array.isArray(u.source_audit?.shamela_urls)) err(`${file}: source_audit.shamela_urls harus array (boleh kosong bila tidak ada edisi Syamilah, asal dinyatakan di shamela_role)`);
   if (!existsSync(join(root, 'baca', `${u.page_slug}.html`))) err(`${file}: halaman hasil belum ada — jalankan generator`);
   scanPlaceholders(u, file);
+}
+// Data Al-Qur'an Utsmani per halaman mushaf Madinah
+{
+  const q = readJSON('content/khazanah-islam/al-quran-utsmani.json');
+  if (!q) err('content/khazanah-islam/al-quran-utsmani.json: data mushaf tidak ada');
+  else {
+    if (q.surahs?.length !== 114) err('mushaf: surah harus 114');
+    if (q.pages?.length !== 604) err('mushaf: halaman harus 604');
+    if (q.juzs?.length !== 30) err('mushaf: juz harus 30');
+    const totalVerses = (q.pages || []).reduce((n, p) => n + (p.verses?.length || 0), 0);
+    if (totalVerses !== 6236) err(`mushaf: ayat harus 6.236, ditemukan ${totalVerses}`);
+    (q.pages || []).forEach((p, i) => { if (p.page !== i + 1 || !p.verses?.length) err(`mushaf: halaman ${i + 1} tidak berurutan/kosong`); });
+    const flat = (q.pages || []).flatMap(p => p.verses.map(v => ({ ...v, page: p.page })));
+    const at = (s, a) => flat.find(v => v.s === s && v.a === a);
+    if (at(1, 1)?.page !== 1 || at(2, 1)?.page !== 2 || at(2, 255)?.page !== 42 || at(114, 6)?.page !== 604)
+      err('mushaf: pemetaan halaman dikenal salah (1:1 hlm.1, 2:1 hlm.2, 2:255 hlm.42, 114:6 hlm.604)');
+    if (!String(q.meta?.arabic_license || '').includes('Creative Commons Attribution 3.0')) err('mushaf: lisensi Tanzil CC BY 3.0 harus dinyatakan');
+    if (!String(q.meta?.copyright_block || '').includes('Tanzil Project')) err('mushaf: blok hak cipta Tanzil harus disertakan');
+    if (!String(q.meta?.translation_source || '').includes('2010')) err('mushaf: terjemahan Kemenag edisi 2010 harus dinyatakan jujur');
+    if (!/^[0-9a-f]{64}$/.test(q.meta?.arabic_sha256 || '')) err('mushaf: checksum teks Arab harus tercatat');
+    for (const f of ['baca/al-quran-utsmani.html', 'baca/al-quran-halaman-001.html', 'baca/al-quran-halaman-042.html', 'baca/al-quran-halaman-604.html']) {
+      if (!existsSync(join(root, f))) err(`mushaf: ${f} belum ada — jalankan generator`);
+    }
+    if (existsSync(join(root, 'baca/al-quran-utsmani.html'))) {
+      const toc = readFileSync(join(root, 'baca/al-quran-utsmani.html'), 'utf8');
+      if (toc.includes('Dalam penyiapan')) err('mushaf: daftar isi masih memuat penanda Dalam penyiapan');
+      if (!toc.includes('data-ayat-search')) err('mushaf: daftar isi harus punya lompat ayat');
+    }
+    if (existsSync(join(root, 'baca/al-quran-halaman-042.html'))) {
+      const p42 = readFileSync(join(root, 'baca/al-quran-halaman-042.html'), 'utf8');
+      if (!p42.includes('id="ayat-2-255"') || !p42.includes('۝٢٥٥')) err('mushaf: halaman 42 harus memuat Ayat Kursi 2:255 bertanda akhir ayat');
+      if (!p42.includes('data-mode="arab"') || !p42.includes('https://tanzil.net/')) err('mushaf: halaman 42 bawaan Arab saja + atribusi Tanzil wajib');
+    }
+  }
+  const entry = (catalog?.books || []).find(b => b.slug === 'al-quran-utsmani');
+  if (!entry || entry.catalog_number !== 180 || entry.read_label !== 'Baca') err('katalog: Al-Qur\'an harus katalog 180 dengan tombol Baca saja');
 }
 for (const [file, pg] of list('content/pages')) {
   if (!pg) continue;
