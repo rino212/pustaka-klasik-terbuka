@@ -3583,6 +3583,22 @@ const books = [
     "uploadOrder": 368,
     "readUrl": "baca/naskah-voynich.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "tafsir-muqatil-ibn-sulaiman",
+    "title": "Tafsir Muqatil ibn Sulaiman",
+    "original": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+    "author": "Muqatil ibn Sulaiman",
+    "collection": "Khazanah Islam",
+    "category": "Tafsir",
+    "status": "Contoh pola — 1 unit dapat dibaca (QS Al-Fatihah 1:1-7 dan Al-Baqarah 2:1-5, 10 blok); kitab belum tamat, perkiraan utuh 120-160 unit",
+    "minutes": 25,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Tafsir Muqatil ibn Sulaiman (تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ) karya Abu al-Hasan Muqatil ibn Sulaiman al-Balkhi (wafat 150 H) adalah tafsir utuh tertua yang selamat sampai kepada kita: seluruh Al-Qur'an ayat demi ayat menurut urutan surah, glos ringkas, padanan kata dengan ayat lain, asbabun nuzul bernama, dan kisah israiliyat yang sangat banyak. Contoh pola katalog 225 ini baru memuat Unit 1, Al-Fatihah dan Al-Baqarah ayat 1-5, termasuk kisah Juday ibn Akhthab menghitung huruf muqaththa'ah; kitab belum tamat dan perkiraan utuhnya 120-160 unit dari 1.472 halaman edisi Ahmad Farid. PAGAR TEGAS ISRAILIYAT: kisah Bani Israil dalam kitab ini boleh diceritakan dan tidak mengapa (Shahih al-Bukhari 3461), tetapi ahli kitab tidak dibenarkan dan tidak didustakan membabi buta (Shahih al-Bukhari 4485); kisah yang tidak dibenarkan syariat kita bukan dalil akidah, bukan ramalan, dan bukan vonis atas Yahudi, Nasrani, atau siapa pun masa kini. Muqatil diperselisihkan muhadditsin dan dinyatakan terbuka: Yahya ibn Ma'in menilai hadisnya tidak berarti apa-apa, an-Nasa'i menyebutnya kadzdzab, al-Bukhari menyebutnya munkar al-hadits, Ibnu Hajar merangkum mereka mendustakannya, meninggalkannya, dan ia dituduh tajsim; asy-Syafi'i dinukil memuji kedudukannya dalam tafsir. Tuduhan tasybih dan mujassimah dicatat sebagai sejarah akidah, bukan takfir dan bukan fatwa proyek. Teks dasar edisi Ahmad Farid, Dar al-Kutub al-Ilmiyah, Beirut, 1424 H/2003 M, 3 jilid, teks Syamilah book 1905, dengan pembanding OpenITI 0150MuqatilIbnSulayman.TafsirMuqatil edisi Abdullah Mahmud Syahatah; aparat tahqiq modern kedua edisi tidak disalin. Harakat dilengkapi editorial proyek karena cetakan nyaris tanpa harakat, berlabel jujur dan belum ditinjau ahli bahasa; kolasi gambar cetakan dan naskah belum dilakukan. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 369,
+    "readUrl": "baca/tafsir-muqatil-ibn-sulaiman.html",
+    "readLabel": "Baca"
   }
 ];
 
