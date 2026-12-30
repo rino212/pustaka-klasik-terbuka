@@ -1,34 +1,181 @@
 {
-  "slug": "tafsir-muqatil-ibn-sulaiman",
-  "id": "tafsir-muqatil-ibn-sulaiman",
-  "title": "Tafsir Muqatil ibn Sulaiman",
-  "title_id": "Tafsir Muqatil ibn Sulaiman",
-  "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
-  "title_original": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
-  "author": "Muqatil ibn Sulaiman",
-  "author_name": "Muqatil ibn Sulaiman (wafat 150 H)",
-  "author_death": "wafat 150 H",
-  "collection": "Khazanah Islam",
-  "category": "Tafsir",
-  "section_label": "Unit",
-  "unit_numbering": "section",
-  "completed": false,
-  "status": "Contoh pola — 1 unit dapat dibaca (QS Al-Fatihah 1:1-7 dan Al-Baqarah 2:1-5, 10 blok); kitab belum tamat, perkiraan utuh 120-160 unit",
-  "description": "Tafsir Muqatil ibn Sulaiman (تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ) karya Abu al-Hasan Muqatil ibn Sulaiman al-Balkhi (wafat 150 H) adalah tafsir utuh tertua yang selamat sampai kepada kita: seluruh Al-Qur'an ayat demi ayat menurut urutan surah, glos ringkas, padanan kata dengan ayat lain, asbabun nuzul bernama, dan kisah israiliyat yang sangat banyak. Contoh pola katalog 225 ini baru memuat Unit 1, Al-Fatihah dan Al-Baqarah ayat 1-5, termasuk kisah Juday ibn Akhthab menghitung huruf muqaththa'ah; kitab belum tamat dan perkiraan utuhnya 120-160 unit dari 1.472 halaman edisi Ahmad Farid. PAGAR TEGAS ISRAILIYAT: kisah Bani Israil dalam kitab ini boleh diceritakan dan tidak mengapa (Shahih al-Bukhari 3461), tetapi ahli kitab tidak dibenarkan dan tidak didustakan membabi buta (Shahih al-Bukhari 4485); kisah yang tidak dibenarkan syariat kita bukan dalil akidah, bukan ramalan, dan bukan vonis atas Yahudi, Nasrani, atau siapa pun masa kini. Muqatil diperselisihkan muhadditsin dan dinyatakan terbuka: Yahya ibn Ma'in menilai hadisnya tidak berarti apa-apa, an-Nasa'i menyebutnya kadzdzab, al-Bukhari menyebutnya munkar al-hadits, Ibnu Hajar merangkum mereka mendustakannya, meninggalkannya, dan ia dituduh tajsim; asy-Syafi'i dinukil memuji kedudukannya dalam tafsir. Tuduhan tasybih dan mujassimah dicatat sebagai sejarah akidah, bukan takfir dan bukan fatwa proyek. Teks dasar edisi Ahmad Farid, Dar al-Kutub al-Ilmiyah, Beirut, 1424 H/2003 M, 3 jilid, teks Syamilah book 1905, dengan pembanding OpenITI 0150MuqatilIbnSulayman.TafsirMuqatil edisi Abdullah Mahmud Syahatah; aparat tahqiq modern kedua edisi tidak disalin. Harakat dilengkapi editorial proyek karena cetakan nyaris tanpa harakat, berlabel jujur dan belum ditinjau ahli bahasa; kolasi gambar cetakan dan naskah belum dilakukan. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan dan syarah menunggu keputusan proyek.",
-  "source_name": "Edisi Ahmad Farid, Dar al-Kutub al-Ilmiyah, Beirut, 1424 H/2003 M, 3 jilid, teks Syamilah book 1905; pembanding OpenITI 0150MuqatilIbnSulayman.TafsirMuqatil edisi Syahatah",
-  "source_url": "https://old.shamela.ws/rep.php/book/1905",
-  "source_reference": "Syamilah book 1905 (Ahmad Farid) dan book 23614 (Syahatah); OpenITI 0150MuqatilIbnSulayman.TafsirMuqatil Shamela-ara1 dan JK-ara1",
-  "rights_audit": "Matn abad ke-2 Hijriah domain publik; aparat tahqiq modern Ahmad Farid (2003) dan Abdullah Mahmud Syahatah (kajian 1968, cetak 2002) tidak disalin; harakat editorial proyek.",
-  "rights_status": "Matn Muqatil ibn Sulaiman (wafat 150 H) domain publik; aparat tahqiq modern tidak disalin; terjemahan dan syarah tulisan baru proyek.",
-  "quality_label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
-  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
-  "license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
-  "translation_license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
-  "fasals": [
-    {
-      "number": 1,
-      "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
-      "title_id": "Al-Fatihah dan Al-Baqarah"
-    }
-  ]
+ "slug": "tafsir-muqatil-ibn-sulaiman",
+ "id": "tafsir-muqatil-ibn-sulaiman",
+ "title": "Tafsir Muqatil ibn Sulaiman",
+ "title_id": "Tafsir Muqatil ibn Sulaiman",
+ "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+ "title_original": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+ "author": "Muqatil ibn Sulaiman",
+ "author_name": "Muqatil ibn Sulaiman (wafat 150 H)",
+ "author_death": "wafat 150 H",
+ "collection": "Khazanah Islam",
+ "category": "Tafsir",
+ "section_label": "Unit",
+ "unit_numbering": "section",
+ "completed": false,
+ "status": "Belum tamat — 22 unit dapat dibaca (QS Al-Fatihah 1:1 sampai Al-Baqarah 2:274); unit 23-246 paket lanjutan ditahan audit (terjemahan telegrafis klaster 24-31 dan 107-121, harakat salah sistematis sejak unit 35) wajib dikerjakan ulang sebelum naik",
+ "description": "Tafsir Muqatil ibn Sulaiman (تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ) karya Abu al-Hasan Muqatil ibn Sulaiman al-Balkhi (wafat 150 H) adalah tafsir utuh tertua yang selamat sampai kepada kita: seluruh Al-Qur'an ayat demi ayat menurut urutan surah, glos ringkas, padanan kata dengan ayat lain, asbabun nuzul bernama, dan kisah israiliyat yang sangat banyak. Katalog 225 ini memuat Unit 1-22, Al-Fatihah sampai Al-Baqarah ayat 274, termasuk kisah Juday ibn Akhthab menghitung huruf muqaththa'ah; kitab belum tamat. Paket lanjutan unit 23-246 sampai An-Nas sudah tiba tetapi ditahan audit: terjemahan telegrafis menghilangkan negasi pada klaster unit 24-31 dan 107-121 serta harakat salah sistematis sejak sekitar unit 35, wajib dikerjakan ulang sebelum naik; total paket 246 unit, bukan perkiraan awal 120-160. PAGAR TEGAS ISRAILIYAT: kisah Bani Israil dalam kitab ini boleh diceritakan dan tidak mengapa (Shahih al-Bukhari 3461), tetapi ahli kitab tidak dibenarkan dan tidak didustakan membabi buta (Shahih al-Bukhari 4485); kisah yang tidak dibenarkan syariat kita bukan dalil akidah, bukan ramalan, dan bukan vonis atas Yahudi, Nasrani, atau siapa pun masa kini. Muqatil diperselisihkan muhadditsin dan dinyatakan terbuka: Yahya ibn Ma'in menilai hadisnya tidak berarti apa-apa, an-Nasa'i menyebutnya kadzdzab, al-Bukhari menyebutnya munkar al-hadits, Ibnu Hajar merangkum mereka mendustakannya, meninggalkannya, dan ia dituduh tajsim; asy-Syafi'i dinukil memuji kedudukannya dalam tafsir. Tuduhan tasybih dan mujassimah dicatat sebagai sejarah akidah, bukan takfir dan bukan fatwa proyek. Teks dasar edisi Ahmad Farid, Dar al-Kutub al-Ilmiyah, Beirut, 1424 H/2003 M, 3 jilid, teks Syamilah book 1905, dengan pembanding OpenITI 0150MuqatilIbnSulayman.TafsirMuqatil edisi Abdullah Mahmud Syahatah; aparat tahqiq modern kedua edisi tidak disalin. Harakat dilengkapi editorial proyek karena cetakan nyaris tanpa harakat, berlabel jujur dan belum ditinjau ahli bahasa; kolasi gambar cetakan dan naskah belum dilakukan. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+ "source_name": "Edisi Ahmad Farid, Dar al-Kutub al-Ilmiyah, Beirut, 1424 H/2003 M, 3 jilid, teks Syamilah book 1905; pembanding OpenITI 0150MuqatilIbnSulayman.TafsirMuqatil edisi Syahatah",
+ "source_url": "https://old.shamela.ws/rep.php/book/1905",
+ "source_reference": "Syamilah book 1905 (Ahmad Farid) dan book 23614 (Syahatah); OpenITI 0150MuqatilIbnSulayman.TafsirMuqatil Shamela-ara1 dan JK-ara1",
+ "rights_audit": "Matn abad ke-2 Hijriah domain publik; aparat tahqiq modern Ahmad Farid (2003) dan Abdullah Mahmud Syahatah (kajian 1968, cetak 2002) tidak disalin; harakat editorial proyek.",
+ "rights_status": "Matn Muqatil ibn Sulaiman (wafat 150 H) domain publik; aparat tahqiq modern tidak disalin; terjemahan dan syarah tulisan baru proyek.",
+ "quality_label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+ "translation_license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+ "fasals": [
+  {
+   "number": 1,
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Fatihah dan Al-Baqarah"
+  },
+  {
+   "id": "MUQ-002",
+   "number": 2,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 6-24: cap atas hati, munafik, dua perumpamaan, dan tantangan Al-Quran (QS 2:6-24)"
+  },
+  {
+   "id": "MUQ-003",
+   "number": 3,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 25-37: surga, perumpamaan nyamuk, dan kisah Adam (QS 2:25-37)"
+  },
+  {
+   "id": "MUQ-004",
+   "number": 4,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 38-52: janji petunjuk, Bani Israil, dan anak sapi (QS 2:38-52)"
+  },
+  {
+   "id": "MUQ-005",
+   "number": 5,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 53-66: manna dan salwa, pintu kota, dan pelanggaran Sabtu (QS 2:53-66)"
+  },
+  {
+   "id": "MUQ-006",
+   "number": 6,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 67-79: sapi betina, hati sekeras batu, dan pengubahan kalam (QS 2:67-79)"
+  },
+  {
+   "id": "MUQ-007",
+   "number": 7,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 80-93: api beberapa hari, perjanjian, dan hati yang tertutup (QS 2:80-93)"
+  },
+  {
+   "id": "MUQ-008",
+   "number": 8,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 94-109: mengharapkan kematian, Jibril, sihir, dan nasakh (QS 2:94-109)"
+  },
+  {
+   "id": "MUQ-009",
+   "number": 9,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 110-128: surga bukan monopoli, wajah Allah, dan Ibrahim (QS 2:110-128)"
+  },
+  {
+   "id": "MUQ-010",
+   "number": 10,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 129-142: doa Ibrahim, agama Ibrahim, dan pengalihan kiblat (QS 2:129-142)"
+  },
+  {
+   "id": "MUQ-011",
+   "number": 11,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 143-154: umat pertengahan, kiblat Kaabah, dan syuhada (QS 2:143-154)"
+  },
+  {
+   "id": "MUQ-012",
+   "number": 12,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 155-177: ujian, Shafa-Marwah, tauhid, dan hakikat kebajikan (QS 2:155-177)"
+  },
+  {
+   "id": "MUQ-013",
+   "number": 13,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 178-188: qisas, wasiat, puasa Ramadan, dan harta batil (QS 2:178-188)"
+  },
+  {
+   "id": "MUQ-014",
+   "number": 14,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 189-196: hilal, perang terbatas, infak, dan haji-umrah (QS 2:189-196)"
+  },
+  {
+   "id": "MUQ-015",
+   "number": 15,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 197-207: bulan haji, bekal takwa, doa, dan menjual diri (QS 2:197-207)"
+  },
+  {
+   "id": "MUQ-016",
+   "number": 16,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 208-217: masuk Islam keseluruhan, ujian, infak, dan bulan haram (QS 2:208-217)"
+  },
+  {
+   "id": "MUQ-017",
+   "number": 17,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 218-225: rahmat, khamar-judi, yatim, nikah, haid, sumpah (QS 2:218-225)"
+  },
+  {
+   "id": "MUQ-018",
+   "number": 18,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 226-233: ila, idah, talak, khulu, rujuk, menyusui (QS 2:226-233)"
+  },
+  {
+   "id": "MUQ-019",
+   "number": 19,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 234-245: idah wafat, salat, yang keluar takut mati, pinjaman baik (QS 2:234-245)"
+  },
+  {
+   "id": "MUQ-020",
+   "number": 20,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 246-253: Thalut, tabut, sungai, Dawud dan Jalut (QS 2:246-253)"
+  },
+  {
+   "id": "MUQ-021",
+   "number": 21,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 254-260: infak, Ayat Kursi, la ikrah, Namrud, Uzair, Ibrahim (QS 2:254-260)"
+  },
+  {
+   "id": "MUQ-022",
+   "number": 22,
+   "status": "Dapat dibaca",
+   "title_arabic": "تَفْسِيرُ مُقَاتِلِ بْنِ سُلَيْمَانَ",
+   "title_id": "Al-Baqarah 261-274: perumpamaan infak, manna dan riya, yang baik, hikmah, fakir Shuffah (QS 2:261-274)"
+  }
+ ]
 }
