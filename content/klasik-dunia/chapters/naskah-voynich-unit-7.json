@@ -1,0 +1,387 @@
+{
+ "author_name": "Tidak diketahui",
+ "book_id": "naskah-voynich",
+ "book_slug": "naskah-voynich",
+ "collection": "Klasik Dunia",
+ "colophon": "Teks pendamping unit ini adalah Transkripsi EVA (belum terpecahkan) Tidak diketahui, Voynich Manuscript (Beinecke MS 408) (Farmasi f87r; Farmasi f87v; Farmasi f88r; Farmasi f88v; Farmasi f89r1; Farmasi f89r2; Farmasi f89v2; Farmasi f89v1; Farmasi f90r1; Farmasi f90r2; Farmasi f90v2; Farmasi f90v1; Farmasi f93r; Farmasi f93v; Farmasi f94r; Farmasi f94v; Farmasi f95r1; Farmasi f95r2; Farmasi f95v2; Farmasi f95v1; Farmasi f96r; Farmasi f96v; Farmasi f99r; Farmasi f99v; Farmasi f100r; Farmasi f100v; Farmasi f101r; Farmasi f101v; Farmasi f102r1; Farmasi f102r2; Farmasi f102v2; Farmasi f102v1); sumber: Naskah Voynich, Yale Beinecke MS 408 (perkamen 1404–1438), transkripsi EVA Takeshi Takahashi (IT2a-n.txt, IVTFF 2.0, voynich.nu). Naskah perkamen abad ke-15 ini sendiri bebas hak cipta, tetapi transkripsi EVA Takeshi Takahashi adalah karya penranskripsi modern yang lisensinya belum terverifikasi proyek dan dinyatakan sebagai cek terbuka; yang dihadirkan adalah transkripsinya per folio dari voynich.nu atas Yale Beinecke MS 408. Naskah ini BELUM TERPECAHKAN: tidak ada terjemahan yang dapat dibuat tanpa mengarang, jadi kolom Indonesia berisi penjelasan folio, bukan arti teks, dan tidak satu pun kata Voynichese diberi arti. Huruf EVA adalah kode bentuk lambang, bukan bunyi pasti. Kolasi fisik Beinecke MS 408 belum dilakukan; halaman Rosettes f85v–f86r dan marginalia Latin/Jerman f116v tidak termuat, sejumlah folio hilang, sehingga edisi ini dinyatakan BELUM SELESAI. PAGAR TEGAS KEJUJURAN ILMIAH: Naskah Voynich belum terpecahkan dan belum ada bacaan yang diterima konsensus ahli; penjelasan Indonesia di sini bukan terjemahan dan tidak mengarang arti kata, tanaman, penyakit, atau ramuan apa pun dari gambarnya. Setiap klaim pemecahan yang beredar — bahasa alami tersandi, singkatan, sampai hoaks — adalah hipotesis belum terbukti, bukan fakta, dan pembaca diajak membedakan apa yang sudah diketahui (perkamen, tinta, gambar, pola lambang) dari yang belum. Gambar tumbuhan dan figur biologisnya bukan panduan pengobatan, bukan resep, dan bukan nasihat kesehatan; jangan memakai tafsir gambar naskah ini untuk mengobati diri atau orang lain.",
+ "division_note": "Unit 7 dari 8 unit pengerjaan proyek (Farmasi f87r; Farmasi f87v; Farmasi f88r; Farmasi f88v; Farmasi f89r1; Farmasi f89r2; Farmasi f89v2; Farmasi f89v1; Farmasi f90r1; Farmasi f90r2; Farmasi f90v2; Farmasi f90v1; Farmasi f93r; Farmasi f93v; Farmasi f94r; Farmasi f94v; Farmasi f95r1; Farmasi f95r2; Farmasi f95v2; Farmasi f95v1; Farmasi f96r; Farmasi f96v; Farmasi f99r; Farmasi f99v; Farmasi f100r; Farmasi f100v; Farmasi f101r; Farmasi f101v; Farmasi f102r1; Farmasi f102r2; Farmasi f102v2; Farmasi f102v1): 32 paragraf sejajar 1:1 (VOY-7.001–VOY-7.032); pembagian 8 unit adalah pembagian pengerjaan proyek. Transkripsi EVA per folio f1r–f116r dalam 8 unit dengan penjelasan Indonesia, BUKAN terjemahan; folio hilang, halaman Rosettes f85v–f86r, dan marginalia f116v tidak termuat sehingga dinyatakan belum selesai.",
+ "done_key": "pkt-naskah-voynich-unit-7-done",
+ "glossary": [
+  {
+   "definition": "Sebutan untuk aksara dan bahasa tak dikenal Naskah Voynich; belum terpecahkan dan tidak diketahui bunyi maupun artinya.",
+   "term": "Voynichese"
+  },
+  {
+   "definition": "Sistem transkripsi modern yang memetakan glif Voynich ke huruf Latin agar dapat dianalisis komputer; bukan bukti bunyi asli glif tersebut.",
+   "term": "EVA (European Voynich Alphabet)"
+  },
+  {
+   "definition": "Dua pola statistik kata yang ditemukan Prescott Currier (1976); halaman-halaman naskah terbagi ke dalam ragam A atau B yang berkorelasi dengan tangan penulis.",
+   "term": "Bahasa Currier A dan B"
+  },
+  {
+   "definition": "Penggolongan tulisan tangan juru tulis; metadata transkripsi memberi kode $H, dan kajian paleografi modern membedakan beberapa tangan dalam naskah.",
+   "term": "Tangan (hand)"
+  },
+  {
+   "definition": "Satu lembar perkamen; r berarti recto (muka depan) dan v verso (muka belakang), misalnya f88r dan f88v.",
+   "term": "Folio"
+  },
+  {
+   "definition": "Tulisan pendek di dekat gambar, diduga menamai gambar itu; dalam transkripsi ditandai locus berhuruf L.",
+   "term": "Label"
+  },
+  {
+   "definition": "Wadah silindris mirip toples apotek abad pertengahan untuk menyimpan bahan obat; gambar serupa muncul dalam bagian Farmasi.",
+   "term": "Albarello"
+  },
+  {
+   "definition": "Tradisi buku bahan obat yang mendeskripsikan tumbuhan dan bahan lain beserta khasiatnya; kemiripan tata letak bagian Farmasi dengan tradisi ini adalah dugaan berdasarkan gambar.",
+   "term": "Materia medica"
+  }
+ ],
+ "id": "naskah-voynich-unit-7",
+ "id_number": 7,
+ "intro": "Unit ketujuh menyajikan bagian Farmasi, f87r sampai f102v1, sebanyak 32 folio yang bertahan. Gambarnya berubah dari tumbuhan utuh menjadi bagian-bagian tumbuhan, akar, dan wadah mirip toples apotek yang sebagian diberi label pendek, diiringi paragraf teks; karena itulah rentang ini diduga berkaitan dengan bahan dan penyimpanan obat. Sebagian besar folio berragam Currier A tangan 1, tetapi kelompok f94r–f95v1 berragam Currier B tangan 3, dan folio f91, f92, f97, serta f98 hilang dari naskah. Seperti seluruh naskah, teksnya belum terpecahkan: kolom Indonesia adalah penjelasan halaman, bukan terjemahan, dan tidak ada arti kata Voynichese yang dikarang dalam unit ini. PAGAR TEGAS KEJUJURAN ILMIAH: Naskah Voynich belum terpecahkan dan belum ada bacaan yang diterima konsensus ahli; penjelasan Indonesia di sini bukan terjemahan dan tidak mengarang arti kata, tanaman, penyakit, atau ramuan apa pun dari gambarnya. Setiap klaim pemecahan yang beredar — bahasa alami tersandi, singkatan, sampai hoaks — adalah hipotesis belum terbukti, bukan fakta, dan pembaca diajak membedakan apa yang sudah diketahui (perkamen, tinta, gambar, pola lambang) dari yang belum. Gambar tumbuhan dan figur biologisnya bukan panduan pengobatan, bukan resep, dan bukan nasihat kesehatan; jangan memakai tafsir gambar naskah ini untuk mengobati diri atau orang lain.",
+ "kicker_label": "Unit 7 — Farmasi (f87r–f102v): Bahan Obat, Wadah Apotek, dan Label",
+ "meta_description": "Naskah Voynich Unit 7 — Farmasi (f87r–f102v): Bahan Obat, Wadah Apotek, dan Label: teks pendamping Transkripsi EVA (belum terpecahkan) sejajar Indonesia, dengan pagar pembacaan yang dinyatakan terbuka.",
+ "mode_key": "pkt-naskah-voynich-mode",
+ "nav_label": "Unit 7 — Farmasi (f87r–f102v): Bahan Obat, Wadah Apotek, dan Label",
+ "number": 7,
+ "original_language": {
+  "code": "und",
+  "label": "Transkripsi EVA (belum terpecahkan)"
+ },
+ "page_slug": "naskah-voynich-unit-7",
+ "paragraphs": [
+  {
+   "english": "[f87r.1] <%>poalshsal.shocphor.ypchocpheosaiin.oteodal.saiin [f87r.2] dcheeckhos.chety.cthodal.yteodam.cpheckhy.syty [f87r.3] tchos.oteedy.ykeey.ctheody.keos.shee.kchey.saiidy [f87r.4] soraiin.qockhos.cheodor.ckheokey.chcthody.s.odar [f87r.5] daiin.ctheey.ckheckhy.cthody.chor.sal.dar.chor [f87r.6] tos.she.keodaiin.fcheos.sheo.so.shkeody.soraiin [f87r.7] yteeodal.chokeeody.shy.kol.sals.chekol [f87r.8] sol.sheor.ysaiin.chor.cheory.kchody [f87r.9] sor.shocthey.oteody.dchol.soraiin [f87r.10] sho.cthos.cheodal.ctheody.qoty<$> [f87r.11] <%>psheodshy.dal.shee.saldal.shol.aldy [f87r.12] ysheees.chetchy.teodar.otcheol.tockhy [f87r.13] keor.ckheey.shody.qoeeeety.schody.daiin [f87r.14] daiin.shol.cthey.okeol.cheor.okeeo.daiim [f87r.15] shos.cheol.cheos.ckhey.saiin.qockheol.daiin [f87r.16] yteeos.cheol.dcheeol<$>",
+   "id": "VOY-7.001",
+   "indonesian": "Folio f87r termasuk bagian Farmasi (f87r–f102v), yang gambarnya berupa bagian-bagian tumbuhan obat, akar, dan wadah mirip toples apotek, sebagian disertai label pendek. Transkripsi EVA Takahashi mencatat 16 baris di sini: 16 baris teks paragraf dan 0 baris label. Pola statistiknya digolongkan bahasa Currier A dan tangannya tangan 1 menurut metadata transkripsi. Folio ini membuka bagian Farmasi setelah lembar lipat kosmologi; teks mengalir sebagai paragraf tanpa label terpisah pada transkripsi ini. Penjelasan ini hanya mendeskripsikan halaman; teks Voynichese-nya sendiri belum dapat dibaca dan tidak diterjemahkan di sini.",
+   "section": "Farmasi f87r"
+  },
+  {
+   "english": "[f87v.1] <%>pcheey.daiin.cphodar.shody.dcheody.todor.ochepchody<->oldar [f87v.2] schey.ctheey.qocthsy.s<->dcheoky.scth [f87v.3] ycheockhy.okey.cthy<->yteeor.ctos [f87v.4] dcheecthey.cthosy<->ykeeor.oky [f87v.5] ycheey.keeo.sal.ckhy<->soiin.scheom [f87v.6] dcheos.shey.solchyd<->oteos.cthey [f87v.7] qotechoep.cheos.cthey<->qokeod.qokeog [f87v.8] shoeey.cthey.qo.cthodol<->yteodain.sheol [f87v.9] techol.qoscheody.otol<$> [f87v.10] <%>opcheey.cthhy.cpheckhy<->cheor.chepcheol [f87v.11] kchor.ol.cheeol.qokodal<->lseeey.keodam [f87v.12] ytcheo.qy.chos.ckheos.cheoy<->scheol.sal.dain [f87v.13] ksheol.qoar.cfhs.ykaiin<->saral.aiim.am [f87v.14] san.ainy.keol.dair.old<->aiin.atolg [f87v.15] yksho.qos<->arolor.or<->al.daraiinm [f87v.16] saiin.olcthr<$>",
+   "id": "VOY-7.002",
+   "indonesian": "Pada f87v, pembaca melihat ciri khas bagian Farmasi: gambar bahan obat dan wadah penyimpanan yang diiringi tulisan, bukan tumbuhan utuh seperti bagian herbal. Sumber transkripsi memuat 16 baris (16 paragraf, 0 label) untuk folio ini. Kode $L=A menandai ragam Currier A, sedangkan $H=1 menandai tangan penulis menurut penggolongan penyalin. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Arti kata-katanya tidak diketahui; yang dapat dilaporkan dengan jujur hanyalah bentuk, jumlah baris, dan konteks gambarnya.",
+   "section": "Farmasi f87v"
+  },
+  {
+   "english": "[f88r.1] otorchety [f88r.2] oral [f88r.3] orald [f88r.4] oldar [f88r.5] otoky [f88r.6] otaly [f88r.7] <%>dorsheoy.ctheol.qockhey.dory.sheor.sholfchor.dal.chckhod [f88r.8] sal.sheom.kol.chear.shekor.qokor.daiin.sar.raiin.oky.sam [f88r.9] oain.or.om.otam.okeom.cheeor.qokeody.dar.or.om.cheody [f88r.10] qokeol.cheol.saiin.cheos.cheol.doleeey.or.cheom.cheomam [f88r.11] yokeody.cheom.qoor.chees.ykeor.shy.sam<$> [f88r.12] otaldy [f88r.13] oram [f88r.14] dary [f88r.15] okol [f88r.16] sorory [f88r.17] otyda [f88r.18] <%>koaiphhy.cphol.orchor.pcheoly.otchol.oldy.sal.saly [f88r.19] dchey.chokol.daiin.qoekol.qoekol.qockhoy.okol.cheol [f88r.20] dsheol.qokeey.s.chy.saiin.chor.oteor.aiin.chosals [f88r.21] teol.chor.olsheody.qokeol.shoikhy.ol.sheeol.sheol.dg [f88r.22] ychey.okaiin.chol.cheor.ol.chorcholsal<$> [f88r.23] ofyskydal [f88r.24] otor.am [f88r.25] ofaldo [f88r.26] <%>poeeas.sheoky.olkeey.cthol.poldy.s<->okoldy [f88r.27] qokol.chol.qokol.qokol.chol.cheey.or.aiin.oldal [f88r.28] ykar.cheol.chol.chey.ckhey.s.or.shear.ar.alsy [f88r.29] kor.chey.qokol.cheol.chody.qokol.kchor.chol.dal [f88r.30] ykeeey.cheor.cheotey.cheol.qokeor.chetchy.ofal [f88r.31] dar.chear.chol.dol.qoekeor.cheom<$>",
+   "id": "VOY-7.003",
+   "indonesian": "Halaman f88r adalah satu dari 32 folio Farmasi yang bertahan dalam unit ini. Ilustrasinya mengikuti pola bagian ini — potongan tumbuhan, akar, dan/atau wadah apotek dengan tulisan di sekitarnya. Transkripsi mencatat 31 baris, terdiri atas 16 baris paragraf dan 15 baris label, dalam ragam Currier A oleh tangan 1. Halaman ini terkenal karena deretan wadah mirip toples apotek (albarello) dengan label-label pendek di sampingnya, pola yang membuat bagian ini disebut farmasi. Karena naskah belum terpecahkan, kolom Indonesia ini penjelasan kodikologis, bukan terjemahan isi folio tersebut.",
+   "section": "Farmasi f88r"
+  },
+  {
+   "english": "[f88v.1] okolyd [f88v.2] cheocthy [f88v.3] cpheor [f88v.4] otar.arody [f88v.5] otokol [f88v.6] <%>teodal.lkeo.cheor.soshckhy.sorshy<->aiin.cheokal.saldaiin [f88v.7] dshor.shor.qokeody.qokeo.lchey.chkeor.qokeey.daiin.qokeom [f88v.8] qoaiin.cheoy.olcheody.qoekeol.cho.chckhy.qoeey.key.cheokam [f88v.9] choeey.keeody.s.aiin.chody.okearcheol.archeey.rainal [f88v.10] dar.cheorol.chekol.daraly<$> [f88v.11] otoram [f88v.12] otory [f88v.13] cheosdy [f88v.14] okaiin [f88v.15] <%>kosholda.qotody.opykey.ol.daiin.qoteody.yfolaiin.oraiin [f88v.16] ysheod.sheo.sheody.qokeody.qoky.chees.cheody.qokeody.dal [f88v.17] qokeey.qokeoda.chor.oteody.qockhol.okol.cheedy.qokody [f88v.18] ykeeor.chockhy.otol.cheeol.cheody.qotody.soteol.chotam [f88v.19] odoiin.sheo.ol.qokeey.olaiin.cheody.chocthey.oteody.dy [f88v.20] sqokeo.daiin.cheody.oteol.cheockhy.chody<$> [f88v.21] <%>toairshy.oteeody.cpheody.ykchey.dam.cheor.chaly.korain [f88v.22] dairo.dain.ykeodain.dain.shedy.qoteo.lchdy.qokeor.ain [f88v.23] tol.keeodaiin.qoky.sheol.daiin.chees.aiin.chokar.daimd [f88v.24] daiin.sheor.sheedy.daiin.shoikhy.qokeody.doikhy.dair [f88v.25] ykeey.sheor.tos.checkhy.dain.cheos.cheockhy.raldy [f88v.26] saiin.choky.cheor.shy<$> [f88v.27] daramdal [f88v.28] otydary [f88v.29] otdordy [f88v.30] dararda",
+   "id": "VOY-7.004",
+   "indonesian": "Di f88v tulisan dan gambar farmasi saling mengisi ruang: label-label pendek, bila ada, tampak menamai gambar di dekatnya, dan paragraf mengalir di ruang yang tersisa. Jumlah barisnya 30 (17 paragraf, 13 label) menurut transkripsi EVA Takahashi. Metadata memberi bahasa Currier A dan tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Dugaan bahwa label adalah nama bahan tetap dugaan; belum ada pembacaan yang diterima untuk membuktikannya.",
+   "section": "Farmasi f88v"
+  },
+  {
+   "english": "[f89r1.1] okchshy [f89r1.2] qkol [f89r1.3] oldam [f89r1.4] otoldy [f89r1.5] ararchodaiin [f89r1.6] <%>qoar.shar.qopcholy.qokod.chepy.dar.sheey.okor.sheeos.oldain [f89r1.7] dshody.qocthy.chockhy.dal.chedy.qokeody.daldaiin.chodaiin.dal [f89r1.8] qokeol.chol.qodaiin.chol.cheody.qokechy.daiin.ctheody.dam [f89r1.9] yshor<->oiiin.daiin.qokeey.daiin.ckhol.qokain.cheamy [f89r1.10] tdain.s<->chol.cheoky<->cheody.qokar.dal.chor.ckhhy.daiin<$> [f89r1.11] ykyd [f89r1.12] chol.ches [f89r1.13] otorain [f89r1.14] okaiin.dan [f89r1.15] <%>tcheol.qoeair.sheol.qocphey.saiin.cheocphey.dal.darolm [f89r1.16] om.sheey.qokey.l.daiin.dal.chom.chekechy.chol.cheos.aiin.dy [f89r1.17] qeaiin.cheol.seey.qotey.qokeeol.daiin.ykeedy.daiin.dam [f89r1.18] dals.al.dal.cheody.dainaldy.al.daldal<$> [f89r1.19] <%>pshol.sheo.?oaithy.cheoepey.s.sheor.qokair.y.dam.daly [f89r1.20] daim.cheom.qoaikhy.air.cheody.ldain.dal.chom.chtaem [f89r1.21] taiin.dam.shoety.dal.qokchy.ykchdy.otcham.ol.rchs.aiin [f89r1.22] ysheeo.r.sheol.qockhedy.yty.sheody.qotol.chead.chey.dal [f89r1.23] dain.oteor.cheody.cheodain.daiin<->chodaiin<$> [f89r1.24] ykocfhy [f89r1.25] saldam [f89r1.26] sydarary [f89r1.27] ydcphdy",
+   "id": "VOY-7.005",
+   "indonesian": "Folio f89r1 memperlihatkan mengapa para peneliti menyebut rentang f87r–f102v bagian Farmasi: gambarnya mengarah ke bahan dan wadah obat, bukan ke langit atau tubuh manusia. Ada 27 baris tercatat, 14 di antaranya paragraf dan 13 label, dengan ragam Currier A serta tangan 1. Ini panel pertama lembar lipat besar; penomoran r1/r2/v2/v1 menunjukkan panel-panel satu lembar yang dilipat, bukan folio biasa yang hilang. Teksnya disajikan apa adanya dalam EVA agar pembaca melihat bukti primernya, sementara penjelasannya berhenti pada deskripsi yang dapat diverifikasi.",
+   "section": "Farmasi f89r1"
+  },
+  {
+   "english": "[f89r2.1] odory [f89r2.2] doly [f89r2.3] opchosam [f89r2.4] saloiin.sheol [f89r2.5] opcheor [f89r2.6] <%>qokcheody.cheodal.dair.cholkeedy.qokedy.cheyd.cheo.dal.qoair.shey.cphoeedol.deey.qockhey.choldy.daim [f89r2.7] chos.aiin.cheodal.daiin.chy.chedain.dolchsyckheol.daiin.choy.cheedy.tchodol.chor.choldy.chos.dol.okcheeg [f89r2.8] toy.daiin.daiin.daiin.ody.qokeey.cheoldy.qody.cheor.s.ain.daiin.oky.cheody.cheoky<$> [f89r2.9] otoldy [f89r2.10] okol.shol.dy [f89r2.11] opcharoiin [f89r2.12] <%>porechol.qoda.qoteol.oldaiin.otol.sheor.shor.ol.daiin.otchol.cheol<->otolfcho.dar.cho.lkeopol.oeeor.or [f89r2.13] daiin.olkey.okeol.okey<->okeeol.qoor.ol.chor.cheky.shol.daiiin.chol.cheol.kol.dam.olcheol.dol.cheol [f89r2.14] tos.ol.chor.ydaiin.chey.s.oiiin.chckhy.qokeol.okey.okeey.keey.coeky.qokol.okeey.dal.cheeody.ockhy [f89r2.15] ycheo.keeo.ckho.saiin.okeo.daiin.ockhy.s.ockhey.saiin.sheeky<$> [f89r2.16] korain.y [f89r2.17] sodar [f89r2.18] cheys [f89r2.19] cheody [f89r2.20] oforain [f89r2.21] okshd.chos [f89r2.22] <%>kolches.sheol.qokeoefy.sheey.opcheor.opcheol.shody.sholdy<->qokol.chey.oldy.sheodal.ytoldy [f89r2.23] daiin.cheok.okeol.daiin.dal.dair.qokeey.okeol.daiin.ykeody<->okeeeo.ees.cheey.ykeol.cheo.cheky [f89r2.24] yokeeol.cheol.qokeey.qokeol.chey.eeeokor.okeey.key.daiin<->qokeol.cheey.qokeey.saiin.oteos [f89r2.25] doiin.dal.sheol.s.aiin.qocheey.daiin.qokeeol.qokeody.chol.cheol<->ykeo.qo.qol.cheo.loiiin.daimom [f89r2.26] scheor.sy.sorcheey.dol.cheor.cheea.keeo.qokeey.daiin.ycheas.y<->okeey.keeokechy.cthey.daiin.dy [f89r2.27] qokol.cheor.okoiin.okeoy.qoeey.cheo.r.cheey.qokeol.cheal.s.aiin<->o.cheol.soiiin.dair.chey.daiin [f89r2.28] o.r.ain.or.ain.ol.daiin.qoaiin.ol.chkaiin.daiin.okar.s.air.yl.dairl<$> [f89r2.29] okain [f89r2.30] yorain [f89r2.31] ofakal [f89r2.32] otalsy [f89r2.33] ytarem [f89r2.34] otolarol",
+   "id": "VOY-7.006",
+   "indonesian": "Untuk f89r2, transkripsi EVA memberi 34 baris: 14 baris paragraf dan 20 baris label. Gambarnya sejalan dengan bagian Farmasi — bagian tumbuhan obat dan wadah mirip toples apotek, sebagian berlabel. Penggolongan Currier menempatkannya pada ragam A, dan metadata tangan menunjukkan tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Tidak satu pun kata di folio ini dapat diterjemahkan secara bertanggung jawab saat ini, jadi tidak ada arti yang dikarang untuknya.",
+   "section": "Farmasi f89r2"
+  },
+  {
+   "english": "[f89v2.1] choeesy [f89v2.2] okam [f89v2.3] darcheos [f89v2.4] chokaro [f89v2.5] sheol [f89v2.6] chokam [f89v2.7] <%>kosar.sheol.s.aiin.koiin.chtodaiin.pdan.choto.qofoiin.dy.qopdol.doiir.ofaiin.ol.cfheol.dam [f89v2.8] daiin.ykodair.okor.chear<->oteee.eeckhy.s.aiin.ckhey.otaiin.okar.dain.okol.al.chor.dar [f89v2.9] yched.okeey.qoeol.daiin<->chor.chor.cheos.qol.eeeey.dal.chody.cheor.chey.qoaiin.chody [f89v2.10] dair.or.cheol.chom<->qol.cheo.lcheo.lor.cheo.daiin.chkam<$> [f89v2.11] okory [f89v2.12] otair.chody [f89v2.13] dydariin [f89v2.14] opcheedoy [f89v2.15] <%>sor.oairar.sheety<->chod.s.kory.ochar.eair.sheotain.ytodaiin [f89v2.16] octhos.okaiir.okeos<->dar.s.?ain.ykeody.dar.okal.dal.doral.dar.am [f89v2.17] y?eo.qokeeol.chey.sair<->dam.??yfor.opodaiin.dam.sary.qodam.yteos.aiin [f89v2.18] qokor.chor.cthy.daiin<->chos.?eey.dar.aiin.choeees.okar.chcthy.darams<$> [f89v2.19] <%>toar.qokeeody.doefshey<->dairy.sheos.psheoepoain.dain.qekor.ykeor.otol.sheey.daldaiin [f89v2.20] dol.dair.chey.okaiin.shy<->daiir.odor.sheos.aiin.daikeody.qokorar.sheody.qoko.ltcheody.otal [f89v2.21] dar.qockhy.qokal.okeoy<->cho???.daiin.odaiin.ykeoda.okols.sheey.keeody.daiin.qokos.okeom [f89v2.22] ockhody.daiin.ykam.s<->chty.chy.cthey.dairair.chool.loy.dair.cheodaiin<$> [f89v2.23] opaloiiry [f89v2.24] otaram [f89v2.25] chtody [f89v2.26] ?ds??o [f89v2.27] rady [f89v2.28] dareky",
+   "id": "VOY-7.007",
+   "indonesian": "Halaman f89v2 perlu dibaca sebagai artefak, bukan sebagai teks yang sudah dipahami: gambar bahan obat dan wadah, tulisan yang rapat, dan label pendek membentuk satu kesatuan visual. Baris tercatat 28 (12 paragraf, 16 label), ragamnya Currier A, tangannya tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Penjelasan Indonesia di sini membantu pembaca menavigasi halaman itu tanpa berpura-pura mengetahui bunyi atau makna Voynichese-nya.",
+   "section": "Farmasi f89v2"
+  },
+  {
+   "english": "[f89v1.1] okoraldy [f89v1.2] otoikhy [f89v1.3] otchar [f89v1.4] darshody [f89v1.5] <%>koldal.sfal.cfhoy.ofcheol.opolsy.daiin.qopol.oldaiin.octhody [f89v1.6] dor.sheey.qokol.cheol.cthody.qockhy.dain.yteey.otar.cthol [f89v1.7] qokey.daiin.cheey.cthody.qoor.sheor.sol.chor.cheor.ory [f89v1.8] shockhey.orarol.cheoky.qoy.chodair.choky.daiin.otar.okar [f89v1.9] tocheo.cthor.okol.chekaiin.os.aiin.ol.cheokchey.qokoiiin.dan [f89v1.10] tor.sheor.cheor.cthey.qokol.daiin.chekal.dal.s.chear.qotam [f89v1.11] osheokaiin.sain.ol.shodain.qokar.ain.chekal.daiin.dar [f89v1.12] qokar.odaiin<$> [f89v1.13] <%>tosheo.fcheody.shekey.orshos.oiir.cphey.qokeody.cheody.dal.dy [f89v1.14] ykeey.ykeey.odal.shoky.okol.chody.okoaiin.dal.chdy.dal.daldy [f89v1.15] dcheocy.daiin.cthol.daiin.daldy.okeor.ytey.keor.cheyty.ochy [f89v1.16] qokaiin.ykchol.qockhy.okalda.otal.dal.chodar.okaiin.dalg [f89v1.17] sal.shol.ykol.dar.am.shol.ckhy.dolchoy.dalshdy.okeol.dydchy [f89v1.18] qokol.cheol.qokol.dal.chol.dam.qoeey.saiin.ols.chokaiin [f89v1.19] sar.a.daiin.ckhey.qotchy.okol.ycheo.cthody.okol.olkeeycthy [f89v1.20] sol.chey.okchol.sair.daiin.okal.choldy<$> [f89v1.21] koeeorain [f89v1.22] otor.chos [f89v1.23] opol.olaiin [f89v1.24] opal.daiin",
+   "id": "VOY-7.008",
+   "indonesian": "Pada folio f89v1, bagian Farmasi menampilkan campuran teks berjalan dan penanda gambar yang menjadi ciri rentang ini. Transkripsi Takahashi mencatat 24 baris — 16 paragraf dan 8 label — dalam bahasa Currier A oleh tangan 1. Panel terakhir lembar lipat f89; urutan panel dalam transkripsi mengikuti susunan fisik lembar lipatnya. Setiap klaim tentang isi folio ini, misalnya bahan obat tertentu, akan melampaui bukti; yang kokoh hanyalah deskripsi fisik dan statistik transkripsinya.",
+   "section": "Farmasi f89v1"
+  },
+  {
+   "english": "[f90r1.1] <%>poleeol.qokeol.qokchod.chody.cthom [f90r1.2] yshol.tor.sheor.qotchor.qoky.darala [f90r1.3] dair.shkeeo.s.sary.okor.ykarshy.lkaldy [f90r1.4] tol.chor.chodaiin.chocfhor.qokchor.chockhy<->okchod.qofchol [f90r1.5] ytor.ckhy.lpychol.sho.ol.okachey.s.sheom.keol.dchy.dasady [f90r1.6] tol.otchol.shorydar.qokeos.okeoschso.chol.ytod.qokeor.dolshy [f90r1.7] dol.chos.qocthy.qokcho.shko.qokol.oteey.chofy.ykeody.qokod [f90r1.8] kor.sheol.qodar.oko.ykeey.qokeey.qodar.qokeed.s.choky [f90r1.9] ykodar.qoekchy.seokol.okom<$>",
+   "id": "VOY-7.009",
+   "indonesian": "Folio f90r1 termasuk bagian Farmasi (f87r–f102v), yang gambarnya berupa bagian-bagian tumbuhan obat, akar, dan wadah mirip toples apotek, sebagian disertai label pendek. Transkripsi EVA Takahashi mencatat 9 baris di sini: 9 baris teks paragraf dan 0 baris label. Pola statistiknya digolongkan bahasa Currier A dan tangannya tangan 1 menurut metadata transkripsi. Awal lembar lipat lain yang lebih kecil teksnya; gambar bagian tumbuhan mendominasi ruang halaman. Penjelasan ini hanya mendeskripsikan halaman; teks Voynichese-nya sendiri belum dapat dibaca dan tidak diterjemahkan di sini.",
+   "section": "Farmasi f90r1"
+  },
+  {
+   "english": "[f90r2.1] <%>toealchs.shokol.sheo.qoekeey<->soeeol.qoteody [f90r2.2] saiin.ckheo.saiin.qockhey.s.ykeeody<->s.cheey.chor.ckhs [f90r2.3] dsheeor.qokeod.qokeo.chol.ol.okal<->saiin.ctheo.s.ar [f90r2.4] al.s.ain.cheo.ro.sokeey.qokeeos<->al.aral.oys [f90r2.5] ychor.ckhor.qoeeor.okaiin.dom<->ol.cheo.ro.daiin [f90r2.6] daiin.qokor.okoiin.daiin<$>",
+   "id": "VOY-7.010",
+   "indonesian": "Pada f90r2, pembaca melihat ciri khas bagian Farmasi: gambar bahan obat dan wadah penyimpanan yang diiringi tulisan, bukan tumbuhan utuh seperti bagian herbal. Sumber transkripsi memuat 6 baris (6 paragraf, 0 label) untuk folio ini. Kode $L=A menandai ragam Currier A, sedangkan $H=1 menandai tangan penulis menurut penggolongan penyalin. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Arti kata-katanya tidak diketahui; yang dapat dilaporkan dengan jujur hanyalah bentuk, jumlah baris, dan konteks gambarnya.",
+   "section": "Farmasi f90r2"
+  },
+  {
+   "english": "[f90v2.1] <%>cphdaithy.qocfhey.opol.raiin.ofchedol.rs<->shese.shodaiin.sheos [f90v2.2] podchey.ctheod.ikheeos.cheey.ykeey.s.oes<->qokoor.s.oin.sam [f90v2.3] saiin.sheom.sheey.keeos.ol.cheeor.chy<->shy.tchody.okeeom [f90v2.4] tchos.oteey.saiin.okeeey<$> [f90v2.5] <%>tcheody.cpheol.qoar.cheol.chos.olols<->dshcheal.sheol.qodar [f90v2.6] sal.sheol.shey.qokeey.qokeol.cheody.s<->ykeeol.dar.chody.y [f90v2.7] shey.s.sheeyl.sheol.sheody.tol.sheocty<->oteey.chodar.choy [f90v2.8] teeos.qkeody.qokchy.oteeol.dain<$>",
+   "id": "VOY-7.011",
+   "indonesian": "Halaman f90v2 adalah satu dari 32 folio Farmasi yang bertahan dalam unit ini. Ilustrasinya mengikuti pola bagian ini — potongan tumbuhan, akar, dan/atau wadah apotek dengan tulisan di sekitarnya. Transkripsi mencatat 8 baris, terdiri atas 8 baris paragraf dan 0 baris label, dalam ragam Currier A oleh tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Karena naskah belum terpecahkan, kolom Indonesia ini penjelasan kodikologis, bukan terjemahan isi folio tersebut.",
+   "section": "Farmasi f90v2"
+  },
+  {
+   "english": "[f90v1.1] <%>pcheor.chodar.oleees.chepy.shol<->shckhey<->otol.shey<->cheor.cheokeey [f90v1.2] tshor.olsheod.qodaiin.qokeeor.sy<->or.aiin<->ykeeol<->octheody.cthchy [f90v1.3] doiin.shody.cfheos.qockhy.chol.ol<->s.als<->sol<->yteey.or.cheeytey [f90v1.4] kos.sheor.chockhor.qekeody.cheody<->sy<->s<->olcheey.cthey.qoky [f90v1.5] dcheey.keey.keeey.cthey.yty.okeeody<->sy<->olcheey.she.qokeas [f90v1.6] shctheo.ror.sheolol.kaiin<$> [f90v1.7] <%>ksheodal.sheody.qocheoty.shokol.qokeshs<->yteody.etodaithey [f90v1.8] daiin.okeeey.cheo.qotecheor.cthodaim.s<->cheol.chol.okeam [f90v1.9] sheor.ol.qokeeoky.okeeol.okeeodaiin.ytol<->s.or.ariin.aiin [f90v1.10] ykeeor.cheos.qkhey.cheos.oteol.okechod<->oeey.keeos.aiiin [f90v1.11] deeocthey.keeeol.sheol.stsheol.daiin<$>",
+   "id": "VOY-7.012",
+   "indonesian": "Di f90v1 tulisan dan gambar farmasi saling mengisi ruang: label-label pendek, bila ada, tampak menamai gambar di dekatnya, dan paragraf mengalir di ruang yang tersisa. Jumlah barisnya 11 (11 paragraf, 0 label) menurut transkripsi EVA Takahashi. Metadata memberi bahasa Currier A dan tangan 1. Panel penutup lembar lipat f90; sesudah folio ini nomor melompat karena f91 dan f92 tidak ada dalam naskah yang bertahan. Dugaan bahwa label adalah nama bahan tetap dugaan; belum ada pembacaan yang diterima untuk membuktikannya.",
+   "section": "Farmasi f90v1"
+  },
+  {
+   "english": "[f93r.1] <%>kodshol.otolsheeos.octhodaly.opalefom.oepchksheey.qotodain.s.oar [f93r.2] ycham.s.chol.chotom.cthodar.sheo.s.oteodal.s<->ofchoshy.cthoshol [f93r.3] dsho.dal.dalody.ytchchy.dam.chody.dal.ol<->schodchy.qotchd [f93r.4] sol.shotol.qokchodal.shody.chotols<->otol.ykchdg [f93r.5] ol.chody.cfhol.dol.qokol.otodar<->chodain [f93r.6] tor.otor.s.cho.s.chol.sheoees [f93r.7] shor.shol.ody.cheodaiin.s [f93r.8] lor.sheeody.chodaiin.sodar [f93r.9] shodam.okcheody.ctho.ckhol [f93r.10] ychor.chey.keol.cheol.ckhody [f93r.11] okeol.oteol.sodal.sheo.al.sal [f93r.12] qokor.shey.okcheor.sheedom [f93r.13] shodaiin.qotchy.kchol.s [f93r.14] ychey.ckhos.okcheod.chs [f93r.15] ochol.shodal.dol.cheodam [f93r.16] choshy.qokor.chckhs [f93r.17] tcheo.l.cho.lch.cthody [f93r.18] olkees.shodaiin.shody [f93r.19] tchor.shol.s.sheoky [f93r.20] ychockhy.cthol.osos [f93r.21] dol.shol.daiin.shcthy [f93r.22] kchor.cthy.chokal.daiin [f93r.23] oain.okor.shody.teols [f93r.24] ychocthy.chotey.teeys [f93r.25] ysaiin.chotar.shody [f93r.26] ocheodaiin.tchos.sor [f93r.27] qokor.cheo.los.ckheody [f93r.28] ychor.odol.cho.daiin.s [f93r.29] dain.ckcho.ctho.cthosm [f93r.30] shodaiin.qokcho.cthol [f93r.31] ol.chol.cthol.olchod [f93r.32] dol.chokal.schos<$>",
+   "id": "VOY-7.013",
+   "indonesian": "Folio f93r memperlihatkan mengapa para peneliti menyebut rentang f87r–f102v bagian Farmasi: gambarnya mengarah ke bahan dan wadah obat, bukan ke langit atau tubuh manusia. Ada 32 baris tercatat, 32 di antaranya paragraf dan 0 label, dengan ragam Currier A serta tangan 1. Sesudah celah f91–f92 yang hilang, teks kembali padat dengan 32 baris paragraf; lompatan nomor itu kerusakan naskah, bukan pilihan penyunting. Teksnya disajikan apa adanya dalam EVA agar pembaca melihat bukti primernya, sementara penjelasannya berhenti pada deskripsi yang dapat diverifikasi.",
+   "section": "Farmasi f93r"
+  },
+  {
+   "english": "[f93v.1] <%>possheody.qoteeo.qoshocphy.opchody.opor<->opchy<->otchdal.or.shodaiin [f93v.2] yteeody.qotody.qotchol.qocthody.ytey<->oky<->daiin<->dar.cthog [f93v.3] dchos.chody.qockhol.oky.cheodaiin.oty<->daiin<->otal<->dair.okol [f93v.4] sol.shol.shdchy.qokchol.qokchody.chol<->chol<->cty<->ykchy.dar [f93v.5] tshoky.cthody.qotchol.ckhol.dchog.s<->olo<->oteoc<->chodaiindy [f93v.6] ytch?l.ckhol.qochoithy.ctha.chkeey.cthody.s<->dar.sheqokam [f93v.7] oees.ckheody.okcheey.koldy.tchodaiin.ctheos<->shodain.qokeeam [f93v.8] dcho.chody.teol.sheol.cheeoldair.okchey.cthey<->dsheog.okeey.damo [f93v.9] odeeeeodl.cheodar.oksho.chody.okchey.cthol.oly<->ytchol.sar.dar [f93v.10] ychol.chs.ckhy.scheeol<$>",
+   "id": "VOY-7.014",
+   "indonesian": "Untuk f93v, transkripsi EVA memberi 10 baris: 10 baris paragraf dan 0 baris label. Gambarnya sejalan dengan bagian Farmasi — bagian tumbuhan obat dan wadah mirip toples apotek, sebagian berlabel. Penggolongan Currier menempatkannya pada ragam A, dan metadata tangan menunjukkan tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Tidak satu pun kata di folio ini dapat diterjemahkan secara bertanggung jawab saat ini, jadi tidak ada arti yang dikarang untuknya.",
+   "section": "Farmasi f93v"
+  },
+  {
+   "english": "[f94r.1] <%>tchedy.opaiis.chedaiin.dsheedy.qopchedal.keo.daiin.otalaiin.oar [f94r.2] dor.cheody.okaiin.odor.okal.okair.oky.daiis.qotar.okar.olaiin [f94r.3] todal.cholky.qokal.shdy.qoky.otody.qokol.chey.qokair.opary [f94r.4] shor.olkeedy.olkchdy.cheedy.kalchdy.ched.aiin.or.chol.kar.am [f94r.5] daiin.chekar.olkaiin.olkeody.ykaiin.otain.dar.okeedy.ykaro [f94r.6] saiin.choky.qotchdy.otaly.chedy.dal.dy.chckhaiin.chk.qof [f94r.7] pchedar.or.aiin.cheor.kas.or.als<->oxockhey.olkain.am [f94r.8] yty.qokaiin.ykal.chdy.qoky<->osain.chy.kaedy.dam<$> [f94r.9] <%>otar.chdy.dytchdy<$>",
+   "id": "VOY-7.015",
+   "indonesian": "Halaman f94r perlu dibaca sebagai artefak, bukan sebagai teks yang sudah dipahami: gambar bahan obat dan wadah, tulisan yang rapat, dan label pendek membentuk satu kesatuan visual. Baris tercatat 9 (9 paragraf, 0 label), ragamnya Currier B, tangannya tangan 3. Di sini pola statistik berubah ke bahasa Currier B dengan tangan 3, sisipan yang menunjukkan bagian Farmasi tidak ditulis satu tangan atau satu ragam saja. Penjelasan Indonesia di sini membantu pembaca menavigasi halaman itu tanpa berpura-pura mengetahui bunyi atau makna Voynichese-nya.",
+   "section": "Farmasi f94r"
+  },
+  {
+   "english": "[f94v.1] <%>tshedy.chedar.char.qokchedy.okal.dar<->opchaikhy.oteedan [f94v.2] ol.teedy.oteey.qekeey.oteey.teedal<->ykeedy.qotar.ain [f94v.3] yshedy.chdaiin.otedy.sdal.tam.dy<->eedy.qokeey.tam [f94v.4] dchdy.otar.otchy.kedy.qokchdy.ol<->okchy<$> [f94v.5] <%>tedain.chedy.qokshd.okchdy.qokeal<->chorchor.tchor.am [f94v.6] ycheeo.lkeol.otor.opchdy.qotar.aral<->otor.otchy.tody.oty [f94v.7] toky.shey.qokaiin<$> [f94v.8] <%>pchedaiin.sheocthy.daiin.cphedy.pchd<->oteey.qotchy.par.ar [f94v.9] ytar.okedy.okeedy.qokshey.otaiin.y<->ypchdair.ol.s.aiin.oly [f94v.10] ol.air.cheey.okchaiin.shy.tar.ar.aiin<->otody.qodar.oteey.dar [f94v.11] todaiin.shcthhy.qokar.chetaiin.chdy<->ykol.qoky.or.eedy.oky [f94v.12] daiin.chcthy.chdy.chckhy.okaiin<$>",
+   "id": "VOY-7.016",
+   "indonesian": "Pada folio f94v, bagian Farmasi menampilkan campuran teks berjalan dan penanda gambar yang menjadi ciri rentang ini. Transkripsi Takahashi mencatat 12 baris — 12 paragraf dan 0 label — dalam bahasa Currier B oleh tangan 3. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Setiap klaim tentang isi folio ini, misalnya bahan obat tertentu, akan melampaui bukti; yang kokoh hanyalah deskripsi fisik dan statistik transkripsinya.",
+   "section": "Farmasi f94v"
+  },
+  {
+   "english": "[f95r1.1] <%>kshdor.chepchdy.ofaiin.ol.oldaiin.opshol.qokaiin.oty.odain [f95r1.2] ol.chdy.chdy.qokaiin.shdy.qokaiin.chdy.kol.chdy.qoty.oky.dan [f95r1.3] teodaiin.oekeey.qokees.ody.chekaiin.chekaiin.chky.chaiin [f95r1.4] ycheey.ky.olkain.chey.kain.cholky.chedy.qokaiin.chy.kaiin.ly [f95r1.5] ytar.chedy.todain.qoky.shdaly<$> [f95r1.6] <%>tchdor.or.chekchdy.qokar.chcthy.qotchdy.lshedy.qoky.qofain.dy [f95r1.7] ykchedy.sheky.chekar.chdain.chdaiin.okar.chetchdy.chdy.chkam [f95r1.8] olkor.chdaiin.chol.kaiin.qokeedy.qoky.chedy.lchedy.chedy.alod [f95r1.9] tchdy.tchor.chol.tar.chdy.okol.ykoldy.olkeedy.qotaiin.or [f95r1.10] daiin.chckhy.okaiin.chckhy.daiin.ykedy.epaiin.okaraiin.ls [f95r1.11] ykaiin.or.chdy.chekain.ol.dar.ykar.olkeey.ldar.chckhal<$>",
+   "id": "VOY-7.017",
+   "indonesian": "Folio f95r1 termasuk bagian Farmasi (f87r–f102v), yang gambarnya berupa bagian-bagian tumbuhan obat, akar, dan wadah mirip toples apotek, sebagian disertai label pendek. Transkripsi EVA Takahashi mencatat 11 baris di sini: 11 baris teks paragraf dan 0 baris label. Pola statistiknya digolongkan bahasa Currier B dan tangannya tangan 3 menurut metadata transkripsi. Panel lembar lipat dalam kelompok Currier B; teksnya pendek-pendek mengelilingi gambar tumbuhan. Penjelasan ini hanya mendeskripsikan halaman; teks Voynichese-nya sendiri belum dapat dibaca dan tidak diterjemahkan di sini.",
+   "section": "Farmasi f95r1"
+  },
+  {
+   "english": "[f95r2.1] <%>kshedy.or.chdy.dalfchy.qodaiin.chckhyfchy.daraiin.dalal [f95r2.2] daiin.shody.chkain.chol.chckhy.otain.oty.oteedy.kar.okam [f95r2.3] todaiin.chor.chckhy.qokol.chkar.ol.otaiin.ofar.okain.aram [f95r2.4] daiin.shody.tor.or.okain.chckhey<$> [f95r2.5] <%>tshod.qokal.ody.chcfhol.okal.chedy.dalshdy.qopchdy.kary [f95r2.6] y.olkor.ol.shol.qotar.chdy.chdy.qokar.okar.qokar.odaly [f95r2.7] dshedy.otol.qokal.dol.or.eeedy.okeesy.okedyted.otam [f95r2.8] tedy.kaiin.ycheol.okal.chedy.shdy.qokchdy.otar.chctham [f95r2.9] poiin.okar.qokol.shsdy.okor.chdaiin.olky<$>",
+   "id": "VOY-7.018",
+   "indonesian": "Pada f95r2, pembaca melihat ciri khas bagian Farmasi: gambar bahan obat dan wadah penyimpanan yang diiringi tulisan, bukan tumbuhan utuh seperti bagian herbal. Sumber transkripsi memuat 9 baris (9 paragraf, 0 label) untuk folio ini. Kode $L=B menandai ragam Currier B, sedangkan $H=3 menandai tangan penulis menurut penggolongan penyalin. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Arti kata-katanya tidak diketahui; yang dapat dilaporkan dengan jujur hanyalah bentuk, jumlah baris, dan konteks gambarnya.",
+   "section": "Farmasi f95r2"
+  },
+  {
+   "english": "[f95v2.1] <%>tchody.podar.shody.qofaiin.ofchdy.otedy.qotedaiin.shor.olsain [f95v2.2] sol.shedy.qotchey.olor.chdy.ty.olor.okody.chody.qotaiin.ykaipy [f95v2.3] arcsy.taiin.shekain.okar.or.aiin.chckhy.okal.otain.okal.ody [f95v2.4] daiin.olkain.qokan.shar.shekydy.dain.alkain<->okal.aiin.s [f95v2.5] tar.fcheey.shos.aiin.okar.olkaiin.otalain<->okaiin.ar [f95v2.6] dain.ykaly.chals<->shedain.olaiin.y<->okain.ldy [f95v2.7] qokeey.dar.chdy.kain<->ytasal.otain<$>",
+   "id": "VOY-7.019",
+   "indonesian": "Halaman f95v2 adalah satu dari 32 folio Farmasi yang bertahan dalam unit ini. Ilustrasinya mengikuti pola bagian ini — potongan tumbuhan, akar, dan/atau wadah apotek dengan tulisan di sekitarnya. Transkripsi mencatat 7 baris, terdiri atas 7 baris paragraf dan 0 baris label, dalam ragam Currier B oleh tangan 3. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Karena naskah belum terpecahkan, kolom Indonesia ini penjelasan kodikologis, bukan terjemahan isi folio tersebut.",
+   "section": "Farmasi f95v2"
+  },
+  {
+   "english": "[f95v1.1] <%>tolteedy.cthoepain.oekshy.qofchdaiin.shoyfar.okshy.okain.ar.alfshed [f95v1.2] okshy.tshor.qoksh.qokain.otar.oty.qokedy.otal.ytchdy.qokar.am [f95v1.3] tchody.qokaiin.ychar.okain.sheody.chedy.chcthy.kedy.ety.dain.al [f95v1.4] tchedy.qokal.oty.shekshey.otaldy.okshey.ytshedy.akarar.yty.chdy [f95v1.5] otal.shedy.odaiin.chey<$> [f95v1.6] <%>tshdol.qokshy.dchdy.shedy.dkshey.chefar.otchdy.ol.shedar.chdam [f95v1.7] dshey.kain.qokar.oltar.chy.tar.otar.chdy.kchdy.dolkain.otardy [f95v1.8] dchody.sheos.qodaiin.fchodaiin.chtal.dar.okedy.okchedy<$> [f95v1.9] <%>tshey.taiin.ol.kshol.kshed.qokeeod.raiin.qokeey.qoko.skchdy [f95v1.10] sain.sheyk.chody.kchedaiin.chedaiin.otain.daiin<$> [f95v1.11] <%>pshedar.shedy.kshedy.qotches.or.aiin.shekain.otain.tshes.qokain [f95v1.12] sho.tshey.s.aiin.ody.olkchdy.qotaiin.shcthy.dolkchy.tchdaiin.dal [f95v1.13] lshee.qodain.okaiin.otody.chcthy<$>",
+   "id": "VOY-7.020",
+   "indonesian": "Di f95v1 tulisan dan gambar farmasi saling mengisi ruang: label-label pendek, bila ada, tampak menamai gambar di dekatnya, dan paragraf mengalir di ruang yang tersisa. Jumlah barisnya 13 (13 paragraf, 0 label) menurut transkripsi EVA Takahashi. Metadata memberi bahasa Currier B dan tangan 3. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Dugaan bahwa label adalah nama bahan tetap dugaan; belum ada pembacaan yang diterima untuk membuktikannya.",
+   "section": "Farmasi f95v1"
+  },
+  {
+   "english": "[f96r.1] <%>tor.cheeor.ckheos.olsheeosol.cpheol.cpheor.chodar [f96r.2] ytol.oteeor.sheol.oteey.qokeody.qokeeody.cthey [f96r.3] toaiin.ctheodal.chos.ckheody.keody.chodol.oty [f96r.4] or.chor.chkchol.chokchor.s.or.sheockhy.choly [f96r.5] daiin.chodaiin.cthey.tol.sheor.qokeol.okol [f96r.6] lor.ckheey.chol.cholody.cheol.ctheor.sor [f96r.7] oiir.or.ckhor.chkey.ckhocthy.or.chockhy [f96r.8] ykeor.secheeol.sheol.qokeeey.chol.daiin<$> [f96r.9] <%>todar.sheo.cthody.shokocfhy.chopcho.dory [f96r.10] otcho.dol.shocthody.shockhy.otchodor.chocty [f96r.11] teol.cheody.shodol.qokchod<->s<->aiin<->chokey [f96r.12] dcheor<->cheol<->cheodain.ol<->dy<->d<->chs<->archeody [f96r.13] oteeo.dsho.qotchos<$>",
+   "id": "VOY-7.021",
+   "indonesian": "Folio f96r memperlihatkan mengapa para peneliti menyebut rentang f87r–f102v bagian Farmasi: gambarnya mengarah ke bahan dan wadah obat, bukan ke langit atau tubuh manusia. Ada 13 baris tercatat, 13 di antaranya paragraf dan 0 label, dengan ragam Currier A serta tangan 1. Pola kembali ke Currier A tangan 1, memperlihatkan pergantian ragam dan tangan di tengah bagian yang sama. Teksnya disajikan apa adanya dalam EVA agar pembaca melihat bukti primernya, sementara penjelasannya berhenti pada deskripsi yang dapat diverifikasi.",
+   "section": "Farmasi f96r"
+  },
+  {
+   "english": "[f96v.1] <%>psheoas.sheeor.qoepsheody.odar.ocpheo<->opar.ysarasod [f96v.2] ytear.yteor.olcheey.dteodoiin<->saro<->qoches.ycheom [f96v.3] dcheoteos.cpheos.sor.chcthosy<->cth<->ytchey.daiin [f96v.4] dsheos.sheey.teo.cthy.ctheodody [f96v.5] tockhy.cthey.ckheeody.ar.cheykey [f96v.6] yteeody.teodar.alchey.sy [f96v.7] sheodal.chor.ory.ctol [f96v.8] ycheey.ckheol.daiin.s [f96v.9] eol.ckheor.cheor.aiin [f96v.10] ctheor.oral.chor.ckhey [f96v.11] sar.os.checkhey.socthh [f96v.12] sosar.cheekeo.dain [f96v.13] soy.sar.cheor<$>",
+   "id": "VOY-7.022",
+   "indonesian": "Untuk f96v, transkripsi EVA memberi 13 baris: 13 baris paragraf dan 0 baris label. Gambarnya sejalan dengan bagian Farmasi — bagian tumbuhan obat dan wadah mirip toples apotek, sebagian berlabel. Penggolongan Currier menempatkannya pada ragam A, dan metadata tangan menunjukkan tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Tidak satu pun kata di folio ini dapat diterjemahkan secara bertanggung jawab saat ini, jadi tidak ada arti yang dikarang untuknya.",
+   "section": "Farmasi f96v"
+  },
+  {
+   "english": "[f99r.1] okoramog [f99r.2] okary [f99r.3] darar [f99r.4] oky [f99r.5] salo [f99r.6] oro [f99r.7] ain [f99r.8] okor [f99r.9] salol [f99r.10] skeeal [f99r.11] okary [f99r.12] okolo [f99r.13] otalam [f99r.14] otoldy [f99r.15] <%>pcheody.oteody.daiin.cpheey.tshol.dal.cfheol.olaiin.rar [f99r.16] raroshy.shor.sshor.sheol.kol.sheol.qoeol.shol.kol.ckhol.ckhory [f99r.17] dcheor.chs.al.yckhy.okeol.ckhor.oraiin.chor.qokeeor.chory [f99r.18] qokeor.chol.ykol.cheey.chody.ckhol.daiin.okeoly.daiin.ckhy<$> [f99r.19] oparal [f99r.20] oaro [f99r.21] aloly [f99r.22] ooror [f99r.23] choky [f99r.24] oky [f99r.25] okeoly [f99r.26] yteold [f99r.27] cheotchy [f99r.28] <%>kodaiin.opchey.qoky.dor.otchor.opsho.okeol.sheol.oteoefol [f99r.29] dsheol.ckhey.ckheol.okeol.ctheol.qokey.ckhol.okeol.okeey.dald [f99r.30] tol.cheody.qokol.okoly.okoldy.qokoly.qokal.okchol.qokold [f99r.31] chees.okeey.qotol.sheol.daiin.qotol.okeol<$> [f99r.32] tsholdy [f99r.33] okos [f99r.34] oekey [f99r.35] dor [f99r.36] chockhhy [f99r.37] rchey.ot [f99r.38] saiiny [f99r.39] rory [f99r.40] dam [f99r.41] <%>tsheeor.cpheol.ckey.pchol.ckhey.ypchol.chor.choly.qotocthey.qkory [f99r.42] sol.sheol.keshey.qokeeey.chs.chey.dolchey.ctheey.daiin.cheom [f99r.43] daiin.cheeokeey.checkhey.dor.oldy.sheey.keody.okeeey.s.aiin.ols [f99r.44] qokey.chkeey.chey.ckhey.ckhey.ykeey.oiin.air.chody.oeksa<$> [f99r.45] yteoldy [f99r.46] tolsasy [f99r.47] <%>tol.keey.ctheey [f99r.48] ykeol.okeol.o.ckheo.chol.cheodal.okeo.r.olcheem.orar [f99r.49] okeeey.keey.keeor.okeey.daiin.okeols.aiin.olaiir.oolsal [f99r.50] qokeeo.okeey.qokeey.okesy.qokeeo.sar.sheseky.or.al [f99r.51] yshain.ykhey.octhey.dy.daiin.okor.okeey.shcty.sh [f99r.52] ychor.ols.or.am.air.om<$>",
+   "id": "VOY-7.023",
+   "indonesian": "Halaman f99r perlu dibaca sebagai artefak, bukan sebagai teks yang sudah dipahami: gambar bahan obat dan wadah, tulisan yang rapat, dan label pendek membentuk satu kesatuan visual. Baris tercatat 52 (18 paragraf, 34 label), ragamnya Currier A, tangannya tangan 1. Folio terpadat label dalam unit ini: puluhan label pendek mendampingi gambar wadah dan bagian tumbuhan, di samping beberapa paragraf. Penjelasan Indonesia di sini membantu pembaca menavigasi halaman itu tanpa berpura-pura mengetahui bunyi atau makna Voynichese-nya.",
+   "section": "Farmasi f99r"
+  },
+  {
+   "english": "[f99v.1] otaramy [f99v.2] otoldy [f99v.3] otor<->chy [f99v.4] oldy [f99v.5] dar<->ary [f99v.6] otaly [f99v.7] olsy [f99v.8] arol [f99v.9] otoky [f99v.10] <%>sol.cheols.ockhey.qockhy.qkoldy.s<->ok.oleees.oteey.dain [f99v.11] okoiin.choty.qokchol.qokeol.okoldy<->qkholdy.toly.daiin [f99v.12] qokeo.qokeol.chockhy.otol.daiin.oty<->otockey.da.chosaiin [f99v.13] okoraiin.okol.shocthy.qokor.oloiram<$> [f99v.14] okoldody [f99v.15] oeeesary [f99v.16] daiiine [f99v.17] sory [f99v.18] saiino [f99v.19] otolsar [f99v.20] osary [f99v.21] <%>doror.okeeody.opar.okor.eosaiin.otoraiin.shey.ols.aiiin.qoetal [f99v.22] doiin.otey.okeeol.saiin.okeol.qokeol.ctheol.qokeol.dy.qokaiin [f99v.23] qokeey.chol.okeoldy.qokol.qokeolo.lchol.okeol.sheodol.qokeechom [f99v.24] shokeeey.chol.shey.okol.qokey.okeodal.oldy<$> [f99v.25] darolaly [f99v.26] okechy [f99v.27] otal [f99v.28] chor.olekor [f99v.29] okeodor [f99v.30] olky [f99v.31] doldam [f99v.32] <%>qoteeoy.chokol.qokeeo.dy.qokeeol.olpchey.doiir.okeedy<->okolol [f99v.33] dol.okeeol.okeor.okol.okaiin.ckheol.okolaiin.okolaiin.cheol.dy [f99v.34] yoiin.ol.ol.olaiin.qockhey.qokol.olshy.qokeeor.or.aiin.dol.dam [f99v.35] ol.okeeey.oqoeeol.cheol.chody.okoiin<$> [f99v.36] dralas [f99v.37] <%>oteol.socthey.qokol.olkeol.daiin<->okoly [f99v.38] olcheey.qokeol.okeol.okeol.shokol<->ykey [f99v.39] dor.shol.okchey.ckhey.qokololal<->okeol [f99v.40] or.aiin.okeody.okol.odaiin.qoky<->olaldy [f99v.41] qockhol.aiin.shody.qokol.aiidal<->aii.daiim [f99v.42] olsheol.olkeol.okol.or.oraloly<->ykeol.okal.okoldaly [f99v.43] ychol.olkeeoldy<$> [f99v.44] koleearol",
+   "id": "VOY-7.024",
+   "indonesian": "Pada folio f99v, bagian Farmasi menampilkan campuran teks berjalan dan penanda gambar yang menjadi ciri rentang ini. Transkripsi Takahashi mencatat 44 baris — 19 paragraf dan 25 label — dalam bahasa Currier A oleh tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Setiap klaim tentang isi folio ini, misalnya bahan obat tertentu, akan melampaui bukti; yang kokoh hanyalah deskripsi fisik dan statistik transkripsinya.",
+   "section": "Farmasi f99v"
+  },
+  {
+   "english": "[f100r.1] chosaroshol [f100r.2] sochorcfhy [f100r.3] otear [f100r.4] chofary [f100r.5] sar.char<->daiindy [f100r.6] osaro [f100r.7] chalsain [f100r.8] soity [f100r.9] sosam [f100r.10] dakocth [f100r.11] sofal [f100r.12] <%>pcheol.sheod.qocpheeckhy.shodol.cthdaoto.ch.qeos.sheey.chcthso.s [f100r.13] dsheor.cthey.qokeey.oteey.ykeeodain.sorary.daiin.daiin.deeamshol [f100r.14] shor.chkeey.qoteey.qokeody.qoteold.qokeol.so.raiin.otal.ykecho [f100r.15] dcheor.shol.qokeeol.chor.chol.qokeeody.dorean<$> [f100r.16] okeeos [f100r.17] shockhey [f100r.18] orol [f100r.19] olcheom [f100r.20] oteol [f100r.21] okols [f100r.22] <%>folshody.chol.daiin.fchodycheol.cphol.qotees.shey.oreso.alcfhy [f100r.23] soiin.chol.cphol.shol.shol.qockhol.chor.chol.sho.keey.cckhhy.ykeeam [f100r.24] saiichor.sheor.qockhody.odeor.yksheey.chol.sheody.sai.cheol.raiin [f100r.25] sheor.qkeeody.chol.daiin.ctheol.olcheol.cheky.cheol.cheockhy.okeol [f100r.26] yaiin.chekeey.chol.cholody.chos.olchor.qokeol.okeeol.cheols.al [f100r.27] chol.cheol.cho.chckheody.otolchey<$>",
+   "id": "VOY-7.025",
+   "indonesian": "Folio f100r termasuk bagian Farmasi (f87r–f102v), yang gambarnya berupa bagian-bagian tumbuhan obat, akar, dan wadah mirip toples apotek, sebagian disertai label pendek. Transkripsi EVA Takahashi mencatat 27 baris di sini: 10 baris teks paragraf dan 17 baris label. Pola statistiknya digolongkan bahasa Currier A dan tangannya tangan 1 menurut metadata transkripsi. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Penjelasan ini hanya mendeskripsikan halaman; teks Voynichese-nya sendiri belum dapat dibaca dan tidak diterjemahkan di sini.",
+   "section": "Farmasi f100r"
+  },
+  {
+   "english": "[f100v.1] tolchd [f100v.2] chols [f100v.3] opchor [f100v.4] rolsy [f100v.5] sol.eesos [f100v.6] ykchochdy [f100v.7] ykchdy [f100v.8] dchdy [f100v.9] dalsy [f100v.10] okcheor [f100v.11] ytchol [f100v.12] dykchal [f100v.13] chos.cthoral [f100v.14] <%>cthdeecthy.sheocphy.qoteody.ckhoor.ar.chor.oteey.daiin.qokomo [f100v.15] sor.cheey.dair.ol.cheol.qoolkeey.chol.cheey.qokeol.chotols [f100v.16] ykeeol.chol.chey.eeoseeos.sheeo.okeol.ches.okeor.okeol.dy [f100v.17] chockhey.cholkcheol.qokeol.okol.chol.chotor.chso.solcthy [f100v.18] tocheo.sol.cheo.cheeor.odaidy.ckhod.sh.chod.qokeol.sal [f100v.19] sain.cheokeos.chockhy.chocthey.kchody.chockhhor.chckhey.dan [f100v.20] ycheoky.shokeesy.qokeey.chokeol.soraloaly.cheor.ol.chockhar [f100v.21] soral.okor.ol.choy.ly.araroy.okar.cheeeal.cheokeol.orey [f100v.22] daiin.cheky.chory<$>",
+   "id": "VOY-7.026",
+   "indonesian": "Pada f100v, pembaca melihat ciri khas bagian Farmasi: gambar bahan obat dan wadah penyimpanan yang diiringi tulisan, bukan tumbuhan utuh seperti bagian herbal. Sumber transkripsi memuat 22 baris (9 paragraf, 13 label) untuk folio ini. Kode $L=A menandai ragam Currier A, sedangkan $H=1 menandai tangan penulis menurut penggolongan penyalin. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Arti kata-katanya tidak diketahui; yang dapat dilaporkan dengan jujur hanyalah bentuk, jumlah baris, dan konteks gambarnya.",
+   "section": "Farmasi f100v"
+  },
+  {
+   "english": "[f101r.1] <%>pcheol.cheol.ol.shey.qockhol.shor.yteol.sheockhey.qpol.cheor.sain.olo.o.qkeey.chopcheey.checkhey.cpheocthy.ykchy.cheey.chekeey.dal.chsm [f101r.2] dol.chokeey.chkey.cthey.okal.chol.kol.okeey.r.or.ol.okolol.olchey.qokchor.okey.qokeol.kor.shey.teol.or.aiin.chol.daiin<$> [f101r.3] <%>etolctheol.okeor.r.sheol.qotol.sheo.dol.shey.okeey.ctheea.yteeoldy.kchdol.sheody.or.ol.sheor.qotoiir.otol.sheey.ssheo.tchey.ol.dar.am [f101r.4] ycheeo.or.sheeol.daiin.sheeol.okeol.ctheol.shkeeo.qockheol.daiin.shy.csol.okeeor.ctody.chkchol.doteoda.okeol.daisin.okeey.okeey.dairin [f101r.5] daiin.ctheol.cheol.okor.or.aiin.cheol.cho.keeo.dchey.okol.okeol.dor.chol.chy.r.aiin.oteol.oraiin.olchey.oteeod.sheol.okeol.chosaiin.sheom [f101r.6] okeeol.sho.shody.sho.shol.okeeeol.cheos.sheokeey.sheeor.chchy.chodaiin.sheeckhey.teeol.scheol.sar.oeeor<$> [f101r.7] <%>cphoar.oaiin.ypcholy.daiin.otaiin.otaiin.yfolaiin.fcheolain.ypchey.ypho?o<->shotey.odariin.sheoor.sheor.ckheey.ykhey.qokchey.cholp.cheol.dy [f101r.8] olaiin.oteol.chor.oteey.chokchey.kor.daiin.shok.chol.chol.qoky.daiin<->ol.s.al.ydar.daiin.or.ory.okeey.daiin.shea.daiin.okol.chear [f101r.9] daiin.okeol.qokcheol.ykeor.dar.ol.otechy.ykeor.dor.aiin.chls.cheol<->okol.shey.qodar.soiin.choko.qokeol.daiin.odar.okchol.cheor.chety [f101r.10] kor.aithy.ol.chs<->sho.olcheeol.kalshey.okeoly.oiin.aiioly<$>",
+   "id": "VOY-7.027",
+   "indonesian": "Halaman f101r adalah satu dari 32 folio Farmasi yang bertahan dalam unit ini. Ilustrasinya mengikuti pola bagian ini — potongan tumbuhan, akar, dan/atau wadah apotek dengan tulisan di sekitarnya. Transkripsi mencatat 10 baris, terdiri atas 10 baris paragraf dan 0 baris label, dalam ragam Currier A oleh tangan 1. Berbeda dari tetangganya, folio ini hanya memuat teks paragraf tanpa baris label dalam transkripsi. Karena naskah belum terpecahkan, kolom Indonesia ini penjelasan kodikologis, bukan terjemahan isi folio tersebut.",
+   "section": "Farmasi f101r"
+  },
+  {
+   "english": "[f101v.1] sairaly [f101v.2] otaldy [f101v.3] otal [f101v.4] yta [f101v.5] dokor [f101v.6] orar [f101v.7] otorar [f101v.8] otala [f101v.9] soraly [f101v.10] okol [f101v.11] arom [f101v.12] orar.am [f101v.13] or? [f101v.14] dytoly [f101v.15] olkor [f101v.16] dolary [f101v.17] odor [f101v.18] olaran [f101v.19] <%>tolchor.cheopor.or.ody.cpheyr.shee.fol.soiin.otsheey.oto???<->???kcho.pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolodain [f101v.20] or.aiin.or.o.or.omam.chor.s.aiin.okor.cheeor.sheeol.qokol???<->???ol.qoor.cheey.qokeod.oeeo.r.choy.s<->okeeody<->chodaiin.cthy.okody.dar [f101v.21] ycheor.oeo.dain.cheokal.ykhody.cheeods.oraiin.qoeey.cthey???<->???eocthy.dain.chedo.dydy<$> [f101v.22] <%>kshar.lol.keeol.otal.or.ol.aiin.okeod.ykeey.dain.olcheol???<->???opcheol.cthey.qekeoldy.qocthor.sheody.qockheey.odaiin.sho.ytolaiir.sodaiin.dy [f101v.23] oaiin.ol.olor.daiin.okeey.qok.ykeol.daiin.qockhy.daiin.olch???<->???dar.qokeol.dol.oraiin.oldaiin.keeol.?.rch.qokeeeor.sydy.cheor.okeey.chol.do.dar [f101v.24] teeal.sheol.qokeor.qkhol.olchor.chokey.chor.ctheey.da?s?<->???daiin.cheeody.cheey.keo.cheol.daiiin.deeor.cheedy<$> [f101v.25] <%>daiin.dair.yteol.chor.qockhol.daiin.ckheey.chey.kchey.dos??<->???iin.okeey.ckheo.lcheody.kcheol.daiin.eteeys.ctheody.ctheockhosho.olchor [f101v.26] olaiin.okeol.cheo.kol.ches.sheey.qoor.qokeody.cheor.okey???<->???oiin.cheey.cthey.ory.ctheey.qokeey.shol.ody.cheol.oralar.shey.qokarary [f101v.27] sol.chol.choly.okeey.dal.qol.shckheol.chol.cthear.keey???<->???cheeo.ol.chs.oraiin.qokeeey.saiir.qodaiin.cheol.qokeey.daiin.cheodam<$> [f101v.28] <%>teol.cheol.ekchey<->???or.cheol.cthol??.cholaiin.chol.qkos<$>",
+   "id": "VOY-7.028",
+   "indonesian": "Di f101v tulisan dan gambar farmasi saling mengisi ruang: label-label pendek, bila ada, tampak menamai gambar di dekatnya, dan paragraf mengalir di ruang yang tersisa. Jumlah barisnya 28 (10 paragraf, 18 label) menurut transkripsi EVA Takahashi. Metadata memberi bahasa Currier A dan tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Dugaan bahwa label adalah nama bahan tetap dugaan; belum ada pembacaan yang diterima untuk membuktikannya.",
+   "section": "Farmasi f101v"
+  },
+  {
+   "english": "[f102r1.1] dordod [f102r1.2] otodeeodor [f102r1.3] <%>polaiin.shocthy.qoteol.loiiin.oteeor.cpheodar.sholdaiin [f102r1.4] dsheody.okeeoy.kody.chkeeody.daraiiin.ctheoly.qokcheo.lolain [f102r1.5] ytol.sheol.she.olaiin.orain.oraroekeol.chol.ekey.qokol.dain [f102r1.6] daiin.ykeeol.oldy.okodaiin<$> [f102r1.7] orolaly [f102r1.8] <%>pshodaiin.qoorar.chopy<->chofol.daiin.oteol.qoteol.doly [f102r1.9] daiin.orsheoldy.qokeol<->oteeody.lshody.keodal.qokshdy.sy [f102r1.10] ycheol.sholdy.chol.chol.ykeeol.dol.doleodaiin.dol.cthedy [f102r1.11] dcheo.qockhy.sol.sheey.okeody.qokeodol.shockhey.oleeol<$> [f102r1.12] dardsh [f102r1.13] <%>teesody.qoeol.olcheor.qokey.okshey.qokeol.sheo.folcfhhy [f102r1.14] doeey.keeol.qokeo.daor.shey.qoteol.okol.chos.sor.oeeaiin [f102r1.15] or.chol.daiin.dykeor.sheey.qokeody.dor.os.ykeey.kam [f102r1.16] ddor.chordom<->soraiin.ykeey.dy.okeol.doeoeas<->saral.dor [f102r1.17] ydar.arody<->oldaiin.sody.chockhy.oly<$>",
+   "id": "VOY-7.029",
+   "indonesian": "Folio f102r1 memperlihatkan mengapa para peneliti menyebut rentang f87r–f102v bagian Farmasi: gambarnya mengarah ke bahan dan wadah obat, bukan ke langit atau tubuh manusia. Ada 17 baris tercatat, 13 di antaranya paragraf dan 4 label, dengan ragam Currier A serta tangan 1. Panel lembar lipat penutup bagian Farmasi; label dan paragraf bercampur mengelilingi gambar. Teksnya disajikan apa adanya dalam EVA agar pembaca melihat bukti primernya, sementara penjelasannya berhenti pada deskripsi yang dapat diverifikasi.",
+   "section": "Farmasi f102r1"
+  },
+  {
+   "english": "[f102r2.2] <%>lsais.amg.cheey.cfhey.por.aiin.chefoly [f102r2.3] ycheor.olaiin.olsho.qokol.olaiin.oldam [f102r2.4] daiin.ckheeol.ol.dor.okol.cheodor.sor.airam [f102r2.5] tor.sheo.or.chey.qoos.yteor.chol.choky [f102r2.6] daiin.okody.qokeody.okeol.dor.chckhy.oteod.sossy<$> [f102r2.8] <%>kolor.olaiin.opor.shey.opolkod.odain.sheo.qoeol.shey [f102r2.9] dor.oiin.okeody.qokeol.sheoy.qoochey.ckheol.seeey.skekyd [f102r2.10] shockhy.qockhey.sol.eeey.dol.cheol.doaiin.qkeeey.cthey [f102r2.11] kockhas.okor.ykeey.okeey.qokeey.dol.ol.sheody.okey.dol.cthchy [f102r2.12] ytchy.olockhy.okeey.cheody.soiin.dol.ockhy.okeody<$> [f102r2.13] de?d?loy [f102r2.14] ?o??sal [f102r2.15] ra??l?r? [f102r2.16] <%>cthol.dcthody.cthol.soeees.ykeody.qokeey.qotcho.soefchocphy [f102r2.17] ykeockhey.okey.qokeeo.ckhey.qokey.desey.qyoeey.dol.chkey.cheky [f102r2.18] okol.shey.qockhey.dol.shey.dol.sheey.qokol.daiin.oky.oky [f102r2.19] qokeod.okeol.okeol.ycheo.ckhey.qkeody.qokey.ody.keeody.chody [f102r2.20] ykeey.keeol.cheor.ydeeal.cheody.qkeeod.olchey<$> [f102r2.21] koldarod [f102r2.22] odalydary",
+   "id": "VOY-7.030",
+   "indonesian": "Untuk f102r2, transkripsi EVA memberi 20 baris: 15 baris paragraf dan 5 baris label. Gambarnya sejalan dengan bagian Farmasi — bagian tumbuhan obat dan wadah mirip toples apotek, sebagian berlabel. Penggolongan Currier menempatkannya pada ragam A, dan metadata tangan menunjukkan tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Tidak satu pun kata di folio ini dapat diterjemahkan secara bertanggung jawab saat ini, jadi tidak ada arti yang dikarang untuknya.",
+   "section": "Farmasi f102r2"
+  },
+  {
+   "english": "[f102v2.1] porshols [f102v2.2] soe.dy [f102v2.3] oror [f102v2.4] eeor [f102v2.5] sachy [f102v2.6] okeos [f102v2.7] otol [f102v2.8] otory [f102v2.9] ok?? [f102v2.10] okody [f102v2.11] cheor [f102v2.12] okoroeey [f102v2.13] opchy [f102v2.14] sarol [f102v2.15] olrodar [f102v2.16] tod? [f102v2.17] <%>podeesho.oteeos.sheos.qokeeo.chckhhy.shkeey.chekeod [f102v2.18] ocheos.chy.okeor.okeol.okeol.shy.o [f102v2.19] dcheo.qoeeor.oeoikhy.cheos.ol.or.ol.okeeor.ain [f102v2.20] qekeor.cho.keeol.okeeey.qokeody.chockhey.qokeey.dol.ol.sheeoy.tody.cheoe? [f102v2.21] ycheey.s.odeeeey.okeeor.cheol.or.oiin.oeees.okear.chey.keey.saiin.oteos [f102v2.22] doin.or.oiin.cheol.soiir.chol.sheey.qockhy.ol.keor.okeody.okeor.chos [f102v2.23] oteo.okey.shey.okey.aiees.oreey<$> [f102v2.24] otolky [f102v2.25] oran [f102v2.26] oika [f102v2.27] okeeoraiin [f102v2.28] okockhy [f102v2.29] e???ddy [f102v2.30] <%>pydaeey.odey.pcheody.qoekeey.oteey.qokeod.sheey.opaiin.deeor [f102v2.31] oldeey.ckhy.sheeody.eeos.shesee.oeor.ykoear.chekeey.ykory [f102v2.32] dar.cheor.sheor.okeol.shoy.s.ar.oky.cheeor.ol.daiin.sy [f102v2.33] qokeor.sho.?keeeos.cheor.os.al.chos.aiiin.oky.okar.aiin [f102v2.34] sor.shey.okeeor.sheockhey.qokeos.okeeol.ctheor.okey.sal [f102v2.35] ychor.sheol.por.sheeor.shekeey.qoky.cheo.keody.qokeol.dain [f102v2.36] okeeor.cheey.okeey.sor.chey.okey.okey.okeey.qokeor<$> [f102v2.37] <%>tchor.or.chey.kor.or.cthey.qoeeey.qokeey.okeo.roly.sar [f102v2.38] dor.cheey.ckheey.qokeor.okey.chos.sho.ykeey.okeeo.raiin [f102v2.39] yotaiin.cheor.cheekey.orain<$>",
+   "id": "VOY-7.031",
+   "indonesian": "Halaman f102v2 perlu dibaca sebagai artefak, bukan sebagai teks yang sudah dipahami: gambar bahan obat dan wadah, tulisan yang rapat, dan label pendek membentuk satu kesatuan visual. Baris tercatat 39 (17 paragraf, 22 label), ragamnya Currier A, tangannya tangan 1. Tidak ada catatan khusus yang cukup pasti untuk folio ini selain kedudukannya dalam urutan bagian tersebut. Penjelasan Indonesia di sini membantu pembaca menavigasi halaman itu tanpa berpura-pura mengetahui bunyi atau makna Voynichese-nya.",
+   "section": "Farmasi f102v2"
+  },
+  {
+   "english": "[f102v1.1] ker.ron?? [f102v1.2] ykeody [f102v1.3] okeody [f102v1.4] doiisaly [f102v1.5] ypory [f102v1.6] opchytcy [f102v1.7] <%>poaiin.ockhey.pchol.doiin.shey.shockhsy.sheo.cthy.qoteody [f102v1.8] daisn.ol.chey.ckheol.qokeor.osaiin.cheor.qokey.choky [f102v1.9] teody.ckheey.qokeol.sheky.qockheor.os.cheo.rchol.qoteor.dar [f102v1.10] kochor.ol.ydaiin.choraiin.cheey.ykeey.kor.shey.qokey.dy [f102v1.11] sol.chol.qooiin.qokal.cheol.chey.kolcheey.daiin.cheody.dy [f102v1.12] ycheol.cheol.doiir.shekcheor.sar.cheor.ckhey.pchodaiin<$> [f102v1.13] <%>toiin.ol.daiin.qkol.cheol.daiin.qokar.oaiin.cheey.saiim [f102v1.14] chor.cheor.ckhey.oteol.aikheky<$> [f102v1.16] ypcholdy [f102v1.17] loralody [f102v1.18] opchdard [f102v1.19] <%>fodaiin.dair.or.sheol.okeeol.qoteol<->orockhey.olkey [f102v1.20] soiin.shey.qokeey.qoeeol.qokeody.sheody.qoeteey.okeey.dom [f102v1.21] qoeeody.ychey.okeody.deody.okody.cheo.doiin.cheody.sam [f102v1.22] ykchody.chodaiin.qokeos.cheol.qool.chsea.oteody.okchy [f102v1.23] ksheody.sho.qokey.sheody.qockhey.olcheor.odain.okchoda [f102v1.24] ysaiin.ckhey.qoor.cheol<$>",
+   "id": "VOY-7.032",
+   "indonesian": "Pada folio f102v1, bagian Farmasi menampilkan campuran teks berjalan dan penanda gambar yang menjadi ciri rentang ini. Transkripsi Takahashi mencatat 23 baris — 14 paragraf dan 9 label — dalam bahasa Currier A oleh tangan 1. Folio terakhir bagian Farmasi dalam transkripsi ini; sesudahnya mulai bagian Resep yang hampir seluruhnya teks. Setiap klaim tentang isi folio ini, misalnya bahan obat tertentu, akan melampaui bukti; yang kokoh hanyalah deskripsi fisik dan statistik transkripsinya.",
+   "section": "Farmasi f102v1"
+  }
+ ],
+ "project_intro": "Pustaka Klasik Terbuka (Syamil Pustaka) menghadirkan Naskah Voynich (Voynich Manuscript (Beinecke MS 408)) karya Tidak diketahui dalam teks pendamping Transkripsi EVA (belum terpecahkan) sejajar Indonesia, 8 unit, 225 paragraf. Transkripsi EVA per folio f1r–f116r dalam 8 unit dengan penjelasan Indonesia, BUKAN terjemahan; folio hilang, halaman Rosettes f85v–f86r, dan marginalia f116v tidak termuat sehingga dinyatakan belum selesai. PAGAR TEGAS KEJUJURAN ILMIAH: Naskah Voynich belum terpecahkan dan belum ada bacaan yang diterima konsensus ahli; penjelasan Indonesia di sini bukan terjemahan dan tidak mengarang arti kata, tanaman, penyakit, atau ramuan apa pun dari gambarnya. Setiap klaim pemecahan yang beredar — bahasa alami tersandi, singkatan, sampai hoaks — adalah hipotesis belum terbukti, bukan fakta, dan pembaca diajak membedakan apa yang sudah diketahui (perkamen, tinta, gambar, pola lambang) dari yang belum. Gambar tumbuhan dan figur biologisnya bukan panduan pengobatan, bukan resep, dan bukan nasihat kesehatan; jangan memakai tafsir gambar naskah ini untuk mengobati diri atau orang lain. Pembagian 8 unit adalah pembagian pengerjaan proyek. Label menu bahasanya Transkripsi EVA (belum terpecahkan). Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "closing_indonesian": "Pada folio f102v1, bagian Farmasi menampilkan campuran teks berjalan dan penanda gambar yang menjadi ciri rentang ini. Transkripsi Takahashi mencatat 23 baris — 14 paragraf dan 9 label — dalam bahasa ",
+  "first_paragraph_id": "VOY-7.001",
+  "last_paragraph_id": "VOY-7.032",
+  "opening_indonesian": "Folio f87r termasuk bagian Farmasi (f87r–f102v), yang gambarnya berupa bagian-bagian tumbuhan obat, akar, dan wadah mirip toples apotek, sebagian disertai label pendek. Transkripsi EVA Takahashi menca",
+  "paragraph_count": 32,
+  "sections": [
+   "Farmasi f87r",
+   "Farmasi f87v",
+   "Farmasi f88r",
+   "Farmasi f88v",
+   "Farmasi f89r1",
+   "Farmasi f89r2",
+   "Farmasi f89v2",
+   "Farmasi f89v1",
+   "Farmasi f90r1",
+   "Farmasi f90r2",
+   "Farmasi f90v2",
+   "Farmasi f90v1",
+   "Farmasi f93r",
+   "Farmasi f93v",
+   "Farmasi f94r",
+   "Farmasi f94v",
+   "Farmasi f95r1",
+   "Farmasi f95r2",
+   "Farmasi f95v2",
+   "Farmasi f95v1",
+   "Farmasi f96r",
+   "Farmasi f96v",
+   "Farmasi f99r",
+   "Farmasi f99v",
+   "Farmasi f100r",
+   "Farmasi f100v",
+   "Farmasi f101r",
+   "Farmasi f101v",
+   "Farmasi f102r1",
+   "Farmasi f102r2",
+   "Farmasi f102v2",
+   "Farmasi f102v1"
+  ]
+ },
+ "reflection_questions": [
+  "Bukti apa yang menurutmu harus ditunjukkan seseorang sebelum klaim pemecahan Naskah Voynich layak dipercaya?",
+  "Mengapa label pendek di samping wadah terasa seperti nama bahan, dan mengapa perasaan itu belum merupakan bukti?",
+  "Apa bedanya mengatakan 'gambarnya mirip toples apotek' dan mengatakan 'teksnya adalah resep obat'?",
+  "Bagaimana pergantian ragam Currier dan tangan di tengah bagian Farmasi mengubah bayanganmu tentang cara naskah ini dibuat?",
+  "Kapan sebuah pola statistik yang rapi justru menimbulkan kecurigaan bahwa teks dibuat secara mekanis?"
+ ],
+ "rights_status": "Naskah perkamen abad ke-15 ini sendiri bebas hak cipta, tetapi transkripsi EVA Takeshi Takahashi adalah karya penranskripsi modern yang lisensinya belum terverifikasi proyek dan dinyatakan sebagai cek terbuka; yang dihadirkan adalah transkripsinya per folio dari voynich.nu atas Yale Beinecke MS 408. Naskah ini BELUM TERPECAHKAN: tidak ada terjemahan yang dapat dibuat tanpa mengarang, jadi kolom Indonesia berisi penjelasan folio, bukan arti teks, dan tidak satu pun kata Voynichese diberi arti. Huruf EVA adalah kode bentuk lambang, bukan bunyi pasti. Kolasi fisik Beinecke MS 408 belum dilakukan; halaman Rosettes f85v–f86r dan marginalia Latin/Jerman f116v tidak termuat, sejumlah folio hilang, sehingga edisi ini dinyatakan BELUM SELESAI.",
+ "slug": "naskah-voynich-unit-7",
+ "sort_order": 7,
+ "source": {
+  "name": "Naskah Voynich, Yale Beinecke MS 408 (perkamen 1404–1438), transkripsi EVA Takeshi Takahashi (IT2a-n.txt, IVTFF 2.0, voynich.nu)",
+  "note": "8 unit, 225 paragraf; Transkripsi EVA per folio f1r–f116r dalam 8 unit dengan penjelasan Indonesia, BUKAN terjemahan; folio hilang, halaman Rosettes f85v–f86r, dan marginalia f116v tidak termuat sehingga dinyatakan belum selesai.",
+  "url": ""
+ },
+ "source_name": "Naskah Voynich, Yale Beinecke MS 408 (perkamen 1404–1438), transkripsi EVA Takeshi Takahashi (IT2a-n.txt, IVTFF 2.0, voynich.nu)",
+ "source_url": "",
+ "status": "Belum selesai",
+ "syarah": {
+  "benefits": [
+   "Melatih pembaca membedakan deskripsi yang terbukti dari tafsir yang belum terbukti, keterampilan penting menghadapi klaim sensasional.",
+   "Memperkenalkan cara kerja filologi dan kodikologi: folio, tangan juru tulis, ragam statistik, dan folio hilang dibaca sebagai bukti fisik.",
+   "Menunjukkan sejarah farmasi abad pertengahan melalui gambar wadah dan bahan obat, sekalipun teks pendampingnya belum terbaca.",
+   "Memberi contoh nyata bahwa frekuensi kata yang teratur tidak otomatis berarti teks telah dipahami.",
+   "Mengajarkan kehati-hatian terhadap klaim pemecahan yang tidak dapat diuji ulang secara mandiri.",
+   "Membuka pintu ke linguistik statistik: entropi, pola posisi glif, dan perbandingan ragam Currier A dan B.",
+   "Menjaga warisan naskah tetap dapat diakses publik dalam transkripsi yang jujur, tanpa terjemahan rekaan yang menyesatkan."
+  ],
+  "global_meaning": "Naskah Voynich adalah kodeks perkamen yang kini disimpan sebagai Beinecke MS 408 di Yale; penanggalan radiokarbon atas perkamennya pada 2009 memberi rentang 1404–1438, sehingga naskah ini karya awal abad ke-15, bukan karya Roger Bacon abad ke-13 seperti pernah diduga. Riwayat terdokumentasinya baru jelas pada awal abad ke-17 di lingkungan istana Rudolf II di Praha, lalu berpindah melalui Athanasius Kircher dan koleksi Yesuit hingga dibeli Wilfrid Voynich pada 1912, yang namanya melekat pada naskah ini. Bagian Farmasi adalah bagian kelima menurut pembagian berdasarkan gambar: sesudah herbal, astronomi-zodiak, biologis, dan lembar lipat kosmologi, pembaca menjumpai gambar bagian tumbuhan dan wadah-wadah mirip toples apotek berwarna, banyak di antaranya berlabel tulisan pendek, disertai paragraf teks. Tata letak itu mengingatkan pada buku bahan obat (materia medica) dan antidotarium abad pertengahan, tempat bahan disimpan, dinamai, dan diramu. Namun kemiripan tata letak bukan pembacaan: tidak satu label pun dapat dibaca, tidak satu wadah pun dapat dipastikan isinya, dan nama 'farmasi' hanyalah nama kerja modern berdasarkan gambar. Yang kokoh dari unit ini adalah datanya: 32 folio, campuran paragraf dan label, dua ragam statistik Currier yang bergantian, dan celah folio hilang. Justru campuran Currier A tangan 1 dengan sisipan Currier B tangan 3 pada f94r–f95v1 menunjukkan naskah ini hasil kerja lebih dari satu juru tulis atau lebih dari satu tahap, sejalan dengan kajian paleografi modern yang membedakan beberapa tangan. Hipotesis tentang keseluruhan naskah tetap terbuka: bahasa alami yang disandikan atau ditulis dengan aksara ciptaan, bahasa buatan, singkatan atau notasi khusus, sampai hoaks atau teks tanpa makna yang dibuat menyerupai bahasa. Masing-masing menjelaskan sebagian bukti dan tersandung bukti lain. Klaim pemecahan yang bermunculan hampir setiap tahun belum ada yang diterima konsensus ilmiah, karena belum ada yang menghasilkan pembacaan konsisten yang dapat diuji ulang secara mandiri atas seluruh naskah.",
+  "misconceptions": "Kesalahpahaman pertama ialah menganggap nama bagian 'Farmasi' berarti isinya sudah diketahui sebagai resep obat; nama itu hanya berdasarkan gambar. Kedua, huruf EVA sering dibaca seolah bunyi Latin, padahal EVA hanyalah label bentuk glif. Ketiga, klaim pemecahan yang diberitakan media hampir selalu belum diterima konsensus karena tidak menghasilkan pembacaan konsisten atas seluruh naskah. Keempat, penanggalan perkamen 1404–1438 tidak membuktikan isi teksnya bermakna atau tidak; ia hanya menanggalkan bahan tulisnya. Kelima, folio yang hilang dan label yang tak terbaca tidak boleh diisi dengan karangan agar tampak lengkap. PAGAR TEGAS KEJUJURAN ILMIAH: Naskah Voynich belum terpecahkan dan belum ada bacaan yang diterima konsensus ahli; penjelasan Indonesia di sini bukan terjemahan dan tidak mengarang arti kata, tanaman, penyakit, atau ramuan apa pun dari gambarnya. Setiap klaim pemecahan yang beredar — bahasa alami tersandi, singkatan, sampai hoaks — adalah hipotesis belum terbukti, bukan fakta, dan pembaca diajak membedakan apa yang sudah diketahui (perkamen, tinta, gambar, pola lambang) dari yang belum. Gambar tumbuhan dan figur biologisnya bukan panduan pengobatan, bukan resep, dan bukan nasihat kesehatan; jangan memakai tafsir gambar naskah ini untuk mengobati diri atau orang lain.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "daiin",
+    "explanation": "Bentuk EVA ini termasuk yang paling sering muncul dalam unit Farmasi, sekitar 120 kali menurut hitungan token transkripsi. Frekuensi setinggi itu mengingatkan pada kata fungsi atau akhiran yang sangat umum dalam bahasa alami, tetapi kemiripan statistik bukan arti: tidak diketahui apakah daiin satu kata, gabungan tanda, atau satuan lain. Ia dibahas di sini sebagai pola bentuk, bukan sebagai kata yang telah diterjemahkan.",
+    "heading": "daiin",
+    "phrase": "daiin"
+   },
+   {
+    "arabic_phrase": "chol",
+    "explanation": "Bentuk pendek ini muncul puluhan kali, antara lain dalam teks paragraf dan di sekitar gambar. Kata-kata Voynichese cenderung pendek dan tersusun dari persediaan glif yang terbatas dengan posisi yang sangat teratur; chol adalah contoh ringkasnya. Tanpa kunci bunyi, membaca chol sebagai bunyi Latin /khol/ pun tidak berdasar, karena huruf EVA hanyalah label bentuk glif.",
+    "heading": "chol",
+    "phrase": "chol"
+   },
+   {
+    "arabic_phrase": "cheol",
+    "explanation": "Cheol memperlihatkan gugus awal ch- yang sangat khas dalam EVA dan sering berpasangan dengan bentuk-bentuk mirip seperti cheor dan chey. Keluarga bentuk mirip seperti ini menimbulkan dugaan adanya awalan, akhiran, atau pola pembentukan kata, tetapi juga dapat lahir dari prosedur penulisan mekanis. Unit ini mencatat kemiripannya tanpa menetapkan fungsi gramatikal apa pun.",
+    "heading": "cheol",
+    "phrase": "cheol"
+   },
+   {
+    "arabic_phrase": "aiin",
+    "explanation": "Aiin adalah salah satu bentuk tersering di seluruh naskah dan juga sering dalam unit ini. Sebagian peneliti menduga bentuk-bentuk berakhiran -aiin/-ain berkaitan dengan penanda gramatikal atau angka, sebagian lain melihatnya sebagai hasil pola penyalinan. Semua itu hipotesis; yang dapat dinyatakan hanyalah frekuensi dan posisinya dalam transkripsi.",
+    "heading": "aiin",
+    "phrase": "aiin"
+   },
+   {
+    "arabic_phrase": "chor",
+    "explanation": "Chor dan kerabatnya seperti chor/cheor menunjukkan betapa kecil jarak antar-bentuk kata Voynichese: satu glif berbeda menghasilkan bentuk lain yang sama-sama lazim. Kerapatan seperti ini tidak lazim dibanding banyak bahasa alami dan menjadi salah satu teka-teki statistik naskah. Tidak ada dasar untuk memberi chor arti tumbuhan, wadah, atau bahan tertentu.",
+    "heading": "chor",
+    "phrase": "chor"
+   },
+   {
+    "arabic_phrase": "sheol",
+    "explanation": "Sheol memuat gugus sh- di awal dan akhiran -ol yang sangat produktif dalam unit Farmasi, misalnya pada chol, cheol, dan okeol. Akhiran berulang seperti -ol dapat menyerupai akhiran kata dalam bahasa alami, tetapi juga dapat muncul dari tabel suku kata atau prosedur pembangkit teks. Penjelasan ini berhenti pada pengamatan pola; artinya tidak diketahui.",
+    "heading": "sheol",
+    "phrase": "sheol"
+   }
+  ],
+  "references": [
+   "Mary E. D'Imperio, The Voynich Manuscript: An Elegant Enigma (1978).",
+   "Prescott H. Currier, Some Important New Statistical Findings (dalam New Research on the Voynich Manuscript) (1976).",
+   "Claire Bowern dan Luke Lindemann, The Linguistics of the Voynich Manuscript (Annual Review of Linguistics 7) (2021).",
+   "Greg Hodgins dkk., Radiocarbon dating of the Voynich Manuscript parchment, University of Arizona (2009).",
+   "René Zandbergen, Voynich Manuscript studies (voynich.nu), termasuk transkripsi EVA Takeshi Takahashi IT2a-n (2024).",
+   "Yale University, Beinecke Rare Book and Manuscript Library, MS 408, Voynich Manuscript (katalog dan digitalisasi) (2004)."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, bagian Farmasi adalah latihan berpikir kritis yang menyenangkan: amati gambar wadah dan labelnya, hitung bentuk kata yang berulang, lalu tanyakan bukti apa yang diperlukan sebelum seseorang boleh mengaku telah memecahkannya. Kebiasaan menuntut bukti yang dapat diuji ulang itu berguna jauh melampaui naskah ini — untuk berita viral, klaim kesehatan, dan janji jalan pintas apa pun. Bila tertarik, lanjutkan dengan mempelajari transkripsi EVA dan statistik teks secara terbuka, sambil tetap membedakan hipotesis dari kesimpulan."
+  ]
+ },
+ "title_id": "Unit 7 — Farmasi (f87r–f102v): Bahan Obat, Wadah Apotek, dan Label",
+ "title_original": "Voynich Manuscript (Beinecke MS 408) — Farmasi f87r; Farmasi f87v; Farmasi f88r; Farmasi f88v; Farmasi f89r1; Farmasi f89r2; Farmasi f89v2; Farmasi f89v1; Farmasi f90r1; Farmasi f90r2; Farmasi f90v2; Farmasi f90v1; Farmasi f93r; Farmasi f93v; Farmasi f94r; Farmasi f94v; Farmasi f95r1; Farmasi f95r2; Farmasi f95v2; Farmasi f95v1; Farmasi f96r; Farmasi f96v; Farmasi f99r; Farmasi f99v; Farmasi f100r; Farmasi f100v; Farmasi f101r; Farmasi f101v; Farmasi f102r1; Farmasi f102r2; Farmasi f102v2; Farmasi f102v1",
+ "toc_label": "Unit 7 — Farmasi (f87r–f102v): Bahan Obat, Wadah Apotek, dan Label",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Unit ini BUKAN terjemahan. Naskah Voynich belum terpecahkan; tidak ada arti kata Voynichese yang dikarang. Kolom eva adalah transkripsi EVA Takeshi Takahashi (IT2a-n.txt, format IVTFF 2.0, voynich.nu) atas Beinecke MS 408, disusun programatis per folio dengan penanda baris [folio.nomor]; kolom indonesian adalah penjelasan halaman. Huruf EVA adalah label bentuk glif, bukan bunyi yang pasti. Tanda ? menandai glif yang tak terbaca pasti oleh penyalin; <%> menandai awal paragraf, <$> akhir paragraf, dan <-> celah atau sambungan dalam format transkripsi. Folio f91, f92, f97, dan f98 hilang dari naskah sehingga tidak ada dalam unit ini; penomoran panel lembar lipat seperti f89r1/f89v1 dipertahankan apa adanya. Marginalia Latin/Jerman pada f116v tidak termasuk transkripsi EVA ini. Kolasi fisik terhadap naskah asli di Beinecke belum dilakukan; penjelasan gambar mengikuti pembagian bagian yang lazim dan metadata transkripsi.",
+  "PAGAR TEGAS KEJUJURAN ILMIAH: Naskah Voynich belum terpecahkan dan belum ada bacaan yang diterima konsensus ahli; penjelasan Indonesia di sini bukan terjemahan dan tidak mengarang arti kata, tanaman, penyakit, atau ramuan apa pun dari gambarnya. Setiap klaim pemecahan yang beredar — bahasa alami tersandi, singkatan, sampai hoaks — adalah hipotesis belum terbukti, bukan fakta, dan pembaca diajak membedakan apa yang sudah diketahui (perkamen, tinta, gambar, pola lambang) dari yang belum. Gambar tumbuhan dan figur biologisnya bukan panduan pengobatan, bukan resep, dan bukan nasihat kesehatan; jangan memakai tafsir gambar naskah ini untuk mengobati diri atau orang lain."
+ ],
+ "unit": 7
+}
