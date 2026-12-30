@@ -1,0 +1,921 @@
+{
+ "author_name": "Tradisi Mazmur (Daud dan penyair lain)",
+ "book_id": "kitab-mazmur",
+ "book_slug": "kitab-mazmur",
+ "collection": "Klasik Dunia",
+ "colophon": "Teks pendamping unit ini adalah bahasa Inggris King James Version, The Book of Psalms (Mazmur 51–60), Project Gutenberg eBook #10 (https://www.gutenberg.org/ebooks/10); KJV terbit pertama 1611 dan teks Gutenberg memakai ejaan yang telah dimodernkan, bukan ortografi cetakan 1611 persis. Bahasa asli Kitab Mazmur adalah Ibrani; edisi ini dengan sadar memakai rute Inggris KJV dan menyatakannya terbuka — label menu bahasanya Teks Inggris, bukan Teks Ibrani. Terjemahan Indonesia adalah tulisan baru dari teks Inggris itu (terjemahan dari terjemahan), bukan langsung dari Ibrani dan bukan salinan terjemahan LAI atau terjemahan modern lain. Judul-judul mazmur (superskripsi Ibrani) tidak termuat dalam paragraf sumber dan tidak dikarang. Kolasi cetakan fisik KJV dan teks Ibrani belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: Menunggu keputusan proyek.",
+ "division_note": "Unit 6 — Mazmur 51–60: 128 ayat/paragraf sejajar Inggris–Indonesia 1:1 per ayat (PSA-6.001–PSA-6.128, Mazmur 51:1 sampai Mazmur 60:12); pembagian 17 unit adalah pembagian pengerjaan proyek, bukan pembagian resmi kitab. Judul-judul mazmur (superskripsi) tidak termuat.",
+ "done_key": "pkt-kitab-mazmur-unit-6-done",
+ "glossary": [
+  {
+   "definition": "Tanaman yang dipakai dalam ritual pentahiran kuno untuk memercikkan air atau darah.",
+   "term": "hisop"
+  },
+  {
+   "definition": "Kesalahan karena pertumpahan darah atau pembunuhan yang menuntut pengampunan dan keadilan.",
+   "term": "kesalahan darah"
+  },
+  {
+   "definition": "Wadah kulit untuk menyimpan cairan; dalam Mazmur 56 menjadi gambaran penyimpanan air mata.",
+   "term": "kirbat"
+  },
+  {
+   "definition": "Alat musik petik kuno, render untuk psaltery dalam KJV.",
+   "term": "gambus"
+  },
+  {
+   "definition": "Berisi seruan kutuk atau pembalasan terhadap musuh dalam doa kuno.",
+   "term": "imprekatif"
+  },
+  {
+   "definition": "Penanda liturgis kuno yang dipertahankan; makna persisnya tidak pasti.",
+   "term": "Selah"
+  }
+ ],
+ "id": "kitab-mazmur-unit-6",
+ "id_number": 6,
+ "intro": "Unit 6 memuat Mazmur 51 sampai 60: pengakuan dosa dan permohonan hati yang bersih, lidah penipu, orang bodoh yang berkata tidak ada Allah, pengkhianatan sahabat karib, air mata yang disimpan, perlindungan di naungan sayap, pengadilan yang korup, musuh yang mengelilingi kota, dan bangsa yang merasa ditolak tetapi tetap berharap. Terjemahan Indonesia dalam unit ini dibuat baru dari teks Inggris King James Version 1611 (Project Gutenberg #10), bukan langsung dari bahasa Ibrani dan bukan menyalin terjemahan LAI atau terjemahan modern lain. Nama TUHAN dipakai untuk LORD, Allah untuk God, dan Tuhan untuk Lord, tanpa menyamakan ketiganya secara diam-diam; kata Selah dipertahankan. Pagar teologis: umat Islam mengimani Zabur yang diturunkan Allah kepada Nabi Daud (QS an-Nisa 163 dan al-Isra 55). Kitab Mazmur yang beredar dalam Alkitab Ibrani dan Kristen adalah teks yang diwarisi tradisi Yahudi-Kristen dan tidak dapat dipastikan persis sama dengan Zabur yang diturunkan. Proyek ini menyajikan teks yang beredar apa adanya untuk dibaca secara kritis dan dihormati, bukan mengklaimnya sebagai naskah Zabur asli, dan bukan sebagai ajaran atau fatwa proyek. Mazmur tidak semuanya karangan Daud; tradisi juga mengaitkan sebagian dengan Asaf, bani Korah, Salomo, Musa, dan penyair anonim. Ayat-ayat kutuk, kekerasan, dan musuh dibaca sebagai konteks puisi doa kuno, bukan panduan untuk membenci atau membalas pada masa kini. PAGAR TEGAS: Mazmur adalah teks suci tradisi Yahudi dan Kristen; unit ini disajikan dengan hormat untuk dibaca kritis, bukan vonis, takfir, atau label atas orang Yahudi, Kristen, Muslim, atau komunitas mana pun masa kini, bukan fatwa, dan bukan izin kekerasan, penghinaan, atau balas dendam. Ayat imprekatif (kutuk atas musuh) di dalamnya adalah puisi doa kuno orang tertindas yang menyerahkan pembalasan kepada Allah dalam konteks sejarahnya, bukan panduan membenci atau membalas hari ini. Ratapan yang menyuarakan putus asa dan rasa ditinggalkan bukan anjuran menyakiti diri atau bunuh diri; bila bacaan ini menyentuh keputusasaanmu, carilah bantuan — orang terpercaya, layanan Healing119 Kemenkes 119 ekstensi 8 (healing119.id), atau 112 dalam bahaya segera.",
+ "kicker_label": "Unit 6 — Mazmur 51–60",
+ "meta_description": "Kitab Mazmur Mazmur 51–60 (Unit 6) — teks Inggris King James Version sejajar terjemahan Indonesia baru dari Inggris (bukan dari Ibrani, bukan salinan LAI), dengan pagar: teks suci Yahudi-Kristen dibaca kritis dan hormat, bukan vonis atas komunitas masa kini; ayat imprekatif dalam konteks puisi doa kuno.",
+ "mode_key": "pkt-kitab-mazmur-mode",
+ "nav_label": "Unit 6 — Mazmur 51–60",
+ "number": 6,
+ "original_language": {
+  "code": "en",
+  "label": "Teks Inggris"
+ },
+ "page_slug": "kitab-mazmur-unit-6",
+ "paragraphs": [
+  {
+   "english": "Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions.",
+   "id": "PSA-6.001",
+   "indonesian": "Bermurah hatilah kepadaku, ya Allah, menurut kasih setia-Mu; menurut banyaknya kemurahan lembut-Mu hapuskanlah pelanggaranku.",
+   "section": "Mazmur 51:1"
+  },
+  {
+   "english": "Wash me throughly from mine iniquity, and cleanse me from my sin.",
+   "id": "PSA-6.002",
+   "indonesian": "Basuhlah aku bersih-bersih dari kejahatanku dan tahirkanlah aku dari dosaku.",
+   "section": "Mazmur 51:2"
+  },
+  {
+   "english": "For I acknowledge my transgressions: and my sin is ever before me.",
+   "id": "PSA-6.003",
+   "indonesian": "Sebab aku mengakui pelanggaranku; dan dosaku senantiasa ada di hadapanku.",
+   "section": "Mazmur 51:3"
+  },
+  {
+   "english": "Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou judgest.",
+   "id": "PSA-6.004",
+   "indonesian": "Terhadap Engkau, Engkau saja, aku telah berdosa dan melakukan kejahatan ini di hadapan-Mu; supaya Engkau dibenarkan ketika Engkau berbicara dan bersih ketika Engkau menghakimi.",
+   "section": "Mazmur 51:4"
+  },
+  {
+   "english": "Behold, I was shapen in iniquity; and in sin did my mother conceive me.",
+   "id": "PSA-6.005",
+   "indonesian": "Lihatlah, aku dibentuk dalam kejahatan; dan dalam dosa ibuku mengandung aku.",
+   "section": "Mazmur 51:5"
+  },
+  {
+   "english": "Behold, thou desirest truth in the inward parts: and in the hidden part thou shalt make me to know wisdom.",
+   "id": "PSA-6.006",
+   "indonesian": "Lihatlah, Engkau menginginkan kebenaran di bagian batin; dan di bagian tersembunyi Engkau akan membuat aku mengetahui hikmat.",
+   "section": "Mazmur 51:6"
+  },
+  {
+   "english": "Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.",
+   "id": "PSA-6.007",
+   "indonesian": "Tahirkanlah aku dengan hisop, maka aku akan bersih; basuhlah aku, maka aku akan lebih putih dari salju.",
+   "section": "Mazmur 51:7"
+  },
+  {
+   "english": "Make me to hear joy and gladness; that the bones which thou hast broken may rejoice.",
+   "id": "PSA-6.008",
+   "indonesian": "Buatlah aku mendengar sukacita dan kegembiraan; supaya tulang-tulang yang telah Engkau patahkan bergembira.",
+   "section": "Mazmur 51:8"
+  },
+  {
+   "english": "Hide thy face from my sins, and blot out all mine iniquities.",
+   "id": "PSA-6.009",
+   "indonesian": "Sembunyikanlah wajah-Mu dari dosa-dosaku dan hapuskanlah segala kejahatanku.",
+   "section": "Mazmur 51:9"
+  },
+  {
+   "english": "Create in me a clean heart, O God; and renew a right spirit within me.",
+   "id": "PSA-6.010",
+   "indonesian": "Ciptakanlah hati yang bersih di dalamku, ya Allah; dan perbaruilah roh yang benar di dalamku.",
+   "section": "Mazmur 51:10"
+  },
+  {
+   "english": "Cast me not away from thy presence; and take not thy holy spirit from me.",
+   "id": "PSA-6.011",
+   "indonesian": "Jangan campakkan aku dari hadirat-Mu; dan jangan ambil roh kudus-Mu dariku.",
+   "section": "Mazmur 51:11"
+  },
+  {
+   "english": "Restore unto me the joy of thy salvation; and uphold me with thy free spirit.",
+   "id": "PSA-6.012",
+   "indonesian": "Kembalikanlah kepadaku sukacita keselamatan-Mu; dan topanglah aku dengan roh bebas-Mu.",
+   "section": "Mazmur 51:12"
+  },
+  {
+   "english": "Then will I teach transgressors thy ways; and sinners shall be converted unto thee.",
+   "id": "PSA-6.013",
+   "indonesian": "Lalu aku akan mengajar para pelanggar jalan-jalan-Mu; dan orang berdosa akan berbalik kepada-Mu.",
+   "section": "Mazmur 51:13"
+  },
+  {
+   "english": "Deliver me from bloodguiltiness, O God, thou God of my salvation: and my tongue shall sing aloud of thy righteousness.",
+   "id": "PSA-6.014",
+   "indonesian": "Lepaskanlah aku dari kesalahan darah, ya Allah, Allah keselamatanku; dan lidahku akan menyanyikan kebenaran-Mu dengan nyaring.",
+   "section": "Mazmur 51:14"
+  },
+  {
+   "english": "O Lord, open thou my lips; and my mouth shall shew forth thy praise.",
+   "id": "PSA-6.015",
+   "indonesian": "Ya Tuhan, bukalah bibirku; dan mulutku akan menunjukkan pujian kepada-Mu.",
+   "section": "Mazmur 51:15"
+  },
+  {
+   "english": "For thou desirest not sacrifice; else would I give it: thou delightest not in burnt offering.",
+   "id": "PSA-6.016",
+   "indonesian": "Sebab Engkau tidak menginginkan korban; kalau tidak, aku akan memberikannya; Engkau tidak bergembira dalam korban bakaran.",
+   "section": "Mazmur 51:16"
+  },
+  {
+   "english": "The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.",
+   "id": "PSA-6.017",
+   "indonesian": "Korban-korban Allah ialah roh yang patah; hati yang patah dan remuk, ya Allah, tidak akan Engkau hinakan.",
+   "section": "Mazmur 51:17"
+  },
+  {
+   "english": "Do good in thy good pleasure unto Zion: build thou the walls of Jerusalem.",
+   "id": "PSA-6.018",
+   "indonesian": "Berbuat baiklah dalam perkenan-Mu kepada Sion; bangunlah tembok-tembok Yerusalem.",
+   "section": "Mazmur 51:18"
+  },
+  {
+   "english": "Then shalt thou be pleased with the sacrifices of righteousness, with burnt offering and whole burnt offering: then shall they offer bullocks upon thine altar.",
+   "id": "PSA-6.019",
+   "indonesian": "Lalu Engkau akan berkenan pada korban-korban kebenaran, korban bakaran dan korban bakaran utuh; lalu mereka akan mempersembahkan lembu muda di atas mezbah-Mu.",
+   "section": "Mazmur 51:19"
+  },
+  {
+   "english": "Why boastest thou thyself in mischief, O mighty man? the goodness of God endureth continually.",
+   "id": "PSA-6.020",
+   "indonesian": "Mengapa engkau bermegah dalam kejahatan, hai orang perkasa? Kebaikan Allah berlangsung terus-menerus.",
+   "section": "Mazmur 52:1"
+  },
+  {
+   "english": "The tongue deviseth mischiefs; like a sharp razor, working deceitfully.",
+   "id": "PSA-6.021",
+   "indonesian": "Lidah merancang kejahatan; seperti pisau cukur tajam, bekerja dengan menipu.",
+   "section": "Mazmur 52:2"
+  },
+  {
+   "english": "Thou lovest evil more than good; and lying rather than to speak righteousness. Selah.",
+   "id": "PSA-6.022",
+   "indonesian": "Engkau mencintai yang jahat lebih dari yang baik; dan dusta daripada berbicara kebenaran. Selah.",
+   "section": "Mazmur 52:3"
+  },
+  {
+   "english": "Thou lovest all devouring words, O thou deceitful tongue.",
+   "id": "PSA-6.023",
+   "indonesian": "Engkau mencintai semua kata yang melahap, hai lidah penipu.",
+   "section": "Mazmur 52:4"
+  },
+  {
+   "english": "God shall likewise destroy thee for ever, he shall take thee away, and pluck thee out of thy dwelling place, and root thee out of the land of the living. Selah.",
+   "id": "PSA-6.024",
+   "indonesian": "Allah juga akan membinasakan engkau untuk selamanya, Ia akan mengambil engkau dan mencabut engkau dari tempat tinggalmu dan mencabut akar engkau dari negeri orang hidup. Selah.",
+   "section": "Mazmur 52:5"
+  },
+  {
+   "english": "The righteous also shall see, and fear, and shall laugh at him:",
+   "id": "PSA-6.025",
+   "indonesian": "Orang benar juga akan melihat dan takut dan menertawakannya:",
+   "section": "Mazmur 52:6"
+  },
+  {
+   "english": "Lo, this is the man that made not God his strength; but trusted in the abundance of his riches, and strengthened himself in his wickedness.",
+   "id": "PSA-6.026",
+   "indonesian": "Lihatlah, inilah orang yang tidak menjadikan Allah kekuatannya; melainkan percaya pada kelimpahan kekayaannya dan menguatkan dirinya dalam kefasikannya.",
+   "section": "Mazmur 52:7"
+  },
+  {
+   "english": "But I am like a green olive tree in the house of God: I trust in the mercy of God for ever and ever.",
+   "id": "PSA-6.027",
+   "indonesian": "Tetapi aku seperti pohon zaitun hijau di rumah Allah; aku percaya pada kemurahan Allah untuk selama-lamanya.",
+   "section": "Mazmur 52:8"
+  },
+  {
+   "english": "I will praise thee for ever, because thou hast done it: and I will wait on thy name; for it is good before thy saints.",
+   "id": "PSA-6.028",
+   "indonesian": "Aku akan memuji Engkau untuk selamanya, karena Engkau telah melakukannya; dan aku akan menantikan nama-Mu; sebab itu baik di hadapan orang-orang kudus-Mu.",
+   "section": "Mazmur 52:9"
+  },
+  {
+   "english": "The fool hath said in his heart, There is no God. Corrupt are they, and have done abominable iniquity: there is none that doeth good.",
+   "id": "PSA-6.029",
+   "indonesian": "Orang bodoh telah berkata di hatinya: Tidak ada Allah. Mereka rusak dan telah melakukan kejahatan yang menjijikkan; tidak ada yang berbuat baik.",
+   "section": "Mazmur 53:1"
+  },
+  {
+   "english": "God looked down from heaven upon the children of men, to see if there were any that did understand, that did seek God.",
+   "id": "PSA-6.030",
+   "indonesian": "Allah memandang ke bawah dari langit kepada anak-anak manusia, untuk melihat apakah ada yang mengerti, yang mencari Allah.",
+   "section": "Mazmur 53:2"
+  },
+  {
+   "english": "Every one of them is gone back: they are altogether become filthy; there is none that doeth good, no, not one.",
+   "id": "PSA-6.031",
+   "indonesian": "Setiap orang dari mereka telah berbalik; mereka sama sekali menjadi kotor; tidak ada yang berbuat baik, tidak, tidak seorang pun.",
+   "section": "Mazmur 53:3"
+  },
+  {
+   "english": "Have the workers of iniquity no knowledge? who eat up my people as they eat bread: they have not called upon God.",
+   "id": "PSA-6.032",
+   "indonesian": "Tidakkah para pekerja kejahatan berpengetahuan? Mereka memakan umat-Ku seperti makan roti; mereka tidak berseru kepada Allah.",
+   "section": "Mazmur 53:4"
+  },
+  {
+   "english": "There were they in great fear, where no fear was: for God hath scattered the bones of him that encampeth against thee: thou hast put them to shame, because God hath despised them.",
+   "id": "PSA-6.033",
+   "indonesian": "Di sana mereka sangat takut, di mana tidak ada ketakutan; sebab Allah telah mencerai-beraikan tulang orang yang berkemah melawan engkau; engkau telah mempermalukan mereka, karena Allah telah menghina mereka.",
+   "section": "Mazmur 53:5"
+  },
+  {
+   "english": "Oh that the salvation of Israel were come out of Zion! When God bringeth back the captivity of his people, Jacob shall rejoice, and Israel shall be glad.",
+   "id": "PSA-6.034",
+   "indonesian": "Oh, kiranya keselamatan Israel datang dari Sion! Ketika Allah membawa kembali tawanan umat-Nya, Yakub akan bergembira dan Israel akan bergembira.",
+   "section": "Mazmur 53:6"
+  },
+  {
+   "english": "Save me, O God, by thy name, and judge me by thy strength.",
+   "id": "PSA-6.035",
+   "indonesian": "Selamatkanlah aku, ya Allah, oleh nama-Mu dan hakimilah aku oleh kekuatan-Mu.",
+   "section": "Mazmur 54:1"
+  },
+  {
+   "english": "Hear my prayer, O God; give ear to the words of my mouth.",
+   "id": "PSA-6.036",
+   "indonesian": "Dengarlah doaku, ya Allah; berilah telinga kepada kata-kata mulutku.",
+   "section": "Mazmur 54:2"
+  },
+  {
+   "english": "For strangers are risen up against me, and oppressors seek after my soul: they have not set God before them. Selah.",
+   "id": "PSA-6.037",
+   "indonesian": "Sebab orang asing bangkit melawan aku dan para penindas mengincar jiwaku; mereka tidak menempatkan Allah di hadapan mereka. Selah.",
+   "section": "Mazmur 54:3"
+  },
+  {
+   "english": "Behold, God is mine helper: the Lord is with them that uphold my soul.",
+   "id": "PSA-6.038",
+   "indonesian": "Lihatlah, Allah penolongku; Tuhan menyertai mereka yang menopang jiwaku.",
+   "section": "Mazmur 54:4"
+  },
+  {
+   "english": "He shall reward evil unto mine enemies: cut them off in thy truth.",
+   "id": "PSA-6.039",
+   "indonesian": "Ia akan membalas kejahatan kepada musuh-musuhku; lenyapkanlah mereka dalam kebenaran-Mu.",
+   "section": "Mazmur 54:5"
+  },
+  {
+   "english": "I will freely sacrifice unto thee: I will praise thy name, O LORD; for it is good.",
+   "id": "PSA-6.040",
+   "indonesian": "Aku akan mempersembahkan korban dengan bebas kepada-Mu; aku akan memuji nama-Mu, ya TUHAN; sebab itu baik.",
+   "section": "Mazmur 54:6"
+  },
+  {
+   "english": "For he hath delivered me out of all trouble: and mine eye hath seen his desire upon mine enemies.",
+   "id": "PSA-6.041",
+   "indonesian": "Sebab Ia telah melepaskan aku dari segala kesesakan; dan mataku telah melihat keinginannya atas musuh-musuhku.",
+   "section": "Mazmur 54:7"
+  },
+  {
+   "english": "Give ear to my prayer, O God; and hide not thyself from my supplication.",
+   "id": "PSA-6.042",
+   "indonesian": "Berilah telinga kepada doaku, ya Allah; dan jangan sembunyikan diri-Mu dari permohonanku.",
+   "section": "Mazmur 55:1"
+  },
+  {
+   "english": "Attend unto me, and hear me: I mourn in my complaint, and make a noise;",
+   "id": "PSA-6.043",
+   "indonesian": "Perhatikanlah aku dan dengarlah aku; aku meratap dalam keluhanku dan bersuara;",
+   "section": "Mazmur 55:2"
+  },
+  {
+   "english": "Because of the voice of the enemy, because of the oppression of the wicked: for they cast iniquity upon me, and in wrath they hate me.",
+   "id": "PSA-6.044",
+   "indonesian": "karena suara musuh, karena penindasan orang fasik; sebab mereka melemparkan kejahatan kepadaku dan dalam murka mereka membenci aku.",
+   "section": "Mazmur 55:3"
+  },
+  {
+   "english": "My heart is sore pained within me: and the terrors of death are fallen upon me.",
+   "id": "PSA-6.045",
+   "indonesian": "Hatiku sangat sakit di dalamku; dan kengerian maut telah menimpa aku.",
+   "section": "Mazmur 55:4"
+  },
+  {
+   "english": "Fearfulness and trembling are come upon me, and horror hath overwhelmed me.",
+   "id": "PSA-6.046",
+   "indonesian": "Ketakutan dan gemetar telah datang kepadaku dan kengerian melanda aku.",
+   "section": "Mazmur 55:5"
+  },
+  {
+   "english": "And I said, Oh that I had wings like a dove! for then would I fly away, and be at rest.",
+   "id": "PSA-6.047",
+   "indonesian": "Dan aku berkata: Oh, kiranya aku mempunyai sayap seperti merpati! Sebab lalu aku akan terbang pergi dan beristirahat.",
+   "section": "Mazmur 55:6"
+  },
+  {
+   "english": "Lo, then would I wander far off, and remain in the wilderness. Selah.",
+   "id": "PSA-6.048",
+   "indonesian": "Lihatlah, lalu aku akan mengembara jauh dan tinggal di padang gurun. Selah.",
+   "section": "Mazmur 55:7"
+  },
+  {
+   "english": "I would hasten my escape from the windy storm and tempest.",
+   "id": "PSA-6.049",
+   "indonesian": "Aku akan mempercepat pelarianku dari badai berangin dan topan.",
+   "section": "Mazmur 55:8"
+  },
+  {
+   "english": "Destroy, O Lord, and divide their tongues: for I have seen violence and strife in the city.",
+   "id": "PSA-6.050",
+   "indonesian": "Hancurkanlah, ya Tuhan, dan bagi-bagilah lidah mereka; sebab aku telah melihat kekerasan dan pertikaian di kota.",
+   "section": "Mazmur 55:9"
+  },
+  {
+   "english": "Day and night they go about it upon the walls thereof: mischief also and sorrow are in the midst of it.",
+   "id": "PSA-6.051",
+   "indonesian": "Siang dan malam mereka mengelilinginya di atas tembok-temboknya; kejahatan dan duka juga ada di tengahnya.",
+   "section": "Mazmur 55:10"
+  },
+  {
+   "english": "Wickedness is in the midst thereof: deceit and guile depart not from her streets.",
+   "id": "PSA-6.052",
+   "indonesian": "Kefasikan ada di tengahnya; tipu daya dan kelicikan tidak pergi dari jalan-jalannya.",
+   "section": "Mazmur 55:11"
+  },
+  {
+   "english": "For it was not an enemy that reproached me; then I could have borne it: neither was it he that hated me that did magnify himself against me; then I would have hid myself from him:",
+   "id": "PSA-6.053",
+   "indonesian": "Sebab bukan musuh yang mencela aku; kalau begitu aku dapat menanggungnya; bukan pula orang yang membenci aku yang membesarkan diri melawan aku; kalau begitu aku akan bersembunyi darinya:",
+   "section": "Mazmur 55:12"
+  },
+  {
+   "english": "But it was thou, a man mine equal, my guide, and mine acquaintance.",
+   "id": "PSA-6.054",
+   "indonesian": "tetapi engkau, orang yang setara denganku, penuntunku dan kenalanku.",
+   "section": "Mazmur 55:13"
+  },
+  {
+   "english": "We took sweet counsel together, and walked unto the house of God in company.",
+   "id": "PSA-6.055",
+   "indonesian": "Kami mengambil musyawarah manis bersama dan berjalan ke rumah Allah dalam rombongan.",
+   "section": "Mazmur 55:14"
+  },
+  {
+   "english": "Let death seize upon them, and let them go down quick into hell: for wickedness is in their dwellings, and among them.",
+   "id": "PSA-6.056",
+   "indonesian": "Biarlah maut menangkap mereka dan biarlah mereka turun hidup-hidup ke neraka; sebab kefasikan ada di tempat tinggal mereka dan di antara mereka.",
+   "section": "Mazmur 55:15"
+  },
+  {
+   "english": "As for me, I will call upon God; and the LORD shall save me.",
+   "id": "PSA-6.057",
+   "indonesian": "Adapun aku, aku akan berseru kepada Allah; dan TUHAN akan menyelamatkan aku.",
+   "section": "Mazmur 55:16"
+  },
+  {
+   "english": "Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.",
+   "id": "PSA-6.058",
+   "indonesian": "Petang, pagi, dan tengah hari aku akan berdoa dan berseru nyaring; dan Ia akan mendengar suaraku.",
+   "section": "Mazmur 55:17"
+  },
+  {
+   "english": "He hath delivered my soul in peace from the battle that was against me: for there were many with me.",
+   "id": "PSA-6.059",
+   "indonesian": "Ia telah melepaskan jiwaku dalam damai dari pertempuran yang melawan aku; sebab banyak orang menyertai aku.",
+   "section": "Mazmur 55:18"
+  },
+  {
+   "english": "God shall hear, and afflict them, even he that abideth of old. Selah. Because they have no changes, therefore they fear not God.",
+   "id": "PSA-6.060",
+   "indonesian": "Allah akan mendengar dan menyengsarakan mereka, bahkan Dia yang tinggal sejak purba. Selah. Karena mereka tidak berubah, sebab itu mereka tidak takut kepada Allah.",
+   "section": "Mazmur 55:19"
+  },
+  {
+   "english": "He hath put forth his hands against such as be at peace with him: he hath broken his covenant.",
+   "id": "PSA-6.061",
+   "indonesian": "Ia telah mengulurkan tangan melawan mereka yang berdamai dengannya; ia telah melanggar perjanjiannya.",
+   "section": "Mazmur 55:20"
+  },
+  {
+   "english": "The words of his mouth were smoother than butter, but war was in his heart: his words were softer than oil, yet were they drawn swords.",
+   "id": "PSA-6.062",
+   "indonesian": "Kata-kata mulutnya lebih licin dari mentega, tetapi perang ada di hatinya; kata-katanya lebih lembut dari minyak, namun itu pedang terhunus.",
+   "section": "Mazmur 55:21"
+  },
+  {
+   "english": "Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved.",
+   "id": "PSA-6.063",
+   "indonesian": "Lemparkanlah bebanmu kepada TUHAN dan Ia akan menopang engkau; Ia tidak akan pernah membiarkan orang benar digoyahkan.",
+   "section": "Mazmur 55:22"
+  },
+  {
+   "english": "But thou, O God, shalt bring them down into the pit of destruction: bloody and deceitful men shall not live out half their days; but I will trust in thee.",
+   "id": "PSA-6.064",
+   "indonesian": "Tetapi Engkau, ya Allah, akan menurunkan mereka ke lubang kebinasaan; orang berdarah dan penipu tidak akan hidup sampai separuh hari mereka; tetapi aku akan percaya kepada-Mu.",
+   "section": "Mazmur 55:23"
+  },
+  {
+   "english": "Be merciful unto me, O God: for man would swallow me up; he fighting daily oppresseth me.",
+   "id": "PSA-6.065",
+   "indonesian": "Bermurah hatilah kepadaku, ya Allah; sebab manusia hendak menelan aku; ia berperang setiap hari menindas aku.",
+   "section": "Mazmur 56:1"
+  },
+  {
+   "english": "Mine enemies would daily swallow me up: for they be many that fight against me, O thou most High.",
+   "id": "PSA-6.066",
+   "indonesian": "Musuh-musuhku setiap hari hendak menelan aku; sebab banyak yang berperang melawan aku, ya Engkau Yang Mahatinggi.",
+   "section": "Mazmur 56:2"
+  },
+  {
+   "english": "What time I am afraid, I will trust in thee.",
+   "id": "PSA-6.067",
+   "indonesian": "Pada waktu aku takut, aku akan percaya kepada-Mu.",
+   "section": "Mazmur 56:3"
+  },
+  {
+   "english": "In God I will praise his word, in God I have put my trust; I will not fear what flesh can do unto me.",
+   "id": "PSA-6.068",
+   "indonesian": "Di dalam Allah aku akan memuji firman-Nya, di dalam Allah aku telah menaruh kepercayaanku; aku tidak akan takut apa yang dapat dilakukan daging kepadaku.",
+   "section": "Mazmur 56:4"
+  },
+  {
+   "english": "Every day they wrest my words: all their thoughts are against me for evil.",
+   "id": "PSA-6.069",
+   "indonesian": "Setiap hari mereka memutarbalikkan kata-kataku; semua pikiran mereka melawan aku untuk kejahatan.",
+   "section": "Mazmur 56:5"
+  },
+  {
+   "english": "They gather themselves together, they hide themselves, they mark my steps, when they wait for my soul.",
+   "id": "PSA-6.070",
+   "indonesian": "Mereka berkumpul bersama, mereka menyembunyikan diri, mereka menandai langkahku ketika mereka menantikan jiwaku.",
+   "section": "Mazmur 56:6"
+  },
+  {
+   "english": "Shall they escape by iniquity? in thine anger cast down the people, O God.",
+   "id": "PSA-6.071",
+   "indonesian": "Akankah mereka lolos oleh kejahatan? Dalam kemarahan-Mu jatuhkanlah bangsa-bangsa, ya Allah.",
+   "section": "Mazmur 56:7"
+  },
+  {
+   "english": "Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?",
+   "id": "PSA-6.072",
+   "indonesian": "Engkau menghitung pengembaraanku; masukkanlah air mataku ke dalam kirbat-Mu; bukankah itu ada di kitab-Mu?",
+   "section": "Mazmur 56:8"
+  },
+  {
+   "english": "When I cry unto thee, then shall mine enemies turn back: this I know; for God is for me.",
+   "id": "PSA-6.073",
+   "indonesian": "Ketika aku berseru kepada-Mu, musuh-musuhku akan berbalik; ini aku tahu; sebab Allah berpihak kepadaku.",
+   "section": "Mazmur 56:9"
+  },
+  {
+   "english": "In God will I praise his word: in the LORD will I praise his word.",
+   "id": "PSA-6.074",
+   "indonesian": "Di dalam Allah aku akan memuji firman-Nya; di dalam TUHAN aku akan memuji firman-Nya.",
+   "section": "Mazmur 56:10"
+  },
+  {
+   "english": "In God have I put my trust: I will not be afraid what man can do unto me.",
+   "id": "PSA-6.075",
+   "indonesian": "Di dalam Allah aku telah menaruh kepercayaanku; aku tidak akan takut apa yang dapat dilakukan manusia kepadaku.",
+   "section": "Mazmur 56:11"
+  },
+  {
+   "english": "Thy vows are upon me, O God: I will render praises unto thee.",
+   "id": "PSA-6.076",
+   "indonesian": "Nazar-Mu ada padaku, ya Allah; aku akan menyampaikan pujian kepada-Mu.",
+   "section": "Mazmur 56:12"
+  },
+  {
+   "english": "For thou hast delivered my soul from death: wilt not thou deliver my feet from falling, that I may walk before God in the light of the living?",
+   "id": "PSA-6.077",
+   "indonesian": "Sebab Engkau telah melepaskan jiwaku dari maut; tidakkah Engkau melepaskan kakiku dari jatuh, supaya aku berjalan di hadapan Allah dalam terang orang hidup?",
+   "section": "Mazmur 56:13"
+  },
+  {
+   "english": "Be merciful unto me, O God, be merciful unto me: for my soul trusteth in thee: yea, in the shadow of thy wings will I make my refuge, until these calamities be overpast.",
+   "id": "PSA-6.078",
+   "indonesian": "Bermurah hatilah kepadaku, ya Allah, bermurah hatilah kepadaku; sebab jiwaku percaya kepada-Mu; ya, di naungan sayap-Mu aku akan membuat perlindunganku, sampai bencana-bencana ini berlalu.",
+   "section": "Mazmur 57:1"
+  },
+  {
+   "english": "I will cry unto God most high; unto God that performeth all things for me.",
+   "id": "PSA-6.079",
+   "indonesian": "Aku akan berseru kepada Allah Yang Mahatinggi; kepada Allah yang melaksanakan segala hal bagiku.",
+   "section": "Mazmur 57:2"
+  },
+  {
+   "english": "He shall send from heaven, and save me from the reproach of him that would swallow me up. Selah. God shall send forth his mercy and his truth.",
+   "id": "PSA-6.080",
+   "indonesian": "Ia akan mengirim dari langit dan menyelamatkan aku dari celaan orang yang hendak menelan aku. Selah. Allah akan mengirimkan kemurahan dan kebenaran-Nya.",
+   "section": "Mazmur 57:3"
+  },
+  {
+   "english": "My soul is among lions: and I lie even among them that are set on fire, even the sons of men, whose teeth are spears and arrows, and their tongue a sharp sword.",
+   "id": "PSA-6.081",
+   "indonesian": "Jiwaku ada di antara singa-singa; dan aku berbaring di antara mereka yang menyala, anak-anak manusia, yang giginya tombak dan anak panah dan lidahnya pedang tajam.",
+   "section": "Mazmur 57:4"
+  },
+  {
+   "english": "Be thou exalted, O God, above the heavens; let thy glory be above all the earth.",
+   "id": "PSA-6.082",
+   "indonesian": "Ditinggikanlah Engkau, ya Allah, di atas langit; biarlah kemuliaan-Mu di atas seluruh bumi.",
+   "section": "Mazmur 57:5"
+  },
+  {
+   "english": "They have prepared a net for my steps; my soul is bowed down: they have digged a pit before me, into the midst whereof they are fallen themselves. Selah.",
+   "id": "PSA-6.083",
+   "indonesian": "Mereka telah menyiapkan jaring untuk langkahku; jiwaku membungkuk; mereka telah menggali lubang di hadapanku, ke tengahnya mereka sendiri telah jatuh. Selah.",
+   "section": "Mazmur 57:6"
+  },
+  {
+   "english": "My heart is fixed, O God, my heart is fixed: I will sing and give praise.",
+   "id": "PSA-6.084",
+   "indonesian": "Hatiku tetap, ya Allah, hatiku tetap; aku akan bernyanyi dan memuji.",
+   "section": "Mazmur 57:7"
+  },
+  {
+   "english": "Awake up, my glory; awake, psaltery and harp: I myself will awake early.",
+   "id": "PSA-6.085",
+   "indonesian": "Terjagalah, kemuliaanku; terjagalah, gambus dan kecapi; aku sendiri akan bangun pagi-pagi.",
+   "section": "Mazmur 57:8"
+  },
+  {
+   "english": "I will praise thee, O Lord, among the people: I will sing unto thee among the nations.",
+   "id": "PSA-6.086",
+   "indonesian": "Aku akan memuji Engkau, ya Tuhan, di antara bangsa-bangsa; aku akan bernyanyi bagi-Mu di antara bangsa-bangsa.",
+   "section": "Mazmur 57:9"
+  },
+  {
+   "english": "For thy mercy is great unto the heavens, and thy truth unto the clouds.",
+   "id": "PSA-6.087",
+   "indonesian": "Sebab kemurahan-Mu besar sampai langit dan kebenaran-Mu sampai awan-awan.",
+   "section": "Mazmur 57:10"
+  },
+  {
+   "english": "Be thou exalted, O God, above the heavens: let thy glory be above all the earth.",
+   "id": "PSA-6.088",
+   "indonesian": "Ditinggikanlah Engkau, ya Allah, di atas langit; biarlah kemuliaan-Mu di atas seluruh bumi.",
+   "section": "Mazmur 57:11"
+  },
+  {
+   "english": "Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men?",
+   "id": "PSA-6.089",
+   "indonesian": "Apakah kamu sungguh berbicara kebenaran, hai jemaah? Apakah kamu menghakimi dengan lurus, hai anak-anak manusia?",
+   "section": "Mazmur 58:1"
+  },
+  {
+   "english": "Yea, in heart ye work wickedness; ye weigh the violence of your hands in the earth.",
+   "id": "PSA-6.090",
+   "indonesian": "Ya, di hati kamu mengerjakan kefasikan; kamu menimbang kekerasan tanganmu di bumi.",
+   "section": "Mazmur 58:2"
+  },
+  {
+   "english": "The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.",
+   "id": "PSA-6.091",
+   "indonesian": "Orang fasik terasing sejak kandungan; mereka menyimpang segera setelah lahir, berbicara dusta.",
+   "section": "Mazmur 58:3"
+  },
+  {
+   "english": "Their poison is like the poison of a serpent: they are like the deaf adder that stoppeth her ear;",
+   "id": "PSA-6.092",
+   "indonesian": "Bisa mereka seperti bisa ular; mereka seperti ular berbisa tuli yang menutup telinganya;",
+   "section": "Mazmur 58:4"
+  },
+  {
+   "english": "Which will not hearken to the voice of charmers, charming never so wisely.",
+   "id": "PSA-6.093",
+   "indonesian": "yang tidak akan mendengarkan suara para penjinak, menjinakkan sebijaksana apa pun.",
+   "section": "Mazmur 58:5"
+  },
+  {
+   "english": "Break their teeth, O God, in their mouth: break out the great teeth of the young lions, O LORD.",
+   "id": "PSA-6.094",
+   "indonesian": "Patahkanlah gigi mereka, ya Allah, di mulut mereka; patahkanlah gigi besar anak-anak singa, ya TUHAN.",
+   "section": "Mazmur 58:6"
+  },
+  {
+   "english": "Let them melt away as waters which run continually: when he bendeth his bow to shoot his arrows, let them be as cut in pieces.",
+   "id": "PSA-6.095",
+   "indonesian": "Biarlah mereka meleleh seperti air yang terus mengalir; ketika ia membentangkan busurnya untuk menembakkan anak panahnya, biarlah itu seperti terpotong berkeping-keping.",
+   "section": "Mazmur 58:7"
+  },
+  {
+   "english": "As a snail which melteth, let every one of them pass away: like the untimely birth of a woman, that they may not see the sun.",
+   "id": "PSA-6.096",
+   "indonesian": "Seperti siput yang meleleh, biarlah setiap orang dari mereka berlalu; seperti kelahiran perempuan yang belum waktunya, supaya mereka tidak melihat matahari.",
+   "section": "Mazmur 58:8"
+  },
+  {
+   "english": "Before your pots can feel the thorns, he shall take them away as with a whirlwind, both living, and in his wrath.",
+   "id": "PSA-6.097",
+   "indonesian": "Sebelum periukmu dapat merasakan duri, Ia akan mengambil mereka seperti dengan angin puting beliung, baik yang hidup maupun dalam murka-Nya.",
+   "section": "Mazmur 58:9"
+  },
+  {
+   "english": "The righteous shall rejoice when he seeth the vengeance: he shall wash his feet in the blood of the wicked.",
+   "id": "PSA-6.098",
+   "indonesian": "Orang benar akan bergembira ketika ia melihat pembalasan; ia akan membasuh kakinya dalam darah orang fasik.",
+   "section": "Mazmur 58:10"
+  },
+  {
+   "english": "So that a man shall say, Verily there is a reward for the righteous: verily he is a God that judgeth in the earth.",
+   "id": "PSA-6.099",
+   "indonesian": "Sehingga orang akan berkata: Sungguh ada upah bagi orang benar; sungguh Ia Allah yang menghakimi di bumi.",
+   "section": "Mazmur 58:11"
+  },
+  {
+   "english": "Deliver me from mine enemies, O my God: defend me from them that rise up against me.",
+   "id": "PSA-6.100",
+   "indonesian": "Lepaskanlah aku dari musuh-musuhku, ya Allahku; belalah aku dari mereka yang bangkit melawan aku.",
+   "section": "Mazmur 59:1"
+  },
+  {
+   "english": "Deliver me from the workers of iniquity, and save me from bloody men.",
+   "id": "PSA-6.101",
+   "indonesian": "Lepaskanlah aku dari para pekerja kejahatan dan selamatkanlah aku dari orang berdarah.",
+   "section": "Mazmur 59:2"
+  },
+  {
+   "english": "For, lo, they lie in wait for my soul: the mighty are gathered against me; not for my transgression, nor for my sin, O LORD.",
+   "id": "PSA-6.102",
+   "indonesian": "Sebab lihatlah, mereka mengintai jiwaku; orang perkasa berkumpul melawan aku; bukan karena pelanggaranku atau dosaku, ya TUHAN.",
+   "section": "Mazmur 59:3"
+  },
+  {
+   "english": "They run and prepare themselves without my fault: awake to help me, and behold.",
+   "id": "PSA-6.103",
+   "indonesian": "Mereka berlari dan menyiapkan diri tanpa kesalahanku; terjagalah untuk menolong aku dan lihatlah.",
+   "section": "Mazmur 59:4"
+  },
+  {
+   "english": "Thou therefore, O LORD God of hosts, the God of Israel, awake to visit all the heathen: be not merciful to any wicked transgressors. Selah.",
+   "id": "PSA-6.104",
+   "indonesian": "Engkau sebab itu, ya TUHAN, Allah semesta alam, Allah Israel, terjagalah untuk mengunjungi semua bangsa kafir; jangan bermurah hati kepada pelanggar fasik mana pun. Selah.",
+   "section": "Mazmur 59:5"
+  },
+  {
+   "english": "They return at evening: they make a noise like a dog, and go round about the city.",
+   "id": "PSA-6.105",
+   "indonesian": "Mereka kembali pada petang; mereka bersuara seperti anjing dan mengelilingi kota.",
+   "section": "Mazmur 59:6"
+  },
+  {
+   "english": "Behold, they belch out with their mouth: swords are in their lips: for who, say they, doth hear?",
+   "id": "PSA-6.106",
+   "indonesian": "Lihatlah, mereka menyemburkan dengan mulut mereka; pedang ada di bibir mereka; sebab siapa, kata mereka, yang mendengar?",
+   "section": "Mazmur 59:7"
+  },
+  {
+   "english": "But thou, O LORD, shalt laugh at them; thou shalt have all the heathen in derision.",
+   "id": "PSA-6.107",
+   "indonesian": "Tetapi Engkau, ya TUHAN, akan menertawakan mereka; Engkau akan mengejek semua bangsa kafir.",
+   "section": "Mazmur 59:8"
+  },
+  {
+   "english": "Because of his strength will I wait upon thee: for God is my defence.",
+   "id": "PSA-6.108",
+   "indonesian": "Karena kekuatannya aku akan menantikan Engkau; sebab Allah pertahananku.",
+   "section": "Mazmur 59:9"
+  },
+  {
+   "english": "The God of my mercy shall prevent me: God shall let me see my desire upon mine enemies.",
+   "id": "PSA-6.109",
+   "indonesian": "Allah kemurahanku akan mendahului aku; Allah akan membuat aku melihat keinginanku atas musuh-musuhku.",
+   "section": "Mazmur 59:10"
+  },
+  {
+   "english": "Slay them not, lest my people forget: scatter them by thy power; and bring them down, O Lord our shield.",
+   "id": "PSA-6.110",
+   "indonesian": "Jangan bunuh mereka, supaya umatku tidak lupa; cerai-beraikanlah mereka oleh kuasa-Mu dan jatuhkanlah mereka, ya Tuhan perisai kami.",
+   "section": "Mazmur 59:11"
+  },
+  {
+   "english": "For the sin of their mouth and the words of their lips let them even be taken in their pride: and for cursing and lying which they speak.",
+   "id": "PSA-6.111",
+   "indonesian": "Karena dosa mulut mereka dan kata-kata bibir mereka biarlah mereka tertangkap dalam kesombongan mereka; dan karena kutuk dan dusta yang mereka ucapkan.",
+   "section": "Mazmur 59:12"
+  },
+  {
+   "english": "Consume them in wrath, consume them, that they may not be: and let them know that God ruleth in Jacob unto the ends of the earth. Selah.",
+   "id": "PSA-6.112",
+   "indonesian": "Habiskanlah mereka dalam murka, habiskanlah mereka, supaya mereka tidak ada; dan biarlah mereka tahu bahwa Allah memerintah di Yakub sampai ujung bumi. Selah.",
+   "section": "Mazmur 59:13"
+  },
+  {
+   "english": "And at evening let them return; and let them make a noise like a dog, and go round about the city.",
+   "id": "PSA-6.113",
+   "indonesian": "Dan pada petang biarlah mereka kembali; dan biarlah mereka bersuara seperti anjing dan mengelilingi kota.",
+   "section": "Mazmur 59:14"
+  },
+  {
+   "english": "Let them wander up and down for meat, and grudge if they be not satisfied.",
+   "id": "PSA-6.114",
+   "indonesian": "Biarlah mereka mengembara naik turun mencari makanan dan menggerutu jika tidak dipuaskan.",
+   "section": "Mazmur 59:15"
+  },
+  {
+   "english": "But I will sing of thy power; yea, I will sing aloud of thy mercy in the morning: for thou hast been my defence and refuge in the day of my trouble.",
+   "id": "PSA-6.115",
+   "indonesian": "Tetapi aku akan menyanyikan kuasa-Mu; ya, aku akan menyanyikan kemurahan-Mu dengan nyaring pada pagi hari; sebab Engkau telah menjadi pertahanan dan perlindunganku pada hari kesesakanku.",
+   "section": "Mazmur 59:16"
+  },
+  {
+   "english": "Unto thee, O my strength, will I sing: for God is my defence, and the God of my mercy.",
+   "id": "PSA-6.116",
+   "indonesian": "Kepada-Mu, ya kekuatanku, aku akan bernyanyi; sebab Allah pertahananku dan Allah kemurahanku.",
+   "section": "Mazmur 59:17"
+  },
+  {
+   "english": "O God, thou hast cast us off, thou hast scattered us, thou hast been displeased; O turn thyself to us again.",
+   "id": "PSA-6.117",
+   "indonesian": "Ya Allah, Engkau telah menolak kami, mencerai-beraikan kami, Engkau telah tidak berkenan; berbaliklah kepada kami lagi.",
+   "section": "Mazmur 60:1"
+  },
+  {
+   "english": "Thou hast made the earth to tremble; thou hast broken it: heal the breaches thereof; for it shaketh.",
+   "id": "PSA-6.118",
+   "indonesian": "Engkau telah membuat bumi gemetar; Engkau telah mematahkannya; sembuhkanlah retakannya; sebab itu berguncang.",
+   "section": "Mazmur 60:2"
+  },
+  {
+   "english": "Thou hast shewed thy people hard things: thou hast made us to drink the wine of astonishment.",
+   "id": "PSA-6.119",
+   "indonesian": "Engkau telah menunjukkan hal-hal keras kepada umat-Mu; Engkau telah membuat kami minum anggur keheranan.",
+   "section": "Mazmur 60:3"
+  },
+  {
+   "english": "Thou hast given a banner to them that fear thee, that it may be displayed because of the truth. Selah.",
+   "id": "PSA-6.120",
+   "indonesian": "Engkau telah memberikan panji kepada mereka yang takut kepada-Mu, supaya itu ditampilkan karena kebenaran. Selah.",
+   "section": "Mazmur 60:4"
+  },
+  {
+   "english": "That thy beloved may be delivered; save with thy right hand, and hear me.",
+   "id": "PSA-6.121",
+   "indonesian": "Supaya kekasih-Mu dilepaskan; selamatkanlah dengan tangan kanan-Mu dan dengarlah aku.",
+   "section": "Mazmur 60:5"
+  },
+  {
+   "english": "God hath spoken in his holiness; I will rejoice, I will divide Shechem, and mete out the valley of Succoth.",
+   "id": "PSA-6.122",
+   "indonesian": "Allah telah berfirman dalam kekudusan-Nya; aku akan bergembira, aku akan membagi Sikhem dan mengukur lembah Sukot.",
+   "section": "Mazmur 60:6"
+  },
+  {
+   "english": "Gilead is mine, and Manasseh is mine; Ephraim also is the strength of mine head; Judah is my lawgiver;",
+   "id": "PSA-6.123",
+   "indonesian": "Gilead milikku dan Manasye milikku; Efraim juga kekuatan kepalaku; Yehuda pemberi hukumku;",
+   "section": "Mazmur 60:7"
+  },
+  {
+   "english": "Moab is my washpot; over Edom will I cast out my shoe: Philistia, triumph thou because of me.",
+   "id": "PSA-6.124",
+   "indonesian": "Moab bejana basuhku; atas Edom aku akan melemparkan kasutku; Filistia, menanglah karena aku.",
+   "section": "Mazmur 60:8"
+  },
+  {
+   "english": "Who will bring me into the strong city? who will lead me into Edom?",
+   "id": "PSA-6.125",
+   "indonesian": "Siapa akan membawa aku ke kota yang kuat? Siapa akan memimpin aku ke Edom?",
+   "section": "Mazmur 60:9"
+  },
+  {
+   "english": "Wilt not thou, O God, which hadst cast us off? and thou, O God, which didst not go out with our armies?",
+   "id": "PSA-6.126",
+   "indonesian": "Tidakkah Engkau, ya Allah, yang telah menolak kami? Dan Engkau, ya Allah, yang tidak keluar bersama tentara kami?",
+   "section": "Mazmur 60:10"
+  },
+  {
+   "english": "Give us help from trouble: for vain is the help of man.",
+   "id": "PSA-6.127",
+   "indonesian": "Berikanlah kami pertolongan dari kesesakan; sebab pertolongan manusia sia-sia.",
+   "section": "Mazmur 60:11"
+  },
+  {
+   "english": "Through God we shall do valiantly: for he it is that shall tread down our enemies.",
+   "id": "PSA-6.128",
+   "indonesian": "Melalui Allah kami akan berbuat gagah; sebab Dialah yang akan menginjak musuh-musuh kami.",
+   "section": "Mazmur 60:12"
+  }
+ ],
+ "project_intro": "Pustaka Klasik Terbuka menyajikan Kitab Mazmur dalam 17 unit sejajar Inggris-Indonesia dari King James Version 1611 (Project Gutenberg #10), 2.461 ayat. Tujuannya memberi akses baca kritis kepada teks klasik yang berpengaruh luas, dengan syarah, glosarium, dan pagar teologis yang jujur di tiap unit. Pagar teologis: umat Islam mengimani Zabur yang diturunkan Allah kepada Nabi Daud (QS an-Nisa 163 dan al-Isra 55). Kitab Mazmur yang beredar dalam Alkitab Ibrani dan Kristen adalah teks yang diwarisi tradisi Yahudi-Kristen; tidak dapat dipastikan persis sama dengan Zabur yang diturunkan. Proyek menyajikan teks yang beredar ini apa adanya untuk dibaca kritis dan dihormati, bukan mengklaimnya naskah Zabur asli dan bukan menjadikannya ajaran atau fatwa proyek. Mazmur pun tidak semuanya karangan Daud; tradisi menyebut pula Asaf, bani Korah, Salomo, Musa, dan penyair anonim. Ayat kutuk, kekerasan, dan bahasa tentang musuh dibaca sebagai puisi doa kuno dalam konteksnya, bukan panduan membenci atau membalas pada masa kini. Terjemahan Indonesia dibuat baru dari KJV; ia bukan terjemahan langsung dari Ibrani dan bukan salinan LAI atau terjemahan modern. Pembaca yang membutuhkan kajian bahasa asli atau bimbingan keagamaan hendaknya merujuk ahli dan tradisi masing-masing. PAGAR TEGAS: Mazmur adalah teks suci tradisi Yahudi dan Kristen yang disajikan dengan hormat untuk dibaca kritis; isinya bukan vonis, takfir, atau label atas orang Yahudi, Kristen, Muslim, atau komunitas mana pun masa kini, bukan fatwa, dan bukan izin kekerasan, penghinaan, atau balas dendam. Mazmur imprekatif (ayat kutuk atas musuh, misalnya Mazmur 69, 109, 137, 139) adalah puisi doa kuno dari orang tertindas yang menyerahkan pembalasan kepada Allah dalam konteks sejarahnya; ayat-ayat itu tidak boleh dipakai membenarkan kekerasan atau kebencian hari ini. Sebagian mazmur ratapan (misalnya Mazmur 13, 22, 42–43, 88) menyuarakan putus asa dan rasa ditinggalkan; membacanya bukan anjuran menyakiti diri atau bunuh diri. Bila bacaan ini menyentuh keputusasaanmu sendiri, berhentilah sejenak dan carilah bantuan: hubungi orang terpercaya, atau layanan Healing119 Kementerian Kesehatan di 119 ekstensi 8 (healing119.id); dalam bahaya segera hubungi 112.",
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "closing_indonesian": "llah kami akan berbuat gagah; sebab Dialah yang akan menginjak musuh-musuh kami.",
+  "first_paragraph_id": "PSA-6.001",
+  "last_paragraph_id": "PSA-6.128",
+  "opening_indonesian": "Bermurah hatilah kepadaku, ya Allah, menurut kasih setia-Mu; menurut banyaknya k",
+  "paragraph_count": 128,
+  "sections": [
+   "Mazmur 51:1",
+   "Mazmur 60:12"
+  ]
+ },
+ "reflection_questions": [
+  "Pengakuan apa yang selama ini Anda tutupi dengan dalih, dan langkah perbaikan apa yang menyertainya?",
+  "Apa beda hati yang remuk yang memulihkan dan rasa malu yang melumpuhkan?",
+  "Bagaimana Anda menyerahkan beban pengkhianatan tanpa menyangkal lukanya?",
+  "Air mata atau penderitaan siapa yang perlu Anda perhatikan lebih rinci minggu ini?",
+  "Di mana keberanian diperlukan, dan bagaimana menjaganya agar tidak menjadi kesombongan?"
+ ],
+ "rights_status": "Teks pendamping adalah bahasa Inggris King James Version (KJV, terbit pertama 1611; teks Project Gutenberg #10 memakai ejaan yang telah dimodernkan dari tradisi teks KJV, bukan ortografi cetakan 1611 persis) yang bebas hak cipta di Indonesia; di Britania Raya KJV masih tunduk pada hak istimewa Mahkota untuk pencetakan. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Inggris KJV itu — terjemahan dari terjemahan, dinyatakan terbuka — bukan langsung dari bahasa Ibrani, dan bukan salinan terjemahan LAI atau terjemahan Indonesia/Inggris modern lain. Judul-judul mazmur (superskripsi Ibrani) tidak termuat dalam paragraf sumber yang dipakai dan tidak dikarang; kolasi cetakan fisik KJV dan teks Ibrani belum dilakukan.",
+ "slug": "kitab-mazmur-unit-6",
+ "sort_order": 6,
+ "source": {
+  "name": "King James Version (1611), The Book of Psalms, Project Gutenberg eBook #10",
+  "note": "Mazmur 1–150 tamat dalam 17 unit, 2.461 ayat; superskripsi mazmur tidak termuat.",
+  "url": "https://www.gutenberg.org/ebooks/10"
+ },
+ "source_name": "King James Version (1611), The Book of Psalms, Project Gutenberg eBook #10",
+ "source_url": "https://www.gutenberg.org/ebooks/10",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "benefits": [
+   "Memberi pola pengakuan dosa yang jujur tanpa dalih dan tanpa berhenti pada rasa malu.",
+   "Mengarahkan pertobatan kepada pembaruan hati dan perilaku, bukan ritual penutup kesalahan.",
+   "Membantu mengenali bahaya lidah penipu dan kata-kata yang melahap orang lain.",
+   "Memberi bahasa bagi luka pengkhianatan sahabat dan keinginan melarikan diri.",
+   "Menghibur bahwa air mata diperhatikan dan dicatat, bukan diabaikan.",
+   "Menuntut keadilan publik ketika pengadilan dan penguasa berbicara tidak lurus.",
+   "Mengajarkan keberanian yang bergantung pada Allah setelah kekalahan dan penolakan."
+  ],
+  "global_meaning": "Mazmur 51 membuka unit dengan salah satu doa pengakuan paling dalam dalam kitab ini: penyair tidak berdalih, menyebut pelanggarannya selalu di hadapannya, dan memohon bukan hanya penghapusan catatan melainkan hati yang diciptakan bersih dan roh yang diperbarui. Korban yang dikehendaki adalah roh yang patah, bukan persembahan untuk menutupi kesalahan. Mazmur 52-54 menimbang lidah yang seperti pisau cukur, kebodohan yang menyangkal Allah sambil memakan umat seperti roti, dan kebutuhan akan pertolongan dari penindas. Mazmur 55 sangat pribadi karena luka terbesar datang dari orang setara, penuntun, dan kenalan yang dulu berjalan bersama ke rumah Allah; keinginan terbang seperti merpati menunjukkan betapa beratnya pengkhianatan. Mazmur 56-57 menjawab ketakutan dengan kepercayaan yang diulang, air mata yang diperhatikan, dan hati yang tetap untuk bernyanyi sebelum keadaan berubah. Mazmur 58-60 kembali ke keadilan publik, musuh yang berisik seperti anjing, dan kekalahan bangsa, dengan bahasa pembalasan yang keras. Keseluruhan unit mengajarkan bahwa pertobatan, ratapan, dan tuntutan keadilan dapat berada dalam satu rangkaian doa. Pagar teologis: umat Islam mengimani Zabur yang diturunkan Allah kepada Nabi Daud (QS an-Nisa 163 dan al-Isra 55). Kitab Mazmur yang beredar dalam Alkitab Ibrani dan Kristen adalah teks yang diwarisi tradisi Yahudi-Kristen dan tidak dapat dipastikan persis sama dengan Zabur yang diturunkan. Proyek ini menyajikan teks yang beredar apa adanya untuk dibaca secara kritis dan dihormati, bukan mengklaimnya sebagai naskah Zabur asli, dan bukan sebagai ajaran atau fatwa proyek. Mazmur tidak semuanya karangan Daud; tradisi juga mengaitkan sebagian dengan Asaf, bani Korah, Salomo, Musa, dan penyair anonim. Ayat-ayat kutuk, kekerasan, dan musuh dibaca sebagai konteks puisi doa kuno, bukan panduan untuk membenci atau membalas pada masa kini. ",
+  "misconceptions": "Kesalahpahaman pertama ialah memakai Mazmur 51 ayat 5 untuk menghakimi bayi atau ibu secara harfiah tanpa melihat bahasa puisi pengakuan tentang keberdosaan yang dalam. Kedua, hati yang remuk bukan berarti Allah menyukai penderitaan atau menuntut orang tetap hancur; tujuannya pemulihan dan sukacita keselamatan. Ketiga, ayat keras Mazmur 58-59 tentang gigi patah dan musuh habis bukan izin kekerasan masa kini, melainkan seruan pengadilan kuno yang diserahkan kepada Allah. Keempat, orang bodoh dalam Mazmur 53 tidak boleh dijadikan label untuk merendahkan setiap orang yang berbeda keyakinan. Membaca unit ini secara berurutan juga menunjukkan bahwa pertobatan pribadi dan keadilan publik tidak saling meniadakan. Orang yang mengaku dosanya dalam Mazmur 51 kemudian dapat menuntut pengadilan yang lurus dalam Mazmur 58 tanpa merasa dirinya sudah sempurna. Sebaliknya, kemarahan terhadap penindasan tidak boleh menutupi kebutuhan memeriksa hati sendiri. Ketegangan itu sehat: kerendahan hati mencegah kesombongan moral, sedangkan tuntutan keadilan mencegah pertobatan menjadi pelarian dari tanggung jawab sosial. Doa-doa ini juga berani menyebut takut, malu, marah, dan keinginan membalas di hadapan Allah, lalu menyerahkan pengadilan akhir kepada-Nya. Kejujuran semacam itu berbeda dari melampiaskan kekerasan kepada sesama dan menjadi pelajaran penting bagi pembaca yang hidup di tengah konflik, pengkhianatan, dan ketidakadilan yang nyata setiap hari. PAGAR TEGAS: jangan membaca unit ini sebagai vonis atas orang Yahudi, Kristen, Muslim, atau komunitas mana pun masa kini, dan jangan memakai ayat imprekatifnya untuk membenarkan kekerasan, penghinaan, atau balas dendam; ayat kutuk itu puisi doa kuno dalam konteks penindasan zamannya. Ratapan putus asa di dalamnya bukan anjuran menyakiti diri atau bunuh diri — pembaca yang sedang putus asa dianjurkan mencari bantuan (Healing119 Kemenkes 119 ekstensi 8, healing119.id; 112 bila bahaya segera) dan berbicara dengan orang terpercaya.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Create in me a clean heart, O God",
+    "explanation": "Kata ciptakan menunjukkan perubahan yang dimohonkan melampaui perbaikan permukaan. Penyair tidak hanya meminta dosanya dihapus, tetapi batin yang baru dan roh yang benar. Ini penting karena pengakuan yang sehat tidak berhenti pada rasa malu; ia menginginkan kemampuan hidup berbeda dan kemudian mengajar orang lain jalan pertobatan.",
+    "heading": "Create in me a clean heart, O God",
+    "phrase": "Create in me a clean heart, O God"
+   },
+   {
+    "arabic_phrase": "a broken and a contrite heart",
+    "explanation": "Hati yang patah dan remuk disebut korban yang tidak dihinakan Allah. Patah di sini bukan kehancuran tanpa harapan, melainkan kerendahan yang berhenti membela diri. Ayat ini menandingi ritual yang dipakai untuk membeli pengampunan, sebab yang dipersembahkan adalah kejujuran batin yang mau diubah.",
+    "heading": "a broken and a contrite heart",
+    "phrase": "a broken and a contrite heart"
+   },
+   {
+    "arabic_phrase": "The fool hath said in his heart, There is no God",
+    "explanation": "Kebodohan dalam Mazmur 53 bukan terutama soal kecerdasan atau perdebatan filsafat, melainkan sikap batin yang hidup seolah tidak ada pengadilan sehingga berbuat rusak dan memakan umat. Karena itu teks segera menilai perbuatan: tidak ada yang berbuat baik dan para pekerja kejahatan tidak berseru kepada Allah. Penyangkalan dan penindasan berjalan bersama.",
+    "heading": "The fool hath said in his heart, There is no God",
+    "phrase": "The fool hath said in his heart, There is no God"
+   },
+   {
+    "arabic_phrase": "Cast thy burden upon the LORD",
+    "explanation": "Melemparkan beban adalah tindakan menyerahkan, bukan berpura-pura beban tidak ada. Konteksnya pengkhianatan sahabat dan kota yang penuh kekerasan, jadi nasihat ini lahir dari luka nyata. Janji bahwa orang benar tidak digoyahkan tidak menghapus proses; penyair tetap berdoa petang, pagi, dan tengah hari.",
+    "heading": "Cast thy burden upon the LORD",
+    "phrase": "Cast thy burden upon the LORD"
+   },
+   {
+    "arabic_phrase": "put thou my tears into thy bottle",
+    "explanation": "Air mata yang dimasukkan ke kirbat dan dicatat dalam kitab adalah gambaran Allah memperhatikan penderitaan secara rinci. Penyair yang diintai dan diputarbalikkan kata-katanya percaya kesedihannya tidak hilang begitu saja. Metafora ini memberi martabat pada tangis yang sering dianggap lemah atau tidak berguna.",
+    "heading": "put thou my tears into thy bottle",
+    "phrase": "put thou my tears into thy bottle"
+   },
+   {
+    "arabic_phrase": "Through God we shall do valiantly",
+    "explanation": "Keberanian di akhir unit bukan kepercayaan diri yang kosong, karena Mazmur 60 mulai dengan pengakuan ditolak, dicerai-beraikan, dan dibuat minum anggur keheranan. Pertolongan manusia disebut sia-sia, lalu keberanian diletakkan melalui Allah. Urutan itu menjaga semangat dari kesombongan: bertindak gagah sambil mengakui ketergantungan.",
+    "heading": "Through God we shall do valiantly",
+    "phrase": "Through God we shall do valiantly"
+   }
+  ],
+  "references": [
+   "John Goldingay, Psalms, Volume 2: Psalms 42-89 (2007).",
+   "C. S. Lewis, Reflections on the Psalms (1958).",
+   "Walter Brueggemann, The Message of the Psalms: A Theological Commentary (1984)."
+  ],
+  "youth_application": [
+   "Bagi anak muda, Mazmur 51 relevan ketika kesalahan terasa menentukan identitas dan rasa malu membuat ingin bersembunyi. Teks ini mengajak mengaku, memperbaiki yang dapat diperbaiki, menerima konsekuensi, dan memohon hati yang baru, bukan sekadar menghapus jejak digital. Mazmur 55 menolong menamai pengkhianatan teman tanpa membalas dengan cara yang sama, sedangkan Mazmur 56 memberi pegangan saat takut: percaya sambil tetap mencari pertolongan manusia yang aman. Keberanian Mazmur 60 dapat diterapkan untuk membela yang tertindas dengan cara yang adil dan tidak sombong."
+  ]
+ },
+ "title_id": "Unit 6 — Mazmur 51–60",
+ "title_original": "The Book of Psalms, Psalms 51–60 (King James Version)",
+ "toc_label": "Unit 6 — Mazmur 51–60",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Catatan penerjemah: Terjemahan Indonesia dalam unit ini dibuat baru dari teks Inggris King James Version (terbit pertama 1611; teks Project Gutenberg #10 dengan ejaan dimodernkan, bukan ortografi cetakan 1611 persis), bukan langsung dari bahasa Ibrani dan bukan menyalin terjemahan LAI atau terjemahan modern lain. Nama TUHAN dipakai untuk LORD, Allah untuk God, dan Tuhan untuk Lord, tanpa menyamakan ketiganya secara diam-diam; kata Selah dipertahankan. Istilah hell dalam Mazmur 55 ayat 15 dirender neraka mengikuti kata KJV, tanpa menyamakan diam-diam dengan konsep akhirat dalam teologi lain. Gambaran gigi patah, darah, dan musuh dipertahankan apa adanya dengan pagar imprekatif. Holy spirit huruf kecil dalam sumber dirender roh kudus sesuai teks KJV."
+ ],
+ "unit": 6
+}
