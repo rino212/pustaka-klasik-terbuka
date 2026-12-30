@@ -18,21 +18,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      # Generator dulu, baru validator: baca/ ter-commit boleh tertinggal
-      # dari generator (mis. tautan Data terstruktur lama sesudah
-      # perampingan artifact), yang diterbitkan adalah hasil bangun
-      # ulang CI dari content/, bukan salinan ter-commit apa adanya.
       - run: node tools/build.mjs
       - run: node tools/validate.mjs
-      # Artifact hanya berkas pembaca: content/ (JSON sumber) tidak
-      # diterbitkan agar isi yang sama tidak terbit dua kali dan situs
-      # tidak cepat menyentuh batas 1 GB GitHub Pages. Tautan
-      # "Data terstruktur" menunjuk berkas yang sama di repo GitHub.
+      # Artifact hanya berkas pembaca: content/ (JSON sumber, ±388 MB
+      # pada katalog 154) tidak diterbitkan agar situs tidak menyentuh
+      # batas 1 GB GitHub Pages. Versi defensif 30 Des 2026: tiap
+      # penyalinan berdiri sendiri dan tercatat di log (set -x), berkas
+      # opsional yang hilang tidak menggagalkan seluruh langkah, dan
+      # ukuran artifact dilaporkan di akhir langkah.
       - name: Siapkan artifact ramping (berkas pembaca saja)
         run: |
+          set -x
           mkdir -p _site
-          cp index.html 404.html .nojekyll _site/
-          cp -r baca assets data halaman admin _site/
+          cp index.html _site/
+          cp 404.html _site/ || true
+          cp .nojekyll _site/ || touch _site/.nojekyll
+          for d in baca assets data halaman admin; do
+            if [ -d "$d" ]; then cp -r "$d" _site/; else echo "lewati, tidak ada: $d"; fi
+          done
+          du -sh _site
+          ls -la _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
