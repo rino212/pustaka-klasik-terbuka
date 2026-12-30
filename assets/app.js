@@ -2959,6 +2959,38 @@ const books = [
     "uploadOrder": 329,
     "readUrl": "baca/al-quran-utsmani.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "kitab-henokh",
+    "title": "Kitab Henokh",
+    "original": "The Book of Enoch (1 Enoch)",
+    "author": "Tradisi Henokh (pseudepigrafa Yahudi kuno)",
+    "collection": "Klasik Dunia",
+    "category": "Teks apokrif",
+    "status": "Selesai — 11 unit dapat dibaca (Bab 1–108 tamat, 613 paragraf Inggris–Indonesia; kolasi cetakan fisik 1917 dan Ge'ez/Aram/Yunani belum dilakukan)",
+    "minutes": 420,
+    "color": "#5b4a2f",
+    "description": "Kitab Henokh (1 Henokh), kumpulan lima tulisan apokaliptik Yahudi kuno yang dinisbatkan kepada Henokh (pseudepigrafa, abad ke-3 SM–abad ke-1 M): Kitab Para Penjaga (Bab 1–36), Kitab Perumpamaan (37–71), Kitab Astronomi (72–82), Kitab Mimpi (83–90), dan Surat Henokh (91–108), tamat 108 bab dalam 11 unit, 613 paragraf Inggris–Indonesia sejajar dari terjemahan Inggris R. H. Charles 1917 (Gutenberg #77935); terjemahan Indonesia baru dari Inggris Charles, terjemahan dari terjemahan dinyatakan terbuka. PAGAR TEGAS: Kitab Henokh (1 Henokh) kanonik hanya di Gereja Ortodoks Tewahedo Etiopia dan Eritrea, serta dihormati komunitas Beta Israel; ia bukan kanon Yahudi (Tanakh), bukan kanon Protestan, bukan kanon Katolik, dan bukan kanon Ortodoks Timur pada umumnya, dan tidak pernah \"dibuang\" dari kanon-kanon itu — narasi kitab yang disembunyikan diluruskan. Surat Yudas 14–15 mengutip nubuat yang sejajar 1 Henokh 1:9 dan menyebut Henokh ketujuh dari Adam; itu fakta teks, dan mengutip satu nubuat tidak otomatis menjadikan seluruh kumpulan ini kanon bagi tradisi lain. Kisah malaikat jatuh dan Nephilim adalah ajaran kitab ini dan tafsir kuno atas Kejadian 6:1–4, bukan ajaran Islam dan bukan petunjuk okultisme; daftar senjata, sihir, dan kosmetik Para Pengawas tidak dipraktikkan. Tradisi Islam mengenal Idris (QS Maryam 19:56–57) dan sebagian literatur menyamakannya dengan Henokh, tetapi penyamaan itu tidak mutlak; kitab ini bukan wahyu yang diakui Islam dan judulnya bukan Kitab Nabi Idris. \"Anak Manusia\" dalam Perumpamaan dibaca dalam konteks Yahudi Bait Kedua secara adil, tanpa memaksakan bacaan Kristologis maupun menolaknya secara polemik. Kalender 364 hari adalah sistem kalender kuno yang diperdebatkan pada zamannya, bukan petunjuk ibadah masa kini dan bukan klaim astronomi modern. Terjemahan Indonesia ini terjemahan dari terjemahan (Ge'ez melalui Yunani, lalu Inggris R. H. Charles 1917, lalu Indonesia) dan dinyatakan terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 330,
+    "readUrl": "baca/kitab-henokh.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "discours-ensemble-positivisme",
+    "title": "Wacana tentang Keseluruhan Positivisme",
+    "original": "Discours sur l'ensemble du positivisme",
+    "author": "Auguste Comte",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 8 unit dapat dibaca (468 paragraf Prancis–Indonesia; kolasi cetakan fisik 1848 belum dilakukan)",
+    "minutes": 560,
+    "color": "linear-gradient(150deg,#14532d,#071a10)",
+    "description": "Discours sur l'ensemble du positivisme (Paris, Juli 1848) karya Auguste Comte (1798–1857), wacana pendahuluan Système de politique positive: halaman judul, prakata, dan preambule umum, lalu lima bagian — semangat fundamental, tujuan sosial, daya guna populer, pengaruh feminin, dan kesanggupan estetik positivisme — ditutup kesimpulan umum kultus sistematis Kemanusiaan dan post-scriptum seruan kepada publik Barat, tamat dalam 8 unit, 468 paragraf Prancis–Indonesia sejajar. Isinya tumpang tindih Discours préliminaire Système de politique positive jilid I (1851) yang sudah terbit di pustaka ini; tumpang tindih itu dinyatakan terbuka. PAGAR TEGAS: agama/kultus Kemanusiaan, Grand-Être (Wujud Agung), imamat dan kalender positivis, semboyan ‘tanpa tuhan ni raja’, hierarki kekuasaan spiritual, pembagian peran gender yang membatasi perempuan, penolakan demokrasi/hak politik, eurosentrisme, serta kritik Comte atas teologi, Katolikisme, dan agama historis adalah ajaran dan penilaian historis filsuf Prancis abad ke-19 yang dibaca historis-kritis untuk studi sejarah gagasan. Ia bukan ajaran proyek, bukan pedoman beragama, bukan anjuran politik, dan bukan vonis, takfir, label, atau kebencian atas pemeluk agama, perempuan, bangsa, ras, atau komunitas mana pun masa kini, serta bukan izin diskriminasi, kekerasan, atau meremehkan iman orang lain. Hukum tiga keadaan bukan vonis atas orang beriman masa kini. Terjemahan Indonesia dikerjakan ulang utuh dari Prancis 1848 (terjemahan paket lama yang rusak tidak dipakai); label menu bahasanya Teks Prancis. Kolasi cetakan fisik 1848 belum dilakukan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 331,
+    "readUrl": "baca/discours-ensemble-positivisme.html",
+    "readLabel": "Baca"
   }
 ];
 
