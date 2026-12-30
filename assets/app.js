@@ -2943,6 +2943,22 @@ const books = [
     "uploadOrder": 328,
     "readUrl": "baca/systeme-de-politique-positive.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "al-quran-utsmani",
+    "title": "Al-Qur'an al-Karim — Mushaf Utsmani",
+    "original": "ٱلْقُرْءَانُ ٱلْكَرِيمُ",
+    "author": "Mushaf Madinah riwayat Hafs",
+    "collection": "Khazanah Islam",
+    "category": "Al-Qur'an",
+    "status": "Selesai — 604 halaman mushaf Madinah dapat dibaca (114 surah, 6.236 ayat, riwayat Hafs rasm Utsmani); Arab verbatim Tanzil v1.1 CC BY 3.0, terjemahan Kemenag via Tanzil edisi 2010 nonkomersial; bukan mushaf resmi, belum ditashih LPMQ",
+    "minutes": 1200,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Al-Qur'an al-Karim mushaf Utsmani riwayat Hafs 'an 'Ashim disajikan per halaman mushaf Madinah Kompleks Raja Fahd: 604 lembar, dari Al-Fatihah halaman 1 sampai An-Nas halaman 604, persis seperti mengaji langsung dengan mushaf — satu lembar sekali geser, bukan memanjang ke bawah. Bawaan tampilannya Arab saja seperti mushaf; panel Tampilan menyediakan Berdampingan Arab–Indonesia per ayat dalam lembar yang sama dan Indonesia saja. Teks Arab verbatim Tanzil Project (Uthmani Version 1.1, CC BY 3.0, tanda waqf, sajdah, dan rub' hizb disertakan) dengan atribusi dan tautan tanzil.net; terjemahan Indonesia Kementerian Agama RI via Tanzil (id.indonesian, pembaruan 4 Juni 2010, bukan penyempurnaan 2019) untuk penggunaan nonkomersial berlabel jujur. Isi tiap lembar sama dengan halaman mushaf Madinah yang bersesuaian, tetapi baris mengalir menyesuaikan layar — bukan 15 baris persis seperti cetakan. Edisi web ini bukan mushaf cetak resmi dan belum ditashih LPMQ; periksa bacaan ke mushaf Madinah/Kemenag dan guru. Tafsir pendamping sudah ada di katalog: Tafsir al-Jalalain per ayat, Tafsir Juz 'Amma Abduh, dan Tarjuman al-Mustafid.",
+    "updatedAt": "2026-12-30",
+    "uploadOrder": 329,
+    "readUrl": "baca/al-quran-utsmani.html",
+    "readLabel": "Baca"
   }
 ];
 
