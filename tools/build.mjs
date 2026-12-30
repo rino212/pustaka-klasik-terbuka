@@ -52,6 +52,23 @@ const panel = (id, label, title, body) =>
 const displayPanel = (modes) => panel('panel-display', 'Tampilan baca', 'Tampilan baca',
   `<p class="panel-label">Bahasa</p><div class="choice-row">${modes.map(([m, l]) => `<button class="choice" type="button" data-set-mode="${m}" aria-pressed="false">${esc(l)}</button>`).join('')}</div>` +
   `<p class="panel-label">Ukuran huruf · <span data-size-label>Sedang</span></p><div class="choice-row"><button class="choice" type="button" data-action="font-minus" aria-label="Perkecil huruf">A−</button><button class="choice" type="button" data-action="font-plus" aria-label="Perbesar huruf">A+</button></div>`);
+// Label menu bahasa = bahasa teks pendamping yang sebenarnya, pendek:
+// "Teks Belanda", "Teks Jerman", dst. Data lama tidak seragam: ada objek
+// {code,label panjang}, ada string polos ("Belanda"), ada yang kosong
+// (semua yang kosong terverifikasi teks Inggris). Keterangan sumber panjang
+// tetap hidup di kolofon/deskripsi, bukan di tombol menu.
+const LANG_NAME = { en: 'Inggris', de: 'Jerman', nl: 'Belanda', it: 'Italia', la: 'Latin', grc: 'Yunani', zh: 'Tionghoa', ru: 'Rusia', id: 'Indonesia', ms: 'Melayu', enm: 'Inggris Pertengahan', fa: 'Persia', ar: 'Arab' };
+const LANG_BY_NAME = { Inggris: 'en', Jerman: 'de', Belanda: 'nl', Italia: 'it', Latin: 'la', Yunani: 'grc', Tionghoa: 'zh', Rusia: 'ru', Indonesia: 'id', Melayu: 'ms', Persia: 'fa', Arab: 'ar' };
+const originalLang = (ch) => {
+  const ol = ch.original_language;
+  if (ch.book_slug === 'profil-fazlur-rahman') return { code: 'en', label: 'Istilah Inggris' };
+  if (typeof ol === 'string') {
+    const name = Object.keys(LANG_BY_NAME).find(n => ol.startsWith(n)) || 'Inggris';
+    return { code: LANG_BY_NAME[name], label: `Teks ${name}` };
+  }
+  const code = ol?.code || 'en';
+  return { code, label: `Teks ${LANG_NAME[code] || 'Inggris'}` };
+};
 function readerShell({ title, description, bodyAttrs = '', main, iconbar, panels, counterSlug = '' }) {
   return `<!doctype html>
 <html lang="id">
@@ -505,7 +522,7 @@ for (const { file, data: ch } of chapters) {
     const sp = showSpeaker ? `<span class="speaker">${esc(p.speaker)}</span> — ` : '';
     const cls = ['para', p.speaker ? 'dialogue' : '', p.speaker === 'Surat tuduhan' ? 'quote' : '', i === 0 && ch.number === 1 ? 'dropcap' : ''].filter(Boolean).join(' ');
     const ref = p.id.replace(/^.*?(\d+\.\d+)$/, '$1');
-    return `<p class="${cls}" id="${esc(p.id)}" data-ref="${esc(ref)}"><span class="t-id">${sp}${esc(p.indonesian)}</span><span class="t-en" lang="${esc(ch.original_language?.code || 'en')}">${sp}${esc(p.english)}</span></p>`;
+    return `<p class="${cls}" id="${esc(p.id)}" data-ref="${esc(ref)}"><span class="t-id">${sp}${esc(p.indonesian)}</span><span class="t-en" lang="${esc(originalLang(ch).code)}">${sp}${esc(p.english)}</span></p>`;
   }).join('\n');
   const nav = `<nav class="chapter-nav" aria-label="Navigasi bab">${prev ? `<a href="${esc(prev.page_slug)}.html"><small>← Bab ${prev.number}</small>${esc(prev.title_id)}</a>` : `<a href="${esc(book.toc_slug || '../index')}.html"><small>← Daftar isi</small>${esc(book.title_id || 'Katalog')}</a>`}${next ? `<a class="next" href="${esc(next.page_slug)}.html"><small>Bab ${next.number} →</small>${esc(next.title_id)}</a>` : book.completed ? `<span class="next"><small>Selesai</small>${esc(book.completed_nav_label || `Akhir ${book.title_id}`)}</span>` : `<span class="next"><small>Bab berikutnya</small>Dalam penyiapan</span>`}</nav>`;
   outputs.set(`baca/${ch.page_slug}.html`, readerShell({
@@ -524,12 +541,12 @@ ${nav}`,
       { info: 'Pengantar bab', notes: ch.syarah ? 'Syarah, glosarium, dan catatan penerjemah' : 'Glosarium dan catatan penerjemah' }),
     panels:
       panel('panel-info', 'Sebelum membaca', 'Sebelum membaca', md(ch.intro)) +
-      displayPanel([['id', 'Bahasa Indonesia'], ['side', 'Berdampingan'], ['en', ch.original_language?.label || 'Teks Inggris']]) +
+      displayPanel([['id', 'Bahasa Indonesia'], ['side', 'Berdampingan'], ['en', originalLang(ch).label]]) +
       panel('panel-notes', 'Catatan', 'Catatan',
         `<h3>Glosarium singkat</h3><div class="glossary">${(ch.glossary || []).map(g => `<article><h3>${esc(g.term)}</h3><p>${inline(g.definition)}</p></article>`).join('')}</div>` +
         `<h3>Catatan penerjemah</h3><ul>${(ch.translator_notes || []).map(n => `<li>${inline(n)}</li>`).join('')}</ul>` +
         (ch.syarah ? `<h3>Syarah</h3><h3>Makna global</h3>${md(ch.syarah.global_meaning || '')}<h3>Syarah per frasa</h3>` +
-          (ch.syarah.phrase_sections || []).map(sec => `<p class="original-phrase" lang="en"><em>${esc(sec.arabic_phrase)}</em></p><h3>${esc(sec.heading)}</h3>${md(sec.explanation)}`).join('') +
+          (ch.syarah.phrase_sections || []).map(sec => `<p class="original-phrase" lang="${esc(originalLang(ch).code)}"><em>${esc(sec.arabic_phrase)}</em></p><h3>${esc(sec.heading)}</h3>${md(sec.explanation)}`).join('') +
           `<h3>Faedah dan pelajaran</h3><ul>${(ch.syarah.benefits || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>` +
           `<h3>Penerapan untuk pelajar muda</h3><ul>${(ch.syarah.youth_application || ch.lessons_for_youth || []).map(l => `<li>${inline(l)}</li>`).join('')}</ul>` +
           `<h3>Kesalahpahaman yang perlu diluruskan</h3>${Array.isArray(ch.syarah.misconceptions) ? `<ul>${ch.syarah.misconceptions.map(m => `<li>${inline(m)}</li>`).join('')}</ul>` : md(ch.syarah.misconceptions || '')}` +

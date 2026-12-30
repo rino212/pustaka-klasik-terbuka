@@ -121,6 +121,16 @@ scanPlaceholders(catalog, 'content/catalog.json'); scanPlaceholders(site, 'conte
   if (!css.includes('.floating-book strong{font-family:Georgia,serif;font-size:clamp(1.02rem,3vw,1.38rem)')) err('assets/styles.css: judul sampul hero harus kecil responsif clamp agar tidak keluar kartu');
   if (!css.includes('overflow-wrap:anywhere;hyphens:auto')) err('assets/styles.css: teks sampul hero harus wrap/hyphen di dalam kartu');
   if (css.includes('.floating-book strong{font-family:Georgia,serif;font-size:2rem')) err('assets/styles.css: judul sampul hero 2rem terlalu besar dan keluar kartu');
+  // Label menu bahasa harus bahasa teks pendamping sebenarnya (pendek:
+  // "Teks Belanda", "Teks Jerman", dst.), bukan bawaan "Teks Inggris"
+  // untuk semua buku dan bukan keterangan sumber panjang di tombol.
+  if (!buildSrc.includes('const originalLang') || !buildSrc.includes("nl: 'Belanda'") || !buildSrc.includes("de: 'Jerman'")) err('tools/build.mjs: normalisasi label bahasa per buku (originalLang) hilang — teks Belanda/Jerman akan terlabel Inggris');
+  if (buildSrc.includes("original_language?.label || 'Teks Inggris'")) err('tools/build.mjs: label menu bahasa tidak boleh jatuh ke bawaan Teks Inggris (data string polos seperti "Belanda" harus dinormalkan)');
+  if (!buildSrc.includes("['en', originalLang(ch).label]")) err('tools/build.mjs: panel Tampilan baca harus memakai originalLang(ch).label');
+  for (const [slug, label] of [['gulistan', 'Persia'], ['matsnawi-rumi', 'Persia'], ['tarjuman-al-mustafid', 'Matn Jawi'], ['mantiq-ath-thayr', 'Persia'], ['ash-shirath-al-mustaqim', 'Matn Jawi']]) {
+    const book = readJSON(`content/khazanah-islam/books/${slug}.json`);
+    if (book?.matn_label !== label) err(`content/khazanah-islam/books/${slug}.json: matn_label harus "${label}" agar menu bahasa tidak menyebut Arab`);
+  }
 }
 
 const bookSlugs = new Set();
