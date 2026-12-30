@@ -429,8 +429,16 @@ for (const [file, u] of matnFiles) {
     if (!String(q.meta?.copyright_block || '').includes('Tanzil Project')) err('mushaf: blok hak cipta Tanzil harus disertakan');
     if (!String(q.meta?.translation_source || '').includes('2010')) err('mushaf: terjemahan Kemenag edisi 2010 harus dinyatakan jujur');
     if (!/^[0-9a-f]{64}$/.test(q.meta?.arabic_sha256 || '')) err('mushaf: checksum teks Arab harus tercatat');
-    for (const f of ['baca/al-quran-utsmani.html', 'baca/al-quran-halaman-001.html', 'baca/al-quran-halaman-042.html', 'baca/al-quran-halaman-604.html']) {
-      if (!existsSync(join(root, f))) err(`mushaf: ${f} belum ada — jalankan generator`);
+    // ANTI-REGRESI 404 (30 Des 2026): GitHub Pages menyajikan branch main
+    // langsung (content/ ikut tersaji live), BUKAN artifact CI — halaman
+    // hasil generator yang tidak ter-commit ke repo tidak akan pernah
+    // tampil. Unggahan inti-saja Qur'an (7 berkas) membuat 605 halaman
+    // mushaf 404 walau katalog menautkannya. Seluruh 605 berkas baca/
+    // mushaf wajib ada di staging DAN ikut manifest push.
+    for (let p = 0; p <= 604; p++) {
+      const f = p === 0 ? 'baca/al-quran-utsmani.html'
+        : `baca/al-quran-halaman-${String(p).padStart(3, '0')}.html`;
+      if (!existsSync(join(root, f))) err(`mushaf: ${f} belum ada — jalankan generator dan sertakan di manifest push (Pages menyajikan branch, bukan artifact CI)`);
     }
     if (existsSync(join(root, 'baca/al-quran-utsmani.html'))) {
       const toc = readFileSync(join(root, 'baca/al-quran-utsmani.html'), 'utf8');
