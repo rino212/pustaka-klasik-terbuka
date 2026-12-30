@@ -70,8 +70,8 @@ const pairedKhazanah = (arabic, indonesian, arabCls, idCls, lang = 'ar') => {
 // {code,label panjang}, ada string polos ("Belanda"), ada yang kosong
 // (semua yang kosong terverifikasi teks Inggris). Keterangan sumber panjang
 // tetap hidup di kolofon/deskripsi, bukan di tombol menu.
-const LANG_NAME = { en: 'Inggris', de: 'Jerman', nl: 'Belanda', it: 'Italia', la: 'Latin', grc: 'Yunani', zh: 'Tionghoa', ru: 'Rusia', id: 'Indonesia', ms: 'Melayu', enm: 'Inggris Pertengahan', fa: 'Persia', ar: 'Arab' };
-const LANG_BY_NAME = { Inggris: 'en', Jerman: 'de', Belanda: 'nl', Italia: 'it', Latin: 'la', Yunani: 'grc', Tionghoa: 'zh', Rusia: 'ru', Indonesia: 'id', Melayu: 'ms', Persia: 'fa', Arab: 'ar' };
+const LANG_NAME = { en: 'Inggris', de: 'Jerman', nl: 'Belanda', it: 'Italia', la: 'Latin', grc: 'Yunani', zh: 'Tionghoa', ru: 'Rusia', id: 'Indonesia', ms: 'Melayu', enm: 'Inggris Pertengahan', fa: 'Persia', ar: 'Arab', fr: 'Prancis' };
+const LANG_BY_NAME = { Inggris: 'en', Jerman: 'de', Belanda: 'nl', Italia: 'it', Latin: 'la', Yunani: 'grc', Tionghoa: 'zh', Rusia: 'ru', Indonesia: 'id', Melayu: 'ms', Persia: 'fa', Arab: 'ar', Prancis: 'fr' };
 const originalLang = (ch) => {
   const ol = ch.original_language;
   if (ch.book_slug === 'profil-fazlur-rahman') return { code: 'en', label: 'Istilah Inggris' };
@@ -750,90 +750,6 @@ ${nav}`,
         `<h3>Audit ayat, hadis, atsar, kisah, dan syair</h3><ul>${audit}</ul>` +
         `<h3>Catatan sumber dan audit hak</h3><ul><li>${inline(u.source_audit?.text_basis || '')} ${(u.source_audit?.shamela_urls || []).map(x => `<a href="${esc(x)}">${esc(x)}</a>`).join(' · ')}</li><li>${esc(u.source_audit?.shamela_role || '')}</li><li>${esc(u.source_audit?.rights || '')}</li><li>${esc(u.source_audit?.original_writing || '')}</li><li><strong>Label kualitas:</strong> ${esc(u.quality_status)}</li><li><strong>Lisensi:</strong> ${esc(u.translation_license)}</li></ul>` +
         `<p><strong>Data terstruktur:</strong> <a href="${DATA_REPO}${esc(file)}">${esc(file.split('/').pop())}</a>.</p>`)
-  }));
-}
-
-// ---------- Al-Qur'an Utsmani per halaman mushaf Madinah ----------
-// Satu lembar = satu halaman mushaf Madinah (604 halaman), bukan per surah
-// memanjang. Bawaan Arab saja seperti mushaf; Berdampingan/Indonesia saja
-// di panel Tampilan. Teks Arab verbatim Tanzil (CC BY 3.0), terjemahan
-// Kemenag via Tanzil nonkomersial — label di kolofon tiap lembar.
-const quran = readJSON('content/khazanah-islam/al-quran-utsmani.json');
-const qBook = hadithBooks.find(b => b.data.slug === 'al-quran-utsmani')?.data || {};
-const qSurah = (n) => quran.surahs[n - 1];
-const qPageFile = (p) => `al-quran-halaman-${String(p).padStart(3, '0')}.html`;
-const arabNum = (n) => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
-const BASMALAH = ['بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ', 'بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ'];
-const qColophon = `<h3>Sumber dan lisensi</h3>
-<p>Teks Arab: <strong>Tanzil Project</strong>, Tanzil Quran Text (Uthmani, Version 1.1), riwayat Hafs rasm Utsmani mengikuti Mushaf Madinah, tanda waqf, sajdah, dan rub' hizb disertakan. Lisensi Creative Commons Attribution 3.0: salinan verbatim, mengubah tidak diizinkan. Sumber: <a href="https://tanzil.net/">tanzil.net</a>.</p>
-<p>Terjemahan Indonesia: Kementerian Agama Republik Indonesia via Tanzil (<em>id.indonesian</em>, pembaruan 4 Juni 2010 — bukan penyempurnaan 2019), untuk penggunaan nonkomersial dengan atribusi; lisensi resmi tertulis Kemenag belum terverifikasi.</p>
-<p>Batas 604 halaman, juz, rub' hizb, dan sajdah: metadata Tanzil (CC BY). Isi tiap lembar sama dengan halaman mushaf Madinah yang bersesuaian; baris mengalir menyesuaikan layar, bukan 15 baris persis seperti cetakan.</p>
-<p><strong>Bukan mushaf cetak resmi dan belum ditashih LPMQ.</strong> Periksa bacaan ke mushaf Madinah/Kemenag dan guru. Kolasi silang dengan teks Utsmani Quran.com: huruf-huruf identik sesudah tatweel, basmalah awalan surah, dan spasi disisihkan, kecuali basmalah QS 95:1 dan 97:1 ber-syaddah pada ba di Tanzil; QS 15:7 لَّوْ مَا dua kata di kedua sumber, tidak diubah mengikuti syarat verbatim.</p>
-<p class="small">${esc(quran.meta.copyright_block)}</p>
-<p><strong>Data terstruktur:</strong> <a href="${DATA_REPO}content/khazanah-islam/al-quran-utsmani.json">al-quran-utsmani.json</a>. Tafsir pendamping: <a href="tafsir-al-jalalain.html">Tafsir al-Jalalain</a> per ayat dan <a href="tarjuman-al-mustafid.html">Tarjuman al-Mustafid</a>.</p>`;
-{
-  const surahItems = quran.surahs.map(s =>
-    `<li><a href="${qPageFile(s.page)}#ayat-${s.n}-1"><span class="num">${s.n}</span><span class="t">${esc(s.name_id)} <span lang="ar" dir="rtl">${esc(s.name_ar)}</span></span><span class="st">${esc(s.type)} · ${s.ayas} ayat · hlm. ${s.page}</span></a></li>`).join('');
-  const juzItems = quran.juzs.map(j =>
-    `<li><a href="${qPageFile(j.page)}#ayat-${j.s}-${j.a}"><span class="num">${j.n}</span><span class="t">Juz ${j.n} — mulai QS ${esc(qSurah(j.s).name_id)} ${j.s}:${j.a}</span><span class="st">hlm. ${j.page}</span></a></li>`).join('');
-  const pageStarts = quran.pages.map(p => [p.verses[0].s, p.verses[0].a]);
-  outputs.set('baca/al-quran-utsmani.html', readerShell({
-    counterSlug: catalogSlugFor('al-quran-utsmani'),
-    title: "Al-Qur'an al-Karim — Mushaf Utsmani, Daftar Isi",
-    description: "Al-Qur'an mushaf Utsmani riwayat Hafs per halaman mushaf Madinah, 604 lembar, Arab verbatim Tanzil dan terjemahan Kemenag.",
-    main: `<p class="kicker">Mushaf Madinah · Riwayat Hafs · Rasm Utsmani</p>
-<h1 class="chapter-title">Al-Qur'an al-Karim</h1>
-<div class="ornament" aria-hidden="true">۞</div>
-<p class="toc-lead">${esc(qBook.description)}</p>
-<p class="quran-resume"><a href="${qPageFile(1)}" data-quran-resume>Mulai dari halaman 1 — Al-Fatihah</a></p>
-<div class="toc-search"><label class="toc-search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input type="search" data-ayat-search placeholder="Lompat ke ayat, mis. 2:255…" aria-label="Lompat ke ayat, contoh 2:255" autocomplete="off"></label><p class="toc-search-meta" data-ayat-meta aria-live="polite"></p></div>
-${tocSearch}<h2 class="quran-toc-heading">Surah</h2><ol class="toc">${surahItems}</ol>
-<h2 class="quran-toc-heading">Juz</h2><ol class="toc">${juzItems}</ol>
-<div class="endmark" aria-hidden="true">· ۞ ·</div>
-<script type="application/json" id="quran-page-starts">${JSON.stringify(pageStarts)}</script>`,
-    iconbar: iconLink('home', 'Kembali ke katalog', '../index.html#katalog') +
-      iconBtn('info', 'Tentang mushaf ini', 'data-panel-target="panel-info" aria-expanded="false"') +
-      iconBtn('theme', 'Mode gelap / terang', 'data-action="theme"'),
-    panels: panel('panel-info', 'Tentang mushaf ini', 'Tentang mushaf ini',
-      `<h3>Cara membaca</h3><p>Satu lembar adalah satu halaman mushaf Madinah. Geser ke kanan untuk lembar berikutnya, ke kiri untuk kembali, atau pakai tombol ‹ ›. Posisi lembar terakhir tersimpan. Bawaan tampilannya Arab saja seperti mushaf; Berdampingan dan Indonesia saja ada di panel Tampilan pada tiap lembar.</p>` + qColophon)
-  }));
-}
-for (const pg of quran.pages) {
-  const first = pg.verses[0], last = pg.verses[pg.verses.length - 1];
-  const surahNames = [...new Set(pg.verses.map(v => qSurah(v.s).name_id))];
-  const body = pg.verses.map(v => {
-    const s = qSurah(v.s);
-    let ar = v.ar, basmalah = '';
-    if (v.a === 1 && v.s !== 1) {
-      const b = BASMALAH.find(x => ar.startsWith(x + ' '));
-      if (b) { basmalah = b; ar = ar.slice(b.length + 1); }
-    }
-    const head = v.a === 1
-      ? `<div class="q-surah-head"><span class="q-surah-ar" lang="ar" dir="rtl">سُورَةُ ${esc(s.name_ar)}</span><small>Surah ${s.n} · ${esc(s.name_id)} · ${esc(s.type)} · ${s.ayas} ayat</small></div>` +
-        (basmalah ? `<p class="q-basmalah" lang="ar" dir="rtl">${esc(basmalah)}</p>` : '')
-      : '';
-    return head + `<div class="qpara" id="ayat-${v.s}-${v.a}"><p class="q-id"><span class="q-ref">${v.s}:${v.a}</span> ${esc(v.id)}</p><p class="q-ar" lang="ar" dir="rtl">${esc(ar)} <span class="q-end" aria-label="Akhir ayat ${v.a}">۝${arabNum(v.a)}</span>${v.sajdah ? ' <span class="q-sajdah" title="Ayat sajdah">۩</span>' : ''}</p></div>`;
-  }).join('\n');
-  const nav = `<nav class="chapter-nav" aria-label="Navigasi halaman mushaf">${pg.page > 1 ? `<a href="${qPageFile(pg.page - 1)}"><small>← Halaman ${pg.page - 1}</small>Lembar sebelumnya</a>` : `<a href="al-quran-utsmani.html"><small>← Daftar isi</small>Surah dan juz</a>`}${pg.page < 604 ? `<a class="next" href="${qPageFile(pg.page + 1)}"><small>Halaman ${pg.page + 1} →</small>Lembar berikutnya</a>` : `<span class="next"><small>Selesai</small>Akhir Al-Qur'an — halaman 604</span>`}</nav>`;
-  outputs.set(`baca/${qPageFile(pg.page)}`, readerShell({
-    title: `Halaman ${pg.page} — ${surahNames.join(', ')}`,
-    description: `Al-Qur'an mushaf Utsmani halaman ${pg.page} dari 604 (Juz ${pg.juz}, QS ${first.s}:${first.a}–${last.s}:${last.a}), Arab verbatim Tanzil dan terjemahan Kemenag.`,
-    bodyAttrs: `data-mode="arab" data-mode-key="pkt-quran-mode" data-mushaf-page="${pg.page}" data-mushaf-total="604"`,
-    main: `<p class="kicker">Juz ${pg.juz} · ${esc(surahNames.join(' · '))} · QS ${first.s}:${first.a}–${last.s}:${last.a}</p>
-<h1 class="chapter-title quran-page-title">Halaman ${pg.page}</h1>
-<div class="ornament" aria-hidden="true">۞</div>
-<div class="text quran-text">
-${body}
-</div>
-<div class="endmark" aria-hidden="true">· ۞ ·</div>
-${nav}`,
-    iconbar: standardBar('al-quran-utsmani.html', "Daftar isi Al-Qur'an", 'list', `pkt-quran-halaman-${pg.page}-done`,
-      { info: 'Pengantar lembar ini', notes: null, reflect: null, source: 'Kolofon sumber' }),
-    panels:
-      panel('panel-info', 'Sebelum membaca', 'Sebelum membaca',
-        `<p>Lembar ini adalah halaman ${pg.page} dari 604 halaman mushaf Madinah (Juz ${pg.juz}, QS ${first.s}:${first.a}–${last.s}:${last.a}). Isinya sama dengan halaman mushaf cetak yang bersesuaian; baris mengalir menyesuaikan layar, bukan 15 baris persis. Geser ke kanan untuk lembar berikutnya, ke kiri untuk kembali.</p><div class="choice-row"><button class="choice" type="button" data-copy-selector=".q-ar">Salin teks Arab</button><button class="choice" type="button" data-copy-selector=".q-id">Salin terjemahan</button></div>`) +
-      displayPanel([['arab', 'Arab saja'], ['side', 'Berdampingan'], ['id', 'Indonesia saja']]) +
-      panel('panel-source', 'Kolofon sumber', 'Kolofon sumber', qColophon)
   }));
 }
 
