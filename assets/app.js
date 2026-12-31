@@ -3775,6 +3775,22 @@ const books = [
     "uploadOrder": 380,
     "readUrl": "baca/tafsir-al-manar.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "shahih-al-bukhari",
+    "title": "Shahih al-Bukhari (Utuh)",
+    "original": "صَحِيحُ الْبُخَارِيِّ",
+    "author": "Imam al-Bukhari",
+    "collection": "Khazanah Islam",
+    "category": "Hadis",
+    "status": "Belum tamat mutu — matn utuh 254 unit/11.410 blok hadis al-Bugha 1–7.124 dapat dibaca; terjemahan sebagian kacau dan harakat mekanis wajib dikerjakan ulang sebelum label tamat",
+    "minutes": 2540,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Shahih al-Bukhari (صَحِيحُ الْبُخَارِيِّ), al-Jami' ash-Shahih karya Muhammad ibn Ismail al-Bukhari (wafat 256 H/870 M), versi UTUH al-Bukhari sendiri: tarjamah kitab/bab, sanad, matn, riwayat mu'allaq dan atsar, dengan pengulangan sebagaimana kitabnya, dalam 254 unit/11.410 blok, hadis penomoran al-Bugha 1–7.124. Ini bukan ringkasan az-Zabidi dan bukan syarah Fath al-Bari. BELUM TAMAT MUTU, DINYATAKAN TERBUKA: matn utuh 254 unit/11.410 blok dari Bab Permulaan Wahyu sampai hadis terakhir Kitab at-Tauhid dimuat apa adanya. Tetapi lapisan Indonesia paket ini dibantu alat (kamus/MT) dan sebagian unit masih kasar/kacau, harakat hasil alat dengan penambahan fatha mekanis dapat salah terutama nama perawi, dan transliterasi mengikuti harakat itu; terjemahan wajib diterjemahkan ulang per blok dan harakat dikolasi cetakan tahqiq sebelum label tamat. Penomoran hadis mengikuti edisi al-Bugha 1–7.124, bukan an-Nashir/Abdul Baqi 1–7.563; jangan mengutip nomor di sini sebagai nomor an-Nashir. Lima nomor al-Bugha ganda dalam sumber (619, 3905, 4537, 4626, 6705) dipertahankan apa adanya. Sumber: almawsuah.site, Shahih al-Bukhari edisi Mustafa Dib al-Bugha (OpenITI JK000110), penomoran hadis 1–7.124; pembanding penomoran an-Nashir 7.563 dan Syamilah cetakan Sulthaniyah book/1681, aparat tahqiq modern tidak disalin. Pagar hadis: hadis hukum, hudud, qishash, jihad, perbudakan, dan bab sensitif lain adalah teks klasik abad ke-3 H dengan konteks sejarahnya, bukan fatwa dan bukan ajakan kekerasan masa kini; penerapan hukum wewenang pengadilan/negara dan ijtihad ulama masa kini, bukan main hakim sendiri. Bab ath-Thibb bukan nasihat medis masa kini. Tarjamah bab, mu'allaq, dan atsar bukan sabda Nabi; penilaian riwayat yang diperselisihkan dinyatakan hati-hati. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2026-12-31",
+    "uploadOrder": 381,
+    "readUrl": "baca/shahih-al-bukhari.html",
+    "readLabel": "Baca"
   }
 ];
 
