@@ -1,0 +1,1807 @@
+{
+ "slug": "shahih-al-bukhari",
+ "id": "shahih-al-bukhari",
+ "title": "Shahih al-Bukhari (Utuh)",
+ "title_id": "Shahih al-Bukhari (Utuh)",
+ "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+ "title_original": "صَحِيحُ الْبُخَارِيِّ",
+ "author": "Imam al-Bukhari",
+ "author_name": "Muhammad ibn Ismail al-Bukhari (wafat 256 H/870 M)",
+ "author_death": "wafat 256 H/870 M",
+ "collection": "Khazanah Islam",
+ "category": "Hadis",
+ "section_label": "Unit",
+ "unit_numbering": "section",
+ "completed": false,
+ "status": "Belum tamat mutu — matn utuh 254 unit/11.410 blok hadis al-Bugha 1–7.124 dapat dibaca; terjemahan sebagian kacau dan harakat mekanis wajib dikerjakan ulang sebelum label tamat",
+ "description": "Shahih al-Bukhari (صَحِيحُ الْبُخَارِيِّ), al-Jami' ash-Shahih karya Muhammad ibn Ismail al-Bukhari (wafat 256 H/870 M), versi UTUH al-Bukhari sendiri: tarjamah kitab/bab, sanad, matn, riwayat mu'allaq dan atsar, dengan pengulangan sebagaimana kitabnya, dalam 254 unit/11.410 blok, hadis penomoran al-Bugha 1–7.124. Ini bukan ringkasan az-Zabidi dan bukan syarah Fath al-Bari. BELUM TAMAT MUTU, DINYATAKAN TERBUKA: matn utuh 254 unit/11.410 blok dari Bab Permulaan Wahyu sampai hadis terakhir Kitab at-Tauhid dimuat apa adanya. Tetapi lapisan Indonesia paket ini dibantu alat (kamus/MT) dan sebagian unit masih kasar/kacau, harakat hasil alat dengan penambahan fatha mekanis dapat salah terutama nama perawi, dan transliterasi mengikuti harakat itu; terjemahan wajib diterjemahkan ulang per blok dan harakat dikolasi cetakan tahqiq sebelum label tamat. Penomoran hadis mengikuti edisi al-Bugha 1–7.124, bukan an-Nashir/Abdul Baqi 1–7.563; jangan mengutip nomor di sini sebagai nomor an-Nashir. Lima nomor al-Bugha ganda dalam sumber (619, 3905, 4537, 4626, 6705) dipertahankan apa adanya. Sumber: almawsuah.site, Shahih al-Bukhari edisi Mustafa Dib al-Bugha (OpenITI JK000110), penomoran hadis 1–7.124; pembanding penomoran an-Nashir 7.563 dan Syamilah cetakan Sulthaniyah book/1681, aparat tahqiq modern tidak disalin. Pagar hadis: hadis hukum, hudud, qishash, jihad, perbudakan, dan bab sensitif lain adalah teks klasik abad ke-3 H dengan konteks sejarahnya, bukan fatwa dan bukan ajakan kekerasan masa kini; penerapan hukum wewenang pengadilan/negara dan ijtihad ulama masa kini, bukan main hakim sendiri. Bab ath-Thibb bukan nasihat medis masa kini. Tarjamah bab, mu'allaq, dan atsar bukan sabda Nabi; penilaian riwayat yang diperselisihkan dinyatakan hati-hati. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+ "source_name": "almawsuah.site, Shahih al-Bukhari edisi Mustafa Dib al-Bugha (OpenITI JK000110), penomoran hadis 1–7.124",
+ "source_url": "https://almawsuah.site/library/b/sahih-bukhari",
+ "source_reference": "almawsuah.site, Shahih al-Bukhari edisi Mustafa Dib al-Bugha (OpenITI JK000110), penomoran hadis 1–7.124",
+ "rights_audit": "Matn Imam al-Bukhari (wafat 256 H) domain publik; aparat edisi modern tidak disalin; terjemahan dan syarah tulisan baru proyek.",
+ "rights_status": "Matn Imam al-Bukhari (wafat 256 H) domain publik; aparat edisi modern tidak disalin; terjemahan dan syarah tulisan baru proyek.",
+ "quality_label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "license": "Lisensi terjemahan dan syarah menunggu keputusan proyek.",
+ "translation_license": "Menunggu keputusan proyek",
+ "fasals": [
+  {
+   "id": "BUK-001",
+   "number": 1,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 1 — Hadis 1–24 — Bab Permulaan Wahyu"
+  },
+  {
+   "id": "BUK-002",
+   "number": 2,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 2 — Hadis 25–48 — Lanjutan Kitab Iman"
+  },
+  {
+   "id": "BUK-003",
+   "number": 3,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 3 — Hadis 49–71 — Akhir Kitab Iman dan Awal Kitab Ilmu"
+  },
+  {
+   "id": "BUK-004",
+   "number": 4,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 4 — Hadis 72–98 — Kitab Ilmu: Perjalanan dan Pengajaran"
+  },
+  {
+   "id": "BUK-005",
+   "number": 5,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 5 — Hadis 99–126 — Kitab Ilmu: Menulis dan Menjaga Hadis"
+  },
+  {
+   "id": "BUK-006",
+   "number": 6,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 6 — Hadis 127–149 — Akhir Kitab Ilmu dan Awal Kitab Wudu"
+  },
+  {
+   "id": "BUK-007",
+   "number": 7,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 7 — Hadis 150–177 — Kitab Wudu: Istinja dan Membasuh Anggota"
+  },
+  {
+   "id": "BUK-008",
+   "number": 8,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 8 — Hadis 178–205 — Kitab Wudu: Mengusap Kepala dan Khuf"
+  },
+  {
+   "id": "BUK-009",
+   "number": 9,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 9 — Hadis 206–233 — Kitab Wudu: Tidur, Najis dan Darah"
+  },
+  {
+   "id": "BUK-010",
+   "number": 10,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 10 — Hadis 234–259 — Akhir Kitab Wudu dan Awal Kitab Mandi"
+  },
+  {
+   "id": "BUK-011",
+   "number": 11,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 11 — Hadis 260–286 — Kitab Mandi: Junub dan Tidur"
+  },
+  {
+   "id": "BUK-012",
+   "number": 12,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 12 — Hadis 287–311 — Akhir Kitab Mandi dan Awal Kitab Haid"
+  },
+  {
+   "id": "BUK-013",
+   "number": 13,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 13 — Hadis 312–336 — Akhir Kitab Haid dan Kitab Tayamum"
+  },
+  {
+   "id": "BUK-014",
+   "number": 14,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 14 — Hadis 337–363 — Akhir Kitab Tayamum dan Awal Kitab Salat"
+  },
+  {
+   "id": "BUK-015",
+   "number": 15,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 15 — Hadis 364–388 — Kitab Salat: Pakaian dan Alas Salat"
+  },
+  {
+   "id": "BUK-016",
+   "number": 16,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 16 — Hadis 389–415 — Bab Kiblat dan Awal Bab Masjid"
+  },
+  {
+   "id": "BUK-017",
+   "number": 17,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 17 — Hadis 416–439 — Bab Masjid: Kubur, Tidur dan Membangun Masjid"
+  },
+  {
+   "id": "BUK-018",
+   "number": 18,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 18 — Hadis 440–464 — Bab Masjid: Kegiatan dan Keamanan"
+  },
+  {
+   "id": "BUK-019",
+   "number": 19,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 19 — Hadis 465–491 — Bab Sutrah Orang Salat"
+  },
+  {
+   "id": "BUK-020",
+   "number": 20,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 20 — Hadis 492–518 — Akhir Sutrah dan Awal Waktu Salat"
+  },
+  {
+   "id": "BUK-021",
+   "number": 21,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 21 — Hadis 519–549 — Kitab Waktu Salat: Asar sampai Fajar"
+  },
+  {
+   "id": "BUK-022",
+   "number": 22,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 22 — Hadis 550–577 — Akhir Waktu Salat dan Awal Azan"
+  },
+  {
+   "id": "BUK-023",
+   "number": 23,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 23 — Hadis 578–604 — Kitab Azan"
+  },
+  {
+   "id": "BUK-024",
+   "number": 24,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 24 — Hadis 605–628 — Akhir Azan dan Awal Jamaah"
+  },
+  {
+   "id": "BUK-025",
+   "number": 25,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 25 — Hadis 629–657 — Kitab Jamaah dan Imamah"
+  },
+  {
+   "id": "BUK-026",
+   "number": 26,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 26 — Hadis 658–684 — Kitab Imamah: Mengikuti Imam"
+  },
+  {
+   "id": "BUK-027",
+   "number": 27,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 27 — Hadis 685–709 — Saf dan Awal Sifat Salat"
+  },
+  {
+   "id": "BUK-028",
+   "number": 28,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 28 — Hadis 710–739 — Kitab Sifat Salat: Pandangan dan Bacaan"
+  },
+  {
+   "id": "BUK-029",
+   "number": 29,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 29 — Hadis 740–765 — Kitab Sifat Salat: Amin dan Rukuk"
+  },
+  {
+   "id": "BUK-030",
+   "number": 30,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 30 — Hadis 766–792 — Kitab Sifat Salat: Sujud"
+  },
+  {
+   "id": "BUK-031",
+   "number": 31,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 31 — Hadis 793–820 — Kitab Sifat Salat: Tasyahud dan Salam"
+  },
+  {
+   "id": "BUK-032",
+   "number": 32,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 32 — Hadis 821–850 — Perempuan ke Masjid dan Awal Kitab Jumat"
+  },
+  {
+   "id": "BUK-033",
+   "number": 33,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 33 — Hadis 851–878 — Salat Jumat: bacaan fajar, jamaah desa dan kota, serta khutbah berdiri"
+  },
+  {
+   "id": "BUK-034",
+   "number": 34,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 34 — Hadis 879–903 — Khutbah Jumat, mendengarkan imam, dan awal salat khauf"
+  },
+  {
+   "id": "BUK-035",
+   "number": 35,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 35 — Hadis 904–930 — Salat khauf dan awal salat Id"
+  },
+  {
+   "id": "BUK-036",
+   "number": 36,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 36 — Hadis 931–955 — Keluar ke mushalla Id dan awal salat witir"
+  },
+  {
+   "id": "BUK-037",
+   "number": 37,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 37 — Hadis 956–979 — Qunut witir dan awal istisqa meminta hujan"
+  },
+  {
+   "id": "BUK-038",
+   "number": 38,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 38 — Hadis 980–1002 — Salat istisqa dua rakaat dan awal salat kusuf"
+  },
+  {
+   "id": "BUK-039",
+   "number": 39,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 39 — Hadis 1003–1025 — Salat kusuf berjamaah dan awal sujud tilawah"
+  },
+  {
+   "id": "BUK-040",
+   "number": 40,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 40 — Hadis 1026–1053 — Sujud tilawah dan mengqashar salat dalam safar"
+  },
+  {
+   "id": "BUK-041",
+   "number": 41,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 41 — Hadis 1054–1081 — Menjamak salat dalam safar dan awal tahajud"
+  },
+  {
+   "id": "BUK-042",
+   "number": 42,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 42 — Hadis 1082–1107 — Tahajud: panjang qiyam dan salat malam Nabi"
+  },
+  {
+   "id": "BUK-043",
+   "number": 43,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 43 — Hadis 1108–1134 — Dua rakaat fajar, salat tathawwu, dan masjid Quba"
+  },
+  {
+   "id": "BUK-044",
+   "number": 44,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 44 — Hadis 1135–1159 — Masjid Quba, Raudhah, dan perbuatan dalam salat"
+  },
+  {
+   "id": "BUK-045",
+   "number": 45,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 45 — Hadis 1160–1185 — Perbuatan dalam salat, sujud sahw, dan awal jenazah"
+  },
+  {
+   "id": "BUK-046",
+   "number": 46,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 46 — Hadis 1186–1211 — Kabar kematian, keutamaan anak yang wafat, dan awal kafan"
+  },
+  {
+   "id": "BUK-047",
+   "number": 47,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 47 — Hadis 1212–1238 — Kafan mayit dan adab menghadapi musibah"
+  },
+  {
+   "id": "BUK-048",
+   "number": 48,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 48 — Hadis 1239–1264 — Sabar, tangisan atas mayit, dan salat jenazah"
+  },
+  {
+   "id": "BUK-049",
+   "number": 49,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 49 — Hadis 1265–1290 — Kubur, posisi imam jenazah, dan takbir empat kali"
+  },
+  {
+   "id": "BUK-050",
+   "number": 50,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 50 — Hadis 1291–1321 — Ucapan tauhid di akhir hayat, kubur, dan wafat hari Senin"
+  },
+  {
+   "id": "BUK-051",
+   "number": 51,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 51 — Hadis 1322–1351 — Mati mendadak, kubur Nabi, dan awal zakat"
+  },
+  {
+   "id": "BUK-052",
+   "number": 52,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 52 — Hadis 1352–1376 — Sedekah terbaik dan sedekah terang maupun rahasia"
+  },
+  {
+   "id": "BUK-053",
+   "number": 53,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 53 — Hadis 1377–1401 — Kadar zakat, zakat perak, dan menahan diri dari meminta"
+  },
+  {
+   "id": "BUK-054",
+   "number": 54,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 54 — Hadis 1402–1429 — Diberi tanpa meminta, kekayaan, dan petugas zakat"
+  },
+  {
+   "id": "BUK-055",
+   "number": 55,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 55 — Hadis 1430–1452 — Unta sedekah, zakat fitrah, dan awal haji"
+  },
+  {
+   "id": "BUK-056",
+   "number": 56,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 56 — Hadis 1453–1477 — Miqat ihram dan memulai ihram"
+  },
+  {
+   "id": "BUK-057",
+   "number": 57,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 57 — Hadis 1478–1508 — Talbiyah, ihram perempuan haid, dan keutamaan Makkah"
+  },
+  {
+   "id": "BUK-058",
+   "number": 58,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 58 — Hadis 1509–1534 — Keutamaan tanah haram, rumah Makkah, dan rukun Ka'bah"
+  },
+  {
+   "id": "BUK-059",
+   "number": 59,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 59 — Hadis 1535–1561 — Thawaf Ka'bah dan kewajiban sa'i Shafa-Marwah"
+  },
+  {
+   "id": "BUK-060",
+   "number": 60,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 60 — Hadis 1562–1589 — Sa'i, manasik perempuan haid, dan salat di Mina"
+  },
+  {
+   "id": "BUK-061",
+   "number": 61,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 61 — Hadis 1590–1618 — Arafah, Muzdalifah, dan memberi kalung hadyu"
+  },
+  {
+   "id": "BUK-062",
+   "number": 62,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 62 — Hadis 1619–1646 — Hewan hadyu, penyembelihan di Mina, dan thawaf ziyarah"
+  },
+  {
+   "id": "BUK-063",
+   "number": 63,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 63 — Hadis 1647–1674 — Melontar, bercukur, khutbah Mina, dan hari nafar"
+  },
+  {
+   "id": "BUK-064",
+   "number": 64,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 64 — Hadis 1675–1701 — Muhashshab, Dzu Thuwa, dagang musim haji, dan umrah"
+  },
+  {
+   "id": "BUK-065",
+   "number": 65,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 65 — Hadis 1702–1724 — Pulang dari haji dan ihshar: fidyah serta adab perjalanan"
+  },
+  {
+   "id": "BUK-066",
+   "number": 66,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 66 — Hadis 1725–1750 — Larangan ihram: buruan, pepohonan haram, pakaian, dan wewangian"
+  },
+  {
+   "id": "BUK-067",
+   "number": 67,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 67 — Hadis 1751–1778 — Haji badal, haji anak dan perempuan, serta keutamaan Madinah"
+  },
+  {
+   "id": "BUK-068",
+   "number": 68,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 68 — Hadis 1779–1805 — Madinah menyingkirkan keburukan dan awal Kitab ash-Shaum"
+  },
+  {
+   "id": "BUK-069",
+   "number": 69,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 69 — Hadis 1806–1832 — Hilal Ramadan, sahur, dan hal-hal yang tidak membatalkan puasa"
+  },
+  {
+   "id": "BUK-070",
+   "number": 70,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 70 — Hadis 1833–1858 — Kafarat, puasa dalam safar, qadha, dan berbuka"
+  },
+  {
+   "id": "BUK-071",
+   "number": 71,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 71 — Hadis 1859–1886 — Wishal, puasa sunah, dan hak tubuh, keluarga, serta tamu"
+  },
+  {
+   "id": "BUK-072",
+   "number": 72,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 72 — Hadis 1887–1919 — Puasa Arafah, Asyura, tarawih, dan Lailatulqadar"
+  },
+  {
+   "id": "BUK-073",
+   "number": 73,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 73 — Hadis 1920–1941 — I'tikaf: adab berdiam di masjid pada sepuluh malam terakhir"
+  },
+  {
+   "id": "BUK-074",
+   "number": 74,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 74 — Hadis 1942–1969 — Awal Kitab al-Buyu': halal, haram, syubhat, dan mencari rezeki"
+  },
+  {
+   "id": "BUK-075",
+   "number": 75,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 75 — Hadis 1970–1993 — Menangguhkan utang, kejujuran penjual, riba, dan profesi"
+  },
+  {
+   "id": "BUK-076",
+   "number": 76,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 76 — Hadis 1994–2022 — Khiyar, pasar, takaran, dan keberkahan sha' serta mud"
+  },
+  {
+   "id": "BUK-077",
+   "number": 77,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 77 — Hadis 2023–2051 — Menimbun makanan, gharar, najasy, dan hewan yang disusukan tertahan"
+  },
+  {
+   "id": "BUK-078",
+   "number": 78,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 78 — Hadis 2052–2080 — Riba dalam tukar-menukar dan jual beli buah sebelum layak"
+  },
+  {
+   "id": "BUK-079",
+   "number": 79,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 79 — Hadis 2081–2108 — Buah rusak, kebiasaan pasar, dan jual beli dengan nonmuslim"
+  },
+  {
+   "id": "BUK-080",
+   "number": 80,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 80 — Hadis 2109–2134 — Perdagangan khamar, jual beli budak, dan awal salam"
+  },
+  {
+   "id": "BUK-081",
+   "number": 81,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 81 — Hadis 2135–2155 — Salam, syuf'ah, dan awal Kitab al-Ijarah"
+  },
+  {
+   "id": "BUK-082",
+   "number": 82,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 82 — Hadis 2156–2178 — Upah, hawalah, kafalah, dan awal wakalah"
+  },
+  {
+   "id": "BUK-083",
+   "number": 83,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 83 — Hadis 2179–2201 — Wakalah dan awal Kitab al-Muzara'ah"
+  },
+  {
+   "id": "BUK-084",
+   "number": 84,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 84 — Hadis 2202–2228 — Muzara'ah, menghidupkan tanah mati, dan awal musaqah"
+  },
+  {
+   "id": "BUK-085",
+   "number": 85,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 85 — Hadis 2229–2255 — Sengketa sumur, hak air, tanah pemberian, dan awal utang"
+  },
+  {
+   "id": "BUK-086",
+   "number": 86,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 86 — Hadis 2256–2278 — Utang: niat membayar, penangguhan, bangkrut, dan menyia-nyiakan harta"
+  },
+  {
+   "id": "BUK-087",
+   "number": 87,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 87 — Hadis 2279–2304 — Persengketaan, penahanan, dan Kitab al-Luqathah barang temuan"
+  },
+  {
+   "id": "BUK-088",
+   "number": 88,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 88 — Hadis 2305–2327 — Akhir luqathah dan awal Kitab al-Mazhalim kezaliman"
+  },
+  {
+   "id": "BUK-089",
+   "number": 89,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 89 — Hadis 2328–2351 — Hak tetangga dan jalan, khamar, dan awal Kitab asy-Syirkah"
+  },
+  {
+   "id": "BUK-090",
+   "number": 90,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 90 — Hadis 2352–2375 — Syirkah: pembagian, undian, dan awal Kitab ar-Rahn gadai"
+  },
+  {
+   "id": "BUK-091",
+   "number": 91,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 91 — Hadis 2376–2401 — Gadai pada nonmuslim dan Kitab al-'Itq memerdekakan budak"
+  },
+  {
+   "id": "BUK-092",
+   "number": 92,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 92 — Hadis 2402–2429 — Adab terhadap budak, mukatab, dan awal Kitab al-Hibah"
+  },
+  {
+   "id": "BUK-093",
+   "number": 93,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 93 — Hadis 2430–2459 — Hibah: hadiah, keadilan kepada anak, dan tidak menolak pemberian"
+  },
+  {
+   "id": "BUK-094",
+   "number": 94,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 94 — Hadis 2460–2489 — Hibah bersama, 'umra, pinjaman pakai, dan manihah"
+  },
+  {
+   "id": "BUK-095",
+   "number": 95,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 95 — Hadis 2490–2516 — Akhir hibah dan awal Kitab asy-Syahadat persaksian"
+  },
+  {
+   "id": "BUK-096",
+   "number": 96,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 96 — Hadis 2517–2543 — Persaksian, sumpah, janji, dan undian dalam perkara sulit"
+  },
+  {
+   "id": "BUK-097",
+   "number": 97,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 97 — Hadis 2544–2568: Perdamaian antara manusia dan syarat yang dibolehkan"
+  },
+  {
+   "id": "BUK-098",
+   "number": 98,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 98 — Hadis 2569–2593: Syarat dalam akad, mahar, muzaraah, dan wasiat"
+  },
+  {
+   "id": "BUK-099",
+   "number": 99,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 99 — Hadis 2594–2615: Wasiat, sedekah menjelang wafat, wakaf kerabat, dan harta yatim"
+  },
+  {
+   "id": "BUK-100",
+   "number": 100,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 100 — Hadis 2616–2641: Wakaf tanah dan masjid, lalu keutamaan jihad"
+  },
+  {
+   "id": "BUK-101",
+   "number": 101,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 101 — Hadis 2642–2666: Syuhada, luka di jalan Allah, dan keberanian"
+  },
+  {
+   "id": "BUK-102",
+   "number": 102,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 102 — Hadis 2667–2689: Keberangkatan, kesabaran, khandaq, dan nafkah jihad"
+  },
+  {
+   "id": "BUK-103",
+   "number": 103,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 103 — Hadis 2690–2714: Pengintai, kuda, dan pacuan kuda"
+  },
+  {
+   "id": "BUK-104",
+   "number": 104,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 104 — Hadis 2715–2740: Unta dan bagal Nabi, perempuan dalam ekspedisi, dan penjagaan"
+  },
+  {
+   "id": "BUK-105",
+   "number": 105,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 105 — Hadis 2741–2768: Memanah, perisai, pedang, baju besi, dan bab perang Romawi serta Yahudi"
+  },
+  {
+   "id": "BUK-106",
+   "number": 106,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 106 — Hadis 2769–2797: Doa, dakwah sebelum perang, keberangkatan, dan ketaatan kepada imam"
+  },
+  {
+   "id": "BUK-107",
+   "number": 107,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 107 — Hadis 2798–2824: Baiat perang, izin imam, panji, dan bekal perjalanan"
+  },
+  {
+   "id": "BUK-108",
+   "number": 108,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 108 — Hadis 2825–2849: Perjalanan, izin kedua orang tua, mata-mata, dan tawanan"
+  },
+  {
+   "id": "BUK-109",
+   "number": 109,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 109 — Hadis 2850–2874: Perlindungan anak dan perempuan, tawanan, dan siasat perang"
+  },
+  {
+   "id": "BUK-110",
+   "number": 110,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 110 — Hadis 2875–2897: Kepanikan malam, keputusan atas musuh, tawanan, dan utusan"
+  },
+  {
+   "id": "BUK-111",
+   "number": 111,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 111 — Hadis 2898–2924: Kepemimpinan darurat, ghanimah, ghulul, dan pulang dari ekspedisi"
+  },
+  {
+   "id": "BUK-112",
+   "number": 112,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 112 — Hadis 2925–2958: Khumus, nafkah keluarga Nabi, dan peninggalan beliau"
+  },
+  {
+   "id": "BUK-113",
+   "number": 113,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 113 — Hadis 2959–2989: Pembagian khumus, tawanan Hawazin, salab, dan awal jizyah"
+  },
+  {
+   "id": "BUK-114",
+   "number": 114,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 114 — Hadis 2990–3015: Perjanjian dzimmah, kesetiaan, dan pengkhianatan"
+  },
+  {
+   "id": "BUK-115",
+   "number": 115,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 115 — Hadis 3016–3051: Awal penciptaan, tujuh bumi, bintang, matahari, angin, dan malaikat"
+  },
+  {
+   "id": "BUK-116",
+   "number": 116,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 116 — Hadis 3052–3093: Sifat surga, pintu-pintunya, dan sifat neraka"
+  },
+  {
+   "id": "BUK-117",
+   "number": 117,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 117 — Hadis 3094–3133: Iblis, jin, dan hewan-hewan ciptaan"
+  },
+  {
+   "id": "BUK-118",
+   "number": 118,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 118 — Hadis 3134–3165: Hewan fuwaisiq, lalat, penciptaan Adam, Nuh, dan Hud"
+  },
+  {
+   "id": "BUK-119",
+   "number": 119,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 119 — Hadis 3166–3200: Ya'juj Ma'juj, Ibrahim, Ismail, Ishaq, Luth, dan Shalih"
+  },
+  {
+   "id": "BUK-120",
+   "number": 120,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 120 — Hadis 3201–3230: Yusuf, Ayyub, Musa, Khidhir, dan Qarun"
+  },
+  {
+   "id": "BUK-121",
+   "number": 121,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 121 — Hadis 3231–3260: Syu'aib, Yunus, Dawud, Sulaiman, Luqman, Zakariya, Maryam, dan Isa"
+  },
+  {
+   "id": "BUK-122",
+   "number": 122,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 122 — Hadis 3261–3299: Turunnya Isa, Bani Israil, Ashabul Kahfi, dan hadis gua"
+  },
+  {
+   "id": "BUK-123",
+   "number": 123,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 123 — Hadis 3300–3332: Asal manusia, Quraisy, kabilah Arab, dan Abu Dzar"
+  },
+  {
+   "id": "BUK-124",
+   "number": 124,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 124 — Hadis 3333–3367: Zamzam, nasab, nama dan sifat Nabi"
+  },
+  {
+   "id": "BUK-125",
+   "number": 125,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 125 — Hadis 3368–3410: Mata Nabi yang tidur dan tanda-tanda kenabian"
+  },
+  {
+   "id": "BUK-126",
+   "number": 126,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 126 — Hadis 3411–3450: Pengakuan ahli kitab, terbelahnya bulan, dan keutamaan sahabat"
+  },
+  {
+   "id": "BUK-127",
+   "number": 127,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 127 — Hadis 3451–3490: Muhajirin, Abu Bakar, dan Umar bin Khaththab"
+  },
+  {
+   "id": "BUK-128",
+   "number": 128,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 128 — Hadis 3491–3524: Utsman, Ali, Ja'far, Fatimah, dan sahabat terdekat"
+  },
+  {
+   "id": "BUK-129",
+   "number": 129,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 129 — Hadis 3525–3556 — Keutamaan Usamah, Ibnu Umar, Ammar, Abu Ubaidah, Hasan-Husain, Bilal, Ibnu Abbas, Khalid, Salim, Ibnu Mas'ud, Muawiyah, Fatimah, dan Aisyah"
+  },
+  {
+   "id": "BUK-130",
+   "number": 130,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 130 — Hadis 3557–3587 — Manaqib Ansar, persaudaraan Muhajirin-Ansar, cinta Ansar sebagai iman, dan itsar"
+  },
+  {
+   "id": "BUK-131",
+   "number": 131,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 131 — Hadis 3588–3618 — Sa'd bin Mu'adz, Mu'adz, Ubay, Zaid, Abu Thalhah, Abdullah bin Salam, Khadijah, Jarir, Hindun, Zaid bin Amr, dan pembangunan Ka'bah"
+  },
+  {
+   "id": "BUK-132",
+   "number": 132,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 132 — Hadis 3619–3651 — Hari-hari jahiliyah, permulaan kenabian, penderitaan di Makkah, dan masuk Islamnya Abu Bakar, Sa'd, Abu Dzarr, Sa'id bin Zaid, dan Umar"
+  },
+  {
+   "id": "BUK-133",
+   "number": 133,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 133 — Hadis 3652–3686 — Terbelahnya bulan, hijrah ke Habasyah, wafat Najasyi, boikot, Abu Thalib, Isra, Mi'raj, Baiat Aqabah, dan awal hijrah"
+  },
+  {
+   "id": "BUK-134",
+   "number": 134,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 134 — Hadis 3687–3718 — Hijrah ke Madinah, pembangunan masjid, kedatangan Nabi, mukim Muhajirin di Makkah, dan awal penanggalan"
+  },
+  {
+   "id": "BUK-135",
+   "number": 135,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 135 — Hadis 3719–3751 — Doa hijrah, persaudaraan sahabat, Yahudi Madinah, Salman al-Farisi, dan awal Badr"
+  },
+  {
+   "id": "BUK-136",
+   "number": 136,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 136 — Hadis 3752–3790 — Keutamaan peserta Badr, Khubaib, malaikat di Badr, dan tawanan serta tebusan"
+  },
+  {
+   "id": "BUK-137",
+   "number": 137,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 137 — Hadis 3791–3826 — Nama peserta Badr, Bani Nadhir, Ka'b bin Asyraf, Abu Rafi', dan awal Uhud"
+  },
+  {
+   "id": "BUK-138",
+   "number": 138,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 138 — Hadis 3827–3858 — Uhud: kekalahan pemanah, Hamzah, luka Nabi, syuhada, dan tragedi Raji' serta Bi'r Ma'unah"
+  },
+  {
+   "id": "BUK-139",
+   "number": 139,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 139 — Hadis 3859–3891 — Khandaq/Ahzab dan Bani Quraizhah"
+  },
+  {
+   "id": "BUK-140",
+   "number": 140,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 140 — Hadis 3892–3928 — Dzatur Riqa', Bani Mushthaliq, Anmar, hadis Ifk, dan awal Hudaibiyah"
+  },
+  {
+   "id": "BUK-141",
+   "number": 141,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 141 — Hadis 3929–3965 — Ukl dan Urainah, Dzil Qarad, dan Khaibar"
+  },
+  {
+   "id": "BUK-142",
+   "number": 142,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 142 — Hadis 3966–4005 — Pengelolaan Khaibar, kambing beracun, Zaid bin Haritsah, dan Umratul Qadha"
+  },
+  {
+   "id": "BUK-143",
+   "number": 143,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 143 — Hadis 4006–4043 — Mu'tah, Usamah ke Huraqat, dan Fathu Makkah"
+  },
+  {
+   "id": "BUK-144",
+   "number": 144,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 144 — Hadis 4044–4080 — Mukim di Makkah saat Fathu, Hunain, Authas, dan Thaif"
+  },
+  {
+   "id": "BUK-145",
+   "number": 145,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 145 — Hadis 4081–4113 — Sariyah-sariyah, utusan ke Yaman, Dzil Khalashah, Saif Bahr, haji Abu Bakar, dan delegasi Tamim serta Abdul Qais"
+  },
+  {
+   "id": "BUK-146",
+   "number": 146,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 146 — Hadis 4114–4149 — Delegasi Hanifah, Aswad al-Ansi, Najran, Oman-Bahrain, Asy'ari, Daus, Thayyi', dan Haji Wada'"
+  },
+  {
+   "id": "BUK-147",
+   "number": 147,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 147 — Hadis 4150–4189 — Tabuk, Ka'b bin Malik, Hijr, surat kepada Kisra dan Qaishar, dan awal sakit Nabi"
+  },
+  {
+   "id": "BUK-148",
+   "number": 148,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 148 — Hadis 4190–4215 — Akhir kalam dan wafat Nabi, jumlah peperangan, lalu tafsir Al-Fatihah dan awal Al-Baqarah"
+  },
+  {
+   "id": "BUK-149",
+   "number": 149,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 149 — Hadis 4216–4242 — Peralihan kiblat, umat pertengahan, Shafa-Marwah, qishash, puasa, dan larangan masuk rumah dari belakang"
+  },
+  {
+   "id": "BUK-150",
+   "number": 150,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 150 — Hadis 4243–4266 — Memerangi fitnah, infak, haji, talak, shalat wustha, Ibrahim menghidupkan burung, sedekah, dan riba"
+  },
+  {
+   "id": "BUK-151",
+   "number": 151,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 151 — Hadis 4267–4290 — Perang riba, utang, akhir Al-Baqarah, dan Ali Imran: muhkam-mutasyabih, Maryam, mubahalah, infak, Uhud"
+  },
+  {
+   "id": "BUK-152",
+   "number": 152,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 152 — Hadis 4291–4313 — Orang kikir, mendengar gangguan Ahli Kitab, penciptaan langit-bumi, dan awal An-Nisa tentang yatim, waris, dan ketaatan"
+  },
+  {
+   "id": "BUK-153",
+   "number": 153,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 153 — Hadis 4314–4338 — Salam, qaidun dan mujahid, mustadh'afin, shalat khauf, kalalah, dan awal Al-Maidah"
+  },
+  {
+   "id": "BUK-154",
+   "number": 154,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 154 — Hadis 4339–4362 — Khamar, pertanyaan yang menyusahkan, bahirah, Isa, kunci gaib, syirik, dan awal Al-A'raf"
+  },
+  {
+   "id": "BUK-155",
+   "number": 155,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 155 — Hadis 4363–4385 — Rasul untuk semua manusia, hiththah, anfal, jihad, bara'ah, dan awal At-Taubah"
+  },
+  {
+   "id": "BUK-156",
+   "number": 156,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 156 — Hadis 4386–4409 — Muallafah qulubuhum, munafik, taubat tiga orang, Yunus, dan Hud"
+  },
+  {
+   "id": "BUK-157",
+   "number": 157,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 157 — Hadis 4410–4431 — Yusuf dan saudara-saudaranya, pohon yang baik, Al-Hijr, lebah dan nikmat, awal Isra"
+  },
+  {
+   "id": "BUK-158",
+   "number": 158,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 158 — Hadis 4432–4454 — Kemuliaan anak Adam, ruh, Al-Kahf dan Musa-Khidir, orang paling rugi, dan awal Maryam"
+  },
+  {
+   "id": "BUK-159",
+   "number": 159,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 159 — Hadis 4455–4475 — Orang kafir yang berjanji harta, Thaha dan Musa, awal penciptaan, Hajj, dan An-Nur tentang li'an dan Ifk"
+  },
+  {
+   "id": "BUK-160",
+   "number": 160,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 160 — Hadis 4476–4497 — Membersihkan diri dari Ifk, Al-Furqan, peringatan kerabat terdekat, Naml, Qashash, dan fitrah"
+  },
+  {
+   "id": "BUK-161",
+   "number": 161,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 161 — Hadis 4498–4523 — Tafsir Luqman–Saba': syirik, kunci gaib, dan adab terhadap Nabi"
+  },
+  {
+   "id": "BUK-162",
+   "number": 162,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 162 — Hadis 4524–4543 — Tafsir Fathir–ad-Dukhan: rahmat, kebangkitan, dan ampunan"
+  },
+  {
+   "id": "BUK-163",
+   "number": 163,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 163 — Hadis 4544–4566 — Tafsir ad-Dukhan–al-Hujurat: kemenangan, baiat, dan adab"
+  },
+  {
+   "id": "BUK-164",
+   "number": 164,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 164 — Hadis 4567–4592 — Tafsir Qaf–al-Qamar: kebangkitan, bintang, dan bulan terbelah"
+  },
+  {
+   "id": "BUK-165",
+   "number": 165,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 165 — Hadis 4593–4614 — Tafsir al-Qamar–al-Jumu'ah: surga, itsar, dan harta rampasan"
+  },
+  {
+   "id": "BUK-166",
+   "number": 166,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 166 — Hadis 4615–4635 — Tafsir al-Jumu'ah–al-Ma'arij: kemunafikan dan keluarga Nabi"
+  },
+  {
+   "id": "BUK-167",
+   "number": 167,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 167 — Hadis 4636–4654 — Tafsir Nuh–al-Insyiqaq: berhala, wahyu, dan hisab yang mudah"
+  },
+  {
+   "id": "BUK-168",
+   "number": 168,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 168 — Hadis 4655–4675 — Tafsir al-Insyiqaq–al-Qadr: pilihan jiwa dan wahyu pertama"
+  },
+  {
+   "id": "BUK-169",
+   "number": 169,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 169 — Hadis 4676–4693 — Tafsir surah-surah terakhir dan awal Kitab Keutamaan Al-Qur'an"
+  },
+  {
+   "id": "BUK-170",
+   "number": 170,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 170 — Hadis 4694–4726 — Keutamaan Al-Qur'an: pengumpulan mushaf dan tujuh huruf"
+  },
+  {
+   "id": "BUK-171",
+   "number": 171,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 171 — Hadis 4727–4756 — Keutamaan Al-Qur'an: membaca, menghafal, dan mengajarkannya"
+  },
+  {
+   "id": "BUK-172",
+   "number": 172,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 172 — Hadis 4757–4784 — Adab membaca Al-Qur'an dan awal Kitab Nikah"
+  },
+  {
+   "id": "BUK-173",
+   "number": 173,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 173 — Hadis 4785–4813 — Kitab Nikah: pilihan pasangan, kafaah, dan persusuan"
+  },
+  {
+   "id": "BUK-174",
+   "number": 174,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 174 — Hadis 4814–4840 — Kitab Nikah: mahram, larangan nikah, dan wali"
+  },
+  {
+   "id": "BUK-175",
+   "number": 175,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 175 — Hadis 4841–4864 — Kitab Nikah: ridha perempuan, mahar, dan syarat pernikahan"
+  },
+  {
+   "id": "BUK-176",
+   "number": 176,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 176 — Hadis 4865–4890 — Kitab Nikah: walimah, undangan, dan berlemah lembut kepada perempuan"
+  },
+  {
+   "id": "BUK-177",
+   "number": 177,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 177 — Hadis 4891–4915 — Kitab Nikah: hak suami istri dan keadilan di antara istri"
+  },
+  {
+   "id": "BUK-178",
+   "number": 178,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 178 — Hadis 4916–4943 — Kitab Nikah: kecemburuan, khalwat, dan adab pergaulan"
+  },
+  {
+   "id": "BUK-179",
+   "number": 179,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 179 — Hadis 4944–4969 — Akhir Kitab Nikah dan awal Kitab Talak"
+  },
+  {
+   "id": "BUK-180",
+   "number": 180,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 180 — Hadis 4970–4999 — Kitab Talak: khuluk, ila', zhihar, dan li'an"
+  },
+  {
+   "id": "BUK-181",
+   "number": 181,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 181 — Hadis 5000–5024 — Kitab Talak: li'an, idah, dan rujuk"
+  },
+  {
+   "id": "BUK-182",
+   "number": 182,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 182 — Hadis 5025–5050 — Akhir Kitab Talak dan awal Kitab Nafkah"
+  },
+  {
+   "id": "BUK-183",
+   "number": 183,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 183 — Hadis 5051–5077 — Akhir Kitab Nafkah dan awal Kitab Makanan"
+  },
+  {
+   "id": "BUK-184",
+   "number": 184,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 184 — Hadis 5078–5106 — Kitab Makanan: kesederhanaan meja Nabi"
+  },
+  {
+   "id": "BUK-185",
+   "number": 185,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 185 — Hadis 5107–5133 — Kitab Makanan: lauk, kurma, dan keberkahan pohon kurma"
+  },
+  {
+   "id": "BUK-186",
+   "number": 186,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 186 — Hadis 5134–5157 — Akhir Kitab Makanan, Kitab Aqiqah, dan awal Kitab Sembelihan"
+  },
+  {
+   "id": "BUK-187",
+   "number": 187,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 187 — Hadis 5158–5184 — Kitab Sembelihan dan Buruan: berburu dan basmalah"
+  },
+  {
+   "id": "BUK-188",
+   "number": 188,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 188 — Hadis 5185–5215 — Kitab Sembelihan: pelaku sembelihan dan hewan yang halal"
+  },
+  {
+   "id": "BUK-189",
+   "number": 189,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 189 — Hadis 5216–5240 — Akhir Kitab Sembelihan dan awal Kitab Kurban"
+  },
+  {
+   "id": "BUK-190",
+   "number": 190,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 190 — Hadis 5241–5272 — Akhir Kitab Kurban dan awal Kitab Minuman"
+  },
+  {
+   "id": "BUK-191",
+   "number": 191,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 191 — Hadis 5273–5302 — Kitab Minuman: nabidz, susu, dan adab minum"
+  },
+  {
+   "id": "BUK-192",
+   "number": 192,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 192 — Hadis 5303–5329 — Akhir Kitab Minuman dan awal Kitab Orang Sakit"
+  },
+  {
+   "id": "BUK-193",
+   "number": 193,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 193 — Hadis 5330–5353: Menjenguk orang sakit dan adabnya"
+  },
+  {
+   "id": "BUK-194",
+   "number": 194,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 194 — Hadis 5354–5378: Kitab ath-Thibb: penyakit, obat, madu, dan bekam"
+  },
+  {
+   "id": "BUK-195",
+   "number": 195,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 195 — Hadis 5379–5406: Obat mata, tha'un, dan ruqyah dengan Al-Qur'an"
+  },
+  {
+   "id": "BUK-196",
+   "number": 196,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 196 — Hadis 5407–5434: 'Ain, ruqyah Nabi, thiyarah, dan sihir"
+  },
+  {
+   "id": "BUK-197",
+   "number": 197,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 197 — Hadis 5435–5462: Racun, lalat dalam bejana, dan awal Kitab al-Libas"
+  },
+  {
+   "id": "BUK-198",
+   "number": 198,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 198 — Hadis 5463–5492: Pakaian Nabi, imamah, dan sutra bagi laki-laki"
+  },
+  {
+   "id": "BUK-199",
+   "number": 199,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 199 — Hadis 5493–5520: Sutra, pakaian merah, dan adab sandal"
+  },
+  {
+   "id": "BUK-200",
+   "number": 200,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 200 — Hadis 5521–5546: Cincin, kalung, dan larangan menyerupai lawan jenis"
+  },
+  {
+   "id": "BUK-201",
+   "number": 201,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 201 — Hadis 5547–5579: Kumis, kuku, jenggot, uban, dan rambut"
+  },
+  {
+   "id": "BUK-202",
+   "number": 202,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 202 — Hadis 5580–5608: Sisir, minyak wangi, washl, tato, dan gambar"
+  },
+  {
+   "id": "BUK-203",
+   "number": 203,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 203 — Hadis 5609–5632: Gambar, boncengan, dan awal Kitab al-Adab: berbakti kepada orang tua"
+  },
+  {
+   "id": "BUK-204",
+   "number": 204,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 204 — Hadis 5633–5659: Silaturahmi, rahmat kepada anak, dan memelihara yatim"
+  },
+  {
+   "id": "BUK-205",
+   "number": 205,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 205 — Hadis 5660–5689: Janda, miskin, tetangga, kelembutan, dan akhlak baik"
+  },
+  {
+   "id": "BUK-206",
+   "number": 206,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 206 — Hadis 5690–5716: Cinta karena Allah, ghibah, namimah, dan hasad"
+  },
+  {
+   "id": "BUK-207",
+   "number": 207,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 207 — Hadis 5717–5747: Prasangka, menutup aib, sombong, hijrah, dan kejujuran"
+  },
+  {
+   "id": "BUK-208",
+   "number": 208,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 208 — Hadis 5748–5781: Celaan, takfir, marah, malu, dan memudahkan"
+  },
+  {
+   "id": "BUK-209",
+   "number": 209,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 209 — Hadis 5782–5805: Tamu, syair, dan ucapan yang dibenci"
+  },
+  {
+   "id": "BUK-210",
+   "number": 210,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 210 — Hadis 5806–5837: Ucapan waylak, marhaban, dan nama yang dicintai Allah"
+  },
+  {
+   "id": "BUK-211",
+   "number": 211,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 211 — Hadis 5838–5866: Mengganti nama, kunyah, ma'aridh, dan bersin"
+  },
+  {
+   "id": "BUK-212",
+   "number": 212,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 212 — Hadis 5867–5891: Bersin, menguap, dan awal Kitab al-Isti'dzan: salam"
+  },
+  {
+   "id": "BUK-213",
+   "number": 213,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 213 — Hadis 5892–5916: Salam, jabat tangan, dan adab majelis"
+  },
+  {
+   "id": "BUK-214",
+   "number": 214,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 214 — Hadis 5917–5942: Duduk, qailah, rahasia, dan menutup pintu malam"
+  },
+  {
+   "id": "BUK-215",
+   "number": 215,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 215 — Hadis 5943–5968: Bangunan dan awal Kitab ad-Da'awat: istighfar dan doa tidur"
+  },
+  {
+   "id": "BUK-216",
+   "number": 216,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 216 — Hadis 5969–5997: Doa sesudah salat, doa kesusahan, dan salawat"
+  },
+  {
+   "id": "BUK-217",
+   "number": 217,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 217 — Hadis 5998–6021: Istiadzah dari fitnah, utang, dan doa istikhara"
+  },
+  {
+   "id": "BUK-218",
+   "number": 218,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 218 — Hadis 6022–6048: Doa pengantin, amin, tahlil, tasbih, dan 99 nama Allah"
+  },
+  {
+   "id": "BUK-219",
+   "number": 219,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 219 — Hadis 6049–6077: Kitab ar-Riqaq: sehat, waktu luang, dan fitnah harta"
+  },
+  {
+   "id": "BUK-220",
+   "number": 220,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 220 — Hadis 6078–6112: Kekayaan jiwa, kefakiran, kesederhanaan Nabi, dan menjaga lisan"
+  },
+  {
+   "id": "BUK-221",
+   "number": 221,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 221 — Hadis 6113–6140: Tangis karena takut, khawatim amal, uzlah, dan tawadhu"
+  },
+  {
+   "id": "BUK-222",
+   "number": 222,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 222 — Hadis 6141–6174: Sakaratul maut, sangkakala, hasyr, dan hisab"
+  },
+  {
+   "id": "BUK-223",
+   "number": 223,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 223 — Hadis 6175–6216: Sifat surga dan neraka, shirath, dan telaga"
+  },
+  {
+   "id": "BUK-224",
+   "number": 224,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 224 — Hadis 6217–6245: Kitab al-Qadar: pena telah kering dan perdebatan Adam dengan Musa"
+  },
+  {
+   "id": "BUK-225",
+   "number": 225,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 225 — Hadis 6246–6277 — Akhir Kitab al-Qadar dan Awal Sumpah serta Nazar"
+  },
+  {
+   "id": "BUK-226",
+   "number": 226,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 226 — Hadis 6278–6308 — Sumpah: Lafal, Paksaan Hati, dan Sumpah Palsu"
+  },
+  {
+   "id": "BUK-227",
+   "number": 227,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 227 — Hadis 6309–6336 — Niat Sumpah, Nazar, dan Awal Kafarat"
+  },
+  {
+   "id": "BUK-228",
+   "number": 228,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 228 — Hadis 6337–6361 — Kafarat Memerdekakan Budak dan Awal Ilmu Waris"
+  },
+  {
+   "id": "BUK-229",
+   "number": 229,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 229 — Hadis 6362–6388 — Kalalah, Wala’, dan Nasab"
+  },
+  {
+   "id": "BUK-230",
+   "number": 230,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 230 — Hadis 6389–6416 — Kitab Hudud: Khamar, Pencuri, dan Syafaat dalam Had"
+  },
+  {
+   "id": "BUK-231",
+   "number": 231,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 231 — Hadis 6417–6443 — Muharib, Murtad, dan Rajam"
+  },
+  {
+   "id": "BUK-232",
+   "number": 232,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 232 — Hadis 6444–6471 — Pengasingan, Qadzaf, Ta‘zir, dan Awal Diyat"
+  },
+  {
+   "id": "BUK-233",
+   "number": 233,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 233 — Hadis 6472–6498 — Qishash: Nyawa, Luka, dan Pemaafan"
+  },
+  {
+   "id": "BUK-234",
+   "number": 234,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 234 — Hadis 6499–6525 — Diyat Jari, Qasamah, Janin, dan Awal Istitaabah"
+  },
+  {
+   "id": "BUK-235",
+   "number": 235,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 235 — Hadis 6526–6553 — Khawarij, Ikrah, dan Awal Kitab Tipu Daya"
+  },
+  {
+   "id": "BUK-236",
+   "number": 236,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 236 — Hadis 6554–6581 — Tipu Daya dalam Ibadah dan Muamalah, Awal Tafsir Mimpi"
+  },
+  {
+   "id": "BUK-237",
+   "number": 237,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 237 — Hadis 6582–6608 — Mimpi: dari Allah, Kabar Gembira, dan Melihat Nabi"
+  },
+  {
+   "id": "BUK-238",
+   "number": 238,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 238 — Hadis 6609–6631 — Simbol Mimpi: Kunci, Sumur, Istana, dan Keamanan"
+  },
+  {
+   "id": "BUK-239",
+   "number": 239,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 239 — Hadis 6632–6661 — Adab Menceritakan Mimpi dan Awal Kitab Fitnah"
+  },
+  {
+   "id": "BUK-240",
+   "number": 240,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 240 — Hadis 6662–6691 — Fitnah: Menahan Diri dari Pertumpahan Darah"
+  },
+  {
+   "id": "BUK-241",
+   "number": 241,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 241 — Hadis 6692–6722 — Tanda Kiamat, Dajjal, Ya’juj Ma’juj, dan Awal Hukum"
+  },
+  {
+   "id": "BUK-242",
+   "number": 242,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 242 — Hadis 6723–6750 — Kepemimpinan, Peradilan, dan Amanah Jabatan"
+  },
+  {
+   "id": "BUK-243",
+   "number": 243,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 243 — Hadis 6751–6773 — Etika Hakim, Hadiah Petugas, dan Baiat"
+  },
+  {
+   "id": "BUK-244",
+   "number": 244,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 244 — Hadis 6774–6801 — Baiat, Istikhlaf, dan Awal Kitab Angan-angan"
+  },
+  {
+   "id": "BUK-245",
+   "number": 245,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 245 — Hadis 6802–6835 — Angan-angan, Lafal “Seandainya”, dan Khabar Ahad"
+  },
+  {
+   "id": "BUK-246",
+   "number": 246,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 246 — Hadis 6836–6871 — Wasiat kepada Utusan, Khabar Perempuan, dan Berpegang pada Sunnah"
+  },
+  {
+   "id": "BUK-247",
+   "number": 247,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 247 — Hadis 6872–6905 — Bid‘ah, Ra’yu, Ijtihad, dan Jamaah Ulama"
+  },
+  {
+   "id": "BUK-248",
+   "number": 248,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 248 — Hadis 6906–6936 — Ijtihad Hakim, Syura, dan Pembuka Kitab Tauhid"
+  },
+  {
+   "id": "BUK-249",
+   "number": 249,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 249 — Hadis 6937–6967 — Nama-nama Allah dan Sifat-Nya: Awal Kitab Tauhid"
+  },
+  {
+   "id": "BUK-250",
+   "number": 250,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 250 — Hadis 6968–7000 — Dzat, Wajah, Tangan, Arsy, dan Melihat Allah"
+  },
+  {
+   "id": "BUK-251",
+   "number": 251,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 251 — Hadis 7001–7038 — Rahmat, Penciptaan, Firman, dan Kehendak Allah"
+  },
+  {
+   "id": "BUK-252",
+   "number": 252,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 252 — Hadis 7039–7077 — Syafaat, Kalam Allah, dan Jibril"
+  },
+  {
+   "id": "BUK-253",
+   "number": 253,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 253 — Hadis 7078–7105 — Kalam dengan Penghuni Surga, Dzikir, dan Penyampaian Risalah"
+  },
+  {
+   "id": "BUK-254",
+   "number": 254,
+   "status": "Dapat dibaca",
+   "title_arabic": "صَحِيحُ الْبُخَارِيِّ",
+   "title_id": "Unit 254 — Hadis 7106–7124 — Penutup: Al-Qur’an, Timbangan Amal, dan Dua Kalimat Ringan"
+  }
+ ]
+}
