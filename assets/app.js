@@ -3743,6 +3743,38 @@ const books = [
     "uploadOrder": 378,
     "readUrl": "baca/akidah-tadmuriyah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "aghrad-al-hakim-al-farabi",
+    "title": "Aghrad al-Hakim",
+    "original": "أَغْرَاضُ الْحَكِيمِ فِي كُلِّ مَقَالَةٍ مِنَ الْكِتَابِ الْمَوْسُومِ بِالْحُرُوفِ",
+    "author": "Abu Nashr al-Farabi",
+    "collection": "Khazanah Islam",
+    "category": "Manthiq dan Filsafat",
+    "status": "Selesai — 3 unit, 42 blok dapat dibaca (hlm. 40–44 Majmu'ah Falsafat Abi Nashr al-Farabi, sampai kolofon); kolasi cetakan Majmu'ah/Dieterici dan naskah serta tinjauan ahli cek terbuka",
+    "minutes": 15,
+    "color": "linear-gradient(150deg,#1e3a8a,#172554)",
+    "description": "Aghrad al-Hakim fi Kull Maqalah min al-Kitab al-Mawsum bi al-Huruf (أَغْرَاضُ الْحَكِيمِ فِي كُلِّ مَقَالَةٍ مِنَ الْكِتَابِ الْمَوْسُومِ بِالْحُرُوفِ) karya Abu Nashr Muhammad ibn Muhammad al-Farabi (wafat 339 H/950 M), risalah pendek penuntun membaca Metafisika Aristoteles: kebingungan pembaca yang menyangka metafisika sama dengan ilmu tauhid, pembedaan ilmu partikular dan ilmu universal, kedudukan ilmu ilahi di dalam metafisika, subjek wujud mutlak dan yang satu, sampai peta dua belas maqalah, dalam 3 unit/42 blok, matn utuh dari judul risalah sampai kolofon. Sumber: Majmu'ah Falsafat Abi Nashr al-Farabi hlm. 40–44 via Wikisource Arab (halaman pindaian 78–82, cetakan pertama 1325 H/1907 M); aparat edisi modern tidak disalin, pembanding konteks Encyclopaedia Iranica dan Stanford Encyclopedia of Philosophy tidak disalin. Harakat lengkap editorial proyek; koreksi bacaan salinan Wikisource dinyatakan terbuka per unit dalam audit sumber dan lolos audit bersyarat; kolasi cetakan Majmu'ah/Dieterici 1890 dan naskah, i'rab harakat/transliterasi, serta pemetaan dua belas maqalah ke empat belas buku edisi modern cek terbuka, belum ditinjau ahli independen. Pagar: filsafat klasik disajikan apa adanya dan adil terhadap tradisi Aristotelian, Platonis, dan kalam; bukan fatwa akidah masa kini, dan kisah Ibn Sina membaca Metafisika empat puluh kali dinisbatkan hati-hati kepada otobiografinya melalui al-Juzjani. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2026-12-31",
+    "uploadOrder": 379,
+    "readUrl": "baca/aghrad-al-hakim-al-farabi.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "tafsir-al-manar",
+    "title": "Tafsir al-Manar",
+    "original": "تَفْسِيرُ الْقُرْآنِ الْحَكِيمِ",
+    "author": "Muhammad Abduh dan Muhammad Rasyid Ridha",
+    "collection": "Khazanah Islam",
+    "category": "Tafsir",
+    "status": "Belum tamat — baru Unit 1–2 dapat dibaca (mukadimah Ridha sampai awal Al-Fatihah, jilid 1 hlm. 3–43) dari rencana 270 unit sampai Yusuf 52; unit 3, 6, 12, 18, 21, 30 ditahan audit telegrafis, sisanya antre sesudah koreksi",
+    "minutes": 115,
+    "color": "linear-gradient(150deg,#166534,#052e16)",
+    "description": "Tafsir al-Quran al-Hakim (تَفْسِيرُ الْقُرْآنِ الْحَكِيمِ), masyhur sebagai Tafsir al-Manar, tafsir reformis adabi-ijtima'i 12 jilid dari Al-Fatihah sampai Yusuf ayat 52 karya Muhammad Abduh (wafat 1905) dan Muhammad Rasyid Ridha (wafat 1935): mukadimah pembuka tulisan Ridha sendiri, Al-Fatihah sampai An-Nisa ayat 126 hasil keduanya (kuliah Abduh di Al-Azhar yang dicatat, disusun, dan disunting Ridha dalam redaksinya sendiri, tambahan Ridha lazim ditandai aqulu), dan An-Nisa ayat 127 sampai Yusuf ayat 52 tulisan Ridha murni. BELUM TAMAT, DINYATAKAN TERBUKA: di Pustaka ini baru Unit 1–2 yang dapat dibaca (mukadimah Ridha, Muqaddimah Tafsir, sampai awal Al-Fatihah, jilid 1 hlm. 3–43) dari rencana 270 unit sampai Yusuf ayat 52; kitabnya sendiri pun tidak tamat sampai An-Nas karena penulisnya wafat. Unit 3, 6, 12, 18, 21, dan 30 paket lanjutan ditahan audit karena terjemahannya telegrafis, dan unit selebihnya antre sesudah koreksi; jangan dinyatakan kitab selesai. Sumber: Shamela book 12304 via Turath, edisi al-Hai'ah al-Mishriyah al-Ammah lil-Kitab 1990; terjemahan Indonesia baru langsung dari Arab, terjemahan modern tidak disalin. Harakat sumber dicek sampel dan kutipan Qur'an dibaca terhadap mushaf dalam audit paket; rujukan ayat sumber yang tampak keliru dipertahankan dan dicatat per unit; kolasi cetakan fisik/naskah dan tinjauan ahli cek terbuka. Pagar: kritik Abduh dan Ridha atas taklid, israiliyyat, hadis lemah, kolonialisme, dan pandangan zamannya dibaca kritis sebagai karya awal abad ke-20, bukan fatwa proyek; ayat hukum dan perang dibaca dengan konteks, syarat, dan otoritas hukum yang berlaku, bukan izin kekerasan atau main hakim sendiri, dan sebutan golongan adalah konteks turun ayat, bukan cap atas siapa pun masa kini. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2026-12-31",
+    "uploadOrder": 380,
+    "readUrl": "baca/tafsir-al-manar.html",
+    "readLabel": "Baca"
   }
 ];
 
