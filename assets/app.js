@@ -3791,6 +3791,22 @@ const books = [
     "uploadOrder": 381,
     "readUrl": "baca/shahih-al-bukhari.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "asy-syamail-al-muhammadiyah",
+    "title": "Asy-Syamail al-Muhammadiyah",
+    "original": "الشَّمَائِلُ الْمُحَمَّدِيَّةُ",
+    "author": "Imam at-Tirmidzi",
+    "collection": "Khazanah Islam",
+    "category": "Hadis dan Sirah",
+    "status": "Selesai cakupan dinyatakan terbuka — 32 unit/468 blok, 56 bab hadis 1–417 dapat dibaca; kolasi dan penilaian sanad cek terbuka Penomoran jujur: tercetak 1–417, tetapi 6 nomor menempel pada blok sebelumnya (178, 213, 260, 283, 358, 411) dan 5 nomor loncat tanpa isi (274, 294, 304, 306, 409); total 412 riwayat. Hadis 75 terpotong dalam teks dasar pada nama Sulaiman.",
+    "minutes": 320,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Asy-Syamail al-Muhammadiyah (الشَّمَائِلُ الْمُحَمَّدِيَّةُ) Imam at-Tirmidzi (wafat 279 H), perawakan, pakaian, makanan, ibadah, akhlak, usia, wafat, dan warisan Rasulullah shallallahu 'alaihi wasallam dalam 32 unit/468 blok, 56 bab, penomoran tercetak 1–417. Tamat cakupan dinyatakan terbuka: 32 unit, 56 bab, hadis/atsar penomoran tercetak 1–417 (415 bernomor + 2 atsar penutup 416–417; sebagian nomor menempel pada blok sebelumnya dipertahankan). Penilaian hadis syamail beragam; riwayat diperselisihkan bukan dalil mutlak dan nisbat dinyatakan hati-hati. Bekam/kesehatan konteks historis, bukan nasihat medis. Hadis 75 terpotong dalam teks dasar pada nama Sulaiman dinyatakan terbuka. Kolasi penuh cetakan tahqiq/naskah dan penilaian sanad cek terbuka. Sumber: Asy-Syamail al-Muhammadiyah Imam at-Tirmidzi, tahqiq Sayyid Abbas al-Julaimi, al-Maktabah at-Tijariyah Makkah cet. 1 1413 H/1993 M via Syamilah book 13037; aparat tahqiq modern tidak disalin. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek. Penomoran jujur: tercetak 1–417, tetapi 6 nomor menempel pada blok sebelumnya (178, 213, 260, 283, 358, 411) dan 5 nomor loncat tanpa isi (274, 294, 304, 306, 409); total 412 riwayat. Hadis 75 terpotong dalam teks dasar pada nama Sulaiman.",
+    "updatedAt": "2026-12-31",
+    "uploadOrder": 382,
+    "readUrl": "baca/asy-syamail-al-muhammadiyah.html",
+    "readLabel": "Baca"
   }
 ];
 
