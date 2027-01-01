@@ -4095,6 +4095,22 @@ const books = [
     "uploadOrder": 400,
     "readUrl": "baca/layla-dan-majnun.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "syarh-al-aqidah-ath-thahawiyah",
+    "title": "Syarh al-Aqidah ath-Thahawiyah",
+    "original": "شرح العقيدة الطحاوية",
+    "author": "Ibnu Abi al-Izz al-Hanafi",
+    "collection": "Khazanah Islam",
+    "category": "Akidah",
+    "status": "Belum tamat — Unit 1–41, 82–101, 122–141, 182–201, dan 222–233 dapat dibaca (113 unit/1708 blok) dari 233 unit sampai akhir kitab hlm. tercetak 528; Unit 42–81, 102–121, 142–181, dan 202–221 ditahan audit (harakat alat garbled, syarah templat, dan/atau terjemahan belum sangat baik) dan belum dimuat — celah dinyatakan terbuka, kitab belum dapat dibaca utuh. Unit yang dimuat matn verbatim kata-per-kata dari edisi al-Maktab al-Islami cet. 9 (hlm. 69–528), aparat tahqiq modern tidak disalin; label draf belum ditinjau ahli independen.",
+    "minutes": 4500,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Syarh al-Aqidah ath-Thahawiyah adalah syarah Ibnu Abi al-Izz al-Hanafi (wafat 792 H) atas matn akidah Abu Ja'far ath-Thahawi (wafat 321 H), salah satu syarah akidah klasik paling berpengaruh: tauhid, sifat Allah, qadar, iman, kenabian, sahabat, dan bantahan atas golongan-golongan teologi zamannya. Pagar isi proyek: akidah klasik disajikan apa adanya dan adil antar-golongan; pendapat syarih dan kritiknya atas golongan lain adalah pendapat zamannya, bukan fatwa pribadi, bukan takfir atau kebencian terhadap orang/kelompok masa kini; hadis dan atsar yang dikutip dinisbatkan dalam audit kutipan tiap unit dan tidak diklaim sahih tanpa takhrij. Belum tamat — Unit 1–41, 82–101, 122–141, 182–201, dan 222–233 dapat dibaca (113 unit/1708 blok) dari 233 unit sampai akhir kitab hlm. tercetak 528; Unit 42–81, 102–121, 142–181, dan 202–221 ditahan audit (harakat alat garbled, syarah templat, dan/atau terjemahan belum sangat baik) dan belum dimuat — celah dinyatakan terbuka, kitab belum dapat dibaca utuh. Unit yang dimuat matn verbatim kata-per-kata dari edisi al-Maktab al-Islami cet. 9 (hlm. 69–528), aparat tahqiq modern tidak disalin; label draf belum ditinjau ahli independen. Sumber: Syamilah book/10549, edisi al-Maktab al-Islami Beirut cetakan kesembilan 1408H/1988M. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2027-01-01",
+    "uploadOrder": 401,
+    "readUrl": "baca/syarh-al-aqidah-ath-thahawiyah.html",
+    "readLabel": "Baca"
   }
 ];
 
