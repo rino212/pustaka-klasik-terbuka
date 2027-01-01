@@ -4111,6 +4111,22 @@ const books = [
     "uploadOrder": 401,
     "readUrl": "baca/syarh-al-aqidah-ath-thahawiyah.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "sabil-al-muhtadin",
+    "title": "Sabil al-Muhtadin",
+    "original": "سبيل المهتدين",
+    "author": "Muhammad Arsyad al-Banjari",
+    "collection": "Khazanah Islam",
+    "category": "Fikih Ibadah",
+    "status": "Belum tamat — baru Unit 1–2 dapat dibaca (mukadimah, hlm. tercetak 2–4) dari rencana 263 unit dua jilid; Unit 3–263 ditahan audit (padatan, karangan pengisi di dalam matn, salad OCR, Indonesia arkais/Malaysia, dan/atau syarah templat) dan belum dimuat — celah dinyatakan terbuka, kitab belum dapat dibaca utuh. Matn Jawi — Melayu klasik tanpa harakat, kalimat Arab apa adanya; transliterasi adalah alih aksara, bukan terjemahan.",
+    "minutes": 30,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Sabil al-Muhtadin karya Muhammad Arsyad al-Banjari (w. 1812), kitab fikih Syafi'i berbahasa Melayu klasik beraksara Jawi dari Banjar, rujukan fikih Nusantara. Belum tamat — baru Unit 1–2 dapat dibaca (mukadimah, hlm. tercetak 2–4) dari rencana 263 unit dua jilid; Unit 3–263 ditahan audit (padatan, karangan pengisi di dalam matn, salad OCR, Indonesia arkais/Malaysia, dan/atau syarah templat) dan belum dimuat — celah dinyatakan terbuka, kitab belum dapat dibaca utuh. Matn Jawi — Melayu klasik tanpa harakat, kalimat Arab apa adanya; transliterasi adalah alih aksara, bukan terjemahan. Fikih Syafi'i disajikan apa adanya, bukan fatwa pribadi. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2027-01-01",
+    "uploadOrder": 402,
+    "readUrl": "baca/sabil-al-muhtadin.html",
+    "readLabel": "Baca"
   }
 ];
 
