@@ -96,7 +96,8 @@ a.title-row:hover .title-read{background:var(--teal);color:#fff}
 .rk-mode-both .rk-original{order:2}
 .rk-mode-both .rk-para{display:flex;flex-direction:column}
 .rk-mode-id .rk-original,.rk-mode-original .rk-id{display:none}
-.rk-original{opacity:.92}
+.rk-original{opacity:.92;white-space:pre-wrap}
+.rk-notes p{white-space:pre-wrap}
 .rk-notes{border-top:1px solid var(--line);margin-top:1.4rem;padding-top:.6rem}
 .rk-nav{justify-content:center}
 .rk-pos{font-weight:700}

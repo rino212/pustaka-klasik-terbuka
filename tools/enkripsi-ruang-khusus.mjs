@@ -60,6 +60,11 @@ function encryptBooksV1(passphrase, books) {
         title: b.title, author: b.author || '', original: b.original || '',
         category: b.category || '', reason: b.reason || '',
         description: b.description || '', color: b.color || '',
+        restricted: b.restricted === true,
+        ruang_khusus_18plus: b.ruang_khusus_18plus === true,
+        public_catalogue: b.public_catalogue === true,
+        search_index: b.search_index === true,
+        plaintext_public_repo: b.plaintext_public_repo === true,
         unit_titles: b.units.map(u => u.title || ''),
       };
       return {
