@@ -63,7 +63,7 @@ const pairedKhazanah = (arabic, indonesian, arabCls, idCls, lang = 'ar') => {
   const ars = splitParas(arabic), ids = splitParas(indonesian);
   const n = Math.max(ars.length, ids.length);
   return Array.from({ length: n }, (_, i) =>
-    `<div class="kpara"><p class="${idCls} k-id${ids[i] ? '' : ' k-empty'}"${ids[i] ? '' : ' aria-hidden="true"'}>${ids[i] ? paraHtml(ids[i]) : ''}</p><p class="${arabCls} k-ar${ars[i] ? '' : ' k-empty'}" lang="${esc(lang)}" dir="rtl"${ars[i] ? '' : ' aria-hidden="true"'}>${ars[i] ? paraHtml(ars[i]) : ''}</p></div>`).join('\n');
+    `<div class="kpara"><p class="${idCls} k-id${ids[i] ? '' : ' k-empty'}"${ids[i] ? '' : ' aria-hidden="true"'}>${ids[i] ? paraHtml(ids[i]) : ''}</p><p class="${arabCls} k-ar${ars[i] ? '' : ' k-empty'}" lang="${esc(lang)}" dir="${['ar','fa','ms-Arab','ur'].includes(lang) ? 'rtl' : 'ltr'}"${ars[i] ? '' : ' aria-hidden="true"'}>${ars[i] ? paraHtml(ars[i]) : ''}</p></div>`).join('\n');
 };
 // Label menu bahasa = bahasa teks pendamping yang sebenarnya, pendek:
 // "Teks Belanda", "Teks Jerman", dst. Data lama tidak seragam: ada objek
@@ -776,7 +776,7 @@ for (const { file, data: u } of matnUnits) {
   const idx = siblings.findIndex(x => x.id === u.id);
   const prev = siblings[idx - 1], next = siblings[idx + 1];
   const explanation = (u.syarah?.phrase_sections || []).map(s =>
-    `<p class="arabic-phrase" lang="${esc(labels.matnLang)}" dir="rtl">${esc(s.arabic_phrase)}</p><h3>${esc(s.heading)}</h3>${md(s.explanation)}`).join('');
+    `<p class="arabic-phrase" lang="${esc(labels.matnLang)}" dir="${['ar','fa','ms-Arab','ur'].includes(labels.matnLang) ? 'rtl' : 'ltr'}">${esc(s.arabic_phrase)}</p><h3>${esc(s.heading)}</h3>${md(s.explanation)}`).join('');
   const misconceptions = Array.isArray(u.syarah?.misconceptions)
     ? `<ul>${u.syarah.misconceptions.map(m => `<li>${inline(m)}</li>`).join('')}</ul>`
     : md(u.syarah?.misconceptions || '');
