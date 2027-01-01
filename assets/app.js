@@ -4287,22 +4287,6 @@ const books = [
     "uploadOrder": 412,
     "readUrl": "baca/der-mann-moses.html",
     "readLabel": "Baca"
-  },
-  {
-    "slug": "was-hat-mohammed-aus-dem-judenthume",
-    "title": "Apa yang Diambil Muhammad dari Yudaisme?",
-    "original": "Was hat Mohammed aus dem Judenthume aufgenommen?",
-    "author": "Abraham Geiger",
-    "collection": "Klasik Dunia",
-    "category": "Sejarah Agama dan Filologi",
-    "status": "Belum tamat mutu — 21 unit/331 blok dapat dibaca berbingkai sejarah kritis; Unit 16–20 sudah diluruskan kesejajarannya Ren, penanda kutipan ragu dan kolasi Bonn 1833 cek terbuka",
-    "minutes": 300,
-    "color": "linear-gradient(150deg,#365314,#1a2e05)",
-    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Was hat Mohammed aus dem Judenthume aufgenommen? (Bonn, 1833) karya Abraham Geiger (1810–1874), risalah hadiah Fakultas Filsafat Bonn dan tonggak awal Wissenschaft des Judentums; terjemahan Indonesia baru langsung dari teks Jerman, sejajar blok demi blok dalam 21 unit/331 blok, dari Kata Pengantar dan Pendahuluan sampai Nachträge hlm. 200–204 (register/indeks hlm. 205–215 tidak dimuat, dinyatakan terbuka). PAGAR BACA SEJARAH KRITIS: tesis Geiger bahwa Muhammad mengambil konsep, pandangan, dan kisah dari Yudaisme adalah hipotesis ilmiah abad ke-19 yang diperselisihkan; kemiripan motif dapat dibaca sebagai kesinambungan wahyu, warisan bersama, kontak budaya, atau tema bersama, dan kemiripan saja bukan bukti penyalinan langsung. Buku ini disajikan sebagai dokumen sejarah ilmu dan perbandingan agama, BUKAN vonis atas Islam atau Yudaisme masa kini, bukan ejekan, bukan takfir, dan bukan fatwa; klaim Geiger tentang motif, ketidaktahuan, dan permainan kata (antara lain furkan, matsani) dibedakan dari keyakinan Islam dan dari filologi serta penelitian modern, dan sebagian dinyatakan lemah atau gugur dalam syarah. Istilah dan ejaan zamannya (Mohammed, Mohammedaner, Judenthum, Koran) dipertahankan dalam teks Jerman dan dibaca kritis. Sumber teks tidak seragam dan dinyatakan terbuka: Unit 1–5 dari OCR cetakan ulang Leipzig 1902 atas karya Bonn 1833, Unit 6–21 dari OCR Fraktur cetakan Bonn 1833; kolasi cetakan pertama Bonn 1833, transliterasi sisipan Ibrani/Arab/Aram, dan pemetaan nomor ayat gaya lama Geiger ke mushaf standar adalah cek terbuka. BELUM TAMAT MUTU dinyatakan terbuka: Unit 16–20 kesejajaran bloknya sudah diluruskan Ren; teks Jerman masih memuat penanda kutipan Ibrani/Arab ragu yang wajib kolasi cetakan sebelum label tamat. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek.",
-    "updatedAt": "2027-01-01",
-    "uploadOrder": 413,
-    "readUrl": "baca/was-hat-mohammed-aus-dem-judenthume.html",
-    "readLabel": "Baca"
   }
 ];
 
