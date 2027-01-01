@@ -1,0 +1,659 @@
+{
+ "author_name": "A. A. Milne",
+ "book_id": "winnie-the-pooh",
+ "book_slug": "winnie-the-pooh",
+ "collection": "Klasik Dunia",
+ "colophon": "Teks dasar Inggris Project Gutenberg #67098, Winnie-the-Pooh karya A. A. Milne (McClelland & Stewart, Toronto, cetakan pertama Oktober 1926). Terjemahan Indonesia ini terjemahan proyek dari teks Inggris tersebut. Tanpa ilustrasi E. H. Shepard; ilustrasi asli tidak dimuat dan ketiadaannya dinyatakan terbuka. Dedikasi “To Her” dan Introduction A. A. M. tidak termasuk dalam naskah terjemahan yang digabungkan, sehingga edisi ini memuat Bab I–X saja. Nama Piglet/Rabbit/Eeyore/Owl/Kanga/Roo dipertahankan, “senapan” apa adanya, satuan kaki/yard/inci dipertahankan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "division_note": "Unit 5 — Bab V — Piglet Bertemu Heffalump: 86 paragraf sejajar Inggris–Indonesia (WIN-5.01–WIN-5.86), terdiri atas judul bab dan 85 blok isi dari 87 paragraf Inggris dan 85 paragraf Indonesia naskah terjemahan.",
+ "done_key": "pkt-winnie-the-pooh-unit-5-done",
+ "glossary": [
+  {
+   "definition": "Makhluk bayangan yang dibicarakan semua tokoh tetapi tidak pernah benar-benar muncul dalam bab ini.",
+   "term": "Heffalump"
+  },
+  {
+   "definition": "Lubang sangat dalam buatan Pooh dan Piglet untuk menangkap Heffalump.",
+   "term": "Perangkap Cerdik (Cunning Trap)"
+  },
+  {
+   "definition": "Ejaan Pooh untuk honey (madu) pada label potnya.",
+   "term": "hunny"
+  },
+  {
+   "definition": "Sebutan Pooh untuk biji ek (acorn), umpan yang ia usulkan untuk Heffalump.",
+   "term": "Biji Hek (haycorn)"
+  },
+  {
+   "definition": "Kata karangan Pooh dalam lagunya untuk pot madu yang penuh meluap.",
+   "term": "goloptious"
+  },
+  {
+   "definition": "Teriakan Piglet yang ketakutan ketika melihat Pooh berkepala pot.",
+   "term": "Herrible Hoffalump"
+  }
+ ],
+ "id": "winnie-the-pooh-unit-5",
+ "id_number": 5,
+ "intro": "Unit 5 — Bab V — Piglet Bertemu Heffalump. Di rumah Christopher Robin semua membicarakan Heffalump seolah-olah pernah melihatnya, dan Piglet yang kecil ingin membuktikan keberaniannya. Bersama Pooh ia membuat Perangkap Cerdik: lubang sangat dalam dengan pot madu sebagai umpan. Malamnya Pooh sendiri yang turun ke lubang dan kepalanya terjebak di pot madu kosong. Pagi harinya Piglet datang memeriksa perangkap, melihat makhluk berkepala pot yang bersuara aneh, dan berlari ketakutan memanggil Christopher Robin — yang tertawa dan membebaskan Pooh. Piglet sadar Heffalump itu ternyata Pooh, dan merasa sangat bodoh sekaligus lega.",
+ "kicker_label": "Unit 5 — Bab V — Piglet Bertemu Heffalump",
+ "meta_description": "Winnie-the-Pooh A. A. Milne Unit 5 — Bab V — Piglet Bertemu Heffalump — terjemahan Indonesia proyek dari teks Inggris Project Gutenberg #67098, berdampingan per paragraf dengan syarah untuk pembaca muda, tanpa ilustrasi E. H. Shepard. Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "mode_key": "pkt-winnie-the-pooh-mode",
+ "nav_label": "Unit 5 — Bab V — Piglet Bertemu Heffalump",
+ "number": 5,
+ "original_language": {
+  "code": "en",
+  "label": "Teks Inggris (Project Gutenberg #67098)"
+ },
+ "page_slug": "winnie-the-pooh-unit-5",
+ "paragraphs": [
+  {
+   "english": "CHAPTER V. In Which Piglet Meets a Heffalump",
+   "id": "WIN-5.01",
+   "indonesian": "BAB V. Di Bab Ini Piglet Bertemu Heffalump",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "One day, when Christopher Robin and Winnie-the-Pooh and Piglet were all talking together, Christopher Robin finished the mouthful he was eating and said carelessly: \"I saw a Heffalump to-day, Piglet.\"",
+   "id": "WIN-5.02",
+   "indonesian": "Suatu hari, ketika Christopher Robin dan Winnie-the-Pooh dan Piglet sedang bercakap-cakap bersama, Christopher Robin menyelesaikan suapan yang sedang ia makan dan berkata dengan santai: “Aku melihat Heffalump hari ini, Piglet.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"What was it doing?\" asked Piglet.",
+   "id": "WIN-5.03",
+   "indonesian": "“Sedang apa dia?” tanya Piglet.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Just lumping along,\" said Christopher Robin. \"I don't think it saw _me_.\"",
+   "id": "WIN-5.04",
+   "indonesian": "“Hanya berjalan gedebuk-gedebuk,” kata Christopher Robin. “Kukira dia tidak melihat *aku*.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"I saw one once,\" said Piglet. \"At least, I think I did,\" he said. \"Only perhaps it wasn't.\"",
+   "id": "WIN-5.05",
+   "indonesian": "“Aku pernah melihat satu,” kata Piglet. “Setidaknya, kukira aku pernah,” katanya. “Hanya saja mungkin itu bukan Heffalump.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"So did I,\" said Pooh, wondering what a Heffalump was like.",
+   "id": "WIN-5.06",
+   "indonesian": "“Aku juga pernah,” kata Pooh, sambil bertanya-tanya seperti apa Heffalump itu.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"You don't often see them,\" said Christopher Robin carelessly.",
+   "id": "WIN-5.07",
+   "indonesian": "“Kau tidak sering melihat mereka,” kata Christopher Robin dengan santai.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Not now,\" said Piglet.",
+   "id": "WIN-5.08",
+   "indonesian": "“Tidak sekarang,” kata Piglet.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Not at this time of year,\" said Pooh.",
+   "id": "WIN-5.09",
+   "indonesian": "“Tidak pada musim seperti ini,” kata Pooh.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Then they all talked about something else, until it was time for Pooh and Piglet to go home together. At first as they stumped along the path which edged the Hundred Acre Wood, they didn't say much to each other; but when they came to the stream and had helped each other across the stepping stones, and were able to walk side by side again over the heather, they began to talk in a friendly way about this and that, and Piglet said, \"If you see what I mean, Pooh,\" and Pooh said, \"It's just what I think myself, Piglet,\" and Piglet said, \"But, on the other hand, Pooh, we must remember,\" and Pooh said, \"Quite true, Piglet, although I had forgotten it for the moment.\" And then, just as they came to the Six Pine Trees, Pooh looked round to see that nobody else was listening, and said in a very solemn voice: \"Piglet, I have decided something.\"",
+   "id": "WIN-5.10",
+   "indonesian": "Lalu mereka semua membicarakan hal lain, sampai tiba waktunya Pooh dan Piglet pulang bersama. Mula-mula, ketika mereka melangkah berat menyusuri jalan setapak yang membatasi Hutan Seratus Acre, mereka tidak banyak berkata-kata satu sama lain; tetapi ketika mereka sampai di sungai dan telah saling membantu menyeberangi batu-batu pijakan, dan bisa berjalan berdampingan lagi melewati tanaman heather, mereka mulai bercakap-cakap dengan ramah tentang ini dan itu, dan Piglet berkata, “Kalau kau mengerti maksudku, Pooh,” dan Pooh berkata, “Persis seperti yang kupikirkan sendiri, Piglet,” dan Piglet berkata, “Tetapi, di sisi lain, Pooh, kita harus ingat,” dan Pooh berkata, “Benar sekali, Piglet, walaupun tadi aku sempat melupakannya.” Lalu, tepat ketika mereka sampai di Enam Pohon Pinus, Pooh menengok ke sekeliling untuk memastikan tidak ada orang lain yang mendengarkan, dan berkata dengan suara yang sangat khidmat: “Piglet, aku telah memutuskan sesuatu.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"What have you decided, Pooh?\"",
+   "id": "WIN-5.11",
+   "indonesian": "“Apa yang telah kauputuskan, Pooh?”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"I have decided to catch a Heffalump.\"",
+   "id": "WIN-5.12",
+   "indonesian": "“Aku telah memutuskan untuk menangkap Heffalump.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Pooh nodded his head several times as he said this, and waited for Piglet to say \"How?\" or \"Pooh, you couldn't!\" or something helpful of that sort, but Piglet said nothing. The fact was Piglet was wishing that _he_ had thought about it first.",
+   "id": "WIN-5.13",
+   "indonesian": "Pooh menganggukkan kepalanya beberapa kali ketika mengatakan ini, dan menunggu Piglet berkata “Bagaimana caranya?” atau “Pooh, kau tidak bisa!” atau sesuatu yang membantu semacam itu, tetapi Piglet tidak berkata apa-apa. Sebenarnya Piglet berharap *dialah* yang memikirkannya lebih dulu.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"I shall do it,\" said Pooh, after waiting a little longer, \"by means of a trap. And it must be a Cunning Trap, so you will have to help me, Piglet.\"",
+   "id": "WIN-5.14",
+   "indonesian": "“Aku akan melakukannya,” kata Pooh, setelah menunggu sedikit lebih lama, “dengan perangkap. Dan perangkapnya harus Perangkap Cerdik, jadi kau harus membantuku, Piglet.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Pooh,\" said Piglet, feeling quite happy again now, \"I will.\" And then he said, \"How shall we do it?\" and Pooh said, \"That's just it. How?\" And then they sat down together to think it out.",
+   "id": "WIN-5.15",
+   "indonesian": "“Pooh,” kata Piglet, merasa sangat senang lagi sekarang, “aku mau.” Lalu ia berkata, “Bagaimana kita akan melakukannya?” dan Pooh berkata, “Itulah masalahnya. Bagaimana?” Lalu mereka duduk bersama untuk memikirkannya.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Pooh's first idea was that they should dig a Very Deep Pit, and then the Heffalump would come along and fall into the Pit, and----",
+   "id": "WIN-5.16",
+   "indonesian": "Gagasan pertama Pooh adalah mereka harus menggali Lubang Sangat Dalam, lalu Heffalump akan datang dan jatuh ke dalam Lubang itu, dan—",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Why?\" said Piglet.",
+   "id": "WIN-5.17",
+   "indonesian": "“Kenapa?” kata Piglet.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Why what?\" said Pooh.",
+   "id": "WIN-5.18",
+   "indonesian": "“Kenapa apa?” kata Pooh.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Why would he fall in?\"",
+   "id": "WIN-5.19",
+   "indonesian": "“Kenapa dia akan jatuh ke dalamnya?”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Pooh rubbed his nose with his paw, and said that the Heffalump might be walking along, humming a little song, and looking up at the sky, wondering if it would rain, and so he wouldn't see the Very Deep Pit until he was half-way down, when it would be too late.",
+   "id": "WIN-5.20",
+   "indonesian": "Pooh menggosok hidungnya dengan cakarnya, dan berkata bahwa Heffalump mungkin sedang berjalan, menyanyikan lagu kecil, dan menengadah ke langit, bertanya-tanya apakah akan hujan, sehingga ia tidak akan melihat Lubang Sangat Dalam itu sampai ia sudah setengah jalan turun, ketika semuanya sudah terlambat.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Piglet said that this was a very good Trap, but supposing it were raining already?",
+   "id": "WIN-5.21",
+   "indonesian": "Piglet berkata bahwa itu Perangkap yang sangat bagus, tetapi bagaimana kalau saat itu memang sudah hujan?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Pooh rubbed his nose again, and said that he hadn't thought of that. And then he brightened up, and said that, if it were raining already, the Heffalump would be looking at the sky wondering if it would _clear up_, and so he wouldn't see the Very Deep Pit until he was half-way down.... When it would be too late.",
+   "id": "WIN-5.22",
+   "indonesian": "Pooh menggosok hidungnya lagi, dan berkata bahwa ia belum memikirkan hal itu. Lalu wajahnya cerah lagi, dan ia berkata bahwa, kalau saat itu memang sudah hujan, Heffalump akan menengadah ke langit sambil bertanya-tanya apakah hujan akan *berhenti*, sehingga ia tidak akan melihat Lubang Sangat Dalam itu sampai ia sudah setengah jalan turun. … Ketika semuanya sudah terlambat.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Piglet said that, now that this point had been explained, he thought it was a Cunning Trap.",
+   "id": "WIN-5.23",
+   "indonesian": "Piglet berkata bahwa, sekarang setelah hal itu dijelaskan, menurutnya itu memang Perangkap Cerdik.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Pooh was very proud when he heard this, and he felt that the Heffalump was as good as caught already, but there was just one other thing which had to be thought about, and it was this. _Where should they dig the Very Deep Pit?_",
+   "id": "WIN-5.24",
+   "indonesian": "Pooh sangat bangga ketika mendengar itu, dan ia merasa Heffalump itu sudah hampir tertangkap, tetapi masih ada satu hal lain yang harus dipikirkan, yaitu ini. *Di mana mereka harus menggali Lubang Sangat Dalam itu?*",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Piglet said that the best place would be somewhere where a Heffalump was, just before he fell into it, only about a foot farther on.",
+   "id": "WIN-5.25",
+   "indonesian": "Piglet berkata bahwa tempat terbaik adalah di suatu tempat di mana Heffalump berada, tepat sebelum ia jatuh ke dalamnya, hanya kira-kira satu kaki lebih jauh.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"But then he would see us digging it,\" said Pooh.",
+   "id": "WIN-5.26",
+   "indonesian": "“Tetapi kalau begitu, dia akan melihat kita menggalinya,” kata Pooh.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Not if he was looking at the sky.\"",
+   "id": "WIN-5.27",
+   "indonesian": "“Tidak kalau dia sedang menengadah ke langit.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"He would Suspect,\" said Pooh, \"if he happened to look down.\" He thought for a long time and then added sadly, \"It isn't as easy as I thought. I suppose that's why Heffalumps hardly _ever_ get caught.\"",
+   "id": "WIN-5.28",
+   "indonesian": "“Ia akan Curiga,” kata Pooh, “kalau kebetulan ia menunduk.” Ia berpikir lama sekali lalu menambahkan dengan sedih, “Ternyata tidak semudah yang kukira. Kukira itulah sebabnya Heffalump hampir *tidak pernah* tertangkap.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"That must be it,\" said Piglet.",
+   "id": "WIN-5.29",
+   "indonesian": "“Pasti itu sebabnya,” kata Piglet.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "They sighed and got up; and when they had taken a few gorse prickles out of themselves they sat down again; and all the time Pooh was saying to himself, \"If only I could _think_ of something!\" For he felt sure that a Very Clever Brain could catch a Heffalump if only he knew the right way to go about it.",
+   "id": "WIN-5.30",
+   "indonesian": "Mereka menghela napas dan bangkit; dan setelah mencabuti beberapa duri gorse dari tubuh mereka, mereka duduk lagi; dan sepanjang waktu itu Pooh berkata kepada dirinya sendiri, “Andai saja aku bisa *memikirkan* sesuatu!” Karena ia merasa yakin bahwa Otak Sangat Pintar bisa menangkap Heffalump asal saja ia tahu cara yang tepat untuk melakukannya.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Suppose,\" he said to Piglet, \"_you_ wanted to catch _me_, how would you do it?\"",
+   "id": "WIN-5.31",
+   "indonesian": "“Misalkan,” katanya kepada Piglet, “*kau* ingin menangkap *aku*, bagaimana caramu melakukannya?”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Well,\" said Piglet, \"I should do it like this. I should make a Trap, and I should put a Jar of Honey in the Trap, and you would smell it, and you would go in after it, and----\"",
+   "id": "WIN-5.32",
+   "indonesian": "“Nah,” kata Piglet, “aku akan melakukannya seperti ini. Aku akan membuat Perangkap, dan aku akan meletakkan Stoples Madu di dalam Perangkap itu, dan kau akan mencium baunya, dan kau akan masuk mengejarnya, dan—”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"And I would go in after it,\" said Pooh excitedly, \"only very carefully so as not to hurt myself, and I would get to the Jar of Honey, and I should lick round the edges first of all, pretending that there wasn't any more, you know, and then I should walk away and think about it a little, and then I should come back and start licking in the middle of the jar, and then----\"",
+   "id": "WIN-5.33",
+   "indonesian": "“Dan aku akan masuk mengejarnya,” kata Pooh dengan bersemangat, “hanya saja sangat hati-hati supaya tidak melukai diriku sendiri, dan aku akan sampai ke Stoples Madu itu, dan aku akan menjilati sekeliling tepinya dulu, berpura-pura seolah-olah tidak ada lagi, kau tahu, lalu aku akan berjalan pergi dan memikirkannya sebentar, lalu aku akan kembali dan mulai menjilat di tengah stoplesnya, lalu—”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Yes, well never mind about that. There you would be, and there I should catch you. Now the first thing to think of is, What do Heffalumps like? I should think acorns, shouldn't you? We'll get a lot of----I say, wake up, Pooh!\"",
+   "id": "WIN-5.34",
+   "indonesian": "“Ya, sudahlah, lupakan itu. Di situlah kau akan berada, dan di situlah aku akan menangkapmu. Sekarang hal pertama yang harus dipikirkan adalah, Apa yang disukai Heffalump? Kukira biji ek, bukan begitu? Kita akan mengambil banyak—hei, bangun, Pooh!”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Pooh, who had gone into a happy dream, woke up with a start, and said that Honey was a much more trappy thing than Haycorns. Piglet didn't think so; and they were just going to argue about it, when Piglet remembered that, if they put acorns in the Trap, _he_ would have to find the acorns, but if they put honey, then Pooh would have to give up some of his own honey, so he said, \"All right, honey then,\" just as Pooh remembered it too, and was going to say, \"All right, haycorns.\"",
+   "id": "WIN-5.35",
+   "indonesian": "Pooh, yang telah masuk ke dalam mimpi bahagia, terbangun dengan kaget, dan berkata bahwa Madu jauh lebih menjebak daripada Biji Hek. Piglet tidak berpendapat begitu; dan mereka baru saja akan berdebat tentang hal itu, ketika Piglet teringat bahwa, kalau mereka meletakkan biji ek di dalam Perangkap, *dialah* yang harus mencari biji ek itu, tetapi kalau mereka meletakkan madu, maka Pooh harus menyerahkan sebagian madunya sendiri, jadi ia berkata, “Baiklah, madu saja kalau begitu,” tepat ketika Pooh juga teringat hal itu, dan baru akan berkata, “Baiklah, biji hek saja.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Honey,\" said Piglet to himself in a thoughtful way, as if it were now settled. \"_I'll_ dig the pit, while _you_ go and get the honey.\"",
+   "id": "WIN-5.36",
+   "indonesian": "“Madu,” kata Piglet kepada dirinya sendiri dengan cara berpikir, seolah-olah sekarang hal itu sudah diputuskan. “*Aku* akan menggali lubangnya, sementara *kau* pergi mengambil madunya.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Very well,\" said Pooh, and he stumped off.",
+   "id": "WIN-5.37",
+   "indonesian": "“Baiklah,” kata Pooh, lalu ia melangkah berat pergi.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "As soon as he got home, he went to the larder; and he stood on a chair, and took down a very large jar of honey from the top shelf. It had HUNNY written on it, but, just to make sure, he took off the paper cover and looked at it, and it _looked_ just like honey. \"But you never can tell,\" said Pooh. \"I remember my uncle saying once that he had seen cheese just this colour.\" So he put his tongue in, and took a large lick. \"Yes,\" he said, \"it is. No doubt about that. And honey, I should say, right down to the bottom of the jar. Unless, of course,\" he said, \"somebody put cheese in at the bottom just for a joke. Perhaps I had better go a _little_ further ... just in case ... in case Heffalumps _don't_ like cheese ... same as me.... Ah!\" And he gave a deep sigh. \"I _was_ right. It _is_ honey, right the way down.\"",
+   "id": "WIN-5.38",
+   "indonesian": "Begitu sampai di rumah, ia pergi ke lemari makanan; dan ia berdiri di atas kursi, dan menurunkan stoples madu yang sangat besar dari rak paling atas. Di stoples itu tertulis **hunny**, tetapi, untuk memastikan saja, ia melepaskan penutup kertasnya dan melihat isinya, dan isinya *tampak* persis seperti madu. “Tetapi kau tidak pernah bisa menebak,” kata Pooh. “Aku ingat pamanku pernah berkata bahwa ia pernah melihat keju yang warnanya persis seperti ini.” Maka ia memasukkan lidahnya, dan menjilat besar-besaran. “Ya,” katanya, “ini memang madu. Tidak ragu lagi soal itu. Dan madu, menurutku, sampai ke dasar stoples. Kecuali, tentu saja,” katanya, “ada yang meletakkan keju di dasarnya hanya untuk lelucon. Mungkin sebaiknya aku pergi *sedikit* lebih jauh … untuk berjaga-jaga … kalau-kalau Heffalump *tidak* suka keju … sama seperti aku. … Ah!” Lalu ia menghela napas dalam-dalam. “Aku *memang* benar. Ini *memang* madu, sampai ke dasarnya.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Having made certain of this, he took the jar back to Piglet, and Piglet looked up from the bottom of his Very Deep Pit, and said, \"Got it?\" and Pooh said, \"Yes, but it isn't quite a full jar,\" and he threw it down to Piglet, and Piglet said, \"No, it isn't! Is that all you've got left?\" and Pooh said \"Yes.\" Because it was. So Piglet put the jar at the bottom of the Pit, and climbed out, and they went off home together.",
+   "id": "WIN-5.39",
+   "indonesian": "Setelah memastikan hal itu, ia membawa stoples itu kembali kepada Piglet, dan Piglet menengadah dari dasar Lubang Sangat Dalamnya, dan berkata, “Sudah dapat?” dan Pooh berkata, “Sudah, tetapi stoplesnya tidak begitu penuh,” lalu ia melemparkannya ke bawah kepada Piglet, dan Piglet berkata, “Memang tidak penuh! Hanya ini yang tersisa padamu?” dan Pooh berkata “Ya.” Karena memang hanya itu. Maka Piglet meletakkan stoples itu di dasar Lubang, lalu memanjat keluar, dan mereka pulang bersama.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Well, good night, Pooh,\" said Piglet, when they had got to Pooh's house. \"And we meet at six o'clock to-morrow morning by the Pine Trees, and see how many Heffalumps we've got in our Trap.\"",
+   "id": "WIN-5.40",
+   "indonesian": "“Nah, selamat malam, Pooh,” kata Piglet, ketika mereka sampai di rumah Pooh. “Dan kita bertemu pukul enam besok pagi di dekat Pohon-pohon Pinus, dan melihat berapa banyak Heffalump yang kita dapatkan di Perangkap kita.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Six o'clock, Piglet. And have you got any string?\"",
+   "id": "WIN-5.41",
+   "indonesian": "“Pukul enam, Piglet. Dan apakah kau punya tali?”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"No. Why do you want string?\"",
+   "id": "WIN-5.42",
+   "indonesian": "“Tidak. Untuk apa kau memerlukan tali?”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"To lead them home with.\"",
+   "id": "WIN-5.43",
+   "indonesian": "“Untuk menuntun mereka pulang.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Oh! ... I _think_ Heffalumps come if you whistle.\"",
+   "id": "WIN-5.44",
+   "indonesian": "“Oh! … *Kukira* Heffalump datang kalau kau bersiul.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Some do and some don't. You never can tell with Heffalumps. Well, good night!\"",
+   "id": "WIN-5.45",
+   "indonesian": "“Ada yang datang dan ada yang tidak. Kau tidak pernah bisa menebak Heffalump. Nah, selamat malam!”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Good night!\"",
+   "id": "WIN-5.46",
+   "indonesian": "“Selamat malam!”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "And off Piglet trotted to his house TRESPASSERS W, while Pooh made his preparations for bed.",
+   "id": "WIN-5.47",
+   "indonesian": "Lalu Piglet berlari kecil pulang ke rumahnya, **Trespassers W**, sementara Pooh bersiap-siap tidur.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Some hours later, just as the night was beginning to steal away, Pooh woke up suddenly with a sinking feeling. He had had that sinking feeling before, and he knew what it meant. _He was hungry._ So he went to the larder, and he stood on a chair and reached up to the top shelf, and found--nothing.",
+   "id": "WIN-5.48",
+   "indonesian": "Beberapa jam kemudian, tepat ketika malam mulai menyelinap pergi, Pooh terbangun tiba-tiba dengan perasaan melesak. Ia pernah merasakan perasaan melesak itu sebelumnya, dan ia tahu apa artinya. *Ia lapar.* Maka ia pergi ke lemari makanan, dan ia berdiri di atas kursi dan meraih rak paling atas, dan menemukan—tidak ada apa-apa.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"That's funny,\" he thought. \"I know I had a jar of honey there. A full jar, full of honey right up to the top, and it had HUNNY written on it, so that I should know it was honey. That's very funny.\" And then he began to wander up and down, wondering where it was and murmuring a murmur to himself. Like this:",
+   "id": "WIN-5.49",
+   "indonesian": "“Lucunya,” pikirnya. “Aku tahu aku punya stoples madu di sana. Stoples penuh, penuh madu sampai ke atas, dan di stoples itu tertulis **hunny**, supaya aku tahu itu madu. Lucu sekali.” Lalu ia mulai berjalan mondar-mandir, bertanya-tanya di mana stoples itu dan menggumamkan gumaman kepada dirinya sendiri. Seperti ini:",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "It's very, very funny,\n'Cos I _know_ I had some honey;\n'Cos it had a label on,\nSaying HUNNY.\nA goloptious full-up pot too,\nAnd I don't know where it's got to,\nNo, I don't know where it's gone--\nWell, it's funny.",
+   "id": "WIN-5.50",
+   "indonesian": "Sungguh lucu, lucu sekali,\nsebab kutahu maduku di sini;\nsebab ada labelnya,\nbertuliskan **hunny**.\n\nSatu stoples penuh goloptious pula,\nentah ke mana perginya,\nsungguh, entah ke mana hilangnya—\nya, lucu sekali.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "He had murmured this to himself three times in a singing sort of way, when suddenly he remembered. He had put it into the Cunning Trap to catch the Heffalump.",
+   "id": "WIN-5.51",
+   "indonesian": "Ia telah menggumamkan ini kepada dirinya sendiri tiga kali dengan cara bernyanyi, ketika tiba-tiba ia teringat. Ia telah meletakkannya di dalam Perangkap Cerdik untuk menangkap Heffalump.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Bother!\" said Pooh. \"It all comes of trying to be kind to Heffalumps.\" And he got back into bed.",
+   "id": "WIN-5.52",
+   "indonesian": "“Sial!” kata Pooh. “Semua ini terjadi karena berusaha berbaik hati kepada Heffalump.” Lalu ia kembali ke tempat tidur.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "But he couldn't sleep. The more he tried to sleep, the more he couldn't. He tried Counting Sheep, which is sometimes a good way of getting to sleep, and, as that was no good, he tried counting Heffalumps. And that was worse. Because every Heffalump that he counted was making straight for a pot of Pooh's honey, _and eating it all_. For some minutes he lay there miserably, but when the five hundred and eighty-seventh Heffalump was licking its jaws, and saying to itself, \"Very good honey this, I don't know when I've tasted better,\" Pooh could bear it no longer. He jumped out of bed, he ran out of the house, and he ran straight to the Six Pine Trees.",
+   "id": "WIN-5.53",
+   "indonesian": "Tetapi ia tidak bisa tidur. Semakin ia berusaha tidur, semakin ia tidak bisa. Ia mencoba Menghitung Domba, yang kadang-kadang merupakan cara yang baik untuk tertidur, dan, karena itu tidak berhasil, ia mencoba menghitung Heffalump. Dan itu lebih buruk. Karena setiap Heffalump yang ia hitung sedang berjalan lurus menuju stoples madu Pooh, *dan memakan semuanya*. Selama beberapa menit ia berbaring di sana dengan sengsara, tetapi ketika Heffalump yang kelima ratus delapan puluh tujuh sedang menjilati rahangnya, dan berkata kepada dirinya sendiri, “Madu yang sangat enak ini, aku tidak tahu kapan aku pernah mencicipi yang lebih enak,” Pooh tidak tahan lagi. Ia melompat dari tempat tidur, ia berlari keluar rumah, dan ia berlari lurus ke Enam Pohon Pinus.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "The Sun was still in bed, but there was a lightness in the sky over the Hundred Acre Wood which seemed to show that it was waking up and would soon be kicking off the clothes. In the half-light the Pine Trees looked cold and lonely, and the Very Deep Pit seemed deeper than it was, and Pooh's jar of honey at the bottom was something mysterious, a shape and no more. But as he got nearer to it his nose told him that it was indeed honey, and his tongue came out and began to polish up his mouth, ready for it.",
+   "id": "WIN-5.54",
+   "indonesian": "Matahari masih di tempat tidur, tetapi ada cahaya di langit di atas Hutan Seratus Acre yang tampaknya menunjukkan bahwa matahari sedang bangun dan sebentar lagi akan menendang selimutnya. Dalam remang-remang, Pohon-pohon Pinus tampak dingin dan kesepian, dan Lubang Sangat Dalam tampak lebih dalam daripada sebenarnya, dan stoples madu Pooh di dasarnya adalah sesuatu yang misterius, hanya bentuk dan tidak lebih. Tetapi ketika ia semakin dekat, hidungnya memberitahunya bahwa itu memang madu, dan lidahnya keluar dan mulai memoles mulutnya, bersiap untuk madu itu.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Bother!\" said Pooh, as he got his nose inside the jar. \"A Heffalump has been eating it!\" And then he thought a little and said, \"Oh, no, _I_ did. I forgot.\"",
+   "id": "WIN-5.55",
+   "indonesian": "“Sial!” kata Pooh, ketika hidungnya masuk ke dalam stoples. “Heffalump telah memakannya!” Lalu ia berpikir sebentar dan berkata, “Oh, tidak, *aku* yang memakannya. Aku lupa.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Indeed, he had eaten most of it. But there was a little left at the very bottom of the jar, and he pushed his head right in, and began to lick....",
+   "id": "WIN-5.56",
+   "indonesian": "Memang, ia telah memakan sebagian besarnya. Tetapi masih ada sedikit yang tersisa di dasar stoples, dan ia mendorong kepalanya masuk seluruhnya, dan mulai menjilat. …",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "By and by Piglet woke up. As soon as he woke he said to himself, \"Oh!\" Then he said bravely, \"Yes,\" and then, still more bravely, \"Quite so.\" But he didn't feel very brave, for the word which was really jiggeting about in his brain was \"Heffalumps.\"",
+   "id": "WIN-5.57",
+   "indonesian": "Lama-kelamaan Piglet terbangun. Begitu terbangun, ia berkata kepada dirinya sendiri, “Oh!” Lalu ia berkata dengan berani, “Ya,” lalu, dengan lebih berani lagi, “Memang begitu.” Tetapi ia tidak merasa sangat berani, karena kata yang sebenarnya berloncatan gelisah di otaknya adalah “Heffalump.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "What was a Heffalump like?",
+   "id": "WIN-5.58",
+   "indonesian": "Seperti apa Heffalump itu?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Was it Fierce?",
+   "id": "WIN-5.59",
+   "indonesian": "Apakah dia Ganas?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "_Did_ it come when you whistled? And _how_ did it come?",
+   "id": "WIN-5.60",
+   "indonesian": "*Apakah* dia datang kalau kau bersiul? Dan *bagaimana* dia datang?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Was it Fond of Pigs at all?",
+   "id": "WIN-5.61",
+   "indonesian": "Apakah dia Suka Babi sama sekali?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "If it was Fond of Pigs, did it make any difference _what sort of Pig_?",
+   "id": "WIN-5.62",
+   "indonesian": "Kalau dia Suka Babi, apakah ada bedanya *Babi jenis apa*?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Supposing it was Fierce with Pigs, would it make any difference _if the Pig had a grandfather called TRESPASSERS WILLIAM_?",
+   "id": "WIN-5.63",
+   "indonesian": "Misalkan dia Ganas terhadap Babi, apakah ada bedanya *kalau Babi itu punya kakek bernama **Trespassers William***?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "He didn't know the answer to any of these questions ... and he was going to see his first Heffalump in about an hour from now!",
+   "id": "WIN-5.64",
+   "indonesian": "Ia tidak tahu jawaban atas pertanyaan-pertanyaan itu … dan ia akan melihat Heffalump pertamanya kira-kira satu jam lagi!",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Of course Pooh would be with him, and it was much more Friendly with two. But suppose Heffalumps were Very Fierce with Pigs _and_ Bears? Wouldn't it be better to pretend that he had a headache, and couldn't go up to the Six Pine Trees this morning? But then suppose that it was a very fine day, and there was no Heffalump in the trap, here he would be, in bed all the morning, simply wasting his time for nothing. What should he do?",
+   "id": "WIN-5.65",
+   "indonesian": "Tentu saja Pooh akan bersamanya, dan jauh lebih Ramah kalau berdua. Tetapi misalkan Heffalump Sangat Ganas terhadap Babi *dan* Beruang? Bukankah lebih baik berpura-pura sakit kepala, dan tidak bisa pergi ke Enam Pohon Pinus pagi ini? Tetapi lalu misalkan hari itu sangat cerah, dan tidak ada Heffalump di perangkap, di sinilah ia berada, di tempat tidur sepanjang pagi, hanya membuang-buang waktu untuk tidak ada apa-apa. Apa yang harus ia lakukan?",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "And then he had a Clever Idea. He would go up very quietly to the Six Pine Trees now, peep very cautiously into the Trap, and see if there _was_ a Heffalump there. And if there was, he would go back to bed, and if there wasn't, he wouldn't.",
+   "id": "WIN-5.66",
+   "indonesian": "Lalu ia mendapat Ide Pintar. Ia akan pergi dengan sangat diam-diam ke Enam Pohon Pinus sekarang, mengintip dengan sangat hati-hati ke dalam Perangkap, dan melihat apakah *ada* Heffalump di sana. Dan kalau ada, ia akan kembali ke tempat tidur, dan kalau tidak ada, ia tidak akan kembali.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "So off he went. At first he thought that there wouldn't be a Heffalump in the Trap, and then he thought that there would, and as he got nearer he was _sure_ that there would, because he could hear it heffalumping about it like anything.",
+   "id": "WIN-5.67",
+   "indonesian": "Maka pergilah ia. Mula-mula ia mengira tidak akan ada Heffalump di Perangkap, lalu ia mengira akan ada, dan ketika ia semakin dekat, ia *yakin* akan ada, karena ia bisa mendengarnya ber-heffalump-heffalump di dalamnya bukan main.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Oh, dear, oh, dear, oh, dear!\" said Piglet to himself. And he wanted to run away. But somehow, having got so near, he felt that he must just see what a Heffalump was like. So he crept to the side of the Trap and looked in....",
+   "id": "WIN-5.68",
+   "indonesian": "“Oh, aduh, oh, aduh, oh, aduh!” kata Piglet kepada dirinya sendiri. Dan ia ingin lari pergi. Tetapi entah bagaimana, setelah sampai sedekat itu, ia merasa harus melihat seperti apa Heffalump itu. Maka ia merayap ke sisi Perangkap dan melihat ke dalam. …",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "And all the time Winnie-the-Pooh had been trying to get the honey-jar off his head. The more he shook it, the more tightly it stuck. \"_Bother!_\" he said, inside the jar, and \"_Oh, help!_\" and, mostly, \"_Ow!_\" And he tried bumping it against things, but as he couldn't see what he was bumping it against, it didn't help him; and he tried to climb out of the Trap, but as he could see nothing but jar, and not much of that, he couldn't find his way. So at last he lifted up his head, jar and all, and made a loud, roaring noise of Sadness and Despair ... and it was at that moment that Piglet looked down.",
+   "id": "WIN-5.69",
+   "indonesian": "Dan sepanjang waktu itu Winnie-the-Pooh telah berusaha melepaskan stoples madu dari kepalanya. Semakin ia mengguncangnya, semakin erat stoples itu menempel. “*Sial!*” katanya, di dalam stoples, dan “*Oh, tolong!*” dan, kebanyakan, “*Aduh!*” Dan ia mencoba membenturkannya ke benda-benda, tetapi karena ia tidak bisa melihat benda apa yang ia bentur, itu tidak membantunya; dan ia mencoba memanjat keluar dari Perangkap, tetapi karena ia tidak bisa melihat apa-apa selain stoples, dan itu pun tidak banyak, ia tidak bisa menemukan jalannya. Maka akhirnya ia mengangkat kepalanya, stoples dan semuanya, dan mengeluarkan suara mengaum keras Kesedihan dan Keputusasaan … dan pada saat itulah Piglet menunduk melihat ke bawah.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Help, help!\" cried Piglet, \"a Heffalump, a Horrible Heffalump!\" and he scampered off as hard as he could, still crying out, \"Help, help, a Herrible Hoffalump! Hoff, Hoff, a Hellible Horralump! Holl, Holl, a Hoffable Hellerump!\" And he didn't stop crying and scampering until he got to Christopher Robin's house.",
+   "id": "WIN-5.70",
+   "indonesian": "“Tolong, tolong!” teriak Piglet, “Heffalump, Heffalump yang Mengerikan!” lalu ia berlari pergi secepat yang ia bisa, sambil terus berteriak, “Tolong, tolong, Herrible Hoffalump! Hoff, Hoff, Hellible Horralump! Holl, Holl, Hoffable Hellerump!” Dan ia tidak berhenti berteriak dan berlari sampai ia sampai di rumah Christopher Robin.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Whatever's the matter, Piglet?\" said Christopher Robin, who was just getting up.",
+   "id": "WIN-5.71",
+   "indonesian": "“Ada apa, Piglet?” kata Christopher Robin, yang baru saja bangun.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Heff,\" said Piglet, breathing so hard that he could hardly speak, \"a Heff--a Heff--a Heffalump.\"",
+   "id": "WIN-5.72",
+   "indonesian": "“Heff,” kata Piglet, bernapas begitu keras sehingga ia hampir tidak bisa bicara, “Heff—Heff—Heffalump.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Where?\"",
+   "id": "WIN-5.73",
+   "indonesian": "“Di mana?”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Up there,\" said Piglet, waving his paw.",
+   "id": "WIN-5.74",
+   "indonesian": "“Di atas sana,” kata Piglet, sambil melambaikan cakarnya.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"What did it look like?\"",
+   "id": "WIN-5.75",
+   "indonesian": "“Seperti apa rupanya?”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Like--like----It had the biggest head you ever saw, Christopher Robin. A great enormous thing, like--like nothing. A huge big--well, like a--I don't know--like an enormous big nothing. Like a jar.\"",
+   "id": "WIN-5.76",
+   "indonesian": "“Seperti—seperti—Kepalanya paling besar yang pernah kaulihat, Christopher Robin. Sesuatu yang besar sekali, seperti—seperti bukan apa-apa. Besar sekali—yah, seperti—aku tidak tahu—seperti bukan apa-apa yang besar sekali. Seperti stoples.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Well,\" said Christopher Robin, putting on his shoes, \"I shall go and look at it. Come on.\"",
+   "id": "WIN-5.77",
+   "indonesian": "“Nah,” kata Christopher Robin, sambil memakai sepatunya, “aku akan pergi melihatnya. Ayo.”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Piglet wasn't afraid if he had Christopher Robin with him, so off they went....",
+   "id": "WIN-5.78",
+   "indonesian": "Piglet tidak takut kalau Christopher Robin bersamanya, jadi pergilah mereka. …",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"I can hear it, can't you?\" said Piglet anxiously, as they got near.",
+   "id": "WIN-5.79",
+   "indonesian": "“Aku bisa mendengarnya, bisakah kau?” kata Piglet dengan cemas, ketika mereka semakin dekat.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"I can hear _something_,\" said Christopher Robin.",
+   "id": "WIN-5.80",
+   "indonesian": "“Aku bisa mendengar *sesuatu*,” kata Christopher Robin.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "It was Pooh bumping his head against a tree-root he had found.",
+   "id": "WIN-5.81",
+   "indonesian": "Itu Pooh yang sedang membenturkan kepalanya ke akar pohon yang telah ia temukan.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"There!\" said Piglet. \"Isn't it _awful_?\" And he held on tight to Christopher Robin's hand.",
+   "id": "WIN-5.82",
+   "indonesian": "“Itu dia!” kata Piglet. “Bukankah itu *mengerikan*?” Lalu ia berpegangan erat-erat pada tangan Christopher Robin.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Suddenly Christopher Robin began to laugh ... and he laughed ... and he laughed ... and he laughed. And while he was still laughing--_Crash_ went the Heffalump's head against the tree-root, Smash went the jar, and out came Pooh's head again....",
+   "id": "WIN-5.83",
+   "indonesian": "Tiba-tiba Christopher Robin mulai tertawa … dan ia tertawa … dan ia tertawa … dan ia tertawa. Dan sementara ia masih tertawa—*Brak* kepala Heffalump itu menghantam akar pohon, *Prak* stoplesnya pecah, dan keluarlah kepala Pooh lagi. …",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "Then Piglet saw what a Foolish Piglet he had been, and he was so ashamed of himself that he ran straight off home and went to bed with a headache. But Christopher Robin and Pooh went home to breakfast together.",
+   "id": "WIN-5.84",
+   "indonesian": "Lalu Piglet melihat betapa Piglet Bodohnya ia telah menjadi, dan ia begitu malu pada dirinya sendiri sehingga ia berlari lurus pulang dan pergi tidur dengan sakit kepala. Tetapi Christopher Robin dan Pooh pulang untuk sarapan bersama.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"Oh, Bear!\" said Christopher Robin. \"How I do love you!\"",
+   "id": "WIN-5.85",
+   "indonesian": "“Oh, Bear!” kata Christopher Robin. “Betapa aku menyayangimu!”",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  },
+  {
+   "english": "\"So do I,\" said Pooh.",
+   "id": "WIN-5.86",
+   "indonesian": "“Aku juga,” kata Pooh.",
+   "section": "Bab V. Piglet Bertemu Heffalump"
+  }
+ ],
+ "project_intro": "Pustaka Klasik Terbuka menghadirkan Winnie-the-Pooh karya A. A. Milne (Alan Alexander Milne, 1882–1956), yang terbit pada 1926, dalam sepuluh unit, satu unit untuk setiap bab (Bab I–X). Teks Inggris berdampingan mengikuti Project Gutenberg #67098 (edisi McClelland & Stewart, Toronto, cetakan pertama Oktober 1926); terjemahan Indonesia dalam edisi ini adalah terjemahan proyek dari teks Inggris tersebut. Nama tokoh dipertahankan apa adanya: Piglet, Rabbit, Eeyore, Owl, Kanga, dan Roo tidak diterjemahkan; kata “senapan” dipertahankan apa adanya; satuan kaki, yard, dan inci dipertahankan dan dijelaskan dalam syarah dan glosarium. Lagu-lagu Pooh diterjemahkan berima ringan menurut makna dan iramanya. Edisi ini tanpa ilustrasi E. H. Shepard: ilustrasi asli Shepard tidak dimuat dan ketiadaannya dinyatakan terbuka di sini. Dedikasi “To Her” dan Introduction A. A. M. pada awal buku asli tidak termasuk dalam naskah terjemahan proyek yang digabungkan di sini, sehingga sepuluh unit ini memuat Bab I–X saja; celah itu dinyatakan terbuka dan menunggu keputusan proyek. Label edisi ini persis: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: menunggu keputusan proyek. A. A. Milne wafat pada 1956, sehingga karyanya bebas hak cipta di Indonesia mulai 1 Januari 2027 (hidup+70 berakhir pada akhir 2026).",
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "closing_indonesian": "“Aku juga,” kata Pooh.",
+  "first_paragraph_id": "WIN-5.01",
+  "last_paragraph_id": "WIN-5.86",
+  "opening_indonesian": "BAB V. Di Bab Ini Piglet Bertemu Heffalump",
+  "paragraph_count": 86,
+  "sections": [
+   "Bab V. Piglet Bertemu Heffalump"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa semua tokoh berpura-pura pernah melihat Heffalump?",
+  "Mengapa perangkap cerdik itu justru menangkap Pooh sendiri?",
+  "Apa bedanya berani dan tidak takut menurut tindakan Piglet?",
+  "Mengapa Piglet melihat monster padahal yang ada Pooh?",
+  "Kapan kamu pernah ikut membicarakan sesuatu yang sebenarnya belum kamu ketahui?"
+ ],
+ "rights_status": "A. A. Milne (Alan Alexander Milne, 1882–1956) wafat pada 1956; karyanya bebas hak cipta di Indonesia mulai 1 Januari 2027 (hidup+70 berakhir pada akhir 2026). Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Inggris Project Gutenberg #67098. Ilustrasi E. H. Shepard tidak dimuat dalam edisi ini; editor modern dan terjemahan Indonesia modern tidak disalin.",
+ "slug": "winnie-the-pooh-unit-5",
+ "sort_order": 5,
+ "source": {
+  "name": "Project Gutenberg #67098 — Winnie-the-Pooh (Bab V unit ini; Bab I–X dalam 10 unit)",
+  "note": "Buku anak A. A. Milne (Alan Alexander Milne, 1882–1956), terbit 1926 dengan ilustrasi Ernest H. Shepard; teks dasar Project Gutenberg #67098 mengikuti edisi McClelland & Stewart, Toronto, cetakan pertama Oktober 1926. Ilustrasi Shepard tidak dimuat dalam edisi ini dan ketiadaannya dinyatakan terbuka. Dedikasi “To Her” dan Introduction A. A. M. tidak termasuk dalam naskah terjemahan proyek yang digabungkan. Editor modern dan terjemahan modern tidak disalin.",
+  "text_url": "https://www.gutenberg.org/files/67098/67098-0.txt",
+  "url": "https://www.gutenberg.org/ebooks/67098"
+ },
+ "source_name": "Project Gutenberg #67098 — Winnie-the-Pooh",
+ "source_url": "https://www.gutenberg.org/ebooks/67098",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "benefits": [
+   "Menunjukkan bahaya berpura-pura pernah melihat atau tahu sesuatu yang sebenarnya belum tentu ada.",
+   "Melatih memeriksa rencana: perangkap cerdik bisa menangkap pembuatnya sendiri.",
+   "Mengajarkan keberanian sebagai tetap bertindak walau takut, seperti Piglet memanggil bantuan.",
+   "Memperkenalkan permainan kata hunny, Biji Hek, dan ujian keju dalam percakapan Pooh-Piglet.",
+   "Meneladankan tertawa bersama sesudah salah sangka, bukan menyimpan malu atau mengejek."
+  ],
+  "global_meaning": "Bab kelima adalah komedi tentang berpura-pura tahu dan keberanian yang salah alamat. Semua tokoh membicarakan Heffalump dengan yakin padahal tidak ada yang benar-benar melihatnya; Piglet, yang paling kecil, paling ingin membuktikan dirinya berani. Perangkap Cerdik mereka sungguh dipikirkan — lubang, umpan, tali, siulan — tetapi yang tertangkap justru pembuat perangkap sendiri, karena Pooh tidak bisa menahan madu umpannya. Milne memperlihatkan dua hal sekaligus: rencana cerdik bisa gagal oleh kelemahan pembuatnya sendiri, dan rasa takut bisa membuat kita melihat monster pada teman sendiri. Piglet yang berlari memanggil bantuan sebenarnya melakukan hal yang benar ketika takut; keberanian bukan berarti tidak takut, melainkan tetap bertindak. Akhir bab yang sayang — Christopher Robin tertawa, Pooh bebas, Piglet malu tetapi lega — mengajarkan bahwa malu sesudah salah sangka tidak perlu disimpan lama, apalagi di antara teman.\n\nTulisan **hunny** dan ujian keju. Di stoples Pooh tertulis **hunny**, bukan *honey* yang ejaannya benar dalam bahasa Inggris. Pooh menulis seperti bunyinya. Walaupun begitu, ia tetap memeriksa isinya, karena pamannya pernah melihat keju yang warnanya sama seperti madu.\n\nJadi Pooh menjilat madunya untuk memastikan. Lalu ia menjilat lagi lebih dalam, untuk memastikan tidak ada keju yang disembunyikan di dasar stoples sebagai lelucon. Setiap jilatan punya alasan yang sangat masuk akal — menurut Pooh. Karena itulah stoples yang dibawa kepada Piglet sudah tidak penuh lagi.\n\nTali, siulan, dan “kau tidak pernah bisa menebak Heffalump”. Pooh bertanya apakah Piglet punya tali untuk menuntun Heffalump pulang, seolah-olah Heffalump yang tertangkap akan berjalan menurut seperti hewan peliharaan. Piglet mengira Heffalump datang kalau kita bersiul.\n\nPooh menjawab, “Ada yang datang dan ada yang tidak. Kau tidak pernah bisa menebak Heffalump.” Di Bab I ia berkata begitu tentang lebah. Kalimat itu adalah cara Pooh terdengar bijaksana tentang makhluk yang sebenarnya tidak ia kenal.\n\nPerasaan melesak dan lagu madu yang hilang. Pooh terbangun dengan “perasaan melesak” — perasaan kosong dan turun di perutnya. Ia tahu artinya: ia lapar.\n\nKetika madunya tidak ada di lemari makanan, ia menggumamkan lagu tentang stoplesnya yang hilang. Kata *goloptious* adalah kata karangan yang terdengar besar dan hebat, cocok untuk stoples madu penuh yang sangat dibanggakan Pooh. Lagu itu diulang tiga kali, seperti Pooh yang berjalan mondar-mandir sambil berpikir.\n\nMenghitung Domba, lalu menghitung Heffalump. Menghitung domba adalah cara lama untuk membantu tidur: bayangkan domba melompati pagar satu demi satu dan hitunglah. Pooh mencobanya, lalu mencoba menghitung Heffalump.\n\nItu jauh lebih buruk. Setiap Heffalump yang ia hitung berjalan menuju madunya dan memakannya. Sampai Heffalump yang kelima ratus delapan puluh tujuh, Pooh tidak tahan lagi dan berlari ke perangkapnya sendiri. Perangkap untuk Heffalump akhirnya menangkap Pooh — karena umpannya madu Pooh sendiri.\n\nMatahari masih di tempat tidur. Ketika Pooh sampai di Enam Pohon Pinus, matahari digambarkan masih di tempat tidur dan sebentar lagi akan menendang selimutnya. Langit mulai terang, tetapi pohon-pohon pinus masih tampak dingin dan kesepian dalam remang-remang.\n\nDalam cahaya setengah gelap seperti itu, stoples madu di dasar lubang hanya tampak sebagai bentuk misterius. Hidung Pooh yang memberitahunya bahwa itu memang madu — dan lidahnya langsung bersiap memoles mulutnya.\n\nPiglet berusaha berani. Piglet terbangun dan berkata, “Oh!” lalu “Ya,” lalu “Memang begitu,” dengan semakin berani. Tetapi kata yang sebenarnya berloncatan gelisah di otaknya adalah “Heffalump”.\n\nPertanyaan-pertanyaannya ditulis satu demi satu, seperti pikiran cemas yang datang bergantian: Apakah dia Ganas? Apakah dia datang kalau kau bersiul? Apakah dia Suka Babi? Apakah ada bedanya kalau Babi itu punya kakek bernama **Trespassers William**?\n\nHuruf kapital pada Ganas, Suka Babi, dan Ramah membuat kata-kata itu terasa seperti sifat resmi Heffalump, padahal Piglet mengarang semuanya karena takut.\n\nIde Pintar Piglet. Piglet mendapat Ide Pintar: pergi diam-diam lebih dulu, mengintip ke perangkap, lalu memutuskan. Kalau ada Heffalump, ia kembali tidur. Kalau tidak ada, ia tidak kembali.\n\nRencana itu terdengar pintar, tetapi semakin dekat ia ke perangkap, semakin yakin ia ada Heffalump di dalamnya, karena ia mendengar suara ber-heffalump-heffalump yang keras. Sebenarnya itu Pooh, yang kepalanya terjebak di stoples madu, membentur-benturkan stoplesnya dan mengaum Kesedihan dan Keputusasaan.\n\n“Herrible Hoffalump!”, “bukan apa-apa yang besar sekali”, dan akhir yang sayang. Ketika Piglet ketakutan, kata-katanya berbelit-belit: “Herrible Hoffalump! Hellible Horralump! Hoffable Hellerump!” Lidahnya tidak bisa mengikuti kakinya yang berlari. Semakin ia berusaha berkata “Heffalump yang Mengerikan”, semakin kacau bunyinya.\n\nKetika Christopher Robin bertanya seperti apa rupanya, Piglet berkata kepalanya paling besar, seperti “bukan apa-apa yang besar sekali. Seperti stoples.” Piglet sebenarnya melihat dengan tepat: yang ia lihat memang stoples. Ia hanya tidak tahu ada kepala Pooh di dalamnya.\n\nChristopher Robin tertawa karena ia mengenali Pooh. Lalu *Brak* kepala itu menghantam akar pohon, *Prak* stoplesnya pecah, dan kepala Pooh keluar lagi.\n\nPiglet malu karena telah menjadi “Piglet Bodoh” dan berlari pulang tidur dengan sakit kepala — sakit kepala sungguhan kali ini, bukan pura-pura seperti yang tadi ia rencanakan. Christopher Robin dan Pooh pulang sarapan bersama.\n\n“Oh, Bear! Betapa aku menyayangimu!” kata Christopher Robin. “Aku juga,” kata Pooh. Jawaban Pooh bisa berarti “Aku juga menyayangimu” — atau, dengan cara Pooh yang polos, “Aku juga menyayangi aku.” Keduanya mungkin benar.\n\nJadi, di bab ini Piglet memang bertemu Heffalump. Hanya saja Heffalump itu ternyata sahabatnya sendiri, dengan kepala terjebak di stoples madu.\n\n---",
+  "misconceptions": "Beberapa kesalahpahaman perlu diluruskan. Pertama, Heffalump dalam bab ini tidak pernah benar-benar muncul; yang dilihat Piglet adalah Pooh berkepala pot madu, dan justru itulah leluconnya. Kedua, Piglet bukan pengecut karena berlari; ia berlari memanggil Christopher Robin, tindakan yang tepat ketika menghadapi makhluk tak dikenal. Ketiga, Pooh tidak berniat menakuti Piglet; ia terjebak karena memakan madu umpan perangkapnya sendiri. Keempat, perangkap lubang dalam cerita bukan anjuran membuat jebakan sungguhan; lubang jebakan berbahaya bagi manusia dan hewan dan tidak boleh ditiru.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Heffalump",
+    "explanation": "Namanya terdengar seperti *elephant* — bahasa Inggris untuk gajah — yang diucapkan dengan cara anak kecil atau dengan hidung tersumbat. Christopher Robin berkata Heffalump itu “berjalan gedebuk-gedebuk”, seolah-olah namanya sendiri sudah menunjukkan cara berjalannya yang berat.\n\nYang lucu, tidak ada yang benar-benar tahu seperti apa Heffalump itu. Mereka hanya membicarakannya dengan sangat yakin.",
+    "heading": "Heffalump itu apa?"
+   },
+   {
+    "arabic_phrase": "\"Pooh,\" said Piglet, feeling quite happy again now",
+    "explanation": "Christopher Robin berkata dengan santai, “Aku melihat Heffalump hari ini.” Piglet langsung berkata ia pernah melihat satu — lalu ragu. Pooh juga berkata, “Aku juga pernah,” padahal ia sedang bertanya-tanya seperti apa Heffalump itu.\n\nLalu mereka semua berpura-pura Heffalump memang jarang terlihat “sekarang” dan “pada musim seperti ini”. Tidak ada yang mau mengaku tidak tahu.",
+    "heading": "Semua berpura-pura pernah melihatnya"
+   },
+   {
+    "arabic_phrase": "about this and that",
+    "explanation": "Dalam perjalanan pulang, Pooh dan Piglet bercakap-cakap dengan kalimat-kalimat yang terdengar penting: “Kalau kau mengerti maksudku”, “Persis seperti yang kupikirkan sendiri”, “Kita harus ingat”, “Benar sekali, walaupun tadi aku sempat melupakannya.”\n\nKalimat-kalimat itu tidak benar-benar mengatakan apa-apa, tetapi membuat mereka merasa seperti sahabat yang saling memahami. Kadang-kadang bercakap-cakap dengan teman memang seperti itu: yang penting kebersamaannya.",
+    "heading": "Obrolan “tentang ini dan itu”"
+   },
+   {
+    "arabic_phrase": "a Very Deep Pit",
+    "explanation": "Pooh memberi huruf kapital pada rencananya: Perangkap Cerdik, Lubang Sangat Dalam, Otak Sangat Pintar. Huruf kapital membuat rencananya terdengar besar dan penting, walaupun rencananya belum tentu berhasil.\n\nRencana lubangnya begini: Heffalump akan menengadah ke langit, bertanya-tanya apakah akan hujan, lalu jatuh ke lubang. Piglet bertanya, bagaimana kalau sudah hujan? Pooh menjawab, kalau sudah hujan, Heffalump akan menengadah bertanya-tanya apakah hujan akan berhenti. Jadi, hujan atau tidak hujan, Heffalump tetap menengadah. Pintar juga, kan?",
+    "heading": "Perangkap Cerdik dan Lubang Sangat Dalam"
+   },
+   {
+    "arabic_phrase": "By and by Piglet woke up. As soon",
+    "explanation": "Piglet mengusulkan lubang digali di tempat Heffalump berada, hanya satu kaki lebih jauh. Satu kaki kira-kira 30 sentimeter — jadi lubangnya tepat di depan Heffalump.\n\nMasalahnya, Heffalump akan melihat mereka menggali. Pooh berkata Heffalump akan “Curiga” dengan huruf kapital, seperti di Bab I ketika lebah-lebah menjadi Curiga. Dalam dunia Pooh, rasa curiga adalah hal yang sangat serius.",
+    "heading": "“Satu kaki lebih jauh” dan kata Curiga"
+   },
+   {
+    "arabic_phrase": "\"Whatever's the matter, Piglet?\" said Christopher Robin, who",
+    "explanation": "Piglet mengusulkan biji ek — biji pohon ek — sebagai umpan, karena menurutnya Heffalump mungkin menyukainya. Pooh menyebutnya “Biji Hek”, menambahkan bunyi *h* di depan, seperti anak kecil yang salah dengar kata baru.\n\nPooh lebih suka umpan madu. Ia bahkan bermimpi menjilati stoples madu di dalam perangkap, mulai dari tepinya, berpura-pura tidak ada lagi, lalu kembali menjilat tengahnya. Piglet harus membangunkannya: “Hei, bangun, Pooh!”\n\nAda lelucon lain di sini. Kalau umpannya biji ek, Piglet yang harus mencarinya. Kalau umpannya madu, Pooh yang harus menyerahkan madunya. Masing-masing tiba-tiba setuju dengan pilihan yang tidak merepotkan dirinya sendiri.",
+    "heading": "Biji ek, Biji Hek, dan umpan madu"
+   }
+  ],
+  "references": [
+   "Project Gutenberg #67098, Winnie-the-Pooh by A. A. Milne — eBook-No. 67098, penulis Milne, A. A. (Alan Alexander), 1882–1956, ilustrator Shepard, Ernest H. (Ernest Howard), 1879–1976, terbitan asli Canada: McClelland & Stewart, Ltd., 1926, status public domain in the USA. Teks Inggris unit ini mengikuti sumber tersebut; ilustrasi Shepard tidak dimuat di sini.",
+   "Project Gutenberg #67098, halaman judul teks dasar — Copyright, Canada, 1926, McClelland & Stewart, Limited, Publishers, Toronto; First Printing, October, 1926. Dipakai untuk memastikan edisi dan tahun terbit teks dasar."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, bab ini latihan jujur soal tidak tahu. Ketika semua orang membicarakan sesuatu seolah-olah paham, berani berkata aku belum pernah melihatnya itu jujur dan aman. Latihan kedua: sebelum membuat rencana besar, tanyakan siapa yang paling mungkin terjebak oleh rencana itu — kadang jawabannya kita sendiri, seperti Pooh dan pot madunya. Dan ketika kamu takut melihat sesuatu yang aneh, lakukan seperti Piglet: menjauh, panggil orang yang bisa dipercaya, baru periksa bersama. Itu bukan pengecut; itu cara yang benar."
+  ]
+ },
+ "title_id": "Unit 5 — Bab V — Piglet Bertemu Heffalump",
+ "title_original": "Winnie-the-Pooh",
+ "toc_label": "Unit 5 — Bab V — Piglet Bertemu Heffalump",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia unit ini terjemahan proyek dari teks Inggris Winnie-the-Pooh (1926); teks Inggris berdampingan mengikuti Project Gutenberg #67098. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan: menunggu keputusan proyek. A. A. Milne (w. 1956) bebas hak cipta di Indonesia mulai 1 Januari 2027. Tanpa ilustrasi E. H. Shepard; ilustrasi asli tidak dimuat dan ketiadaannya dinyatakan terbuka. Nama Piglet/Rabbit/Eeyore/Owl/Kanga/Roo dipertahankan, “senapan” apa adanya, satuan kaki/yard/inci dipertahankan. Lagu diterjemahkan berima ringan. Dedikasi “To Her” dan Introduction A. A. M. tidak termasuk dalam naskah terjemahan yang digabungkan; unit-unit ini memuat Bab I–X saja."
+ ]
+}
