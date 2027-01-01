@@ -58,6 +58,8 @@ body[data-mode="arab"] .hadith-translation{display:none}
 body[data-mode="id"] .hadith-arabic{display:none}
 /* Matn prosa (Ta'lim al-Muta'allim) */
 .matn-arabic{font-family:"Scheherazade New",serif;font-size:var(--arab-size);line-height:2.15;direction:rtl;text-align:justify;margin:0 0 1.4rem}
+.matn-arabic[dir="ltr"]{font-family:Georgia,serif;font-size:1.05rem;line-height:1.85;direction:ltr}
+.panel .arabic-phrase[dir="ltr"]{font-family:Georgia,serif;font-size:1.05rem;line-height:1.7;direction:ltr}
 .matn-translation{margin:0 0 1.4rem}
 body[data-mode="arab"] .matn-translation{display:none}
 body[data-mode="id"] .matn-arabic{display:none}
