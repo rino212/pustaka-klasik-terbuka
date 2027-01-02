@@ -4303,6 +4303,22 @@ const books = [
     "uploadOrder": 413,
     "readUrl": "baca/utsman-bin-affan-haikal.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "minhaj-al-karamah",
+    "title": "Minhaj al-Karamah: Jalan Kemuliaan dalam Mengenal Imamah",
+    "original": "منهاج الكرامة في معرفة الإمامة",
+    "author": "Al-Hasan bin Yusuf bin al-Muthahhar al-Hilli",
+    "collection": "Khazanah Islam",
+    "category": "Akidah dan Kalam",
+    "status": "Belum tamat — klaster pertama Unit 1–5/108 blok dapat dibaca (hlm tercetak tahqiq Mubarak ±26–54) dari perkiraan ±25–30 unit; kitab polemik Imamiyah disajikan berbingkai, gambaran al-Hilli tentang lawan dibedakan dari posisi Sunni sendiri, bukan fatwa atau takfir. Kolasi visual cetakan tahqiq Mubarak, harakat, dan nisbat kutipan cek terbuka.",
+    "minutes": 240,
+    "color": "linear-gradient(150deg,#14532d,#052e16)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Minhaj al-Karamah fi Ma'rifat al-Imamah (منهاج الكرامة في معرفة الإمامة), risalah akidah Imamiyah karya al-Hasan bin Yusuf bin al-Muthahhar al-Hilli (648–726 H/1250–1325 M), diterjemahkan baru ke bahasa Indonesia langsung dari matn Arabnya berdasarkan teks OpenITI Shia004019 tahqiq Abd ar-Rahim Mubarak (Muassasat Asyura, cetakan pertama); aparat tahqiq, mukadimah muhaqqiq, dan catatan kakinya tidak disalin, dan terjemahan modern tidak diambil. Ini kitab polemik: al-Hilli membela mazhab Imamiyah dan menyerang posisi yang ia nisbatkan kepada lawan-lawannya. Gambaran al-Hilli tentang lawan — tasybih dan tajsim, jabr murni, Allah berbuat zalim atau sia-sia, keselamatan yang eksklusif — adalah gambaran seorang penulis polemik abad ke-8 Hijriah, bukan laporan netral dan bukan posisi Sunni sendiri: Asy'ariyah dan Maturidiyah menolak tajsim, mengajarkan kasb bukan jabr murni, dan memandang imamah melalui baiat dan syura. Pembaca diajak membedakan suara al-Hilli dari suara pihak yang ia gambarkan, menimbang dalil kedua belah pihak dengan adil, dan tidak menjadikannya fatwa, takfir, atau kebencian terhadap sesama Muslim hari ini. Ayat, hadis, dan atsar keutamaan yang dikutip al-Hilli dinisbatkan hati-hati per unit karena sebagian diperselisihkan antar-mazhab. Yang terbit di sini baru klaster pertama, Unit 1–5 (hlm tercetak tahqiq Mubarak ±26–54) dari perkiraan ±25–30 unit, jadi buku ini belum tamat; seam tengah kalimat antar-unit dinyatakan terbuka dan disambung unit berikutnya. Teks Arab berharakat manual i'rab sebagian besar, kolasi visual cetakan tahqiq Mubarak dan ketepatan harakat serta transliterasi masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 414,
+    "readUrl": "baca/minhaj-al-karamah.html",
+    "readLabel": "Baca"
   }
 ];
 
