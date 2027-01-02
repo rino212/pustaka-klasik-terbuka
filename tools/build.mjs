@@ -30,6 +30,24 @@ export function md(s = '') {
   }).join('\n');
 }
 const inline = (s = '') => md(s).replace(/^<p>|<\/p>$/g, '');
+
+// Daftar isi (keputusan Rino 2027-01-02): sisi kiri hanya label unit
+// ("Unit 1"), sisi kanan judul tanpa awalan unit yang berulang
+// ("Unit 1 — ...", bahkan "Unit 5 — Unit 5 — ..."). Dibersihkan di
+// generator agar kitab lama dan baru semua bersih tanpa tambal per kitab.
+const stripUnitPrefix = (t = '') => {
+  let out = String(t).trim();
+  for (;;) {
+    const m = out.match(/^(?:Unit|Bab|Bagian|Hadis|Fasal|Kitab|Jilid)\s+\d+(?:\.\d+)?\s*[—–-]\s*/i);
+    if (!m) break;
+    out = out.slice(m[0].length).trim();
+  }
+  return out || String(t).trim();
+};
+const tocLeftLabel = (label, fallback) => {
+  const m = String(label || '').trim().match(/^(Unit|Bab|Bagian|Hadis|Fasal|Kitab|Jilid)\s+(\d+(?:\.\d+)?)/i);
+  return m ? `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()} ${m[2]}` : (label || fallback);
+};
 const roman = (n) => ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV','XXXV','XXXVI','XXXVII','XXXVIII','XXXIX','XL','XLI','XLII'][n - 1] || String(n);
 
 const ICONS = {
@@ -564,7 +582,7 @@ for (const { data: book } of classicBooks) {
   const own = chapters.filter(c => c.data.book_slug === book.slug);
   if (!own.length || !book.toc_slug) continue;
   const tocItems = own.map(({ data: ch }) =>
-    `<li><a href="${esc(ch.page_slug)}.html"><span class="num">${esc(ch.toc_label || roman(ch.number))}</span><span class="t">${esc(ch.title_id)}</span><span class="st">${esc(ch.status)}</span></a></li>`).join('');
+    `<li><a href="${esc(ch.page_slug)}.html"><span class="num">${esc(tocLeftLabel(ch.toc_label, roman(ch.number)))}</span><span class="t">${esc(stripUnitPrefix(ch.title_id))}</span><span class="st">${esc(ch.status)}</span></a></li>`).join('');
   const nextNum = own.length + 1;
   outputs.set(`baca/${book.toc_slug}.html`, readerShell({
     restricted: restrictedFor(book.slug, book.toc_slug),
@@ -641,7 +659,7 @@ for (const { data: book } of hadithBooks) {
   const own = hadiths.filter(h => h.data.book_slug === book.slug);
   if (!own.length) continue;
   const tocItems = own.map(({ data: h }) =>
-    `<li><a href="${esc(h.page_slug)}.html"><span class="num">${h.number}</span><span class="t">Hadis ${h.number} — ${esc(h.title_id)}</span><span class="st">${esc(h.status)}</span></a></li>`).join('');
+    `<li><a href="${esc(h.page_slug)}.html"><span class="num">Hadis ${h.number}</span><span class="t">${esc(stripUnitPrefix(h.title_id))}</span><span class="st">${esc(h.status)}</span></a></li>`).join('');
   const nextNum = own.length + 1;
   outputs.set(`baca/${book.slug}.html`, readerShell({
     restricted: restrictedFor(book.slug),
@@ -749,7 +767,7 @@ for (const { data: book } of hadithBooks) {
       return `<li><span class="soon"><span class="num">${f.number === 0 ? '۞' : f.number}</span><span class="t">${esc(head)}</span><span class="st">Dalam penyiapan</span></span></li>`;
     }
     return units.map(({ data: u }) =>
-      `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : book.unit_numbering === 'section' ? u.fasal_number : `${u.fasal_number}.${u.unit_number}`}</span><span class="t">${esc(u.fasal_number === 0 ? `Muqaddimah — ${u.title_id}` : `${unitLabel(u, book)} — ${u.title_id}`)}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
+      `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : esc(unitLabel(u, book))}</span><span class="t">${esc(u.fasal_number === 0 ? stripUnitPrefix(u.title_id) : stripUnitPrefix(u.title_id))}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
   }).join('');
   outputs.set(`baca/${book.slug}.html`, readerShell({
     restricted: restrictedFor(book.slug),
