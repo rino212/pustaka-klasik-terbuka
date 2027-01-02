@@ -1,0 +1,645 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal): 80 blok Jerman/Indonesia sejajar 1:1 (KAP-38.01–KAP-38.80); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-38-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-38",
+ "id_number": 38,
+ "number": 38,
+ "sort_order": 38,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890 suntingan Friedrich Engels, dasar teks Marx-Engels-Werke Band 23. Unit 38 memuat isi catatan kaki (152)–(178) termasuk tabel ekspor 1848–1865, lalu judul Bagian II seksi 4–7, seksi 4 Pabrik secara utuh, dan seksi 5 Perjuangan antara Pekerja dan Mesin sampai selfacting mule sebagai sarana perang kapital. Seam dinyatakan terbuka: unit mulai pada catatan (152), bukan awal seksi, dan berhenti di tengah seksi 5; kelanjutannya kesaksian Nasmyth dan Ure ada pada unit 39, sedangkan isi catatan (179) dan seterusnya dikelompokkan pada unit 40. Tabel dipertahankan apa adanya termasuk angka 16753369 tanpa pemisah ribuan dan 13.97.546 yang janggal, ditandai sebagai cek terbuka. Pagar kritis: ini klaim dan polemik Marx abad ke-19, dibedakan dari riset modern; perbudakan, kolonialisme India, kerja anak, dan agama dibaca dalam konteks kritis historisnya, bukan ajakan politik masa kini. Istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+ "nav_label": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+ "toc_label": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+ "lessons_for_youth": [
+  "Tanyakan siapa subjek dalam sistem otomat: manusia atau mesin yang dikuasai pemiliknya.",
+  "Aturan internal tempat kerja adalah bentuk kekuasaan, bukan sekadar ketertiban netral.",
+  "Statistik output naik tidak sama dengan hidup pekerja membaik.",
+  "Bedakan alat dari keputusan sosial tentang pemakaiannya.",
+  "Peralihan teknologi yang lambat pun dapat menghasilkan kemelaratan kronis."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal). Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-38",
+ "paragraphs": [
+  {
+   "id": "KAP-38.01",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(152) \"Das große Übergewicht des fixen im Verhältnis zum zirkulierenden Kapital ... macht lange Arbeitszeit wünschenswert.\" Mit dem wachsenden Umfang der Maschinerie usw. \"wird der Antrieb zur Verlängerung der Arbeitszeit stärker, da dies das einzige Mittel ist, eine große Masse fixen Kapitals profitabel zu machen\". (l.c.p. 11-14.) \"Es gibt verschiedne Auslagen bei einer Fabrik, welche konstant bleiben, ob die Fabrik mehr oder weniger Zeit arbeite, z.B. Rente für die Baulichkeiten, lokale und allgemeine Steuern, Feuerversicherung, Arbeitslohn für verschiedne permanente Arbeiter. Verschlechtrung der Maschinerie nebst verschiednen andern Lasten, deren Proportion zum Profit im selben Verhältnis abnimmt, wie der Umfang der Produktion zunimmt.\" (\"Reports of the Insp. of Fact. for 31st Oct. 1862\", p. 19.)",
+   "indonesian": "(152) “Keunggulan besar kapital tetap dalam perbandingan terhadap kapital sirkulasi … membuat waktu kerja panjang diinginkan.” Dengan luas mesin yang tumbuh dan sebagainya “dorongan memperpanjang waktu kerja menjadi lebih kuat, karena ini satu-satunya sarana membuat massa besar kapital tetap menguntungkan”. (l.c. hlm. 11–14.) “Ada berbagai pengeluaran pada sebuah pabrik yang tetap konstan, entah pabrik bekerja lebih banyak atau lebih sedikit waktu, misalnya sewa bangunan, pajak lokal dan umum, asuransi kebakaran, upah kerja berbagai pekerja permanen. Kemerosotan mesin beserta berbagai beban lain, yang proporsinya terhadap keuntungan berkurang dalam perbandingan yang sama seperti luas produksi bertambah.” (“Reports of the Insp. of Fact. for 31st Oct. 1862”, hlm. 19.)"
+  },
+  {
+   "id": "KAP-38.02",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(153) Warum dieser immanente Widerspruch dem einzelnen Kapitalisten und daher auch der in seinen Anschauungen befangnen politischen Ökonomie nicht zum Bewußtsein kommt, wird man aus den ersten Abschnitten des Dritten Buchs ersehn.",
+   "indonesian": "(153) Mengapa kontradiksi imanen ini tidak sampai ke kesadaran kapitalis tersendiri dan karena itu juga ekonomi politik yang terperangkap dalam pandangannya, orang akan melihat dari bagian-bagian pertama Buku Ketiga."
+  },
+  {
+   "id": "KAP-38.03",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(154) Es ist eins der großen Verdienste Ricardos, die Maschinerie nicht nur als Produktionsmittel von Waren, sondern auch von \"redundant population\" begriffen zu haben.",
+   "indonesian": "(154) Adalah salah satu jasa besar Ricardo telah memahami mesin bukan hanya sebagai alat produksi komoditas, melainkan juga “redundant population” [populasi berlebih]."
+  },
+  {
+   "id": "KAP-38.04",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(155) F. Biese, \"Die Philosophie des Aristoteles\", Zweiter Band, Berlin 1842, p. 408.",
+   "indonesian": "(155) F. Biese, “Die Philosophie des Aristoteles”, Jilid Kedua, Berlin 1842, hlm. 408."
+  },
+  {
+   "id": "KAP-38.05",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(156) Ich gebe hier die Stolbergsche Übersetzung des Gedichts, weil es ganz so wie die früheren Zitate über Teilung der Arbeit den Gegensatz der antiken Anschauung zur modernen charakterisiert.",
+   "indonesian": "(156) Saya memberikan di sini terjemahan Stolberg atas puisi itu, karena puisi itu sepenuhnya seperti kutipan-kutipan terdahulu tentang pembagian kerja mencirikan kontras pandangan kuno terhadap pandangan modern."
+  },
+  {
+   "id": "KAP-38.06",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Schonet der mahlenden Hand, o Müllerinnen, und schlafet Sanft! es verkünde der Hahn euch den Morgen umsonst! Däo hat die Arbeit der Mädchen den Nymphen befohlen, Und itzt hüpfen sie leicht über die Räder dahin, Daß die erschütterten Achsen mit ihren Speichen sich wälzen, Und im Kreise die Last drehen des wälzenden Steins. Laßt uns Leben das Leben der Väter, und laßt uns der Gaben Arbeitslos uns freuen, welche die Göttin uns schenkt.\"",
+   "indonesian": "“Sayangilah tangan yang menggiling, wahai para penggiling perempuan, dan tidurlah dengan lembut! Biarlah ayam jantan mengumumkan pagi kepadamu dengan sia-sia! Deo telah memerintahkan kerja gadis-gadis kepada para nimfa, dan kini mereka melompat ringan melintasi roda-roda, sehingga poros-poros yang terguncang berputar dengan jari-jarinya, dan dalam lingkaran memutar beban batu yang bergulir. Marilah kita hidup kehidupan para ayah, dan marilah kita tanpa kerja bergembira atas anugerah yang diberikan dewi kepada kita.”"
+  },
+  {
+   "id": "KAP-38.07",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(\"Gedichte aus dem Griechischen übersetzt von Christian Graf zu Stolberg\", Hamburg 1782.)",
+   "indonesian": "(“Gedichte aus dem Griechischen übersetzt von Christian Graf zu Stolberg”, Hamburg 1782.)"
+  },
+  {
+   "id": "KAP-38.08",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(157) Es finden natürlich überhaupt Unterschiede in der Intensität der Arbeiten verschiedner Produktionszweige statt. Diese kompensieren sich, wie schon A. Smith gezeigt hat, zum Teil durch jeder Arbeitsart eigne Nebenumstände. Einwirkung auf die Arbeitszeit als Wertmaß findet aber auch hier nur statt, soweit intensive und extensive Größe sich als entgegengesetzte und einander ausschließende Ausdrücke desselben Arbeitsquantums darstellen.",
+   "indonesian": "(157) Tentu pada umumnya terdapat perbedaan intensitas kerja cabang-cabang produksi yang berbeda. Perbedaan ini mengompensasi diri, seperti sudah ditunjukkan A. Smith, sebagian melalui keadaan sampingan yang khas bagi setiap jenis kerja. Akan tetapi pengaruh atas waktu kerja sebagai ukuran nilai di sini juga hanya terjadi sejauh besar intensif dan ekstensif tampil sebagai ungkapan yang berlawanan dan saling meniadakan dari kuantum kerja yang sama."
+  },
+  {
+   "id": "KAP-38.09",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(158) Namentlich durch den Stücklohn, eine Form, die im sechsten Abschnitt entwickelt wird.",
+   "indonesian": "(158) Terutama melalui upah borongan, suatu bentuk yang dikembangkan dalam bagian keenam."
+  },
+  {
+   "id": "KAP-38.10",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(159) Siehe \"Reports of Insp. of Fact. for 31st Oct. 1865\".",
+   "indonesian": "(159) Lihat “Reports of Insp. of Fact. for 31st Oct. 1865”."
+  },
+  {
+   "id": "KAP-38.11",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(160) \"Reports of Insp. of Fact. for 1844 and the quarter ending 30th April 1845\", p. 20, 21.",
+   "indonesian": "(160) “Reports of Insp. of Fact. for 1844 and the quarter ending 30th April 1845”, hlm. 20, 21."
+  },
+  {
+   "id": "KAP-38.12",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(161) l.c.p. 19. Da der Stücklohn derselbe blieb, hing die Höhe des Wochenlohns vom Quantum des Produkts ab.",
+   "indonesian": "(161) l.c. hlm. 19. Karena upah borongan tetap sama, tinggi upah mingguan bergantung pada kuantum produk."
+  },
+  {
+   "id": "KAP-38.13",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(162) l.c.p. 20.",
+   "indonesian": "(162) l.c. hlm. 20."
+  },
+  {
+   "id": "KAP-38.14",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(163) l.c.p. 21. Das moralische Element spielte bedeutende Rolle in den oben erwähnten Experimenten. \"Wir\", erklärten die Arbeiter dem Fabrikinspektor, \"wir arbeiten munterer, wir denken ständig an die Belohnung, abends früher wegzukommen, und ein tatkräftiger und freudiger Geist durchdringt die ganze Fabrik, vom jüngsten Anstücker bis zum ältesten Arbeiter, und wir können einander viel bei der Arbeit helfen.\" (l.c.)",
+   "indonesian": "(163) l.c. hlm. 21. Unsur moral memainkan peran berarti dalam eksperimen-eksperimen yang disebut di atas. “Kami”, para pekerja menyatakan kepada inspektur pabrik, “kami bekerja lebih gembira, kami senantiasa memikirkan hadiah pulang lebih awal pada petang hari, dan roh yang giat dan riang meresapi seluruh pabrik, dari penyambung termuda sampai pekerja tertua, dan kami dapat banyak saling membantu dalam kerja.” (l.c.)"
+  },
+  {
+   "id": "KAP-38.15",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(164) John Fielden, l.c.p. 32.",
+   "indonesian": "(164) John Fielden, l.c. hlm. 32."
+  },
+  {
+   "id": "KAP-38.16",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(165) Lord Ashley, l.c.p. 6-9 passim.",
+   "indonesian": "(165) Lord Ashley, l.c. hlm. 6–9 passim."
+  },
+  {
+   "id": "KAP-38.17",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(166) \"Reports of Insp. of Fact. to 30th April 1845\", p. 20.",
+   "indonesian": "(166) “Reports of Insp. of Fact. to 30th April 1845”, hlm. 20."
+  },
+  {
+   "id": "KAP-38.18",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(167) l.c.p. 22.",
+   "indonesian": "(167) l.c. hlm. 22."
+  },
+  {
+   "id": "KAP-38.19",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(168) \"Reports of Insp. of Fact. for 31st Oct. 1862\", p. 62.",
+   "indonesian": "(168) “Reports of Insp. of Fact. for 31st Oct. 1862”, hlm. 62."
+  },
+  {
+   "id": "KAP-38.20",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(169) Dies hat sich geändert mit dem \"Parliamentary Return\" von 1862. Hier tritt die wirkliche Dampfpferdekraft der modernen Dampfmaschinen und Wasserräder an die Stelle der nominellen (s. Note 109a). Auch sind die Dublierspindeln nicht mehr zusammengeworfen mit den eigentlichen Spinnspindeln (wie in den \"Returns\" von 1839, 1850 und 1856); ferner ist für die Wollfabriken die Zahl der \"gigs\" hinzugefügt, Scheidung eingeführt zwischen Jute- und Hanffabriken einerseits, Flachsfabriken andrerseits, endlich zum ersten Mal die Strumpfwirkerei in den Bericht aufgenommen.",
+   "indonesian": "(169) Ini telah berubah dengan “Parliamentary Return” 1862. Di sini tenaga kuda uap nyata mesin uap modern dan kincir air menggantikan tenaga kuda nominal (lihat catatan 109a). Juga gelendong pengganda tidak lagi dicampuradukkan dengan gelendong pemintal yang sesungguhnya (seperti dalam “Returns” 1839, 1850, dan 1856); selanjutnya untuk pabrik wol jumlah “gigs” ditambahkan, pemisahan diperkenalkan antara pabrik yute dan rami di satu pihak, pabrik linen di pihak lain, akhirnya untuk pertama kali perajutan kaus kaki dimasukkan ke dalam laporan."
+  },
+  {
+   "id": "KAP-38.21",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(170) \"Reports of Insp. of Fact. for 31st Oct. 1856\", p. 14, 20.",
+   "indonesian": "(170) “Reports of Insp. of Fact. for 31st Oct. 1856”, hlm. 14, 20."
+  },
+  {
+   "id": "KAP-38.22",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(171) l.c.p. 14, 15.",
+   "indonesian": "(171) l.c. hlm. 14, 15."
+  },
+  {
+   "id": "KAP-38.23",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(172) l.c.p. 20.",
+   "indonesian": "(172) l.c. hlm. 20."
+  },
+  {
+   "id": "KAP-38.24",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(173) \"Reports etc. for 31st Oct. 1858\", p. 10. Vgl. \"Reports etc. for 30th April 1860\", p. 30 sqq.",
+   "indonesian": "(173) “Reports etc. for 31st Oct. 1858”, hlm. 10. Bandingkan “Reports etc. for 30th April 1860”, hlm. 30 dan seterusnya."
+  },
+  {
+   "id": "KAP-38.25",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(174) \"Reports of Insp. of Fact. for 31st Oct. 1862\", p. 100, 103, 129, 130.",
+   "indonesian": "(174) “Reports of Insp. of Fact. for 31st Oct. 1862”, hlm. 100, 103, 129, 130."
+  },
+  {
+   "id": "KAP-38.26",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(175) Mit dem modernen Dampfwebstuhl fabriziert ein Weber jetzt in 60 Stunden per Woche auf 2 Stühlen 26 Stück einer gewissen Art von bestimmter Länge und Breite, wovon er auf dem alten Dampfwebstuhl nur 4 fabrizieren konnte. Die Webkosten eines solchen Stücks waren schon Anfang der 1850er Jahre von 2 sh. 9 d. auf 51/8 d. gefallen.",
+   "indonesian": "(175) Dengan alat tenun uap modern seorang penenun kini dalam 60 jam per minggu pada 2 alat tenun memfabrikasi 26 potong jenis tertentu dengan panjang dan lebar tertentu, yang pada alat tenun uap lama hanya dapat difabrikasinya 4 potong. Biaya tenun potongan semacam itu sudah pada awal tahun 1850-an turun dari 2 sh. 9 d. menjadi 5 1/8 d."
+  },
+  {
+   "id": "KAP-38.27",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Zusatz zur 2. Ausgabe. \"Vor 30 Jahren\" (1841) \"verlangte man von einem Baumwollgarnspinner mit 3 Gehilfen nur die Überwachung eines Mulepaars mit 300 bis 324 Spindeln. Mit 5 Gehilfen hat er jetzt\" (Ende 1871) \"Mules zu überwachen, deren Spindelzahl 2.200 beträgt, und produziert mindestens siebenmal mehr Garn als 1841.\" (Alexander Redgrave, Fabrikinspektor, in \"Journal of the Soc. of Arts\", Jan. 5. 1872.)",
+   "indonesian": "Tambahan untuk edisi ke-2. “30 tahun yang lalu” (1841) “orang menuntut dari seorang pemintal benang kapas dengan 3 pembantu hanya pengawasan sepasang mule dengan 300 sampai 324 gelendong. Dengan 5 pembantu ia kini” (akhir 1871) “harus mengawasi mule yang jumlah gelendongnya 2.200, dan memproduksi setidaknya tujuh kali lebih banyak benang daripada 1841.” (Alexander Redgrave, inspektur pabrik, dalam “Journal of the Soc. of Arts”, 5 Jan. 1872.)"
+  },
+  {
+   "id": "KAP-38.28",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(176) \"Reports of Insp. of Fact. for 31st Oct. 1861\", p. 25, 26.",
+   "indonesian": "(176) “Reports of Insp. of Fact. for 31st Oct. 1861”, hlm. 25, 26."
+  },
+  {
+   "id": "KAP-38.29",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(177) Die Achtstundenagitation hat jetzt (1867) in Lancashire unter den Fabrikarbeitern begonnen.",
+   "indonesian": "(177) Agitasi delapan jam kini (1867) telah mulai di Lancashire di kalangan pekerja pabrik."
+  },
+  {
+   "id": "KAP-38.30",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(178) Folgende wenige Zahlen zeigen den Fortschritt der eigentlichen \"Factories\" im U[nited] Kingd[om] seit 1848:",
+   "indonesian": "(178) Beberapa angka berikut menunjukkan kemajuan “Factories” yang sesungguhnya di Kerajaan Bersatu sejak 1848:"
+  },
+  {
+   "id": "KAP-38.31",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Export: Quantität",
+   "indonesian": "Ekspor: Kuantitas"
+  },
+  {
+   "id": "KAP-38.32",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "1848\t1851\t1860\t1865 Baumwollfabrik Baumwollgarn (Pfd.)\t135.831.162\t143.966.106\t197.343.655\t103.751.455 Nähgarn (Pfd.)\t\t4.392.176\t6.297.554\t4.648.611 Baumwollgewebe (Yds.)\t1.091.373.930\t1.543.161.789\t2.776.218.427\t2.015.237.851 Flachs- und Hanffabrik Garn (Pfd.)\t11.722.182\t18.841.326\t31.210.612\t36.777.334 Gewebe (Yds.)\t88.901.519\t129.106.753\t143.996.773\t247.012.329 Seidenfabrik Kettengarn, Twist, Garn (Pfd.)\t(1846) 466.825\t462.513\t897.402\t812.589 Gewebe(Yds.)\t(Pfd.) 1.181.455\t(Pfd.) 1.307.293\t2.869.837 Wollfabrik Wollen- u. Worsted-Garn (Pfd.)\t14.670.880\t27.533.968\t31.669.267 Gewebe(Yds.)\t151.231.153\t190.371.537\t278.837.418",
+   "indonesian": "1848\t1851\t1860\t1865 Pabrik kapas Benang kapas (pon)\t135.831.162\t143.966.106\t197.343.655\t103.751.455 Benang jahit (pon)\t\t4.392.176\t6.297.554\t4.648.611 Kain kapas (yard)\t1.091.373.930\t1.543.161.789\t2.776.218.427\t2.015.237.851 Pabrik linen dan rami Benang (pon)\t11.722.182\t18.841.326\t31.210.612\t36.777.334 Kain (yard)\t88.901.519\t129.106.753\t143.996.773\t247.012.329 Pabrik sutra Benang lungsi, twist, benang (pon)\t(1846) 466.825\t462.513\t897.402\t812.589 Kain (yard)\t(pon) 1.181.455\t(pon) 1.307.293\t2.869.837 Pabrik wol Benang wol dan worsted (pon)\t14.670.880\t27.533.968\t31.669.267 Kain (yard)\t151.231.153\t190.371.537\t278.837.418"
+  },
+  {
+   "id": "KAP-38.33",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Export: Wert (in Pfd.St.)",
+   "indonesian": "Ekspor: Nilai (dalam pound sterling)"
+  },
+  {
+   "id": "KAP-38.34",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "1848\t1851\t1860\t1865 Baumwollfabrik Baumwollgarn (Pfd.)\t5.927.831\t6.634.026\t9.870.875\t10.351.049 Baumwollgewebe\t16753369\t23.454.810\t42.141.505\t46.903.796 Flachs- und Hanffabrik Garn\t493.449\t951.426\t1.801.272\t2.505.497 Gewebe\t1.802.789\t4.107.396\t4.804.803\t9.155.358 Seidenfabrik Kettengarn, Twist, Garn\t77.789\t196.380\t826.107\t768.064 Gewebe\t1.130.398\t1.587.303\t1.409.221 Wollfabrik Wollen- u. Worsted-Garn\t776.975\t1.484.544\t3.843.450\t5.424.047 Gewebe\t5.733.828\t8.377.183\t12.156.998\t20.102.259",
+   "indonesian": "1848\t1851\t1860\t1865 Pabrik kapas Benang kapas (pon)\t5.927.831\t6.634.026\t9.870.875\t10.351.049 Kain kapas\t16753369\t23.454.810\t42.141.505\t46.903.796 Pabrik linen dan rami Benang\t493.449\t951.426\t1.801.272\t2.505.497 Kain\t1.802.789\t4.107.396\t4.804.803\t9.155.358 Pabrik sutra Benang lungsi, twist, benang\t77.789\t196.380\t826.107\t768.064 Kain\t1.130.398\t1.587.303\t1.409.221 Pabrik wol Benang wol dan worsted\t776.975\t1.484.544\t3.843.450\t5.424.047 Kain\t5.733.828\t8.377.183\t12.156.998\t20.102.259"
+  },
+  {
+   "id": "KAP-38.35",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "(Sieh die Blaubücher: \"Statistical Abstract for the U. Kingd.\", Nr. 8 und Nr. 13, Lond. 1861 und 1866.) In Lancashire vermehrten sich die Fabriken zwischen 1839 und 1850 nur um 4%, zwischen 1850 und 1856 um 19%, zwischen 1856 und 1862 um 33%, während in beiden elfjährigen Perioden die Zahl der beschäftigten Personen absolut zunahm, relativ fiel. Cf. \"Reports of Fact. for 31st Oct. 1862\", p. 63. In Lancashire herrscht die Baumwollfabrik vor. Welchen proportionellen Raum sie aber in der Fabrikation von Garn und Gewerbe überhaupt einnimmt, sieht man daraus, daß auf sie allein von allen derartigen Fabriken in England, Wales, Schottland und Irland 45,2% fallen, von allen Spindeln 83,3%, von allen Dampfwebstühlen 81,4%, von aller sie bewegenden Dampfpferdekraft 72,6% und von der Gesamtzahl der beschäftigten Personen 58,2%. (l.c.p. 62, 73.)",
+   "indonesian": "(Lihat buku-buku biru: “Statistical Abstract for the U. Kingd.”, No. 8 dan No. 13, London 1861 dan 1866.) Di Lancashire pabrik-pabrik antara 1839 dan 1850 hanya bertambah 4%, antara 1850 dan 1856 19%, antara 1856 dan 1862 33%, sedangkan dalam kedua periode sebelas tahun itu jumlah orang yang dipekerjakan secara absolut bertambah, secara relatif turun. Bandingkan “Reports of Fact. for 31st Oct. 1862”, hlm. 63. Di Lancashire pabrik kapas berkuasa. Akan tetapi ruang proporsional apa yang ditempatinya dalam fabrikasi benang dan kain pada umumnya terlihat dari bahwa padanya sendiri dari semua pabrik semacam itu di Inggris, Wales, Skotlandia, dan Irlandia jatuh 45,2%, dari semua gelendong 83,3%, dari semua alat tenun uap 81,4%, dari semua tenaga kuda uap yang menggerakkannya 72,6% dan dari jumlah total orang yang dipekerjakan 58,2%. (l.c. hlm. 62, 73.)"
+  },
+  {
+   "id": "KAP-38.36",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "DREIZEHNTES KAPITEL. TEIL II (ABSCHNITT 4 BIS 7) MASCHINERIE UND GROSSE INDUSTRIE",
+   "indonesian": "BAB KETIGA BELAS. BAGIAN II (SEKSI 4 SAMPAI 7) MESIN DAN INDUSTRI BESAR"
+  },
+  {
+   "id": "KAP-38.37",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "4. DIE FABRIK",
+   "indonesian": "4. PABRIK"
+  },
+  {
+   "id": "KAP-38.38",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Wir betrachteten im Beginn dieses Kapitels den Leib der Fabrik, die Gliedrung des Maschinensystems. Wir sahen dann, wie die Maschinerie das menschliche Exploitationsmaterial des Kapitals vermehrt durch Aneignung der Weiber- und Kinderarbeit, wie sie die ganze Lebenszeit des Arbeiters konfisziert durch maßlose Ausdehnung des Arbeitstags und wie ihr Fortschritt, der ein ungeheuer wachsendes Produkt in stets kürzrer Zeit zu liefern erlaubt, endlich als systematisches Mittel dient, in jedem Zeitmoment mehr Arbeit flüssig zu machen oder die Arbeitskraft stets intensiver auszubeuten. Wir wenden uns nun zum Fabrikganzen, und zwar in seiner ausgebildetsten Gestalt.",
+   "indonesian": "Pada awal bab ini kita meninjau tubuh pabrik, persendian sistem mesin. Kemudian kita melihat bagaimana mesin menambah bahan eksploitasi manusiawi kapital melalui pengambilalihan kerja perempuan dan anak, bagaimana ia menyita seluruh waktu hidup pekerja melalui perluasan hari kerja tanpa ukuran dan bagaimana kemajuannya, yang memungkinkan memberikan produk yang tumbuh sangat besar dalam waktu yang selalu lebih pendek, akhirnya berfungsi sebagai sarana sistematis untuk mencairkan lebih banyak kerja dalam setiap momen waktu atau mengeksploitasi tenaga kerja selalu lebih intensif. Kini kita beralih kepada keseluruhan pabrik, yakni dalam wujudnya yang paling terbentuk."
+  },
+  {
+   "id": "KAP-38.39",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Dr. Ure, der Pindar der automatischen Fabrik, beschreibt sie einerseits als",
+   "indonesian": "Dr. Ure, Pindaros pabrik otomat, menggambarkannya di satu pihak sebagai"
+  },
+  {
+   "id": "KAP-38.40",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Kooperation verschiedner Klassen von Arbeitern, erwachsnen und nicht erwachsnen, die mit Gewandtheit und Fleiß ein System produktiver Maschinerie überwachen, das ununterbrochen durch eine Zentralkraft (den ersten Motor) in Tätigkeit gesetzt wird\",",
+   "indonesian": "“kooperasi berbagai kelas pekerja, dewasa dan belum dewasa, yang dengan kecakapan dan ketekunan mengawasi sistem mesin produktif yang tanpa henti digerakkan oleh kekuatan sentral (motor pertama)”,"
+  },
+  {
+   "id": "KAP-38.41",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "andrerseits als",
+   "indonesian": "di pihak lain sebagai"
+  },
+  {
+   "id": "KAP-38.42",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"einen ungeheuren Automaten, zusammengesetzt aus zahllosen mechanischen und selbstbewußten Organen, die im Einverständnis und ohne Unterbrechung wirken, um einen und denselben Gegenstand zu produzieren, so daß alle diese Organe einer Bewegungskraft untergeordnet sind, die sich von selbst bewegt\".",
+   "indonesian": "“suatu otomat raksasa, tersusun dari organ-organ mekanis dan sadar diri yang tak terhitung, yang bekerja dalam kesepahaman dan tanpa interupsi untuk memproduksi benda yang satu dan sama, sehingga semua organ ini tunduk kepada kekuatan gerak yang bergerak dari dirinya sendiri”."
+  },
+  {
+   "id": "KAP-38.43",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Diese beiden Ausdrücke sind keineswegs identisch. In dem einen erscheint der kombinierte Gesamtarbeiter oder gesellschaftliche Arbeitskörper als übergreifendes Subjekt und der mechanische Automat als Objekt; in dem andren ist der Automat selbst das Subjekt, und die Arbeiter sind nur als bewußte Organe seinen bewußtlosen Organen beigeordnet und mit denselben der zentralen Bewegungskraft untergeordnet. Der erstere Ausdruck gilt von jeder möglichen Anwendung der Maschinerie im großen, der andre charakterisiert ihre kapitalistische Anwendung und daher das moderne Fabriksystem. Ure liebt es daher auch, die Zentralmaschine, von der die Bewegung ausgeht, nicht nur als Automat, sondern als Autokrat darzustellen.",
+   "indonesian": "Kedua ungkapan ini sama sekali tidak identik. Dalam yang satu pekerja total gabungan atau tubuh kerja sosial tampil sebagai subjek yang melingkupi dan otomat mekanis sebagai objek; dalam yang lain otomat itu sendiri subjek, dan para pekerja hanya sebagai organ sadar dikoordinasikan kepada organ-organnya yang tak sadar dan bersama organ-organ itu tunduk kepada kekuatan gerak sentral. Ungkapan pertama berlaku bagi setiap penerapan mesin dalam skala besar yang mungkin, yang lain mencirikan penerapan kapitalisnya dan karena itu sistem pabrik modern. Karena itu Ure juga senang menggambarkan mesin sentral, yang darinya gerak berangkat, bukan hanya sebagai otomat, melainkan sebagai otokrat."
+  },
+  {
+   "id": "KAP-38.44",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"In diesen großen Werkstätten versammelt die wohltätige Macht des Dampfes ihre Myriaden von Untertanen um sich.\"(179)",
+   "indonesian": "“Dalam bengkel-bengkel besar ini kekuasaan uap yang baik hati mengumpulkan miriad kawulanya di sekelilingnya.”(179)"
+  },
+  {
+   "id": "KAP-38.45",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Mit dem Arbeitswerkzeug geht auch die Virtuosität in seiner Führung vom Arbeiter auf die Maschine über. Die Leistungsfähigkeit des Werkzeugs ist emanzipiert von den persönlichen Schranken menschlicher Arbeitskraft. Damit ist die technische Grundlage aufgehoben, worauf die Teilung der Arbeit in der Manufaktur beruht. An die Stelle der sie charakterisierenden Hierarchie der spezialisierten Arbeiter tritt daher in der automatischen Fabrik die Tendenz der Gleichmachung oder Nivellierung der Arbeiten, welche die Gehilfen der Maschinerie zu verrichten haben (180), an die Stelle der künstlich erzeugten Unterschiede der Teilarbeiter treten vorwiegend die natürlichen Unterschiede des Alters und Geschlechts.",
+   "indonesian": "Bersama alat kerja, virtuositas dalam memimpinnya juga berpindah dari pekerja kepada mesin. Daya kerja alat dibebaskan dari batas pribadi tenaga kerja manusia. Dengan itu dasar teknis tempat pembagian kerja dalam manufaktur bertumpu terhapus. Karena itu menggantikan hierarki pekerja terspesialisasi yang mencirikannya, dalam pabrik otomat tampil kecenderungan penyamaan atau perataan kerja yang harus dikerjakan para pembantu mesin(180), menggantikan perbedaan pekerja sebagian yang diciptakan secara artifisial tampil terutama perbedaan alamiah umur dan jenis kelamin."
+  },
+  {
+   "id": "KAP-38.46",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Soweit in der automatischen Fabrik die Teilung der Arbeit wiedererscheint, ist sie zunächst Verteilung von Arbeitern unter die spezialisierten Maschinen und von Arbeitermassen, die jedoch keine gegliederten Gruppen bilden, unter die verschiednen Departements der Fabrik, wo sie an nebeneinander gereihten gleichartigen Werkzeugmaschinen arbeiten, also nur einfache Kooperation unter ihnen stattfindet. Die gegliederte Gruppe der Manufaktur ist ersetzt durch den Zusammenhang des Hauptarbeiters mit wenigen Gehilfen. Die wesentliche Scheidung ist die von Arbeitern, die wirklich an den Werkzeugmaschinen beschäftigt sind (es kommen hiezu einige Arbeiter zur Bewachung, resp. Füttrung der Bewegungsmaschine), und von bloßen Handlangern (fast ausschließlich Kinder) dieser Maschinenarbeiter. Zu den Handlangern zählen mehr oder minder alle \"Feeders\" (die den Maschinen bloß Arbeitsstoff darreichen). Neben diese Hauptklassen tritt ein numerisch unbedeutendes Personal, das mit der Kontrolle der gesamten Maschinerie und ihrer beständigen Reparatur beschäftigt ist, wie Ingenieure, Mechaniker, Schreiner usw. Es ist eine höhere, teils wissenschaftlich gebildete, teils handwerksmäßige Arbeiterklasse, außerhalb des Kreises der Fabrikarbeiter und ihnen nur aggregiert.(181) Diese Teilung der Arbeit ist rein technisch.",
+   "indonesian": "Sejauh dalam pabrik otomat pembagian kerja tampil kembali, ia pertama-tama adalah distribusi pekerja di antara mesin-mesin terspesialisasi dan massa pekerja, yang toh tidak membentuk kelompok berpersendian, di antara berbagai departemen pabrik, tempat mereka bekerja pada mesin perkakas sejenis yang berderet berdampingan, jadi hanya kooperasi sederhana di antara mereka yang terjadi. Kelompok berpersendian manufaktur diganti oleh hubungan pekerja utama dengan sedikit pembantu. Pemisahan esensial adalah pemisahan pekerja yang sungguh dipekerjakan pada mesin perkakas (ditambah beberapa pekerja untuk menjaga, atau memberi makan, mesin gerak) dan kuli belaka (hampir semata-mata anak-anak) dari pekerja mesin ini. Kepada para kuli terhitung lebih kurang semua “Feeders” (yang hanya menyajikan bahan kerja kepada mesin). Di samping kelas-kelas utama ini tampil personalia yang secara numerik tak berarti, yang sibuk dengan kontrol seluruh mesin dan perbaikannya yang tetap, seperti insinyur, mekanik, tukang kayu, dan sebagainya. Ini adalah kelas pekerja yang lebih tinggi, sebagian terdidik ilmiah, sebagian bersifat kerajinan, di luar lingkaran pekerja pabrik dan hanya teragregasi kepada mereka.(181) Pembagian kerja ini murni teknis."
+  },
+  {
+   "id": "KAP-38.47",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Alle Arbeit an der Maschine erfordert frühzeitige Anlernung des Arbeiters, damit er seine eigne Bewegung der gleichförmig kontinuierlichen Bewegung eines Automaten anpassen lerne. Soweit die Gesamtmaschinerie selbst ein System mannigfacher, gleichzeitig wirkender und kombinierter Maschinen bildet, erfordert auch die auf ihr beruhende Kooperation eine Verteilung verschiedenartiger Arbeitergruppen unter die verschiedenartigen Maschinen. Aber der Maschinenbetrieb hebt die Notwendigkeit auf, diese Verteilung manufakturmäßig zu befestigen durch fortwährende Aneignung derselben Arbeiter an dieselbe Funktion.(182) Da die Gesamtbewegung der Fabrik nicht vom Arbeiter ausgeht, sondern von der Maschine, kann fortwährender Personenwechsel stattfinden ohne Unterbrechung des Arbeitsprozesses. Den schlagendsten Beweis hierzu liefert das während der englischen Fabrikantenrevolte von 1848-1850 ins Werk gesetzte Relaissystem. Die Geschwindigkeit endlich, womit die Arbeit an der Maschine im jugendlichen Alter erlernt wird, beseitigt ebenso die Notwendigkeit, eine besondre Klasse Arbeiter ausschließlich zu Maschinenarbeitern heranzuziehn.(183) Die Dienste der bloßen Handlanger aber sind in der Fabrik teils durch Maschinen ersetzbar (184), teils erlauben sie wegen ihrer völligen Einfachheit raschen und beständigen Wechsel der mit dieser Plackerei belasteten Personen.",
+   "indonesian": "Semua kerja pada mesin menuntut pelatihan dini pekerja, agar ia belajar menyesuaikan geraknya sendiri dengan gerak otomat yang seragam kontinu. Sejauh mesin total itu sendiri membentuk sistem mesin beraneka ragam yang bekerja serentak dan tergabung, kooperasi yang bertumpu padanya juga menuntut distribusi kelompok pekerja yang berbeda jenis di antara mesin yang berbeda jenis. Akan tetapi operasi mesin menghapus keharusan mengukuhkan distribusi ini secara manufaktur melalui pengambilalihan tetap pekerja yang sama kepada fungsi yang sama.(182) Karena gerak total pabrik tidak berangkat dari pekerja, melainkan dari mesin, pergantian orang yang terus-menerus dapat terjadi tanpa interupsi proses kerja. Bukti paling mencolok untuk itu diberikan sistem relay yang dilaksanakan selama pemberontakan pabrikan Inggris 1848–1850. Akhirnya kecepatan kerja pada mesin dipelajari pada umur muda sama-sama menghapus keharusan mendidik kelas pekerja khusus semata-mata menjadi pekerja mesin.(183) Akan tetapi jasa kuli belaka dalam pabrik sebagian dapat diganti mesin(184), sebagian, karena kesederhanaannya yang sempurna, memungkinkan pergantian cepat dan tetap orang-orang yang dibebani pekerjaan berat ini."
+  },
+  {
+   "id": "KAP-38.48",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Obgleich nun die Maschinerie das alte System der Teilung der Arbeit technisch über den Haufen wirft, schleppt es sich zunächst als Tradition der Manufaktur gewohnheitsmäßig in der Fabrik fort, um dann systematisch vom Kapital als Exploitationsmittel der Arbeitskraft in noch ekelhaftrer Form reproduziert und befestigt zu werden. Aus der lebenslangen Spezialität, ein Teilwerkzeug zu führen, wird die lebenslange Spezialität, einer Teilmaschine zu dienen. Die Maschinerie wird mißbraucht, um den Arbeiter selbst von Kindesbeinen in den Teil einer Teilmaschine zu verwandeln.(185) Nicht nur werden so die zu seiner eignen Reproduktion nötigen Kosten bedeutend vermindert, sondern zugleich seine hilflose Abhängigkeit vom Fabrikganzen, also vom Kapitalisten, vollendet. Hier wie überall muß man unterscheiden zwischen der größren Produktivität, die der Entwicklung des gesellschaftlichen Produktionsprozesses, und der größren Produktivität, die seiner kapitalistischen Ausbeutung geschuldet ist.",
+   "indonesian": "Meskipun kini mesin secara teknis menjungkirbalikkan sistem lama pembagian kerja, sistem itu pertama-tama menyeret diri sebagai tradisi manufaktur secara kebiasaan terus dalam pabrik, untuk kemudian secara sistematis direproduksi dan dikukuhkan kapital sebagai sarana eksploitasi tenaga kerja dalam bentuk yang masih lebih menjijikkan. Dari spesialitas seumur hidup memimpin alat sebagian menjadi spesialitas seumur hidup melayani mesin sebagian. Mesin disalahgunakan untuk mengubah pekerja itu sendiri sejak kanak-kanak menjadi bagian dari mesin sebagian.(185) Bukan hanya dengan demikian biaya yang perlu untuk reproduksinya sendiri sangat dikurangi, melainkan sekaligus ketergantungannya yang tak berdaya pada keseluruhan pabrik, jadi pada kapitalis, disempurnakan. Di sini seperti di mana-mana orang harus membedakan antara produktivitas yang lebih besar yang terutang pada perkembangan proses produksi sosial, dan produktivitas yang lebih besar yang terutang pada eksploitasi kapitalisnya."
+  },
+  {
+   "id": "KAP-38.49",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "In Manufaktur und Handwerk bedient sich der Arbeiter des Werkzeugs, in der Fabrik dient er der Maschine. Dort geht von ihm die Bewegung des Arbeitsmittels aus, dessen Bewegung er hier zu folgen hat. In der Manufaktur bilden die Arbeiter Glieder eines lebendigen Mechanismus. In der Fabrik existiert ein toter Mechanismus unabhängig von ihnen, und sie werden ihm als lebendige Anhängsel einverleibt.",
+   "indonesian": "Dalam manufaktur dan kerajinan pekerja memakai alat, dalam pabrik ia melayani mesin. Di sana gerak alat kerja berangkat darinya, yang geraknya di sini harus diikutinya. Dalam manufaktur para pekerja membentuk anggota mekanisme hidup. Dalam pabrik terdapat mekanisme mati yang mandiri dari mereka, dan mereka dimasukkan kepadanya sebagai embel-embel hidup."
+  },
+  {
+   "id": "KAP-38.50",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Der trübselige Schlendrian einer endlosen Arbeitsqual, worin derselbe mechanische Prozeß immer wieder durchgemacht wird, gleicht der Arbeit des Sisyphus; die Last der Arbeit, gleich dem Felsen, fällt immer wieder auf den abgematteten Arbeiter zurück.\"(186)",
+   "indonesian": "“Kelambanan menyedihkan siksaan kerja tanpa akhir, tempat proses mekanis yang sama selalu dilalui kembali, menyerupai kerja Sisyphus; beban kerja, seperti batu karang, selalu jatuh kembali menimpa pekerja yang kelelahan.”(186)"
+  },
+  {
+   "id": "KAP-38.51",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Während die Maschinenarbeit das Nervensystem aufs äußerste angreift, unterdrückt sie das vielseitige Spiel der Muskeln und konfisziert alle freie körperliche und geistige Tätigkeit.(187) Selbst die Erleichterung der Arbeit wird zum Mittel der Tortur, indem die Maschine nicht den Arbeiter von der Arbeit befreit, sondern seine Arbeit vom Inhalt. Aller kapitalistischen Produktion, soweit sie nicht nur Arbeitsprozeß, sondern zugleich Verwertungsprozeß des Kapitals, ist es gemeinsam, daß nicht der Arbeiter die Arbeitsbedingung, sondern umgekehrt die Arbeitsbedingung den Arbeiter anwendet, aber erst mit der Maschinerie erhält diese Verkehrung technisch handgreifliche Wirklichkeit. Durch seine Verwandlung in einen Automaten tritt das Arbeitsmittel während des Arbeitsprozesses selbst dem Arbeiter als Kapital gegenüber, als tote Arbeit, welche die lebendige Arbeitskraft beherrscht und aussaugt. Die Scheidung der geistigen Potenzen des Produktionsprozesses von der Handarbeit und die Verwandlung derselben in Mächte des Kapitals über die Arbeit vollendet sich, wie bereits früher angedeutet, in der auf Grundlage der Maschinerie aufgebauten großen Industrie. Das Detailgeschick des individuellen, entleerten Maschinenarbeiters verschwindet als ein winzig Nebending vor der Wissenschaft, den ungeheuren Naturkräften und der gesellschaftlichen Massenarbeit, die im Maschinensystem verkörpert sind und mit ihm die Macht des \"Meisters\" (master) bilden. Dieser Meister, in dessen Hirn die Maschinerie und sein Monopol an derselben unzertrennlich verwachsen sind, ruft daher in Kollisionsfällen den \"Händen\" verächtlich zu:",
+   "indonesian": "Sementara kerja mesin menyerang sistem saraf sehabis-habisnya, ia menekan permainan otot yang beraneka ragam dan menyita semua aktivitas tubuh dan roh yang bebas.(187) Bahkan keringanan kerja menjadi sarana siksaan, karena mesin tidak membebaskan pekerja dari kerja, melainkan kerjanya dari isi. Bagi semua produksi kapitalis, sejauh ia bukan hanya proses kerja, melainkan sekaligus proses valorisasi kapital, bersama adalah bahwa bukan pekerja yang memakai kondisi kerja, melainkan sebaliknya kondisi kerja memakai pekerja, tetapi baru dengan mesin pembalikan ini memperoleh kenyataan teknis yang dapat diraba. Melalui pengubahannya menjadi otomat, alat kerja selama proses kerja itu sendiri berhadapan dengan pekerja sebagai kapital, sebagai kerja mati yang menguasai dan mengisap tenaga kerja hidup. Pemisahan potensi rohani proses produksi dari kerja tangan dan pengubahannya menjadi kekuasaan kapital atas kerja disempurnakan, seperti sudah disinggung sebelumnya, dalam industri besar yang dibangun atas dasar mesin. Kecakapan detail pekerja mesin individual yang dikosongkan lenyap sebagai hal sampingan kerdil di hadapan ilmu, kekuatan alam raksasa, dan kerja massa sosial yang terkandung dalam sistem mesin dan bersama sistem itu membentuk kekuasaan “tuan” (master). Tuan ini, yang dalam otaknya mesin dan monopolinya atas mesin tumbuh tak terpisahkan, karena itu dalam kasus bentrokan berseru meremehkan kepada “tangan-tangan” itu:"
+  },
+  {
+   "id": "KAP-38.52",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Die Fabrikarbeiter sollten in heilsamer Erinnrung halten, daß ihre Arbeit in der Tat eine sehr niedrige Sorte geschickter Arbeit ist; daß keine leichter aneigenbar und in Anbetracht ihrer Qualität besser belohnt ist, daß keine durch kurze Unterweisung des mindest Erfahrnen in so kurzer Zeit und in solchem Überfluß zugeführt werden kann. Des Meisters Maschinerie spielt in der Tat eine viel wichtigere Rolle in dem Geschäfte der Produktion als die Arbeit und das Geschick des Arbeiters, die eine Erziehung von 6 Monaten lehren und jeder Bauernknecht lernen kann.\"(188)",
+   "indonesian": "“Para pekerja pabrik hendaknya menyimpan dalam ingatan yang menyehatkan bahwa kerja mereka sesungguhnya jenis kerja terampil yang sangat rendah; bahwa tidak ada yang lebih mudah diperoleh dan, mengingat mutunya, dibayar lebih baik, bahwa tidak ada yang melalui pengajaran singkat orang yang paling tak berpengalaman dapat disuplai dalam waktu begitu singkat dan dalam kelimpahan sedemikian. Mesin tuan sesungguhnya memainkan peran jauh lebih penting dalam urusan produksi daripada kerja dan kecakapan pekerja, yang dapat diajarkan pendidikan 6 bulan dan dipelajari setiap bujang petani.”(188)"
+  },
+  {
+   "id": "KAP-38.53",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Die technische Unterordnung des Arbeiters unter den gleichförmigen Gang des Arbeitsmittels und die eigentümliche Zusammensetzung des Arbeitskörpers aus Individuen beider Geschlechter und verschiedenster Altersstufen schaffen eine kasernenmäßige Disziplin, die sich zum vollständigen Fabrikregime ausbildet und die schon früher erwähnte Arbeit der Oberaufsicht, also zugleich die Teilung der Arbeiter in Handarbeiter und Arbeitsaufseher, in gemeine Industriesoldaten und Industrieunteroffiziere, völlig entwickelt.",
+   "indonesian": "Penundukan teknis pekerja di bawah jalannya alat kerja yang seragam dan susunan khas tubuh kerja dari individu kedua jenis kelamin dan tingkat umur paling beragam menciptakan disiplin seperti barak, yang terbentuk menjadi rezim pabrik sempurna dan mengembangkan sepenuhnya kerja pengawasan yang sudah disebut sebelumnya, jadi sekaligus pembagian pekerja menjadi pekerja tangan dan pengawas kerja, menjadi prajurit industri biasa dan bintara industri."
+  },
+  {
+   "id": "KAP-38.54",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Die Hauptschwierigkeit in der automatischen Fabrik bestand in der notwendigen Disziplin, um die Menschen auf ihre unregelmäßigen Gewohnheiten in der Arbeit verzichten zu machen und sie zu identifizieren mit der unveränderlichen Regelmäßigkeit des großen Automaten. Aber einen den Bedürfnissen und der Geschwindigkeit des automatischen Systems entsprechenden Disziplinarkodex zu erfinden und mit Erfolg auszuführen war ein Unternehmen, des Herkules würdig, das ist das edle Werk Arkwrights! Selbst heutzutage, wo das System in seiner ganzen Vollendung organisiert ist, ist es fast unmöglich, unter den Arbeitern, die das Alter der Mannbarkeit zurückgelegt haben, nützliche Gehilfen für das automatische System zu finden.\"(189)",
+   "indonesian": "“Kesulitan utama dalam pabrik otomat terdiri dalam disiplin yang perlu untuk membuat manusia melepaskan kebiasaan tak teraturnya dalam kerja dan mengidentifikasikan mereka dengan keteraturan tak berubah otomat besar. Akan tetapi menemukan kodeks disiplin yang sesuai dengan kebutuhan dan kecepatan sistem otomat dan melaksanakannya dengan berhasil adalah perusahaan yang layak bagi Herkules, itulah karya mulia Arkwright! Bahkan dewasa ini, ketika sistem terorganisasi dalam kesempurnaannya yang utuh, hampir mustahil menemukan, di kalangan pekerja yang telah melewati umur akil balig, pembantu yang berguna bagi sistem otomat.”(189)"
+  },
+  {
+   "id": "KAP-38.55",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Der Fabrikkodex, worin das Kapital seine Autokratie über seine Arbeiter, ohne die sonst vom Bürgertum so beliebte Teilung der Gewalten und das noch beliebtere Repräsentativsystem, privatgesetzlich und eigenherrlich formuliert, ist nur die kapitalistische Karikatur der gesellschaftlichen Reglung des Arbeitsprozesses, welche nötig wird mit der Kooperation auf großer Stufenleiter und der Anwendung gemeinsamer Arbeitsmittel, namentlich der Maschinerie. An die Stelle der Peitsche des Sklaventreibers tritt das Strafbuch des Aufsehers. Alle Strafen lösen sich natürlich auf in Geldstrafen und Lohnabzüge, und der gesetzgeberische Scharfsinn der Fabrik-Lykurge macht ihnen die Verletzung ihrer Gesetze womöglich noch einbringlicher als deren Befolgung.(190)",
+   "indonesian": "Kodeks pabrik, tempat kapital merumuskan otokrasinya atas pekerjanya, tanpa pembagian kekuasaan yang selain itu begitu disukai borjuasi dan sistem perwakilan yang masih lebih disukai, secara undang-undang privat dan sewenang-wenang sendiri, hanyalah karikatur kapitalis pengaturan sosial proses kerja, yang menjadi perlu dengan kooperasi dalam skala besar dan penerapan alat kerja bersama, terutama mesin. Menggantikan cambuk pengemudi budak tampil buku hukuman pengawas. Semua hukuman tentu terlarut menjadi denda uang dan potongan upah, dan ketajaman legislatif para Lykurgos pabrik membuat pelanggaran undang-undang mereka bagi pekerja, jika mungkin, masih lebih menguntungkan daripada pematuhannya.(190)"
+  },
+  {
+   "id": "KAP-38.56",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Wir deuten nur hin auf die materiellen Bedingungen, unter denen die Fabrikarbeit verrichtet wird. Alle Sinnesorgane werden gleichmäßig verletzt durch die künstlich gesteigerte Temperatur, die mit Abfällen des Rohmaterials geschwängerte Atmosphäre, den betäubenden Lärm usw., abgesehn von der Lebensgefahr unter dicht gehäufter Maschinerie, die mit der Regelmäßigkeit der Jahreszeiten ihre industriellen Schlachtbulletins produziert.(190a) Die Ökonomisierung der gesellschaftlichen Produktionsmittel, erst im Fabriksystem treibhausmäßig gereift, wird in der Hand des Kapitals zugleich zum systematischen Raub an den Lebensbedingungen des Arbeiters während der Arbeit, an Raum, Luft, Licht, und an persönlichen Schutzmitteln wider lebensgefährliche oder gesundheitswidrige Umstände des Produktionsprozesses, von Vorrichtungen zur Bequemlichkeit des Arbeiters gar nicht zu sprechen.(191) Nennt Fourier mit Unrecht die Fabriken \"gemilderte Bagnos\"(192)?",
+   "indonesian": "Kami hanya menunjuk kondisi material tempat kerja pabrik dikerjakan. Semua organ indra sama-sama dilukai oleh temperatur yang ditingkatkan secara artifisial, atmosfer yang mengandung limbah bahan mentah, kebisingan yang memekakkan, dan sebagainya, terlepas dari bahaya hidup di bawah mesin yang bertumpuk rapat, yang dengan keteraturan musim menghasilkan buletin pertempuran industrinya.(190a) Penghematan alat produksi sosial, yang baru matang seperti rumah kaca dalam sistem pabrik, di tangan kapital sekaligus menjadi perampokan sistematis atas kondisi hidup pekerja selama kerja, atas ruang, udara, cahaya, dan atas sarana perlindungan pribadi melawan keadaan proses produksi yang membahayakan hidup atau merugikan kesehatan, belum lagi perangkat untuk kenyamanan pekerja.(191) Apakah Fourier secara tidak adil menyebut pabrik-pabrik “bagno yang dilunakkan”(192)?"
+  },
+  {
+   "id": "KAP-38.57",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "5. KAMPF ZWISCHEN ARBEITER UND MASCHINE",
+   "indonesian": "5. PERJUANGAN ANTARA PEKERJA DAN MESIN"
+  },
+  {
+   "id": "KAP-38.58",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Der Kampf zwischen Kapitalist und Lohnarbeiter beginnt mit dem Kapitalverhältnis selbst. Er tobt fort während der ganzen Manufakturperiode.(193) Aber erst seit der Einführung der Maschinerie bekämpft der Arbeiter das Arbeitsmittel selbst, die materielle Existenzweise des Kapitals. Er revoltiert gegen diese bestimmte Form des Produktionsmittels als die materielle Grundlage der kapitalistischen Produktionsweise.",
+   "indonesian": "Perjuangan antara kapitalis dan pekerja upahan mulai bersama hubungan kapital itu sendiri. Ia berkecamuk terus selama seluruh periode manufaktur.(193) Akan tetapi baru sejak pengenalan mesin pekerja memerangi alat kerja itu sendiri, cara keberadaan material kapital. Ia memberontak melawan bentuk alat produksi yang tertentu ini sebagai dasar material cara produksi kapitalis."
+  },
+  {
+   "id": "KAP-38.59",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Ziemlich ganz Europa erlebte während des 17. Jahrhunderts Arbeiterrevolten gegen die sog. Bandmühle (auch Schnurmühle oder Mühlenstuhl genannt), eine Maschine zum Weben von Bändern und Borten.(194) Ende des ersten Dritteiles des 17. Jahrhunderts erlag eine Windsägemühle, von einem Holländer in der Nähe Londons angelegt, vor Pöbelexzessen. Noch Anfang des 18. Jahrhunderts überwanden durch Wasser getriebne Sägemaschinen in England nur mühsam den parlamentarisch unterstützten Volkswiderstand. Als Everet 1758 die erste vom Wasser getriebne Maschine zum Wollscheren erbaut hatte, wurde sie von 100.000 außer Arbeit gesetzten Menschen in Brand gesteckt. Gegen die scribbling mills und Kardiermaschinen Arkwrigths petitionierten 50.000 Arbeiter, die bisher vom Wollkratzen gelebt, beim Parlament. Die massenhafte Zerstörung von Maschinen in den englischen Manufakturdistrikten während der ersten 15 Jahre des 19. Jahrhunderts, namentlich infolge der Ausbeutung des Dampfwebstuhls, bot, unter dem Namen der Ludditenbewegung, der Antijakobiner-Regierung eines Sidmouth, Castlereagh usw. den Vorwand zu reaktionärsten Gewaltschritten. Es bedarf Zeit und Erfahrung, bevor der Arbeiter die Maschinerie von ihrer kapitalistischen Anwendung unterscheiden und daher seine Angriffe vom materiellen Produktionsmittel selbst auf dessen gesellschaftliche Exploitationsform übertragen lernt.(195)",
+   "indonesian": "Hampir seluruh Eropa selama abad ke-17 mengalami pemberontakan pekerja melawan apa yang disebut Bandmühle (juga disebut Schnurmühle atau Mühlenstuhl), mesin untuk menenun pita dan renda.(194) Pada akhir sepertiga pertama abad ke-17, kincir gergaji angin, yang didirikan orang Belanda di dekat London, tumbang di hadapan ekses gerombolan. Masih pada awal abad ke-18 mesin gergaji yang digerakkan air di Inggris hanya dengan susah payah mengatasi perlawanan rakyat yang didukung parlemen. Ketika Everet pada 1758 membangun mesin pertama yang digerakkan air untuk mencukur wol, mesin itu dibakar oleh 100.000 orang yang dibuat tak bekerja. Melawan scribbling mills dan mesin pengardaan Arkwright, 50.000 pekerja yang sampai itu hidup dari menggaruk wol mengajukan petisi kepada parlemen. Penghancuran massal mesin di distrik-distrik manufaktur Inggris selama 15 tahun pertama abad ke-19, terutama akibat eksploitasi alat tenun uap, di bawah nama gerakan Luddit, memberi pemerintah anti-Jakobin Sidmouth, Castlereagh, dan sebagainya dalih untuk langkah kekerasan paling reaksioner. Perlu waktu dan pengalaman sebelum pekerja belajar membedakan mesin dari penerapan kapitalisnya dan karena itu memindahkan serangannya dari alat produksi material itu sendiri kepada bentuk eksploitasi sosialnya.(195)"
+  },
+  {
+   "id": "KAP-38.60",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Die Kämpfe um den Arbeitslohn innerhalb der Manufaktur setzen die Manufaktur voraus und sind keineswegs gegen ihre Existenz gerichtet. Soweit die Bildung der Manufakturen bekämpft wird, geschieht es von den Zunftmeistern und privilegierten Städten, nicht von den Lohnarbeitern. Bei Schriftstellern der Manufakturperiode wird die Teilung der Arbeit daher vorherrschend als Mittel aufgefaßt, virtuell Arbeiter zu ersetzen, aber nicht, wirklich Arbeiter zu verdrängen. Dieser Unterschied ist selbstverständlich. Sagt man z.B., es würden 100 Millionen Menschen in England erheischt sein, um mit dem alten Spinnrad die Baumwolle zu verspinnen, die jetzt von 500.000 mit der Maschine versponnen wird, so heißt das natürlich nicht, daß die Maschine den Platz dieser Millionen, die nie existiert haben, einnahm. Es heißt nur, daß viele Millionen Arbeiter erheischt wären, um die Spinnmaschinerie zu ersetzen. Sagt man dagegen, daß der Dampfwebstuhl in England 80.000 Weber auf das Pflaster warf, so spricht man nicht von existierender Maschinerie, die durch eine bestimmte Arbeiterzahl ersetzt werden müßte, sondern von einer existierenden Arbeiterzahl, die faktisch durch Maschinerie ersetzt oder verdrängt worden ist. Während der Manufakturperiode blieb der handwerksmäßige Betrieb, wenn auch zerlegt, die Grundlage. Die neuen Kolonialmärkte konnten durch die relativ schwache Anzahl der vom Mittelalter überlieferten städtischen Arbeiter nicht befriedigt werden, und die eigentlichen Manufakturen öffneten zugleich dem mit Auflösung der Feudalität von Grund und Boden verjagten Landvolke neue Produktionsgebiete. Damals trat also an der Teilung der Arbeit und der Kooperation in den Werkstätten mehr die positive Seite hervor, daß sie beschäftigte Arbeiter produktiver machen.(196) Kooperation und Kombination der Arbeitsmittel in den Händen weniger rufen, auf die Agrikultur angewandt, zwar große, plötzliche und gewaltsame Revolutionen der Produktionsweise und daher der Lebensbedingungen und Beschäftigungsmittel der Landbevölkerung hervor, in vielen Ländern lang vor der Periode der großen Industrie. Aber dieser Kampf spielt ursprünglich mehr zwischen großen und kleinen Landeigentümern als zwischen Kapital und Lohnarbeit; andrerseits, soweit Arbeiter durch Arbeitsmittel, Schafe, Pferde usw. verdrängt werden, bilden unmittelbare Gewaltakte hier in erster Instanz die Voraussetzung der industriellen Revolution. Erst werden die Arbeiter vom Grund und Boden ver- jagt, und dann kommen die Schafe. Der Landdiebstahl auf großer Stufenleiter, wie in England, schafft der großen Agrikultur erst ihr Anwendungsfeld.(196a) In ihren Anfängen hat diese Umwälzung der Agrikultur daher mehr den Schein einer politischen Revolution.",
+   "indonesian": "Perjuangan upah kerja di dalam manufaktur mengandaikan manufaktur dan sama sekali tidak diarahkan melawan keberadaannya. Sejauh pembentukan manufaktur dilawan, itu terjadi oleh tuan-tuan gilda dan kota-kota berprivilege, bukan oleh pekerja upahan. Karena itu pada penulis periode manufaktur pembagian kerja terutama dipahami sebagai sarana mengganti pekerja secara virtual, tetapi tidak menggeser pekerja secara nyata. Perbedaan ini sudah jelas. Jika dikatakan misalnya 100 juta manusia akan dituntut di Inggris untuk memintal dengan roda pemintal lama kapas yang kini dipintal 500.000 orang dengan mesin, itu tentu tidak berarti mesin mengambil tempat jutaan ini, yang tidak pernah ada. Itu hanya berarti banyak juta pekerja akan dituntut untuk mengganti mesin pemintal. Sebaliknya jika dikatakan alat tenun uap di Inggris melempar 80.000 penenun ke jalanan, orang tidak berbicara tentang mesin yang ada, yang harus diganti jumlah pekerja tertentu, melainkan tentang jumlah pekerja yang ada, yang secara faktual telah diganti atau digeser mesin. Selama periode manufaktur operasi kerajinan, walaupun terurai, tetap dasar. Pasar kolonial baru tidak dapat dipuaskan jumlah relatif lemah pekerja kota yang diwariskan Abad Pertengahan, dan manufaktur yang sesungguhnya sekaligus membuka wilayah produksi baru bagi penduduk desa yang dengan pelarutan feodalitas diusir dari tanah. Jadi pada waktu itu pada pembagian kerja dan kooperasi dalam bengkel-bengkel lebih tampil sisi positif bahwa keduanya membuat pekerja yang dipekerjakan lebih produktif.(196) Kooperasi dan kombinasi alat kerja di tangan sedikit orang, yang diterapkan pada pertanian, memang menimbulkan revolusi cara produksi yang besar, mendadak, dan keras dan karena itu kondisi hidup dan sarana pekerjaan penduduk desa, di banyak negeri lama sebelum periode industri besar. Akan tetapi perjuangan ini mula-mula lebih berlangsung antara pemilik tanah besar dan kecil daripada antara kapital dan kerja upahan; di pihak lain, sejauh pekerja digeser alat kerja, domba, kuda, dan sebagainya, tindakan kekerasan langsung di sini dalam instansi pertama membentuk prasyarat revolusi industri. Pertama-tama pekerja diusir dari tanah, dan kemudian datang domba. Pencurian tanah dalam skala besar, seperti di Inggris, baru menciptakan bidang penerapan bagi pertanian besar.(196a) Karena itu pada awalnya pergolakan pertanian ini lebih mempunyai rupa revolusi politik."
+  },
+  {
+   "id": "KAP-38.61",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Als Maschine wird das Arbeitsmittel sofort zum Konkurrenten des Arbeiters selbst.(197) Die Selbstverwertung des Kapitals durch die Maschine steht im direkten Verhältnis zur Arbeiterzahl, deren Existenzbedingungen sie vernichtet. Das ganze System der kapitalistische Produktion beruht darauf, daß der Arbeiter seine Arbeitskraft als Ware verkauft. Die Teilung der Arbeit vereinseitigt diese Arbeitskraft zum ganz partikularisierten Geschick, ein Teilwerkzeug zu führen. Sobald die Führung des Werkzeugs der Maschine anheimfällt, erlischt mit dem Gebrauchswert der Tauschwert der Arbeiterkraft. Der Arbeiter wird unverkäuflich, wie außer Kurs gesetztes Papiergeld. Der Teil der Arbeiterklasse, den die Maschinerie so in überflüssige, d.h. nicht länger zur Selbstverwertung des Kapitals unmittelbar notwendige Bevölkerung verwandelt, geht einerseits unter in dem ungleichen Kampf des alten handwerksmäßigen und manufakturmäßigen Betriebs wider den maschinenmäßigen, überflutet andrerseits alle leichter zugänglichen Industriezweige, überfüllt den Arbeitsmarkt und senkt daher den Preis der Arbeitskraft unter ihren Wert. Ein großer Trost für die pauperisierten Arbeiter soll sein, daß ihre Leiden teils nur \"zeitlich\" (\"a temporary inconvenience\"), teils daß die Maschinerie sich nur allmählich eines ganzen Produktionsfelds bemächtigt, wodurch Umfang und Intensität ihrer vernichtenden Wirkung gebrochen werde. Der eine Trost schlägt den andren. Wo die Maschine allmählich ein Produktionsfeld ergreift, produziert sie chronisches Elend in der mit ihr konkurrierenden Arbeiterschichte. Wo der Übergang rasch, wirkt sie massenhaft und akut. Die Weltgeschichte bietet kein entsetzlicheres Schauspiel als den allmählichen, über Dezennien verschleppten, endlich 1838 besiegelten Untergang der englischen Handbaumwollweber. Viele von ihnen starben am Hungertod, viele vegetierten lange mit ihren Familien auf 21/2 d. täglich.(198) Akut dagegen wirkte die englische Baumwollmaschinerie auf Ostindien, dessen Generalgouverneur 1834/35 konstatierte:",
+   "indonesian": "Sebagai mesin alat kerja segera menjadi pesaing pekerja itu sendiri.(197) Valorisasi diri kapital melalui mesin berbanding langsung dengan jumlah pekerja yang kondisi keberadaannya dimusnahkannya. Seluruh sistem produksi kapitalis bertumpu pada pekerja menjual tenaga kerjanya sebagai komoditas. Pembagian kerja menyepihakkan tenaga kerja ini menjadi kecakapan yang sepenuhnya terpartikularisasi memimpin alat sebagian. Begitu pimpinan alat jatuh kepada mesin, bersama nilai guna padam nilai tukar tenaga pekerja. Pekerja menjadi tak terjual, seperti uang kertas yang dikeluarkan dari kurs. Bagian kelas pekerja yang dengan demikian diubah mesin menjadi populasi berlebih, yakni yang tidak lagi langsung perlu untuk valorisasi diri kapital, di satu pihak binasa dalam perjuangan tak seimbang operasi kerajinan dan manufaktur lama melawan operasi mesin, di pihak lain membanjiri semua cabang industri yang lebih mudah diakses, memenuhi pasar kerja dan karena itu menurunkan harga tenaga kerja di bawah nilainya. Penghiburan besar bagi pekerja yang dipauperkan konon ialah bahwa penderitaan mereka sebagian hanya “sementara” (“a temporary inconvenience”), sebagian bahwa mesin hanya berangsur-angsur menguasai seluruh bidang produksi, yang melaluinya lingkup dan intensitas kerja pemusnahnya dipatahkan. Penghiburan yang satu memukul yang lain. Di tempat mesin berangsur-angsur menguasai bidang produksi, ia memproduksi kemelaratan kronis dalam lapisan pekerja yang bersaing dengannya. Di tempat peralihan cepat, ia bekerja massal dan akut. Sejarah dunia tidak menawarkan tontonan lebih mengerikan daripada kebinasaan penenun kapas tangan Inggris yang berangsur-angsur, diseret melintasi dasawarsa, akhirnya dimeteraikan 1838. Banyak dari mereka mati kelaparan, banyak hidup lama bersama keluarga mereka dengan 2 1/2 d. setiap hari.(198) Sebaliknya mesin kapas Inggris bekerja akut atas India Timur, yang gubernur jenderalnya pada 1834/35 menetapkan:"
+  },
+  {
+   "id": "KAP-38.62",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Das Elend findet kaum seine Parallele in der Geschichte des Handels. Die Knochen der Baumwollweber bleichen die Ebenen von Indien.\"",
+   "indonesian": "“Kemelaratan itu hampir tidak menemukan paralelnya dalam sejarah perdagangan. Tulang-tulang penenun kapas memutihkan dataran India.”"
+  },
+  {
+   "id": "KAP-38.63",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Allerdings, sofern diese Weber das Zeitliche segneten, bereitete ihnen die Maschine nur \"zeitliche Mißstände\". Übrigens ist die \"zeitliche\" Wirkung der Maschinerie permanent, indem sie beständig neue Produktionsgebiete ergreift. Die verselbständigte und entfremdete Gestalt, welche die kapitalistische Produktionsweise überhaupt den Arbeitsbedingungen und dem Arbeitsprodukt gegenüber dem Arbeiter gibt, entwickelt sich also mit der Maschinerie zum vollständigen Gegensatz.(199) Daher mit ihr zum erstenmal die brutale Revolte des Arbeiters gegen das Arbeitsmittel.",
+   "indonesian": "Memang, sejauh penenun ini meninggal dunia, mesin hanya menyiapkan bagi mereka “ketidaknyamanan sementara”. Selain itu kerja “sementara” mesin permanen, karena ia senantiasa menguasai wilayah produksi baru. Wujud yang menjadi mandiri dan terasing, yang diberikan cara produksi kapitalis pada umumnya kepada kondisi kerja dan produk kerja berhadapan dengan pekerja, jadi berkembang bersama mesin menjadi kontras sempurna.(199) Karena itu bersamanya untuk pertama kali pemberontakan brutal pekerja melawan alat kerja."
+  },
+  {
+   "id": "KAP-38.64",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Das Arbeitsmittel erschlägt den Arbeiter. Dieser direkte Gegensatz erscheint allerdings am handgreiflichsten, sooft neu eingeführte Maschinerie konkurriert mit überlieferten Handwerks- oder Manufakturbetrieb. Aber innerhalb der großen Industrie selbst wirkt fortwährende Verbeßrung der Maschinerie und Entwicklung des automatischen Systems analog.",
+   "indonesian": "Alat kerja membunuh pekerja. Kontras langsung ini memang tampil paling dapat diraba setiap kali mesin yang baru diperkenalkan bersaing dengan operasi kerajinan atau manufaktur tradisional. Akan tetapi di dalam industri besar itu sendiri perbaikan mesin yang terus-menerus dan perkembangan sistem otomat bekerja analog."
+  },
+  {
+   "id": "KAP-38.65",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Der beständige Zweck verbesserter Maschinerie ist, die Handarbeit zu vermindern oder einen Ring in der Produktionskette der Fabrik durch Substitution eiserner für menschliche Apparate zu vollenden.\"(200) \"Die Anwendung von Dampf- und Wasserkraft auf Maschinerie, die bisher mit der Hand bewegt wurde, ist das Ereignis jedes Tages ... Die kleineren Verbeßrungen in der Maschinerie, welche Ökonomie der Bewegungskraft, Verbeßrung des Machwerks, vermehrte Produktion in derselben Zeit oder Verdrängung eines Kindes, eines Frauenzimmers oder eines Mannes bezwecken, sind konstant, und obgleich scheinbar nicht von großem Gewicht, haben sie dennoch wichtige Resultate.\"(201) \"Überall, wo eine Operation viel Geschick und eine sichre Hand verlangt, entzieht man sie so schnell als möglich den Armen des zu geschickten und oft zu Unregelmäßigkeiten aller Art geneigten Arbeiters, um einen besondren Mechanismus damit zu betrauen, der so gut geregelt ist, daß ein Kind ihn überwachen kann.\"(202) \"Im automatischen System wird das Talent des Arbeiters progressiv verdrängt.\"(203) \"Die Verbeßrung der Maschinerie erfordert nicht nur Vermindrung in der Anzahl der beschäftigten erwachsnen Arbeiter zur Erzielung eines bestimmten Resultats, sondern sie substituiert eine Klasse von Individuen einer andren Klasse, eine minder geschickte einer geschickteren, Kinder den Erwachsnen, Frauen den Männern. Alle diese Wechsel verursachen beständige Fluktuationen in der Rate des Arbeitslohns.\"(204) \"Die Maschinerie wirft unaufhörlich Erwachsne aus der Fabrik heraus.\"(205)",
+   "indonesian": "“Tujuan tetap mesin yang diperbaiki adalah mengurangi kerja tangan atau menyempurnakan mata rantai dalam rantai produksi pabrik melalui substitusi aparatus besi untuk aparatus manusia.”(200) “Penerapan kekuatan uap dan air pada mesin yang sampai kini digerakkan dengan tangan adalah peristiwa setiap hari … Perbaikan-perbaikan lebih kecil dalam mesin, yang bertujuan penghematan kekuatan gerak, perbaikan hasil kerja, produksi yang bertambah dalam waktu yang sama atau penggeseran seorang anak, seorang perempuan atau seorang laki-laki, bersifat konstan, dan meskipun tampaknya tidak berbobot besar, toh mempunyai hasil penting.”(201) “Di mana pun operasi menuntut banyak kecakapan dan tangan yang pasti, orang secepat mungkin menariknya dari lengan pekerja yang terlalu terampil dan sering cenderung pada ketidakteraturan segala jenis, untuk mempercayakannya kepada mekanisme khusus, yang begitu baik diatur sehingga seorang anak dapat mengawasinya.”(202) “Dalam sistem otomat bakat pekerja secara progresif digeser.”(203) “Perbaikan mesin menuntut bukan hanya pengurangan jumlah pekerja dewasa yang dipekerjakan untuk mencapai hasil tertentu, melainkan ia mensubstitusi satu kelas individu untuk kelas lain, yang kurang terampil untuk yang lebih terampil, anak untuk orang dewasa, perempuan untuk laki-laki. Semua pergantian ini menimbulkan fluktuasi tetap dalam tingkat upah kerja.”(204) “Mesin tanpa henti melempar orang dewasa keluar dari pabrik.”(205)"
+  },
+  {
+   "id": "KAP-38.66",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Die außerordentliche Elastizität des Maschinenwesens infolge gehäufter praktischer Erfahrung, des schon vorhandnen Umfangs mechanischer Mittel und des beständigen Fortschritts der Technik zeigte uns sein Sturmmarsch unter dem Druck eines verkürzten Arbeitstags. Aber wer hätte 1860, im Zenitjahr der englischen Baumwollindustrie, die galoppierenden Verbesserungen der Maschinerie und die entsprechende Deplacierung von Handarbeit geahnt, welche die drei folgenden Jahre unter dem Stachel des Amerikanischen Bürgerkriegs hervorriefen? Von den offiziellen Anführungen der englischen Fabrikinspektoren über diesen Punkt genügen hier ein paar Beispiele. Ein Manchester Fabrikant erklärt:",
+   "indonesian": "Elastisitas luar biasa permesinan akibat pengalaman praktis yang terkumpul, lingkup sarana mekanis yang sudah ada, dan kemajuan teknik yang tetap ditunjukkan kepada kita oleh derap badainya di bawah tekanan hari kerja yang dipendekkan. Akan tetapi siapa yang pada 1860, tahun zenit industri kapas Inggris, akan menduga perbaikan mesin yang berderap dan penggeseran kerja tangan yang berpadanan, yang ditimbulkan tiga tahun berikutnya di bawah rangsangan Perang Saudara Amerika? Dari kutipan resmi inspektur pabrik Inggris tentang titik ini di sini cukup beberapa contoh. Seorang pabrikan Manchester menyatakan:"
+  },
+  {
+   "id": "KAP-38.67",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Statt 75 Kardiermaschinen brauchen wir jetzt nur 12, welche dieselbe Quantität von ebenso guter, wenn nicht beßrer Qualität liefern ... Die Ersparung an Arbeitslohn beträgt 10 Pfd.St. wöchentlich, die an Baumwollabfall 10%.\"",
+   "indonesian": "“Alih-alih 75 mesin pengardaan kami kini hanya memerlukan 12, yang memberikan kuantitas yang sama dengan mutu yang sama baik, jika tidak lebih baik … Penghematan upah kerja berjumlah 10 pound sterling setiap minggu, penghematan limbah kapas 10%.”"
+  },
+  {
+   "id": "KAP-38.68",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "In einer Manchester Feinspinnerei wurde",
+   "indonesian": "Dalam pemintalan halus Manchester"
+  },
+  {
+   "id": "KAP-38.69",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"vermittelst beschleunigter Bewegung und Einführung verschiedner self-acting Prozesse in einem Departement 1/4, in einem über 1/2 des Arbeiterpersonals beseitigt, während die Kämmaschine an der Stelle der zweiten Kardiermaschine die Zahl der früher im Kardierraum beschäftigten Hände sehr vermindert hat\".",
+   "indonesian": "“melalui gerak yang dipercepat dan pengenalan berbagai proses self-acting dalam satu departemen 1/4, dalam departemen lain lebih dari 1/2 personalia pekerja disingkirkan, sedangkan mesin sisir menggantikan mesin pengardaan kedua sangat mengurangi jumlah tangan yang sebelumnya dipekerjakan di ruang pengardaan”."
+  },
+  {
+   "id": "KAP-38.70",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Eine andre Spinnfabrik schätzt ihre allgemeine Ersparung von \"Händen\" auf 10%. Die Herren Gilmore, Spinner zu Manchester, erklären:",
+   "indonesian": "Pabrik pemintalan lain menaksir penghematan umum “tangan”-nya sebesar 10%. Tuan-tuan Gilmore, pemintal di Manchester, menyatakan:"
+  },
+  {
+   "id": "KAP-38.71",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"In unsrem blowing departement schätzten wir die infolge neuer Maschinerie gemachte Ersparung an Händen und Arbeitslohn auf ein volles Drittel ... in dem jack frame und drawing frame room ungefähr 1/3 weniger in Auslage und Händen; im Spinnraum ungefähr 1/3 weniger in Auslage. Aber das ist nicht alles; wenn unser Garn jetzt zum Weber geht, ist es so sehr verbessert durch die Anwendung der neuen Maschinerie, daß sie mehr und besseres Gewebe als mit dem alten Maschinengarn produzieren.\"(206)",
+   "indonesian": "“Dalam blowing department kami kami menaksir penghematan tangan dan upah kerja yang dibuat akibat mesin baru sebesar sepertiga penuh … dalam jack frame dan drawing frame room kira-kira 1/3 lebih sedikit dalam pengeluaran dan tangan; di ruang pemintalan kira-kira 1/3 lebih sedikit dalam pengeluaran. Tetapi itu bukan semuanya; jika benang kami kini pergi kepada penenun, benang itu begitu diperbaiki melalui penerapan mesin baru sehingga mereka memproduksi kain lebih banyak dan lebih baik daripada dengan benang mesin lama.”(206)"
+  },
+  {
+   "id": "KAP-38.72",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Fabrikinspektor A. Redgrave bemerkt hiezu:",
+   "indonesian": "Inspektur pabrik A. Redgrave mencatat tentang ini:"
+  },
+  {
+   "id": "KAP-38.73",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "\"Die Verminderung der Arbeiter bei gesteigerter Produktion schreitet rasch vorwärts; in den Wollfabriken begann kürzlich eine neue Reduktion der Hände, und sie dauert fort; vor wenigen Tagen sagte mir ein Schulmeister, der bei Rochdale wohnt, die große Abnahme in den Mädchenschulen sei nicht nur dem Druck der Krise geschuldet, sondern auch den Änderungen in der Maschinerie der Wollfabrik, infolge deren eine Durchschnittsreduktion von 70 Halbzeitlern stattgefunden.\"(207)",
+   "indonesian": "“Pengurangan pekerja dengan produksi yang ditingkatkan maju cepat; dalam pabrik wol baru-baru ini mulai reduksi tangan baru, dan ia berlanjut; beberapa hari yang lalu seorang guru sekolah yang tinggal dekat Rochdale berkata kepada saya penurunan besar dalam sekolah gadis bukan hanya terutang pada tekanan krisis, melainkan juga perubahan dalam mesin pabrik wol, yang akibatnya telah terjadi reduksi rata-rata 70 pekerja paruh waktu.”(207)"
+  },
+  {
+   "id": "KAP-38.74",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Das Gesamtresultat der dem Amerikanischen Bürgerkrieg geschuldeten mechanischen Verbesserungen in der englischen Baumwollindustrie zeigt folgende Tabelle:",
+   "indonesian": "Hasil total perbaikan mekanis yang terutang pada Perang Saudara Amerika dalam industri kapas Inggris ditunjukkan tabel berikut:"
+  },
+  {
+   "id": "KAP-38.75",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Zahl der Fabriken\t1856\t1861\t1868 England und Wales\t2.046\t2.715\t2.405 Schottland\t152\t163\t131 Irland\t12\t9\t13 Vereinigtes Königreich\t2.210\t2.887\t2.549",
+   "indonesian": "Jumlah pabrik\t1856\t1861\t1868 Inggris dan Wales\t2.046\t2.715\t2.405 Skotlandia\t152\t163\t131 Irlandia\t12\t9\t13 Kerajaan Bersatu\t2.210\t2.887\t2.549"
+  },
+  {
+   "id": "KAP-38.76",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Anzahl der Dampfwebstühle\t1856\t1861\t1868 England und Wales\t275.590\t367.125\t344.719 Schottland\t21.624\t30.110\t31.864 Irland\t1.622\t1.757\t2.746 Vereinigtes Königreich\t298.847\t399.992\t379.329",
+   "indonesian": "Jumlah alat tenun uap\t1856\t1861\t1868 Inggris dan Wales\t275.590\t367.125\t344.719 Skotlandia\t21.624\t30.110\t31.864 Irlandia\t1.622\t1.757\t2.746 Kerajaan Bersatu\t298.847\t399.992\t379.329"
+  },
+  {
+   "id": "KAP-38.77",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Anzahl der Spindeln\t1856\t1861\t1868 England und Wales\t25.818.576\t28.352.125\t30.478.228 Schottland\t2.041.129\t1.915.398\t13.97.546 Irland\t150.512\t119.944\t124.240 Vereinigtes Königreich\t28.010.217\t30.387.467\t32.000.014",
+   "indonesian": "Jumlah gelendong\t1856\t1861\t1868 Inggris dan Wales\t25.818.576\t28.352.125\t30.478.228 Skotlandia\t2.041.129\t1.915.398\t13.97.546 Irlandia\t150.512\t119.944\t124.240 Kerajaan Bersatu\t28.010.217\t30.387.467\t32.000.014"
+  },
+  {
+   "id": "KAP-38.78",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Anzahl der beschäftigten Personen\t1856\t1861\t1868 England und Wales\t341.170\t407.598\t357.052 Schottland\t34.698\t41.237\t39.809 Irland\t3.345\t2.734\t4.203 Vereinigtes Königreich\t379.213\t451.569\t401.064",
+   "indonesian": "Jumlah orang yang dipekerjakan\t1856\t1861\t1868 Inggris dan Wales\t341.170\t407.598\t357.052 Skotlandia\t34.698\t41.237\t39.809 Irlandia\t3.345\t2.734\t4.203 Kerajaan Bersatu\t379.213\t451.569\t401.064"
+  },
+  {
+   "id": "KAP-38.79",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Von 1861 bis 1868 verschwanden also 338 Baumwollfabriken; d.h., produktivere und großartigere Maschinerie konzentrierte sich in den Händen einer geringern Zahl von Kapitalisten. Die Zahl der Dampfwebstühle nahm ab um 20.663; aber ihr Produkt hatte sich gleichzeitig vermehrt, so daß ein verbesserter Webstuhl jetzt mehr leistete als ein alter. Endlich die Spindelzahl wuchs um 1.612.547, während die Zahl der beschäftigten Arbeiter um 50.505 abnahm. Das \"zeitweilig\" Elend, womit die Baumwollkrise die Arbeiter erdrückte, wurde also gesteigert und befestigt durch raschen und anhaltenden Fortschritt der Maschinerie.",
+   "indonesian": "Dari 1861 sampai 1868 jadi lenyap 338 pabrik kapas; yakni mesin yang lebih produktif dan lebih besar terkonsentrasi di tangan jumlah kapitalis yang lebih kecil. Jumlah alat tenun uap berkurang sebesar 20.663; tetapi produknya sekaligus bertambah, sehingga alat tenun yang diperbaiki kini menghasilkan lebih banyak daripada yang lama. Akhirnya jumlah gelendong tumbuh sebesar 1.612.547, sedangkan jumlah pekerja yang dipekerjakan berkurang sebesar 50.505. Kemelaratan “sementara” yang dengannya krisis kapas menindas pekerja jadi ditingkatkan dan dikukuhkan oleh kemajuan mesin yang cepat dan terus-menerus."
+  },
+  {
+   "id": "KAP-38.80",
+   "section": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+   "english": "Die Maschinerie wirkt jedoch nicht nur als übermächtiger Konkurrent, stets auf dem Sprung, den Lohnarbeiter \"überflüssig\" zu machen. Als ihm feindliche Potenz wird sie laut und tendenziell vom Kapital proklamiert und gehandhabt. Sie wird das machtvollste Kriegsmittel zur Niederschlagung der periodischen Arbeiteraufstände, strikes usw. wider die Autokratie des Kapitals.(208) Nach Gaskell war gleich die Dampfmaschine ein Antagonist der \"Menschenkraft\", der den Kapitalisten befähigte, die steigenden Ansprüche der Arbeiter niederzuschmettern, die das beginnende Fabriksystem zur Krise zu treiben drohten.(209) Man könnte eine ganze Geschichte der Erfindungen seit 1830 schreiben, die bloß als Kriegsmittel des Kapitals wider Arbeiteremeuten ins Leben traten. Wir erinnern vor allem an die selfacting mule, weil sie eine neue Epoche des automatischen Systems eröffnet.(210)",
+   "indonesian": "Akan tetapi mesin bekerja bukan hanya sebagai pesaing mahakuasa, yang senantiasa siap membuat pekerja upahan “berlebih”. Sebagai potensi yang memusuhinya ia diumumkan dan ditangani kapital secara keras dan tendensius. Ia menjadi sarana perang paling dahsyat untuk menumpas pemberontakan pekerja periodik, pemogokan, dan sebagainya melawan otokrasi kapital.(208) Menurut Gaskell, mesin uap segera adalah antagonis “kekuatan manusia”, yang memungkinkan kapitalis menghancurkan tuntutan pekerja yang meningkat, yang mengancam mendorong sistem pabrik yang baru mulai ke dalam krisis.(209) Orang dapat menulis seluruh sejarah penemuan sejak 1830 yang hanya tampil sebagai sarana perang kapital melawan kerusuhan pekerja. Kami terutama mengingat selfacting mule, karena ia membuka zaman baru sistem otomat.(210)"
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-38.01",
+  "last_paragraph_id": "KAP-38.80",
+  "sections": [
+   "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)"
+  ]
+ },
+ "reflection_questions": [
+  "Apa perbedaan dua gambaran Ure tentang pabrik, dan mengapa Marx menyebut yang kedua khas kapitalis?",
+  "Mengapa pekerja perlu waktu dan pengalaman untuk membedakan mesin dari penerapan kapitalisnya?",
+  "Apa yang ditunjukkan tabel kapas 1861–1868 tentang konsentrasi pabrik, gelendong, dan pekerja?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-38",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit ini menjembatani bukti statistik dan teori pabrik. Catatan (152)–(178) menutup seksi 3 dengan kapital tetap, populasi berlebih Ricardo, puisi Antipatros, upah borongan, eksperimen Gardner, kecepatan gelendong, dan tabel ekspor yang menunjukkan ekspansi industri di bawah hari kerja sepuluh jam. Lalu seksi 4 membedakan dua gambaran Ure: pekerja gabungan yang mengawasi mesin melawan otomat raksasa yang menundukkan pekerja sebagai organ sadar. Dari perbedaan itu Marx menurunkan perataan kerja, disiplin barak, kodeks pabrik, dan kondisi material yang merampas ruang, udara, dan cahaya. Seksi 5 menelusuri pemberontakan melawan Bandmühle, Luddit, penenun tangan Inggris dan India, sampai mesin sebagai pesaing dan sarana perang melawan pemogokan, dengan tabel kapas 1856–1868 sebagai bukti konsentrasi. Kekuatan unit ini terletak pada pertemuan angka dan konsep. Tabel ekspor dan tabel kapas memberi skala ekspansi serta konsentrasi, sedangkan seksi pabrik memberi bahasa untuk memahami siapa menguasai tempo, aturan, dan ruang kerja. Tanpa angka, teori pabrik terdengar abstrak; tanpa konsep, angka hanya menunjukkan gelendong bertambah dan tangan berkurang tanpa menjelaskan mengapa hal itu dialami sebagai penundukan. Marx juga tidak menutup mata pada sisi lain: perataan kerja dan pergantian orang menunjukkan pembagian kerja lama secara teknis sudah digoyahkan mesin, sehingga bentuk penguasaan yang dipertahankan kapital bukan keharusan teknis. Ketegangan antara kemungkinan teknis dan bentuk sosial inilah yang membuat seksi perjuangan sesudahnya dapat dipahami. Auditor diminta memeriksa tabel dan kutipan Ure pada cetakan sumber sebelum angka serta frasa itu dijadikan dasar kesimpulan lanjutan.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "redundant population",
+    "heading": "Populasi berlebih Ricardo",
+    "explanation": "Istilah Inggris Ricardo dalam catatan (154) dipuji Marx karena mesin dipahami bukan hanya alat produksi komoditas, melainkan juga produsen populasi berlebih. Berlebih di sini bukan berlebih bagi masyarakat, melainkan berlebih bagi kebutuhan valorisasi kapital pada saat tertentu. Pembedaan itu mencegah pembacaan demografis kasar: orang menjadi berlebih karena hubungan produksi, bukan karena jumlah manusia semata melampaui bahan makanan."
+   },
+   {
+    "arabic_phrase": "Export: Quantität",
+    "heading": "Tabel ekspor sebagai bukti",
+    "explanation": "Judul tabel ekspor kuantitas dalam catatan (178) menandai perubahan register dari argumen ke bukti statistik. Angka kapas, linen, sutra, dan wol 1848–1865 menunjukkan kemajuan pabrik sesudah 1848, tetapi tabel sumber terpotong dan sebagian sel kosong atau janggal. Karena itu angka dipertahankan verbatim dan tidak dirapikan diam-diam; kolasi tabel cetakan 1890 menjadi cek terbuka auditor sebelum angka dipakai lebih jauh."
+   },
+   {
+    "arabic_phrase": "4. DIE FABRIK",
+    "heading": "Keseluruhan pabrik",
+    "explanation": "Judul seksi 4 menandai peralihan dari akibat mesin bagi pekerja ke keseluruhan pabrik dalam wujud paling terbentuk. Marx merangkum tiga hasil sebelumnya, pengambilalihan perempuan dan anak, penyitaan waktu hidup, dan intensifikasi, sebelum bertanya siapa subjek dalam pabrik otomat. Susunan ini penting: pabrik bukan sekadar gedung berisi mesin, melainkan hubungan penguasaan yang terwujud teknis dalam sistem mesin."
+   },
+   {
+    "arabic_phrase": "einen ungeheuren Automaten",
+    "heading": "Otomat sebagai subjek",
+    "explanation": "Gambaran Ure tentang otomat raksasa dibalik Marx: dalam penerapan kapitalis, otomat adalah subjek dan pekerja organ sadar yang dikoordinasikan kepada organ tak sadar di bawah kekuatan gerak sentral. Gambaran pertama Ure, kooperasi pekerja yang mengawasi mesin, berlaku bagi penerapan mesin pada umumnya. Kontras dua ungkapan dari penulis yang sama memperlihatkan perbedaan teknologi dan bentuk sosialnya tanpa menolak mesin itu sendiri."
+   },
+   {
+    "arabic_phrase": "Das Arbeitsmittel erschlägt den Arbeiter",
+    "heading": "Alat kerja melawan pekerja",
+    "explanation": "Kalimat pendek ini merumuskan kontras langsung seksi 5: alat kerja membunuh pekerja ketika mesin baru bersaing dengan kerajinan tradisional dan ketika perbaikan terus-menerus menggeser tangan dalam industri besar. Membunuh di sini mencakup kehilangan nilai tukar tenaga kerja, kemelaratan kronis penenun tangan, dan tulang penenun kapas India. Marx kemudian menuntut pekerja membedakan mesin dari penerapan kapitalisnya agar serangan diarahkan ke bentuk eksploitasi."
+   },
+   {
+    "arabic_phrase": "selfacting mule",
+    "heading": "Mule sebagai sarana perang",
+    "explanation": "Selfacting mule disebut karena membuka zaman baru sistem otomat dan lahir sebagai sarana perang kapital melawan kerusuhan pekerja. Contoh ini mengikat sejarah teknik dengan konflik kelas: penemuan tidak hanya menjawab masalah produksi, tetapi juga masalah disiplin dan ketergantungan pada pemintal terampil. Pembaca modern perlu membedakan klaim historis Marx tentang motif penemuan dari riset sejarah teknologi yang menimbang banyak sebab sekaligus."
+   }
+  ],
+  "benefits": [
+   "Membaca tabel ekspor dan kapas secara kritis, termasuk sel kosong dan angka janggal sumber.",
+   "Membedakan pabrik sebagai sistem teknis dari pabrik sebagai hubungan penguasaan kapitalis.",
+   "Memahami perataan kerja dan disiplin barak dalam pabrik otomat.",
+   "Melihat kodeks pabrik dan denda sebagai kekuasaan privat yang menyerupai perundang-undangan.",
+   "Menelusuri mengapa pekerja mula-mula menyerang mesin, bukan bentuk eksploitasinya.",
+   "Menghubungkan kehancuran penenun Inggris dan India dengan pasar kolonial dan mesin kapas.",
+   "Menilai mesin sebagai pesaing pekerja dan sarana perang melawan pemogokan."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini berguna untuk membaca tempat kerja berotomasi tanpa romantisasi. Tanyakan siapa subjeknya: apakah manusia mengawasi sistem dan dapat menghentikannya, atau sistem menentukan tempo dan manusia hanya mengikuti alarmnya. Perhatikan juga aturan internal, denda, dan pemantauan yang menyerupai kodeks pabrik, serta kondisi ruang, udara, cahaya, dan keselamatan yang sering dianggap latar. Ketika teknologi baru menggusur pekerjaan, bedakan alatnya dari keputusan pemiliknya tentang siapa dipekerjakan, siapa dilatih ulang, dan siapa dibiarkan menanggung peralihan."
+  ],
+  "misconceptions": "Pertama, Luddit dalam bacaan Marx bukan sekadar anti-kemajuan; mereka menyerang wujud material kapital sebelum belajar membedakan mesin dari penerapan kapitalisnya. Kedua, perataan kerja tidak berarti kesetaraan; hierarki manufaktur diganti disiplin dan pembagian pengawas melawan tangan. Ketiga, tabel statistik tidak membuktikan sendiri kesejahteraan pekerja, sebab output naik bersamaan pengurangan tangan dan kemelaratan. Keempat, sebutan bagno yang dilunakkan dari Fourier dan perbandingan Sisyphus adalah retorika polemik abad ke-19, bukan deskripsi netral semua pabrik masa kini.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini, dibaca melalui teks Marx-Engels-Werke Band 23 pada sumber yang dinyatakan.",
+   "Christian Graf zu Stolberg, Gedichte aus dem Griechischen übersetzt, Hamburg 1782 — terjemahan puisi Antipatros dikutip Marx dalam catatan (156).",
+   "Statistical Abstract for the United Kingdom, No. 8 dan No. 13, London 1861 dan 1866 — sumber tabel ekspor catatan (178) menurut Marx."
+  ]
+ },
+ "title_id": "Unit 38 — Bab 13, Catatan (152)–(178), 4. Pabrik, dan 5. Perjuangan antara Pekerja dan Mesin (Awal)",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 38",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 80 blok diambil verbatim dari berkas sumber unit proyek src-unit38.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Unit memuat isi catatan (152)–(178) termasuk tabel ekspor kuantitas dan nilai 1848–1865, lalu Bab 13 Bagian II seksi 4 Pabrik utuh dan awal seksi 5 sampai selfacting mule; berhenti di tengah seksi 5. Angka tabel 16753369 tanpa pemisah ribuan dan 13.97.546 pada tabel gelendong Skotlandia 1868 dipertahankan verbatim sebagai cek terbuka kolasi, tidak dinormalkan diam-diam. Catatan kaki mengikuti urutan sumber digital dikelompokkan di akhir bab/bagian, sehingga penanda dan isi catatan dapat berada pada unit berbeda; hal itu dinyatakan terbuka, bukan disembunyikan. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi; negasi, syarat, dan pengecualian dipertahankan utuh. Cek terbuka auditor: kolasi visual cetakan edisi ke-4 1890, varian redaksi edisi pertama 1867, ketepatan angka tabel dan kutipan sekunder, serta keputusan normalisasi ejaan lama.",
+  "Senior tentang kapital tetap dan kapital sirkulasi, hlm. 11-14: Keunggulan kapital tetap membuat waktu kerja panjang diinginkan.",
+  "Ricardo tentang redundant population: Mesin sebagai produsen populasi berlebih.",
+  "F. Biese, Die Philosophie des Aristoteles, Berlin 1842, hlm. 408: Sumber kutipan Aristoteles unit 36.",
+  "Antipatros diterjemahkan Christian Graf zu Stolberg, Hamburg 1782: Kincir air dan zaman keemasan tanpa kerja. Rentang blok 5-7.",
+  "Reports of Insp. of Fact. 1844-1845 dan 1862: Eksperimen Gardner, kecepatan gelendong, statistik pabrik. Rentang blok 11-25.",
+  "Alexander Redgrave, Journal of the Society of Arts, 5 Januari 1872: Pemintal mengawasi mule 2.200 gelendong akhir 1871.",
+  "Statistical Abstract for the United Kingdom No. 8 dan 13, London 1861 dan 1866: Ekspor kuantitas dan nilai 1848-1865.",
+  "Dr. Ure tentang kooperasi dan otomat raksasa: Dua gambaran pabrik yang dibedakan Marx. Rentang blok 39-44.",
+  "Fourier tentang bagno yang dilunakkan: Pabrik dan kondisi material kerja.",
+  "Gubernur jenderal India Timur 1834/35: Tulang penenun kapas memutihkan dataran India. Rentang blok 61-62.",
+  "Gaskell tentang mesin uap sebagai antagonis manusia: Mesin sebagai sarana menumpas tuntutan pekerja."
+ ]
+}

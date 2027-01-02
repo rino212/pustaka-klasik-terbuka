@@ -1,0 +1,502 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield: 54 blok Jerman/Indonesia sejajar 1:1 (KAP-67.01–KAP-67.54); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-67-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-67",
+ "id_number": 67,
+ "number": 67,
+ "sort_order": 67,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, suntingan Friedrich Engels, yang menjadi dasar Marx-Engels-Werke Band 23. Unit 67 memuat kelanjutan catatan kaki Bab 24 nomor (221) sampai (252), termasuk (221a), (243a), dan (243b), yang dalam susunan sumber digital proyek dikelompokkan sesudah teks Bab 24 dan sebelum Bab 25; karena itu unit ini mulai di tengah rangkaian catatan, bukan pada awal bab. Sesudah catatan itu dimuat Bab 25, Teori Kolonisasi Modern, dari pembukaannya sampai kutipan Wakefield tentang Amerika yang hanya sebagian penduduknya agrikultural; kelanjutannya ada pada Unit 68 dan seam itu dinyatakan terbuka. Perbudakan, kolonialisme, kerja anak, dan pengusiran petani dibahas sebagai bahan historis abad ke-19 dalam argumen Marx; istilah rasial dan sebutan penduduk asli dalam kutipan adalah istilah sumber yang kini usang, dipertahankan demi kesetiaan dan dibaca kritis, bukan bahasa atau ajakan masa kini. Klaim Marx dibedakan dari riset modern. Terjemahan dan syarah tulisan baru, berlabel draf belum ditinjau ahli independen.",
+ "kicker_label": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+ "nav_label": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+ "toc_label": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+ "lessons_for_youth": [
+  "Kapital adalah hubungan masyarakat, bukan sekadar mesin atau uang.",
+  "Tanpa pekerja upahan, alat produksi belum tentu berfungsi sebagai kapital.",
+  "Cerita persetujuan bebas asal-usul kapital perlu diuji terhadap sejarah kekerasan.",
+  "Catatan kaki menyimpan bahan penting, tetapi kutipannya tetap harus dicek.",
+  "Sejarah kolonial harus dibaca juga dari sumber masyarakat yang dijajah."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-67",
+ "paragraphs": [
+  {
+   "id": "KAP-67.01",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(221) Der Verfasser des \"Essay on Trade etc.\", 1770, bemerkt: \"Unter der Regierung Edwards VI. scheinen sich die Engländer in der Tat mit vollem Ernst auf Encouragierung der Manufakturen und Beschäftigung der Armen verlegt zu haben. Dies ersehn wir aus einem merkwürdigen Statut, worin es heißt, daß alle Vagabunden gebrandmarkt werden sollen\" usw. (l.c.p. 5.)",
+   "indonesian": "(221) Penulis \"Essay on Trade etc.\", 1770, mencatat: \"Di bawah pemerintahan Edward VI orang Inggris tampaknya sungguh-sungguh dengan segala keseriusan menekuni dorongan manufaktur dan pempekerjaan orang miskin. Hal ini kita lihat dari sebuah statuta yang menarik, yang di dalamnya dikatakan bahwa semua gelandangan harus dicap\" dan seterusnya. (l.c. hlm. 5.)"
+  },
+  {
+   "id": "KAP-67.02",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(221a) Thomas Morus sagt in seiner \"Utopia\" [p. 41. 42]: \"So geschieht's, daß ein gieriger und unersättlicher Vielfraß, die wahre Pest seines Geburtslandes, Tausende von Acres Land zusammenpacken und innerhalb einer Umpfählung oder einer Hecke einzäunen, oder durch Gewalt und Unbill ihre Eigner so abhetzen kann, daß sie gezwungen sind, alles zu verkaufen. Durch ein Mittel oder das andre, es mag biegen oder brechen, werden sie genötigt fortzutrollen - arme, einfältige, elende Seelen! Männer, Weiber, Gatten, Frauen, vaterlose Kinder, Witwen, jammernde Mütter mit ihren Säuglingen und der ganze Haushalt, gering an Mitteln und zahlreich an Köpfen, da der Ackerbau vieler Hände bedurfte. Weg schleppen sie sich, sage ich, aus der bekannten und gewohnten Heimstätte, ohne einen Ruheplatz zu finden; der Verkauf von all ihrem Hausgerät, obgleich von keinem großen Wert, würde unter andren Umständen einen gewissen Erlös geben; aber plötzlich an die Luft gesetzt, müssen sie ihn zu Spottpreisen losschlagen. Und wenn sie umhergeirrt, bis der letzte Heller verzehrt ist, was anders können sie tun außer stehlen und dann, bei Gott, in aller Form Rechtens gehangen werden, oder auf den Bettel ausgehn? Und auch dann werden sie ins Gefängnis geschmissen, als Vagabunden, weil sie sich herumtreiben und nicht arbeiten; sie, die kein Mensch an die Arbeit setzen will, sie mögen sich noch so eifrig dazu erbieten.\" Von diesen armen Flüchtlingen, von denen Thomas Morus sagt, daß man sie zum Diebstahl zwang, \"wurden 72.000 große und kleine Diebe hingerichtet unter der Regierung Heinrich des Achten\". (Holinshed, \"Description of England\". v. I. p. 186.) Zu Elisabeths Zeiten wurden \"Landstreicher reihenweise aufgeknüpft; indes verstrich gewöhnlich kein Jahr, worin nicht 300 oder 400 an einem Platz oder dem andren dem Galgen anheimfielen\". (Strype. \"Annals of the Reformation and Establishment of Religion, and other Various Occurences in the Church of England during Queen Elisabeth's Happy Reign,\", 2nd ed. 1725, vol. II.) Nach demselben Strype wurden in Somersetshire in einem einzigen Jahr 40 Personen hingerichtet, 35 gebrandmarkt, 37 ausgepeitscht und 183 \"verzweifelte Bösewichter\" freigegeben. Dennoch, sagt er, \"schließt diese große Zahl der Angeklagten nicht 1/5 der peinlichen Verbrechen ein, dank der Fahrlässigkeit der Friedensrichter und dem albernen Mitleid des Volkes\". Er fügt hinzu: \"Die andren Grafschaften in England waren in keiner beßren Lage als Somersetshire und viele selbst in einer schlechteren.\"",
+   "indonesian": "(221a) Thomas Morus berkata dalam \"Utopia\"-nya [hlm. 41, 42]: \"Demikianlah terjadi bahwa seorang pelahap rakus dan tak terpuaskan, wabah sejati negeri kelahirannya, dapat mengumpulkan ribuan acre tanah dan memagarinya di dalam pagar atau pagar tanaman, atau melalui kekerasan dan ketidakadilan begitu menganiaya pemiliknya sehingga mereka dipaksa menjual semuanya. Dengan satu cara atau cara lain, entah melengkung atau patah, mereka dipaksa bergulir pergi — jiwa-jiwa miskin, sederhana, sengsara! Laki-laki, perempuan, suami, istri, anak yatim, janda, ibu yang meratap dengan bayinya, dan seluruh rumah tangga, kecil dalam sarana dan banyak dalam jumlah kepala, karena pertanian memerlukan banyak tangan. Mereka menyeret diri pergi, kataku, dari tempat tinggal yang dikenal dan biasa, tanpa menemukan tempat istirahat; penjualan semua perabot rumah mereka, meskipun tidak bernilai besar, dalam keadaan lain akan memberi hasil tertentu; tetapi tiba-tiba diusir ke udara terbuka, mereka harus menjualnya dengan harga ejekan. Dan jika mereka telah mengembara sampai keping terakhir habis, apa lagi yang dapat mereka lakukan selain mencuri dan kemudian, demi Tuhan, digantung menurut segala bentuk hukum, atau pergi mengemis? Dan juga dalam hal itu mereka dilemparkan ke penjara sebagai gelandangan, karena mereka berkeliaran dan tidak bekerja; mereka, yang tidak seorang pun mau mempekerjakan, betapa pun bersemangat mereka menawarkan diri.\" Dari para pelarian miskin ini, yang tentang mereka Thomas Morus berkata bahwa mereka dipaksa mencuri, \"72.000 pencuri besar dan kecil dieksekusi di bawah pemerintahan Henry VIII\". (Holinshed, \"Description of England\", jilid I, hlm. 186.) Pada zaman Elizabeth \"gelandangan digantung berderet-deret; namun biasanya tidak berlalu satu tahun pun yang di dalamnya tidak ada 300 atau 400 orang di satu tempat atau tempat lain yang jatuh ke tiang gantungan\". (Strype, \"Annals of the Reformation and Establishment of Religion, and other Various Occurences in the Church of England during Queen Elisabeth's Happy Reign\", edisi ke-2, 1725, jilid II.) Menurut Strype yang sama, di Somersetshire dalam satu tahun saja 40 orang dieksekusi, 35 dicap, 37 dicambuk, dan 183 \"penjahat putus asa\" dibebaskan. Meskipun demikian, katanya, \"jumlah besar terdakwa ini tidak mencakup 1/5 kejahatan pidana, berkat kelalaian hakim perdamaian dan belas kasihan bodoh rakyat\". Ia menambahkan: \"County-county lain di Inggris tidak berada dalam keadaan lebih baik daripada Somersetshire dan banyak yang bahkan dalam keadaan lebih buruk.\""
+  },
+  {
+   "id": "KAP-67.03",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(222) \"Wann immer die Gesetzgebung versucht, die Differenzen zwischen Unternehmern und ihren Arbeitern zu regeln, sind ihre Ratgeber immer die Unternehmer\" sagt A. Smith. \"Der Geist der Gesetze ist das Eigentum\", sagt Linguet.",
+   "indonesian": "(222) \"Setiap kali perundang-undangan mencoba mengatur perbedaan antara pengusaha dan pekerja mereka, penasihatnya selalu para pengusaha,\" kata A. Smith. \"Jiwa undang-undang adalah milik,\" kata Linguet."
+  },
+  {
+   "id": "KAP-67.04",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(223) [B.Byles,] \"Sophisms of Free Trade. By a Barrister\", Lond. 1850. p.2 06. Er setzt maliziös hinzu. \"Wir waren stets bei der Hand, für den Anwender einzuschreiten. Kann nichts geschehn für den Angewandten?\"",
+   "indonesian": "(223) [B. Byles,] \"Sophisms of Free Trade. By a Barrister\", London 1850, hlm. 206. Ia menambahkan dengan jahat: \"Kami selalu siap campur tangan untuk pihak yang memakai. Tidak dapatkah sesuatu dilakukan untuk pihak yang dipakai?\""
+  },
+  {
+   "id": "KAP-67.05",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(224) Aus einer Klausel des Statuts 2 Jakob I., c. 6, ersieht man, daß gewisse Tuchmacher sich herausnahmen, den Lohntarif offiziell als Friedensrichter in ihren eignen Werkstätten zu diktieren. - In Deutschland waren namentlich nach dem Dreißigjährigen Krieg Statuten zur Niederhaltung des Arbeitslohns häufig. \"Sehr lästig war den Gutsherrn in dem menschenleeren Boden der Mangel an Dienstboten und Arbeitern. Allen Dorfsassen wurde verboten, Kammern an ledige Männer und Frauen zu vermieten, alle solche Inlieger sollten der Obrigkeit angezeigt und ins Gefängnis gesteckt werden, falls sie nicht Dienstboten werden wollten, auch wenn sie sich von andrer Tätigkeit erhielten, den Bauern um Taglohn säten oder gar mit Geld und Getreide handelten. ('Kaiserliche Privilegien und Sanctiones für Schlesien', I, 125.) Durch ein ganzes Jahrhundert wird in den Verordnungen der Landesherrn immer wieder bittre Klage geführt über das boshafte und mutwillige Gesindel, das sich in die harten Bedingungen nicht fügen, mit dem gesetzlichen Lohn nicht zufrieden sein will; dem einzelnen Gutsherrn wird verboten, mehr zu geben, als die Landschaft in einer Taxe festgesetzt hat. Und doch sind die Bedingungen des Dienstes nach dem Krieg zuweilen noch besser, als sie 100 Jahre später waren; noch erhielt das Gesinde 1652 in Schlesien zweimal in der Woche Fleisch, noch in unsrem Jahrhundert hat es ebendort Kreise gegeben. wo sie es nur dreimal im Jahr erhielten. Auch der Taglohn war nach dem Kriege höher als in den folgenden Jahrhunderten. (G. Freytag.)",
+   "indonesian": "(224) Dari satu klausul Statuta 2 Jakob I, bab 6, terlihat bahwa pembuat kain tertentu berani mendiktekan tarif upah secara resmi sebagai hakim perdamaian di bengkel mereka sendiri. — Di Jerman, terutama sesudah Perang Tiga Puluh Tahun, statuta untuk menekan upah kerja sering terjadi. \"Sangat menyusahkan bagi tuan-tuan tanah di tanah yang kosong manusia adalah kekurangan pelayan dan pekerja. Semua penghuni desa dilarang menyewakan kamar kepada laki-laki dan perempuan lajang; semua penghuni semacam itu harus dilaporkan kepada penguasa dan dimasukkan ke penjara jika mereka tidak mau menjadi pelayan, juga jika mereka menghidupi diri dari kegiatan lain, menabur untuk petani dengan upah harian, atau bahkan berdagang uang dan gandum. ('Kaiserliche Privilegien und Sanctiones für Schlesien', I, 125.) Selama satu abad penuh dalam peraturan-peraturan penguasa wilayah terus-menerus diajukan keluhan pahit tentang gerombolan jahat dan keras kepala yang tidak mau tunduk pada syarat-syarat keras, tidak mau puas dengan upah menurut undang-undang; tuan tanah perorangan dilarang memberi lebih daripada yang ditetapkan wilayah dalam suatu taksa. Dan namun syarat-syarat pelayanan sesudah perang kadang-kadang masih lebih baik daripada 100 tahun kemudian; pelayan masih menerima pada 1652 di Silesia daging dua kali seminggu, masih pada abad kita di sana ada distrik-distrik tempat mereka hanya menerimanya tiga kali setahun. Upah harian juga sesudah perang lebih tinggi daripada pada abad-abad berikutnya. (G. Freytag.)"
+  },
+  {
+   "id": "KAP-67.06",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(225) Artikel I dieses Gesetzes lautet: \"Da eine der Grundlagen der französischen Verfassung in der Aufhebung aller Arten von Vereinigungen der Bürger desselben Standes und Berufs besteht, ist es verboten, sie unter irgendwelchem Vorwand oder in irgendwelcher Form wiederherzustellen.\" Artikel IV erklärt, daß, wenn \"Bürger, die zum selben Beruf, Gewerbe, Handwerk gehören, zusammen beratschlagten und gemeinsame Abmachungen träfen, die darauf abzielen, die Leistungen ihres Gewerbes oder ihrer Arbeit zu verweigern oder nur zu einem bestimmten Preis zu gewähren, so sind besagte Beratungen und Abmachungen ... als verfassungswidrig und als Attentate auf die Freiheit und die Menschenrechte zu erklären usw.\", also Staatsverbrechen, ganz wie in den alten Arbeiterstatuten. (\"Révolutions de Paris\", Paris 1791, t. III, p. 523.)",
+   "indonesian": "(225) Pasal I undang-undang ini berbunyi: \"Karena salah satu dasar konstitusi Prancis terdiri atas penghapusan segala jenis perkumpulan warga dari kedudukan dan profesi yang sama, dilarang memulihkannya dengan dalih apa pun atau dalam bentuk apa pun.\" Pasal IV menyatakan bahwa, jika \"warga yang termasuk profesi, usaha, kerajinan yang sama, bersama-sama berunding dan membuat kesepakatan bersama yang bertujuan menolak layanan usaha atau kerja mereka atau hanya memberikannya dengan harga tertentu, maka perundingan dan kesepakatan tersebut ... harus dinyatakan bertentangan dengan konstitusi dan sebagai serangan terhadap kebebasan dan hak asasi manusia dan seterusnya\", jadi kejahatan negara, sama seperti dalam statuta pekerja lama. (\"Révolutions de Paris\", Paris 1791, jilid III, hlm. 523.)"
+  },
+  {
+   "id": "KAP-67.07",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(226) Buchez et Roux, \"Histoire Parlementaire\", t. X, p. l93-195 passim.",
+   "indonesian": "(226) Buchez et Roux, \"Histoire Parlementaire\", jilid X, hlm. 193-195 passim."
+  },
+  {
+   "id": "KAP-67.08",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(227) \"Pächter\", sagt Harrison in seiner \"Description of England\", \"denen es früher schwer ward, 4 Pfd.St. Rente zu zahlen, zahlen jetzt 40, 50, l00 Pfd.St. und glauben doch ein schlechtes Geschäft gemacht zu haben, wenn sie nach Ablauf ihres Pachtkontrakts nicht 6-7 Jahre Rente zurücklegen.\"",
+   "indonesian": "(227) \"Penyewa\", kata Harrison dalam \"Description of England\"-nya, \"yang dahulu sulit membayar sewa 4 pound sterling, sekarang membayar 40, 50, 100 pound sterling dan masih percaya telah membuat usaha yang buruk jika sesudah berakhirnya kontrak sewa mereka tidak menyisihkan sewa 6-7 tahun.\""
+  },
+  {
+   "id": "KAP-67.09",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(228) Über den Einfluß der Depreziation des Geldes im 16. Jahrhundert auf verschiedne Klassen der Gesellschaft: \"A Compendious or Briefe Examination of Certayne Ordinary Complaints of Diverse of our Countrymen in these our Davs. By W. S., Gentleman\", (London 1581). Die Dialogform dieser Schrift trug dazu bei, daß man sie lange Shakespeare zuschrieb und noch 1751 unter seinem Namen neu herausgab. Ihr Verfasser ist William Stafford. An einer Stelle räsoniert der Ritter (Knight) wie folgt:",
+   "indonesian": "(228) Tentang pengaruh depresiasi uang pada abad ke-16 atas berbagai kelas masyarakat: \"A Compendious or Briefe Examination of Certayne Ordinary Complaints of Diverse of our Countrymen in these our Davs. By W. S., Gentleman\", (London 1581). Bentuk dialog tulisan ini ikut menyebabkan ia lama dinisbatkan kepada Shakespeare dan masih pada 1751 diterbitkan ulang atas namanya. Penulisnya adalah William Stafford. Di satu tempat sang Ksatria (Knight) beralasan sebagai berikut:"
+  },
+  {
+   "id": "KAP-67.10",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Knight: \"Ihr, mein Nachbar, der Landmann, Ihr Herr Händler, und Ihr, Gevatter Kupferschmied, sowie die anderen Handwerker, Ihr wißt Euch schon ganz gut zu helfen. Denn um wieviel alle Dinge teurer sind, als sie waren, um soviel erhöht Ihr die Preise Eurer Waren und Tätigkeiten, die Ihr wieder verkauft. Aber wir haben nichts zu verkaufen, dessen Preise wir erhöhen könnten, um einen Ausgleich zu schaffen für die Dinge, die wir wieder kaufen müssen.\" An einer andren Stelle fragt der Knight den Doktor: \"Ich bitte Euch, was sind das für Gruppen von Leuten, die Ihr meint. Und, erstens, welche werden Eurer Meinung nach dabei keinen Verlust haben?\" - Doktor: \"Ich meine, alle diese, die vom Kaufen und Verkaufen leben, denn teuer wie sie kaufen, verkaufen sie nachher.\" - Knight: \"Welches ist die nächste Gruppe, die, wie Ihr sagt, dabei gewinnen wird?\" - Doktor: \"Nun, alle, die Pachtungen oder Farmen in eigner Bearbeitung\" (d.h. Bebauung) \"haben, zur alten Pacht, denn da, wo sie nach der alten Rate zahlen, verkaufen sie nach der neuen - das bedeutet, daß sie für ihr Land recht wenig zahlen und alles was darauf wächst, teuer verkaufen...\" Knight: \"Welche Gruppe ist es, die, wie Ihr sagt, einen größeren Verlust dabei haben soll, als diese Gewinn hatten?\" - Doktor: \"Es sind alle Adligen, Herren und alle andern, die entweder von einer festen Rente oder einem Stipendium leben, oder ihren Boden nicht selbst bearbeiten\" (bebauen), \"oder sich nicht mit Kaufen und Verkaufen beschäftigen.\"",
+   "indonesian": "Knight: \"Anda, tetangga saya, petani, Anda Tuan Pedagang, dan Anda, saudara Tukang Tembaga, serta para pengrajin lain, Anda sudah tahu cukup baik menolong diri sendiri. Sebab sebanyak semua benda lebih mahal daripada sebelumnya, sebanyak itu pula Anda menaikkan harga komoditas dan kegiatan Anda yang Anda jual kembali. Tetapi kami tidak mempunyai apa-apa untuk dijual yang harganya dapat kami naikkan untuk menciptakan penyeimbang bagi benda-benda yang harus kami beli kembali.\" Di tempat lain Knight bertanya kepada Doktor: \"Saya mohon, kelompok orang apakah yang Anda maksud. Dan, pertama-tama, kelompok manakah yang menurut pendapat Anda tidak akan menderita kerugian dalam hal ini?\" — Doktor: \"Maksud saya, semua mereka yang hidup dari membeli dan menjual, sebab semahal mereka membeli, mereka menjual sesudahnya.\" — Knight: \"Kelompok berikutnya manakah yang, kata Anda, akan untung dalam hal ini?\" — Doktor: \"Nah, semua yang mempunyai penyewaan atau pertanian dalam pengolahan sendiri\" (yakni pembudidayaan) \"dengan sewa lama, sebab di tempat mereka membayar menurut tarif lama, mereka menjual menurut tarif baru — itu berarti mereka membayar sangat sedikit untuk tanah mereka dan menjual mahal segala sesuatu yang tumbuh di atasnya...\" Knight: \"Kelompok manakah yang, kata Anda, akan menderita kerugian lebih besar dalam hal ini daripada keuntungan kelompok itu?\" — Doktor: \"Mereka adalah semua bangsawan, tuan, dan semua orang lain yang hidup entah dari sewa tetap atau tunjangan, atau tidak mengolah tanahnya sendiri\" (membudidayakannya), \"atau tidak menyibukkan diri dengan membeli dan menjual.\""
+  },
+  {
+   "id": "KAP-67.11",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(229) In Frankreich wird der Régisseur, der Verwalter und Eintreiber der Leistungen an den Feudalherrn wahrend des früheren Mittelalters, bald ein homme d'affaires, der sich durch Erpressung, Prellerei usw. zum Kapitalisten hinaufschwindelt. Diese Regisseurs waren manchmal selbst vornehme Herrn. Z.B.: \"Diese Rechnung gibt Herr Jacques de Thoraisse, ritterlicher Schloßherr auf Besançon, dem Herrn, der zu Dijon Rechnung führt für den Herrn Herzog und Grafen von Burgund über die Renten, die der genannten Schloßherrschaft gehören, vom 25. Tage des Dezembers 1359 bis zum 28. Tage des Dezembers 1360.\" (Alexis Monteil, \"Histoire des Matériaux manuscrits etc.\", p. 234, 235.) Es zeigt sich schon hier, wie in allen Sphären des gesellschaftlichen Lebens der Löwenanteil dem Vermittler zufällt. Im ökonomischen Gebiet z.B. schöpfen Finanziers, Börsenmänner, Kaufleute, Kleinkrämer, den Rahm der Geschäfte ab; im bürgerlichen Recht pflückt der Advokat die Parteien; in der Politik bedeutet der Repräsentant mehr als die Wähler, der Minister mehr als der Souverän; in der Religion wird Gott in den Hintergrund gedrängt vom \"Mittler\" und dieser wiederum zurück geschoben von den Pfaffen, die wieder unvermeidliche Vermittler sind zwischen dem guten Hirten und seinen Schafen. Wie in England, so waren in Frankreich die großen Feudalterritorien in unendlich viele kleine Wirtschaften geteilt, aber unter ungleich ungünstigeren Bedingungen für das Landvolk. Während des 14. Jahrhunderts kamen die Pachten, fermes oder terriers auf. Ihre Zahl wuchs beständig, weit über 100.000. Sie zahlten eine vom 12. bis zum 5. Teil des Produkts wechselnde Grundrente in Geld oder in natura. Die terriers waren Lehn, Hinterlehn etc. (fiefs, arrière-fiefs), je nach Weit und Umfang der Domänen, wovon manche nur wenige arpents zählten. Alle diese terriers besaßen Gerichtsbarkeit in irgendeinem Grad über die Bodeninsassen; es gab vier Grade. Man begreift den Druck des Landvolks unter allen diesen kleinen Tyrannen. Monteil sagt, daß es damals 160.000 Gerichte in Frankreich gab, wo heute 4.000 Tribunale (Friedensgerichte eingeschlossen) genügen.",
+   "indonesian": "(229) Di Prancis, régisseur, pengelola dan penagih prestasi kepada tuan feodal selama awal Abad Pertengahan, segera menjadi homme d'affaires yang melalui pemerasan, penipuan, dan sebagainya menipu diri naik menjadi kapitalis. Para régisseur ini kadang-kadang sendiri adalah tuan-tuan terhormat. Misalnya: \"Rekening ini diberikan Tuan Jacques de Thoraisse, tuan kastel ksatria di Besançon, kepada tuan yang membuat rekening di Dijon untuk tuan adipati dan count Burgundia atas sewa-sewa yang termasuk kastel tersebut, dari hari ke-25 Desember 1359 sampai hari ke-28 Desember 1360.\" (Alexis Monteil, \"Histoire des Matériaux manuscrits etc.\", hlm. 234, 235.) Sudah di sini terlihat, seperti di semua bidang kehidupan masyarakat, bagian singa jatuh kepada perantara. Di bidang ekonomi, misalnya, para pemodal, orang bursa, pedagang, pedagang kecil, menyendok krim usaha; dalam hukum perdata advokat memetik para pihak; dalam politik wakil berarti lebih daripada pemilih, menteri lebih daripada penguasa; dalam agama Tuhan didorong ke latar belakang oleh \"perantara\" dan perantara ini kembali didorong mundur oleh para pendeta, yang kembali menjadi perantara yang tak terhindarkan antara gembala yang baik dan domba-dombanya. Seperti di Inggris, demikian pula di Prancis wilayah feodal besar terbagi menjadi usaha-usaha kecil yang tak berhingga banyaknya, tetapi dalam syarat-syarat yang jauh lebih tidak menguntungkan bagi rakyat desa. Selama abad ke-14 muncul penyewaan, fermes atau terriers. Jumlahnya terus bertambah, jauh melampaui 100.000. Mereka membayar sewa tanah yang berubah dari 1/12 sampai 1/5 produk, dalam uang atau natura. Para terrier adalah tanah pinjaman, tanah pinjaman turunan, dan sebagainya (fiefs, arrière-fiefs), menurut luas dan lingkup domain, yang beberapa di antaranya hanya berjumlah beberapa arpent. Semua terrier ini memiliki yurisdiksi dalam tingkat tertentu atas penghuni tanah; ada empat tingkat. Orang memahami tekanan rakyat desa di bawah semua tiran kecil ini. Monteil berkata bahwa pada waktu itu ada 160.000 pengadilan di Prancis, tempat hari ini 4.000 tribunal (termasuk pengadilan perdamaian) mencukupi."
+  },
+  {
+   "id": "KAP-67.12",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(230) In seinen \"Notions de Philosophie Naturelle\", Paris 1838.",
+   "indonesian": "(230) Dalam \"Notions de Philosophie Naturelle\"-nya, Paris 1838."
+  },
+  {
+   "id": "KAP-67.13",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(231) Ein Punkt, den Sir James Steuart betont.",
+   "indonesian": "(231) Suatu titik yang ditekankan Sir James Steuart."
+  },
+  {
+   "id": "KAP-67.14",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(232) \"Ich werde gestatten\", sagt der Kapitalist, \"daß ihr die Ehre habt, mir zu dienen, unter der Bedingung, daß ihr mir für die Mühe, die ich mir mache, euch zu kommandieren, das wenige gebt, was euch bleibt.\" (J. J. Rousseau, \"Discours sur l'Économie Politique\", [Genève 1760, p 70].)",
+   "indonesian": "(232) \"Saya akan mengizinkan\", kata kapitalis, \"bahwa kalian mendapat kehormatan melayani saya, dengan syarat bahwa kalian memberi saya, untuk jerih payah yang saya lakukan memerintah kalian, sedikit yang masih tersisa bagi kalian.\" (J. J. Rousseau, \"Discours sur l'Économie Politique\", [Jenewa 1760, hlm. 70].)"
+  },
+  {
+   "id": "KAP-67.15",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(233) Mirabeau, l.c., t. III, p. 20-109 passim. Wenn Mirabeau die zersplitterten Werkstätten auch für ökonomischer und produktiver hält als die \"vereinigten\", und in den letztren bloß künstliche Treibhauspflanzen unter der Pflege der Staatsregierungen sieht, erklärt sich das aus dem damaligen Zustand eines großen Teils der kontinentalen Manufakturen.",
+   "indonesian": "(233) Mirabeau, l.c., jilid III, hlm. 20-109 passim. Jika Mirabeau menganggap bengkel-bengkel yang terpecah-belah lebih ekonomis dan produktif daripada yang \"bersatu\", dan dalam yang terakhir hanya melihat tanaman rumah kaca buatan di bawah perawatan pemerintah negara, hal itu dapat dijelaskan dari keadaan pada waktu itu dari sebagian besar manufaktur kontinental."
+  },
+  {
+   "id": "KAP-67.16",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(234) \"Zwanzig Pfund Wolle unauffällig in den jährlichen Kleiderbedarf einer Arbeiterfamilie verwandelt, durch ihren eignen Fleiß in den Pausen zwischen ihren anderen Arbeiten - das erregt kein Aufsehen. Aber bringt die Wolle auf den Markt, schickt sie in die Fabrik, dann zum Makler, dann zum Händler, dann habt ihr große Handels-Operationen und nominelles Kapital aufgewandt im zwanzigfachen Betrag ihres Werts ... Die arbeitende Klasse wird so ausgebeutet, um eine verelendete Fabrikbevölkerung, eine Parasitenklasse von Ladenbesitzern und ein fiktives Handels-, Geld- und Finanzsystem zu erhalten.\" (David Urquhart, l.c.p. 120.)",
+   "indonesian": "(234) \"Dua puluh pon wol yang diubah tanpa mencolok menjadi kebutuhan pakaian tahunan keluarga pekerja, melalui kerajinan mereka sendiri dalam jeda di antara pekerjaan mereka yang lain — itu tidak menimbulkan kehebohan. Tetapi bawalah wol ke pasar, kirimlah ke pabrik, lalu ke makelar, lalu ke pedagang, maka kalian mempunyai operasi perdagangan besar dan kapital nominal yang dikeluarkan sebesar dua puluh kali nilainya ... Kelas pekerja demikian dieksploitasi untuk mempertahankan penduduk pabrik yang sengsara, kelas parasit pemilik toko, dan sistem perdagangan, uang, dan keuangan yang fiktif.\" (David Urquhart, l.c. hlm. 120.)"
+  },
+  {
+   "id": "KAP-67.17",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(235) Ausnahme bildet hier Cromwells Zeit. Solange die Republik währte, erhob sich die englische Volksmasse in allen Schichten aus der Degradation, wozu sie unter den Tudors gesunken war.",
+   "indonesian": "(235) Pengecualian di sini adalah zaman Cromwell. Selama republik berlangsung, massa rakyat Inggris di semua lapisan bangkit dari degradasi yang ke dalamnya mereka telah tenggelam di bawah wangsa Tudor."
+  },
+  {
+   "id": "KAP-67.18",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(236) Tuckett weiß, daß aus den eigentlichen Manufakturen und der Zerstörung der ländlichen oder häuslichen Manufaktur, mit Einführung der Maschinerie, die große Wollindustrie hervorgeht. (Tuckett, l.c., v. I, p. 139-l44.) \"Der Pflug, das Joch waren die Erfindung von Göttern und die Beschäftigung von Heroen: sind Webstuhl, Spindel und Spinnrad minder edler Abkunft? Ihr trennt das Spinnrad und den Pflug, die Spindel und das Joch, und erhaltet Fabriken und Armenhäuser, Kredit und Paniks, zwei feindliche Nationen, agrikole und kommerzielle.\" (David Urquhart, l.c.p. 122.) Nun kommt aber Carey und klagt, sicher nicht mit Unrecht, England an, daß es jedes andre Land in ein bloßes Agrikulturvolk zu verwandeln strebt, dessen Fabrikant England. Er behauptet, in dieser Art sei die Türkei ruiniert worden, weil \"den Eignern und Bebauern des Bodens niemals gestattet war\" (von England), \"sich selbst zu kräftigen durch die natürliche Allianz zwischen dem Pflug und dem Webstuhl, dem Hammer und der Egge\". (\"The Slave Trade\", p. 125.) Nach ihm ist Urquhart selbst einer der Hauptagenten des Ruins der Türkei, wo er im englischen Interesse Freihandelspropaganda gemacht habe. Das Beste ist, daß Carey, nebenbei großer Russenknecht, durch das Protektionssystem jenen Scheidungsprozeß, den es beschleunigt, verhindern will.",
+   "indonesian": "(236) Tuckett tahu bahwa dari manufaktur yang sesungguhnya dan penghancuran manufaktur pedesaan atau rumah tangga, dengan diperkenalkannya mesin, muncul industri wol besar. (Tuckett, l.c., jilid I, hlm. 139-144.) \"Bajak, kuk adalah penemuan dewa-dewa dan pekerjaan para pahlawan: apakah alat tenun, gelendong, dan roda pemintal kurang mulia asal-usulnya? Kalian memisahkan roda pemintal dan bajak, gelendong dan kuk, dan kalian memperoleh pabrik dan rumah orang miskin, kredit dan kepanikan, dua bangsa yang bermusuhan, agrikultural dan komersial.\" (David Urquhart, l.c. hlm. 122.) Namun kini datang Carey dan menuduh, tentu tidak tanpa alasan, Inggris bahwa ia berusaha mengubah setiap negeri lain menjadi rakyat agrikultural belaka, yang pabrikannya adalah Inggris. Ia menyatakan bahwa dengan cara ini Turki telah diruntuhkan, karena \"para pemilik dan pembudidaya tanah tidak pernah diizinkan\" (oleh Inggris) \"menguatkan diri melalui aliansi alami antara bajak dan alat tenun, palu dan garu\". (\"The Slave Trade\", hlm. 125.) Menurutnya Urquhart sendiri adalah salah satu agen utama keruntuhan Turki, tempat ia, demi kepentingan Inggris, telah melakukan propaganda perdagangan bebas. Yang terbaik ialah bahwa Carey, di samping itu hamba Rusia yang besar, melalui sistem proteksi hendak mencegah proses pemisahan yang dipercepat oleh sistem itu."
+  },
+  {
+   "id": "KAP-67.19",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(237) Die philanthropischen englischen Ökonomen, wie Mill, Rogers, Goldwin Smith, Fawcett usw., und liberale Fabrikanten, wie John Bright und Kons., fragen, wie Gott den Kain nach seinem Bruder Abel, so den englischen Grundaristokraten, wo sind unsre Tausende von Freeholders hingekommen? Aber wo seid ihr denn hergekommen? Aus der Vernichtung jener Freeholders. Warum fragt ihr nicht weiter, wo sind die unabhängigen Weber, Spinner, Handwerker hingekommen?",
+   "indonesian": "(237) Para ekonom Inggris yang filantropis, seperti Mill, Rogers, Goldwin Smith, Fawcett, dan sebagainya, dan fabrikant liberal, seperti John Bright dan kawan-kawan, bertanya, sebagaimana Allah bertanya kepada Kain tentang saudaranya Habel, demikian pula kepada aristokrat tanah Inggris, ke mana perginya ribuan freeholder kami? Tetapi dari mana kalian sendiri datang? Dari penghancuran para freeholder itu. Mengapa kalian tidak bertanya lebih lanjut, ke mana perginya para penenun, pemintal, pengrajin yang mandiri?"
+  },
+  {
+   "id": "KAP-67.20",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(238) Industriell hier im Gegensatz zu agrikol. Im \"kategorischen\" Sinn ist der Pächter ein industrieller Kapitalist so gut wie der Fabrikant.",
+   "indonesian": "(238) Industrial di sini sebagai lawan agrikultural. Dalam arti \"kategoris\" penyewa adalah kapitalis industrial sama seperti fabrikant."
+  },
+  {
+   "id": "KAP-67.21",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(239) \"The Natural and Artifical Rights of Property Contrasted\", Lond. 1832, p. 98, 99. Verfasser der anonymen Schrift: Th. Hodgskin.",
+   "indonesian": "(239) \"The Natural and Artifical Rights of Property Contrasted\", London 1832, hlm. 98, 99. Penulis tulisan anonim itu: Th. Hodgskin."
+  },
+  {
+   "id": "KAP-67.22",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(240) Sogar noch 1794 schickten die kleinen Tuchmacher von Leeds eine Deputation an das Parlament, zur Petition um ein Gesetz, das jedem Kaufmann verbieten sollte, Fabrikant zu werden. (Dr. Aikin, l.c.)",
+   "indonesian": "(240) Bahkan masih pada 1794 para pembuat kain kecil Leeds mengirim delegasi kepada parlemen, untuk memohon undang-undang yang melarang setiap pedagang menjadi fabrikant. (Dr. Aikin, l.c.)"
+  },
+  {
+   "id": "KAP-67.23",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(241) William Howitt, \"Colonization and Christianity. A Popular History of the Treatment of the Natives by the Europeans in all their Colonies\", Lond. 1838, p. 9. Über die Behandlung der Sklaven gute Kompilation bei Charles Comte, \"Traité de la Législation\", 3me éd.. Bruxelles 1837. Man muß dies Zeug im Detail studieren, um zu sehn, wozu der Bourgeois sich selbst und den Arbeiter macht, wo er die Welt ungeniert nach seinem Bilde modeln kann.",
+   "indonesian": "(241) William Howitt, \"Colonization and Christianity. A Popular History of the Treatment of the Natives by the Europeans in all their Colonies\", London 1838, hlm. 9. Tentang perlakuan terhadap budak, kompilasi yang baik pada Charles Comte, \"Traité de la Législation\", edisi ke-3, Brussel 1837. Orang harus mempelajari barang ini secara rinci untuk melihat menjadi apa borjuis menjadikan dirinya sendiri dan pekerja, di tempat ia tanpa sungkan dapat membentuk dunia menurut gambarnya."
+  },
+  {
+   "id": "KAP-67.24",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(242) Thomas Stamford Raffles, late Lieut. Gov. of that island, \"The History of Java\", Lond. 1817. [v. II, p. CXC, CXCI.]",
+   "indonesian": "(242) Thomas Stamford Raffles, mantan Letnan Gubernur pulau itu, \"The History of Java\", London 1817. [jilid II, hlm. CXC, CXCI.]"
+  },
+  {
+   "id": "KAP-67.25",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(243) Im Jahr 1866 starben in der einzigen Provinz Orissa mehr als eine Million Hindus am Hungertod. Nichtsdestoweniger suchte man die indische Staatskasse zu bereichern durch die Preise, wozu man den Verhungernden Lebensmittel abließ.",
+   "indonesian": "(243) Pada tahun 1866 di provinsi Orissa saja lebih dari satu juta orang Hindu mati kelaparan. Meskipun demikian, orang berusaha memperkaya kas negara India melalui harga-harga yang dengannya bahan makanan dilepas kepada orang yang kelaparan."
+  },
+  {
+   "id": "KAP-67.26",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(243a) William Cobbett bemerkt, daß in England alle öffentlichen Anstalten als \"königliche\" bezeichnet werden, zum Ersatz dafür gab es jedoch die \"National\"-Schuld (national debt).",
+   "indonesian": "(243a) William Cobbett mencatat bahwa di Inggris semua lembaga publik disebut \"kerajaan\", sebagai penggantinya ada utang \"Nasional\" (national debt)."
+  },
+  {
+   "id": "KAP-67.27",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(243b) \"Wenn die Tataren heute Europa überfluteten, würde es schwerhalten, ihnen verständlich zu machen, was bei uns ein Finanzier ist. (Montesquieu, \"Esprit des lois\", t. IV, p. 33, éd. Londres 1769.)",
+   "indonesian": "(243b) \"Jika orang Tatar hari ini membanjiri Eropa, akan sulit membuat mereka memahami apa yang di tempat kita disebut pemodal. (Montesquieu, \"Esprit des lois\", jilid IV, hlm. 33, edisi London 1769.)"
+  },
+  {
+   "id": "KAP-67.28",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(244) \"Pourquoi aller chercher si loin la cause de l'éclat manufacturier de la Saxe avant la guerre? Cent quatre-vingt millions de dettes faites par les souverains!\" (Mirabeau, l.c., t. VI, p. 101.)",
+   "indonesian": "(244) \"Pourquoi aller chercher si loin la cause de l'éclat manufacturier de la Saxe avant la guerre? Cent quatre-vingt millions de dettes faites par les souverains!\" (Mirabeau, l.c., jilid VI, hlm. 101.)"
+  },
+  {
+   "id": "KAP-67.29",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(245) Eden, l.c., b. II, ch. I, p. 421.",
+   "indonesian": "(245) Eden, l.c., buku II, bab I, hlm. 421."
+  },
+  {
+   "id": "KAP-67.30",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(246) \"John Fielden, l.c.p. 5, 6. Über die ursprünglichen Infamien des Fabrikwesens vgl. Dr. Aikin (1795), l.c.p. 219, und Gisborne, \"Enquiry into the duties of men\" 1795, v. II. - Da die Dampfmaschine die Fabriken von den ländlichen Wasserfällen weg in die Mitte von Städten verpflanzte, fand der \"entsagungslustige\" Plusmacher das Kindermaterial nun zur Hand, ohne gewaltsame Sklavenzufuhr aus den Workhouses. - Als Sir R. Peel (Vater des \"Ministers der Plausibilität\") seine Bill zum Schutz der Kinder 1815 einbrachte, erklärte F. Horner (lumen des Bullion-Komitees und intimer Freund Ricardos) im Unterhaus: \"Es ist notorisch, daß mit den Effekten eines Bankrotteurs eine Bande, wenn er solchen Ausdruck brauchen dürfe, von Fabrikkindern zur Auktion öffentlich, als Teil des Eigentums, annonciert und losgeschlagen wurde. Vor zwei Jahren\" (1813) \"kam ein abscheulicher Fall vor die King's Bench. Es handelte sich um eine Anzahl Knaben. Eine Pfarrei von London hatte sie einem Fabrikanten übermacht, der übertrug sie wieder auf einen andren. Sie wurden schließlich von einigen Menschenfreunden in einem Zustand absoluter Verhungerung (absolute famine) entdeckt. Ein andrer Fall, noch abscheulicher, sei zu seiner Kenntnis als Mitglied des parlamentarischen Untersuchungskomitees gebracht worden. Vor nicht vielen Jahren schlossen eine Londoner Pfarrei und ein Fabrikant von Lancashire einen Vertrag, wodurch stipuliert wurde, daß er auf je 20 gesunde Kinder einen Idioten mit in den Kauf zu nehmen habe.\"",
+   "indonesian": "(246) \"John Fielden, l.c. hlm. 5, 6. Tentang kekejian asli sistem pabrik bandingkan Dr. Aikin (1795), l.c. hlm. 219, dan Gisborne, \"Enquiry into the duties of men\" 1795, jilid II. — Karena mesin uap memindahkan pabrik-pabrik dari air terjun pedesaan ke tengah kota-kota, \"pembuat nilai lebih yang gemar berkorban\" kini menemukan bahan anak di tangan, tanpa pasokan budak paksa dari workhouse. — Ketika Sir R. Peel (ayah \"menteri plausibilitas\") mengajukan RUU-nya untuk perlindungan anak pada 1815, F. Horner (lumen komite bullion dan sahabat karib Ricardo) menyatakan di Majelis Rendah: \"Sudah diketahui umum bahwa bersama harta benda seorang bangkrut, segerombolan, jika ia boleh memakai ungkapan itu, anak-anak pabrik diumumkan untuk dilelang secara publik, sebagai bagian milik, dan dijual. Dua tahun lalu\" (1813) \"sebuah kasus menjijikkan datang ke King's Bench. Persoalannya menyangkut sejumlah anak laki-laki. Sebuah paroki London telah menyerahkan mereka kepada seorang fabrikant, ia memindahkannya lagi kepada orang lain. Mereka akhirnya ditemukan oleh beberapa sahabat manusia dalam keadaan kelaparan mutlak (absolute famine). Kasus lain, yang lebih menjijikkan, telah dibawa ke pengetahuannya sebagai anggota komite penyelidikan parlemen. Belum banyak tahun yang lalu, sebuah paroki London dan seorang fabrikant Lancashire menutup kontrak yang di dalamnya ditetapkan bahwa ia harus mengambil, untuk setiap 20 anak sehat, satu idiot ikut dalam pembelian.\""
+  },
+  {
+   "id": "KAP-67.31",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(247) 1790 kamen im englischen Westindien 10 Sklaven auf 1 Freien, im französischen 14 auf 1, im holländischen 23 auf 1. (Henry Brougham, \"An Inquiry into the Colonial Policy of the European Powers\" Edinb. 1803, v. II, p. 74.)",
+   "indonesian": "(247) Pada 1790 di Hindia Barat Inggris terdapat 10 budak untuk 1 orang bebas, di Hindia Barat Prancis 14 untuk 1, di Hindia Barat Belanda 23 untuk 1. (Henry Brougham, \"An Inquiry into the Colonial Policy of the European Powers\", Edinburgh 1803, jilid II, hlm. 74.)"
+  },
+  {
+   "id": "KAP-67.32",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(248) Der Ausdruck \"labouring poor\" findet sich in den englischen Gesetzen vom Augenblick, wo die Klasse der Lohnarbeiter bemerkenswert wird. Die \"labouring poor\" stehn im Gegensatz, einerseits zu den \"idle poor\", Bettlern usw., andrerseits zu den Arbeitern, die noch keine gepflückten Hühner, sondern Eigentümer ihrer Arbeitsmittel sind. Aus dem Gesetz ging der Ausdruck \"labouring poor\" in die politische Ökonomie über, von Culpeper, J. Child usw. bis A. Smith und Eden. Danach beurteile man die bonne foi des \"execrable political cantmonger Edmund Burke, wenn er den Ausdruck \"labouring poor\" für \"execrable political cant\" erklärt. Dieser Sykophant, der im Sold der englischen Oligarchie den Romantiker gegenüber der Französischen Revolution spielte, ganz wie er, im Sold der nordamerikanischen Kolonien beim Beginn der amerikanischen Wirren, gegenüber der englischen Oligarchie den Liberalen gespielt hatte, war durch und durch ordinärer Bourgeois: \"Die Gesetze des Handels sind die Gesetze der Natur und folglich die Gesetze Gottes.\" (E. Burke, l.c.p. 32, 32.) Kein Wunder, daß er, den Gesetzen Gottes und der Natur getreu, stets sich selbst auf dem besten Markt verkauft hat! Man findet in des Rev. Tuckers Schriften - Tucker war Pfaff und Tory, im übrigen aber anständiger Mann und tüchtiger politischer Ökonom - sehr gute Charakteristik dieses Edmund Burke während seiner liberalen Zeit. Bei der infamen Charakterlosigkeit, die heutzutag herrscht und devotest an \"die Gesetze des Handels\" glaubt, ist es Pflicht, wieder und wieder die Burkes zu brandmarken, die sich von ihren Nachfolgern nur durch eins unterscheiden - Talent!",
+   "indonesian": "(248) Ungkapan \"labouring poor\" ditemukan dalam undang-undang Inggris sejak saat kelas pekerja upahan menjadi mencolok. \"Labouring poor\" berdiri sebagai lawan, di satu sisi terhadap \"idle poor\", pengemis, dan sebagainya, di sisi lain terhadap pekerja yang belum menjadi ayam yang dicabut bulunya, melainkan pemilik alat kerjanya. Dari undang-undang ungkapan \"labouring poor\" masuk ke ekonomi politik, dari Culpeper, J. Child, dan sebagainya sampai A. Smith dan Eden. Dari situ nilailah bonne foi \"execrable political cantmonger\" Edmund Burke, ketika ia menyatakan ungkapan \"labouring poor\" sebagai \"execrable political cant\". Penjilat ini, yang dalam gaji oligarki Inggris memainkan peran romantik terhadap Revolusi Prancis, sama seperti ia, dalam gaji koloni-koloni Amerika Utara pada awal kerusuhan Amerika, terhadap oligarki Inggris telah memainkan peran liberal, adalah borjuis biasa sampai ke tulang sumsumnya: \"Hukum perdagangan adalah hukum alam dan karena itu hukum Allah.\" (E. Burke, l.c. hlm. 32, 32.) Tidak mengherankan bahwa ia, setia kepada hukum Allah dan alam, selalu menjual dirinya di pasar terbaik! Orang menemukan dalam tulisan-tulisan Pendeta Tucker — Tucker adalah pendeta dan Tory, selebihnya orang yang terhormat dan ekonom politik yang cakap — karakterisasi yang sangat baik tentang Edmund Burke ini selama masa liberalnya. Menghadapi ketiadaan watak yang keji yang berkuasa dewasa ini dan yang dengan paling tunduk percaya kepada \"hukum perdagangan\", adalah kewajiban untuk mencap lagi dan lagi para Burke, yang membedakan diri dari penerus mereka hanya dalam satu hal — bakat!"
+  },
+  {
+   "id": "KAP-67.33",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(249) Marie Augier, \"Du Crédit Public\", [Paris 1842. p. 265].",
+   "indonesian": "(249) Marie Augier, \"Du Crédit Public\", [Paris 1842, hlm. 265]."
+  },
+  {
+   "id": "KAP-67.34",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(250) \"Kapital\", sagt der Quarterly Reviewer, \"flieht Tumult und Streit und ist ängstlicher Natur. Das ist sehr wahr, aber doch nicht die ganze Wahrheit. Das Kapital hat einen Horror vor Abwesenheit von Profit oder sehr kleinem Profit, wie die Natur vor der Leere. Mit entsprechendem Profit wird Kapital kühn. Zehn Prozent sicher, und man kann es überall anwenden; 20 Prozent, es wird lebhaft; 50 Prozent, positiv waghalsig; für 100 Prozent stampft es alle menschlichen Gesetze unter seinen Fuß; 300 Prozent, und es existiert kein Verbrechen, das es nicht riskiert, selbst auf Gefahr des Galgens. Wenn Tumult und Streit Profit bringen, wird es sie beide encouragieren. Beweis: Schmuggel und Sklavenhandel.\" (.J. Dunning, l.c.p. 35, 36.)",
+   "indonesian": "(250) \"Kapital\", kata peninjau Quarterly, \"melarikan diri dari kerusuhan dan pertengkaran dan bersifat cemas. Itu sangat benar, tetapi bukan seluruh kebenaran. Kapital mempunyai kengerian terhadap ketiadaan profit atau profit yang sangat kecil, sebagaimana alam terhadap kekosongan. Dengan profit yang sepadan kapital menjadi berani. Sepuluh persen pasti, dan orang dapat memakainya di mana saja; 20 persen, ia menjadi hidup; 50 persen, sungguh nekat; untuk 100 persen ia menginjak semua hukum manusia di bawah kakinya; 300 persen, dan tidak ada kejahatan yang tidak dirisikokannya, bahkan dengan bahaya tiang gantungan. Jika kerusuhan dan pertengkaran mendatangkan profit, ia akan mendorong keduanya. Buktinya: penyelundupan dan perdagangan budak.\" (J. Dunning, l.c. hlm. 35, 36.)"
+  },
+  {
+   "id": "KAP-67.35",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(251) \"Wir befinden uns in einer Lage, die für die Gesellschaft gänzlich neu ist ... wir streben dahin, jede Art Eigentum von jeder Art Arbeit zu trennen.\" (Sismondi, \"Nouveaux Principes le Écon. Polit.\", t. II, p. 434.)",
+   "indonesian": "(251) \"Kita berada dalam keadaan yang sama sekali baru bagi masyarakat ... kita berusaha memisahkan segala jenis milik dari segala jenis kerja.\" (Sismondi, \"Nouveaux Principes le Écon. Polit.\", jilid II, hlm. 434.)"
+  },
+  {
+   "id": "KAP-67.36",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "(252) \"Der Fortschritt der Industrie, dessen willenloser und widerstandloser Träger die Bourgeoisie ist, setzt an die Stelle der Isolierung der Arbeiter durch die Konkurrenz ihre revolutionäre Vereinigung durch die Assoziation. Mit der Entwicklung der großen Industrie wird also unter den Füßen der Bourgeoisie die Grundlage selbst weggezogen, worauf sie produziert und die Produkte sich aneignet. Sie produziert also vor allem ihre eignen Totengräber. Ihr Untergang und der Sieg des Proletariats sind gleich unvermeidlich ... Von allen Klassen, welche heutzutage der Bourgeoisie gegenüberstehn, ist nur das Proletariat eine wirklich revolutionäre Klasse. Die übrigen Klassen verkommen und gehn unter mit der großen Industrie, das Proletariat ist ihr eigenstes Produkt. Die Mittelstände, der kleine Industrielle, der kleine Kaufmann, der Handwerker, der Bauer, sie alle bekämpfen die Bourgeoisie, um ihre Existenz als Mittelstände vor dem Untergang zu sichern ... sie sind reaktionär, denn sie suchen daß Rad der Geschichte zurückzudrehn.\" (Karl Marx und F. Engels, \"Manifest der Kommunistischen Partei\" London 1848, p. 11. 9.)",
+   "indonesian": "(252) \"Kemajuan industri, yang pembawanya yang tanpa kehendak dan tanpa perlawanan adalah borjuasi, menggantikan isolasi pekerja oleh persaingan dengan persatuan revolusioner mereka melalui asosiasi. Dengan perkembangan industri besar, maka di bawah kaki borjuasi ditarik alas itu sendiri yang di atasnya ia berproduksi dan memperoleh produk. Ia karena itu terutama menghasilkan penggali kuburnya sendiri. Kejatuhannya dan kemenangan proletariat sama tak terhindarkannya ... Dari semua kelas yang dewasa ini berhadapan dengan borjuasi, hanya proletariat yang merupakan kelas yang sungguh revolusioner. Kelas-kelas lain merosot dan binasa bersama industri besar, proletariat adalah produknya yang paling khas. Kelas menengah, industrialis kecil, pedagang kecil, pengrajin, petani, mereka semua memerangi borjuasi untuk mengamankan keberadaan mereka sebagai kelas menengah dari kehancuran ... mereka reaksioner, sebab mereka berusaha memutar balik roda sejarah.\" (Karl Marx dan F. Engels, \"Manifest der Kommunistischen Partei\", London 1848, hlm. 11, 9.)"
+  },
+  {
+   "id": "KAP-67.37",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "FÜNFUNDZWANZIGSTES KAPITEL DIE MODERNE KOLONISATIONSTHEORIE (253)",
+   "indonesian": "BAB DUA PULUH LIMA TEORI KOLONISASI MODERN (253)"
+  },
+  {
+   "id": "KAP-67.38",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Die politische Ökonomie verwechselt prinzipiell zwei sehr verschiedne Sorten Privateigentum, wovon das eine auf eigner Arbeit des Produzenten beruht, das andre auf der Ausbeutung fremder Arbeit. Sie vergißt, daß das letztre nicht nur den direkten Gegensatz des erstren bildet, sondern auch bloß auf seinem Grab wächst.",
+   "indonesian": "Ekonomi politik secara prinsip mencampuradukkan dua jenis milik pribadi yang sangat berbeda, yang satu berdasarkan kerja produsen sendiri, yang lain berdasarkan eksploitasi kerja orang lain. Ia melupakan bahwa yang terakhir tidak hanya membentuk lawan langsung yang pertama, melainkan juga hanya tumbuh di atas kuburnya."
+  },
+  {
+   "id": "KAP-67.39",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Im Westen von Europa, dem Heimatsland der politischen Ökonomie, ist der Prozeß der ursprünglichen Akkumulation mehr oder minder vollbracht. Das kapitalistische Regiment hat hier entweder die ganze nationale Produktion sich direkt unterworfen, oder, wo die Verhältnisse noch unentwickelter, kontrolliert es wenigstens indirekt die neben ihm fortexistierenden, verkommenen, der veralteten Produktionsweise angehörigen Gesellschaftsschichten. Auf diese fertige Welt des Kapitals wendet der politische Ökonom mit desto ängstlicherem Eifer und desto größerer Salbung die Rechts- und Eigentumsvorstellungen der vorkapitalistischen Welt an, je lauter die Tatsachen seiner Ideologie ins Gesicht schreien.",
+   "indonesian": "Di Barat Eropa, tanah air ekonomi politik, proses akumulasi asli kurang lebih telah selesai. Rezim kapitalis di sini entah telah menundukkan seluruh produksi nasional secara langsung kepadanya, atau, di tempat hubungan-hubungannya masih kurang berkembang, setidak-tidaknya mengendalikan secara tidak langsung lapisan-lapisan masyarakat yang terus ada di sampingnya, yang merosot, dan yang termasuk cara produksi yang usang. Kepada dunia kapital yang sudah jadi ini ekonom politik menerapkan gagasan-gagasan hukum dan milik dunia prakapitalis dengan semangat yang makin cemas dan pengurapan yang makin besar, makin keras fakta-fakta berteriak menentang ideologinya."
+  },
+  {
+   "id": "KAP-67.40",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Anders in den Kolonien. Das kapitalistische Regiment stößt dort überall auf das Hindernis des Produzenten, welcher als Besitzer seiner eignen Arbeitsbedingungen sich selbst durch seine Arbeit bereichert statt den Kapitalisten. Der Widerspruch dieser zwei diametral entgegengesetzten ökonomischen Systeme betätigt sich hier praktisch in ihrem Kampf. Wo der Kapitalist die Macht des Mutterlandes im Rücken hat, sucht er die auf eigner Arbeit beruhende Produktions- und Aneignungsweise gewaltsam aus dem Weg zu räumen. Dasselbe Interesse, welches den Sykophanten des Kapitals, den politischen Ökonomen, im Mutterland bestimmt, die kapitalistische Produktionsweise theoretisch für ihr eignes Gegenteil zu erklären, dasselbe Interesse treibt ihn hier \"to make a clean breast of it\" und den Gegensatz beider Produktionsweisen laut zu proklamieren. Zu diesem Behuf weist er nach, wie die Entwicklung der gesellschaftlichen Produktivkraft der Arbeit, Kooperation, Arbeitsteilung, Anwendung der Maschinerie im großen usw. unmöglich sind ohne die Expropriation der Arbeiter und die entsprechende Verwandlung ihrer Produktionsmittel in Kapital. Im Interesse des sog. Nationalreichtums sucht er nach Kunstmitteln zur Herstellung der Volksarmut. Sein apologetischer Panzer zerbröckelt hier Stück für Stück wie mürber Zunder.",
+   "indonesian": "Lain halnya di koloni-koloni. Rezim kapitalis di sana di mana-mana membentur rintangan produsen yang, sebagai pemilik syarat-syarat kerjanya sendiri, memperkaya dirinya sendiri melalui kerjanya, bukan kapitalis. Pertentangan kedua sistem ekonomi yang berlawanan secara diametral ini menyatakan diri di sini secara praktis dalam perjuangan mereka. Di tempat kapitalis mempunyai kekuasaan negeri induk di belakangnya, ia berusaha menyingkirkan secara paksa cara produksi dan cara perolehan yang berdasarkan kerja sendiri. Kepentingan yang sama, yang menentukan penjilat kapital, ekonom politik, di negeri induk untuk menyatakan cara produksi kapitalis secara teoretis sebagai lawannya sendiri, kepentingan yang sama mendorongnya di sini untuk \"to make a clean breast of it\" dan memproklamasikan dengan lantang pertentangan kedua cara produksi. Untuk tujuan ini ia membuktikan bagaimana perkembangan tenaga produktif masyarakat dari kerja, koperasi, pembagian kerja, penerapan mesin dalam skala besar, dan sebagainya, mustahil tanpa ekspropriasi pekerja dan perubahan alat produksi mereka yang sepadan menjadi kapital. Demi kepentingan apa yang disebut kekayaan nasional, ia mencari sarana buatan untuk menciptakan kemiskinan rakyat. Perisai apologetiknya hancur di sini potong demi potong seperti sumbu lapuk."
+  },
+  {
+   "id": "KAP-67.41",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Es ist das große Verdienst E. G. Wakefields, nicht irgend etwas Neues über die Kolonien (254), aber in den Kolonien die Wahrheit über die kapitalistischen Verhältnisse des Mutterlands entdeckt zu haben. Wie das Protektionssystem in seinen Ursprüngen (255) die Fabrikation von Kapitalisten im Mutterland, so erstrebt Wakefields Kolonisationstheorie, welche England eine Zeitlang gesetzlich ins Werk zu setzen suchte, die Fabrikation von Lohnarbeitern in den Kolonien. Das nennt er \"systematic colonization\" (systematische Kolonisation).",
+   "indonesian": "Adalah jasa besar E. G. Wakefield, bukan menemukan sesuatu yang baru tentang koloni-koloni (254), melainkan menemukan di koloni-koloni kebenaran tentang hubungan-hubungan kapitalis negeri induk. Sebagaimana sistem proteksi pada asal-usulnya (255) mengusahakan pembuatan kapitalis di negeri induk, demikian pula teori kolonisasi Wakefield, yang untuk beberapa waktu coba dilaksanakan Inggris secara undang-undang, mengusahakan pembuatan pekerja upahan di koloni-koloni. Itu ia sebut \"systematic colonization\" (kolonisasi sistematis)."
+  },
+  {
+   "id": "KAP-67.42",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Zunächst entdeckte Wakefield in den Kolonien, daß das Eigentum an Geld, Lebensmitteln, Maschinen und andren Produktionsmitteln einen Menschen noch nicht zum Kapitalisten stempelt, wenn die Ergänzung fehlt, der Lohnarbeiter, der andre Mensch, der sich selbst freiwillig zu verkaufen gezwungen ist. Er entdeckte, daß das Kapital nicht eine Sache ist, sondern ein durch Sachen vermitteltes gesellschaftliches Verhältnis zwischen Personen.(256) Herr Peel, jammert er uns vor, nahm Lebensmittel und Produktionsmittel zum Belauf von 50.000 Pfd. St. aus England nach dem Swan River, Neuholland, mit. Herr Peel war so vorsichtig, außerdem 3.000 Personen der arbeitenden Klasse, Männer, Weiber und Kinder mitzubringen. Einmal am Bestimmungsplatz angelangt, \"blieb Herr Peel, ohne einen Diener, sein Bett zu machen oder ihm Wasser aus dem Fluß zu schöpfen\"(257). Unglücklicher Herr Peel, der alles vorsah, nur nicht den Export der englischen Produktionsverhältnisse nach dem Swan River!",
+   "indonesian": "Pertama-tama Wakefield menemukan di koloni-koloni bahwa milik atas uang, alat hidup, mesin, dan alat produksi lain belum mencap seseorang menjadi kapitalis, jika pelengkapnya tidak ada, pekerja upahan, orang lain yang terpaksa menjual dirinya sendiri secara sukarela. Ia menemukan bahwa kapital bukan suatu benda, melainkan hubungan masyarakat antara orang-orang yang diperantarai benda-benda.(256) Tuan Peel, ia mengeluh kepada kita, membawa alat hidup dan alat produksi senilai 50.000 pound sterling dari Inggris ke Swan River, Hollandia Baru. Tuan Peel begitu berhati-hati sehingga selain itu membawa serta 3.000 orang dari kelas pekerja, laki-laki, perempuan, dan anak-anak. Sekali tiba di tempat tujuan, \"Tuan Peel tinggal tanpa seorang pelayan pun untuk merapikan tempat tidurnya atau menimba air untuknya dari sungai\"(257). Malang Tuan Peel, yang memperhitungkan segalanya, hanya tidak memperhitungkan ekspor hubungan-hubungan produksi Inggris ke Swan River!"
+  },
+  {
+   "id": "KAP-67.43",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Zum Verständnis der folgenden Entdeckungen Wakefields zwei Vorbemerkungen. Man weiß: Produktions- und Lebensmittel, als Eigentum des unmittelbaren Produzenten, sind kein Kapital. Sie werden Kapital nur unter Bedingungen, worin sie zugleich als Exploitations- und Beherrschungsmittel des Arbeiters dienen. Diese ihre kapitalistische Seele ist aber im Kopfe des politischen Ökonomen so innig mit ihrer stofflichen Substanz vermählt, daß er sie unter allen Umständen Kapital tauft, auch wo sie das grade Gegenteil sind. So bei Wakefield. Ferner: die Zersplitterung der Produktionsmittel als individuelles Eigentum vieler voneinander unabhängigen, selbstwirtschaftenden Arbeiter nennt er gleiche Teilung des Kapitals. Es geht dem politischen Ökonomen wie dem feudalen Juristen. Letzterer klebte auch auf reine Geldverhältnisse seine feudalen Rechtsetiketten.",
+   "indonesian": "Untuk memahami penemuan-penemuan Wakefield berikutnya, dua catatan pendahuluan. Orang tahu: alat produksi dan alat hidup, sebagai milik produsen langsung, bukan kapital. Keduanya menjadi kapital hanya dalam syarat-syarat yang di dalamnya keduanya sekaligus berfungsi sebagai sarana eksploitasi dan penguasaan atas pekerja. Jiwa kapitalisnya ini, bagaimanapun, dalam kepala ekonom politik begitu erat kawin dengan substansi materialnya sehingga ia dalam segala keadaan membaptisnya kapital, juga di tempat keduanya justru lawannya. Demikian pada Wakefield. Selanjutnya: pemecahbelahan alat produksi sebagai milik individual banyak pekerja mandiri yang mengusahakan sendiri ia sebut pembagian kapital yang sama. Ekonom politik mengalami hal yang sama seperti ahli hukum feodal. Yang terakhir itu juga menempelkan label hukum feodalnya pada hubungan uang murni."
+  },
+  {
+   "id": "KAP-67.44",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "\"Wäre\", sagt Wakefield, \"das Kapital unter alle Mitglieder der Gesellschaft in gleiche Portionen verteilt, so hätte kein Mensch ein Interesse, mehr Kapital zu akkumulieren, als er mit seinen eignen Händen anwenden kann. Dies ist in gewissem Grad der Fall in neuen amerikanischen Kolonien, wo die Leidenschaft für Grundeigentum die Existenz einer Klasse von Lohnarbeitern verhindert.\"(258)",
+   "indonesian": "\"Seandainya\", kata Wakefield, \"kapital terbagi di antara semua anggota masyarakat dalam porsi yang sama, tidak seorang pun mempunyai kepentingan mengakumulasi lebih banyak kapital daripada yang dapat ia pakai dengan tangannya sendiri. Ini sampai tingkat tertentu adalah kasusnya di koloni-koloni Amerika yang baru, tempat nafsu akan milik tanah mencegah keberadaan kelas pekerja upahan.\"(258)"
+  },
+  {
+   "id": "KAP-67.45",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Solange also der Arbeiter für sich selbst akkumulieren kann, und das kann er, solange er Eigentümer seiner Produktionsmittel bleibt, ist die kapitalistische Akkumulation und die kapitalistische Produktionsweise unmöglich. Die dazu unentbehrliche Klasse der Lohnarbeiter fehlt. Wie wurde nun im alten Europa die Expropriation des Arbeiters von seinen Arbeitsbedingungen, daher Kapital und Lehnarbeit, hergestellt? Durch einen contrat social ganz origineller Art.",
+   "indonesian": "Selama pekerja karena itu dapat mengakumulasi untuk dirinya sendiri, dan ia dapat melakukannya selama ia tetap pemilik alat produksinya, akumulasi kapitalis dan cara produksi kapitalis mustahil. Kelas pekerja upahan yang tak tergantikan untuk itu tidak ada. Bagaimana sekarang di Eropa lama ekspropriasi pekerja dari syarat-syarat kerjanya, jadi kapital dan kerja upahan, diciptakan? Melalui suatu contrat social yang sama sekali orisinal jenisnya."
+  },
+  {
+   "id": "KAP-67.46",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "\"Die Menschheit ... adoptierte eine einfache Methode zur Förderung der Akkumulation des Kapitals\", die ihr natürlich seit Adams Zeiten als letzter und einziger Zweck ihres Daseins vorschwebte; \"sie teilte sich in Eigner von Kapital und Eigner von Arbeit ... diese Teilung war das Resultat freiwilliger Verständigung und Kombination.\"(259)",
+   "indonesian": "\"Umat manusia ... mengadopsi metode sederhana untuk memajukan akumulasi kapital\", yang tentu sejak zaman Adam melayang di hadapannya sebagai tujuan terakhir dan satu-satunya keberadaannya; \"ia membagi diri menjadi pemilik kapital dan pemilik kerja ... pembagian ini adalah hasil pengertian dan kombinasi sukarela.\"(259)"
+  },
+  {
+   "id": "KAP-67.47",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Mit einem Wort: die Masse der Menschheit expropriierte sich selbst zu Ehren der \"Akkumulation des Kapitals\". Nun sollte man glauben, der Instinkt dieses selbstentsagenden Fanatismus müsse sich namentlich in Kolonien den Zügel frei schießen lassen, wo allein Menschen und Umstände existieren, welche einen contrat social aus dem Traumreich in das der Wirklichkeit übersetzen könnten. Aber wozu dann überhaupt die \"systematische Kolonisation\" im Gegensatz zur naturwüchsigen Kolonisation? Aber, aber:",
+   "indonesian": "Dengan satu kata: massa umat manusia mengekspropriasi dirinya sendiri demi kehormatan \"akumulasi kapital\". Sekarang orang akan percaya insting fanatisme yang menyangkal diri ini harus membiarkan tali kekangnya lepas terutama di koloni-koloni, tempat satu-satunya manusia dan keadaan ada yang dapat menerjemahkan contrat social dari alam mimpi ke alam kenyataan. Tetapi untuk apa lalu \"kolonisasi sistematis\" sebagai lawan kolonisasi yang tumbuh alami? Tetapi, tetapi:"
+  },
+  {
+   "id": "KAP-67.48",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "\"in den nördlichen Staaten der amerikanischen Union ist es zweifelhaft, ob ein Zehntel der Bevölkerung der Kategorie der Lohnarbeiter angehört ... In England ... besteht die große Volksmasse aus Lohnarbeitern.\"(260)",
+   "indonesian": "\"di negara-negara utara Uni Amerika diragukan apakah sepersepuluh penduduk termasuk kategori pekerja upahan ... Di Inggris ... massa rakyat yang besar terdiri atas pekerja upahan.\"(260)"
+  },
+  {
+   "id": "KAP-67.49",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Ja, der Selbstexpropriationstrieb der arbeitenden Menschheit zu Ehren des Kapitals existiert so wenig, daß Sklaverei, selbst nach Wakefield, die einzige naturwüchsige Grundlage des Kolonialreichtums ist. Seine systematische Kolonisation ist ein bloßes pis aller, da er nun einmal mit Freien statt mit Sklaven zu tun hat.",
+   "indonesian": "Ya, dorongan mengekspropriasi diri dari umat manusia yang bekerja demi kehormatan kapital begitu sedikit adanya sehingga perbudakan, bahkan menurut Wakefield, adalah satu-satunya dasar yang tumbuh alami bagi kekayaan kolonial. Kolonisasi sistematisnya hanyalah pis aller belaka, karena ia kini berurusan dengan orang bebas, bukan budak."
+  },
+  {
+   "id": "KAP-67.50",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "\"Die ersten spanischen Ansiedler in Santo Domingo erhielten keine Arbeiter aus Spanien. Aber ohne Arbeiter\" (d.h. ohne Sklaverei) \"wäre des Kapital kaputt gegangen oder wenigstens auf die kleinen Massen zusammengeschrumpft, worin jedes Individuum es mit seinen eignen Händen anwenden kann. Dies fand wirklich statt in der letzten von den Engländern gegründeten Kolonie, wo ein großes Kapital in Samen, Vieh und Instrumenten unterging am Mangel von Lohnarbeitern und wo kein Ansiedler viel mehr Kapital besitzt, als er mit seinen eignen Händen anwenden kann.\"(261)",
+   "indonesian": "\"Para pemukim Spanyol pertama di Santo Domingo tidak menerima pekerja dari Spanyol. Tetapi tanpa pekerja\" (yakni tanpa perbudakan) \"kapital akan hancur atau setidak-tidaknya menyusut menjadi massa-massa kecil yang di dalamnya setiap individu dapat memakainya dengan tangannya sendiri. Ini sungguh terjadi di koloni terakhir yang didirikan orang Inggris, tempat kapital besar dalam benih, ternak, dan alat binasa karena kekurangan pekerja upahan dan tempat tidak seorang pemukim pun memiliki banyak lebih kapital daripada yang dapat ia pakai dengan tangannya sendiri.\"(261)"
+  },
+  {
+   "id": "KAP-67.51",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Man sah: die Expropriation der Volksmasse von Grund und Boden bildet die Grundlage der kapitalistischen Produktionsweise. Das Wesen einer freien Kolonie besteht umgekehrt darin, daß die Masse des Bodens noch Volkseigentum ist und jeder Ansiedler daher einen Teil davon in sein Privateigentum und individuelles Produktionsmittel verwandeln kann, ohne den spätren Ansiedler an derselben Operation zu verhindern.(262) Dies ist das Geheimnis sowohl der Blüte der Kolonien als ihres Krebsschadens - ihres Widerstands wider die Ansiedlung des Kapitals.",
+   "indonesian": "Orang telah melihat: ekspropriasi massa rakyat dari tanah membentuk dasar cara produksi kapitalis. Hakikat koloni bebas sebaliknya terdiri atas kenyataan bahwa massa tanah masih milik rakyat dan setiap pemukim karena itu dapat mengubah sebagian darinya menjadi milik pribadinya dan alat produksi individualnya, tanpa mencegah pemukim kemudian melakukan operasi yang sama.(262) Inilah rahasia baik kemekaran koloni-koloni maupun kankernya — perlawanannya terhadap pemukiman kapital."
+  },
+  {
+   "id": "KAP-67.52",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "\"Wo Land sehr wohlfeil ist und alle Menschen frei sind, wo jeder nach Wunsch ein Stück Land für sich selbst erhalten kann, ist Arbeit nicht nur sehr teuer, was den Anteil des Arbeiters an seinem Produkt angeht, sondern die Schwierigkeit ist, kombinierte Arbeit zu irgendeinem Preis zu erhalten.\"(263)",
+   "indonesian": "\"Di tempat tanah sangat murah dan semua manusia bebas, di tempat setiap orang menurut kehendak dapat memperoleh sepotong tanah untuk dirinya sendiri, kerja bukan hanya sangat mahal, mengenai bagian pekerja atas produknya, melainkan kesulitannya ialah memperoleh kerja gabungan dengan harga berapa pun.\"(263)"
+  },
+  {
+   "id": "KAP-67.53",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "Da in den Kolonien die Scheidung des Arbeiters von den Arbeitsbedingungen und ihrer Wurzel, dem Grund und Boden, noch nicht existiert oder nur sporadisch oder auf zu beschränktem Spielraum, existiert auch noch nicht die Losscheidung der Agrikultur von der Industrie, noch nicht die Vernichtung der ländlich häuslichen Industrie, und wo soll da der innere Markt für das Kapital herkommen?",
+   "indonesian": "Karena di koloni-koloni pemisahan pekerja dari syarat-syarat kerja dan akarnya, tanah, belum ada atau hanya secara sporadis atau dalam ruang gerak yang terlalu terbatas, maka belum ada pula pemisahan pertanian dari industri, belum ada penghancuran industri rumah tangga pedesaan, dan dari mana pasar dalam negeri bagi kapital harus datang?"
+  },
+  {
+   "id": "KAP-67.54",
+   "section": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+   "english": "\"Kein Teil der Bevölkerung Amerikas ist ausschließlich agrikol, mit Ausnahme der Sklaven und ihrer Anwender, die Kapital und Arbeit für große Werke kombinieren. Freie Amerikaner, die den Boden selbst bauen, treiben zugleich viele andre Beschäftigungen. Ein Teil der von ihnen gebrauchten Möbel und Werkzeuge wird gewöhnlich von ihnen selbst gemacht. Sie bauen häufig ihre eignen Häuser und bringen das Produkt ihrer eignen Industrie zu noch so fernem Markt. Sie sind Spinner und Weber, sie fabrizieren Seife und Kerzen, Schuhe und Kleider für ihren eignen Gebrauch. In Amerika bildet der Landbau oft das Nebengeschäft eines Grobschmieds, Müllers oder Krämers.\"(264)",
+   "indonesian": "\"Tidak ada bagian penduduk Amerika yang semata-mata agrikultural, kecuali budak dan pemakai mereka, yang menggabungkan kapital dan kerja untuk usaha-usaha besar. Orang Amerika yang bebas, yang menggarap tanah sendiri, sekaligus menjalankan banyak pekerjaan lain. Sebagian perabot dan alat yang mereka pakai biasanya dibuat oleh mereka sendiri. Mereka sering membangun rumah mereka sendiri dan membawa produk industri mereka sendiri ke pasar yang betapa pun jauhnya. Mereka adalah pemintal dan penenun, mereka membuat sabun dan lilin, sepatu dan pakaian untuk pemakaian mereka sendiri. Di Amerika pertanian sering membentuk usaha sampingan tukang besi kasar, penggiling, atau pedagang kelontong.\"(264)"
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-67.01",
+  "last_paragraph_id": "KAP-67.54",
+  "sections": [
+   "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa Tuan Peel gagal menjadi kapitalis di Swan River menurut argumen Marx?",
+  "Apa beda jasa Wakefield menurut Marx dari penemuan baru tentang koloni?",
+  "Mengapa tanah milik rakyat sekaligus menjadi kemekaran dan kanker koloni bagi kapital?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-67",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit ini mempunyai dua lapisan. Lapisan pertama adalah sisa catatan kaki Bab 24 (221)–(252): gelandangan yang dicap dan digantung, statuta upah, larangan perkumpulan pekerja, depresiasi uang abad ke-16, régisseur Prancis, manufaktur dan mesin, kolonialisme Howitt dan Raffles tentang Jawa, kelaparan Orissa 1866, utang nasional, kerja anak pabrik, perbandingan budak dan orang bebas di Hindia Barat, istilah labouring poor, kutipan Dunning tentang profit dan kejahatan, Sismondi, dan kutipan Manifesto Komunis. Lapisan kedua membuka Bab 25: ekonomi politik mencampuradukkan milik berdasarkan kerja sendiri dengan milik berdasarkan eksploitasi kerja orang lain. Di koloni, kata Marx, pertentangan itu tampak telanjang karena produsen masih memiliki syarat kerjanya. Wakefield berjasa bukan karena menemukan hal baru tentang koloni, melainkan karena menemukan di koloni kebenaran tentang negeri induk: kapital bukan benda, melainkan hubungan masyarakat, dan tanpa pekerja upahan uang serta alat produksi belum menjadi kapital. Kolonisasi sistematis adalah usaha membuat pekerja upahan secara buatan. Karena unit ini menjembatani catatan Bab 24 dan pembuka Bab 25, pembaca perlu menjaga dua pertanyaan sekaligus: bahan historis apa yang dikumpulkan Marx untuk akumulasi asli, dan kesimpulan teoretis apa yang ia tarik ketika bahan kolonial memperlihatkan syarat tersembunyi kapital. Rujukan Jawa dan Orissa menunjukkan jangkauan kolonial argumennya, tetapi juga batasnya, sebab suara masyarakat terjajah hampir tidak hadir dalam kutipan yang dipilih. Di situlah audit dan riset modern harus melengkapi, bukan sekadar mengulang, Marx.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "FÜNFUNDZWANZIGSTES KAPITEL",
+    "heading": "Awal Bab 25 sesudah catatan Bab 24",
+    "explanation": "Judul bab ini muncul sesudah 36 blok catatan kaki Bab 24 karena susunan sumber digital mengelompokkan catatan di akhir bab. Pembaca yang melompat langsung ke judul akan kehilangan bahan historis catatan (221)–(252), sedangkan pembaca yang mengira unit ini hanya catatan akan melewatkan pembuka teori kolonisasi modern. Seam susunan itu dinyatakan terbuka."
+   },
+   {
+    "arabic_phrase": "daß das Kapital nicht eine Sache ist",
+    "heading": "Kapital bukan benda",
+    "explanation": "Penemuan Wakefield yang dipuji Marx ialah bahwa uang, alat hidup, dan mesin belum mencap seseorang menjadi kapitalis jika pekerja upahan tidak ada. Contoh Tuan Peel di Swan River memperlihatkan alat produksi kehilangan fungsi kapitalnya ketika pekerja dapat menjadi produsen mandiri. Definisi relasional ini menjadi kunci seluruh Bab 25."
+   },
+   {
+    "arabic_phrase": "systematic colonization",
+    "heading": "Kolonisasi sistematis",
+    "explanation": "Istilah Wakefield dipertahankan dalam bahasa Inggris sumber. Menurut Marx, sebagaimana sistem proteksi membuat kapitalis di negeri induk, kolonisasi sistematis berusaha membuat pekerja upahan di koloni. Jadi persoalannya bukan sekadar memindahkan penduduk, melainkan menciptakan ketergantungan yang tidak tumbuh sendiri di tanah yang masih terbuka."
+   },
+   {
+    "arabic_phrase": "Solange also der Arbeiter für sich selbst akkumulieren kann",
+    "heading": "Selama pekerja dapat mengakumulasi sendiri",
+    "explanation": "Syarat ini adalah poros argumen: selama pekerja tetap pemilik alat produksinya, akumulasi kapitalis dan cara produksi kapitalis mustahil karena kelas pekerja upahan yang tak tergantikan tidak ada. Negasi dan syarat waktu dalam kalimat Jerman dijaga penuh dalam terjemahan agar kesimpulan Marx tidak dibalik."
+   },
+   {
+    "arabic_phrase": "die Masse der Menschheit expropriierte sich selbst",
+    "heading": "Mitos ekspropriasi diri umat manusia",
+    "explanation": "Marx menyindir cerita contrat social Wakefield bahwa umat manusia membagi diri secara sukarela menjadi pemilik kapital dan pemilik kerja demi akumulasi. Jika dorongan itu sungguh ada, kolonisasi sistematis tidak diperlukan. Sindiran ini menolak penjelasan asal-usul kapital sebagai persetujuan bebas yang harmonis."
+   },
+   {
+    "arabic_phrase": "ihres Widerstands wider die Ansiedlung des Kapitals",
+    "heading": "Perlawanan koloni terhadap kapital",
+    "explanation": "Tanah yang masih milik rakyat adalah rahasia kemekaran koloni sekaligus kankernya bagi kapital: pemukim dapat menjadi pemilik mandiri tanpa mencegah pemukim berikutnya. Karena itu kerja mahal, kerja gabungan sulit diperoleh, dan pasar dalam negeri belum terbentuk. Gambaran ini adalah model Marx atas koloni pemukim, bukan deskripsi semua masyarakat kolonial."
+   }
+  ],
+  "benefits": [
+   "Memahami kapital sebagai hubungan masyarakat, bukan sekadar benda atau uang.",
+   "Membedakan milik berdasarkan kerja sendiri dari milik berdasarkan eksploitasi kerja orang lain.",
+   "Membaca catatan kaki sebagai bahan historis yang dipilih Marx, bukan lampiran tanpa argumen.",
+   "Mengenali kerja anak, statuta upah, dan larangan perkumpulan sebagai bagian sejarah akumulasi asli menurut Marx.",
+   "Menilai rujukan Jawa, Orissa, dan Hindia Barat secara kritis dengan riset modern dan suara masyarakat yang dijajah.",
+   "Memahami kolonisasi sistematis sebagai pembuatan ketergantungan pekerja secara buatan.",
+   "Menjaga syarat dan negasi argumen: tanpa pekerja upahan, alat produksi belum menjadi kapital."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, bayangkan seseorang membawa mesin, bahan, dan uang ke tempat yang tanahnya mudah diperoleh semua orang. Tanyakan: siapa yang mau bekerja untuknya, dengan upah berapa, dan berapa lama sebelum pekerja itu membuka usaha sendiri? Contoh Tuan Peel melatih pertanyaan itu. Kemudian bandingkan dengan catatan tentang Jawa dan Orissa: jangan berhenti pada kutipan Marx, carilah bagaimana sejarawan masa kini dan sumber lokal menilai kolonialisme dan kelaparan tersebut."
+  ],
+  "misconceptions": "Kesalahpahaman yang perlu diluruskan: pertama, Wakefield tidak dipuji Marx sebagai penemu kebenaran kolonial yang netral; jasanya ialah tanpa sengaja membuka kebenaran hubungan kapitalis negeri induk. Kedua, kapital bukan sinonim alat produksi; alat yang sama dapat bukan kapital jika dimiliki produsen langsung. Ketiga, koloni dalam bab ini terutama koloni pemukim bertanah perawan menurut catatan (253) pada unit berikutnya, bukan semua negeri terjajah dengan sejarahnya masing-masing. Keempat, kutipan tentang Jawa, Orissa, dan perbudakan adalah bahan abad ke-19 yang memerlukan cek modern. Kelima, cerita pembagian sukarela pemilik kapital dan pemilik kerja disindir Marx, bukan diyakininya. Keenam, catatan kaki yang panjang bukan hiasan erudisi: ia adalah gudang bahan yang menopang sekaligus membatasi argumen, sehingga melewatkannya membuat pembuka Bab 25 tampak lebih abstrak dan lebih ahistoris daripada sebenarnya dalam susunan bab ini.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — teks dasar melalui MEW 23.",
+   "William Howitt, Colonization and Christianity, London, 1838 — dikutip dalam catatan (241) tentang perlakuan terhadap penduduk asli.",
+   "Thomas Stamford Raffles, The History of Java, London, 1817 — dirujuk dalam catatan (242).",
+   "Karl Marx dan Friedrich Engels, Manifest der Kommunistischen Partei, London, 1848 — dikutip dalam catatan (252)."
+  ]
+ },
+ "title_id": "Unit 67 — Catatan Kaki Bab 24 (221)–(252) dan Bab 25 Teori Kolonisasi Modern, Bagian Awal sampai Wakefield",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 67",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 54 blok diambil verbatim dari berkas sumber unit proyek src-unit67.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah catatan kaki Bab 24 (221)–(252) termasuk (221a), (243a), (243b), lalu Bab 25 Teori Kolonisasi Modern dari pembukaan sampai kutipan Wakefield tentang Amerika; penanda halaman dan navigasi sumber digital dibuang sebelum segmentasi proyek, dan catatan kaki dikelompokkan di akhir bab atau bagian mengikuti urutan sumber digital, sehingga penanda catatan dalam teks utama dan isi catatannya dapat terpisah antarunit. Ejaan lama dan pemenggalan sumber, misalnya daß, muß, gesellschaft- lichen, anschwellen- den, un- zählige, serta salah baca yang mungkin seperti weil pada catatan (213) dan Abeiterübervölkerung pada Unit 68, dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi; negasi, syarat, dan pengecualian dijaga utuh. Istilah rasial historis sumber dipertahankan dalam teks dan terjemahan sebagai dokumen abad ke-19. Kolasi visual penuh terhadap cetakan edisi ke-4 tahun 1890 dan varian cetakan pertama 1867, ketepatan kutipan sekunder, dan keputusan normalisasi ejaan menjadi cek terbuka auditor.",
+  "Essay on Trade etc., 1770: Statuta gelandangan dicap pada zaman Edward VI.",
+  "Thomas Morus, Utopia; Holinshed, Description of England; Strype, Annals of the Reformation, edisi ke-2, 1725: Pengusiran petani, 72.000 pencuri dieksekusi, dan angka Somersetshire mengikuti kutipan Marx.",
+  "A. Smith; Linguet: Tentang perundang-undangan upah dan jiwa undang-undang.",
+  "B. Byles, Sophisms of Free Trade, London 1850: Pihak yang memakai dan yang dipakai.",
+  "Statuta 2 Jakob I bab 6; Kaiserliche Privilegien und Sanctiones für Schlesien; G. Freytag: Statuta penekan upah di Inggris dan Jerman.",
+  "Révolutions de Paris, Paris 1791: Larangan perkumpulan profesi di Prancis.",
+  "Buchez et Roux, Histoire Parlementaire: Hanya rujukan jilid dan halaman dalam sumber.",
+  "Harrison, Description of England: Sewa penyewa naik dari 4 menjadi 40–100 pound.",
+  "William Stafford, A Compendious or Briefe Examination, London 1581: Dialog Knight dan Doktor dilanjutkan blok 10; nisbat lama kepada Shakespeare dinyatakan Marx.",
+  "Alexis Monteil, Histoire des Matériaux manuscrits: Régisseur Prancis, terriers, dan 160.000 pengadilan.",
+  "J. J. Rousseau, Discours sur l'Économie Politique, Jenewa 1760: Kapitalis dan kehormatan melayaninya.",
+  "David Urquhart, l.c. hlm. 120 dan 122; Tuckett; Carey, The Slave Trade: Wol keluarga pekerja, bajak dan alat tenun, Turki dan proteksi; blok 18 memuat kelanjutannya.",
+  "William Howitt, Colonization and Christianity, London 1838; Charles Comte, Traité de la Législation, Brussel 1837: Perlakuan terhadap penduduk asli dan budak; istilah sumber dibaca kritis.",
+  "Thomas Stamford Raffles, The History of Java, London 1817: Hanya rujukan jilid dan halaman dalam sumber.",
+  "Kelaparan Orissa 1866: Lebih dari satu juta orang Hindu mati kelaparan menurut catatan Marx; cek modern terbuka.",
+  "Montesquieu, Esprit des lois, edisi London 1769; Mirabeau jilid VI: Pemodal dan utang Sachsen; blok 28 memuat kutipan Prancis Mirabeau.",
+  "John Fielden; Dr. Aikin 1795; Gisborne 1795; F. Horner di Majelis Rendah: Kerja anak pabrik dan kontrak anak sehat serta idiot menurut istilah sumber.",
+  "Henry Brougham, Inquiry into the Colonial Policy of the European Powers, Edinburgh 1803: Perbandingan budak dan orang bebas Hindia Barat 1790.",
+  "Edmund Burke; Pendeta Tucker: Istilah labouring poor; penilaian atas Burke adalah penilaian Marx.",
+  "J. Dunning, l.c. hlm. 35-36, mengutip Quarterly Reviewer: Profit 10 sampai 300 persen, penyelundupan dan perdagangan budak.",
+  "Sismondi, Nouveaux Principes d'Économie Politique: Pemisahan milik dari kerja; ejaan judul mengikuti sumber.",
+  "Karl Marx dan F. Engels, Manifest der Kommunistischen Partei, London 1848: Penggali kubur borjuasi dan kelas menengah yang reaksioner menurut kutipan.",
+  "E. G. Wakefield tentang Tuan Peel dan Swan River: Rujukan Wakefield lengkapnya pada Unit 68 blok 22."
+ ]
+}

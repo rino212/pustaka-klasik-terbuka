@@ -1,0 +1,545 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal): 62 blok Jerman/Indonesia sejajar 1:1 (KAP-58.01–KAP-58.62); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-58-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-58",
+ "id_number": 58,
+ "number": 58,
+ "sort_order": 58,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890 suntingan Friedrich Engels, dasar teks Marx-Engels-Werke Band 23. Unit 58 membuka dengan catatan kaki (80)–(93) yang merujuk Unit 56–57, dikelompokkan mengikuti urutan sumber digital akhir bab/bagian, lalu memuat Bab 23 bagian 5, Ilustrasi Hukum Umum Akumulasi Kapitalis, A) Inggris dari 1846–1866 utuh dan B) Lapisan Kelas Pekerja Industri Britania yang Dibayar Buruk sampai pembahasan tempat tinggal London yang terpotong di tengah kalimat tentang pembangunan jalan kereta api di dalam kota; kelanjutannya ada pada unit berikutnya dan seam itu dinyatakan terbuka. Tabel pertambahan populasi, pendapatan, ekspor, dan makanan dipertahankan sebagai blok tabel sumber. Pagar kritis: angka pajak penghasilan, pauperisme, karbon-nitrogen makanan, dan perumahan adalah bahan resmi serta laporan medis Inggris abad ke-19 sebagaimana dipakai Marx; ia dibedakan dari statistik, ilmu gizi, dan riset perumahan modern, dan bahasa tentang pauper, workhouse, serta kehinaan adalah bahasa sejarah, bukan penilaian masa kini. Terjemahan dan syarah tulisan baru dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+ "nav_label": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+ "toc_label": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+ "lessons_for_youth": [
+  "Baca angka kekayaan dan angka kemiskinan pada periode yang sama, bukan salah satunya saja.",
+  "Tanyakan siapa yang tercakup dan siapa yang tersingkir dari setiap statistik resmi.",
+  "Penerima bantuan yang tercatat tidak sama dengan semua orang miskin.",
+  "Keluarga paling sehat yang dipilih penyelidikan pun dapat kekurangan makanan; bayangkan yang tidak terpilih.",
+  "Perbaikan kota harus dinilai juga dari ke mana orang miskin yang tergusur pergi."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal). Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah menda",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-58",
+ "paragraphs": [
+  {
+   "id": "KAP-58.01",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(80) H. Merivale, \"Lectures on Colonization and Colonies\", Lond. 1841 and 1842, v. I, p. 146.",
+   "indonesian": "(80) H. Merivale, “Lectures on Colonization and Colonies” [Kuliah tentang Kolonisasi dan Koloni], London 1841 dan 1842, jilid I, hlm. 146."
+  },
+  {
+   "id": "KAP-58.02",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(81) \"Prudential habits with regard to marriage, carried to a considerable extent among the labouring class of a country mainly depending upon manufactures and commerce, might injure it ... From the nature of a population, an increase of labourers cannot be brought into market, in consequence of a particular demand, till after the lapse of 16 or 18 years, and the conversion of revenue into capital, by saving, may take place much more rapidly; a country is always liable to an increase in the quantity of the funds for the maintenance of labour faster than the increase of population. (Malthus, \"Princ. of Pol. Econ,\", p. 215, 319,320.) In diesem Werk entdeckt Malthus endlich, vermittelst Sismondis, die schöne Dreieinigkeit der kapitalistischen Produktion: Überproduktion - Überpopulation - Überkonsumtion, three very delicate monsters, indeed! Vgl. F. Engels, \"Umrisse zu einer Kritik der Nationalökonomie\", l.c.p. 107 sqq.",
+   "indonesian": "(81) “Prudential habits with regard to marriage, carried to a considerable extent among the labouring class of a country mainly depending upon manufactures and commerce, might injure it … From the nature of a population, an increase of labourers cannot be brought into market, in consequence of a particular demand, till after the lapse of 16 or 18 years, and the conversion of revenue into capital, by saving, may take place much more rapidly; a country is always liable to an increase in the quantity of the funds for the maintenance of labour faster than the increase of population. [Kebiasaan bijaksana berkenaan dengan perkawinan, jika didorong sampai kadar yang cukup besar di kalangan kelas pekerja suatu negeri yang terutama bergantung pada manufaktur dan perdagangan, dapat merugikan negeri itu … Menurut hakikat populasi, suatu pertambahan pekerja tidak dapat dibawa ke pasar, akibat permintaan tertentu, sampai sesudah lewat 16 atau 18 tahun, dan perubahan pendapatan menjadi modal, melalui penghematan, dapat terjadi jauh lebih cepat; suatu negeri selalu terancam pertambahan jumlah dana untuk pemeliharaan kerja yang lebih cepat daripada pertambahan populasi.] (Malthus, “Princ. of Pol. Econ.”, hlm. 215, 319, 320.) Dalam karya ini Malthus akhirnya menemukan, melalui Sismondi, trinitas yang indah produksi kapitalis: produksi berlebih — populasi berlebih — konsumsi berlebih, three very delicate monsters, indeed! [tiga monster yang sangat halus, sungguh!] Bandingkan F. Engels, “Umrisse zu einer Kritik der Nationalökonomie” [Garis Besar Kritik Ekonomi Nasional], l.c. hlm. 107 dan seterusnya."
+  },
+  {
+   "id": "KAP-58.03",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(82) Harriet Martineau, \"The Manchester Strike\", 1832, p. 101.",
+   "indonesian": "(82) Harriet Martineau, “The Manchester Strike” [Pemogokan Manchester], 1832, hlm. 101."
+  },
+  {
+   "id": "KAP-58.04",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(83) Selbst während der Baumwollnot von 1863 findet man in einem Pamphlet der Baumwollspinner von Blackburn heftige Denunziation gegen die Überarbeit, die kraft des Fabrikgesetzes natürlich nur erwachsne männliche Arbeiter traf. \"Man verlangte in dieser Fabrik von den erwachsenen Arbeitern eine zwölf- bis dreizehnstündige Arbeit täglich, obwohl es Hunderte gibt, die zum Müßiggang gezwungen sind, aber gern einen Teil der Arbeitszeit arbeiten möchten, um ihre Familien erhalten zu können und ihre Arbeitsbrüder vor einem vorzeitigen Tode infolge Überarbeit zu bewahren.\" \"Wir\", heißt es weiter, \"möchten fragen, ob diese Praxis, Überzeit zu arbeiten, irgendwie erträgliche Verhältnisse zwischen Meistern und 'Dienern' möglich macht? Die Opfer der Überarbeit fühlen die Unbill ebensosehr als die dadurch zu erzwungnem Müßiggang Verdammten (condemned to forced idleness). In diesem Distrikt reicht das zu verrichtende Werk hin, um alle teilweise zu beschäftigen, würde die Arbeit billig verteilt. Wir verlangen nur ein Recht, indem wir die Meister auffordern, allgemein nur kurze Zeit zu arbeiten, wenigstens solange der jetzige Stand der Dinge währt, statt einen Teil zu überarbeiten, während der andre durch Arbeitsmangel gezwungen wird, von der Wohltätigkeit seine Existenz zu fristen.\" (\"Reports of Insp. of Fact., 31st Oct. 1863\", p. 8.) - Die Wirkung einer relativen Übervölkerung auf die beschäftigten Arbeiter begreift der Verfasser des \"Essay on Trade and Commerce\" mit seinem gewohnten unfehlbaren Bourgeoisinstinkt. \"Eine andre Ursache der Faulenzerei (idleness) in diesem Königreich ist der Mangel einer hinreichenden Anzahl arbeitender Hände. Sooft durch irgendeine ungewöhnliche Nachfrage für Fabrikate die Arbeitsmasse ungenügend wird, fühlen die Arbeiter ihre eigne Wichtigkeit und wollen sie ihren Meistern ebenfalls fühlbar machen; es ist erstaunlich; aber so depraviert ist die Gesinnung dieser Kerle, daß in solchen Fällen Gruppen von Arbeitern sich kombiniert haben, um ihre Meister dadurch in Verlegenheit zu setzen, daß sie einen ganzen Tag durch faulenzten.\" (\"Essay etc.\", p. 27, 28.) Die Kerle verlangten nämlich Lohnerhöhung.",
+   "indonesian": "(83) Bahkan selama kekurangan kapas 1863 orang menemukan dalam pamflet pemintal kapas Blackburn kecaman keras terhadap kerja berlebih, yang berdasarkan undang-undang pabrik tentu hanya mengenai pekerja laki-laki dewasa. “Di pabrik ini dituntut dari pekerja dewasa kerja dua belas sampai tiga belas jam sehari, sekalipun ada ratusan orang yang dipaksa menganggur, tetapi dengan senang hati ingin bekerja sebagian waktu kerja untuk dapat memelihara keluarga mereka dan melindungi saudara-saudara kerja mereka dari kematian dini akibat kerja berlebih.” “Kami,” demikian selanjutnya, “ingin bertanya apakah praktik bekerja lembur ini dengan cara apa pun memungkinkan hubungan yang tertahankan antara majikan dan ‘pelayan’? Korban kerja berlebih merasakan ketidakadilan itu sama besarnya dengan mereka yang olehnya dihukum menganggur paksa (condemned to forced idleness). Di distrik ini pekerjaan yang harus dilakukan cukup untuk mempekerjakan semua orang sebagian, seandainya kerja dibagi secara adil. Kami hanya menuntut satu hak, dengan menyerukan majikan agar secara umum hanya bekerja waktu singkat, sekurang-kurangnya selama keadaan sekarang berlangsung, bukannya membebani sebagian dengan kerja berlebih, sementara bagian lain oleh kekurangan kerja dipaksa mempertahankan keberadaannya dari amal.” (“Reports of Insp. of Fact., 31st Oct. 1863”, hlm. 8.) — Akibat kelebihan populasi relatif atas pekerja yang dipekerjakan dipahami pengarang “Essay on Trade and Commerce” dengan insting borjuisnya yang biasa dan tidak mungkin salah. “Sebab lain kemalasan (idleness) di kerajaan ini adalah kekurangan jumlah tangan yang bekerja yang mencukupi. Setiap kali oleh permintaan luar biasa apa pun akan barang pabrik massa kerja menjadi tidak cukup, pekerja merasakan pentingnya diri mereka sendiri dan ingin membuatnya dirasakan juga oleh majikan mereka; ini mengherankan; tetapi begitu bejat watak orang-orang ini sehingga dalam kasus semacam itu kelompok-kelompok pekerja telah bergabung untuk menyulitkan majikan mereka dengan bermalas-malasan sepanjang hari.” (“Essay etc.”, hlm. 27, 28.) Orang-orang itu memang menuntut kenaikan upah."
+  },
+  {
+   "id": "KAP-58.05",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(84) \"Economist\", Jan. 21, 1860",
+   "indonesian": "(84) “Economist”, 21 Januari 1860."
+  },
+  {
+   "id": "KAP-58.06",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(85) Während im letzten Halbjahr von 1866 80.000 - 90.000 Arbeiter in London außer Arbeit geworfen wurden, heißt es im Fabrikbericht über dasselbe Halbjahr: \"Es scheint nicht absolut richtig zu sein, wenn man sagt, daß Nachfrage stets grade in dem Augenblick Zufuhr hervorbringt, da es nötig ist. Auf Arbeit traf das nicht zu, denn viel Maschinerie mußte im letzten Jahre aus Mangel an Arbeitskräften stillstehn.\" (\"Report of Insp. of Fact. for 31st Oct. 1866\", p. 81.)",
+   "indonesian": "(85) Sementara pada setengah tahun terakhir 1866 80.000–90.000 pekerja di London dilemparkan keluar dari pekerjaan, laporan pabrik tentang setengah tahun yang sama berkata: “Tampaknya tidak mutlak benar apabila orang berkata bahwa permintaan selalu tepat pada saat yang diperlukan menimbulkan pasokan. Terhadap kerja hal itu tidak berlaku, sebab banyak mesin pada tahun terakhir harus berhenti karena kekurangan tenaga kerja.” (“Report of Insp. of Fact. for 31st Oct. 1866”, hlm. 81.)"
+  },
+  {
+   "id": "KAP-58.07",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(85a) Eröffnungsrede der sanitären Konferenz, Birmingham, 14. Jan. 1875, von J. Chamberlain, damals Mayor der Stadt, jetzt (1883) Handelsminister.",
+   "indonesian": "(85a) Pidato pembukaan konferensi sanitasi, Birmingham, 14 Januari 1875, oleh J. Chamberlain, ketika itu wali kota, sekarang (1883) menteri perdagangan."
+  },
+  {
+   "id": "KAP-58.08",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(86) \"781 Städte\" sind aufgezählt im Zensus von 1861 für England und Wales \"mit 10.960.998 Einwohnern, während die Dörfer und Landkirchspiele nur 9.105.226 zählen ... Im Jahr 1851 figurierten 580 Städte im Zensus, deren Bevölkerung ungefähr gleich der Bevölkerung der sie umgebenden Landdistrikte war. Während aber in den letzteren die Bevölkerung wahrend der folgenden 10 Jahre nur um eine halbe Million wuchs, wuchs sie in den 580 Städten um 1.554.067. Der Bevölkerungszuwachs in den Landkirchspielen ist 6,5%, in den Städten 17,3%. Der Unterschied in der Rate des Wachstums ist der Wanderung vom Land in die Stadt geschuldet. Drei Viertel des Gesamtwachstums der Bevölkerung gehört den Städten. (\"Census etc.\", VIII, p. l1, 12.)",
+   "indonesian": "(86) “781 kota” dihitung dalam sensus 1861 untuk Inggris dan Wales “dengan 10.960.998 penduduk, sedangkan desa dan paroki pedesaan hanya menghitung 9.105.226 … Pada tahun 1851 tampil 580 kota dalam sensus, yang populasinya kira-kira sama dengan populasi distrik pedesaan yang mengelilinginya. Tetapi sementara di distrik pedesaan itu populasi selama 10 tahun berikutnya hanya tumbuh setengah juta, populasi di 580 kota tumbuh 1.554.067. Pertambahan populasi di paroki pedesaan adalah 6,5%, di kota 17,3%. Perbedaan tingkat pertumbuhan berutang pada migrasi dari desa ke kota. Tiga perempat pertumbuhan keseluruhan populasi menjadi milik kota-kota. (“Census etc.”, VIII, hlm. 11, 12.)"
+  },
+  {
+   "id": "KAP-58.09",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(87) \"Armut scheint die Fortpflanzung zu begünstigen.\" (A. Smith.) Dies ist sogar eine besonders weise Einrichtung Gottes nach dem galanten und geistreichen Abbe Galiani: \"Gott hat es gefügt, daß die Menschen, die die nützlichsten Berufe ausüben, überreichlich geboren werden.\" (Galiani, l.c.p. 78.) \"Elend, bis zum äußersten Grad von Hungersnot und Pestilenz, vermehrt eher das Wachstum der Bevölkerung, statt es zu hemmen.\" (S. Laing, National Distress\", 1844, p. 69.) Nachdem Laing dies statistisch illustriert, fahrt er fort: Befände sich alle Welt in bequemen Umständen, so wäre die Welt bald entvölkert.\" (\"If the people were all in easy circumstances, the world would soon be depopulated.\")",
+   "indonesian": "(87) “Kemiskinan tampaknya menguntungkan perkembangbiakan.” (A. Smith.) Ini bahkan pengaturan Allah yang sangat bijaksana menurut Abbé Galiani yang galan dan cerdas: “Allah telah mengatur bahwa manusia yang menjalankan pekerjaan paling berguna lahir berlimpah-limpah.” (Galiani, l.c. hlm. 78.) “Kemelaratan, sampai derajat tertinggi kelaparan dan wabah, lebih memperbanyak pertumbuhan populasi daripada menghambatnya.” (S. Laing, “National Distress”, 1844, hlm. 69.) Sesudah Laing mengilustrasikan ini secara statistik, ia melanjutkan: Seandainya semua orang berada dalam keadaan nyaman, dunia segera akan kosong penduduknya.” (“If the people were all in easy circumstances, the world would soon be depopulated.”)"
+  },
+  {
+   "id": "KAP-58.10",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(88) \"Von Tag zu Tag wird es somit klarer, daß die Produktionsverhältnisse, in denen sich die Bourgeoisie bewegt, nicht einen einheitlichen, einfachen Charakter haben, sondern einen zwieschlächtigen; daß in denselben Verhältnissen, in denen der Reichtum produziert wird, auch das Elend produziert wird; daß in denselben Verhältnissen, in denen die Entwicklung der Produktivkräfte vor sich geht, sich eine Repressionskraft entwickelt; daß diese Verhältnisse den bürgerlichen Reichtum, d.h. den Reichtum der Bourgeoisklasse, nur erzeugen unter fortgesetzter Vernichtung des Reichtums einzelner Glieder dieser Klasse und unter Schaffug eines stets wachsenden Proletariats.\" (Karl Marx, \"Misère de la Philosophie\", p. 116.)",
+   "indonesian": "(88) “Dari hari ke hari dengan demikian menjadi semakin jelas bahwa hubungan produksi, tempat borjuasi bergerak, tidak mempunyai watak yang seragam dan sederhana, melainkan watak yang mendua; bahwa dalam hubungan yang sama tempat kekayaan dihasilkan, kemelaratan juga dihasilkan; bahwa dalam hubungan yang sama tempat perkembangan daya produktif berlangsung, suatu daya represi berkembang; bahwa hubungan ini menghasilkan kekayaan borjuis, yaitu kekayaan kelas borjuis, hanya dengan penghancuran terus-menerus kekayaan anggota-anggota individual kelas ini dan dengan penciptaan proletariat yang selalu membesar.” (Karl Marx, “Misère de la Philosophie” [Kemelaratan Filsafat], hlm. 116.)"
+  },
+  {
+   "id": "KAP-58.11",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(89) G. Ortes, \"Della Economia Nazionale libri sei 1774\", bei Custodi, Parte Moderna, t. XXI, p. 6, 9, 22, 25 etc. Ortes Sagt l.c.p. 32: \"Statt unnütze Systeme für das Glück der Völker aufzustellen, will ich mich darauf beschränken, die Gründe ihres Unglücks zu untersuchen.\"",
+   "indonesian": "(89) G. Ortes, “Della Economia Nazionale libri sei 1774” [Tentang Ekonomi Nasional enam buku 1774], pada Custodi, Parte Moderna, jilid XXI, hlm. 6, 9, 22, 25, dan sebagainya. Ortes berkata l.c. hlm. 32: “Bukannya menyusun sistem yang tidak berguna untuk kebahagiaan bangsa-bangsa, saya ingin membatasi diri pada menyelidiki sebab-sebab ketidakbahagiaan mereka.”"
+  },
+  {
+   "id": "KAP-58.12",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(90) \"A Dissertation on the Poor Laws. By a Wellwisher of Mankind (The Rev. Mr. J. Townsend), 1786\", republished Lond. 1817, p. 15, 39, 41. Dieser \"delikate\" Pfaffe, dessen eben angeführte Schrift, nebst seiner Reise durch Spanien, Malthus oft seitenlang abschreibt, entlehnte den größten Teil seiner Doktrin aus Sir J. Steuart, den er jedoch verdreht. Z.B. wenn Steuert sagt: \"Hier, in der Sklaverei, existierte eine gewaltsame Methode, die Menschheit arbeitsam\" (für die Nichtarbeiter) \"zu machen ... Die Menschen wurden damals zur Arbeit\" (d.h. zur Gratisarbeit für andere) \"gezwungen, weil sie Sklaven von andren waren; die Menschen sind jetzt zur Arbeit\" (d.h. zur Gratisarbeit für Nichtarbeiter) \"gezwungen, weil sie die Sklaven ihrer eignen Bedürfnisse sind\", so schließt er deswegen nicht, wie der fette Pfründner, daß - die Lohnarbeiter stets am Hungertuch nagen sollen. Er will umgekehrt ihre Bedürfnisse vermehren und die wachsende Zahl ihrer Bedürfnisse zugleich zum Sporn ihrer Arbeit für \"die Delikateren\" machen.",
+   "indonesian": "(90) “A Dissertation on the Poor Laws. By a Wellwisher of Mankind (The Rev. Mr. J. Townsend), 1786” [Disertasi tentang Undang-Undang Kemiskinan. Oleh Seorang yang Mengharapkan Kebaikan bagi Umat Manusia (Pendeta Tuan J. Townsend), 1786], diterbitkan kembali London 1817, hlm. 15, 39, 41. Pendeta yang “halus” ini, yang tulisannya yang baru dikutip, beserta perjalanannya melalui Spanyol, sering disalin Malthus berhalaman-halaman, meminjam bagian terbesar doktrinnya dari Sir J. Steuart, yang namun ia putarbalikkan. Misalnya apabila Steuart [tertulis Steuert dalam sumber] berkata: “Di sini, dalam perbudakan, terdapat metode kekerasan untuk membuat umat manusia rajin” (bagi yang bukan pekerja) “ … Manusia ketika itu dipaksa bekerja” (yaitu bekerja gratis untuk orang lain) “karena mereka budak orang lain; manusia sekarang dipaksa bekerja” (yaitu bekerja gratis untuk yang bukan pekerja) “karena mereka budak kebutuhan mereka sendiri”, maka ia karena itu tidak menyimpulkan, seperti penerima jabatan gereja yang gemuk itu, bahwa — pekerja upahan selalu harus menggerogoti kain kelaparan [hidup sangat miskin]. Ia sebaliknya ingin memperbanyak kebutuhan mereka dan menjadikan jumlah kebutuhan mereka yang membesar sekaligus pacu kerja mereka untuk “yang lebih halus”."
+  },
+  {
+   "id": "KAP-58.13",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(91) Storch, l.c., t. III, p. 223.",
+   "indonesian": "(91) Storch, l.c., jilid III, hlm. 223."
+  },
+  {
+   "id": "KAP-58.14",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(92) Sismondi, l.c., t. I, p. 79, 80, 85.",
+   "indonesian": "(92) Sismondi, l.c., jilid I, hlm. 79, 80, 85."
+  },
+  {
+   "id": "KAP-58.15",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(93) Destutt de Tracy, l.c.p. 231. \"Les nations pauvres, c'est là où le peuple est à son aise; et les nations riches, c'est là où il est ordinairement pauvre.\"",
+   "indonesian": "(93) Destutt de Tracy, l.c. hlm. 231. “Les nations pauvres, c'est là où le peuple est à son aise; et les nations riches, c'est là où il est ordinairement pauvre.” [Bangsa-bangsa miskin adalah tempat rakyat hidup nyaman; dan bangsa-bangsa kaya adalah tempat rakyat biasanya miskin.]"
+  },
+  {
+   "id": "KAP-58.16",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "DREIUNDZWANZIGSTES KAPITEL. TEIL II. (ABSCHNITT 5.A BIS D) DAS ALLGEMEINE GESETZ DER KAPITALISTISCHEN AKKUMULATION",
+   "indonesian": "BAB DUA PULUH TIGA. BAGIAN II. (BAGIAN 5.A SAMPAI D) HUKUM UMUM AKUMULASI KAPITALIS"
+  },
+  {
+   "id": "KAP-58.17",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "5. ILLUSTRATION DES ALLGEMEINEN GESETZES DER KAPITALISTISCHEN AKKUMULATION",
+   "indonesian": "5. ILUSTRASI HUKUM UMUM AKUMULASI KAPITALIS"
+  },
+  {
+   "id": "KAP-58.18",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "A) ENGLAND VON 1846-1866",
+   "indonesian": "A) INGGRIS DARI 1846–1866"
+  },
+  {
+   "id": "KAP-58.19",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Keine Periode der modernen Gesellschaft ist so günstig für das Studium der kapitalistischen Akkumulation als die Periode der letztverflossenen 20 Jahre. Es ist, als ob sie den Fortunatussäckel gefunden hätte. Von allen Ländern aber bietet England wieder das klassische Beispiel, weil es den ersten Rang auf dem Weltmarkt behauptet, die kapitalistische Produktionsweise hier allein völlig entwickelt ist, und endlich die Einführung des Tausendjährigen Reichs des Freihandeis seit 1846 der Vulgärökonomie den letzten Schlupfwinkel abgeschnitten hat. Der titanische Fortschritt der Produktion, so daß die letzte Hälfte der zwanzigjährigen Periode die erste wieder weit überflügelt, ward bereits im vierten Abschnitt hinreichend angedeutet.",
+   "indonesian": "Tidak ada periode masyarakat modern yang begitu menguntungkan untuk studi akumulasi kapitalis seperti periode 20 tahun yang terakhir lewat. Seolah-olah periode itu telah menemukan kantong Fortunatus. Tetapi dari semua negeri Inggris lagi-lagi menawarkan contoh klasik, karena ia mempertahankan peringkat pertama di pasar dunia, cara produksi kapitalis di sini saja berkembang sepenuhnya, dan akhirnya pengenalan Kerajaan Seribu Tahun perdagangan bebas sejak 1846 telah memotong tempat persembunyian terakhir ekonomi vulgar. Kemajuan produksi yang titanik, sehingga setengah terakhir periode dua puluh tahun itu lagi-lagi jauh melampaui setengah pertama, telah cukup ditunjukkan pada bagian keempat."
+  },
+  {
+   "id": "KAP-58.20",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Obgleich das absolute Wachstum der englischen Bevölkerung im letzten halben Jahrhundert sehr groß war, fiel das verhältnismäßige Wachstum oder die Rate des Zuwachses fortwährend, wie folgende dem offiziellen Zensus entlehnte Tabelle zeigt:",
+   "indonesian": "Sekalipun pertumbuhan mutlak populasi Inggris pada setengah abad terakhir sangat besar, pertumbuhan perbandingan atau tingkat pertambahannya terus-menerus turun, sebagaimana ditunjukkan tabel berikut yang diambil dari sensus resmi:"
+  },
+  {
+   "id": "KAP-58.21",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Jährlicher prozentmäßiger Zuwachs der Bevölkerung von England und Wales in Dezimalzahlen",
+   "indonesian": "Pertambahan persentase tahunan populasi Inggris dan Wales dalam angka desimal"
+  },
+  {
+   "id": "KAP-58.22",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "1811-1821\t1,533% 1821-1831\t1,446% 1831-1841\t1,326% 1841-1851\t1,216% 1851-1861\t1,141%",
+   "indonesian": "1811–1821\t1,533% 1821–1831\t1,446% 1831–1841\t1,326% 1841–1851\t1,216% 1851–1861\t1,141%"
+  },
+  {
+   "id": "KAP-58.23",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Betrachten wir nun andrerseits das Wachstum des Reichtums. Den sichersten Anhaltspunkt bietet hier die Bewegung der der Einkommensteuer unterworfenen Profite, Grundrenten usw. Der Zuwachs der steuerpflichtigen Profite (Pächter und einige andre Rubriken nicht eingeschlossen) betrug für Großbritannien von 1853 bis 1864 50,47% (oder 4,58% im jährlichen Durchschnitt)(94), der der Bevölkerung während derselben Periode ungefähr 12%. Die Zunahme der besteuerbaren Renten von Land (Häuser, Eisenbahnen, Minen, Fischereien usw. eingeschlossen) betrug von 1853 bis 1864 38% oder 35/12 % jährlich, woran folgende Rubriken den stärksten Anteil nahmen:",
+   "indonesian": "Marilah kita sekarang sebaliknya meninjau pertumbuhan kekayaan. Titik pegangan yang paling pasti di sini ditawarkan gerakan laba, sewa tanah, dan sebagainya yang dikenai pajak penghasilan. Pertambahan laba kena pajak (penyewa tanah dan beberapa rubrik lain tidak termasuk) untuk Britania Raya dari 1853 sampai 1864 berjumlah 50,47% (atau 4,58% dalam rata-rata tahunan)(94), pertambahan populasi selama periode yang sama kira-kira 12%. Pertambahan sewa kena pajak dari tanah (rumah, jalan kereta api, tambang, perikanan, dan sebagainya termasuk) berjumlah dari 1853 sampai 1864 38% atau 3 5/12% setahun, yang di dalamnya rubrik-rubrik berikut mengambil bagian terkuat:"
+  },
+  {
+   "id": "KAP-58.24",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Überschuß des jährlichen Einkommens von 1864 über 1853\tZuname per Jahr Von Häusern:\t38,60%\t3,50% Steinbrüchen:\t84,76%\t7,70% Minen:\t68,85%\t6,26% Eisenhütten:\t39,92%\t3,63% Fischereien:\t57,37%\t5,21 % Gaswerken:\t126,02%\t11,45% Eisenbahnen:\t83,29%\t7,57%",
+   "indonesian": "Kelebihan pendapatan tahunan 1864 atas 1853\tPertambahan per tahun Dari rumah:\t38,60%\t3,50% Tambang batu:\t84,76%\t7,70% Tambang:\t68,85%\t6,26% Peleburan besi:\t39,92%\t3,63% Perikanan:\t57,37%\t5,21% Pabrik gas:\t126,02%\t11,45% Jalan kereta api:\t83,29%\t7,57%"
+  },
+  {
+   "id": "KAP-58.25",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "(95)",
+   "indonesian": "(95)"
+  },
+  {
+   "id": "KAP-58.26",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Vergleicht man je vier Jahre der Periode von 1853 - 1864, so wächst der Zunahmegrad der Einkommen fortwährend. Er ist z. B. für die aus Profit stammenden von 1853-1857 jährlich 1,73%, 1857-1861 jährlich 2,74%, und 9,30% jährlich für 1861-1864. Die Gesamtsumme der der Einkommensteuer unterworfenen Einkommen des Vereinigten Königreichs betrug 1856: 307.068.898 Pfd.St., 1859: 328.127.416 Pfd.St., 1862: 351.745.241 Pfd.St., 1863: 359.142.897 Pfd.St., 1864: 362.462.279 Pfd.St., 1865: 385.530.020 Pfd. St.(96)",
+   "indonesian": "Apabila orang membandingkan setiap empat tahun periode 1853–1864, derajat pertambahan pendapatan terus-menerus tumbuh. Ia misalnya untuk pendapatan yang berasal dari laba dari 1853–1857 setahun 1,73%, 1857–1861 setahun 2,74%, dan 9,30% setahun untuk 1861–1864. Jumlah keseluruhan pendapatan Kerajaan Bersatu yang dikenai pajak penghasilan berjumlah 1856: 307.068.898 Pfd. St. [pound sterling], 1859: 328.127.416 Pfd. St., 1862: 351.745.241 Pfd. St., 1863: 359.142.897 Pfd. St., 1864: 362.462.279 Pfd. St., 1865: 385.530.020 Pfd. St.(96)"
+  },
+  {
+   "id": "KAP-58.27",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Die Akkumulation des Kapitals war zugleich von seiner Konzentration und Zentralisation begleitet. Obgleich keine offizielle Agrikulturstatistik für England (wohl aber für Irland) existierte, ward sie von 10 Grafschaften freiwillig geliefert. Sie ergab hier das Resultat, daß von 1851 bis 1861 die Pachten unter 100 Acres von 31.583 auf 26.567 vermindert, also 5.016 mit größeren Pachten zusammengeschlagen waren.(97) Von 1815 bis 1825 fiel kein Mobiliarvermögen über 1 Million Pfd.St. unter die Erbschaftssteuer, von 1825 bis 1855 dagegen 8, von 1855 bis Juni 1859, d.h. in 41/2 Jahren, 4.(98) Die Zentralisation wird man jedoch am besten ersehn aus einer kurzen Analyse der Einkommensteuer für Rubrik D (Profite mit Ausschluß von Pächtern usw.) in den Jahren 1864 und 1865. Ich bemerke vorher, daß Einkommen aus dieser Quelle bis zu 60 Pfd. St. hinab Income Tax zahlen. Diese steuerpflichtigen Einkommen betrugen in England, Wales und Schottland 1864: 95.844.222 Pfd.St. und 1865:105.435.787 Pfd.St. (99), die Zahl der Besteuerten 1864: 308.416 Personen auf eine Gesamtbevölkerung von 23.891.009, 1865: 332.431 Personen auf Gesamtbevölkerung von 24.127.003 Über die Verteilung dieser Einkommen in beiden Jahren folgende Tabelle:",
+   "indonesian": "Akumulasi modal sekaligus disertai konsentrasi dan sentralisasinya. Sekalipun tidak ada statistik pertanian resmi untuk Inggris (tetapi ada untuk Irlandia), statistik itu diberikan secara sukarela oleh 10 grafschaft. Ia di sini menghasilkan bahwa dari 1851 sampai 1861 sewa tanah di bawah 100 acre berkurang dari 31.583 menjadi 26.567, jadi 5.016 digabungkan dengan sewa tanah yang lebih besar.(97) Dari 1815 sampai 1825 tidak ada kekayaan bergerak di atas 1 juta Pfd. St. yang jatuh di bawah pajak warisan, sebaliknya dari 1825 sampai 1855 ada 8, dari 1855 sampai Juni 1859, yaitu dalam 4 1/2 tahun, ada 4.(98) Namun sentralisasi paling baik akan terlihat dari analisis singkat pajak penghasilan untuk rubrik D (laba dengan pengecualian penyewa tanah dan sebagainya) pada tahun 1864 dan 1865. Saya catat sebelumnya bahwa pendapatan dari sumber ini sampai turun ke 60 Pfd. St. membayar Income Tax [pajak penghasilan]. Pendapatan kena pajak ini berjumlah di Inggris, Wales, dan Skotlandia 1864: 95.844.222 Pfd. St. dan 1865: 105.435.787 Pfd. St. (99), jumlah yang dikenai pajak 1864: 308.416 orang pada populasi keseluruhan 23.891.009, 1865: 332.431 orang pada populasi keseluruhan 24.127.003. Tentang distribusi pendapatan ini dalam kedua tahun tabel berikut:"
+  },
+  {
+   "id": "KAP-58.28",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Jahr, endend April 1864\tJahr, endend April 1865 Einkommen von Profit\tPersonen\t\tEinkommen von Profit\tPersonen Gesamteinkommen:\tPfd.St.\t95.844.22\t308.416\tPfd.St.\t105.435.787\t332.431 davon:\tPfd.St.\t57.028.290\t22.334\tPfd.St.\t64.554.297\t24.075 davon:\tPfd.St.\t36.415.225\t3.619\tPfd.St.\t42.535.576\t4.021 davon:\tPfd.St.\t22.809.781\t822\tPfd.St.\t27.555.313\t973 davon:\tPfd.St.\t8.744.762\t91\tPfd.St.\t11.077.238\t107",
+   "indonesian": "Tahun berakhir April 1864\tTahun berakhir April 1865 Pendapatan dari laba\tOrang\t\tPendapatan dari laba\tOrang Pendapatan keseluruhan:\tPfd. St.\t95.844.22 [sebagaimana tertulis; digit terakhir hilang dalam sumber]\t308.416\tPfd. St.\t105.435.787\t332.431 di antaranya:\tPfd. St.\t57.028.290\t22.334\tPfd. St.\t64.554.297\t24.075 di antaranya:\tPfd. St.\t36.415.225\t3.619\tPfd. St.\t42.535.576\t4.021 di antaranya:\tPfd. St.\t22.809.781\t822\tPfd. St.\t27.555.313\t973 di antaranya:\tPfd. St.\t8.744.762\t91\tPfd. St.\t11.077.238\t107"
+  },
+  {
+   "id": "KAP-58.29",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Es wurden im Vereinigten Königreich 1855 produziert 61.453.079 Tonnen Kohlen zum Wert von 16.113.267 Pfd.St., 1864: 92.787.873 Tonnen zum Wert von 23.197.968 Pfd.St., 1855: 3.218.154 Tonnen Roheisen zum Wert von 8.045.385 Pfd.St., 1864: 4.767.951 Tonnen zum Wert von 11.919.877 Pfd.St. 1854 betrug die Länge der im Vereinigten Königreich im Betrieb befindlichen Eisenbahnen 8.054 Meilen, mit eingezahltem Kapital von 286.068.794 Pfd.St., 1864 die Meilenlänge 12.789 mit aufgezahltem Kapital von 425.719.613 Pfd.St. 1854 betrug Gesamtexport und Import des Vereinigten Königreichs 268.210.145 Pfd. St., 1865: 489.923.285. Folgende Tabelle zeigt die Bewegung des Exports:",
+   "indonesian": "Di Kerajaan Bersatu dihasilkan pada 1855 61.453.079 ton batu bara senilai 16.113.267 Pfd. St., 1864: 92.787.873 ton senilai 23.197.968 Pfd. St.; 1855: 3.218.154 ton besi kasar senilai 8.045.385 Pfd. St., 1864: 4.767.951 ton senilai 11.919.877 Pfd. St. Pada 1854 panjang jalan kereta api yang beroperasi di Kerajaan Bersatu berjumlah 8.054 mil, dengan modal yang disetor 286.068.794 Pfd. St., 1864 panjang milnya 12.789 dengan modal yang dibayar 425.719.613 Pfd. St. Pada 1854 ekspor dan impor keseluruhan Kerajaan Bersatu berjumlah 268.210.145 Pfd. St., 1865: 489.923.285. Tabel berikut menunjukkan gerakan ekspor:"
+  },
+  {
+   "id": "KAP-58.30",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "1847\t58.842.377 Pfd.St. 1849\t63.596.052 Pfd.St. 1856\t115.826.948 Pfd.St. 1860\t135.842.817 Pfd.St. 1865\t165.862.402 Pfd.St. 1866\t188.917.563 Pfd.St.\t(100)",
+   "indonesian": "1847\t58.842.377 Pfd. St. 1849\t63.596.052 Pfd. St. 1856\t115.826.948 Pfd. St. 1860\t135.842.817 Pfd. St. 1865\t165.862.402 Pfd. St. 1866\t188.917.563 Pfd. St.\t(100)"
+  },
+  {
+   "id": "KAP-58.31",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Man begreift nach diesen wenigen Angaben den Triumphschrei des Generalregistrators des brit. Volks:",
+   "indonesian": "Orang memahami sesudah keterangan yang sedikit ini seruan kemenangan pencatat umum rakyat Britania:"
+  },
+  {
+   "id": "KAP-58.32",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Rasch wie die Bevölkerung anwuchs, hat sie nicht Schritt gehalten mit dem Fortschritt der Industrie und des Reichtums.\"(101)",
+   "indonesian": "“Secepat populasi bertambah, ia tidak seiring dengan kemajuan industri dan kekayaan.”(101)"
+  },
+  {
+   "id": "KAP-58.33",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Wenden wir uns jetzt zu den unmittelbaren Agenten dieser Industrie oder den Produzenten dieses Reichtums, zur Arbeiterklasse.",
+   "indonesian": "Marilah kita sekarang beralih kepada agen-agen langsung industri ini atau produsen kekayaan ini, kepada kelas pekerja."
+  },
+  {
+   "id": "KAP-58.34",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Es ist einer der melancholischsten Charakterzuge im sozialen Zustand des Landes\", sagt Gladstone, \"daß mit einer Abnahme in der Konsumtionsmacht des Volks und einer Zunahme in den Entbehrungen und dem Elend der arbeitenden Klasse gleichzeitig eine beständige Akkumulation von Reichtum in den höhern Klassen und ein beständiger Anwachs von Kapital stattfinden.\" (102)",
+   "indonesian": "“Adalah salah satu ciri watak yang paling melankolis dalam keadaan sosial negeri ini,” kata Gladstone, “bahwa bersama penurunan daya konsumsi rakyat dan pertambahan kekurangan serta kemelaratan kelas yang bekerja, pada saat yang sama berlangsung akumulasi kekayaan yang tetap dalam kelas-kelas yang lebih tinggi dan pertambahan modal yang tetap.” (102)"
+  },
+  {
+   "id": "KAP-58.35",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "So sprach dieser salbungsvolle Minister im Hause der Gemeinen am 13. Februar 1843. Am 16. April 1863, zwanzig Jahre später, in der Rede, worin er sein Budget vorlegt:",
+   "indonesian": "Demikianlah menteri yang berminyak [salbungsvoll] ini berbicara di Dewan Rakyat pada 13 Februari 1843. Pada 16 April 1863, dua puluh tahun kemudian, dalam pidato tempat ia mengajukan anggarannya:"
+  },
+  {
+   "id": "KAP-58.36",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Von 1842 bis 1852 wuchs das besteuerbare Einkommen dieses Landes um 6% ... In den 8 Jahren von 1853 bis 1861 wuchs es, wenn wir von der Basis von 1853 ausgehn, um 20%. Die Tatsache ist so erstaunlich, daß sie beinahe unglaublich ist ... Diese berauschende Vermehrung von Reichtum und Macht ... ist ganz und gar auf die besitzenden Klassen beschränkt, aber ... aber, sie muß von indirektem Vorteil für die Arbeiterbevölkerung sein, weil sie die Artikel der allgemeinen Konsumtion verwohlfeilert - während die Reichen reicher, sind die Armen jedenfalls weniger arm geworden. Daß die Extreme der Armut sich vermindert haben, wage ich nicht zu sagen.\"(103)",
+   "indonesian": "“Dari 1842 sampai 1852 pendapatan kena pajak negeri ini tumbuh 6% … Dalam 8 tahun dari 1853 sampai 1861 ia tumbuh, apabila kita berangkat dari basis 1853, sebesar 20%. Fakta itu begitu mengherankan sehingga hampir tidak dapat dipercaya … Pertambahan kekayaan dan kekuasaan yang memabukkan ini … sama sekali terbatas pada kelas-kelas yang memiliki, tetapi … tetapi, ia harus menguntungkan secara tidak langsung populasi pekerja, karena ia memurahkan artikel-artikel konsumsi umum — sementara yang kaya menjadi lebih kaya, yang miskin bagaimanapun menjadi kurang miskin. Bahwa ekstrem-ekstrem kemiskinan telah berkurang, tidak berani saya katakan.”(103)"
+  },
+  {
+   "id": "KAP-58.37",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Welch lahmer Antiklimax! Wenn die Arbeiterklasse \"arm\" geblieben ist, nur \"weniger arm\" im Verhältnis, worin sie eine \"berauschende Vermehrung von Reichtum und Macht\" für die Klasse des Eigentums produzierte, so ist sie relativ gleich arm geblieben. Wenn die Extreme der Armut sich nicht vermindert haben, haben sie sich vermehrt, weil die Extreme des Reichtums. Was die Verwohlfeilerung der Lebensmittel betrifft, so zeigt die offizielle Statistik, z.B. die Angaben des London Orphan Asylum, eine Verteurung von 20% für den Durchschnitt der drei Jahre von 1860 bis 1862, verglichen mit 1851-1853. In den folgenden 3 Jahren 1863-1865 progressive Verteuerung von Fleisch,. Butter, Milch, Zucker, Salz, Kohlen und einer Masse andrer notwendiger Lebensmittel.(104) Gladstones folgende Budgetrede, vom 7. April 1864, ist ein pindarischer Dithyrambus auf den Fortschritt der Plusmacherei und das durch \"Armut\" gemäßigte Glück des Volks. Er spricht von Massen \"am Rand des Pauperismus\", von den Geschäftszweigen, \"worin der Lohn nicht gestiegen\", und faßt schließlich das Glück der Arbeiterklasse zusammen in den Worten:",
+   "indonesian": "Antiklimaks yang lumpuh macam apa! Apabila kelas pekerja tetap “miskin”, hanya “kurang miskin” dalam perbandingan ketika ia menghasilkan “pertambahan kekayaan dan kekuasaan yang memabukkan” untuk kelas milik, maka ia secara relatif tetap sama miskinnya. Apabila ekstrem-ekstrem kemiskinan tidak berkurang, ekstrem itu telah bertambah, karena ekstrem-ekstrem kekayaan bertambah. Berkenaan dengan pemurahan sarana hidup, statistik resmi, misalnya keterangan London Orphan Asylum, menunjukkan pemahalan 20% untuk rata-rata tiga tahun 1860 sampai 1862, dibandingkan dengan 1851–1853. Dalam 3 tahun berikutnya 1863–1865 pemahalan progresif daging, mentega, susu, gula, garam, batu bara, dan massa sarana hidup perlu lainnya.(104) Pidato anggaran Gladstone berikutnya, 7 April 1864, adalah ditirambe Pindaros atas kemajuan pembuatan nilai lebih [Plusmacherei] dan kebahagiaan rakyat yang dimoderasi oleh “kemiskinan”. Ia berbicara tentang massa “di tepi pauperisme”, tentang cabang-cabang usaha “tempat upah tidak naik”, dan akhirnya merangkum kebahagiaan kelas pekerja dalam kata-kata:"
+  },
+  {
+   "id": "KAP-58.38",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Das menschliche Leben ist in neun Fallen von zehn ein bloßer Kampf um die Existenz.\"(105)",
+   "indonesian": "“Hidup manusia dalam sembilan dari sepuluh kasus adalah sekadar perjuangan untuk keberadaan.”(105)"
+  },
+  {
+   "id": "KAP-58.39",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Professor Fawcett, nicht wie Gladstone durch offizielle Rücksicht gebunden, erklärt rundheraus:",
+   "indonesian": "Profesor Fawcett, yang tidak seperti Gladstone terikat pertimbangan resmi, menyatakan terus terang:"
+  },
+  {
+   "id": "KAP-58.40",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Ich leugne natürlich nicht, daß der Geldlohn mit dieser Vermehrung des Kapitals\" (in den letzten Dezennien) \"gestiegen ist, aber dieser scheinbare Vorteil geht in großem Umfang wieder verloren, weil viele Lebensbedürfnisse beständig teurer werden\" (er glaubt, wegen Wertfall der edlen Metalle) \" ... Die Reichen werden rasch reicher (the rich grow rapidly richer), während keine Zunahme im Komfort der arbeitenden Klassen wahrnehmbar ist ... Die Arbeiter werden fast Sklaven der Krämer, deren Schuldner sie sind.\"(106)",
+   "indonesian": "“Tentu saya tidak menyangkal bahwa upah uang bersama perbanyakan modal ini” (dalam dasawarsa-dasawarsa terakhir) “telah naik, tetapi keuntungan yang tampak ini dalam lingkup besar hilang kembali, karena banyak kebutuhan hidup terus-menerus menjadi lebih mahal” (ia percaya, karena turunnya nilai logam mulia) “ … Yang kaya menjadi kaya dengan cepat (the rich grow rapidly richer), sementara tidak ada pertambahan kenyamanan kelas-kelas yang bekerja yang dapat diamati … Pekerja hampir menjadi budak pedagang kecil, yang kepada mereka mereka berutang.”(106)"
+  },
+  {
+   "id": "KAP-58.41",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "In den Abschnitten über den Arbeitstag und die Maschinerie enthüllten sich die Umstände, unter welchen die britische Arbeiterklasse eine \"berauschende Vermehrung von Reichtum und Macht\" für die besitzenden Klassen schuf. Jedoch beschäftigte uns damals vorzugsweise der Arbeiter während seiner gesellschaftlichen Funktion. Zur vollen Beleuchtung der Gesetze der Akkumulation ist auch seine Lage außerhalb der Werkstatt ins Auge zu fassen, sein Nahrungs- und Wohnungszustand. Die Grenze dieses Buchs gebietet uns, hier vor allem den schlechtest bezahlten Teil des industriellen Proletariats und der Ackerbauarbeiter zu berücksichtigen, d.h. die Majorität der Arbeiterklasse.",
+   "indonesian": "Dalam bagian-bagian tentang hari kerja dan mesin-mesin terungkap keadaan tempat kelas pekerja Britania menciptakan “pertambahan kekayaan dan kekuasaan yang memabukkan” untuk kelas-kelas yang memiliki. Namun ketika itu yang terutama menyibukkan kita adalah pekerja selama fungsi masyarakatnya. Untuk penerangan penuh hukum-hukum akumulasi, keadaannya di luar bengkel juga harus diperhatikan, keadaan makanan dan tempat tinggalnya. Batas buku ini memerintahkan kita di sini terutama mempertimbangkan bagian proletariat industri dan pekerja tanah yang dibayar paling buruk, yaitu mayoritas kelas pekerja."
+  },
+  {
+   "id": "KAP-58.42",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Vorher noch ein Wort über den offiziellen Pauperismus oder den Teil der Arbeiterklasse, der seine Existenzbedingung, Verkauf der Arbeitskraft, eingebüßt hat und von öffentlichen Almosen vegetiert. Die offizielle Pauperliste zählte in England (107)1855: 851.369 Personen, 1856: 877.767, 1865: 971.433. Infolge der Baumwollnot schwoll sie in den Jahren 1863 und 1864 zu 1.079.382 und 1.014.978. Die Krise von 1866, die London am schwersten traf, schuf in diesem Sitz des Weltmarkts, einwohnerreicher als das Königreich Schottland, für 1866 einen Pauperzuwachs von 19,5%, verglichen mit 1865, und von 24,4%, verglichen mit 1864, einen noch größren Zuwachs für die ersten Monate von 1867, verglichen mit 1866. Bei Analyse der Pauperstatistik sind zwei Punkte hervorzuheben. Einerseits spiegelt die Bewegung im Ab und Zu der Paupermasse die periodischen Wechselfälle des industriellen Zyklus wider. Andrerseits trügt die offizielle Statistik mehr und mehr über den wirklichen Umfang des Pauperismus im Grad, worin mit der Akkumulation des Kapitals der Klassenkampf und daher das Selbstgefühl der Arbeiter sich entwickeln. Z.B. die Barbarei in der Behandlung der Paupers, worüber die englische Presse (\"Times\", \"Pall Mall Gazette\" etc.) während der letzten zwei Jahre so laut schrie, ist alten Datums. F. Engels konstatiert 1844 ganz dieselben Greuel und ganz dasselbe vorübergehende, scheinheilige zur \"Sensationsliteratur\" gehörige Gezeter. Aber die furchtbare Zunahme des Hungertods (\"deaths by starvation\") in London, während des letzten Dezenniums, beweist unbedingt den zunehmenden Abscheu der Arbeiter vor der Sklaverei des Workhouse (108), dieser Strafanstalt des Elends.",
+   "indonesian": "Sebelumnya sepatah kata lagi tentang pauperisme resmi atau bagian kelas pekerja yang telah kehilangan syarat keberadaannya, penjualan tenaga kerja, dan hidup merana dari sedekah publik. Daftar pauper resmi menghitung di Inggris (107) 1855: 851.369 orang, 1856: 877.767, 1865: 971.433. Akibat kekurangan kapas daftar itu membengkak pada tahun 1863 dan 1864 menjadi 1.079.382 dan 1.014.978. Krisis 1866, yang paling keras menimpa London, menciptakan di tempat kedudukan pasar dunia ini, yang lebih padat penduduknya daripada Kerajaan Skotlandia, untuk 1866 pertambahan pauper 19,5%, dibandingkan dengan 1865, dan 24,4%, dibandingkan dengan 1864, pertambahan yang masih lebih besar untuk bulan-bulan pertama 1867, dibandingkan dengan 1866. Dalam analisis statistik pauper dua titik harus ditekankan. Di satu pihak gerakan naik turun massa pauper mencerminkan pasang surut berkala siklus industri. Di pihak lain statistik resmi semakin menipu tentang lingkup pauperisme yang sebenarnya sebanding dengan, bersama akumulasi modal, perjuangan kelas dan karena itu rasa diri pekerja berkembang. Misalnya barbarisme dalam perlakuan terhadap pauper, yang tentangnya pers Inggris (“Times”, “Pall Mall Gazette”, dan sebagainya) selama dua tahun terakhir begitu keras berteriak, adalah berdatum lama. F. Engels pada 1844 menetapkan kekejian yang sama persis dan kegaduhan sementara yang munafik dan termasuk “sastra sensasi” yang sama persis. Tetapi pertambahan yang mengerikan kematian karena kelaparan (“deaths by starvation”) di London, selama dasawarsa terakhir, membuktikan tanpa syarat keengganan pekerja yang bertambah terhadap perbudakan workhouse [rumah kerja paksa] (108), lembaga hukuman kemelaratan ini."
+  },
+  {
+   "id": "KAP-58.43",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "B) DIE SCHLECHTBEZAHLTEN SCHICHTEN DER BRITISCHEN INDUSTRIELLEN ARBEITERKLASSE",
+   "indonesian": "B) LAPISAN KELAS PEKERJA INDUSTRI BRITANIA YANG DIBAYAR BURUK"
+  },
+  {
+   "id": "KAP-58.44",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Wenden wir uns jetzt zu den schlechtbezahlten Schichten der industriellen Arbeiterklasse. Während der Baumwollnot, 1862, wurde Dr. Smith vom Privy Council mit einer Untersuchung über den Nahrungsstand der verkümmerten Baumwollarbeiter in Lancashire und Cheshire beauftragt. Langjährige frühere Beobachtung hatte ihn zum Resultat geführt, daß, \"um Hungerkrankheiten (starvation diseases) zu vermeiden\", die tägliche Nahrung eines Durchschnitts-Frauenzimmers mindestens 3.900 Gran Kohlenstoff mit 180 Gran Stickstoff enthalten müsse, die tägliche Nahrung eines Durchschnitts-Mannes mindestens 4.300 Gran Kohlenstoff mit 200 Gran Stickstoff, für die Frauenzimmer ungefähr soviel Nahrungsstoff als in zwei Pfund gutem Weizenbrot enthalten ist, für Männer 1/9 mehr, für den Wochendurchschnitt von weiblichen und männlichen Erwachsnen mindestens 28.600 Gran Kohlenstoff und 1.330 Gran Stickstoff. Seine Berechnung ward praktisch in überraschender Weise bestätigt durch ihre Übereinstimmung mit der kümmerlichen Nahrungsmenge, worauf der Notstand die Konsumtion der Baumwollarbeiter herabgedrückt hatte. Sie erhielten im Dezember 1862: 29.211 Gran Kohlenstoff und 1.295 Gran Stickstoff wöchentlich.",
+   "indonesian": "Marilah kita sekarang beralih kepada lapisan kelas pekerja industri yang dibayar buruk. Selama kekurangan kapas, 1862, Dr. Smith ditugaskan Privy Council [Dewan Penasihat Raja] penyelidikan tentang keadaan makanan pekerja kapas yang merana di Lancashire dan Cheshire. Pengamatan bertahun-tahun sebelumnya telah membawanya kepada hasil bahwa, “untuk menghindari penyakit kelaparan (starvation diseases)”, makanan harian perempuan rata-rata sekurang-kurangnya harus mengandung 3.900 grain karbon dengan 180 grain nitrogen, makanan harian laki-laki rata-rata sekurang-kurangnya 4.300 grain karbon dengan 200 grain nitrogen, untuk perempuan kira-kira sebanyak zat makanan yang terkandung dalam dua pon roti gandum yang baik, untuk laki-laki 1/9 lebih banyak, untuk rata-rata mingguan orang dewasa perempuan dan laki-laki sekurang-kurangnya 28.600 grain karbon dan 1.330 grain nitrogen. Perhitungannya secara praktis dibenarkan dengan cara yang mengejutkan oleh kesesuaiannya dengan jumlah makanan yang menyedihkan, yang kepadanya keadaan darurat telah menekan konsumsi pekerja kapas. Mereka menerima pada Desember 1862: 29.211 grain karbon dan 1.295 grain nitrogen seminggu."
+  },
+  {
+   "id": "KAP-58.45",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Im Jahre 1863 verordnete der Privy Council eine Untersuchung über den Notstand des schlechtestgenährten Teils der englischen Arbeiterklasse. Dr. Simon, der ärztliche Beamte des Privy Council, erkor zu dieser Arbeit den obenerwähnten Dr. Smith. Seine Untersuchung erstreckt sich auf die Agrikulturarbeiter einerseits, andrerseits auf Seidenweber, Nähterinnen, Lederhandschuhmacher, Strumpfwirker, Handschuhweber und Schuster. Die letzteren Kategorien sind, mit Ausnahme der Strumpfwirker, ausschließlich städtisch. Es wurde zur Regel der Untersuchung gemacht, die gesundesten und relativ bestgestellten Familien in jeder Kategorie auszuwählen.",
+   "indonesian": "Pada tahun 1863 Privy Council memerintahkan penyelidikan tentang keadaan darurat bagian kelas pekerja Inggris yang paling buruk makanannya. Dr. Simon, pejabat medis Privy Council, memilih untuk pekerjaan ini Dr. Smith yang disebutkan di atas. Penyelidikannya mencakup pekerja pertanian di satu pihak, di pihak lain penenun sutra, penjahit perempuan, pembuat sarung tangan kulit, perajut stoking, penenun sarung tangan, dan pembuat sepatu. Kategori-kategori terakhir, dengan pengecualian perajut stoking, semata-mata perkotaan. Dijadikan aturan penyelidikan untuk memilih keluarga yang paling sehat dan relatif paling baik keadaannya dalam setiap kategori."
+  },
+  {
+   "id": "KAP-58.46",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Als allgemeines Resultat ergab sich, daß",
+   "indonesian": "Sebagai hasil umum ternyata bahwa"
+  },
+  {
+   "id": "KAP-58.47",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"nur in einer der untersuchten Klassen der städtischen Arbeiter die Zufuhr von Stickstoff das absolute Minimalmaß, unter welchem Hungerkrankheiten eintreten, ein wenig überschritt, daß in zwei Klassen Mangel, und zwar in der einen sehr großer Mangel, an der Zufuhr von sowohl stickstoff- wie kohlenstoffhaltiger Nahrung stattfand, daß von den untersuchten Ackerbaufamilien mehr als ein Fünfteil weniger als die unentbehrliche Zufuhr von kohlenstoffhaltiger Nahrung erhielt, mehr als 1/3 weniger als die unentbehrliche Zufuhr stickstoffhaltiger Nahrung und daß in drei Grafschaften (Berkshire, Oxfordshire und Somersetshire) Mangel an dem Minimum der stickstoffhaltigen Nahrung durchschnittlich herrschte.\"(109)",
+   "indonesian": "“hanya dalam satu kelas pekerja perkotaan yang diselidiki pasokan nitrogen sedikit melampaui ukuran minimum mutlak, di bawahnya penyakit kelaparan masuk, bahwa dalam dua kelas terdapat kekurangan, dan memang dalam satu kelas kekurangan yang sangat besar, pasokan makanan yang mengandung nitrogen maupun karbon, bahwa dari keluarga pertanian yang diselidiki lebih dari seperlima menerima kurang dari pasokan makanan mengandung karbon yang tidak dapat ditiadakan, lebih dari 1/3 kurang dari pasokan makanan mengandung nitrogen yang tidak dapat ditiadakan, dan bahwa dalam tiga grafschaft (Berkshire, Oxfordshire, dan Somersetshire) kekurangan minimum makanan mengandung nitrogen rata-rata berkuasa.”(109)"
+  },
+  {
+   "id": "KAP-58.48",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Unter den Agrikulturarbeitern waren die von England, dem reichsten Teile des Vereinigten Königreichs, die schlechtestgenährten.(110) Die Unternahrung fiel unter den Landarbeitern überhaupt hauptsächlich auf Frau und Kinder, denn \"der Mann muß essen, um sein Werk zu verrichten\". Noch größerer Mangel wütete unter den untersuchten städtischen Arbeiterkategorien. \"Sie sind so schlecht genährt, daß viele Fälle grausamer und gesundheitsruinierender Entbehrung\" (\"Entsagung\" des Kapitalisten alles dies! nämlich Entsagung auf Zahlung der zur bloßen Vegetation seiner Hände unentbehrlichen Lebensmittel!) \"vorkommen müssen.\"(111)",
+   "indonesian": "Di kalangan pekerja pertanian, pekerja Inggris, bagian Kerajaan Bersatu yang paling kaya, adalah yang paling buruk makanannya.(110) Kurang makan di kalangan pekerja tanah pada umumnya terutama jatuh pada istri dan anak, sebab “laki-laki harus makan untuk melakukan pekerjaannya”. Kekurangan yang masih lebih besar mengamuk di kalangan kategori pekerja perkotaan yang diselidiki. “Mereka begitu buruk makanannya sehingga banyak kasus kekurangan yang kejam dan merusak kesehatan” (“penyangkalan diri” kapitalis semua ini! yaitu penyangkalan diri atas pembayaran sarana hidup yang tidak dapat ditiadakan untuk sekadar vegetasi tangan-tangannya!) “harus terjadi.”(111)"
+  },
+  {
+   "id": "KAP-58.49",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Folgende Tabelle zeigt das Verhältnis des Nahrungsstandes der oben erwähnten rein städtischen Arbeiterkategorien zu dem von Dr. Smith angenommenen Minimalmaß und zum Nahrungsmaß der Baumwollarbeiter während der Zeit ihrer größten Not:",
+   "indonesian": "Tabel berikut menunjukkan perbandingan keadaan makanan kategori-kategori pekerja perkotaan murni yang disebutkan di atas dengan ukuran minimum yang diterima Dr. Smith dan dengan ukuran makanan pekerja kapas selama masa darurat terbesar mereka:"
+  },
+  {
+   "id": "KAP-58.50",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Beide Geschlechter\tWochendurchschnitt an Kohlenstoff\tWochendurchschnitt an Stickstoff Gran\tGran Fünf städtische Geschäftszweige\t28.876\t1.192 Arbeitslose Lancashire Fabrikarbeiter\t29.211\t1.295 Minimalquantum, vorgeschlagen für die Lancashire Arbeiter auf gleiche Zahl männlicher und weiblicher\t28.600\t1.330 (112)",
+   "indonesian": "Kedua jenis kelamin\tRata-rata mingguan karbon\tRata-rata mingguan nitrogen Grain\tGrain Lima cabang usaha perkotaan\t28.876\t1.192 Pekerja pabrik Lancashire yang menganggur\t29.211\t1.295 Kuantum minimum, diusulkan untuk pekerja Lancashire pada jumlah laki-laki dan perempuan yang sama\t28.600\t1.330 (112)"
+  },
+  {
+   "id": "KAP-58.51",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Eine Hälfte, 60/125 der untersuchten industriellen Arbeiterkategorien erhielt absolut kein Bier, 28% keine Milch. Der Wochendurchschnitt der flüssigen Nahrungsmittel in den Familien schwankte von 7 Unzen bei den Nähterinnen auf 243/4 Unzen bei Strumpfwirkern. Die Mehrzahl derer, die keine Milch erhielten, bestand aus den Nähterinnen von London. Die Quantität der wöchentlich konsumierten Brotstoffe wechselte von 73/4 Pfund bei den Nähterinnen zu 111/4 Pfund bei den Schustern und ergab einen Totaldurchschnitt von 9,9 Pfund wöchentlich auf den Erwachsnen. Zucker (Sirup etc.) wechselte von 4 Unzen wöchentlich für die Lederhandschuh- macher auf 11 Unzen für Strumpfwirker; der Totaldurchschnitt per Woche für alle Kategorien, per Erwachsnen, 8 Unzen. Gesamter Wochendurchschnitt von Butter (Fett usw.) 5 Unzen per Erwachsnen. Der Wochendurchschnitt von Fleisch (Speck usw.) schwankte, per Erwachsnen, von 71/4 Unzen bei den Seidenwebern auf 181/4 Unzen bei den Lederhandschuhmachern; Gesamtdurchschnitt für die verschiednen Kategorien 13,6 Unzen. Die wöchentliche Kost für Nahrung per Erwachsnen ergab folgende allgemeine Durchschnittszahlen: Seidenweber 2 sh. 21/2 d., Nähterinnen 2 sh. 7 d., Lederhandschuhmacher 2 sh. 91/2 d., Schuster 2 sh. 73/4 d., Strumpfwirker 2 sh. 61/4 d. Für die Seidenweber von Macclesfield betrug der Wochendurchschnitt nur 1 sh. 81/2 d. Die schlechtestgenährten Kategorien waren die Nähterinnen, die Seidenweber und die Lederhandschuhmacher.(113)",
+   "indonesian": "Setengah, 60/125 kategori pekerja industri yang diselidiki, sama sekali tidak menerima bir, 28% tidak menerima susu. Rata-rata mingguan bahan makanan cair dalam keluarga berayun dari 7 ons pada penjahit perempuan sampai 24 3/4 ons pada perajut stoking. Mayoritas mereka yang tidak menerima susu terdiri atas penjahit perempuan London. Kuantitas bahan roti yang dikonsumsi seminggu berganti dari 7 3/4 pon pada penjahit perempuan sampai 11 1/4 pon pada pembuat sepatu dan menghasilkan rata-rata keseluruhan 9,9 pon seminggu per orang dewasa. Gula (sirup dan sebagainya) berganti dari 4 ons seminggu untuk pembuat sarung tangan kulit sampai 11 ons untuk perajut stoking; rata-rata keseluruhan per minggu untuk semua kategori, per orang dewasa, 8 ons. Rata-rata mingguan keseluruhan mentega (lemak dan sebagainya) 5 ons per orang dewasa. Rata-rata mingguan daging (daging babi asap dan sebagainya) berayun, per orang dewasa, dari 7 1/4 ons pada penenun sutra sampai 18 1/4 ons pada pembuat sarung tangan kulit; rata-rata keseluruhan untuk kategori yang berbeda-beda 13,6 ons. Biaya mingguan makanan per orang dewasa menghasilkan angka rata-rata umum berikut: penenun sutra 2 sh. 2 1/2 d., penjahit perempuan 2 sh. 7 d., pembuat sarung tangan kulit 2 sh. 9 1/2 d., pembuat sepatu 2 sh. 7 3/4 d., perajut stoking 2 sh. 6 1/4 d. Untuk penenun sutra Macclesfield rata-rata mingguan hanya berjumlah 1 sh. 8 1/2 d. Kategori yang paling buruk makanannya adalah penjahit perempuan, penenun sutra, dan pembuat sarung tangan kulit.(113)"
+  },
+  {
+   "id": "KAP-58.52",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Dr. Simon sagt in seinem allgemeinen Gesundheitsbericht über diesen Nahrungszustand:",
+   "indonesian": "Dr. Simon berkata dalam laporan kesehatan umumnya tentang keadaan makanan ini:"
+  },
+  {
+   "id": "KAP-58.53",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Daß die Fälle zahllos sind, worin Nahrungsmangel Krankheiten erzeugt oder verschärft, wird jeder bestätigen, der mit medizinischer Armenpraxis oder mit den Patienten der Spitäler, seien sie Insassen oder außerhalb wohnend, vertraut ist ... Jedoch kommt hier vom sanitären Standpunkt noch ein andrer, sehr entscheidender Umstand hinzu ... Man muß sich erinnern, daß Beraubung an Nahrungsmitteln nur sehr widerstrebend ertragen wird und daß in der Regel große Dürftigkeit der Diät nur im Gefolge andrer, vorhergegangner Entbehrungen nachhinkt. Lange bevor der Nahrungsmangel hygienisch ins Gewicht fällt, lange bevor der Physiolog daran denkt, die Grane Stickstoff und Kohlenstoff zu zählen, zwischen denen Leben und Hungertod schwebt, wird der Haushalt von allem materiellen Komfort ganz und gar entblößt sein. Kleidung und Heizung werden noch dürftiger gewesen sein als die Speise. Kein hinreichender Schutz wider die Härte des Wetters; Abknappung des Wohnraums zu einem Grad, der Krankheiten erzeugt oder verschärft; kaum eine Spur von Hausgerät oder Möbeln, die Reinlichkeit selbst wird kostspielig oder schwierig geworden sein. Werden noch aus Selbstachtung Versuche gemacht, sie aufrechtzuerhalten, so repräsentiert jeder solcher Versuch zuschüssige Hungerpein. Die Häuslichkeit wird dort sein, wo Obdach am wohlfeilsten kaufbar; in Quartieren, wo die Gesundheitspolizei die geringste Frucht trägt, das jämmerlichste Gerinne, wenigster Verkehr, der meiste öffentliche Unrat, kümmerlichste oder schlechteste Wasserzufuhr und, in Städten, größter Mangel an Licht und Luft. Dies sind die Gesundheitsgefahren, denen die Armut unvermeidlich ausgesetzt ist, wenn diese Armut Nahrungsmangel einschließt. Wenn die Summe dieser Übel von furchtbarer Größe für das Leben ist, so ist der bloße Nahrungsmangel an sich selbst entsetzlich ... Dies sind qualvolle Gedanken, namentlich wenn man sich erinnert, daß die Armut, wovon es sich handelt, nicht die selbstverschuldete Armut des Müßig- gangs ist. Es ist die Armut von Arbeitern. Ja, mit Bezug auf die städtischen Arbeiter ist die Arbeit, wodurch der knappe Bissen Nahrung erkauft wird, meist über alles Maß verlängert. Und dennoch kann man nur in sehr bedingtem Sinn sagen, daß diese Arbeit selbsterhaltend ist ... Auf sehr großem Maßstab kann der nominelle Selbsterhalt nur ein kürzerer oder längerer Umweg zum Pauperismus sein.\"(114)",
+   "indonesian": "“Bahwa kasus-kasus tidak terhitung banyaknya tempat kekurangan makanan menimbulkan atau memperberat penyakit, akan dibenarkan setiap orang yang akrab dengan praktik kemiskinan medis atau dengan pasien rumah sakit, entah penghuni atau yang tinggal di luar … Namun di sini dari sudut pandang sanitasi masih masuk keadaan lain yang sangat menentukan … Orang harus ingat bahwa perampasan bahan makanan hanya ditanggung dengan sangat enggan dan bahwa pada umumnya kekurangan diet yang besar hanya menyusul di belakang kekurangan lain yang mendahuluinya. Lama sebelum kekurangan makanan berarti secara higienis, lama sebelum ahli fisiologi berpikir menghitung grain nitrogen dan karbon, di antara keduanya hidup dan kematian karena kelaparan melayang, rumah tangga akan sama sekali dilucuti dari semua kenyamanan material. Pakaian dan pemanasan akan lebih menyedihkan daripada makanan. Tidak ada perlindungan yang cukup melawan kekerasan cuaca; penyempitan ruang tempat tinggal sampai derajat yang menimbulkan atau memperberat penyakit; hampir tidak ada jejak perabot rumah atau furnitur, kebersihan itu sendiri akan menjadi mahal atau sulit. Apabila masih karena harga diri usaha dilakukan untuk mempertahankannya, setiap usaha semacam itu mewakili siksaan kelaparan tambahan. Kerumahtanggaan akan berada di tempat penginapan paling murah dapat dibeli; di kawasan tempat polisi kesehatan menghasilkan buah paling sedikit, saluran pembuangan paling menyedihkan, lalu lintas paling sedikit, kotoran publik paling banyak, pasokan air paling menyedihkan atau paling buruk, dan, di kota-kota, kekurangan cahaya dan udara terbesar. Inilah bahaya-bahaya kesehatan yang kepadanya kemiskinan tidak terhindarkan terbuka apabila kemiskinan ini mencakup kekurangan makanan. Apabila jumlah keburukan ini berukuran mengerikan untuk hidup, kekurangan makanan semata pada dirinya sendiri mengerikan … Ini adalah pikiran yang menyiksa, terutama apabila orang ingat bahwa kemiskinan yang dibicarakan bukan kemiskinan kemalasan yang disalahkan sendiri. Ini adalah kemiskinan pekerja. Ya, berkenaan dengan pekerja perkotaan, kerja yang dengannya suap makanan yang sempit dibeli kebanyakan diperpanjang melampaui segala ukuran. Dan namun orang hanya dalam arti yang sangat bersyarat dapat berkata bahwa kerja ini memelihara diri … Pada skala yang sangat besar pemeliharaan diri yang nominal hanya dapat menjadi jalan memutar yang lebih singkat atau lebih panjang menuju pauperisme.”(114)"
+  },
+  {
+   "id": "KAP-58.54",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Der innere Zusammenhang zwischen Hungerpein der fleißigsten Arbeiterschichten und auf kapitalistischer Akkumulation begründetem, grobem oder raffiniertem Verschwendungskonsum der Reichen enthüllt sich nur mit Kenntnis der ökonomischen Gesetze. Anders mit dem Wohnungszustand. Jeder unbefangne Beobachter sieht, daß je massenhafter die Zentralisation der Produktionsmittel, desto größer die entsprechende Anhäufung von Arbeitern auf demselben Raum, daß daher, je rascher die kapitalistische Akkumulation, desto elender der Wohnungszustand der Arbeiter. Die den Fortschritt des Reichtums begleitende \"Verbesserung\" (improvements) der Städte durch Niederreißen schlecht gebauter Viertel, Errichtung von Palästen für Banken, Warenhäuser usw., Streckung der Straßen für Geschäftsverkehr und Luxuskarossen, Einführung von Pferdebahnen usw. verjagt augenscheinlich die Armen in stets schlechtere und dichter gefüllte Schlupfwinkel. Andrerseits weiß jeder, daß die Teuerkeit der Wohnungen im umgekehrten Verhältnis zu ihrer Güte steht und daß die Minen des Elends von Häuserspekulanten mit mehr Profit und weniger Kosten ausgebeutet werden als jemals die Minen von Potosi. Der antagonistische Charakter der kapitalistischen Akkumulation und daher der kapitalistischen Eigentumsverhältnisse überhaupt (115) wird hier so handgreifbar, daß selbst die offiziellen englischen Berichte über diesen Gegenstand wimmeln von heterodoxen Ausfällen auf das \"Eigentum und seine Rechte\". Das Übel hielt solchen Schritt mit der Entwicklung der Industrie, der Akkumulation des Kapitals, dem Wachstum und der \"Verschönerung\" der Städte, daß die bloße Furcht vor ansteckenden Krankheiten, welche auch der \"Ehrbarkeit\" nicht schonen, von 1847 bis 1864 nicht weniger als 10 gesundheitspolizeiliche Parlamentsakte ins Leben rief und die erschreckte Bürgerschaft in einigen Städten, wie Liverpool, Glasgow usw., durch ihre Munizipalität eingriff. Dennoch, ruft Dr. Simon in seinem Bericht von 1865: \"Allgemein zu sprechen, sind die Übelstände in England unkontrol- liert.\" Auf Befehl des Privy Council fand 1864 Untersuchung über die Wohnungsverhältnisse der Landarbeiter, 1865 über die der ärmeren Klassen in den Städten statt. Die meisterhaften Arbeiten des Dr. Julian Hunter findet man im siebenten und achten Bericht über \"Public Health\". Auf die Landarbeiter komme ich später. Für den städtischen Wohnungszustand schicke ich eine allgemeine Bemerkung des Dr. Simon voraus:",
+   "indonesian": "Hubungan batin antara siksaan kelaparan lapisan pekerja yang paling rajin dan konsumsi pemborosan orang kaya yang kasar atau halus dan bertumpu pada akumulasi kapitalis hanya terungkap dengan pengetahuan hukum-hukum ekonomi. Lain halnya dengan keadaan tempat tinggal. Setiap pengamat yang tidak berpihak melihat bahwa semakin massal sentralisasi alat produksi, semakin besar penumpukan pekerja yang bersesuaian pada ruang yang sama, bahwa karena itu, semakin cepat akumulasi kapitalis, semakin menyedihkan keadaan tempat tinggal pekerja. “Perbaikan” (improvements) kota yang menyertai kemajuan kekayaan melalui perobohan kawasan yang dibangun buruk, pendirian istana untuk bank, gudang, dan sebagainya, pemanjangan jalan untuk lalu lintas usaha dan kereta kemewahan, pengenalan trem kuda, dan sebagainya, jelas mengusir orang miskin ke persembunyian yang selalu lebih buruk dan lebih padat terisi. Di pihak lain setiap orang tahu bahwa kemahalan tempat tinggal berbanding terbalik dengan kebaikannya dan bahwa tambang-tambang kemelaratan dieksploitasi spekulan rumah dengan lebih banyak laba dan lebih sedikit biaya daripada tambang Potosí mana pun pernah dieksploitasi. Watak antagonistik akumulasi kapitalis dan karena itu hubungan milik kapitalis pada umumnya (115) di sini menjadi begitu dapat diraba sehingga bahkan laporan resmi Inggris tentang pokok ini berkerumun dengan serangan heterodoks atas “milik dan hak-haknya”. Keburukan itu seiring sedemikian rupa dengan perkembangan industri, akumulasi modal, pertumbuhan dan “perindahan” kota, sehingga ketakutan semata akan penyakit menular, yang juga tidak menyayangkan “kehormatan”, dari 1847 sampai 1864 menghidupkan tidak kurang dari 10 undang-undang parlemen polisi kesehatan dan borjuasi yang ketakutan di beberapa kota, seperti Liverpool, Glasgow, dan sebagainya, campur tangan melalui munisipalitasnya. Namun, seru Dr. Simon dalam laporannya 1865: “Secara umum, keburukan di Inggris tidak terkontrol.” Atas perintah Privy Council pada 1864 berlangsung penyelidikan tentang keadaan tempat tinggal pekerja tanah, 1865 tentang keadaan kelas yang lebih miskin di kota-kota. Karya-karya unggul Dr. Julian Hunter ditemukan dalam laporan ketujuh dan kedelapan tentang “Public Health” [Kesehatan Publik]. Kepada pekerja tanah saya kembali kemudian. Untuk keadaan tempat tinggal perkotaan saya dahulukan catatan umum Dr. Simon:"
+  },
+  {
+   "id": "KAP-58.55",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Obgleich mein offizieller Gesichtspunkt\", sagt er, \"ausschließlich ärztlich ist, erlaubt die gewöhnlichste Humanität nicht, die andre Seite dieses Übels zu ignorieren. In seinem höheren Grad bedingt es fast notwendig eine solche Verleugnung aller Delikatesse, so schmutzige Konfusion von Körpern und körperlichen Verrichtungen, solche Bloßstellung geschlechtlicher Nacktheit, die bestial, nicht menschlich sind. Diesen Einflüssen unterworfen zu sein ist eine Erniedrigung, die sich vertieft, je länger sie fortwirkt. Für die Kinder, die unter diesem Fluch geboren sind, ist er Taufe in Infamie (baptism into infamy). Und über alles Maß hoffnungslos ist der Wunsch, daß unter solche Umstände gestellte Personen in andren Hinsichten nach jener Atmosphäre der Zivilisation aufstreben sollten, deren Wesen in physischer und moralischer Reinheit besteht.\"(116)",
+   "indonesian": "“Sekalipun sudut pandang resmi saya,” katanya, “semata-mata medis, kemanusiaan yang paling biasa tidak mengizinkan mengabaikan sisi lain keburukan ini. Dalam derajatnya yang lebih tinggi ia hampir niscaya mengkondisikan penyangkalan semua kehalusan sedemikian rupa, kebingungan tubuh dan fungsi tubuh yang begitu kotor, pemaparan ketelanjangan seksual sedemikian rupa, yang bersifat hewani, bukan manusiawi. Terbuka kepada pengaruh ini adalah perendahan yang memperdalam diri semakin lama ia terus bekerja. Bagi anak-anak yang lahir di bawah kutukan ini, ia adalah baptisan ke dalam kehinaan (baptism into infamy). Dan melampaui segala ukuran tanpa harapan adalah keinginan bahwa orang yang ditempatkan dalam keadaan semacam itu dalam hal lain harus berjuang menuju atmosfer peradaban itu, yang hakikatnya terdiri atas kebersihan fisik dan moral.”(116)"
+  },
+  {
+   "id": "KAP-58.56",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Den ersten Rang in überfüllten oder auch für menschliche Behausung absolut unmöglichen Wohnlichkeiten nimmt London ein.",
+   "indonesian": "Peringkat pertama dalam tempat tinggal yang terlalu penuh atau juga sama sekali tidak mungkin untuk hunian manusia diduduki London."
+  },
+  {
+   "id": "KAP-58.57",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Zwei Punkte\", sagt Dr. Hunter, \"sind sicher; erstens gibt es ungefähr 20 große Kolonien in London, jede ungefähr 10.000 Personen stark, deren elende Lage alles übersteigt, was jemals anderswo in England gesehen worden ist, und sie ist fast ganz das Resultat ihrer schlechten Hausakkommodation; zweitens, der überfüllte und verfallne Zustand der Häuser dieser Kolonien ist viel schlechter als 20 Jahre zuvor.\"(117) \"Es ist nicht zuviel zu sagen, daß das Leben in vielen Teilen von London und Newcastle höllisch ist.\"(118)",
+   "indonesian": "“Dua titik,” kata Dr. Hunter, “pasti; pertama ada kira-kira 20 koloni besar di London, masing-masing kira-kira 10.000 orang kuatnya, yang keadaan menyedihkannya melampaui semua yang pernah terlihat di tempat lain di Inggris, dan ia hampir seluruhnya hasil akomodasi rumah mereka yang buruk; kedua, keadaan rumah koloni-koloni ini yang terlalu penuh dan runtuh jauh lebih buruk daripada 20 tahun sebelumnya.”(117) “Tidak berlebihan untuk berkata bahwa hidup di banyak bagian London dan Newcastle bersifat neraka.”(118)"
+  },
+  {
+   "id": "KAP-58.58",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Auch der bessergestellte Teil der Arbeiterklasse, zusamt Kleinkrämern und andren Elementen der kleinen Mittelklasse, fällt in London mehr und mehr unter den Fluch dieser nichtswürdigen Behausungsverhältnisse, im Maße, wie die \"Verbesserungen\" und mit ihnen die Niederreißung alter Straßen und Häuser fortschreiten, wie Fabriken und Menschenzustrom in der Metropole wachsen, endlich die Hausmieten mit der städtischen Grundrente steigen.",
+   "indonesian": "Juga bagian kelas pekerja yang lebih baik keadaannya, beserta pedagang kecil dan unsur-unsur lain kelas menengah kecil, di London semakin jatuh di bawah kutukan keadaan hunian yang tidak berharga ini, sebanding dengan “perbaikan” dan bersamanya perobohan jalan dan rumah lama maju, sebagaimana pabrik dan arus manusia di metropolis tumbuh, akhirnya sewa rumah bersama sewa tanah kota naik."
+  },
+  {
+   "id": "KAP-58.59",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Die Hausmieten sind so übermäßig geworden, daß wenige Arbeiter mehr als ein Zimmer zahlen können.\"(119)",
+   "indonesian": "“Sewa rumah telah menjadi begitu berlebihan sehingga sedikit pekerja dapat membayar lebih dari satu kamar.”(119)"
+  },
+  {
+   "id": "KAP-58.60",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Es gibt fast kein Londoner Hauseigentum, das nicht mit einer Unzahl von \"middlemen\" belastet wäre. Der Preis des Bodens in London steht nämlich stets sehr hoch im Vergleich zu seinen jährlichen Einkünften, indem jeder Käufer darauf spekuliert, ihn früher oder später zu einem Jury Price (durch Geschworene festgesetzte Taxe bei Expropriationen) wieder loszuschlagen oder durch Nähe irgendeines großen Unternehmens außerordentliche Werterhöhung zu erschwindeln. Folge davon ist ein regelmäßiger Handel im Ankauf von Mietkontrakten, die ihrem Verfall nahen.",
+   "indonesian": "Hampir tidak ada milik rumah London yang tidak dibebani sejumlah besar “middlemen” [perantara]. Harga tanah di London memang selalu sangat tinggi dibandingkan dengan pendapatan tahunannya, karena setiap pembeli berspekulasi untuk melepaskannya cepat atau lambat pada Jury Price (taksiran yang ditetapkan juri pada ekspropriasi) atau melalui kedekatan perusahaan besar apa pun menipu kenaikan nilai luar biasa. Akibatnya adalah perdagangan teratur dalam pembelian kontrak sewa yang mendekati berakhirnya."
+  },
+  {
+   "id": "KAP-58.61",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "\"Von den Gentlemen in diesem Geschäft kann man erwarten, daß sie handeln, wie sie handeln, soviel wie möglich aus den Hausbewohnern herausschlagen und das Haus selbst in so elendem Zustand wie möglich ihren Nachfolgern überlassen.\"(120)",
+   "indonesian": "“Dari para tuan dalam usaha ini orang dapat mengharapkan bahwa mereka bertindak sebagaimana mereka bertindak, memeras sebanyak mungkin dari penghuni rumah dan meninggalkan rumah itu sendiri dalam keadaan semenyedihkan mungkin kepada pengganti mereka.”(120)"
+  },
+  {
+   "id": "KAP-58.62",
+   "section": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+   "english": "Die Mieten sind wöchentlich, und die Herren laufen kein Risiko. Infolge der Eisenbahnbauten innerhalb der Stadt",
+   "indonesian": "Sewa adalah mingguan, dan para tuan tidak menanggung risiko apa pun. Akibat pembangunan jalan kereta api di dalam kota"
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-58.01",
+  "last_paragraph_id": "KAP-58.62",
+  "sections": [
+   "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa Marx memilih Inggris 1846–1866 sebagai ilustrasi hukum umum akumulasi, dan batas apa yang dimiliki data pajak penghasilan yang ia pakai?",
+  "Bagaimana Gladstone dan Fawcett, dengan cara berbeda, mengakui pertambahan kekayaan bersama kerentanan pekerja menurut kutipan unit ini?",
+  "Apa hasil penyelidikan Dr. Smith dan Dr. Simon tentang makanan serta tempat tinggal lapisan yang dibayar buruk, dan mengapa aturan memilih keluarga paling sehat penting bagi tafsirnya?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-58",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit ini beralih dari rumusan hukum umum ke ilustrasi empirisnya di Inggris 1846–1866, sesudah catatan kaki yang mengikat unit-unit sebelumnya. Marx memilih periode itu karena perdagangan bebas sejak 1846, kedudukan Inggris di pasar dunia, dan perkembangan penuh cara produksi kapitalis menjadikannya contoh klasik. Ia mula-mula menumpuk bukti pertumbuhan kekayaan: tingkat pertambahan populasi menurun, tetapi laba kena pajak naik 50,47 persen 1853–1864, sewa tanah dan rumah, tambang, pabrik gas, dan jalan kereta api melonjak, pendapatan kena pajak membesar, dan distribusinya menunjukkan konsentrasi pada sedikit orang. Produksi batu bara dan besi, panjang jalan kereta api, serta ekspor-impor memperlihatkan skala yang sama. Kemudian ia membalikkan lensa kepada produsen kekayaan itu. Gladstone sendiri pada 1843 dan 1863 mengakui akumulasi di kelas atas bersama kekurangan di kelas pekerja, hanya melembutkannya menjadi orang miskin yang kurang miskin; Fawcett menyatakan upah uang yang naik dimakan harga kebutuhan dan utang kepada pedagang. Daftar pauper resmi membengkak dalam kekurangan kapas dan krisis 1866, sementara kematian kelaparan di London menunjukkan keengganan terhadap workhouse. Bagian B memeriksa makanan lapisan yang dibayar buruk melalui penyelidikan Dr. Smith dan Dr. Simon: nitrogen dan karbon di bawah minimum penyakit kelaparan, terutama pada penjahit perempuan, penenun sutra, dan pembuat sarung tangan kulit. Dari makanan Marx beralih ke tempat tinggal: sentralisasi alat produksi menumpuk pekerja, perbaikan kota mengusir orang miskin, sewa berbanding terbalik dengan mutu, dan London menjadi peringkat pertama kepadatan yang tidak manusiawi.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Keine Periode der modernen Gesellschaft ist so günstig",
+    "heading": "Mengapa Inggris 1846–1866 dipilih",
+    "explanation": "Pemilihan periode bukan kebetulan kronologis. Dua puluh tahun sesudah pengenalan perdagangan bebas memberi Marx keadaan tempat dalih ekonomi vulgar tentang perlindungan dan sisa feodal paling lemah, sementara Inggris memimpin pasar dunia dan cara produksi kapitalis berkembang paling penuh. Jika hukum umum akumulasi berlaku, ia harus tampak di sini dalam bentuk paling jelas: kekayaan dan konsentrasi membesar bersama kerentanan pekerja. Pembaca modern perlu mengingat ini studi kasus historis dengan data pajak dan laporan resmi yang cakupannya terbatas, bukan sampel acak kapitalisme segala zaman. Kekuatan ilustrasi terletak pada pertemuan banyak deret bukti, bukan satu angka tunggal."
+   },
+   {
+    "arabic_phrase": "Der Zuwachs der steuerpflichtigen Profite",
+    "heading": "Laba kena pajak melawan pertumbuhan populasi",
+    "explanation": "Perbandingan laba kena pajak yang naik 50,47 persen dari 1853 sampai 1864 dengan populasi yang naik kira-kira 12 persen adalah poros kuantitatif bagian A. Marx menambahkan sewa tanah, rumah, tambang batu, tambang, peleburan besi, perikanan, pabrik gas, dan jalan kereta api untuk menunjukkan pertumbuhan tidak terbatas pada satu cabang. Namun data pajak penghasilan hanya mencakup pendapatan di atas ambang dan rubrik tertentu, dengan penyewa tanah dan rubrik lain dikecualikan dari laba. Karena itu angka itu membuktikan pertumbuhan pendapatan kena pajak yang tercatat, bukan langsung seluruh kekayaan masyarakat. Marx menyadari titik pegangan ini dan menyebutnya yang paling pasti, bukan yang sempurna."
+   },
+   {
+    "arabic_phrase": "während die Reichen reicher, sind die Armen jedenfalls weniger arm geworden",
+    "heading": "Antiklimaks Gladstone",
+    "explanation": "Kutipan Gladstone dipakai sebagai pengakuan dari pihak resmi yang kemudian melemah oleh kehati-hatian politiknya. Pada 1843 ia menyebut akumulasi tetap di kelas atas bersama penurunan daya konsumsi dan pertambahan kemelaratan pekerja; pada 1863 pertambahan kekayaan yang memabukkan dikatakan terbatas pada kelas yang memiliki, tetapi orang miskin bagaimanapun kurang miskin, sementara ekstrem kemiskinan tidak berani ia katakan berkurang. Marx membalas secara logis: jika ekstrem kekayaan bertambah dan ekstrem kemiskinan tidak berkurang, yang terakhir bertambah; dan pemurahan sarana hidup dibantah statistik harga London Orphan Asylum. Adegan ini mengajarkan membaca pidato anggaran dengan membedakan pengakuan, pelembutan, dan bukti harga."
+   },
+   {
+    "arabic_phrase": "deaths by starvation",
+    "heading": "Pauperisme resmi dan yang disembunyikannya",
+    "explanation": "Daftar pauper resmi bergerak mengikuti siklus: 851.369 orang pada 1855, membengkak dalam kekurangan kapas 1863–1864, dan melonjak lagi dalam krisis London 1866. Tetapi Marx memperingatkan statistik resmi semakin menipu lingkup sebenarnya karena perjuangan kelas dan rasa diri pekerja membuat orang enggan masuk workhouse yang barbar. Pertambahan kematian karena kelaparan di London menjadi bukti tidak langsung keengganan itu. Pelajaran metodologisnya penting: angka penerima bantuan tidak sama dengan angka kemiskinan, sebab syarat, stigma, dan hukuman lembaga bantuan menentukan siapa yang tercatat. Riset modern kesejahteraan menghadapi masalah yang sama dalam bentuk berbeda."
+   },
+   {
+    "arabic_phrase": "nur in einer der untersuchten Klassen der städtischen Arbeiter die Zufuhr von Stickstoff",
+    "heading": "Minimum nitrogen dan karbon Dr. Smith",
+    "explanation": "Penyelidikan Dr. Smith memberi ukuran fisiologis yang konkret: perempuan rata-rata memerlukan sekurang-kurangnya 3.900 grain karbon dan 180 grain nitrogen sehari, laki-laki 4.300 dan 200, untuk menghindari penyakit kelaparan. Hasilnya hanya satu kelas perkotaan sedikit melampaui minimum nitrogen, dua kelas kekurangan karbon dan nitrogen, dan lebih dari sepertiga keluarga pertanian kekurangan nitrogen yang tidak dapat ditiadakan. Tabel lima cabang perkotaan menunjukkan 28.876 grain karbon dan 1.192 grain nitrogen seminggu, di bawah minimum 28.600 dan 1.330 pada nitrogennya. Angka grain, ons, dan pon dipertahankan sebagai satuan sejarah; ilmu gizi modern memakai konsep dan kebutuhan yang berbeda, sehingga tidak boleh dikonversi menjadi nasihat makan masa kini."
+   },
+   {
+    "arabic_phrase": "daß die Teuerkeit der Wohnungen im umgekehrten Verhältnis zu ihrer Güte steht",
+    "heading": "Sewa termahal untuk tempat tinggal terburuk",
+    "explanation": "Peralihan ke perumahan memperlihatkan antagonisme yang dapat diraba setiap pengamat. Sentralisasi alat produksi menumpuk pekerja pada ruang yang sama; perbaikan kota merobohkan kawasan buruk untuk bank, gudang, jalan usaha, dan kereta kemewahan, lalu mengusir orang miskin ke persembunyian lebih padat. Sewa rumah berbanding terbalik dengan mutunya karena spekulan mengeksploitasi tambang kemelaratan dengan laba lebih besar dan biaya lebih kecil daripada tambang Potosí. Dr. Hunter menghitung kira-kira 20 koloni London masing-masing 10.000 orang dalam keadaan lebih buruk daripada 20 tahun sebelumnya, dan sedikit pekerja mampu membayar lebih dari satu kamar. Unit terpotong tepat ketika pembangunan jalan kereta api di dalam kota mulai dibahas."
+   }
+  ],
+  "benefits": [
+   "Menunjukkan cara Marx menguji hukum umum dengan deret data pajak, produksi, ekspor, pauperisme, makanan, dan perumahan.",
+   "Melatih pembaca memeriksa cakupan data pajak penghasilan dan tidak menyamakannya dengan seluruh kekayaan atau seluruh kemiskinan.",
+   "Memberi contoh membaca pidato resmi Gladstone secara kritis, membedakan pengakuan awal dari pelembutan berikutnya.",
+   "Menjelaskan mengapa daftar penerima bantuan resmi dapat meremehkan kemiskinan ketika lembaga bantuan bersifat menghukum dan menstigma.",
+   "Menghadirkan bukti gizi historis per kategori pekerja, termasuk beban kurang makan yang jatuh pada istri dan anak.",
+   "Menghubungkan sentralisasi produksi, perbaikan kota, spekulasi tanah, dan kepadatan tempat tinggal dalam satu mekanisme.",
+   "Menyediakan bahan perbandingan untuk riset modern ketimpangan, gizi, dan perumahan tanpa mencampuradukkan satuan serta definisinya."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini adalah latihan membaca statistik kekayaan dan kemiskinan secara berpasangan. Ambil satu berita pertumbuhan ekonomi atau laba perusahaan, lalu tanyakan siapa yang tercakup dalam angka itu, siapa yang berada di bawah ambang pencatatan, dan apa yang terjadi pada harga makanan, sewa kamar, dan utang pekerja pada periode yang sama. Ambil pula satu angka penerima bantuan dan tanyakan syarat serta stigma yang membuat orang tidak tercatat. Untuk perumahan, bandingkan sewa per meter kamar kos yang paling sempit dengan apartemen yang lebih baik dan periksa mengapa yang terburuk dapat termahal per ruangnya. Semua perbandingan masa kini harus memakai data Indonesia modern dan definisinya sendiri; bahan Inggris 1846–1866 memberi pertanyaan dan metode kecurigaan yang sehat, bukan jawaban siap pakai."
+  ],
+  "misconceptions": "Beberapa kesalahpahaman perlu diluruskan. Pertama, kenaikan laba kena pajak bukan ukuran langsung seluruh kekayaan masyarakat, karena ambang dan rubrik pajak membatasi cakupannya. Kedua, orang miskin yang kurang miskin menurut Gladstone tidak membuktikan ekstrem kemiskinan berkurang; Marx justru menyoroti pengakuan bahwa hal itu tidak berani dikatakan. Ketiga, daftar pauper resmi bukan sensus kemiskinan, sebab workhouse yang menghukum menekan pencatatan. Keempat, minimum karbon dan nitrogen Dr. Smith adalah ukuran medis abad ke-19 dalam grain, bukan pedoman gizi modern. Kelima, penyelidikan makanan memilih keluarga paling sehat dan relatif paling baik dalam tiap kategori, sehingga hasilnya, menurut aturan itu sendiri, cenderung meremehkan keadaan terburuk. Keenam, perbaikan kota dalam tanda kutip tidak disangkal sebagai pembangunan fisik; yang dikritik adalah pengusiran orang miskin ke tempat lebih padat. Ketujuh, judul bagian II pada blok 15 adalah penanda segmentasi sumber digital, bukan judul bab baru Marx.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini, dibaca melalui Marx-Engels-Werke Band 23 pada sumber yang dinyatakan.",
+   "H. Merivale, Lectures on Colonization and Colonies, London, 1841–1842 — dirujuk dalam catatan (80) pada awal unit ini.",
+   "Harriet Martineau, The Manchester Strike, 1832 — dirujuk dalam catatan (82) sebagai sumber kata-kata beau idéal kapitalis pada Unit 56.",
+   "Karl Marx, Misère de la Philosophie, Paris, 1847 — dikutip dalam catatan (88) tentang watak mendua hubungan produksi borjuis; tahun mengikuti penerbitan pertama yang lazim dan perlu kolasi auditor.",
+   "Reports of the Inspectors of Factories, 31 Oktober 1863 dan 31 Oktober 1866 — laporan inspektur pabrik yang dikutip dalam catatan (83) dan (85)."
+  ]
+ },
+ "title_id": "Unit 58 — Bab 23. Hukum Umum Akumulasi Kapitalis: 5. Ilustrasi — A) Inggris 1846–1866 dan B) Lapisan yang Dibayar Buruk (awal)",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 58",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 62 blok diambil verbatim dari berkas sumber unit proyek src-unit58.txt, yang mengikuti MEW 23 edisi ke-4 1890 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah catatan kaki (80)–(93) sebagai blok 1–14, diikuti Bab 23 bagian 5A Inggris 1846–1866 dan 5B lapisan yang dibayar buruk sampai tempat tinggal London; seam akhir terpotong di tengah kalimat tentang pembangunan jalan kereta api di dalam kota dan kelanjutannya ada pada unit berikutnya. Judul blok 15 adalah penanda segmentasi sumber digital Bagian II (Bagian 5A sampai D), dipertahankan verbatim dan dinyatakan bukan judul bab baru. Tabel populasi blok 20–21, pendapatan blok 23–25, distribusi pajak blok 28, ekspor blok 30, dan makanan blok 48 dipertahankan sebagai blok tabel sumber dengan tabulasi aslinya; blok 25 hanya penanda catatan (95) dan angka 95.844.22 pada tabel blok 28 kehilangan digit terakhir dalam sumber, ditandai dalam terjemahan dan tidak dilengkapi diam-diam. Salah eja sumber seperti Freihandeis, Zuname, Schaffug, wahrend, dan Steuert dipertahankan dalam teks Jerman. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi; angka, satuan grain/ons/pon, dan pound sterling dipertahankan. Kolasi visual cetakan edisi ke-4 1890 dan varian edisi pertama 1867, termasuk tabel pajak dan makanan serta angka pauperisme, menjadi cek terbuka auditor.",
+  "H. Merivale, Lectures on Colonization and Colonies, London 1841–1842, jilid I hlm. 146: Merujuk kutipan Merivale pada Unit 56.",
+  "Malthus, Principles of Political Economy, hlm. 215, 319–320; Engels, Umrisse zu einer Kritik der Nationalökonomie: Teks Inggris dipertahankan dengan terjemahan dalam kurung; trinitas produksi berlebih, populasi berlebih, konsumsi berlebih adalah penilaian Marx.",
+  "Harriet Martineau, The Manchester Strike, 1832, hlm. 101: Merujuk kata-kata beau idéal kapitalis pada Unit 56.",
+  "Pamflet pemintal kapas Blackburn; Reports of Inspectors of Factories, 31 Oktober 1863, hlm. 8; Essay on Trade and Commerce, hlm. 27–28: Tuntutan pembagian kerja yang adil selama kekurangan kapas dipertahankan utuh; komentar insting borjuis adalah penilaian Marx.",
+  "Economist, 21 Januari 1860: Merujuk frasa kenaikan upah umum dan substansial pada Unit 56.",
+  "Report of Inspectors of Factories for 31st October 1866, hlm. 81: Mesin berhenti karena kekurangan tenaga kerja sementara 80.000–90.000 pekerja London menganggur.",
+  "J. Chamberlain, pidato pembukaan konferensi sanitasi Birmingham, 14 Januari 1875: Sumber menyebut Chamberlain wali kota ketika itu dan menteri perdagangan pada 1883; merujuk angka jangka hidup Dr. Lee pada Unit 57.",
+  "Census 1861 Inggris dan Wales tentang 781 kota: Angka penduduk kota dan paroki pedesaan dipertahankan persis; ejaan wahrend dalam sumber tidak dinormalkan dalam teks Jerman.",
+  "Adam Smith; Galiani; S. Laing, National Distress, 1844, hlm. 69: Klaim kemiskinan menguntungkan perkembangbiakan disajikan Marx untuk dinilai, bukan disetujui.",
+  "Karl Marx, Misère de la Philosophie, hlm. 116: Tentang watak mendua hubungan produksi borjuis.",
+  "G. Ortes, Della Economia Nazionale, 1774, pada Custodi, Parte Moderna jilid XXI: Halaman 6, 9, 22, 25 dan kutipan hlm. 32 mengikuti sumber.",
+  "J. Townsend, A Dissertation on the Poor Laws, 1786, diterbitkan kembali London 1817; Sir J. Steuart: Tuduhan Malthus menyalin Townsend dan penilaian atas Steuart adalah penilaian Marx; ejaan Steuert dipertahankan dalam teks Jerman.",
+  "Storch, jilid III hlm. 223; Sismondi, jilid I hlm. 79, 80, 85; Destutt de Tracy, hlm. 231: Blok 14 memuat kalimat Prancis Destutt de Tracy beserta terjemahannya.",
+  "Gladstone di Dewan Rakyat, 13 Februari 1843 dan pidato anggaran 16 April 1863 serta 7 April 1864: Kutipan 1843 pada blok 34, kutipan 1863 pada blok 36, dan ringkasan 1864 pada blok 38; isi catatan mengikuti unit berikutnya.",
+  "Profesor Fawcett tentang upah uang, harga kebutuhan, dan utang kepada pedagang: Frasa the rich grow rapidly richer dipertahankan dalam teks dan terjemahan.",
+  "Dr. Smith dan Dr. Simon, penyelidikan Privy Council 1862–1863 tentang makanan: Minimum karbon dan nitrogen serta tabel lima cabang perkotaan dipertahankan persis; keluarga paling sehat dipilih menurut aturan penyelidikan.",
+  "Dr. Simon, laporan kesehatan umum dan laporan 1865; Dr. Julian Hunter, laporan Public Health ketujuh dan kedelapan: Kutipan Simon tentang makanan pada blok 50, tempat tinggal pada blok 52, Hunter tentang London pada blok 54, sewa satu kamar blok 56, dan perantara rumah blok 58."
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor: 64 blok Jerman/Indonesia sejajar 1:1 (KAP-41.01–KAP-41.64); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-41-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-41",
+ "id_number": 41,
+ "number": 41,
+ "sort_order": 41,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, edisi yang disunting Friedrich Engels sesudah wafatnya Marx dan yang menjadi dasar teks Marx-Engels-Werke Band 23. Unit 41 memuat hanya catatan kaki (190a) sampai (245) Bab 13, Mesin dan Industri Besar, sebagaimana catatan itu dikelompokkan dalam sumber digital proyek sesudah teks utama bagian sebelumnya dan sebelum subbab 8 yang mulai pada unit berikutnya; unit ini karena itu tidak memuat teks utama baru, dan seam atau jahitan antarunit itu dinyatakan terbuka. Isinya bergerak dari kecelakaan mesin dan penolakan pabrikan atas klausul perlindungan, sejarah alat tenun pita, persaingan mesin dengan kerja tangan, statistik tambang dan pelayan, sampai tabel ekspor kapas, wol, dan gandum serta seruan pekerja kapas tahun 1863. Tambahan edisi ke-2 dan sisipan edisi ke-4 oleh Engels dipertahankan di tempatnya dalam urutan sumber. Pagar kritis: klaim, statistik, dan penilaian dalam unit ini adalah klaim Karl Marx abad ke-19 berdasarkan laporan resmi dan literatur zamannya; pembaca masa kini perlu membandingkannya dengan riset sejarah, ekonomi, dan kesehatan kerja modern sebelum menarik kesimpulan tentang keadaan sekarang, dan unit ini bukan ajakan politik atau nasihat praktis masa kini. Terjemahan Indonesia dan syarah adalah tulisan baru untuk proyek, dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, dan Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+ "nav_label": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+ "toc_label": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+ "lessons_for_youth": [
+  "Keselamatan adalah soal tempo dan insentif, bukan hanya kecerobohan.",
+  "Keterampilan sempit membuat penggusuran kerja menyakitkan dan lama.",
+  "Bedakan volume, harga, dan nilai dalam statistik.",
+  "Baca sumber resmi secara kritis, termasuk kategori yang dipakai.",
+  "Keuntungan mesin harus ditanyakan distribusinya: siapa menerima, siapa menanggung."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-41",
+ "paragraphs": [
+  {
+   "id": "KAP-41.01",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(190a) Die Gesetze zum Schutz gegen gefährliche Maschinerie haben wohltätig gewirkt. \"Aber ... es existieren jetzt neue Quellen von Unglücksfällen, die vor 20 Jahren nicht existiert haben, namentlich die vermehrte Geschwindigkeit der Maschinerie. Räder, Walzen, Spindeln und Webstühle werden jetzt mit vermehrter und stets noch wachsender Gewalt getrieben; die Finger müssen rascher und sichrer den gebrochnen Faden anpacken, denn wenn mit Zaudern oder Unvorsicht angelegt, sind sie geopfert ... Eine große Anzahl Unglücksfälle wird verursacht durch den Eifer der Arbeiter, ihr Werk rasch auszuführen. Man muß sich erinnern, daß es für die Fabrikanten von der höchsten Wichtigkeit ist, ihre Maschinerie ununterbrochen in Bewegung zu halten, d.h. Garn und Geweb zu produzieren. Jeder Stillstand von einer Minute ist nicht nur ein Verlust an Triebkraft, sondern an Produktion. Die Arbeiter werden daher durch Arbeitsaufseher, interessiert in der Quantität des Machwerks, dazu gehetzt, die Maschinerie in Bewegung zu halten; und es ist dies nicht minder wichtig für Arbeiter, die nach Gewicht oder Stück gezahlt werden. Obgleich es daher in den meisten Fabriken formell verboten ist, Maschinerie während ihrer Bewegung zu reinigen, ist diese Praxis allgemein. Diese Ursache allein hat während der letzten 6 Monate 906 Unglücksfälle produziert ... Obgleich das Reinigungsgeschäft tagaus, tagein vorgeht, ist der Sonnabend jedoch meist für gründliches Reinigen der Maschinerie festgesetzt, und das geschieht großenteils während der Bewegung der Maschinerie ... Es ist eine unbezahlte Operation, und die Arbeiter suchen daher so rasch als möglich damit fertig zu werden. Daher ist die Anzahl der Unglücksfälle freitags und ganz besonders samstags viel größer als an den übrigen Wochentagen. Freitags beträgt der Überschuß über die Durchschnittszahl der ersten 4 Wochentage ungefähr 12%, sonnabends der Überschuß von Unglücksfällen über den Durchschnitt der vorhergehenden 5 Tage 25%; zieht man aber in Rechnung, daß der Fabriktag samstags nur 71/2 Stunden, an den übrigen Wochentagen 101/2 Stunden zählt - so steigt der Überschuß um mehr als 65%.\"(\"Reports of Insp. of Factories for etc. 31st October 1866\", London 1867, p. 9, 15, 16, 17.)",
+   "indonesian": "(190a) Undang-undang perlindungan terhadap mesin berbahaya telah bekerja dengan baik. \"Tetapi ... kini ada sumber-sumber kecelakaan baru yang 20 tahun lalu belum ada, terutama kecepatan mesin yang bertambah. Roda, rol, gelendong, dan alat tenun kini digerakkan dengan tenaga yang lebih besar dan terus bertambah; jari harus menangkap benang yang putus lebih cepat dan lebih pasti, sebab jika dipasang dengan ragu-ragu atau tanpa hati-hati, jari itu menjadi korban ... Sejumlah besar kecelakaan disebabkan oleh semangat para pekerja untuk menyelesaikan pekerjaannya dengan cepat. Harus diingat bahwa bagi para pabrikan sangatlah penting menjaga mesin mereka terus bergerak, yaitu memproduksi benang dan kain. Setiap penghentian satu menit bukan hanya kerugian tenaga penggerak, melainkan juga kerugian produksi. Karena itu para pekerja dihasut oleh pengawas kerja, yang berkepentingan pada kuantitas hasil kerja, untuk menjaga mesin tetap bergerak; dan hal ini tidak kalah penting bagi pekerja yang dibayar menurut berat atau potong. Meskipun karena itu di kebanyakan pabrik secara formal dilarang membersihkan mesin selama mesin bergerak, praktik ini umum. Sebab ini saja selama 6 bulan terakhir telah menghasilkan 906 kecelakaan ... Meskipun pekerjaan pembersihan berlangsung hari demi hari, hari Sabtu biasanya ditetapkan untuk pembersihan mesin secara menyeluruh, dan itu sebagian besar dilakukan selama mesin bergerak ... Itu adalah pekerjaan yang tidak dibayar, dan karena itu para pekerja berusaha menyelesaikannya secepat mungkin. Karena itu jumlah kecelakaan pada hari Jumat dan terutama hari Sabtu jauh lebih besar daripada hari-hari kerja lainnya. Pada hari Jumat kelebihan atas angka rata-rata 4 hari kerja pertama kira-kira 12%, pada hari Sabtu kelebihan kecelakaan atas rata-rata 5 hari sebelumnya 25%; tetapi jika diperhitungkan bahwa hari pabrik pada hari Sabtu hanya 7 1/2 jam, pada hari kerja lainnya 10 1/2 jam — maka kelebihan itu naik lebih dari 65%.\" (\"Reports of Insp. of Factories for etc. 31st October 1866\", London 1867, hlm. 9, 15, 16, 17.)"
+  },
+  {
+   "id": "KAP-41.02",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(191) Im ersten Abschnitt des Dritten Buchs werde ich berichten über einen jüngster Zeit angehörigen Feldzug der englischen Fabrikanten gegen die Klauseln des Fabrikakts zum Schutz der Gliedmaßen der \"Hände\" vor lebensgefährlicher Maschinerie. Hier genüge ein Zitat aus einem offiziellen Bericht des Fabrikinspektors Leonard Horner: \"Ich habe Fabrikanten mit unentschuldbarer Frivolität von einigen der Unglücksfälle sprechen hören, z.B. der Verlust eines Fingers sei eine Kleinigkeit. Das Leben und die Aussichten eines Arbeiters hängen so sehr von seinen Fingern ab, daß ein solcher Verlust ein äußerst ernstes Ereignis für ihn ist. Wenn ich solch gedankenlos Geschwätz höre, stelle ich die Frage: Unterstellt, Sie brauchen einen zusätzlichen Arbeiter, und ihrer zwei meldeten sich, beide in jeder andren Hinsicht gleich tüchtig, aber der eine ohne Daumen oder Vorfinger, welchen würden Sie wählen? Sie zögerten nie einen Augenblick, für den Vollfingrigen zu entscheiden ... Diese Herrn Fabrikanten haben falsche Vorurteile gegen das, was sie pseudo-philanthropische Gesetzgebung nennen.\" (\"Reports of Insp. of Fact. for 31st Oct. 1855\", [p. 6/7].) Diese Herrn sind \"gescheite Leut'\" und schwärmen nicht umsonst für die Sklavenhalter-Rebellion!",
+   "indonesian": "(191) Pada bagian pertama Buku Ketiga saya akan melaporkan kampanye baru-baru ini dari para pabrikan Inggris melawan klausul-klausul Undang-Undang Pabrik untuk melindungi anggota tubuh para \"tangan\" dari mesin yang membahayakan jiwa. Di sini cukuplah kutipan dari laporan resmi inspektur pabrik Leonard Horner: \"Saya telah mendengar para pabrikan berbicara dengan kesembronoan yang tak termaafkan tentang beberapa kecelakaan, misalnya kehilangan satu jari adalah hal sepele. Hidup dan prospek seorang pekerja sangat bergantung pada jari-jarinya, sehingga kehilangan seperti itu adalah peristiwa yang amat serius baginya. Bila saya mendengar omong kosong tanpa pikir seperti itu, saya mengajukan pertanyaan: Andaikan Anda membutuhkan seorang pekerja tambahan, dan dua orang melamar, keduanya sama cakap dalam segala hal lain, tetapi yang satu tanpa ibu jari atau jari telunjuk, mana yang akan Anda pilih? Mereka tidak pernah ragu sesaat pun untuk memutuskan memilih yang berjari lengkap ... Tuan-tuan pabrikan ini mempunyai prasangka keliru terhadap apa yang mereka sebut perundang-undangan pseudo-filantropis.\" (\"Reports of Insp. of Fact. for 31st Oct. 1855\", [hlm. 6/7].) Tuan-tuan ini adalah \"orang-orang pandai\" dan tidak tanpa alasan mengagumi pemberontakan para pemilik budak!"
+  },
+  {
+   "id": "KAP-41.03",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(192) In den Fabriken, die am längsten dem Fabrikakt mit seiner Zwangsbeschränkung der Arbeitszeit und seinen sonstigen Regulationen unterworfen, sind manche frühre Mißstände verschwunden. Die Verbesserung der Maschinerie selbst erheischt auf einem gewissen Punkt eine \"verbesserte Konstruktion der Fabrikgebäude\", die den Arbeitern zugut kommt. (cf. \"Reports etc. for 31st Oct. 1863\", p. 109.)",
+   "indonesian": "(192) Di pabrik-pabrik yang paling lama tunduk pada Undang-Undang Pabrik dengan pembatasan paksa waktu kerja dan peraturan-peraturan lainnya, beberapa keburukan lama telah hilang. Perbaikan mesin itu sendiri pada titik tertentu menuntut \"konstruksi bangunan pabrik yang lebih baik\", yang menguntungkan para pekerja. (bdk. \"Reports etc. for 31st Oct. 1863\", hlm. 109.)"
+  },
+  {
+   "id": "KAP-41.04",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(193) Sieh u.a. John Houghton, \"Husbandry and Trade improved\", Lond. 1727. \"The Advantages of the East India Trade\", 1720. John Bellers, l.c. \"Die Meister und die Arbeiter befinden sich unglücklicherweise in ewigem Kriegszustand miteinander. Jene haben das unveränderliche Ziel, ihre Arbeit so billig wie möglich getan zu erhalten; und sie zögern nicht, zu diesem Zweck jede List anzuwenden, während diese ebenso darauf bedacht sind, bei jeder Gelegenheit ihre Meister zur Erfüllung ihrer höheren Forderungen zu zwingen.\" \"An Inquiry into the causes of the Present High Prices of Provisions\", 1767. p. 61, 62. (Verf. Rev. Nathaniel Forster, ganz auf Seite der Arbeiter.)",
+   "indonesian": "(193) Lihat antara lain John Houghton, \"Husbandry and Trade improved\", London 1727. \"The Advantages of the East India Trade\", 1720. John Bellers, l.c. \"Para majikan dan para pekerja sayangnya berada dalam keadaan perang abadi satu sama lain. Yang pertama mempunyai tujuan yang tak berubah untuk memperoleh pekerjaan mereka semurah mungkin; dan mereka tidak ragu menggunakan segala tipu muslihat untuk tujuan ini, sedangkan yang kedua sama bertekadnya untuk memaksa majikan mereka pada setiap kesempatan memenuhi tuntutan mereka yang lebih tinggi.\" \"An Inquiry into the causes of the Present High Prices of Provisions\", 1767, hlm. 61, 62. (Pengarangnya Pendeta Nathaniel Forster, sepenuhnya di pihak pekerja.)"
+  },
+  {
+   "id": "KAP-41.05",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(194) Die Bandmühle ward in Deutschland erfunden. Der italienische Abbé Lancellotti in einer Schrift, die 1636 zu Venedig erschien, erzählt: \"Anton Müller aus Danzig habe vor ungefähr 50 Jahren\" (L. schrieb 1629) \"eine sehr künstliche Maschine in Danzig gesehn, die 4-6 Gewebe auf einmal verfertigte; weil der Stadtrat aber besorgt habe, diese Erfindung möchte eine Masse Arbeiter zu Bettlern machen, so habe er die Erfindung unterdrückt und den Erfinder heimlich ersticken oder ersäufen lassen.\" In Leyden wurde dieselbe Maschine zuerst 1629 angewandt. Die Emeuten der Bortenwirker zwangen den Magistrat erst zu ihrem Verbot; durch verschiedne Verordnungen von 1623, 1639 usw. von seiten der Generalstaaten sollte ihr Gebrauch beschränkt werden; endlich erlaubt, unter gewissen Bedingungen, durch Verordnung vom 15. Dezember 1661. \"In dieser Stadt\", sagt Boxhorn (\"Inst. Pol.\", 1663) von der Einführung der Bandmühle in Leyden, \"erfanden vor ungefähr zwanzig Jahren irgendwelche Leute ein Instrument zum Weben, mit dem ein einzelner mehr und leichter Gewebe herstellen konnte, als sonst mehrere in der gleichen Zeit. Dadurch kam es zu Unruhen und zu Klagen der Weber, bis der Gebrauch dieses Instruments vom Magistrat verboten wurde.\" Dieselbe Maschine ward 1676 in Köln verboten, während ihre Einführung in England gleichzeitige Arbeiterunruhen hervorrief. Durch kaiserliches Edikt vom 19. Februar 1685 wurde ihr Gebrauch in ganz Deutschland untersagt. In Hamburg wurde sie öffentlich auf Befehl des Magistrats verbrannt. Karl VI. erneuerte 9. Februar 1719 das Edikt von 1685, und Kursachsen erlaubte ihren öffentlichen Gebrauch erst 1765. Diese Maschine, die so viel Lärm in der Welt gemacht hat, war in der Tat Vorläufer der Spinn- und Webmaschinen, also der industriellen Revolution des 18. Jahrhunderts. Sie befähigte einen in der Weberei ganz unerfahrnen Jungen, durch bloßes Ab- und Zustoßen einer Treibstange den ganzen Stuhl mit allen seinen Schützen in Bewegung zu setzen, und lieferte, in ihrer verbesserten Form, 40-50 Stück auf einmal.",
+   "indonesian": "(194) Alat tenun pita ditemukan di Jerman. Pastor Italia Lancellotti dalam sebuah tulisan yang terbit di Venesia tahun 1636 menceritakan: \"Anton Müller dari Danzig kira-kira 50 tahun yang lalu\" (L. menulis tahun 1629) \"telah melihat di Danzig sebuah mesin yang sangat cerdik, yang membuat 4–6 kain sekaligus; tetapi karena dewan kota khawatir penemuan ini mungkin membuat sejumlah besar pekerja menjadi pengemis, dewan itu menekan penemuan tersebut dan menyuruh penemunya dicekik atau ditenggelamkan diam-diam.\" Di Leiden mesin yang sama pertama kali dipakai tahun 1629. Kerusuhan para penenun pita memaksa magistrat mula-mula melarangnya; melalui berbagai peraturan tahun 1623, 1639, dan sebagainya dari pihak Negara-Negara Umum penggunaannya hendak dibatasi; akhirnya diizinkan, dengan syarat-syarat tertentu, melalui peraturan 15 Desember 1661. \"Di kota ini\", kata Boxhorn (\"Inst. Pol.\", 1663) tentang pengenalan alat tenun pita di Leiden, \"kira-kira dua puluh tahun yang lalu beberapa orang menemukan sebuah alat untuk menenun, yang dengannya seorang diri dapat membuat kain lebih banyak dan lebih mudah daripada yang biasanya dibuat beberapa orang dalam waktu yang sama. Dari situ timbul kerusuhan dan keluhan para penenun, sampai penggunaan alat ini dilarang oleh magistrat.\" Mesin yang sama dilarang tahun 1676 di Köln, sedangkan pengenalannya di Inggris menimbulkan kerusuhan pekerja pada waktu yang sama. Melalui edik kekaisaran 19 Februari 1685 penggunaannya dilarang di seluruh Jerman. Di Hamburg mesin itu dibakar di depan umum atas perintah magistrat. Karl VI memperbarui pada 9 Februari 1719 edik tahun 1685, dan Sachsen Elektoral baru mengizinkan penggunaan umumnya tahun 1765. Mesin ini, yang membuat begitu banyak kegaduhan di dunia, sesungguhnya adalah pelopor mesin pemintal dan mesin tenun, jadi pelopor revolusi industri abad ke-18. Mesin itu memungkinkan seorang anak laki-laki yang sama sekali tidak berpengalaman dalam penenunan, hanya dengan mendorong dan menarik sebuah batang penggerak, menggerakkan seluruh alat tenun dengan semua sekocinya, dan menghasilkan, dalam bentuknya yang diperbaiki, 40–50 potong sekaligus."
+  },
+  {
+   "id": "KAP-41.06",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(195) In altmodischen Manufakturen wiederholt sich noch heute zuweilen die rohe Form der Arbeiterempörungen gegen die Maschinerie. So z.B. im Feilenschleifen zu Sheffield 1865.",
+   "indonesian": "(195) Di manufaktur-manufaktur kuno bentuk kasar pemberontakan pekerja melawan mesin masih berulang sampai hari ini kadang-kadang. Misalnya dalam pengasahan kikir di Sheffield tahun 1865."
+  },
+  {
+   "id": "KAP-41.07",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(196) Sir James Steuart faßt auch die Wirkung der Maschinerie noch ganz in diesem Sinn. \"Ich sehe also die Maschinen als Mittel an, um (ihrer Wirkungsfähigkeit nach) die Zahl der tätigen Menschen zu erhöhen, ohne daß man deren mehr zu ernähren braucht ... Wodurch unterscheidet sich die Wirkung einer Maschine von derjenigen neuer Einwohner? (Fzs. Übers., t. I, I. I, ch. XIX.) Viel naiver Petty, der sagt, daß sie die \"Polygamie\" ersetze. Dieser Gesichtspunkt paßt höchstens für einige Teile der Ver. Staaten. Dagegen: \"Maschinerie kann selten mit Erfolg dazu gebracht werden, die Arbeit eines einzelnen zu vermindern: bei ihrer Konstruktion würde man mehr Zeit verlieren, als durch ihre Anwendung ersparen. Sie ist nur wirklich nützlich, wenn sie auf große Massen wirkt, wenn eine einzige Maschine die Arbeit von Tausenden unterstützen kann. Maschinerie wird daher stets am meisten in den dichtest bevölkerten Ländern angewandt, wo es die meisten Arbeitslosen gibt ... Sie wird in Gebrauch genommen nicht wegen Mangel an Arbeitern, sondern der Leichtigkeit wegen, mit der diese zur Arbeit in Massen gebracht werden können.\" (Piercy Ravenstone, \"Thoughts on the Funding System and its Effects\", Lond. 1824, p. 45.)",
+   "indonesian": "(196) Sir James Steuart juga masih memahami pengaruh mesin sepenuhnya dalam arti ini. \"Jadi saya memandang mesin sebagai sarana untuk (menurut kemampuan kerjanya) menambah jumlah manusia yang aktif, tanpa perlu memberi makan lebih banyak orang ... Dengan apa pengaruh sebuah mesin berbeda dari pengaruh penduduk baru?\" (Terjemahan Prancis, jilid I, buku I, bab XIX.) Jauh lebih naif Petty, yang mengatakan bahwa mesin menggantikan \"poligami\". Sudut pandang ini paling-paling cocok untuk beberapa bagian Amerika Serikat. Sebaliknya: \"Mesin jarang dapat berhasil dibuat untuk mengurangi kerja seorang individu: dalam konstruksinya orang akan kehilangan lebih banyak waktu daripada yang dihemat melalui penggunaannya. Mesin hanya sungguh berguna bila bekerja atas massa besar, bila satu mesin dapat membantu kerja ribuan orang. Karena itu mesin selalu paling banyak dipakai di negeri-negeri yang paling padat penduduknya, di mana paling banyak penganggur ... Mesin digunakan bukan karena kekurangan pekerja, melainkan karena kemudahan yang dengannya pekerja dapat dibawa bekerja dalam massa.\" (Piercy Ravenstone, \"Thoughts on the Funding System and its Effects\", London 1824, hlm. 45.)"
+  },
+  {
+   "id": "KAP-41.08",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(196a) {Zur 4. Aufl. - Dies gilt auch für Deutschland. Wo bei uns große Agrikultur besteht, also namentlich im Osten, ist sie erst möglich geworden durch das, seit dem 16. Jahrhundert, namentlich aber seit 1648, eingerissene \"Bauernlegen\". - F. E.}",
+   "indonesian": "(196a) {Untuk edisi ke-4. — Ini juga berlaku untuk Jerman. Di mana pada kita terdapat pertanian besar, jadi terutama di Timur, pertanian itu baru menjadi mungkin melalui \"Bauernlegen\" (penggusuran petani) yang merajalela sejak abad ke-16, tetapi terutama sejak 1648. — F. E.}"
+  },
+  {
+   "id": "KAP-41.09",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(197) \"Maschinerie und Arbeit sind in ständiger Konkurrenz.\" (Ricardo, l.c.p. 479.)",
+   "indonesian": "(197) \"Mesin dan kerja berada dalam persaingan tetap.\" (Ricardo, l.c. hlm. 479.)"
+  },
+  {
+   "id": "KAP-41.10",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(198) Die Konkurrenz zwischen Handgeweb und Maschinengeweb wurde in England vor der Einführung des Armengesetzes von 1834 dadurch verlängert, daß man die tief unter das Minimum gefallenen Löhne durch Pfarreiunterstützung ergänzte. \"Reverend Mr. Turner war 1827 Pfarrer in Wilmslow in Cheshire, einem industriellen Distrikt. Die Fragen des Komitees für Auswanderung und Mr. Turners Antworten zeigen, wie der Wettbewerb der Handarbeit mit der Maschinerie aufrechterhalten wird. Frage: 'Hat nicht die Anwendung des Kraftwebstuhls die des Handwebstuhls verdrängt?' Antwort: 'Zweifellos; sie würde ihn noch mehr, als bereits geschehn, verdrängt haben, wären die Handweber nicht in den Stand gesetzt worden, sich einer Lohnherabsetzung zu unterwerfen.' Frage: 'Aber der Handweber hat doch durch diese Unterwerfung sich mit einem Lohn zufriedengegeben, der für seine Lebensunterhalt unzureichend ist, und verlangt nach Pfarreizuschuß für den Rest seines Lebensunterhalts?' Antwort: 'Ja, und in der Tat wird der Wettbewerb zwischen dem Handwebstuhl und dem Kraftwebstuhl durch die Armenunterstützung aufrechterhalten.' So ist also erniedrigender Pauperismus oder Auswanderung der Vorteil, den die Einführung der Maschinerie den Werktätigen gebracht hat, sie sind aus geachteten und in gewissem Grade unabhängigen Handwerkern zu kriecherischen Elenden herabgedrückt worden, die das entwürdigende Brot der Mildtätigkeit essen. Das nennt man einen zeitlichen Mißstand.\" (\"A Prize Essay on the comparative merits of Competition and Co-operation\", Lond. 1834, p. 29.)",
+   "indonesian": "(198) Persaingan antara kain tenun tangan dan kain tenun mesin di Inggris sebelum pengenalan Undang-Undang Orang Miskin tahun 1834 diperpanjang karena upah yang telah jatuh jauh di bawah minimum dilengkapi dengan bantuan paroki. \"Pendeta Mr. Turner pada tahun 1827 adalah pastor di Wilmslow di Cheshire, sebuah distrik industri. Pertanyaan-pertanyaan Komite Emigrasi dan jawaban-jawaban Mr. Turner menunjukkan bagaimana persaingan kerja tangan dengan mesin dipertahankan. Pertanyaan: 'Bukankah penggunaan alat tenun bertenaga telah menggusur penggunaan alat tenun tangan?' Jawaban: 'Tidak diragukan; alat itu akan menggusurnya lebih banyak daripada yang sudah terjadi, seandainya para penenun tangan tidak dimungkinkan menundukkan diri pada penurunan upah.' Pertanyaan: 'Tetapi bukankah penenun tangan melalui penundukan ini telah merasa puas dengan upah yang tidak cukup untuk penghidupannya, dan menuntut tambahan paroki untuk sisa penghidupannya?' Jawaban: 'Ya, dan sesungguhnya persaingan antara alat tenun tangan dan alat tenun bertenaga dipertahankan oleh bantuan orang miskin.' Jadi kemiskinan yang merendahkan atau emigrasi adalah keuntungan yang dibawa pengenalan mesin kepada para pekerja; mereka telah ditekan turun dari pengrajin yang dihormati dan dalam kadar tertentu mandiri menjadi orang-orang celaka yang menjilat, yang makan roti amal yang memalukan. Itu disebut keburukan sementara.\" (\"A Prize Essay on the comparative merits of Competition and Co-operation\", London 1834, hlm. 29.)"
+  },
+  {
+   "id": "KAP-41.11",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(199) \"Die gleiche Ursache, die die Nettorevenue des Landes anwachsen läßt\" (d.h., wie Ricardo an derselben Stelle erläutert, the revenues of landlords and capitalists, deren Wealth, ökonomisch betrachtet, überhaupt = Wealth of the Nation), \"kann gleichzeitig einen Überfluß an Bevölkerung erzeugen und die Lage des Arbeiters verschlechtern.\" (Ricardo, l.c.p. 469.) \"Der beständige Zweck und die Tendenz jeder Vervollkommnung des Mechanismus ist in der Tat, sich der Arbeit des Menschen ganz zu entschlagen oder ihren Preis zu vermindern durch Substitution von Weiber- und Kinderarbeit für die der erwachsnen männlichen Arbeiter oder roher Arbeiter für geschickte.\" (Ure, [l.c.p. 23].)",
+   "indonesian": "(199) \"Sebab yang sama, yang membuat pendapatan bersih negeri bertambah\" (yaitu, seperti Ricardo menjelaskan di tempat yang sama, pendapatan para tuan tanah dan kapitalis, yang kekayaannya, dipandang secara ekonomi, sama sekali = kekayaan bangsa), \"dapat sekaligus menghasilkan kelebihan penduduk dan memperburuk keadaan pekerja.\" (Ricardo, l.c. hlm. 469.) \"Tujuan dan kecenderungan tetap setiap penyempurnaan mekanisme sesungguhnya adalah melepaskan diri sama sekali dari kerja manusia atau menurunkan harganya melalui penggantian kerja perempuan dan anak untuk kerja pekerja laki-laki dewasa atau pekerja kasar untuk pekerja terampil.\" (Ure, [l.c. hlm. 23].)"
+  },
+  {
+   "id": "KAP-41.12",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(200) \"Reports of Insp. of Fact. 31st Oct. 1858\", p. 43.",
+   "indonesian": "(200) \"Reports of Insp. of Fact. 31st Oct. 1858\", hlm. 43."
+  },
+  {
+   "id": "KAP-41.13",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(201) \"Reports etc. 31st Oct. 1856\", p. 15.",
+   "indonesian": "(201) \"Reports etc. 31st Oct. 1856\", hlm. 15."
+  },
+  {
+   "id": "KAP-41.14",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(202) \"Ure, l.c.p. 19. \"Der große Vorteil der im Ziegelbacken angewandten Maschinerie besteht darin, den Anwender ganz und gar von geschickten Arbeitern unabhängig zu machen.\" (\"Ch. Empl. Comm., V. Report\", Lond. 1866, p. 130, n. 46.)",
+   "indonesian": "(202) \"Ure, l.c. hlm. 19. \"Keuntungan besar mesin yang dipakai dalam pembakaran bata terletak pada membuat pemakainya sama sekali tidak bergantung pada pekerja terampil.\" (\"Ch. Empl. Comm., V. Report\", London 1866, hlm. 130, no. 46.)"
+  },
+  {
+   "id": "KAP-41.15",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "Zusatz z. 2. A. Herr Sturrock, Superintendent des Maschinendepartements der Great Northern Railway sagt aus mit Bezug auf Maschinenbau (Lokomotiven usw.): \"Kostspielige (expensive) englische Arbeiter werden jeden Tag weniger gebraucht. Die Produktion wird vermehrt durch die Anwendung verbesserter Instrumente, und diese Instrumente werden bedient von einer niedrigen Sorte Arbeit (a low class of labour) ... Früher produzierte geschickte Arbeit notwendigerweise alle Teils der Dampfmaschine. Dieselben Teile werden jetzt produziert durch Arbeit mit weniger Geschick, aber guten Instrumenten ... Unter Instrumenten verstehe ich die beim Maschinenbau angewandten Maschinen.\" (\"Royal Commission on Railways. Minutes of Evidence\", n. 17862 und 17863, London 1867.)",
+   "indonesian": "Tambahan untuk edisi ke-2. Tuan Sturrock, pengawas departemen mesin Great Northern Railway, memberi keterangan berkenaan dengan pembuatan mesin (lokomotif dan sebagainya): \"Pekerja Inggris yang mahal (expensive) setiap hari semakin sedikit dipakai. Produksi ditambah melalui penggunaan alat-alat yang diperbaiki, dan alat-alat ini dilayani oleh jenis kerja yang lebih rendah (a low class of labour) ... Dahulu kerja terampil dengan sendirinya menghasilkan semua bagian mesin uap. Bagian-bagian yang sama kini dihasilkan oleh kerja dengan keterampilan lebih sedikit, tetapi dengan alat-alat yang baik ... Dengan alat-alat saya maksud mesin-mesin yang dipakai dalam pembuatan mesin.\" (\"Royal Commission on Railways. Minutes of Evidence\", no. 17862 dan 17863, London 1867.)"
+  },
+  {
+   "id": "KAP-41.16",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(203) Ure, l.c.p. 20.",
+   "indonesian": "(203) Ure, l.c. hlm. 20."
+  },
+  {
+   "id": "KAP-41.17",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(204) l.c.p. 321.",
+   "indonesian": "(204) l.c. hlm. 321."
+  },
+  {
+   "id": "KAP-41.18",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(205) l.c.p. 23.",
+   "indonesian": "(205) l.c. hlm. 23."
+  },
+  {
+   "id": "KAP-41.19",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(206) \"Reports of Insp. of Fact., 31st Oct. 1863\", p. 108 sqq.",
+   "indonesian": "(206) \"Reports of Insp. of Fact., 31st Oct. 1863\", hlm. 108 dan seterusnya."
+  },
+  {
+   "id": "KAP-41.20",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(207) l.c.p. 109. Die rasche Verbesserung der Maschinerie während der Baumwollkrise erlaubte den englischen Fabrikanten gleich nach Beendigung des Amerikanischen Bürgerkriegs, im Umsehen den Weltmarkt wieder zu überfüllen. Die Gewebe wurden schon während der letzten 6 Monate von 1866 fast unverkäuflich. Damit fing die Konsignation der Waren nach China und Indien an, was den \"glut\" natürlich noch intensiver machte. Anfang 1867 nahmen die Fabrikanten zu ihrem gewöhnlichen Ausfluchtsmittel Zuflucht, Herabsetzung des Arbeitslohns um 5%. Die Arbeiter widersetzten sich und erklärten, theoretisch ganz richtig, das einzige Heilmittel sei, kurze Zeit, 4 Tage per Woche, zu arbeiten. Nach längerem Sträuben mußten die selbst ernannten Industriekapitäne sich hierzu entschließen, an einigen Stellen mit, an andren ohne Lohnherabsetzung um 5%.",
+   "indonesian": "(207) l.c. hlm. 109. Perbaikan mesin yang cepat selama krisis kapas memungkinkan para pabrikan Inggris segera sesudah berakhirnya Perang Saudara Amerika, dalam sekejap membanjiri lagi pasar dunia. Kain-kain itu sudah selama 6 bulan terakhir tahun 1866 hampir tidak terjual. Dengan itu mulailah pengiriman konsinyasi komoditas ke Tiongkok dan India, yang tentu saja membuat \"glut\" (kelebihan pasokan) lebih intensif lagi. Awal tahun 1867 para pabrikan berlindung pada jalan keluar biasa mereka, penurunan upah kerja sebesar 5%. Para pekerja melawan dan menyatakan, secara teoretis sepenuhnya benar, bahwa satu-satunya obat adalah bekerja singkat untuk sementara, 4 hari per minggu. Sesudah perlawanan yang lebih lama, para kapten industri yang mengangkat diri sendiri itu harus memutuskan hal ini, di beberapa tempat dengan, di tempat lain tanpa penurunan upah sebesar 5%."
+  },
+  {
+   "id": "KAP-41.21",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(208) \"Das Verhältnis zwischen Meistern und Händen in den Flint- und Flaschenglas-Bläsereien ist ein chronischer strike.\" Daher der Aufschwung der Manufaktur des gepreßten Glases, wo die Hauptoperationen durch Maschinerie ausgeführt werden. Eine Firma bei Newcastle, die früher jährlich 350.000 Pfund geblasnes Flintglas produzierte, produziert jetzt statt dessen 3.000.500 Pfund gepreßtes Glas. (\"Ch. Empl. Comm. IV. Rep.\", 1865, p. 272, 263.)",
+   "indonesian": "(208) \"Hubungan antara majikan dan tangan dalam peniupan kaca batu api dan kaca botol adalah pemogokan kronis.\" Karena itu kebangkitan manufaktur kaca pres, di mana operasi-operasi utama dilaksanakan oleh mesin. Sebuah firma dekat Newcastle, yang dahulu setiap tahun memproduksi 350.000 pon kaca batu api tiup, kini sebagai gantinya memproduksi 3.000.500 pon kaca pres. (\"Ch. Empl. Comm. IV. Rep.\", 1865, hlm. 272, 263.)"
+  },
+  {
+   "id": "KAP-41.22",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(209) Gaskell, \"The Manufacturing Population of England\", Lond. 1833, p. 11, 12.",
+   "indonesian": "(209) Gaskell, \"The Manufacturing Population of England\", London 1833, hlm. 11, 12."
+  },
+  {
+   "id": "KAP-41.23",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(210) Einige sehr bedeutende Anwendungen von Maschinen zum Maschinenbau erfand Herr Fairbairn infolge von strikes in seiner eignen Maschinenfabrik.",
+   "indonesian": "(210) Beberapa penerapan mesin yang sangat penting untuk pembuatan mesin ditemukan Tuan Fairbairn akibat pemogokan di pabrik mesinnya sendiri."
+  },
+  {
+   "id": "KAP-41.24",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(211) Ure, l.c.p. 367-370.",
+   "indonesian": "(211) Ure, l.c. hlm. 367–370."
+  },
+  {
+   "id": "KAP-41.25",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(212) Ure, l.c.p. 368, 7, 370, 280, 321, 281, 475.",
+   "indonesian": "(212) Ure, l.c. hlm. 368, 7, 370, 280, 321, 281, 475."
+  },
+  {
+   "id": "KAP-41.26",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(213) Ricardo teilte ursprünglich diese Ansicht, widerrief sie aber später ausdrücklich mit seiner charakteristischen wissenschaftlichen Unbefangenheit und Wahrheitsliebe. Sieh l.c., ch. XXXI \"On Machinery\".",
+   "indonesian": "(213) Ricardo semula menganut pandangan ini, tetapi kemudian mencabutnya secara tegas dengan ketidaksangkaan ilmiah dan kecintaan pada kebenaran yang menjadi cirinya. Lihat l.c., bab XXXI \"On Machinery\"."
+  },
+  {
+   "id": "KAP-41.27",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(214) NB, ich gebe die Illustration ganz in der Weise der obengenannten Ökonomen.",
+   "indonesian": "(214) Catatan: saya memberikan ilustrasi sepenuhnya dengan cara para ekonom yang disebut di atas."
+  },
+  {
+   "id": "KAP-41.28",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(215) Ein Ricardianer bemerkt hierüber gegen die Fadaisen J. B. Says: \"Bei entwickelter Teilung der Arbeit ist das Geschick der Arbeiter nur in dem besondren Zweig anwendbar, worin sie angelernt wurden; sie selbst sind eine Art von Maschinen. Es hilft daher absolut nichts, papageimäßig zu plappern, daß die Dinge eine Tendenz haben, ihr Niveau zu finden. Wir müssen um uns schauen und sehn, daß sie für lange Zeit ihr Niveau nicht finden können; daß, wenn sie es finden, das Niveau niedriger steht als beim Anfang des Prozesses.\" (\"An Inquiry into those Principles rspecting the Nature of Demand etc.\", Lond. 1821, p. 72.)",
+   "indonesian": "(215) Seorang pengikut Ricardo berkomentar tentang hal ini melawan omong kosong J. B. Say: \"Pada pembagian kerja yang berkembang, keterampilan pekerja hanya dapat dipakai dalam cabang khusus tempat mereka dilatih; mereka sendiri adalah semacam mesin. Karena itu sama sekali tidak ada gunanya mengoceh seperti burung beo bahwa benda-benda mempunyai kecenderungan menemukan tingkatnya. Kita harus melihat sekeliling kita dan melihat bahwa benda-benda itu untuk waktu yang lama tidak dapat menemukan tingkatnya; bahwa, bila mereka menemukannya, tingkat itu lebih rendah daripada pada awal proses.\" (\"An Inquiry into those Principles respecting the Nature of Demand etc.\", London 1821, hlm. 72.)"
+  },
+  {
+   "id": "KAP-41.29",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(216) Ein Virtuose in diesem anmaßlichen Kretinismus ist u.a. MacCulloch. \"Wenn es vorteilhaft ist\", sagt er z.B. mit der affektierten Naivetät eines Kindes von 8 Jahren, \"das Geschick des Arbeiters mehr und mehr zu entwickeln, so daß er fähig wird, ein stets wachsendes Warenquantum mit demselben oder geringerem Arbeitsquantum zu produzieren, so muß es auch vorteilhaft sein, daß er sich solcher Maschinerie zu seinem Beistande bediene, wie sie ihn am wirksamsten in der Erreichung dieses Resultats unterstützt.\" (MacCulloch, \"Princ. of Pol. Econ.\", Lond. 1830, p. 182.)",
+   "indonesian": "(216) Seorang virtuoso dalam kekerdilan mental yang angkuh ini antara lain MacCulloch. \"Bila menguntungkan\", katanya misalnya dengan kenaifan dibuat-buat seorang anak berusia 8 tahun, \"mengembangkan keterampilan pekerja lebih dan lebih, sehingga ia mampu memproduksi kuantum komoditas yang selalu bertambah dengan kuantum kerja yang sama atau lebih kecil, maka harus juga menguntungkan bahwa ia menggunakan mesin semacam itu untuk membantunya, yang paling efektif mendukungnya dalam mencapai hasil ini.\" (MacCulloch, \"Princ. of Pol. Econ.\", London 1830, hlm. 182.)"
+  },
+  {
+   "id": "KAP-41.30",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(216a) \"Der Erfinder der Spinnmaschine hat Indien ruiniert, was uns indes wenig rührt.\" (A. Thiers, \"De la Propriété\", [p. 275].) Herr Thiers verwechselt hier die Spinnmaschine mit dem mechanischen Webstuhl, \"was uns indes wenig rührt\".",
+   "indonesian": "(216a) \"Penemu mesin pemintal telah menghancurkan India, yang bagaimanapun sedikit menyentuh kita.\" (A. Thiers, \"De la Propriété\", [hlm. 275].) Tuan Thiers di sini mencampuradukkan mesin pemintal dengan alat tenun mekanis, \"yang bagaimanapun sedikit menyentuh kita\"."
+  },
+  {
+   "id": "KAP-41.31",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(217) Nach dem Zensus von 1861 (Vol. II, Lond. 1863) betrug die Zahl der in den Kohlenbergwerken von England und Wales beschäftigten Arbeiter 246.613, wovon 73.546 unter und 173.067 über 20 Jahre. Zur ersten Rubrik gehören 835 fünf- bis zehnjährige, 30.701 zehn- bis fünfzehnjährige, 42.010 fünfzehn- bis neunzehnjährige. Die Zahl der in Eisen-, Kupfer-, Blei-, Zinn- und allen andren Metallminen Beschäftigten: 319.222.",
+   "indonesian": "(217) Menurut sensus 1861 (jilid II, London 1863) jumlah pekerja yang dipekerjakan di tambang batu bara Inggris dan Wales adalah 246.613, di antaranya 73.546 di bawah dan 173.067 di atas 20 tahun. Ke rubrik pertama termasuk 835 anak berusia lima sampai sepuluh tahun, 30.701 berusia sepuluh sampai lima belas tahun, 42.010 berusia lima belas sampai sembilan belas tahun. Jumlah yang dipekerjakan di tambang besi, tembaga, timbal, timah, dan semua tambang logam lain: 319.222."
+  },
+  {
+   "id": "KAP-41.32",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(218) In England und Wales 1861 in der Produktion von Maschinerie beschäftigt: 60.807 Personen, eingezählt die Fabrikanten samt ihren Kommis usw., ditto alle Agenten und Handelsleute in diesem Fach. Ausgeschlossen dagegen die Produzenten kleinerer Maschinen, wie Nähmaschinen usw., ebenso die Produzenten der Werkzeuge für die Arbeitsmaschinen, wie Spindeln usw. Zahl sämtlicher Zivilingenieure betrug 3.329.",
+   "indonesian": "(218) Di Inggris dan Wales tahun 1861 dipekerjakan dalam produksi mesin: 60.807 orang, terhitung para pabrikan beserta juru tulis mereka dan sebagainya, demikian pula semua agen dan pedagang dalam bidang ini. Sebaliknya dikecualikan produsen mesin yang lebih kecil, seperti mesin jahit dan sebagainya, demikian pula produsen perkakas untuk mesin kerja, seperti gelendong dan sebagainya. Jumlah seluruh insinyur sipil adalah 3.329."
+  },
+  {
+   "id": "KAP-41.33",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(219) Da Eisen einer der wichtigsten Rohstoffe, so sei hier bemerkt, daß 1861 in England und Wales 125.771 Eisengießer, wovon 123.430 männlich, 2.341 weiblich. Von den erstern 30.810 unter und 92.620 über 20 Jahre.",
+   "indonesian": "(219) Karena besi adalah salah satu bahan mentah terpenting, di sini dicatat bahwa tahun 1861 di Inggris dan Wales terdapat 125.771 penuang besi, di antaranya 123.430 laki-laki, 2.341 perempuan. Dari yang pertama 30.810 di bawah dan 92.620 di atas 20 tahun."
+  },
+  {
+   "id": "KAP-41.34",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(220) \"Eine Familie von 4 erwachsnen Personen (Baumwollwebern) mit zwei Kindern als winders gewann Ende des letzten und Anfang des gegenwärtigen Jahrhunderts 4 Pfd.St. per Woche bei 10stündiger Tagesarbeit; war die Arbeit sehr dringend, so konnten sie mehr verdienen ... Früher hatten sie immer gelitten von mangelnder Garnzufuhr.\" (Gaskell, l.c.p. 34, 35.)",
+   "indonesian": "(220) \"Sebuah keluarga terdiri dari 4 orang dewasa (penenun kapas) dengan dua anak sebagai penggulung memperoleh pada akhir abad yang lalu dan awal abad sekarang 4 pon sterling per minggu dengan kerja harian 10 jam; bila pekerjaan sangat mendesak, mereka dapat memperoleh lebih banyak ... Dahulu mereka selalu menderita karena kekurangan pasokan benang.\" (Gaskell, l.c. hlm. 34, 35.)"
+  },
+  {
+   "id": "KAP-41.35",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(221) F. Engels in \"Lage usw.\" weist den jämmerlichen Zustand eines großen Teils grade dieser Luxusarbeiter nach. Massenhafte neue Belege hierzu in den Berichten der \"Child. Empl. Comm.\"",
+   "indonesian": "(221) F. Engels dalam \"Lage usw.\" membuktikan keadaan menyedihkan sebagian besar justru pekerja barang mewah ini. Bukti-bukti baru yang masif tentang hal ini terdapat dalam laporan-laporan \"Child. Empl. Comm.\""
+  },
+  {
+   "id": "KAP-41.36",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(222) 1861 in England und Wales 94.665 in der Handelsmarine beschäftigte Seeleute.",
+   "indonesian": "(222) Tahun 1861 di Inggris dan Wales 94.665 pelaut dipekerjakan dalam pelayaran niaga."
+  },
+  {
+   "id": "KAP-41.37",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(223) Davon nur 177.596 männlichen Geschlechts über 13 Jahre.",
+   "indonesian": "(223) Di antaranya hanya 177.596 berjenis kelamin laki-laki di atas 13 tahun."
+  },
+  {
+   "id": "KAP-41.38",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(224) Davon weiblichen Geschlechts 30.501.",
+   "indonesian": "(224) Di antaranya berjenis kelamin perempuan 30.501."
+  },
+  {
+   "id": "KAP-41.39",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(225) Davon männlichen Geschlechts: 137.447. Ausgeschlossen von den 1.208.648 alles Personals, das nicht in Privathäusern dient.",
+   "indonesian": "(225) Di antaranya berjenis kelamin laki-laki: 137.447. Dikecualikan dari 1.208.648 semua personel yang tidak melayani di rumah pribadi."
+  },
+  {
+   "id": "KAP-41.40",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "Zusatz zur 2. Ausg. Von 1861 bis 1870 hat sich die Zahl männlicher Diener beinahe verdoppelt. Sie war angewachsen auf 267.671. Im Jahr 1847 gab es 2.694 Wildhüter (für die aristokratischen Wildgehege), 1869 dagegen 4.921. - Die jungen, beim Londoner kleinen Spießbürger dienenden Mädchen heißen in der Volkssprache \"little slaveys\", kleine Sklaven.",
+   "indonesian": "Tambahan untuk edisi ke-2. Dari 1861 sampai 1870 jumlah pelayan laki-laki hampir berlipat dua. Jumlah itu telah bertambah menjadi 267.671. Pada tahun 1847 terdapat 2.694 penjaga hewan buruan (untuk kawasan perburuan aristokratis), pada tahun 1869 sebaliknya 4.921. — Gadis-gadis muda yang melayani borjuis kecil London disebut dalam bahasa rakyat \"little slaveys\", budak-budak kecil."
+  },
+  {
+   "id": "KAP-41.41",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(226) Ganilh betrachtet dagegen als Schlußresultat des Maschinenbetriebs absolut verminderte Anzahl der Arbeitssklaven, auf deren Kosten dann eine vermehrte Anzahl der \"gens honnêtes\" zehrt und ihre bekannte \"perfectibilité perfectible\" entwickelt. So wenig er die Bewegung der Produktion der Produktion versteht, fühlt er wenigstens, daß die Maschinerie eine sehr fatale Institution, wenn ihre Einführung beschäftigte Arbeiter in Paupers verwandelt, während ihre Entwicklung mehr Arbeitssklaven ins Leben ruft, als sie erschlagen hat. Den Kretinismus seines eignen Standpunkts kann man nur in seinen eignen Worten ausdrücken: \"Die Klassen, die dazu verdammt sind, zu produzieren und zu konsumieren, vermindern sich, und die Klassen, die die Arbeit leiten, der ganzen Bevölkerung Linderung, Trost und Einsicht bringen, vermehren sich ... und eignen sich alle Vorteile an, die sich aus den Verringerung der Arbeitskosten, dem Überfluß an Waren und dem niedrigen Preis der Konsumgüter ergeben. Unter dieser Leitung erhebt sich das Menschengeschlecht zu den höchsten Schöpfungen des Genies, durchdringt die geheimnisvollen Tiefen der Religion, stellt die heilsamen Grundsätze der Moral auf\" (die darin besteht \"sich alle Vorteile anzueignen usw.\"), \"die Gesetze zum Schutze der Freiheit\" (der Freiheit für \"die Klassen, die dazu verdammt sind, zu produzieren\"?) \"und der Macht, des Gehorsams und der Gerechtigkeit, der Pflicht und der Menschlichkeit.\" Dies Kauderwelsch in \"Des Systèmes d'Économie Politique etc.\" Par M. Ch. Ganilh, 2ème éd., Paris 1821, t. I, p. 224, cf. ib p. 212.",
+   "indonesian": "(226) Ganilh sebaliknya memandang sebagai hasil akhir usaha mesin jumlah budak kerja yang berkurang secara absolut, atas biayanya kemudian jumlah \"gens honnêtes\" (orang-orang terhormat) yang bertambah hidup dan mengembangkan \"perfectibilité perfectible\" (kemampuan menyempurna yang dapat disempurnakan) mereka yang terkenal. Sesedikit ia memahami gerakan produksi demi produksi, ia sekurang-kurangnya merasakan bahwa mesin adalah lembaga yang sangat fatal, bila pengenalannya mengubah pekerja yang dipekerjakan menjadi orang miskin papa, sedangkan perkembangannya menghidupkan lebih banyak budak kerja daripada yang telah dibunuhnya. Kekerdilan mental sudut pandangnya sendiri hanya dapat dinyatakan dalam kata-katanya sendiri: \"Kelas-kelas yang ditakdirkan untuk memproduksi dan mengonsumsi berkurang, dan kelas-kelas yang memimpin kerja, membawa keringanan, penghiburan, dan pencerahan kepada seluruh penduduk, bertambah ... dan mengambil bagi diri mereka semua keuntungan yang timbul dari penurunan biaya kerja, kelebihan komoditas, dan harga rendah barang konsumsi. Di bawah pimpinan ini umat manusia naik ke ciptaan-ciptaan jenius tertinggi, menembus kedalaman misterius agama, menetapkan asas-asas moral yang menyelamatkan\" (yang terletak dalam \"mengambil bagi diri semua keuntungan dan sebagainya\"), \"hukum-hukum untuk melindungi kebebasan\" (kebebasan bagi \"kelas-kelas yang ditakdirkan untuk memproduksi\"?) \"dan kekuasaan, kepatuhan dan keadilan, kewajiban dan kemanusiaan.\" Omong kosong ini dalam \"Des Systèmes d'Économie Politique etc.\" oleh M. Ch. Ganilh, edisi ke-2, Paris 1821, jilid I, hlm. 224, bdk. ibid. hlm. 212."
+  },
+  {
+   "id": "KAP-41.42",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(227) \"Reports of Insp. of Fact., 31st Oct. 1865\", p. 58 sq. Gleichzeitig war aber auch schon die materielle Grundlage für Beschäftigung einer wachsenden Arbeiterzahl gegeben in 110 neuen Fabriken mit 11.625 Dampfwebstühlen, 628.576 Spindeln, 2.695 Dampf- und Wasser-Pferdekraft. (l.c.)",
+   "indonesian": "(227) \"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 58 dan seterusnya. Pada waktu yang sama dasar material untuk mempekerjakan jumlah pekerja yang bertambah juga sudah diberikan dalam 110 pabrik baru dengan 11.625 alat tenun uap, 628.576 gelendong, 2.695 tenaga kuda uap dan air. (l.c.)"
+  },
+  {
+   "id": "KAP-41.43",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(228) \"Reports etc. for 31st Oct. 1862\", p. 79.",
+   "indonesian": "(228) \"Reports etc. for 31st Oct. 1862\", hlm. 79."
+  },
+  {
+   "id": "KAP-41.44",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "Zusatz zur 2. Ausg. Ende Dezember 1871 sagte Fabrikinspektor A. Redgrave in einem Vortrag, gehalten zu Bradford, in der \"New Mechanics' Institution\": \"Was mich seit einiger Zeit frappiert hat, war die veränderte Erscheinung der Wollfabriken. Früher waren sie mit Weibern und Kindern gefüllt, jetzt scheint die Maschinerie alles Werk zu tun. Auf Anfrage gab mir ein Fabrikant folgenden Aufschluß: Unter dem alten System beschäftigte ich 63 Personen; nach Einführung verbesserter Maschinerie reduzierte ich meine Hände auf 33, und jüngst, infolge neuer großer Veränderungen war ich imstande, sie von 33 auf 13 zu reduzieren.\"",
+   "indonesian": "Tambahan untuk edisi ke-2. Akhir Desember 1871 inspektur pabrik A. Redgrave berkata dalam sebuah ceramah, yang diadakan di Bradford, di \"New Mechanics' Institution\": \"Yang sejak beberapa waktu mengherankan saya adalah penampilan pabrik wol yang berubah. Dahulu pabrik-pabrik itu dipenuhi perempuan dan anak-anak, kini mesin tampaknya melakukan semua pekerjaan. Atas pertanyaan, seorang pabrikan memberikan penjelasan berikut kepada saya: Di bawah sistem lama saya mempekerjakan 63 orang; sesudah pengenalan mesin yang diperbaiki saya mengurangi tangan saya menjadi 33, dan baru-baru ini, akibat perubahan-perubahan besar baru, saya mampu menguranginya dari 33 menjadi 13.\""
+  },
+  {
+   "id": "KAP-41.45",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(229) \"Reports etc. for 31st Oct. 1856\", p. 16.",
+   "indonesian": "(229) \"Reports etc. for 31st Oct. 1856\", hlm. 16."
+  },
+  {
+   "id": "KAP-41.46",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(230) \"Die Leiden der Handweber\" (von Baumwolle und mit Baumwolle gemischten Stoffen) \"waren Gegenstand der Untersuchung durch eine königl. Kommission, aber obgleich ihr Elend anerkannt und bejammert wurde, überließ man die Verbeßrung (!) ihrer Lage dem Zufall und dem Wechsel der Zeit, und man darf hoffen, daß diese Leiden jetzt\" (20 Jahre später!) \"beinahe (nearly) erloschen sind, wozu die jetzige große Ausdehnung der Dampfwebstühle aller Wahrscheinlichkeit nach beigetragen hat.\" (\"Rep. Insp. Fact., 31st Oct. 1856\", p. 15.)",
+   "indonesian": "(230) \"Penderitaan para penenun tangan\" (kapas dan bahan campuran kapas) \"adalah objek penyelidikan sebuah komisi kerajaan, tetapi meskipun kesengsaraan mereka diakui dan diratapi, perbaikan (!) keadaan mereka diserahkan kepada kebetulan dan perubahan waktu, dan orang boleh berharap bahwa penderitaan ini kini\" (20 tahun kemudian!) \"hampir (nearly) padam, yang untuk itu perluasan besar alat tenun uap sekarang menurut segala probabilitas telah menyumbang.\" (\"Rep. Insp. Fact., 31st Oct. 1856\", hlm. 15.)"
+  },
+  {
+   "id": "KAP-41.47",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(231) Andre Methoden, wodurch die Maschinerie auf die Produktion des Rohmaterials einwirkt, werden im Dritten Buch erwähnt.",
+   "indonesian": "(231) Metode-metode lain, yang dengannya mesin bekerja atas produksi bahan mentah, disebut dalam Buku Ketiga."
+  },
+  {
+   "id": "KAP-41.48",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(232)\tBaumwollausfuhr von Ostindien nach Großbritannien\t<= 1846\t34.540.143 Pfd.\t1860\t204.141.168 Pfd.\t1865\t445.947.600 Pfd. Wollausfuhr von Ostindien nach Großbritannien 1846\t4.570.581 Pfd.\t1860\t20.214.173 Pfd.\t1865\t20.679.111 Pfd. (233)\tWollausfuhr vom Kap der Guten Hoffnung nach Großbritannien\t<= 1846\t2.958.457 Pfd.\t1860\t16.574.345 Pfd.\t1865\t28.820.623 Pfd. Wollausfuhr von Australien nach Großbritannien 1846\t21.789.346 Pfd.\t1860\t59.166.616 Pfd.\t1865\t109.734.261 Pfd.",
+   "indonesian": "(232)\tEkspor kapas dari Hindia Timur ke Britania Raya\t<= 1846\t34.540.143 pon\t1860\t204.141.168 pon\t1865\t445.947.600 pon. Ekspor wol dari Hindia Timur ke Britania Raya 1846\t4.570.581 pon\t1860\t20.214.173 pon\t1865\t20.679.111 pon. (233)\tEkspor wol dari Tanjung Harapan Baik ke Britania Raya\t<= 1846\t2.958.457 pon\t1860\t16.574.345 pon\t1865\t28.820.623 pon. Ekspor wol dari Australia ke Britania Raya 1846\t21.789.346 pon\t1860\t59.166.616 pon\t1865\t109.734.261 pon."
+  },
+  {
+   "id": "KAP-41.49",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(234) Die ökonomische Entwicklung der Vereinigten Staaten ist selbst ein Produkt der europäischen, näher englischen großen Industrie. In ihrer jetzigen Gestalt (1866) müssen sie stets noch als Kolonialland von Europa betrachtet werden. {Zur 4. Aufl. - Seitdem haben sie sich zum zweiten Industrieland der Welt entwickelt, ohne darum ihren Kolonialcharakter ganz eingebüßt zu haben. - F. E.}",
+   "indonesian": "(234) Perkembangan ekonomi Amerika Serikat sendiri adalah produk industri besar Eropa, lebih tepatnya Inggris. Dalam bentuknya sekarang (1866) Amerika Serikat masih harus selalu dipandang sebagai negeri kolonial Eropa. {Untuk edisi ke-4. — Sejak itu Amerika Serikat telah berkembang menjadi negeri industri kedua di dunia, tanpa karena itu sepenuhnya kehilangan watak kolonialnya. — F. E.}"
+  },
+  {
+   "id": "KAP-41.50",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "Baumwollausfuhr der Vereinigten Staaten nach Großbritannien (in Pfd.)",
+   "indonesian": "Ekspor kapas Amerika Serikat ke Britania Raya (dalam pon)"
+  },
+  {
+   "id": "KAP-41.51",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "1846\t401.949.393\t1852\t765.630.544 1859\t961.707.264\t1860\t1.115.890.608",
+   "indonesian": "1846\t401.949.393\t1852\t765.630.544 1859\t961.707.264\t1860\t1.115.890.608"
+  },
+  {
+   "id": "KAP-41.52",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "Ausfuhr von Korn usw. aus den Vereinigten Staaten nach Großbritannien (1850 und 1862)",
+   "indonesian": "Ekspor gandum dan sebagainya dari Amerika Serikat ke Britania Raya (1850 dan 1862)"
+  },
+  {
+   "id": "KAP-41.53",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "Weizen cwts.\t1850\t16.202.312\t1862\t41.033.503 Gerste cwts.\t1850\t3.669.653\t1862\t6.624.800 Hafer cwts.\t1850\t3.174.801\t1862\t4.426.994 Roggen cwts.\t1850\t388.749\t1862\t7.108 Weizenmehl cwts.\t1850\t3.819.440\t1862\t7.207.113 Buchweizen cwts.\t1850\t1.054\t1862\t19.571 Mais cwts.\t1850\t5.473.161\t1862\t11.694.818 Bere oder Bigg (bes. Gerstenart) cwts.\t1850\t2.039\t1862\t7.675 Erbsen cwts.\t1850\t811.620\t1862\t1.024.722 Bohnen cwts.\t1850\t1.822.972\t1862\t2.037.137 Gesamteinfuhr cwts.\t1850\t35.365.801\t1862\t74.083.441",
+   "indonesian": "Gandum cwts.\t1850\t16.202.312\t1862\t41.033.503 Jelai cwts.\t1850\t3.669.653\t1862\t6.624.800 Haver cwts.\t1850\t3.174.801\t1862\t4.426.994 Gandum hitam cwts.\t1850\t388.749\t1862\t7.108 Tepung gandum cwts.\t1850\t3.819.440\t1862\t7.207.113 Gandum kuda cwts.\t1850\t1.054\t1862\t19.571 Jagung cwts.\t1850\t5.473.161\t1862\t11.694.818 Bere atau Bigg (jenis jelai khusus) cwts.\t1850\t2.039\t1862\t7.675 Kacang polong cwts.\t1850\t811.620\t1862\t1.024.722 Buncis cwts.\t1850\t1.822.972\t1862\t2.037.137 Seluruh impor cwts.\t1850\t35.365.801\t1862\t74.083.441"
+  },
+  {
+   "id": "KAP-41.54",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(235) In einem Aufruf der von den Schuhfabrikanten zu Leicester durch einen \"lock out\" aufs Pflaster geworfnen Arbeiter an die \"Trade Societies of England\", Juli 1866, heißt es u.a.: \"Seit etwa 20 Jahren wurde die Schuhmacherei in Leicester umgewälzt durch Einführung des Nietens statt des Nähens. Gute Löhne konnten damals verdient werden. Bald dehnte sich dies neue Geschäft sehr aus. Große Konkurrenz zeigte sich unter den verschiednen Firmen, welche den geschmackvollsten Artikel liefern könne. Kurz nachher jedoch entsprang eine schlechtre Art Konkurrenz, nämlich die, einander im Markt zu unterverkaufen (undersell). Die schädlichen Folgen offenbarten sich bald in Lohnherabsetzung, und so reißend schnell war der Fall im Preise der Arbeit, daß viele Firmen jetzt nur noch die Hälfte des ursprünglichen Lohns zahlen. Und dennoch, obgleich die Löhne tiefer und tiefer sinken, scheinen die Profite mit jeder Ändrung des Arbeitstarifs zu wachsen.\" - Selbst ungünstige Perioden der Industrie werden von den Fabrikanten benutzt, um durch übertriebne Lohnherabsetzung, d.h. direkten Diebstahl an den notwendigsten Lebensmitteln des Arbeiters, außerordentliche Profite zu machen. Ein Beispiel. Es handelt sich um die Krise in der Seidenweberei zu Coventry: \"Aus Nachweisen, die ich sowohl von Fabrikanten als Arbeitern erhielt, folgt zweifelsohne, daß die Löhne in einem größren Umfang verkürzt wurden, als die Konkurrenz ausländischer Produzenten oder andre Umstände ernötigten. Die Majorität der Weber arbeitet zu einer Lohnherabsetzung von 30 bis 40%. Ein Stück Band, wofür der Weber fünf Jahre früher 6 oder 7 sh. erhielt, bringt ihm jetzt nur 3 sh. 3 d. oder 3 sh. 6 d. ein; andre Arbeit, früher zu 4 sh. und 4 sh. 3 d. bezahlt, erhält jetzt nur 2 sh. oder 2 sh. 3 d. Die Lohnherabsetzung ist größer, als zum Stachel der Nachfrage erheischt ist. In der Tat, bei vielen Arten von Band war die Lohnherabsetzung nicht einmal begleitet von irgendeiner Herabsetzung im Preise des Artikels.\" (Bericht des Kommissärs F. D. Longe in \"Ch. Emp. Comm., V. Rep. 1866\", p. 114, n.1.)",
+   "indonesian": "(235) Dalam seruan para pekerja Leicester yang dilemparkan ke jalan oleh \"lock out\" (penutupan) para pabrikan sepatu kepada \"Trade Societies of England\", Juli 1866, antara lain dikatakan: \"Sejak kira-kira 20 tahun pembuatan sepatu di Leicester telah dirombak oleh pengenalan pemakuan sebagai pengganti penjahitan. Upah yang baik ketika itu dapat diperoleh. Segera usaha baru ini meluas sangat. Persaingan besar tampak di antara berbagai firma, yang dapat menyerahkan artikel paling bergaya. Segera sesudah itu muncul jenis persaingan yang lebih buruk, yaitu saling menjual lebih murah di pasar (undersell). Akibat-akibat merusak segera tampak dalam penurunan upah, dan kejatuhan harga kerja begitu cepatnya sehingga banyak firma kini hanya membayar separuh upah semula. Dan meskipun demikian, meskipun upah turun semakin dalam, laba tampaknya bertambah dengan setiap perubahan tarif kerja.\" — Bahkan periode-periode industri yang tidak menguntungkan digunakan para pabrikan untuk, melalui penurunan upah yang berlebihan, yaitu pencurian langsung atas bahan makanan pekerja yang paling perlu, membuat laba luar biasa. Sebuah contoh. Ini menyangkut krisis dalam penenunan sutra di Coventry: \"Dari bukti-bukti yang saya peroleh baik dari pabrikan maupun pekerja, tanpa keraguan mengikuti bahwa upah dipotong dalam lingkup yang lebih besar daripada yang dituntut persaingan produsen asing atau keadaan lain. Mayoritas penenun bekerja dengan penurunan upah 30 sampai 40%. Sepotong pita, yang untuknya penenun lima tahun sebelumnya menerima 6 atau 7 shilling, kini hanya menghasilkan 3 shilling 3 pence atau 3 shilling 6 pence baginya; pekerjaan lain, dahulu dibayar 4 shilling dan 4 shilling 3 pence, kini hanya menerima 2 shilling atau 2 shilling 3 pence. Penurunan upah lebih besar daripada yang dituntut untuk merangsang permintaan. Sesungguhnya, pada banyak jenis pita penurunan upah bahkan tidak disertai penurunan harga artikel apa pun.\" (Laporan Komisioner F. D. Longe dalam \"Ch. Emp. Comm., V. Rep. 1866\", hlm. 114, no. 1.)"
+  },
+  {
+   "id": "KAP-41.55",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(236) Vgl. \"Reports of Insp. of Fact. for 31st Oct. 1862\", p. 30",
+   "indonesian": "(236) Bdk. \"Reports of Insp. of Fact. for 31st Oct. 1862\", hlm. 30"
+  },
+  {
+   "id": "KAP-41.56",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(237) l.c.p. 18, 19.",
+   "indonesian": "(237) l.c. hlm. 18, 19."
+  },
+  {
+   "id": "KAP-41.57",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(238) \"Reports of Fact. for 31st. Oct. 1863\", p. 41-45, 51.",
+   "indonesian": "(238) \"Reports of Fact. for 31st. Oct. 1863\", hlm. 41–45, 51."
+  },
+  {
+   "id": "KAP-41.58",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(239) \"Reports etc. 31st Oct. 1863\", p. 41, 42.",
+   "indonesian": "(239) \"Reports etc. 31st Oct. 1863\", hlm. 41, 42."
+  },
+  {
+   "id": "KAP-41.59",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(240) l.c.p. 57.",
+   "indonesian": "(240) l.c. hlm. 57."
+  },
+  {
+   "id": "KAP-41.60",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(241) l.c.p. 50, 51.",
+   "indonesian": "(241) l.c. hlm. 50, 51."
+  },
+  {
+   "id": "KAP-41.61",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(242) l.c.p. 62, 63.",
+   "indonesian": "(242) l.c. hlm. 62, 63."
+  },
+  {
+   "id": "KAP-41.62",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(243) \"Reports etc. 30th April 1864\", p. 27.",
+   "indonesian": "(243) \"Reports etc. 30th April 1864\", hlm. 27."
+  },
+  {
+   "id": "KAP-41.63",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(244) Aus Brief des Chief Constable Harris von Bolton in \"Reports of Insp. of Fact., 31st Oct. 1865\", p. 61, 62.",
+   "indonesian": "(244) Dari surat Kepala Konstabel Harris dari Bolton dalam \"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 61, 62."
+  },
+  {
+   "id": "KAP-41.64",
+   "section": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+   "english": "(245) In einem Aufruf der Baumwollarbeiter, Frühling 1863, zur Bildung einer Emigrationsgesellschaft heißt es u.a.: \"Daß eine große Emigration von Fabrikarbeitern jetzt absolut notwendig ist, werden nur wenige leugnen. Daß aber ein beständiger Emigrationsstrom zu allen Zeiten erheischt und es ohne denselben unmöglich ist, unsre Stellung unter gewöhnlichen Umständen zu behaupten, zeigen folgende Tatsachen: Im Jahr 1814 betrug der offizielle Wert (der nur Index der Quantität) der exportierten Baumwollgüter 17.665.378 Pfd.St., ihr wirklicher Marktwert 20.070.824 Pfd.St. Im Jahr 1858 betrug der offizielle Wert der exportierten Baumwollgüter 182.221.681 Pfd.St., ihr wirklicher Marktwert nur 43.001.322 Pfd.St., so daß Verzehnfachung der Quantität wenig mehr als Verdopplung des Äquivalents bewirkte. Dies für das Land überhaupt und die Fabrikarbeiter im besondren so unheilvolle Resultat ward durch verschiedne zusammenwirkende Ursachen hervorgebracht. Eine der hervorstechendsten ist der beständige Überfluß von Arbeit, unentbehrlich für diesen Geschäftszweig, der, unter Strafe der Vernichtung, beständiger Expansion des Markts bedarf. Unsre Baumwollfabriken können stillgesetzt werden durch die periodische Stagnation des Handels, welche, unter gegenwärtiger Einrichtung, so unvermeidlich ist, wie der Tod selbst. Aber deswegen steht der menschliche Erfindungsgeist nicht still. Obgleich, niedrig angeschlagen, 6 Millionen dies Land während der letzten 25 Jahre verlassen haben, befindet sich dennoch infolge fortwährender Verdrängung der Arbeit, um das Produkt zu verwohlfeilern, ein großer Prozentsatz der erwachsnen Männer selbst in den Zeiten höchster Prosperität außerstand, Beschäftigung irgendeiner Art auf irgendwelche Bedingungen in den Fabriken zu finden.\" (\"Reports of Insp. of Fact., 30th April 1863\", p. 51, 52.) Man wird in einem spätern Kapitel sehn, wie die Herrn Fabrikanten während der Baumwollkatastrophe die Emigration der Fabrikarbeiter auf alle Art, selbst von Staats wegen, zu verhindern suchten.",
+   "indonesian": "(245) Dalam seruan para pekerja kapas, musim semi 1863, untuk pembentukan perkumpulan emigrasi antara lain dikatakan: \"Bahwa emigrasi besar pekerja pabrik kini mutlak perlu, hanya sedikit yang akan menyangkal. Tetapi bahwa arus emigrasi tetap dituntut pada segala waktu dan tanpa arus itu mustahil mempertahankan kedudukan kami dalam keadaan biasa, ditunjukkan fakta-fakta berikut: Pada tahun 1814 nilai resmi (yang hanya indeks kuantitas) barang kapas yang diekspor adalah 17.665.378 pon sterling, nilai pasarnya yang sebenarnya 20.070.824 pon sterling. Pada tahun 1858 nilai resmi barang kapas yang diekspor adalah 182.221.681 pon sterling, nilai pasarnya yang sebenarnya hanya 43.001.322 pon sterling, sehingga pelipatsepuluhan kuantitas hanya menghasilkan sedikit lebih dari pelipatduaan ekuivalen. Hasil yang begitu merusak bagi negeri pada umumnya dan bagi pekerja pabrik khususnya ini dihasilkan oleh berbagai sebab yang bekerja sama. Salah satu yang paling menonjol adalah kelebihan kerja yang tetap, yang tak terpisahkan bagi cabang usaha ini, yang, di bawah hukuman kehancuran, membutuhkan perluasan pasar yang tetap. Pabrik kapas kami dapat dihentikan oleh stagnasi perdagangan berkala, yang, di bawah susunan sekarang, sama tak terhindarkannya seperti kematian itu sendiri. Tetapi karena itu daya cipta manusia tidak berhenti. Meskipun, ditaksir rendah, 6 juta telah meninggalkan negeri ini selama 25 tahun terakhir, namun akibat penggusuran kerja yang terus-menerus, untuk membuat produk lebih murah, persentase besar laki-laki dewasa bahkan pada masa kemakmuran tertinggi berada dalam keadaan tidak mampu menemukan pekerjaan jenis apa pun dengan syarat apa pun di pabrik-pabrik.\" (\"Reports of Insp. of Fact., 30th April 1863\", hlm. 51, 52.) Orang akan melihat dalam bab kemudian, bagaimana tuan-tuan pabrikan selama malapetaka kapas berusaha mencegah emigrasi pekerja pabrik dengan segala cara, bahkan dari pihak negara."
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-41.01",
+  "last_paragraph_id": "KAP-41.64",
+  "sections": [
+   "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa kecelakaan lebih banyak pada Jumat dan Sabtu menurut laporan yang dikutip, dan faktor apa selain kecepatan yang bekerja?",
+  "Apa beda persaingan mesin dengan kerja tangan yang ditambal bantuan paroki dan persaingan tanpa tambalan itu?",
+  "Data modern apa yang diperlukan untuk menguji klaim bahwa mesin dan kerja berada dalam persaingan tetap?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-41",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit catatan kaki ini adalah gudang bukti Bab 13: laporan inspektur tentang kecelakaan dan pembersihan mesin, riwayat larangan alat tenun pita, kutipan Ricardo, Ure, Ravenstone, dan Ganilh, sensus tambang dan pelayan, tabel ekspor kolonial, serta seruan pekerja. Benang merahnya ialah mesin menaikkan daya produktif sekaligus bersaing dengan kerja, menekan upah, mengubah keterampilan, dan memperluas pasar bahan mentah. Marx membiarkan sumber resmi berbicara panjang, lalu menyisipkan komentar tajam. Karena teks utama yang dirujuk catatan tidak ada dalam unit ini, pembaca harus membaca catatan sebagai aparat bukti yang berdiri sendiri secara terbatas, bukan ringkasan utuh argumen bab.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "neue Quellen von Unglücksfällen",
+    "heading": "Sumber kecelakaan baru",
+    "explanation": "Marx mengutip laporan inspektur pabrik bahwa undang-undang perlindungan memang bermanfaat, tetapi kecepatan mesin yang terus naik menciptakan sumber kecelakaan baru. Poinnya bukan menolak perlindungan, melainkan menunjukkan risiko berubah bersama teknik dan tempo: jari harus menangkap benang putus lebih cepat, pembersihan dilakukan saat mesin bergerak karena penghentian dianggap kerugian produksi, dan pekerjaan bersih-bersih yang tidak dibayar didorong selesai tergesa. Angka kecelakaan Jumat dan Sabtu dipakai sebagai bukti pola, bukan anekdot. Bagi pembaca, frasa ini mengajarkan membaca keselamatan sebagai soal organisasi kerja dan insentif, bukan hanya kecerobohan individu pekerja."
+   },
+   {
+    "arabic_phrase": "Maschinerie und Arbeit sind in ständiger Konkurrenz",
+    "heading": "Mesin dan kerja dalam persaingan tetap",
+    "explanation": "Kutipan Ricardo yang sangat singkat ini menjadi simpul banyak catatan unit: mesin bersaing dengan kerja tangan, menekan upah penenun, menggusur keterampilan, dan sekaligus menciptakan pekerjaan baru di cabang lain. Marx tidak menyederhanakannya menjadi mesin selalu membebaskan atau selalu menghancurkan; catatan tentang bantuan paroki menunjukkan persaingan dapat diperpanjang secara buatan oleh upah di bawah minimum yang ditambal amal. Frasa ini perlu dibaca sebagai klaim historis tentang pasar kerja kapitalistis abad ke-19, yang mekanisme dan besarannya harus diuji dengan data modern, bukan diterima sebagai hukum abadi semua teknologi."
+   },
+   {
+    "arabic_phrase": "Die Bandmühle ward in Deutschland erfunden",
+    "heading": "Alat tenun pita dan perlawanan lama",
+    "explanation": "Sejarah alat tenun pita menunjukkan konflik mesin jauh mendahului pabrik uap: penemuan ditekan, dilarang di Leiden, Köln, dan Jerman, dibakar di Hamburg, lalu diizinkan bersyarat. Marx memakai riwayat ini untuk menolak anggapan perlawanan pekerja sekadar kebodohan; penguasa kota pun takut pengemis massal. Namun catatan itu juga menyebut mesin tersebut pelopor revolusi industri karena satu anak tak berpengalaman dapat menggerakkan seluruh alat tenun. Ketegangan antara daya produktif dan mata pencaharian yang hilang sudah tampak sebelum kapitalisme industri matang, dan penyelesaiannya dalam catatan ini berupa larangan, bukan jaminan sosial."
+   },
+   {
+    "arabic_phrase": "eine Art von Maschinen",
+    "heading": "Pekerja sebagai semacam mesin",
+    "explanation": "Pengikut Ricardo yang dikutip Marx menolak dalil bahwa segala sesuatu cenderung menemukan tingkatnya sendiri. Pembagian kerja membuat keterampilan hanya berlaku dalam cabang khusus, sehingga pekerja yang tergusur tidak otomatis berpindah mulus; tingkat baru, bila tercapai, dapat lebih rendah daripada awal proses. Frasa ini penting karena menggeser soal dari penyesuaian pasar abstrak ke biografi keterampilan yang sempit dan waktu penyesuaian yang panjang. Marx mengejek MacCulloch dan Say karena mengabaikan gesekan itu. Pembaca modern dapat menghubungkannya dengan perdebatan otomasi dan pelatihan ulang, sambil tetap memeriksa bukti empiris masa kini."
+   },
+   {
+    "arabic_phrase": "Arbeitssklaven",
+    "heading": "Budak kerja dan kritik atas Ganilh",
+    "explanation": "Marx menyebut pekerja upahan secara retoris budak kerja ketika membongkar Ganilh, yang membayangkan kelas produktif menyusut dan kelas pengarah menikmati semua keuntungan penurunan biaya. Nada keras ini adalah polemik abad ke-19, bukan istilah hukum yang menyamakan perbudakan budak milik dengan kerja upahan; membedakannya penting agar kritik Marx tidak dibaca serampangan. Inti argumennya ialah distribusi keuntungan mesin: siapa menerima kelebihan, siapa menanggung penggusuran. Catatan statistik pelayan dan penjaga hewan buruan di sekitarnya dipakai menunjukkan penyerapan kerja ke layanan pribadi, bukan semata produksi barang."
+   },
+   {
+    "arabic_phrase": "Verzehnfachung der Quantität",
+    "heading": "Kuantitas naik sepuluh kali, nilai hanya berlipat dua",
+    "explanation": "Seruan pekerja kapas 1863 membandingkan nilai resmi dan nilai pasar ekspor: kuantitas berlipat sepuluh, ekuivalen hanya sedikit lebih dari berlipat dua. Marx memuatnya untuk menunjukkan tekanan perluasan pasar dan kelebihan kerja yang tetap, sampai emigrasi dipandang perlu bahkan pada masa makmur. Angka-angka ini adalah argumen pihak pekerja dalam sumber resmi, bukan perhitungan netral tanpa konteks; nilai resmi sendiri dijelaskan hanya indeks kuantitas. Frasa ini melatih pembaca membedakan volume fisik, harga, dan nilai, serta menanyakan siapa menanggung stagnasi berkala perdagangan."
+   }
+  ],
+  "benefits": [
+   "Melatih membaca catatan kaki sebagai bukti, bukan hiasan: angka kecelakaan, sensus, dan tabel ekspor menopang klaim teks utama.",
+   "Menunjukkan keselamatan kerja dipengaruhi tempo, upah potong, dan pekerjaan tak dibayar, bukan hanya kehati-hatian individu.",
+   "Memberi sejarah panjang konflik mesin sebelum pabrik uap melalui alat tenun pita.",
+   "Mengajarkan membedakan kuantitas, harga pasar, dan nilai resmi dalam statistik perdagangan.",
+   "Memperlihatkan cara Marx memakai laporan resmi yang justru memberatkan pabrikan.",
+   "Mengingatkan keterampilan sempit membuat perpindahan kerja tidak otomatis mulus.",
+   "Melatih kehati-hatian terhadap retorika polemik seperti budak kerja dan membedakannya dari perbudakan hukum."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini berguna sebagai latihan literasi data: periksa siapa mengumpulkan angka kecelakaan, mengapa hari Sabtu lebih berbahaya, dan apa yang tidak dihitung dalam tabel ekspor. Saat mendengar klaim teknologi baru selalu menciptakan pekerjaan pengganti, tanyakan pekerjaan apa, untuk siapa, dengan upah berapa, dan sesudah berapa lama. Jangan meniru bahaya masa lalu sebagai keberanian; pembersihan mesin bergerak yang digambarkan adalah praktik berbahaya. Gunakan catatan ini untuk bertanya tentang keselamatan magang dan kerja paruh waktu masa kini dengan data yang dapat diverifikasi."
+  ],
+  "misconceptions": "Kekeliruan pertama ialah mengira Marx anti-mesin secara sederhana; catatan ini mengakui manfaat perlindungan dan daya produktif, yang dikritik adalah hubungan sosial pemakaiannya. Kedua, mengira statistik resmi otomatis netral; laporan inspektur, sensus, dan seruan pekerja mempunyai sudut pandang dan batas kategori masing-masing. Ketiga, menyamakan retorika budak kerja dengan perbudakan milik secara hukum. Keempat, membaca tabel ekspor sebagai bukti kemakmuran pekerja; Marx justru memasangkannya dengan penurunan upah dan emigrasi. Kelima, menganggap larangan mesin zaman alat tenun pita adalah model kebijakan masa kini tanpa menilai konteks dan akibatnya.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — teks dasar unit ini melalui MEW 23 pada sumber yang dinyatakan.",
+   "Reports of the Inspectors of Factories for the half year ending 31st October 1866, London, 1867 — dikutip Marx dalam catatan (190a) untuk kecelakaan mesin, bukan dibuka sebagai teks dasar tersendiri.",
+   "Census of England and Wales 1861, jilid II, London, 1863 — sumber statistik yang dirujuk Marx dalam catatan (217), bukan dibuka tersendiri untuk unit ini."
+  ]
+ },
+ "title_id": "Unit 41 — Bab 13, Catatan Kaki (190a)–(245): Kecelakaan Mesin, Persaingan Mesin–Kerja, Statistik, dan Ekspor",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 41",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 64 blok diambil verbatim dari berkas sumber unit proyek src-unit41.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah catatan kaki (190a)–(245) Bab 13 tanpa teks utama; unit berhenti sebelum subbab 8 pada unit berikutnya; seam dan pengelompokan catatan kaki mengikuti susunan sumber digital proyek, dengan penanda halaman/navigasi dibuang dan catatan kaki dalam urutan sumber digital akhir bab/bagian, sehingga penanda catatan dalam teks utama dan isi catatannya dapat terpisah tempat. Ejaan lama sumber, misalnya daß, muß, gesehn, Arteiter, dan pemenggalan kata dengan tanda hubung, dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam; rumus, tabel, angka, dan satuan dipertahankan utuh. Kolasi visual terhadap cetakan edisi ke-4 tahun 1890 dan edisi pertama 1867, keputusan normalisasi ejaan, dan pemeriksaan varian redaksi menjadi cek terbuka auditor. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan kalimat utuh dan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi; negasi, syarat, dan pengecualian dipertahankan.",
+  "Reports of Insp. of Factories, 31 October 1866, hlm. 9, 15–17: Sumber angka kecelakaan dan pembersihan mesin; dikutip Marx dari laporan inspektur.",
+  "Leonard Horner dalam Reports of Insp. of Fact., 31 Oct. 1855, hlm. 6/7: Kritik atas pabrikan yang meremehkan kehilangan jari.",
+  "Ricardo, l.c. hlm. 479 dan 469: Persaingan mesin–kerja dan pendapatan bersih; halaman menurut rujukan Marx.",
+  "A Prize Essay on Competition and Co-operation, London 1834, hlm. 29: Persaingan tenun tangan dan mesin ditopang bantuan paroki.",
+  "Sensus 1861, jilid II, London 1863: Statistik tambang, mesin, besi, pelaut, dan pelayan.",
+  "Seruan pekerja kapas musim semi 1863 dalam Reports of Insp. of Fact., 30 April 1863, hlm. 51–52: Nilai resmi vs nilai pasar ekspor dan emigrasi."
+ ]
+}

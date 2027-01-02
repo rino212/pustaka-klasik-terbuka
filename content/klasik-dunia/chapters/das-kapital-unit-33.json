@@ -1,0 +1,568 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx: 63 blok Jerman/Indonesia sejajar 1:1 (KAP-33.01–KAP-33.63); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-33-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-33",
+ "id_number": 33,
+ "number": 33,
+ "sort_order": 33,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, edisi yang disunting Friedrich Engels sesudah wafatnya Marx dan yang menjadi dasar teks Marx-Engels-Werke Band 23. Unit 33 memuat lima paragraf penutup Bab 12, Pembagian Kerja dan Manufaktur, tentang keluhan kekurangan disiplin, batas manufaktur, dan bengkel pembuat instrumen yang memproduksi mesin, lalu catatan kaki (26) sampai (81), termasuk (50a) dan (58a), yang dikelompokkan sesudah teks utama mengikuti urutan sumber digital. Dinyatakan terbuka bahwa sebagian besar unit adalah catatan kaki untuk penanda yang berada pada unit 31 dan 32, sehingga pembaca perlu membaca unit ini bersama dua unit sebelumnya; seam itu adalah akibat pengelompokan sumber proyek, bukan susunan cetakan halaman demi halaman. Tambahan Engels bertanda F. E. untuk edisi ke-3 dan ke-4 dipertahankan dan dibedakan dari teks Marx. Istilah dikunci antara lain Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Arbeitskraft = tenaga kerja, dan Produktionsmittel = alat produksi. Pagar kritis bacaan: ini klaim dan bahan Karl Marx dari abad ke-19 tentang masyarakat kapitalis awal industri; bedakan dari riset sejarah, ekonomi, dan sosiologi modern yang dapat mengoreksi data, istilah, dan generalisasinya. Unit ini dibaca sebagai teks klasik untuk memahami argumen dan zamannya, bukan sebagai ajakan politik masa kini. Sebutan tentang perbudakan, kolonialisme, kerja perempuan dan anak, kasta, gilda, serta agama dibaca dalam konteks kritis dan historisnya, termasuk bahasa zamannya yang kini terasa kasar, bukan untuk membenarkan penindasan itu. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+ "nav_label": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+ "toc_label": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+ "lessons_for_youth": [
+  "Catatan kaki adalah dapur bukti Marx, bukan hiasan yang boleh dilewatkan.",
+  "Tambahan Engels bertanda F. E. harus dibedakan dari teks Marx sendiri.",
+  "Bengkel pembuat instrumen adalah jembatan manufaktur menuju mesin.",
+  "Statistik dan laporan abad ke-19 harus diuji dengan riset modern, bukan ditelan sebagai data kini.",
+  "Penulis kuno menilai pembagian kerja dari nilai guna, ekonomi manufaktur dari nilai tukar."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-33",
+ "paragraphs": [
+  {
+   "id": "KAP-33.01",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "Durch die ganze Manufakturperiode läuft daher die Klage über den Disziplinmangel der Arbeiter.(85) Und hätten wir nicht die Zeugnisse gleichzeitiger Schriftsteller, die einfachen Tatsachen, daß es vom 16. Jahrhundert bis zur Epoche der großen Industrie dem Kapital mißlingt, sich der ganzen disponiblen Arbeitszeit der Manufakturarbeiter zu bemächtigen, daß die Manufakturen kurzlebig sind und mit der Ein- oder Auswandrung der Arbeiter ihren Sitz in dem einen Land verlassen und in dem andren aufschlagen, würden Bibliotheken sprechen. \"Ordnung muß auf die eine oder die andre Weise gestiftet werden\", ruft 1770 der wiederholt zitierte Verfasser des \"Essay on Trade and Commerce\". Ordnung, hallt es 66 Jahre später zurück aus dem Mund des Dr. Andrew Ure, \"Ordnung\" fehlte in der auf \"dem scholastischen Dogma der Arbeit\" beruhenden Manufaktur, und \"Arkwright schuf die Ordnung\".",
+   "indonesian": "Melalui seluruh periode manufaktur karena itu berjalan keluhan tentang kekurangan disiplin para pekerja.(85) Dan seandainya kita tidak memiliki kesaksian para penulis sezaman, fakta-fakta sederhana bahwa dari abad ke-16 sampai zaman industri besar kapital gagal menguasai seluruh waktu kerja pekerja manufaktur yang tersedia, bahwa manufaktur-manufaktur berumur pendek dan dengan imigrasi atau emigrasi para pekerja meninggalkan tempatnya di negeri yang satu dan mendirikannya di negeri yang lain, akan berbicara seperti perpustakaan. “Ketertiban harus didirikan dengan satu atau cara lain”, seru pada 1770 penulis “Essay on Trade and Commerce” yang berulang kali dikutip. Ketertiban, bergema 66 tahun kemudian dari mulut Dr. Andrew Ure, “ketertiban” tidak ada dalam manufaktur yang berlandaskan “dogma skolastik kerja”, dan “Arkwright menciptakan ketertiban”."
+  },
+  {
+   "id": "KAP-33.02",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "Zugleich konnte die Manufaktur die gesellschaftliche Produktion weder in ihrem ganzen Umfang ergreifen noch in ihrer Tiefe umwälzen. Sie gipfelte als ökonomisches Kunstwerk auf der breiten Grundlage des städtischen Handwerks und der ländlich häuslichen Industrie. Ihre eigne enge technische Basis trat auf einem gewissen Entwicklungsgrad mit den von ihr selbst geschaffnen Produktionsbedürfnissen in Widerspruch.",
+   "indonesian": "Sekaligus manufaktur tidak dapat menggenggam produksi sosial dalam seluruh luasnya maupun merevolusikannya dalam kedalamannya. Ia mencapai puncaknya sebagai karya seni ekonomi di atas dasar luas kerajinan tangan kota dan industri rumah tangga desa. Dasar teknisnya sendiri yang sempit pada tingkat perkembangan tertentu masuk ke dalam pertentangan dengan kebutuhan-kebutuhan produksi yang diciptakannya sendiri."
+  },
+  {
+   "id": "KAP-33.03",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "Eins ihrer vollendetsten Gebilde war die Werkstatt zur Produktion der Arbeitsinstrumente selbst, und namentlich auch der bereits angewandten komplizierteren mechanischen Apparate.",
+   "indonesian": "Salah satu bentukannya yang paling sempurna adalah bengkel kerja untuk produksi instrumen-instrumen kerja itu sendiri, dan terutama juga aparatus-aparatus mekanis yang lebih rumit yang sudah digunakan."
+  },
+  {
+   "id": "KAP-33.04",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "\"Ein solches Atelier\", sagt Ure, \"bot dem Auge die Teilung der Arbeit in ihren mannigfachen Abstufungen. Bohrer, Meißel, Drechselbank hatten jede ihre eignen Arbeiter, hierarchisch gegliedert nach dem Grad ihrer Geschicklichkeit.\"",
+   "indonesian": "“Sebuah atelier seperti itu”, kata Ure, “menawarkan kepada mata pembagian kerja dalam berbagai tingkatannya. Bor, pahat, bangku bubut masing-masing mempunyai pekerjanya sendiri, terbagi secara hierarkis menurut tingkat keterampilannya.”"
+  },
+  {
+   "id": "KAP-33.05",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "Dies Produkt der manufakturmäßigen Teilung der Arbeit produzierte seinerseits - Maschinen. Sie heben die handwerksmäßige Tätigkeit als das regelnde Prinzip der gesellschaftlichen Produktion auf. So wird einerseits der technische Grund der lebenslangen Annexation des Arbeiters an eine Teilfunktion weggeräumt. Andrerseits fallen die Schranken, welche dasselbe Prinzip der Herrschaft des Kapitals noch auferlegte.",
+   "indonesian": "Produk pembagian kerja manufaktur ini pada gilirannya memproduksi — mesin. Mesin mengangkat kegiatan kerajinan tangan sebagai prinsip pengatur produksi sosial. Dengan demikian di satu pihak dasar teknis aneksasi seumur hidup pekerja pada satu fungsi parsial disingkirkan. Di pihak lain jatuhlah batas-batas yang masih diletakkan prinsip yang sama pada kekuasaan kapital."
+  },
+  {
+   "id": "KAP-33.06",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(26) Um ein mehr modernes Beispiel dieser Bildungsart der Manufaktur anzuführen, folgendes Zitat. Die Seidenspinnerei und Weberei von Lyon und Nîmes \"ist ganz patriarchalisch; sie beschäftigt viele Frauen und Kinder, aber ohne sie zu übermüden oder zugrunde zu richten; sie läßt sie in ihren schönen Tälern der Drôme, des Var, der Isère und von Vaucluse, um dort Seidenraupen zu züchten, und ihre Kokons abzuwickeln; sie wird niemals zu einem regelrechten Fabrikbetrieb. Um trotzdem in so hohen Maße angewandt zu werden ... nimmt hier das Prinzip der Arbeitsteilung eine besondere Eigenart an. Es gibt zwar Hasplerinnen, Seidenzwirner, Färber, Kettenschlichter, ferner Weber; aber sie sind nicht in derselben Werkstatt vereinigt, nicht von demselben Meister abhängig; alle sind sie unabhängig.\" (A. Blanqui, \"Cours d'Écon. Industrielle\", Recueilli par A. Blaise, Paris 1838-1839, p. 79.) Seit Blanqui dies schrieb, sind die verschiednen unabhängigen Arbeiter zu Teil in Fabriken vereinigt worden. {Zur 4. Aufl. - Und seit Marx obiges schrieb, hat der Kraftstuhl sich in diesen Fabriken eingebürgert und verdrängt rasch den Handwebstuhl. Die Krefelder Seidenindustrie weiß ebenfalls ein Lied davon zu singen. - F. E.}",
+   "indonesian": "(26) Untuk mengemukakan contoh yang lebih modern cara pembentukan manufaktur ini, kutipan berikut. Pemintalan dan penenunan sutra Lyon dan Nîmes “sepenuhnya patriarkal; ia mempekerjakan banyak perempuan dan anak, tetapi tanpa melelahkan atau menghancurkan mereka; ia membiarkan mereka tinggal di lembah-lembah indah Drôme, Var, Isère, dan Vaucluse mereka, untuk memelihara ulat sutra di sana dan mengurai kepompongnya; ia tidak akan pernah menjadi usaha pabrik yang teratur. Untuk namun digunakan dalam ukuran yang begitu tinggi … prinsip pembagian kerja di sini mengambil kekhasan tertentu. Memang ada penggulung, pemilin sutra, pencelup, pengatur lungsin, lagi pula penenun; tetapi mereka tidak dipersatukan dalam bengkel kerja yang sama, tidak bergantung pada master yang sama; semuanya mandiri.” (A. Blanqui, “Cours d’Écon. Industrielle”, Recueilli par A. Blaise, Paris 1838–1839, hlm. 79.) Sejak Blanqui menulis ini, berbagai pekerja mandiri sebagian telah dipersatukan dalam pabrik-pabrik. {Untuk edisi ke-4. — Dan sejak Marx menulis hal di atas, alat tenun bertenaga telah menetap dalam pabrik-pabrik ini dan dengan cepat mendesak alat tenun tangan. Industri sutra Krefeld juga dapat menyanyikan lagu tentang itu. — F. E.}"
+  },
+  {
+   "id": "KAP-33.07",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(27) \"Je mehr eine Arbeit von großer Mannigfaltigkeit gegliedert und verschiedenen Teilarbeitern zugewiesen wird, um so mehr muß sie notwendigerweise besser und schneller ausgeführt werden, mit weniger Verlust an Zeit und Arbeit.\" (\"The Advantages of the East India Trade\", Lond. 1720, p. 71.)",
+   "indonesian": "(27) “Semakin suatu pekerjaan yang sangat beraneka ragam dibagi dan diserahkan kepada berbagai pekerja parsial, semakin perlu pekerjaan itu dilaksanakan lebih baik dan lebih cepat, dengan kehilangan waktu dan kerja yang lebih sedikit.” (“The Advantages of the East India Trade”, London 1720, hlm. 71.)"
+  },
+  {
+   "id": "KAP-33.08",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(28) \"Leicht von der Hand gehende Arbeit ist überlieferte Geschicklichkeit.\" (Th. Hodgskin, Popular Political Economy, p. 48.)",
+   "indonesian": "(28) “Kerja yang ringan di tangan adalah keterampilan yang diwariskan.” (Th. Hodgskin, Popular Political Economy, hlm. 48.)"
+  },
+  {
+   "id": "KAP-33.09",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(29) \"Auch die Künste sind ... in Ägypten zu dem gehörigen Grad von Vollkommenheit gediehn. Denn in diesem Lande allein dürfen die Handwerker durchaus nicht in die Geschäfte einer andren Bürgerklasse eingreifen, sondern bloß den nach dem Gesetz ihrem Stamme erblich zugehörigen Beruf treiben ... Bei andren Völkern findet man, daß die Gewerbsleute ihre Aufmerksamkeit auf zu viele Gegenstände verteilen ... Bald versuchen sie es mit dem Landbau, bald lassen sie sich in Handelsgeschäfte ein, bald befassen sie sich mit zwei oder drei Künsten zugleich. In Freistaaten laufen sie meist in die Volksversammlungen ... In Ägypten dagegen verfällt jeder Handwerker in schwere Strafen, wenn er sich in Staatsgeschäfte mischt oder mehrere Künste zugleich treibt. So kann nichts ihren Berufsfleiß stören ... Zudem, wie sie von ihren Vorfahren viele Regeln haben, sind sie eifrig darauf bedacht, noch neue Vorteile aufzufinden.\" (Diodorus Siculus: \"Historische Bibliothek\", I. I, c. 74.)",
+   "indonesian": "(29) “Juga kesenian telah … di Mesir mencapai tingkat kesempurnaan yang patut. Karena di negeri ini saja para pengrajin sama sekali tidak boleh mencampuri urusan kelas warga lain, melainkan hanya boleh menjalankan profesi yang menurut hukum secara turun-temurun termasuk sukunya … Pada bangsa-bangsa lain orang menemukan bahwa para pelaku mata pencaharian membagi perhatian mereka pada terlalu banyak objek … Kadang-kadang mereka mencoba pertanian, kadang-kadang mereka terlibat dalam urusan perdagangan, kadang-kadang mereka menyibukkan diri dengan dua atau tiga kesenian sekaligus. Di negara-negara bebas mereka kebanyakan berlari ke perkumpulan rakyat … Sebaliknya di Mesir setiap pengrajin jatuh ke dalam hukuman berat apabila ia mencampuri urusan negara atau menjalankan beberapa kesenian sekaligus. Dengan demikian tidak ada yang dapat mengganggu kerajinan profesinya … Lagi pula, karena mereka mempunyai banyak aturan dari nenek moyang mereka, mereka bersemangat menemukan keuntungan-keuntungan baru lagi.” (Diodorus Siculus: “Historische Bibliothek”, buku I, bab 74.)"
+  },
+  {
+   "id": "KAP-33.10",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(30) \"Historical and descriptive Account of Brit. India etc.\" By Hugh Murray, James Wilson etc., Edinburgh 1832, v. II, p. 449, 450. Der indische Webstuhl ist hochschäftig, d.h., die Kette ist vertikal aufgespannt.",
+   "indonesian": "(30) “Historical and descriptive Account of Brit. India etc.” Oleh Hugh Murray, James Wilson, dan sebagainya, Edinburgh 1832, jilid II, hlm. 449, 450. Alat tenun India berbingkai tinggi, yaitu lungsinnya direntangkan vertikal."
+  },
+  {
+   "id": "KAP-33.11",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(31) Darwin bemerkt in seinem epochemachenden Werk \"Über die Entstehung der Arten\" mit Bezug auf die natürlichen Organe der Pflanzen und Tiere: \"Solange ein und dasselbe Organ verschiedne Arbeiten zu verrichten hat, läßt sich ein Grund für seine Veränderlichkeit vielleicht darin finden, daß natürliche Züchtung jede kleine Abweichung der Form weniger sorgfältig erhält oder unterdrückt, als wenn dasselbe Organ nur zu einem besondren Zwecke allein bestimmt wäre. So mögen Messer, welche allerlei Dinge zu schneiden bestimmt sind, im ganzen so ziemlich von einerlei Form sein, während ein nur zu einerlei Gebrauch bestimmtes Werkzeug für jeden andren Gebrauch auch eine andre Form haben muß.\"",
+   "indonesian": "(31) Darwin mengemukakan dalam karyanya yang membuka zaman, “Über die Entstehung der Arten”, sehubungan dengan organ-organ alami tumbuhan dan hewan: “Selama satu organ yang sama harus melaksanakan berbagai pekerjaan, alasan untuk variabilitasnya barangkali dapat ditemukan dalam hal seleksi alam mempertahankan atau menindas setiap penyimpangan kecil bentuk dengan kurang hati-hati daripada apabila organ yang sama hanya ditentukan untuk satu tujuan khusus saja. Demikian pisau yang ditentukan untuk memotong bermacam-macam benda secara keseluruhan boleh kira-kira berbentuk sama, sedangkan perkakas yang hanya ditentukan untuk satu penggunaan harus mempunyai bentuk lain pula untuk setiap penggunaan lain.”"
+  },
+  {
+   "id": "KAP-33.12",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(32) Genf hat im Jahr 1854 80.000 Uhren produziert, noch nicht ein Fünfteil der Uhrenproduktion des Kantons Neuchâtel. Chaux-de-Fonds, das man als eine einzige Uhrenmanufaktur betrachten kann, liefert allein jährlich doppelt soviel als Genf. Von 1850-1861 lieferte Genf 720.000 Uhren. Siehe \"Report from Geneva on the Watch Trade\" in \"Reports by H. M.'s Secretaries of Embassy and Legation on the Manufactures, Commerce etc.\", Nr. 6, 1863. Wenn die Zusammenhangslosigkeit der Prozesse, worin die Produktion nur zusammengesetzter Machwerke zerfällt, an und für sich die Verwandlung solcher Manufakturen in den Maschinenbetrieb der großen Industrie sehr erschwert, kommen bei der Uhr noch zwei andre Hindernisse hinzu, die Kleinheit und Delikatesse ihrer Elemente und ihr Luxuscharakter, daher ihre Varietät, so daß z.B. in den besten Londoner Häusern das ganze Jahr hindurch kaum ein Dutzend Uhren gemacht werden, die sich ähnlich sehn. Die Uhrenfabrik von Vacheron & Constantin, die mit Erfolg Maschinerie anwendet, liefert auch höchstens 3-4 verschiedne Varietäten von Größe und Form.",
+   "indonesian": "(32) Jenewa pada tahun 1854 telah memproduksi 80.000 jam, belum seperlima produksi jam kanton Neuchâtel. Chaux-de-Fonds, yang dapat dipandang sebagai satu manufaktur jam, sendirian menyerahkan setiap tahun dua kali sebanyak Jenewa. Dari 1850–1861 Jenewa menyerahkan 720.000 jam. Lihat “Report from Geneva on the Watch Trade” dalam “Reports by H. M.’s Secretaries of Embassy and Legation on the Manufactures, Commerce etc.”, No. 6, 1863. Apabila ketidakterhubungan proses-proses, tempat produksi hasil karya yang hanya tersusun terurai, dengan sendirinya sangat menyulitkan pengubahan manufaktur seperti itu menjadi usaha mesin industri besar, pada jam ditambah dua rintangan lain, kecil dan halusnya unsur-unsurnya serta sifat mewahnya, karena itu varietasnya, sehingga misalnya di rumah-rumah terbaik London sepanjang tahun hampir tidak dibuat selusin jam yang tampak serupa. Pabrik jam Vacheron & Constantin, yang dengan berhasil menggunakan mesin-mesin, juga menyerahkan paling banyak 3–4 varietas besar dan bentuk yang berbeda-beda."
+  },
+  {
+   "id": "KAP-33.13",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(33) In der Uhrmacherei, diesem klassischen Beispiel der heterogenen Manufaktur, kann man sehr genau die oben erwähnte aus der Zersetzung der handwerksmäßigen Tätigkeit entspringende Differenzierung und Spezialisierung der Arbeitsinstrumente studieren.",
+   "indonesian": "(33) Dalam pembuatan jam, contoh klasik manufaktur heterogen ini, orang dapat mempelajari dengan sangat tepat diferensiasi dan spesialisasi instrumen-instrumen kerja yang telah dikemukakan di atas dan muncul dari penguraian kegiatan kerajinan tangan."
+  },
+  {
+   "id": "KAP-33.14",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(34) \"Wenn die Menschen so dicht nebeneinander arbeiten, muß der Transport notwendigerweise geringer sein.\" (\"The Advantages of the East India Trade\", p. 106.)",
+   "indonesian": "(34) “Apabila manusia bekerja begitu rapat berdampingan, pengangkutan secara perlu harus lebih sedikit.” (“The Advantages of the East India Trade”, hlm. 106.)"
+  },
+  {
+   "id": "KAP-33.15",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(35) \"Die Vereinzelung der verschiedenen Produktionsstufen in der Manufaktur, die aus der Verwendung von Handarbeit folgt, erhöht die Produktionskosten ungeheuer, wobei der Verlust in der Hauptsache durch die bloße Beförderung von einem Arbeitsprozeß zum anderen entsteht.\" (\"The Industry of Nations\", Lond. 1855, part II, p. 200.)",
+   "indonesian": "(35) “Isolasi berbagai stadium produksi dalam manufaktur, yang mengikuti penggunaan kerja tangan, menaikkan biaya produksi secara luar biasa, dengan kerugian terutama muncul melalui pengangkutan semata-mata dari satu proses kerja ke proses lain.” (“The Industry of Nations”, London 1855, bagian II, hlm. 200.)"
+  },
+  {
+   "id": "KAP-33.16",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(36) \"Sie\" (die Teilung der Arbeit) \"verursacht auch eine Zeitersparnis, indem sie die Arbeit in ihre verschiedenen Zweige zerlegt, die alle im gleichen Augenblick ausgeführt werden können ... Durch die gleichzeitige Durchführung all der verschiedenen Arbeitsprozesse, die ein einzelner getrennt hätte ausführen müssen, wird es z.B. möglich, eine Menge Nadeln in derselben Zeit fertigzustellen, in der eine einzelne Nadel sonst nur abgeschnitten oder zugespitzt worden wäre.\" (Dugald Stewart, l.c.p. 319.)",
+   "indonesian": "(36) “Ia” (pembagian kerja) “juga menyebabkan penghematan waktu dengan menguraikan kerja ke dalam berbagai cabangnya, yang semuanya dapat dilaksanakan pada saat yang sama … Melalui pelaksanaan serempak semua berbagai proses kerja yang harus dilaksanakan seorang perorangan secara terpisah, menjadi mungkin, misalnya, menyelesaikan sejumlah jarum dalam waktu yang sama tempat sebatang jarum tunggal selain itu hanya akan dipotong atau diruncingkan.” (Dugald Stewart, l.c. hlm. 319.)"
+  },
+  {
+   "id": "KAP-33.17",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(37) \"Je mannigfaltiger die Spezialarbeiter in jeder Manufaktur, ... um so ordentlicher und regelmäßiger ist jede Arbeit; diese muß notwendig in weniger Zeit getan werden, und die Arbeit muß sich vermindern.\" (\"The Advantages etc.\", p. 68.)",
+   "indonesian": "(37) “Semakin beraneka ragam pekerja spesialis dalam setiap manufaktur, … semakin tertib dan teratur setiap pekerjaan; pekerjaan ini secara perlu harus dikerjakan dalam waktu yang lebih sedikit, dan kerja harus berkurang.” (“The Advantages etc.”, hlm. 68.)"
+  },
+  {
+   "id": "KAP-33.18",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(38) Indes erreicht der manufakturmäßige Betrieb dies Resultat in vielen Zweigen nur unvollkommen, weil er die allgemeinen chemischen und physikalischen Bedingungen des Produktionsprozesses nicht mit Sicherheit zu kontrollieren weiß.",
+   "indonesian": "(38) Namun usaha manufaktur dalam banyak cabang hanya mencapai hasil ini secara tidak sempurna, karena ia tidak tahu mengontrol syarat-syarat kimiawi dan fisik umum proses produksi dengan kepastian."
+  },
+  {
+   "id": "KAP-33.19",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(39) \"Wenn die Erfahrung, je nach der besondren Natur der Produkte jeder Manufaktur, sowohl die vorteilhafteste Art, die Fabrikation in Teiloperationen zu spalten, als auch die für sie nötige Arbeiterzahl kennen gelehrt hat, werden alle Etablissements, die kein exaktes Multipel dieser Zahl anwenden, mit mehr Kosten fabrizieren ... Dies ist eine der Ursachen der kolossalen Ausdehnung industrieller Etablissements.\" (Ch. Babbage, \"On the Economy of Machinery\", Lond. 1832, ch. XXI, p. 172, 173.)",
+   "indonesian": "(39) “Apabila pengalaman, menurut sifat khusus produk setiap manufaktur, telah mengajarkan baik cara paling menguntungkan untuk memecah fabrikasi ke dalam operasi-operasi parsial maupun bilangan pekerja yang perlu untuknya, semua perusahaan yang tidak menggunakan kelipatan tepat bilangan ini akan berfabrikasi dengan biaya lebih banyak … Inilah salah satu sebab luas kolosal perusahaan-perusahaan industri.” (Ch. Babbage, “On the Economy of Machinery”, London 1832, bab XXI, hlm. 172, 173.)"
+  },
+  {
+   "id": "KAP-33.20",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(40) In England ist der Schmelzofen getrennt vom Glasofen, an dem das Glas verarbeitet wird, in Belgien z.B. dient derselbe Ofen zu beiden Prozessen.",
+   "indonesian": "(40) Di Inggris tungku lebur terpisah dari tungku kaca tempat kaca diolah; di Belgia, misalnya, tungku yang sama melayani kedua proses."
+  },
+  {
+   "id": "KAP-33.21",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(41) Man kann dies unter andren ersehn aus W. Petty, John Bellers, Andrew Yarranton, \"The Advantages of the East-India Trade\" und J. Vanderlint.",
+   "indonesian": "(41) Hal ini antara lain dapat dilihat dari W. Petty, John Bellers, Andrew Yarranton, “The Advantages of the East-India Trade”, dan J. Vanderlint."
+  },
+  {
+   "id": "KAP-33.22",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(42) Noch gegen Ende des 16. Jahrhunderts bedient sich Frankreich der Mörser und Siebe zum Pochen und Waschen der Erze.",
+   "indonesian": "(42) Masih menjelang akhir abad ke-16 Prancis menggunakan lumpang dan ayakan untuk menumbuk dan mencuci bijih."
+  },
+  {
+   "id": "KAP-33.23",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(43) Die ganze Entwicklungsgeschichte der Maschinerie läßt sich verfolgen an der Geschichte der Getreidemühlen. Die Fabrik heißt im Englischen immer noch mill. In deutschen technologischen Schriften aus den ersten Dezennien des 19. Jahrhunderts findet man noch den Ausdruck Mühle nicht nur für alle mit Naturkräften getriebene Maschinerie, sondern selbst für alle Manufakturen, die maschinenartige Apparate anwenden.",
+   "indonesian": "(43) Seluruh sejarah perkembangan mesin-mesin dapat diikuti pada sejarah penggilingan gandum. Pabrik dalam bahasa Inggris masih selalu disebut mill. Dalam tulisan-tulisan teknologi Jerman dari dasawarsa-dasawarsa pertama abad ke-19 orang masih menemukan ungkapan Mühle bukan hanya untuk semua mesin-mesin yang digerakkan kekuatan alam, melainkan bahkan untuk semua manufaktur yang menggunakan aparatus bersifat mesin."
+  },
+  {
+   "id": "KAP-33.24",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(44) Wie man aus dem Vierten Buch dieser Schrift näher sehn wird, hat A. Smith keinen einzigen neuen Satz über die Teilung der Arbeit aufgestellt. Was ihn aber als den zusammenfassenden politischen Ökonomen der Manufakturperiode charakterisiert, ist der Akzent, den er auf die Teilung der Arbeiter legt. Die untergeordnete Rolle, die er der Maschinerie anweist, rief im Beginn der großen Industrie Lauderdales, in einer weiterentwickelten Epoche Ures Polemik hervor. A. Smith verwechselt auch die Differenzierung der Instrumente, wobei die Teilarbeiter der Manufaktur selbst sehr tätig waren, mit der Maschinenerfindung. Es sind nicht die Manufakturarbeiter, sondern Gelehrte, Handwerker, selbst Bauern (Brindley) usw., die hier eine Rolle spielen.",
+   "indonesian": "(44) Sebagaimana akan dilihat lebih dekat dari Buku Keempat tulisan ini, A. Smith tidak mengemukakan satu pun dalil baru tentang pembagian kerja. Akan tetapi yang mencirikannya sebagai ekonom politik peringkas periode manufaktur adalah tekanan yang diletakkannya pada pembagian para pekerja. Peran bawahan yang diberikannya kepada mesin-mesin menimbulkan pada awal industri besar polemik Lauderdale, pada zaman yang lebih berkembang polemik Ure. A. Smith juga mencampuradukkan diferensiasi instrumen, yang padanya para pekerja parsial manufaktur sendiri sangat aktif, dengan penemuan mesin. Bukan pekerja manufaktur, melainkan sarjana, pengrajin, bahkan petani (Brindley), dan sebagainya, yang di sini memainkan peran."
+  },
+  {
+   "id": "KAP-33.25",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(45) \"Indem man das Machwerk in mehrere verschiedne Operationen teilt, deren jede verschiedne Grade von Gewandtheit und Kraft erheischt, kann der Manufakturherr sich genau das jeder Operation entsprechende Quantum von Kraft und Gewandtheit verschaffen. Wäre dagegen das ganze Werk von einem Arbeiter zu verrichten, so müßte dasselbe Individuum genug Gewandtheit für die delikatesten und genug Kraft für die mühseligsten Operationen besitzen.\" (Ch. Babbage, l.c., ch. XIX.)",
+   "indonesian": "(45) “Dengan membagi hasil karya ke dalam beberapa operasi yang berbeda-beda, yang masing-masing menuntut tingkat keluwesan dan kekuatan yang berbeda-beda, tuan manufaktur dapat memperoleh untuk dirinya secara tepat kuantum kekuatan dan keluwesan yang bersesuaian dengan setiap operasi. Sebaliknya, seandainya seluruh karya harus dilaksanakan seorang pekerja, individu yang sama harus memiliki cukup keluwesan untuk operasi yang paling halus dan cukup kekuatan untuk operasi yang paling melelahkan.” (Ch. Babbage, l.c., bab XIX.)"
+  },
+  {
+   "id": "KAP-33.26",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(46) Z.B. einseitige Muskelentwicklung, Knochenverkrümmung usw.",
+   "indonesian": "(46) Misalnya perkembangan otot yang berat sebelah, pembengkokan tulang, dan sebagainya."
+  },
+  {
+   "id": "KAP-33.27",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(47) Sehr richtig antwortet Herr Wm. Marschall, der general manager einer Glasmanufakter, auf die Frage des Untersuchungskommissärs, wie die Arbeitsamkeit unter den beschäftigten Jungen aufrechterhalten werde: \"Sie können ihre Arbeit gar nicht vernachlässigen; haben sie erst einmal zu arbeiten begonnen, so müssen sie auch weitermachen; sie sind gradeso wie Teile einer Maschine.\" (\"Child. Empl. Comm., Fourth Report\", 1865, p. 247.)",
+   "indonesian": "(47) Sangat tepat Tuan Wm. Marschall, general manager sebuah manufaktur kaca, menjawab pertanyaan komisaris penyelidikan, bagaimana kerajinan di antara anak-anak lelaki yang dipekerjakan dipertahankan: “Mereka sama sekali tidak dapat mengabaikan pekerjaan mereka; sekali mereka mulai bekerja, mereka juga harus meneruskannya; mereka persis seperti bagian-bagian sebuah mesin.” (“Child. Empl. Comm., Fourth Report”, 1865, hlm. 247.)"
+  },
+  {
+   "id": "KAP-33.28",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(48) Dr. Ure in seiner Apotheose der großen Industrie fühlt die eigentümlichen Charaktere der Manufaktur schärfer heraus als frühere Ökonomen, die nicht sein polemisches Interesse hatten, und selbst als seine Zeitgenossen, z.B. Babbage, der ihm zwar überlegen ist als Mathematiker und Mechaniker, aber dennoch die große Industrie eigentlich nur vom Standpunkt der Manufaktur auffaßt. Ure bemerkt: \"Die Aneignung der Arbeiter an jede Sonderoperation bildet das Wesen der Verteilung der Arbeiten.\" Andrerseits bezeichnet er diese Verteilung als \"Anpassung der Arbeiten an die verschiednen individuellen Fähigkeiten\" und charakterisiert endlich das ganze Manufaktursystem als \"ein System von Gradationen nach dem Rang der Geschicklichkeit\", als \"eine Teilung der Arbeit nach den verschiednen Graden des Geschicks\" usw. (Ure, \"Philos. of Manuf.\", p. 19-23 passim.)",
+   "indonesian": "(48) Dr. Ure dalam apoteosisnya atas industri besar merasakan sifat-sifat khas manufaktur lebih tajam daripada ekonom-ekonom terdahulu, yang tidak mempunyai kepentingan polemisnya, dan bahkan daripada orang-orang sezamannya, misalnya Babbage, yang memang unggul atasnya sebagai matematikawan dan mekanikawan, tetapi namun memandang industri besar sesungguhnya hanya dari sudut pandang manufaktur. Ure mengemukakan: “Penyerahan para pekerja kepada setiap operasi khusus membentuk hakikat pembagian pekerjaan-pekerjaan.” Di pihak lain ia menyebut pembagian ini “penyesuaian pekerjaan-pekerjaan dengan berbagai kemampuan individual” dan akhirnya mencirikan seluruh sistem manufaktur sebagai “suatu sistem gradasi menurut pangkat keterampilan”, sebagai “suatu pembagian kerja menurut berbagai tingkat keterampilan”, dan sebagainya. (Ure, “Philos. of Manuf.”, hlm. 19–23 passim.)"
+  },
+  {
+   "id": "KAP-33.29",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(49) \"Jeder Handwerker, der ... instand gesetzt wurde, sich durch die Praxis in einer Einzelverrichtung zu vervollkommnen ... wurde ein billigerer Arbeiter.\" (Ure, l.c.p. 19.)",
+   "indonesian": "(49) “Setiap pengrajin yang … dimungkinkan menyempurnakan diri melalui praktik dalam satu pelaksanaan perorangan … menjadi pekerja yang lebih murah.” (Ure, l.c. hlm. 19.)"
+  },
+  {
+   "id": "KAP-33.30",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(50) \"Die Teilung der Arbeit geht von der Trennung der verschidenartigsten Professionen fort bis zu jener Teilung, wo mehrere Arbeiter sich in die Anfertigung eines und desselben Produkts teilen, wie in der Manufaktur.\" (Storch, \"Cours d'Écon. Pol.\", Pariser Ausgabe, t. I, p. 173.) \"Wir begegnen bei den Völkern, die eine gewisse Stufe der Zivilisation erreicht haben, drei Arten von Arbeitsteilung: die erste, die wir die allgemeine nennen, führt die Scheidung der Produzenten in Landwirte, Gewerbetreibende und Kaufleute herbei, sie entspricht den drei Hauptzweigen der nationalen Arbeit; die zweite, die man die besondere nennen könnte, ist die Teilung jedes Arbeitszweigs in Arten ... die dritte Arbeitsteilung endlich, die man als Teilung der Arbeitsverrichtung oder als Arbeitsteilung im eigentlichen Sinne bezeichnen sollte, ist diejenige, die sich in den einzelnen Handwerken und Berufen herausbildet ... und in den meisten Manufakturen und Werkstätten Fuß faßt.\" (Skarbek, l.c.p. 84, 85.)",
+   "indonesian": "(50) “Pembagian kerja berjalan maju dari pemisahan profesi-profesi yang paling berbeda-beda sampai pembagian tempat beberapa pekerja berbagi dalam pembuatan satu produk yang sama, seperti dalam manufaktur.” (Storch, “Cours d’Écon. Pol.”, edisi Paris, jilid I, hlm. 173.) “Kita menjumpai pada bangsa-bangsa yang telah mencapai tingkat peradaban tertentu tiga jenis pembagian kerja: jenis pertama, yang kita sebut umum, menimbulkan pemisahan para produsen menjadi petani, pelaku mata pencaharian, dan pedagang; ia bersesuaian dengan tiga cabang pokok kerja nasional; jenis kedua, yang dapat disebut khusus, adalah pembagian setiap cabang kerja menjadi jenis-jenis … jenis pembagian kerja ketiga akhirnya, yang harus disebut pembagian pelaksanaan kerja atau pembagian kerja dalam arti sebenarnya, adalah yang terbentuk dalam kerajinan tangan dan profesi perorangan … dan memperoleh pijakan dalam kebanyakan manufaktur dan bengkel kerja.” (Skarbek, l.c. hlm. 84, 85.)"
+  },
+  {
+   "id": "KAP-33.31",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(50a) {Note zur 3. Aufl. - Spätere sehr gründliche Studien der menschlichen Urzustände führten den Verfasser zum Ergebnis, daß ursprünglich nicht die Familie sich zum Stamm ausgebildet, sondern umgekehrt, der Stamm die ursprüngliche naturwüchsige Form der auf Blutsverwandtschaft beruhenden menschlichen Vergesellschaftung war, so daß aus der beginnenden Auflösung der Stammesbande erst später die vielfach verschiednen Formen der Familie sich entwickelten. - F. E.}",
+   "indonesian": "(50a) {Catatan untuk edisi ke-3. — Studi-studi kemudian yang sangat teliti tentang keadaan asal manusia membawa pengarang kepada hasil bahwa pada mulanya bukan keluarga membentuk diri menjadi suku, melainkan sebaliknya, suku adalah bentuk asal yang tumbuh secara alami dari pergaulan manusia yang berlandaskan hubungan darah, sehingga dari pembubaran ikatan suku yang mulai barulah kemudian berkembang berbagai bentuk keluarga. — F. E.}"
+  },
+  {
+   "id": "KAP-33.32",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(51) Sir James Steuart hat diesen Punkt am besten behandelt. Wie wenig sein Werk, welches 10 Jahres vor dem \"Wealth of Nations\" erschien, heutzutage bekannt ist, sieht man u.a. daraus, daß die Bewundrer des Malthus nicht einmal wissen, daß dieser in der ersten Ausgabe seiner Schrift über die \"Population\", vom rein deklamatorischen Teil abgesehn, neben den Pfaffen Wallace und Townsend fast nur den Steuart abschreibt.",
+   "indonesian": "(51) Sir James Steuart telah memperlakukan titik ini dengan paling baik. Betapa sedikit karyanya, yang terbit 10 tahun sebelum “Wealth of Nations”, kini dikenal, terlihat antara lain dari hal para pengagum Malthus bahkan tidak tahu bahwa orang ini dalam edisi pertama tulisannya tentang “Population”, selain bagian yang murni deklamatoris, di samping para pendeta Wallace dan Townsend hampir hanya menyalin Steuart."
+  },
+  {
+   "id": "KAP-33.33",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(52) \"Es gibt eine gewisse Bevölkerungsdichte, die zweckdienlich ist, sowohl für den gesellschaftlichen Verkehr als auch für jenes Zusammenwirken der Kräfte, durch das der Ertrag der Arbeit gesteigert wird.\" (James Mill, l.c.p. 50.) \"Wenn die Zahl der Arbeiter wächst, steigt die Produktivkraft der Gesellschaft im gleichen Verhältnis zu diesem Wachstum, multipliziert mit der Wirkung der Arbeitsteilung.\" (Th. Hodgskin, l.c.p. 120.)",
+   "indonesian": "(52) “Ada kepadatan penduduk tertentu yang berguna, baik untuk pergaulan sosial maupun untuk kerja sama kekuatan-kekuatan yang melaluinya hasil kerja ditingkatkan.” (James Mill, l.c. hlm. 50.) “Apabila bilangan pekerja bertumbuh, daya produktif masyarakat naik dalam perbandingan yang sama dengan pertumbuhan ini, dikalikan pengaruh pembagian kerja.” (Th. Hodgskin, l.c. hlm. 120.)"
+  },
+  {
+   "id": "KAP-33.34",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(53) Infolge der großen Baumwollnachfrage seit 1861 wurde in einigen sonst zahlreich bevölkerten Distrikten Ostindiens die Baumwollproduktion auf Kosten der Reisproduktion ausgedehnt. Es entstand daher partielle Hungersnot, weil wegen mangelnder Kommunikationsmittel und daher mangelnden physischen Zusammenhangs der Reisausfall in einem Distrikt nicht durch Zufuhr aus andren Distrikten ausgeglichen werden konnte.",
+   "indonesian": "(53) Akibat permintaan kapas besar sejak 1861, di beberapa distrik India Timur yang selain itu berpenduduk banyak produksi kapas diperluas dengan mengorbankan produksi beras. Karena itu timbul kelaparan parsial, karena akibat kekurangan sarana komunikasi dan karena itu kekurangan hubungan fisik, kekurangan beras di satu distrik tidak dapat diseimbangkan oleh pasokan dari distrik-distrik lain."
+  },
+  {
+   "id": "KAP-33.35",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(54) So bildete die Fabrikation der Weberschiffchen schon während des 17. Jahrhunderts einen besondren Industriezweig in Holland.",
+   "indonesian": "(54) Demikian fabrikasi sekoci penenun sudah selama abad ke-17 membentuk cabang industri khusus di Belanda."
+  },
+  {
+   "id": "KAP-33.36",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(55) \"Ist nicht die Wollmanufaktur Englands in verschiedene Teile oder Zweige geschieden, die sich an besonderen Orten festgesetzt haben, wo sie allein oder hauptsächlich hergestellt werden; feine Tuche in Somersetshire, grobe in Yorkshire, doppelbreite in Exeter, Seide in Sudbury, Krepps in Norwich, Halbwollstoffe in Kendal, Decken in Whitney usw.!\" (Berkeley, \"The Qerist\", 1750, § 520.)",
+   "indonesian": "(55) “Bukankah manufaktur wol Inggris terbagi ke dalam berbagai bagian atau cabang yang menetap di tempat-tempat khusus tempat bagian-bagian itu dibuat sendirian atau terutama; kain halus di Somersetshire, kain kasar di Yorkshire, kain lebar ganda di Exeter, sutra di Sudbury, krep di Norwich, bahan setengah wol di Kendal, selimut di Whitney, dan sebagainya!” (Berkeley, “The Qerist”, 1750, § 520.)"
+  },
+  {
+   "id": "KAP-33.37",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(56) A. Ferguson, \"History of Civil Society\", Edinb. 1767, part IV, sect. II, p. 285.",
+   "indonesian": "(56) A. Ferguson, “History of Civil Society”, Edinburgh 1767, bagian IV, seksi II, hlm. 285."
+  },
+  {
+   "id": "KAP-33.38",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(57) In den eigentlichen Manufakturen, sagt er, scheint die Teilung der Arbeit größer, weil \"die in jedem einzelnen Arbeitszweig Beschäftigten oft in einem Arbeitshaus zusammen sein und vom Beobachter mit einem Blick übersehen werden können. In jenen großen Manufakturen (!) dagegen, welche dazu bestimmt sind, die Hauptbedürfnisse der großen Masse der Bevölkerung zu befriedigen, sind in jedem einzelnen Arbeitszweig so viele Arbeiter beschäftigt, daß man sie unmöglich in einem Arbeitshaus zusammenbringen kann ... die Teilung ist nicht annähernd so offensichtlich.\" (A. Smith, \"Wealth of Nations\", b. I, ch. I.) Der berühmte Passus in demselben Kapitel, der mit den Worten beginnt: \"Man betrachte die Habe des gewöhnlichsten Handwerkers oder Tagelöhners in einem zivilisierten und blühenden Lande usw.\" und dann weiter ausmalt, wie zahllos mannigfaltige Gewerbe zur Befriedigung der Bedürfnisse eines gewöhnlichen Arbeiters zusammenwirken, ist ziemlich wörtlich kopiert aus B. de Mandevilles Remarks zu seiner \"Fable of the Bees, or, Privte Vices, Publick Benefits.\" (Erste Ausgabe ohne Remarks 1705, mit den Remarks 1714.)",
+   "indonesian": "(57) Dalam manufaktur yang sebenarnya, katanya, pembagian kerja tampak lebih besar, karena “orang-orang yang dipekerjakan dalam setiap cabang kerja perorangan sering dapat berada bersama dalam satu rumah kerja dan diawasi pengamat dengan satu pandangan. Sebaliknya dalam manufaktur-manufaktur besar itu (!) yang ditentukan untuk memenuhi kebutuhan pokok massa besar penduduk, dalam setiap cabang kerja perorangan begitu banyak pekerja dipekerjakan sehingga mustahil membawa mereka bersama dalam satu rumah kerja … pembagiannya tidak mendekati begitu tampak.” (A. Smith, “Wealth of Nations”, buku I, bab I.) Passus terkenal dalam bab yang sama, yang mulai dengan kata-kata: “Perhatikanlah milik pengrajin atau buruh harian yang paling biasa di sebuah negeri yang beradab dan makmur, dan sebagainya”, dan kemudian melukiskan lebih lanjut betapa tak terhitung beraneka ragam mata pencaharian bekerja sama untuk memenuhi kebutuhan seorang pekerja biasa, cukup harfiah disalin dari Remarks B. de Mandeville atas “Fable of the Bees, or, Privte Vices, Publick Benefits”-nya. (Edisi pertama tanpa Remarks 1705, dengan Remarks 1714.)"
+  },
+  {
+   "id": "KAP-33.39",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(58) \"Es gibt aber nichts mehr, was man als den natürlichen Lohn der Arbeit eines einzelnen bezeichnen könnte. Jeder Arbeiter erzeugt nur einen Teil eines Ganzen, und da jeder Teil für sich allein ohne Wert oder Nutzen ist, gibt es nichts, was der Arbeiter nehmen und wovon er sagen könnte: Das ist mein Erzeugnis, das will ich für mich behalten.\" (\"Labour defended against the claims of Capital\", Lond. 1825, p. 25.) Der Verfasser dieser vorzüglichen Schrift ist der früher zitierte Th. Hodgskin.",
+   "indonesian": "(58) “Akan tetapi tidak ada lagi yang dapat disebut upah alami kerja seorang perorangan. Setiap pekerja menghasilkan hanya satu bagian suatu keseluruhan, dan karena setiap bagian untuk dirinya sendiri tanpa nilai atau guna, tidak ada yang dapat diambil pekerja dan tentangnya ia dapat mengatakan: Ini hasilku, ini ingin kusimpan untuk diriku.” (“Labour defended against the claims of Capital”, London 1825, hlm. 25.) Pengarang tulisan yang unggul ini adalah Th. Hodgskin yang dikutip sebelumnya."
+  },
+  {
+   "id": "KAP-33.40",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(58a) Note zur 2. Ausgabe. Dieser Unterschied zwischen gesellschaftlicher und manufakturmäßiger Teilung der Arbeit wurde den Yankees praktisch illustriert. Eine der während des Bürgerkriegs zu Washington neu ausgeheckten Steuern war die Akzise von 6% auf \"alle industriellen Produkte\". Frage: Was ist ein industrielles Produkt? Antwort des Gesetzgebers: Ein Ding ist produziert, \"wenn es gemacht ist\" (when it is made), und es ist gemacht, wenn für den Verkauf fertig. Nun ein Beispiel aus vielen. Manufakturen zu New York und Philadelphia hatten früher Regenschirme mit allem Zubehör \"gemacht\". Da ein Regenschirm aber ein Mixtum compositum ganz heterogener Bestandteile, wurden letztre nach und nach zu Machwerken unabhängig voneinander und an verschiednen Orten betriebner Geschäftszweige. Ihre Teilprodukte gingen nun als selbständige Waren ein in die Regenschirm-Manufaktur, welche sie nur noch in ein Ganzes zusammensetzt. Die Yankees haben derartige Artikel \"assembled articles\" (versammelte Artikel) getauft, was sie namentlich verdienten als Sammelplätze von Steuern. So \"versammelte\" der Regenschirm erstens 6% Akzise auf den Preis jedes seiner Elemente und hinwiederum 6% auf seinen eignen Gesamtpreis.",
+   "indonesian": "(58a) Catatan untuk edisi ke-2. Perbedaan antara pembagian kerja sosial dan manufaktur ini diilustrasikan secara praktis kepada orang Yankee. Salah satu pajak yang selama Perang Saudara baru diciptakan di Washington adalah cukai 6% atas “semua produk industri”. Pertanyaan: Apakah produk industri itu? Jawaban pembuat undang-undang: Suatu benda diproduksi “apabila ia dibuat” (when it is made), dan ia dibuat apabila siap untuk dijual. Kini satu contoh dari banyak. Manufaktur-manufaktur di New York dan Philadelphia sebelumnya telah “membuat” payung dengan semua perlengkapannya. Akan tetapi, karena payung adalah Mixtum compositum [campuran tersusun] unsur-unsur yang sama sekali heterogen, unsur-unsur itu lambat laun menjadi hasil karya cabang-cabang usaha yang dijalankan secara mandiri satu dari yang lain dan di tempat-tempat yang berbeda-beda. Produk-produk parsialnya kini masuk sebagai komoditas mandiri ke dalam manufaktur payung, yang hanya lagi menyusunnya menjadi suatu keseluruhan. Orang Yankee telah membaptis artikel-artikel seperti itu “assembled articles” (artikel yang dikumpulkan), yang terutama pantas mereka terima sebagai tempat pengumpulan pajak. Demikian payung “mengumpulkan” pertama-tama cukai 6% atas harga setiap unsurnya dan lagi 6% atas harga keseluruhannya sendiri."
+  },
+  {
+   "id": "KAP-33.41",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(59) \"Man kann als allgemeine Regel aufstellen: Je weniger die Autorität der Teilung der Arbeit innerhalb der Gesellschaft vorsteht, desto mehr entwickelt sich die Arbeitsteilung im Innern der Werkstatt und um so mehr ist sie der Autorität eines einzelnen unterworfen. Danach steht die Autorität in der Werkstatt und die in der Gesellschaft, in bezug auf die Arbeitsteilung, im umgekehrten Verhältnis zueinander.\" (Karl Marx, l.c.p. 130, 131.)",
+   "indonesian": "(59) “Orang dapat mengemukakan sebagai aturan umum: Semakin sedikit otoritas memimpin pembagian kerja di dalam masyarakat, semakin berkembang pembagian kerja di dalam bengkel kerja dan semakin ia tunduk pada otoritas seorang perorangan. Menurut itu otoritas dalam bengkel kerja dan otoritas dalam masyarakat, sehubungan dengan pembagian kerja, berada dalam perbandingan terbalik satu sama lain.” (Karl Marx, l.c. hlm. 130, 131.)"
+  },
+  {
+   "id": "KAP-33.42",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(60) Lieut. Col. Mark Wilks, \"Historical Sketches on the South of India\", Lond. 1810 bis 1817, v. I, p. 118-120. Eine gute Zusammenstellung der verschiednen Formen des indischen Gemeinwesens findet man in George Campbells \"Modern India\", London 1852.",
+   "indonesian": "(60) Letnan Kolonel Mark Wilks, “Historical Sketches on the South of India”, London 1810 sampai 1817, jilid I, hlm. 118–120. Suatu rangkuman baik berbagai bentuk komunitas India ditemukan dalam “Modern India” George Campbell, London 1852."
+  },
+  {
+   "id": "KAP-33.43",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(61) \"Unter dieser einfachen Form ... haben die Einwohner des Landes seit unvordenklichen Zeiten gelebt. Die Grenzen der Dorfgebiete wurden nur selten geändert; und obgleich die Dörfer wiederholt durch Krieg, Hungersnot und Seuchen heimgesucht, ja verwüstet wurden, haben derselbe Name, dieselben Grenzen, dieselben Interessen und selbst dieselben Familien sich durch Generationen fortgesetzt. Die Einwohner ließen sich durch den Zusammenbruch und die Teilung von Königreichen nicht anfechten; solange das Dorf ungeteilt bleibt, ist es ihnen gleichgültig, an welche Macht es abgetreten wird oder welchem Herrscher es zufällt. Seine innere Wirtschaft bleibt unverändert.\" (Th. Stamfort Raffles, late Lieut. Gov. of Java, \"The History of Java\", Lond. 1817, v. I, p. 285.)",
+   "indonesian": "(61) “Di bawah bentuk sederhana ini … penduduk negeri telah hidup sejak zaman tak teringat. Batas-batas wilayah desa hanya jarang diubah; dan meskipun desa-desa berulang kali ditimpa perang, kelaparan, dan wabah, bahkan dihancurkan, nama yang sama, batas yang sama, kepentingan yang sama, dan bahkan keluarga yang sama telah berlanjut melalui generasi-generasi. Penduduk tidak membiarkan diri diganggu oleh keruntuhan dan pembagian kerajaan-kerajaan; selama desa tetap tidak terbagi, bagi mereka tidak penting kepada kekuasaan mana ia diserahkan atau penguasa mana ia jatuh. Ekonomi batinnya tetap tidak berubah.” (Th. Stamfort Raffles, late Lieut. Gov. of Java, “The History of Jawa”, London 1817, jilid I, hlm. 285.)"
+  },
+  {
+   "id": "KAP-33.44",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(62) \"Es genügt nicht, daß zur Unterabteilung der Handwerke nötig Kapital\" (sollte heißen, die dazu nötigen Lebens- und Produktionsmittel) \"sich in der Gesellschaft vorhanden vorfinde; es ist außerdem nötig, daß es in den Händen der Unternehmer in hinreichend beträchtlichen Massen akkumuliert sei, um sie zur Arbeit auf großer Stufenleiter zu befähigen ... Je mehr die Teilung zunimmt, erheischt die beständige Beschäftigung einer selben Zahl von Arbeitern immer beträchtlicheres Kapital in Werkzeugen, Rohstoffen usw.\" (Storch, \"Cours d'Écon. Polit.\", Pariser Ausg., t. I, p. 250, 251.) \"Die Konzentration der Produktionsinstrumente und die Arbeitsteilung sind ebenso untrennbar voneinander wie auf dem Gebiete der Politik die Zentralisation der öffentlichen Gewalten und die Teilung der Privatinteressen.\" (Karl Marx, l.c.p. 134.)",
+   "indonesian": "(62) “Tidak cukup bahwa kapital yang perlu untuk pembagian lebih lanjut kerajinan tangan” (seharusnya berbunyi, bahan kehidupan dan alat produksi yang perlu untuknya) “terdapat dalam masyarakat; selain itu perlu bahwa kapital itu terakumulasi di tangan para pengusaha dalam massa yang cukup besar untuk memungkinkan mereka bekerja dalam skala besar … Semakin pembagian bertambah, pengerjaan terus-menerus bilangan pekerja yang sama menuntut kapital yang semakin besar dalam perkakas, bahan mentah, dan sebagainya.” (Storch, “Cours d’Écon. Polit.”, edisi Paris, jilid I, hlm. 250, 251.) “Konsentrasi instrumen-instrumen produksi dan pembagian kerja sama tidak terpisahkannya satu dari yang lain seperti di bidang politik sentralisasi kekuasaan-kekuasaan publik dan pembagian kepentingan-kepentingan swasta.” (Karl Marx, l.c. hlm. 134.)"
+  },
+  {
+   "id": "KAP-33.45",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(63) Dugald Stewart nennt die Manufakturarbeiter \"lebende Automaten ... , die für Teilarbeiten verwandt werden\". (l.c.p. 318.)",
+   "indonesian": "(63) Dugald Stewart menyebut pekerja manufaktur “automat hidup …, yang digunakan untuk kerja-kerja parsial”. (l.c. hlm. 318.)"
+  },
+  {
+   "id": "KAP-33.46",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(64) Bei den Korallen bildet jedes Individuum in der Tat den Magen für die ganze Gruppe. Es führt ihr aber Nahrungsstoff zu, statt wie der römische Patrizier ihn wegzuführen.",
+   "indonesian": "(64) Pada koral setiap individu sesungguhnya membentuk perut untuk seluruh kelompok. Akan tetapi ia menyerahkan bahan makanan kepadanya, alih-alih seperti patrisier Romawi membawanya pergi."
+  },
+  {
+   "id": "KAP-33.47",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(65) \"Der Arbeiter, der ein ganzes Handwerk beherrscht, kann überall arbeiten und seinen Unterhalt finden: der andere\" (der Manufakturarbeiter) \"ist nur noch ein Zubehör und besitzt, von seinen Arbeitskollegen getrennt, weder Befähigung noch Unabhängigkeit und ist deshalb gezwungen, das Gesetz anzunehmen, das man für richtig hält, ihm aufzuerlegen.\" (Storch, l.c., édit. Petersb. 1815, t. I, p. 204.)",
+   "indonesian": "(65) “Pekerja yang menguasai seluruh kerajinan tangan dapat bekerja di mana-mana dan menemukan nafkahnya: yang lain” (pekerja manufaktur) “hanya lagi aksesori dan, terpisah dari rekan-rekan kerjanya, tidak memiliki kemampuan maupun kemandirian dan karena itu terpaksa menerima hukum yang dianggap tepat untuk dikenakan kepadanya.” (Storch, l.c., édit. Petersb. 1815, jilid I, hlm. 204.)"
+  },
+  {
+   "id": "KAP-33.48",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(66) A. Ferguson, l.c.p. 281: \"Der eine mag gewonnen haben, was der andere verloren hat.\"",
+   "indonesian": "(66) A. Ferguson, l.c. hlm. 281: “Yang satu barangkali telah memperoleh apa yang hilang dari yang lain.”"
+  },
+  {
+   "id": "KAP-33.49",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(67) \"Der Mann des Wissens und der produktive Arbeiter sind weit voneinander getrennt, und die Wissenschaft, statt in der Hand des Arbeiters seine eignen Produktivkräfte für ihn selbst zu vermehren, hat sich fast überall ihm gegenübergestellt ... Kenntnis wird ein Instrument, fähig, von der Arbeit getrennt und ihr entgegengesetzt zu werden.\" (W. Thompson, \"An Inquiry into the Principles of the Distribution of Wealth\", London 1824, p. 274.)",
+   "indonesian": "(67) “Manusia pengetahuan dan pekerja produktif terpisah jauh satu dari yang lain, dan ilmu pengetahuan, alih-alih di tangan pekerja memperbanyak daya-daya produktifnya sendiri untuk dirinya, hampir di mana-mana telah menghadapkannya … Pengetahuan menjadi instrumen yang mampu dipisahkan dari kerja dan dilawankan dengannya.” (W. Thompson, “An Inquiry into the Principles of the Distribution of Wealth”, London 1824, hlm. 274.)"
+  },
+  {
+   "id": "KAP-33.50",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(68) A. Ferguson, l.c.p. 280.",
+   "indonesian": "(68) A. Ferguson, l.c. hlm. 280."
+  },
+  {
+   "id": "KAP-33.51",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(69) J. D. Tuckett, \"A History of the Past and Present State of the Labouring Population\", London 1846, v. I, p. 148.",
+   "indonesian": "(69) J. D. Tuckett, “A History of the Past and Present State of the Labouring Population”, London 1846, jilid I, hlm. 148."
+  },
+  {
+   "id": "KAP-33.52",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(70) A. Smith, \"Wealth of Nations\", b. V, ch. I, art. II. Als Schüler A. Fergusons, der die nachteiligen Folgen der Teilung der Arbeit entwickelt hatte, war A. Smith über diesen Punkt durchaus klar. Im Eingang seines Werks, wo die Teilung der Arbeit exprofesso gefeiert wird, deutet er sie nur vorübergehend als Quelle der gesellschaftlichen Ungleichheiten an. Erst im 5. Buch über das Staatseinkommen reproduziert er Ferguson. Ich habe in \"Misère de a Philosophie\" das Nötige über das historische Verhältnis von Ferguson, A. Smith, Lemontey und Say in ihrer Kritik der Teilung der Arbeit gegeben und dort auch zuerst die manufakturmäßig Teilung der Arbeit als spezifische Form der kapitalistischen Produktionsweise dargestellt. (l.c.p. 122 sq.)",
+   "indonesian": "(70) A. Smith, “Wealth of Nations”, buku V, bab I, artikel II. Sebagai murid A. Ferguson, yang telah mengembangkan akibat-akibat merugikan pembagian kerja, A. Smith tentang titik ini sama sekali jelas. Dalam pembuka karyanya, tempat pembagian kerja dirayakan exprofesso, ia hanya menunjukkannya sepintas sebagai sumber ketidaksetaraan sosial. Baru dalam buku ke-5 tentang pendapatan negara ia mereproduksi Ferguson. Saya dalam “Misère de a Philosophie” telah memberikan yang perlu tentang hubungan historis Ferguson, A. Smith, Lemontey, dan Say dalam kritik mereka atas pembagian kerja dan di sana juga pertama-tama menggambarkan pembagian kerja manufaktur sebagai bentuk khusus cara produksi kapitalis. (l.c. hlm. 122 dan seterusnya.)"
+  },
+  {
+   "id": "KAP-33.53",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(71) Ferguson sagt bereits l.c.p. 281: \"Und das Denken selbst kann in diesem Zeitalter der Arbeitsteilungen zu einem besonderen Gewerbe werden.\"",
+   "indonesian": "(71) Ferguson sudah mengatakan l.c. hlm. 281: “Dan pemikiran itu sendiri dalam zaman pembagian-pembagian kerja ini dapat menjadi mata pencaharian khusus.”"
+  },
+  {
+   "id": "KAP-33.54",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(72) G. Garnier, t. V seiner Übersetzung, p. 4-5.",
+   "indonesian": "(72) G. Garnier, jilid V terjemahannya, hlm. 4–5."
+  },
+  {
+   "id": "KAP-33.55",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(73) Ramazzini, Professor der praktischen Medizin zu Padua, veröffentlichte 1713 sein Werk \"De morbis artificum\", 1777 ins Französische übersetzt, wieder abgedruckt 1841 in der \"Encyclopédie des Sciences Médicales. 7me Div. Auteurs Classiques\". Die Periode der großen Industrie hat seinen Katalog der Arbeiterkrankheiten natürlich sehr vermehrt. Siehe u.a. \"Hygiène physique et morale de l'ouvrier dans les grandes villes en général, et dans la ville de Lyon en particulier\". Par le Dr. A. L. Fonteret, Paris 1858, und [R. H. Rohatzsch,] \"Die Krankheiten, welche verschiednen Ständen, Altern und Geschlechtern eigenthümlich sind\", 6 Bände, Ulm 1840. Im Jahre 1854 ernannte die Society of Arts eine Untersuchungskommission über industrielle Pathologie. Die Liste der von dieser Kommission gesammelten Dokumente findet man im Katalog des \"Twickenham Economic Museum\". Sehr wichtig die offiziellen \"Reports on Public Health\". Sieh auch Eduard Reich, M.D., \"Ueber die Entartung des Menschen\", Erlangen 1868.",
+   "indonesian": "(73) Ramazzini, profesor kedokteran praktis di Padua, menerbitkan pada 1713 karyanya “De morbis artificum”, diterjemahkan ke bahasa Prancis 1777, dicetak ulang 1841 dalam “Encyclopédie des Sciences Médicales. 7me Div. Auteurs Classiques”. Periode industri besar tentu saja sangat memperbanyak katalog penyakit pekerjanya. Lihat antara lain “Hygiène physique et morale de l’ouvrier dans les grandes villes en général, et dans la ville de Lyon en particulier”. Oleh Dr. A. L. Fonteret, Paris 1858, dan [R. H. Rohatzsch,] “Die Krankheiten, welche verschiednen Ständen, Altern und Geschlechtern eigenthümlich sind”, 6 jilid, Ulm 1840. Pada tahun 1854 Society of Arts mengangkat komisi penyelidikan tentang patologi industri. Daftar dokumen yang dikumpulkan komisi ini ditemukan dalam katalog “Twickenham Economic Museum”. Sangat penting “Reports on Public Health” resmi. Lihat juga Eduard Reich, M.D., “Ueber die Entartung des Menschen”, Erlangen 1868."
+  },
+  {
+   "id": "KAP-33.56",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(74) \"To subdivide a man is to execute him, if he deserves the sentence, to assassinate him, if he does not ... the subdivision of labour is the assassination of a people.\" (D. Urquhart, \"Familiar Words\", London 1855, p. 119.) Hegel hatte sehr ketzerische Ansichten über die Teilung der Arbeit. \"Unter gebildeten Menschen kann man zunächst solche verstehn, die alles machen können, was andre tun\", sagt er in seiner Rechtsphilosophie.",
+   "indonesian": "(74) “To subdivide a man is to execute him, if he deserves the sentence, to assassinate him, if he does not … the subdivision of labour is the assassination of a people.” [Membagi seorang manusia lebih lanjut berarti mengeksekusinya apabila ia pantas menerima hukuman, membunuhnya secara diam-diam apabila ia tidak pantas … pembagian kerja lebih lanjut adalah pembunuhan diam-diam suatu bangsa.] (D. Urquhart, “Familiar Words”, London 1855, hlm. 119.) Hegel mempunyai pandangan sangat bidat tentang pembagian kerja. “Di bawah manusia terdidik orang mula-mula dapat memahami mereka yang dapat mengerjakan segala yang dikerjakan orang lain”, katanya dalam Filsafat Hukumnya."
+  },
+  {
+   "id": "KAP-33.57",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(75) Der gemütliche Glaube an das Erfindungsgenie, das der einzelne Kapitalist in der Teilung der Arbeit a priori ausübe, findet sich nur noch bei deutschen Professoren, wie Herrn Roscher z.B., der dem Kapitalisten, aus dessen Jupiterhaupt die Teilung der Arbeit fertig hervorspringe, zum Dank \"diverse Arbeitslöhne\" widmet. Die größre oder geringre Anwendung der Teilung der Arbeit hängt von der Länge der Börse ab, nicht von der Größe des Genies.",
+   "indonesian": "(75) Kepercayaan nyaman pada kejeniusan penemuan yang dijalankan kapitalis perorangan dalam pembagian kerja secara a priori hanya ditemukan lagi pada profesor-profesor Jerman, seperti Tuan Roscher misalnya, yang kepada kapitalis, yang dari kepala Jupiternya pembagian kerja melompat keluar dalam keadaan jadi, sebagai terima kasih mencurahkan “berbagai upah kerja”. Penggunaan pembagian kerja yang lebih besar atau lebih kecil bergantung pada panjang dompet, bukan pada besar kejeniusan."
+  },
+  {
+   "id": "KAP-33.58",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(76) Mehr als A. Smith fixieren ältere Schriftsteller, wie Petty, wie der anonyme Verfasser der \"Advantages of the East-India Trade\" etc., den kapitalistischen Charakter der manufakturmäßigen Teilung der Arbeit.",
+   "indonesian": "(76) Lebih daripada A. Smith, penulis-penulis lebih tua, seperti Petty, seperti pengarang anonim “Advantages of the East-India Trade”, dan sebagainya, menetapkan sifat kapitalistis pembagian kerja manufaktur."
+  },
+  {
+   "id": "KAP-33.59",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(77) Ausnahme unter den Modernen bilden einige Schriftsteller des 18. Jahrhunderts, die in bezug auf Teilung der Arbeit fast nur den Alten nachsprechen, wie Beccaria und James Harris. So Beccaria: \"Jedem beweist seine eigne Erfahrung, daß, wenn man Hand und Geist immer derselben Art von Arbeiten und Produkten zuwendet, man diese leichter, reichlicher und besser herstellt, als wenn jeder einzeln für sich das, was er benötigt, herstellen würde ... Auf diese Weise teilen sich die Menschen zum Nutzen der Allgemeinheit und zu ihrem eignen Vorteil in verschiedne Klassen und Stände.\" (Cesare Beccaria, \"Elementi di Econ. Publica\", ed. Custodi, Part. Moderna, t. XI, p. 28.) James Harris, später Earl of Malmesbury, berühmt durch die \"Diaries\" über seine Gesandtschaft in Petersburg, sagt selbst in einer Note zu seinem \"Dialogue concerning Happiness\", London 1741, später wieder abgedruckt in \"Three Treatises etc.\", 3. ed., Lond. 1772: \"Der ganze Beweis dafür, daß die Gesellschaft etwas Natürliches ist\" (nämlich durch die \"Teilung der Beschäftigungen\"), \"ist dem zweiten Buch von Platos \"Republik\" entnommen.\"",
+   "indonesian": "(77) Pengecualian di antara orang modern dibentuk beberapa penulis abad ke-18 yang sehubungan dengan pembagian kerja hampir hanya mengulangi orang kuno, seperti Beccaria dan James Harris. Demikian Beccaria: “Kepada setiap orang pengalaman sendiri membuktikan bahwa, apabila orang mengarahkan tangan dan roh selalu pada jenis pekerjaan dan produk yang sama, orang membuat ini lebih mudah, lebih berlimpah, dan lebih baik daripada apabila setiap orang perorangan membuat untuk dirinya apa yang diperlukannya … Dengan cara ini manusia membagi diri untuk keuntungan umum dan keuntungan mereka sendiri ke dalam berbagai kelas dan golongan.” (Cesare Beccaria, “Elementi di Econ. Publica”, ed. Custodi, Part. Moderna, jilid XI, hlm. 28.) James Harris, kemudian Earl of Malmesbury, terkenal karena “Diaries” tentang kedutaannya di Petersburg, sendiri mengatakan dalam catatan atas “Dialogue concerning Happiness”-nya, London 1741, kemudian dicetak ulang dalam “Three Treatises etc.”, edisi ke-3, London 1772: “Seluruh bukti bahwa masyarakat adalah sesuatu yang alami” (yaitu melalui “pembagian pekerjaan-pekerjaan”) “diambil dari buku kedua “Republik” Plato.”"
+  },
+  {
+   "id": "KAP-33.60",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(78) So in der Odyssee, XIV, 228: \"Denn ein andrer Mann ergötzt sich auch an andren Arbeiten\" und Archilochus beim Sextus Empiricus: \"Jeder erquickt seinen Sinn bei andrer Arbeit.\"",
+   "indonesian": "(78) Demikian dalam Odyssee, XIV, 228: “Karena manusia lain juga bergembira pada pekerjaan lain” dan Archilochus pada Sextus Empiricus: “Setiap orang menyegarkan rohnya pada pekerjaan lain.”"
+  },
+  {
+   "id": "KAP-33.61",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(79) \"Poll' hpistato erga, kakwz d' hpistato panta \"[griechsch: \"Poll' epistaio erga, kakos d'epistano panta.\" - Der Athenienser fühlte sich als Warenproduzent dem Spartaner überlegen, weil dieser im Krieg wohl über Menschen, nicht aber über Geld verfügen könne, wie Thukydides den Perikles sagen läßt in der Rede, worin er die Athenienser zum Peloponnesischen Krieg aufstachet: \"Mit ihren Körpern Krieg zu führen sind die Selbstwirtschaftenden eher bereit als mit Geld.\" (Thuk., l. I, c. 141.) Dennoch blieb ihr Ideal, auch in der materiellen Produktion, die autarkeia [griechisch: autarkeia], die der Teilung der Arbeit gegenübersteht, \"denn bei diesen gibt es Wohlstand, bei jenen aber auch die Unabhängigkeit\". Man muß dabei erwägen, daß es noch zur Zeit des Sturzes der 30 Tyrannen keine 5.000 Athener ohne Grundeigentum gab.",
+   "indonesian": "(79) “Poll’ hpistato erga, kakwz d’ hpistato panta ”[Yunani: “Poll’ epistaio erga, kakos d’epistano panta.” — Orang Athena merasa diri sebagai produsen komoditas unggul atas orang Sparta, karena orang ini dalam perang memang dapat menguasai manusia, tetapi tidak uang, sebagaimana Thukydides membiarkan Perikles mengatakan dalam pidato yang dengannya ia menghasut orang Athena ke Perang Peloponnesos: “Berperang dengan tubuh mereka, orang yang mengelola sendiri lebih siap daripada dengan uang.” (Thuk., buku I, bab 141.) Namun ideal mereka, juga dalam produksi material, tetap autarkeia [Yunani: autarkeia], yang berlawanan dengan pembagian kerja, “karena pada yang ini ada kesejahteraan, pada yang itu juga kemandirian”. Orang harus mempertimbangkan bahwa masih pada waktu jatuhnya 30 tiran tidak ada 5.000 orang Athena tanpa milik tanah."
+  },
+  {
+   "id": "KAP-33.62",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(80) Plato entwickelt die Teilung der Arbeit innerhalb des Gemeinwesens aus der Vielseitigkeit der Bedürfnisse und der Einseitigkeit der Anlagen der Individuen. Hauptgesichtspunkt bei ihm, daß der Arbeiter sich nach dem Werk richten müsse, nicht das Werk nach dem Arbeiter, was unvermeidlich, wenn er verschiedne Künste zugleich, also eine oder die andre als Nebenwerk treibe. \"Denn die Arbeit will nicht warten auf die freie Zeit dessen, der sie macht, sondern der Arbeiter muß sich an die Arbeit halten, aber nicht in leichtfertiger Weise. - Dies ist notwendig. - Daraus folgt also, daß man mehr von allem verfertigt und sowohl schöner als auch leichter, wenn einer nur eine Sache macht, seiner natürlichen Begabung gemäß und zur richtigen Zeit, frei von andern Geschäften.\" (\"De Republica\", II, 2. ec., Baiter, Orelli etc.) Ähnlich bei Thukydides, l.c.c. 142: \"Das Seewesen ist eine Kunst so sehr wie irgend etwas andres und kann nicht bei etwa vorkommenden Fällen als Nebenwerk betrieben werden, sondern vielmehr nichts andres neben ihm als Nebenwerk.\" Muß das Werk, sagt Plato, auf den Arbeiter warten, so wird oft der kritische Zeitpunkt der Produktion verpaßt und das Machwerk verdorben, \"ergo u kairon diollutai\" [griechisch: \"ergou kairon diollytai.\"] Dieselbe platonische Idee findet man wieder im Protest der englischen Bleichereibesitzer gegen die Klausel des Fabrikakts, die eine bestimmte Eßstunde für alle Arbeiter festsetzt. Ihr Geschäft könne sich nicht nach den Arbeitern richten, denn \"von den verschiedenen Operationen des Absengens, Waschens, Bleichens, Mangelns, Pressens und Färbens kann keine in einem bestimmten Augenblick ohne Gefahr der Schädigung abgebrochen werden ... Das Erzwingen derselben Essensstunde für alle Arbeiter kann gelegentlich wertvolle Güter dadurch in Gefahr bringen, daß der Arbeitsprozeß nicht beendet wird.\" Le platonisme où va-t-il se nicher!",
+   "indonesian": "(80) Plato mengembangkan pembagian kerja di dalam komunitas dari keberagaman kebutuhan dan keberatsbelahan bakat individu-individu. Sudut pandang pokok padanya ialah pekerja harus menyesuaikan diri dengan karya, bukan karya dengan pekerja, yang tak terhindarkan apabila ia menjalankan berbagai kesenian sekaligus, jadi yang satu atau yang lain sebagai karya sampingan. “Karena kerja tidak ingin menunggu waktu luang orang yang mengerjakannya, melainkan pekerja harus berpegang pada kerja, tetapi tidak dengan cara sembrono. — Ini perlu. — Dari itu mengikuti bahwa orang membuat lebih banyak dari segala sesuatu dan sekaligus lebih indah serta lebih mudah, apabila seseorang hanya mengerjakan satu hal, sesuai bakat alaminya dan pada waktu yang tepat, bebas dari urusan lain.” (“De Republica”, II, 2. ec., Baiter, Orelli, dan sebagainya.) Serupa pada Thukydides, l.c. bab 142: “Kelautan adalah kesenian sama seperti hal lain apa pun dan tidak dapat dijalankan sebagai karya sampingan pada kesempatan yang kebetulan muncul, melainkan tidak ada hal lain di sampingnya sebagai karya sampingan.” Apabila karya, kata Plato, harus menunggu pekerja, sering saat kritis produksi terlewat dan hasil karya rusak, “ergo u kairon diollutai” [Yunani: “ergou kairon diollytai.”] Gagasan Plato yang sama ditemukan lagi dalam protes pemilik pemutihan Inggris terhadap klausul Undang-Undang Pabrik yang menetapkan jam makan tertentu untuk semua pekerja. Usaha mereka tidak dapat menyesuaikan diri dengan para pekerja, karena “dari berbagai operasi pembakaran bulu halus, pencucian, pemutihan, penggilasan, pengepresan, dan pencelupan tidak satu pun pada saat tertentu dapat diputus tanpa bahaya kerusakan … Pemaksaan jam makan yang sama untuk semua pekerja kadang-kadang dapat membahayakan barang berharga karena proses kerja tidak diselesaikan.” Le platonisme où va-t-il se nicher! [Platonisme, di mana ia akan bersarang!]"
+  },
+  {
+   "id": "KAP-33.63",
+   "section": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+   "english": "(81) Xenophon erzählt, es sei nicht nur ehrenvoll, Speisen von der Tafel des Perserkönigs zu erhalten, sondern diese Speisen seien auch viel schmackhafter als andre. \"Und dies ist nichts Wunderbares, denn wie die übrigen Künste in den großen Städten besonders vervollkommnet sind, ebenso werden die königlichen Speisen ganz eigens zubereitet. Denn in den kleinen Städten macht derselbe Bettstelle, Türe, Pflug, Tisch; oft baut er obendrein noch Häuser und ist zufrieden, wenn er selbst so eine für seinen Unterhalt ausreichende Kundschaft findet. Es ist rein unmöglich, daß ein Mensch, der so vielerlei treibt, alles gut mache. In den großen Städten aber, wo jeder einzelne viele Käufer findet, genügt auch ein Handwerk, um seinen Mann zu nähren. Ja oft gehört dazu nicht einmal ein ganzes Handwerk, sondern der eine macht Mannsschuhe, der andre Weiberschuhe. Hier und da lebt einer bloß vom Nähen, der andre vom Zuschneiden der Schuhe; der eine schneidet bloß Kleider zu, der andre setzt die Stücke nur zusammen. Notwendig ist es nun, daß der Verrichter der einfachsten Arbeit sie unbedingt auch am besten macht. Ebenso steht's mit der Kochkunst.\" (Xen., \"Cyrop.\", l. VIII, c. 2.) Die zu erzielende Güte des Gebrauchswerts wird hier ausschließlich fixiert, obgleich schon Xenophon die Stufenleiter der Arbeitsteilung vom Umfang des Markts abhängig weiß.",
+   "indonesian": "(81) Xenophon menceritakan bahwa tidak hanya terhormat menerima makanan dari meja raja Persia, melainkan makanan ini juga jauh lebih lezat daripada makanan lain. “Dan ini bukan keajaiban, karena sebagaimana kesenian lain di kota-kota besar terutama disempurnakan, demikian pula makanan raja disiapkan secara khusus sekali. Karena di kota-kota kecil orang yang sama membuat tempat tidur, pintu, bajak, meja; sering ia selain itu membangun rumah dan puas apabila ia sendiri menemukan pelanggan yang cukup untuk nafkahnya. Sama sekali mustahil seorang manusia yang mengerjakan begitu banyak hal mengerjakan semuanya dengan baik. Sebaliknya di kota-kota besar, tempat setiap orang perorangan menemukan banyak pembeli, juga satu kerajinan tangan cukup untuk memberi makan orangnya. Ya, sering untuk itu bahkan tidak diperlukan seluruh kerajinan tangan, melainkan yang satu membuat sepatu laki-laki, yang lain sepatu perempuan. Di sini dan di sana seseorang hidup hanya dari menjahit, yang lain dari memotong sepatu; yang satu hanya memotong pakaian, yang lain hanya menyusun potongan-potongan. Secara perlu pelaksana pekerjaan paling sederhana juga harus mengerjakannya paling baik tanpa syarat. Demikian pula halnya dengan seni memasak.” (Xen., “Cyrop.”, buku VIII, bab 2.) Mutu nilai guna yang harus dicapai di sini ditetapkan secara eksklusif, meskipun Xenophon sudah mengetahui skala pembagian kerja bergantung pada luas pasar."
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-33.01",
+  "last_paragraph_id": "KAP-33.63",
+  "sections": [
+   "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa keluhan kekurangan disiplin menunjukkan batas kekuasaan kapital dalam manufaktur?",
+  "Bagaimana bengkel pembuat instrumen dapat menjadi bentukan paling sempurna sekaligus melahirkan mesin yang mengangkat dasar manufaktur?",
+  "Catatan kaki mana yang paling mengubah cara Anda membaca Bab 12, dan siapa suara di dalamnya: Marx, Engels, atau penulis yang dikutip?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-33",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit ini menutup Bab 12 dengan lima paragraf teks utama, lalu memuat catatan kaki (26) sampai (81) yang dikelompokkan mengikuti urutan sumber digital. Penutup bab menegaskan kegagalan kapital menguasai seluruh waktu kerja pekerja manufaktur, keluhan disiplin dari 1770 sampai Ure dan Arkwright, dan batas manufaktur yang tidak dapat menggenggam produksi sosial secara utuh. Bengkel pembuat instrumen kerja menjadi bentukannya yang paling sempurna dan justru memproduksi mesin, yang mengangkat kerajinan tangan sebagai prinsip pengatur serta menyingkirkan dasar aneksasi seumur hidup dan batas kekuasaan kapital. Catatan-catatan kaki kemudian membuka dapur argumen Marx: Blanqui dan tambahan Engels tentang sutra Lyon, Diodorus tentang kasta Mesir, Darwin tentang organ dan perkakas, statistik jam Jenewa, Babbage tentang bilangan pekerja, Hodgskin tentang upah alami, cukai payung Amerika, komunitas India dan Raffles tentang Jawa, patologi industri Ramazzini, sampai Plato dan Xenophon. Membaca unit ini berarti membaca bukti dan polemik yang menopang dua unit sebelumnya.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Klage über den Disziplinmangel der Arbeiter",
+    "heading": "Keluhan kekurangan disiplin",
+    "explanation": "Keluhan yang berjalan melalui seluruh periode manufaktur menunjukkan kapital belum menguasai pekerja sepenuhnya. Manufaktur berumur pendek, berpindah negeri mengikuti imigrasi dan emigrasi pekerja, dan dari abad ke-16 sampai industri besar gagal merebut seluruh waktu kerja yang tersedia. Seruan ketertiban pada 1770 dan gema Ure 66 tahun kemudian menandai kebutuhan akan disiplin baru yang kelak diberikan Arkwright dan sistem mesin."
+   },
+   {
+    "arabic_phrase": "ökonomisches Kunstwerk",
+    "heading": "Karya seni ekonomi di atas dasar sempit",
+    "explanation": "Manufaktur mencapai puncak sebagai karya seni ekonomi, tetapi berdiri di atas kerajinan tangan kota dan industri rumah tangga desa. Dasar teknisnya yang sempit akhirnya bertabrakan dengan kebutuhan produksi yang diciptakannya sendiri. Metafora karya seni penting karena menunjukkan keteraturan manufaktur bukan kesempurnaan akhir; ia adalah bentuk historis yang berhasil sekaligus terbatas, dan batasnya lahir dari keberhasilannya sendiri."
+   },
+   {
+    "arabic_phrase": "produzierte seinerseits - Maschinen",
+    "heading": "Bengkel instrumen memproduksi mesin",
+    "explanation": "Bengkel untuk memproduksi instrumen kerja, termasuk aparatus mekanis rumit, adalah bentukan manufaktur yang paling sempurna. Produk pembagian kerja manufaktur ini pada gilirannya memproduksi mesin. Dengan itu kerajinan tangan berhenti menjadi prinsip pengatur produksi sosial, dasar aneksasi seumur hidup pekerja pada fungsi parsial disingkirkan, dan batas yang masih diletakkan prinsip lama pada kekuasaan kapital ikut jatuh."
+   },
+   {
+    "arabic_phrase": "assembled articles",
+    "heading": "Payung dan cukai enam persen",
+    "explanation": "Catatan (58a) memberi ilustrasi praktis perbedaan pembagian kerja sosial dan manufaktur melalui cukai Amerika 6 persen. Payung yang unsur-unsurnya dibuat cabang mandiri di tempat berbeda dikenai cukai pada tiap unsur dan lagi pada harga keseluruhan, sehingga disebut assembled articles, artikel yang dikumpulkan. Contoh pajak ini menunjukkan produk parsial dapat menjadi komoditas mandiri sebelum masuk penyusunan akhir."
+   },
+   {
+    "arabic_phrase": "Katalog der Arbeiterkrankheiten",
+    "heading": "Patologi industri dari Ramazzini",
+    "explanation": "Catatan (73) menelusuri literatur penyakit pekerja dari Ramazzini 1713 sampai laporan kesehatan publik dan komisi Society of Arts 1854. Marx menunjukkan kelumpuhan rohani dan jasmani bukan kesan sastra, melainkan bahan yang sudah dikatalogkan kedokteran dan penyelidikan resmi. Periode industri besar memperbanyak katalog itu. Pembaca modern perlu membedakan data abad ke-19 ini dari epidemiologi kerja masa kini yang jauh lebih maju."
+   },
+   {
+    "arabic_phrase": "Gebrauchswerts",
+    "heading": "Nilai guna pada Plato dan Xenophon",
+    "explanation": "Catatan (80) dan (81) memperlihatkan penulis kuno menilai pembagian kerja dari mutu nilai guna: pekerja menyesuaikan diri dengan karya, makanan raja Persia lebih lezat karena disiapkan khusus, dan sepatu laki-laki serta perempuan dibuat orang berbeda. Marx mengontraskannya dengan ekonomi politik periode manufaktur yang menekankan kuantitas dan nilai tukar. Kutipan Yunani dan protes pemilik pemutihan Inggris menunjukkan gagasan lama dapat hidup kembali dalam undang-undang pabrik."
+   }
+  ],
+  "benefits": [
+   "Menunjukkan batas disiplin manufaktur melalui keluhan yang berlangsung berabad-abad.",
+   "Menjelaskan mengapa bengkel pembuat instrumen menjadi jembatan dari manufaktur ke mesin.",
+   "Membaca catatan kaki sebagai bukti historis, bukan tempelan: statistik jam, cukai payung, dan patologi industri.",
+   "Membedakan tambahan Engels untuk edisi ke-3 dan ke-4 dari teks Marx sendiri.",
+   "Menghubungkan Darwin, Babbage, Hodgskin, Ferguson, dan Smith dengan titik argumen yang mereka topang atau lawan.",
+   "Memahami contoh India, Jawa, Mesir, Athena, dan Persia sebagai bahan perbandingan historis yang perlu dibaca kritis.",
+   "Menilai kontras nilai guna penulis kuno dan nilai tukar ekonomi politik manufaktur."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit catatan kaki ini melatih cara membaca bukti. Setiap catatan dapat ditanya: siapa sumbernya, tahun berapa, apakah Marx mengutip untuk mendukung, melawan, atau memberi contoh, dan apakah tambahan Engels mengubah bacaan. Kebiasaan itu berguna jauh melampaui Das Kapital, misalnya saat membaca klaim viral tentang teknologi dan pekerjaan. Jangan menelan statistik jam Jenewa, kematian, atau penyakit pekerja sebagai data masa kini; gunakan sebagai pintu masuk untuk memeriksa riset modern dan membedakan argumen historis dari keadaan sekarang."
+  ],
+  "misconceptions": "Kekeliruan utama ialah melewatkan catatan kaki seolah tidak penting, padahal di sinilah Marx menunjukkan sumber, lawan, dan batas generalisasinya. Kekeliruan kedua ialah menganggap semua catatan adalah suara Marx; tambahan bertanda F. E. adalah Engels, dan kutipan Blanqui, Ure, Smith, atau Raffles sering dikutip untuk dinilai. Ketiga, gambaran komunitas India dan desa Jawa tidak boleh dijadikan bukti abadi tentang Asia; itu bahan abad ke-19 yang harus diuji sejarah modern. Keempat, bahasa tentang kasta, helot, dan bangsa terpilih adalah bahasa zaman dan polemik Marx, bukan izin merendahkan kelompok mana pun. Kelima, Darwin dipakai sebagai analogi organ dan perkakas, bukan bukti biologis bagi hukum ekonomi.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini, dibaca melalui teks Marx-Engels-Werke Band 23 pada sumber yang dinyatakan.",
+   "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations, 1776 — dinilai Marx dalam catatan (44), (57), dan (70) tentang pembagian kerja dan mesin.",
+   "Plato, De Republica, buku II, dan Xenophon, Cyropaedia, buku VIII bab 2 — dikutip dalam catatan (80) dan (81) tentang nilai guna dan pembagian kerja kuno."
+  ]
+ },
+ "title_id": "Unit 33 — Penutup Bab 12 dan Catatan Kaki (26)–(81): Disiplin Manufaktur, Bengkel Instrumen, dan Bukti-Bukti Marx",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 33",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 63 blok diambil verbatim dari berkas sumber unit proyek src-unit33.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Penanda halaman dan aparat navigasi sumber digital sudah dibuang sebelum pengerjaan; catatan kaki mengikuti urutan sumber digital dan dikelompokkan di akhir bab atau bagian, sehingga penanda catatan dalam teks utama dan isi catatannya dapat terpisah tempat dan unit. Ejaan lama sumber, misalnya daß, muß, gesehn, dan pemenggalan kata di ujung baris seperti indivi- duellen, ausschließ- lich, zu- gleich, dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam. Rentang unit ialah penutup Bab 12 lalu catatan kaki (26)–(81) termasuk (50a) dan (58a); pengelompokan catatan sesudah teks utama dinyatakan terbuka di intro. Kutipan Yunani yang rusak dalam sumber digital, misalnya Poll' hpistato erga, dipertahankan apa adanya dalam teks Jerman. Cek terbuka untuk Ren: kolasi visual terhadap cetakan edisi ke-4 tahun 1890, keputusan normalisasi ejaan dan pemenggalan kata, serta varian redaksi terhadap edisi pertama 1867 dan edisi-edisi antara belum dilakukan dalam unit ini. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi.",
+  "Essay on Trade and Commerce, 1770; Dr. Andrew Ure tentang Arkwright: Seruan ketertiban dan penciptaan ketertiban oleh Arkwright.",
+  "Ure tentang atelier pembuat instrumen: Bor, pahat, dan bangku bubut dengan pekerja hierarkis.",
+  "A. Blanqui, Cours d’Écon. Industrielle, Paris 1838–1839, hlm. 79; tambahan F. E. edisi ke-4: Sutra Lyon dan Nîmes, perempuan dan anak, alat tenun bertenaga Krefeld.",
+  "The Advantages of the East India Trade, London 1720, hlm. 71 dan 106; hlm. 68: Kecepatan kerja parsial, pengangkutan, dan keteraturan.",
+  "Th. Hodgskin, Popular Political Economy, hlm. 48 dan 120: Keterampilan warisan dan daya produktif masyarakat.",
+  "Diodorus Siculus, Historische Bibliothek, buku I bab 74: Kasta dan profesi turun-temurun Mesir.",
+  "Darwin, Über die Entstehung der Arten: Organ alami, seleksi alam, dan perkakas khusus.",
+  "Report from Geneva on the Watch Trade, 1863; Vacheron & Constantin: Statistik jam Jenewa, Neuchâtel, dan Chaux-de-Fonds.",
+  "The Industry of Nations, London 1855, bagian II, hlm. 200: Biaya isolasi stadium produksi dan pengangkutan.",
+  "Dugald Stewart, l.c. hlm. 318–319: Penghematan waktu jarum dan automat hidup.",
+  "Ch. Babbage, On the Economy of Machinery, London 1832, bab XIX dan XXI: Kelipatan bilangan pekerja dan kuantum kekuatan serta keluwesan.",
+  "A. Smith, Wealth of Nations; Lauderdale; Ure: Smith bukan penemu dalil baru pembagian kerja; peran bawahan mesin.",
+  "Child. Empl. Comm., Fourth Report, 1865, hlm. 247: Wm. Marschall tentang anak lelaki seperti bagian mesin; kerja anak dibaca kritis.",
+  "Storch, Cours d’Écon. Pol.; Skarbek: Tiga jenis pembagian kerja.",
+  "Tambahan F. E. edisi ke-3 tentang suku dan keluarga: Koreksi Engels atas urutan keluarga dan suku.",
+  "James Mill, l.c. hlm. 50: Kepadatan penduduk dan kerja sama kekuatan.",
+  "Berkeley, The Qerist, 1750, § 520: Pembagian teritorial manufaktur wol Inggris; ejaan Qerist mengikuti sumber.",
+  "A. Ferguson, History of Civil Society, Edinburgh 1767: Helot, perolehan dan kehilangan, ketidaktahuan, pemikiran sebagai mata pencaharian.",
+  "A. Smith, Wealth of Nations, buku I bab I; B. de Mandeville, Fable of the Bees, 1705/1714: Passus kebutuhan pekerja biasa dan sumber Mandeville.",
+  "Labour defended against the claims of Capital, London 1825, hlm. 25: Tidak ada upah alami kerja perorangan; pengarang Th. Hodgskin.",
+  "Cukai Amerika 6 persen dan assembled articles: Payung New York dan Philadelphia sebagai artikel yang dikumpulkan.",
+  "Karl Marx, l.c. hlm. 130–131 dan 134: Otoritas bengkel dan masyarakat; konsentrasi instrumen produksi.",
+  "Mark Wilks, Historical Sketches on the South of India, 1810–1817; George Campbell, Modern India, 1852: Bentuk-bentuk komunitas India.",
+  "Th. Stamfort Raffles, The History of Java, London 1817, jilid I, hlm. 285: Desa Jawa, batas, dan ekonomi batin; dibaca sebagai sumber kolonial abad ke-19.",
+  "Storch tentang kapital dan pembagian kerajinan: Akumulasi kapital pengusaha dalam massa besar.",
+  "W. Thompson, An Inquiry into the Principles of the Distribution of Wealth, London 1824, hlm. 274: Pengetahuan terpisah dari kerja produktif.",
+  "J. D. Tuckett, A History of the Past and Present State of the Labouring Population, London 1846: Penggunaan orang setengah idiot untuk operasi rahasia pabrik.",
+  "A. Smith, Wealth of Nations, buku V; Misère de a Philosophie: Ferguson, Smith, Lemontey, Say; ejaan judul mengikuti sumber.",
+  "G. Garnier, jilid V terjemahan Smith, hlm. 4–5: Penolakan pendidikan rakyat.",
+  "Ramazzini, De morbis artificum, 1713; Fonteret, 1858; Rohatzsch, Ulm 1840; Reich, Erlangen 1868: Patologi industri dan penyakit pekerja.",
+  "D. Urquhart, Familiar Words, London 1855, hlm. 119; Hegel, Filsafat Hukum: Membagi manusia lebih lanjut dan manusia terdidik.",
+  "Roscher tentang kejeniusan kapitalis: Panjang dompet, bukan besar kejeniusan.",
+  "Beccaria, Elementi di Econ. Publica; James Harris, Dialogue concerning Happiness, 1741/1772: Pengecualian modern yang mengulangi penulis kuno.",
+  "Odyssee XIV, 228; Archilochus pada Sextus Empiricus: Kegembiraan pada pekerjaan yang berbeda.",
+  "Thukydides, buku I bab 141–142; Plato, De Republica II: Autarkeia, kelautan, karya dan pekerja, protes pemilik pemutihan.",
+  "Xenophon, Cyropaedia, buku VIII bab 2: Makanan raja Persia, sepatu, dan mutu nilai guna."
+ ]
+}

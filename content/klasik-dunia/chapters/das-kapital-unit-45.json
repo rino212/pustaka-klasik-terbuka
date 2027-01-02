@@ -1,0 +1,669 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325): 85 blok Jerman/Indonesia sejajar 1:1 (KAP-45.01–KAP-45.85); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-45-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-45",
+ "id_number": 45,
+ "number": 45,
+ "sort_order": 45,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, edisi yang disunting Friedrich Engels sesudah wafatnya Marx dan yang menjadi dasar teks Marx-Engels-Werke Band 23. Unit 45 memuat Bab 13 subbab 10, Industri Besar dan Pertanian, yang menutup bab dengan revolusi pertanian, penghancuran petani, metabolisme manusia–bumi, dan perampokan tanah serta pekerja. Sesudah teks utama itu, mengikuti pengelompokan sumber digital proyek, dimuat catatan kaki (246) sampai (325) untuk subbab 8 sampai 10, termasuk sisipan Engels edisi ke-4 tentang kodifikasi Factory and Workshop Act 1878 dan catatan panjang tentang Liebig. Seam pengelompokan catatan itu dinyatakan terbuka. Pagar kritis: klaim, statistik, dan penilaian dalam unit ini adalah klaim Karl Marx abad ke-19 berdasarkan laporan resmi dan literatur zamannya; pembaca masa kini perlu membandingkannya dengan riset sejarah, ekonomi, dan kesehatan kerja modern sebelum menarik kesimpulan tentang keadaan sekarang, dan unit ini bukan ajakan politik atau nasihat praktis masa kini. Terjemahan Indonesia dan syarah adalah tulisan baru untuk proyek, dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, dan Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+ "nav_label": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+ "toc_label": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+ "lessons_for_youth": [
+  "Kemajuan jangka pendek dapat merusak sumber bertahan.",
+  "Tandai siapa berbicara dalam teks berlapis catatan dan sisipan.",
+  "Nisbat gagasan harus ditelusuri, bukan diwarisi dari otoritas.",
+  "Revolusi industri tidak merata antar cabang dan tempat.",
+  "Aliran bahan makanan dan pakaian menghubungkan kota, desa, dan tanah."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325). Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-45",
+ "paragraphs": [
+  {
+   "id": "KAP-45.01",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "10. GROSSE INDUSTRIE UND AGRIKULTUR",
+   "indonesian": "10. INDUSTRI BESAR DAN PERTANIAN"
+  },
+  {
+   "id": "KAP-45.02",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "Die Revolution, welche die große Industrie im Ackerbau und den sozialen Verhältnissen seiner Produktionsagenten hervorruft, kann erst später dargestellt werden. Hier genügt kurze Andeutung einiger vorweggenommenen Resultate. Wenn der Gebrauch der Maschinerie im Ackerbau großenteils frei ist von den physischen Nachteilen, die sie dem Fabrikarbeiter zufügt (323), wirkt sie hier noch intensiver und ohne Gegenstoß auf die \"Überzähligmachung\" der Arbeiter, wie man später im Detail sehn wird. In den Grafschaften Cambridge und Suffolk z.B. hat sich das Areal des bebauten Landes seit den letzten zwanzig Jahren sehr ausgedehnt, während die Landbevölkerung in derselben Periode nicht nur relativ, sondern absolut abnahm. In den Vereinigten Staaten von Nordamerika ersetzten Agrikultur-Maschinen einstweilen nur virtuell Arbeiter, d.h., sie erlauben dem Produzenten Bebauung einer größren Fläche, verjagen aber nicht wirklich beschäftigte Arbeiter. In England und Wales betrug 1861 die Zahl der in der Fabrikation von Ackerbau-Maschinen beteiligten Personen 1.034, während die Zahl der an Dampf- und Arbeitsmaschinen beschäftigten Agrikulturarbeiter nur 1.205 betrug.",
+   "indonesian": "Revolusi yang ditimbulkan industri besar dalam pertanian dan hubungan sosial agen-agen produksinya baru dapat digambarkan kemudian. Di sini cukuplah penunjukan singkat beberapa hasil yang diambil mendahului. Bila penggunaan mesin dalam pertanian sebagian besar bebas dari kerugian fisik yang ditimbulkannya kepada pekerja pabrik (323), mesin di sini bekerja masih lebih intensif dan tanpa pukulan balik atas \"pembuatan berlebih\" pekerja, seperti orang kemudian akan melihat secara rinci. Di county Cambridge dan Suffolk misalnya areal tanah yang digarap sejak dua puluh tahun terakhir sangat meluas, sedangkan penduduk pedesaan dalam periode yang sama bukan hanya secara relatif, melainkan secara mutlak berkurang. Di Amerika Serikat Amerika Utara mesin pertanian untuk sementara hanya secara virtual menggantikan pekerja, yaitu mesin itu mengizinkan produsen menggarap permukaan yang lebih besar, tetapi tidak sungguh mengusir pekerja yang dipekerjakan. Di Inggris dan Wales tahun 1861 jumlah orang yang terlibat dalam pembuatan mesin pertanian adalah 1.034, sedangkan jumlah pekerja pertanian yang dipekerjakan pada mesin uap dan mesin kerja hanya 1.205."
+  },
+  {
+   "id": "KAP-45.03",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "In der Sphäre der Agrikultur wirkt die große Industrie insofern am revolutionärsten, als sie das Bollwerk der alten Gesellschaft vernichtet, den \"Bauer\", und ihm den Lohnarbeiter unterschiebt. Die sozialen Umwälzungsbedürfnisse und Gegensätze des Landes werden so mit denen der Stadt ausgeglichen. An die Stelle des gewohnheitsfaulsten und irrationellsten Betriebs tritt bewußte, technologische Anwendung der Wissenschaft. Die Zerreißung des ursprünglichen Familienbandes von Agrikultur und Manufaktur, welches die kindlich unentwickelte Gestalt beider umschlang, wird durch die kapitalistische Produktionsweise vollendet. Sie schafft aber zugleich die materiellen Voraussetzungen einer neuen, höheren Synthese, des Vereins von Agrikultur und Industrie, auf Grundlage ihrer gegensätzlich ausgearbeiteten Gestalten. Mit dem stets wachsenden Übergewicht der städtische Bevölkerung, die sie in großen Zentren zusammenhäuft, häuft die kapitalistische Produktion einerseits die geschichtliche Bewegungskraft der Gesellschaft, stört sie andrerseits den Stoffwechsel zwischen Mensch und Erde, d.h. die Rückkehr der vom Menschen in der Form von Nahrungs- und Kleidungsmitteln vernutzten Bodenbestandteile zum Boden, also die ewige Naturbedingung dauernder Bodenfruchtbarkeit. Sie zerstört damit zugleich die physische Gesundheit der Stadtarbeiter und das geistige Leben der Landarbeiter.(324) Aber sie zwingt zugleich durch die Zerstörung der bloß naturwüchsig entstandnen Umstände jenes Stoffwechsels, ihn systematisch als regelndes Gesetz der gesellschaftlichen Produktion und in einer der vollen menschlichen Entwicklung adäquaten Form herzustellen. In der Agrikultur wie in der Manufaktur erscheint die kapitalistische Umwandlung des Produktionsprozesses zugleich als Martyrologie der Produzenten, das Arbeitsmittel als Unterjochungsmittel, Exploitationsmittel und Verarmungsmittel des Arbeiters, die gesellschaftliche Kombination der Arbeitsprozesse als organisierte Unterdrückung seiner individuellen Lebendigkeit, Freiheit und Selbständigkeit. Die Zerstreuung der Landarbeiter über größre Flächen bricht zugleich ihre Widerstandskraft, während Konzentration die der städtischen Arbeiter steigert. Wie in der städtischen Industrie wird in der modernen Agrikultur die gesteigerte Produktivkraft und größre Flüssigmachung der Arbeit erkauft durch Verwüstung und Versiechung der Arbeitskraft selbst. Und jeder Fortschritt der kapitalistischen Agrikultur ist nicht nur ein Fortschritt in der Kunst, den Arbeiter, sondern zugleich in der Kunst, den Boden zu berauben, jeder Fortschritt in Steigerung seiner Fruchtbarkeit für eine gegebne Zeitfrist zugleich ein Fortschritt in Ruin der dauernden Quellen dieser Fruchtbarkeit. Je mehr ein Land, wie die Vereinigten Staaten von Nordamerika z.B., von der großen Industrie als dem Hintergrund seiner Entwicklung ausgeht, desto rascher dieser Zerstörungsprozeß.(325) Die kapitalistische Produktion entwickelt daher nur die Technik und Kombination des gesellschaftlichen Produktionsprozesses, indem sie zugleich die Springquellen alles Reichtums untergräbt: die Erde und den Arbeiter.",
+   "indonesian": "Dalam bidang pertanian industri besar bekerja paling revolusioner sejauh industri itu menghancurkan benteng masyarakat lama, \"petani\", dan menyusupkan pekerja upahan menggantikannya. Kebutuhan perombakan sosial dan pertentangan pedesaan dengan demikian disamakan dengan kebutuhan dan pertentangan kota. Tempat usaha yang paling malas karena kebiasaan dan paling irasional digantikan penerapan ilmu yang sadar, teknologis. Perobekan ikatan keluarga asal pertanian dan manufaktur, yang melingkupi bentuk keduanya yang kekanak-kanakan dan belum berkembang, diselesaikan oleh cara produksi kapitalistis. Tetapi cara itu sekaligus menciptakan prasyarat material sintesis baru yang lebih tinggi, persatuan pertanian dan industri, di atas dasar bentuk-bentuk mereka yang dikerjakan secara bertentangan. Dengan keunggulan penduduk kota yang selalu bertambah, yang ditumpuknya di pusat-pusat besar, produksi kapitalistis di satu pihak menumpuk tenaga gerak historis masyarakat, di pihak lain mengganggu metabolisme antara manusia dan bumi, yaitu kembalinya unsur tanah yang dikonsumsi manusia dalam bentuk bahan makanan dan pakaian ke tanah, jadi syarat alam abadi kesuburan tanah yang bertahan. Dengan itu cara itu sekaligus menghancurkan kesehatan fisik pekerja kota dan kehidupan jiwa pekerja pedesaan.(324) Tetapi cara itu sekaligus memaksa melalui penghancuran keadaan metabolisme itu yang semata-mata timbul secara alamiah, untuk memulihkannya secara sistematis sebagai hukum pengatur produksi sosial dan dalam bentuk yang memadai bagi perkembangan manusia penuh. Dalam pertanian seperti dalam manufaktur perubahan kapitalistis proses produksi tampil sekaligus sebagai martirologi produsen, alat kerja sebagai alat penundukan, alat eksploitasi, dan alat pemiskinan pekerja, kombinasi sosial proses kerja sebagai penindasan terorganisasi atas kehidupannya, kebebasan, dan kemandirian individualnya. Penyebaran pekerja pedesaan atas permukaan yang lebih besar sekaligus mematahkan daya tahan mereka, sedangkan konsentrasi menaikkan daya tahan pekerja kota. Seperti dalam industri kota, dalam pertanian modern daya produktif yang dinaikkan dan pencairan kerja yang lebih besar dibeli melalui perusakan dan pengeringan tenaga kerja itu sendiri. Dan setiap kemajuan pertanian kapitalistis bukan hanya kemajuan dalam seni merampok pekerja, melainkan sekaligus dalam seni merampok tanah, setiap kemajuan dalam menaikkan kesuburannya untuk jangka waktu tertentu sekaligus kemajuan dalam kehancuran sumber-sumber bertahan kesuburan ini. Semakin sebuah negeri, seperti Amerika Serikat Amerika Utara misalnya, berangkat dari industri besar sebagai latar belakang perkembangannya, semakin cepat proses penghancuran ini.(325) Karena itu produksi kapitalistis hanya mengembangkan teknik dan kombinasi proses produksi sosial, dengan sekaligus menggali sumber pancaran segala kekayaan: bumi dan pekerja."
+  },
+  {
+   "id": "KAP-45.04",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(246) \"Ch. Empl. Comm., III. Report\", 1864, p. 108, n. 447.",
+   "indonesian": "(246) \"Ch. Empl. Comm., III. Report\", 1864, hlm. 108, no. 447."
+  },
+  {
+   "id": "KAP-45.05",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(247) In den Vereinigten Staaten ist derartige Reproduktion des Handwerks auf Grundlage der Maschinerie häufig. Die Konzentration, bei dem unvermeidlichen Übergang in den Fabrikbetrieb, wird eben deswegen, im Vergleich zu Europa und selbst zu England, dort mit Siebenmeilenstiefeln marschieren.",
+   "indonesian": "(247) Di Amerika Serikat reproduksi semacam itu kerajinan tangan di atas dasar mesin sering terjadi. Konsentrasi, pada peralihan yang tak terhindarkan ke usaha pabrik, justru karena itu, dibandingkan dengan Eropa dan bahkan dengan Inggris, di sana akan berbaris dengan sepatu tujuh mil."
+  },
+  {
+   "id": "KAP-45.06",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(248) Vgl. \"Reports of Insp. of Fact., 31st Oct. 1865\", p. 64.",
+   "indonesian": "(248) Bdk. \"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 64."
+  },
+  {
+   "id": "KAP-45.07",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(249) Herr Gilllott errichtete zu Birmingham die erste Stahlfedermanufaktur auf großer Stufenleiter. Sie lieferte schon 1851 über 180 Millionen Federn und verzehrte jährlich 120 Tonnen Stahlblech. Birmingham, das diese Industrie im Vereinigten Königreich monopolisiert, produziert jetzt jährlich Milliarden von Stahlfedern. Die Zahl der beschäftigten Personen betrug nach dem Zensus von 1861: 1.428, darunter 1.268 Arbeiterinnen, vom 5. Jahr an einrolliert.",
+   "indonesian": "(249) Tuan Gillott mendirikan di Birmingham manufaktur pena baja pertama dalam skala besar. Manufaktur itu sudah tahun 1851 menghasilkan lebih dari 180 juta pena dan mengonsumsi setiap tahun 120 ton lembaran baja. Birmingham, yang memonopoli industri ini di Kerajaan Bersatu, kini memproduksi setiap tahun miliaran pena baja. Jumlah orang yang dipekerjakan menurut sensus 1861 adalah: 1.428, di antaranya 1.268 pekerja perempuan, didaftarkan sejak tahun ke-5."
+  },
+  {
+   "id": "KAP-45.08",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(250) \"Ch. Empl. Comm., II. Rep.\", 1864, p. LXVIII, n. 415.",
+   "indonesian": "(250) \"Ch. Empl. Comm., II. Rep.\", 1864, hlm. LXVIII, no. 415."
+  },
+  {
+   "id": "KAP-45.09",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(251) Und nun gar Kinder im Feilenschleifen zu Sheffield!",
+   "indonesian": "(251) Dan apalagi anak-anak dalam pengasahan kikir di Sheffield!"
+  },
+  {
+   "id": "KAP-45.10",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(251a) \"Ch. Empl. Comm., V. Rep.\", 1866, p. 3, n. 24; p. 6, n. 55, 56; p. 7, n. 59, 60.",
+   "indonesian": "(251a) \"Ch. Empl. Comm., V. Rep.\", 1866, hlm. 3, no. 24; hlm. 6, no. 55, 56; hlm. 7, no. 59, 60."
+  },
+  {
+   "id": "KAP-45.11",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(252) l.c.p. 114, 115, n. 6-7. Der Kommissär bemerkt richtig, daß, wenn sonst die Maschine den Menschen, hier der Junge verbatim die Maschine ersetzt.",
+   "indonesian": "(252) l.c. hlm. 114, 115, no. 6–7. Komisioner mencatat dengan benar bahwa, bila selain itu mesin menggantikan manusia, di sini anak laki-laki secara verbatim menggantikan mesin."
+  },
+  {
+   "id": "KAP-45.12",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(253) Sieh Bericht über den Lumpenhandel und zahlreiche Belege: \"Public Health, VIII. Report\", Lond. 1866. Appendix, p. 196-208.",
+   "indonesian": "(253) Lihat laporan tentang perdagangan kain perca dan banyak bukti: \"Public Health, VIII. Report\", London 1866. Lampiran, hlm. 196–208."
+  },
+  {
+   "id": "KAP-45.13",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(254) \"Child. Empl. Comm., V. Report\", 1866, p. XVI-XVIII, n. 86-97 und p. 130 bis 133, n. 39-71. Vgl. auch ib., III Report, 1864, p. 48, 56.",
+   "indonesian": "(254) \"Child. Empl. Comm., V. Report\", 1866, hlm. XVI–XVIII, no. 86–97 dan hlm. 130 sampai 133, no. 39–71. Bdk. juga ibid., III Report, 1864, hlm. 48, 56."
+  },
+  {
+   "id": "KAP-45.14",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(255) \"Public Health, VI. Rep.\", Lond. 1864, p. 29, 31.",
+   "indonesian": "(255) \"Public Health, VI. Rep.\", London 1864, hlm. 29, 31."
+  },
+  {
+   "id": "KAP-45.15",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(256) l.c.p. 30. Dr. Simon bemerkt, daß die Sterblichkeit der Londoner Schneider und Drucker vom 25.-35. Jahr in der Tat viel größer ist, weil ihre Londoner Anwender eine große Zahl junger Leute zum 30. Jahr hinauf vom Land als \"Lehrlinge\" und \"improvers\" (die sich in ihrem Handwerk ausbilden wollen) erhalten. Diese figurieren im Zensus als Londoner, sie schwellen die Kopfzahl, worauf die Londoner Sterblichkeitsrate berechnet wird, ohne verhältnismäßig zur Zahl der Londoner Todesfälle beizutragen. Großer Teil von ihnen kehrt nämlich und ganz besonders in schweren Krankheitsfällen, zum Land zurück. (l.c.)",
+   "indonesian": "(256) l.c. hlm. 30. Dr. Simon mencatat bahwa kematian penjahit dan pencetak London dari tahun ke-25 sampai ke-35 sesungguhnya jauh lebih besar, karena pemakai London mereka menerima sejumlah besar orang muda sampai tahun ke-30 dari pedesaan sebagai \"magang\" dan \"improvers\" (yang ingin melatih diri dalam kerajinan mereka). Orang-orang ini tampil dalam sensus sebagai orang London, mereka membengkakkan jumlah kepala yang atasnya angka kematian London dihitung, tanpa menyumbang sebanding kepada jumlah kematian London. Sebagian besar dari mereka memang kembali, dan terutama dalam kasus penyakit berat, ke pedesaan. (l.c.)"
+  },
+  {
+   "id": "KAP-45.16",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(257) Es handelt sich hier um gehämmerte Nägel im Unterschied von den maschinenmäßig fabrizierten geschnittenen Nägeln. Siehe \"Child. Empl. Comm., III. Report\", p. XI, p. XIX, n. 125-130; p. 52. n. 11; p. 113-114, n. 487; p. 137, n. 674.",
+   "indonesian": "(257) Di sini ini menyangkut paku yang ditempa berlawanan dengan paku potong yang dibuat secara mesin. Lihat \"Child. Empl. Comm., III. Report\", hlm. XI, hlm. XIX, no. 125–130; hlm. 52, no. 11; hlm. 113–114, no. 487; hlm. 137, no. 674."
+  },
+  {
+   "id": "KAP-45.17",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(258) \"Child. Empl. Comm., II. Report\", p. XXII, n. 166.",
+   "indonesian": "(258) \"Child. Empl. Comm., II. Report\", hlm. XXII, no. 166."
+  },
+  {
+   "id": "KAP-45.18",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(259) \"Child. Empl. Comm., II. Report\", 1864, p. XIX, XX, XXI.",
+   "indonesian": "(259) \"Child. Empl. Comm., II. Report\", 1864, hlm. XIX, XX, XXI."
+  },
+  {
+   "id": "KAP-45.19",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(260) l.c.p. XXI, XXII.",
+   "indonesian": "(260) l.c. hlm. XXI, XXII."
+  },
+  {
+   "id": "KAP-45.20",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(261) l.c.p. XXIX, XXX.",
+   "indonesian": "(261) l.c. hlm. XXIX, XXX."
+  },
+  {
+   "id": "KAP-45.21",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(262) l.c.p. XL, XLI.",
+   "indonesian": "(262) l.c. hlm. XL, XLI."
+  },
+  {
+   "id": "KAP-45.22",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(263) \"Child. Empl. Comm., I. Rep.\", 1863, p. 185.",
+   "indonesian": "(263) \"Child. Empl. Comm., I. Rep.\", 1863, hlm. 185."
+  },
+  {
+   "id": "KAP-45.23",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(264) Millinery bezieht sich eigentlich nur auf den Kopfputz, doch auch Damenmäntel und Mantillen, während Dressmakers mit unsren Putzmacherinnen identisch sind.",
+   "indonesian": "(264) Millinery sesungguhnya hanya berkenaan dengan hiasan kepala, tetapi juga mantel perempuan dan mantila, sedangkan dressmakers identik dengan pembuat hiasan kepala kita."
+  },
+  {
+   "id": "KAP-45.24",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(265) Die englische millinery und das dressmaking werden meist in den Baulichkeiten der Anwender, teils durch dort wohnhafte und engagierte Arbeiterinnen, teils durch auswärts wohnende Taglöhnerinnen betrieben.",
+   "indonesian": "(265) Millinery dan dressmaking Inggris kebanyakan dijalankan dalam bangunan pemakai, sebagian oleh pekerja perempuan yang tinggal dan dipekerjakan di sana, sebagian oleh buruh harian perempuan yang tinggal di luar."
+  },
+  {
+   "id": "KAP-45.25",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(266) Kommissär White besuchte eine Manufaktur für Militärkleider, die 1.000 bis 1.200 Personen, fast alle weiblichen Geschlechts, beschäftigte, eine Schuhmanufaktur mit 1.300 Personen, wovon beinahe die Hälfte Kinder und junge Personen usw. (\"Child. Empl. Comm., II. Rep.\", p. XLVII, n. 319.)",
+   "indonesian": "(266) Komisioner White mengunjungi manufaktur pakaian militer, yang mempekerjakan 1.000 sampai 1.200 orang, hampir semua berjenis kelamin perempuan, manufaktur sepatu dengan 1.300 orang, yang hampir separuhnya anak-anak dan orang muda, dan sebagainya. (\"Child. Empl. Comm., II. Rep.\", hlm. XLVII, no. 319.)"
+  },
+  {
+   "id": "KAP-45.26",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(267) Ein Beispiel. Am 26. Februar 1864 enthält der wöchentliche Sterblichkeitsbericht des Register General 5 Fälle von Hungertod. Am selben Tag berichtet die \"Times\" einen neuen Fall von Hungertod. Sechs Opfer des Hungertods in einer Woche!",
+   "indonesian": "(267) Sebuah contoh. Pada 26 Februari 1864 laporan kematian mingguan Register General berisi 5 kasus kematian kelaparan. Pada hari yang sama \"Times\" melaporkan kasus baru kematian kelaparan. Enam korban kematian kelaparan dalam seminggu!"
+  },
+  {
+   "id": "KAP-45.27",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(268) \"Child. Empl. Comm., II. Rep.\", 1864, p. LXVII, n. 406-409; p. 84, n. 124; p. LXXIII, n. 441; p. 68, n. 6; p. 84, n. 126; p. 78, n. 85; p. 76, n. 69; p. LXXII, n. 438.",
+   "indonesian": "(268) \"Child. Empl. Comm., II. Rep.\", 1864, hlm. LXVII, no. 406–409; hlm. 84, no. 124; hlm. LXXIII, no. 441; hlm. 68, no. 6; hlm. 84, no. 126; hlm. 78, no. 85; hlm. 76, no. 69; hlm. LXXII, no. 438."
+  },
+  {
+   "id": "KAP-45.28",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(269) \"Der Mietpreis der Arbeitslokale scheint der Faktor zu sein, der schließlich den Ausschlag gibt, und folglich hat sich in der Hauptstadt das alte System, Arbeit an kleine Unternehmer und Familien auszugeben, am längsten erhalten und ist am ehesten wieder aufgenommen worden.\" (l.c.p. 83, n. 123.) Der Schlußsatz bezieht sich ausschließlich auf Schusterei.",
+   "indonesian": "(269) \"Harga sewa lokal kerja tampaknya faktor yang akhirnya memberikan keputusan, dan akibatnya di ibu kota sistem lama, mengeluarkan pekerjaan kepada pengusaha kecil dan keluarga, paling lama dipertahankan dan paling segera diambil lagi.\" (l.c. hlm. 83, no. 123.) Kalimat akhir secara eksklusif berkenaan dengan pembuatan sepatu."
+  },
+  {
+   "id": "KAP-45.29",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(270) In der Handschuhmacherei usw., wo die Lage der Arbeiter von der der Paupers kaum unterscheidbar, kommt dies nicht vor.",
+   "indonesian": "(270) Dalam pembuatan sarung tangan dan sebagainya, di mana keadaan pekerja hampir tidak dapat dibedakan dari keadaan orang miskin papa, ini tidak terjadi."
+  },
+  {
+   "id": "KAP-45.30",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(271) l.c.p. 83, n. 122.",
+   "indonesian": "(271) l.c. hlm. 83, no. 122."
+  },
+  {
+   "id": "KAP-45.31",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(272) In der für den Großverkauf produzierenden Stiefel- und Schuhmacherei von Leicester allein waren 1864 bereits 800 Nähmaschinen im Gebrauch.",
+   "indonesian": "(272) Dalam pembuatan sepatu bot dan sepatu Leicester yang memproduksi untuk penjualan besar saja tahun 1864 sudah 800 mesin jahit dipakai."
+  },
+  {
+   "id": "KAP-45.32",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(273) l.c.p. 84, n. 124.",
+   "indonesian": "(273) l.c. hlm. 84, no. 124."
+  },
+  {
+   "id": "KAP-45.33",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(274) So im Armee-Kleidungsdepot zu Pimlico, London, in der Hemdenfabrik von Tillie und Henderson zu Londonderry, in der Kleiderfabrik der Firma Tait zu Limerick, die an 1.200 \"Hände\" vernutzt.",
+   "indonesian": "(274) Demikian di depo pakaian tentara di Pimlico, London, di pabrik kemeja Tillie dan Henderson di Londonderry, di pabrik pakaian firma Tait di Limerick, yang memakai kira-kira 1.200 \"tangan\"."
+  },
+  {
+   "id": "KAP-45.34",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(275) \"Die Tendenz zum Fabriksystem.\" (l.c.p. LXVII.) \"Das ganze Gewerbe befindet sich jetzt in einem Übergangsstadium und macht die gleichen Veränderungen durch, die auch die Spitzenindustrie, die Weberei usw., durchgemacht haben.\" (l.c., n. 405.) \"Eine völlige Revolution.\" (l.c.p. XLVI, n. 318.) Zur Zeit der \"Child. Empl. Comm.\" von 1840 war die Strumpfwirkerei noch Handarbeit. Seit 1846 wurde verschiedenartige Maschinerie eingeführt, jetzt durch Dampf getrieben. Die Gesamtzahl der in der englischen Strumpfwirkerei beschäftigten Personen beiderlei Geschlechts und aller Altersstufen vom 3. Jahr an betrug 1862 ungefähr 120.000 Personen. Davon, nach Parliamentary Return vom 11. Februar, 1862 doch nur 4.063 unter der Botmäßigkeit des Fabrikakts.",
+   "indonesian": "(275) \"Kecenderungan ke sistem pabrik.\" (l.c. hlm. LXVII.) \"Seluruh kerajinan kini berada dalam stadium peralihan dan melalui perubahan yang sama, yang juga telah dilalui industri renda, penenunan, dan sebagainya.\" (l.c., no. 405.) \"Revolusi sempurna.\" (l.c. hlm. XLVI, no. 318.) Pada waktu \"Child. Empl. Comm.\" tahun 1840 pembuatan kaus kaki masih kerja tangan. Sejak 1846 berbagai mesin diperkenalkan, kini digerakkan uap. Jumlah keseluruhan orang yang dipekerjakan dalam pembuatan kaus kaki Inggris kedua jenis kelamin dan segala tingkat usia sejak tahun ke-3 tahun 1862 kira-kira 120.000 orang. Dari mereka, menurut Parliamentary Return 11 Februari 1862, namun hanya 4.063 di bawah kekuasaan Undang-Undang Pabrik."
+  },
+  {
+   "id": "KAP-45.35",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(276) So z.B. in der Töpferei berichtet die Firma Cochran von der \"Britannia Pottery, Glasgow\": \"Um unsere Produktionshöhe aufrechtzuerhalten, verwenden wir jetzt in weitem Umfang Maschinen, die von ungelernten Arbeitern bedient werden, und jeder Tag überzeugt uns, daß wir eine größere Menge herstellen können als nach dem alten Verfahren.\" (\"Reports of Insp. of Fact., 31st Oct. 1865\", p. 13.) \"Die Wirkung des Fabrikakts ist, zu weitrer Einführung von Maschinerie zu treiben.\" (l.c.p. 13, 14.)",
+   "indonesian": "(276) Demikian misalnya dalam pembuatan tembikar firma Cochran dari \"Britannia Pottery, Glasgow\" melaporkan: \"Untuk mempertahankan tinggi produksi kami, kami kini dalam lingkup luas memakai mesin yang dilayani pekerja tidak terlatih, dan setiap hari meyakinkan kami bahwa kami dapat membuat jumlah yang lebih besar daripada menurut prosedur lama.\" (\"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 13.) \"Pengaruh Undang-Undang Pabrik adalah mendorong pengenalan mesin lebih lanjut.\" (l.c. hlm. 13, 14.)"
+  },
+  {
+   "id": "KAP-45.36",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(277) So nach Einführung des Fabrikakts in die Töpferei große Zunahme der power jiggers statt der handmoved jiggers.",
+   "indonesian": "(277) Demikian sesudah pengenalan Undang-Undang Pabrik ke pembuatan tembikar pertambahan besar power jiggers sebagai pengganti handmoved jiggers."
+  },
+  {
+   "id": "KAP-45.37",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(278) \"Rep. Insp. Fact., 31st Oct. 1865\", p. 96 und 127.",
+   "indonesian": "(278) \"Rep. Insp. Fact., 31st Oct. 1865\", hlm. 96 dan 127."
+  },
+  {
+   "id": "KAP-45.38",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(279) Die Einführung dieser und andrer Maschinerie in die Zündholzfabrik hat in einem Departement derselben 230 junge Personen durch 32 Jungen und Mädchen von 14 bis 17 Jahren ersetzt. Diese Ersparung von Arbeitern wurde 1865 weitergeführt durch Anwendung der Dampfkraft.",
+   "indonesian": "(279) Pengenalan mesin ini dan mesin lain ke pabrik korek api telah dalam satu departemennya mengganti 230 orang muda dengan 32 anak laki-laki dan perempuan berusia 14 sampai 17 tahun. Penghematan pekerja ini tahun 1865 diteruskan melalui penerapan tenaga uap."
+  },
+  {
+   "id": "KAP-45.39",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(280) \"Child. Empl. Comm., II. Rep.\", 1864, p. IX, n. 50.",
+   "indonesian": "(280) \"Child. Empl. Comm., II. Rep.\", 1864, hlm. IX, no. 50."
+  },
+  {
+   "id": "KAP-45.40",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(281) \"Reports of Insp. of Fact., 31st Oct. 1865\", p. 22.",
+   "indonesian": "(281) \"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 22."
+  },
+  {
+   "id": "KAP-45.41",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(282) \"Die nötigen Verbesserungen ... können in vielen alten Manufakturen nicht eingeführt werden, ohne Kapitalauslage über die Mittel vieler gegenwärtiger Besitzer ... Eine vorübergehende Desorganisation begleitet notwendig die Einführung der Fabrikakte. Der Umfang dieser Desorganisation steht in direktem Verhältnis zur Größe der zu heilenden Mißstände.\" (l.c.p. 96, 97.)",
+   "indonesian": "(282) \"Perbaikan yang perlu ... dalam banyak manufaktur lama tidak dapat diperkenalkan tanpa pengeluaran kapital melampaui sarana banyak pemilik sekarang ... Disorganisasi sementara dengan sendirinya menyertai pengenalan Undang-Undang Pabrik. Lingkup disorganisasi ini berada dalam perbandingan langsung dengan besar keburukan yang harus disembuhkan.\" (l.c. hlm. 96, 97.)"
+  },
+  {
+   "id": "KAP-45.42",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(283) In den Hochöfen z.B. \"wird die Arbeitszeit gegen Ende der Woche im allgemeinen stark ausgedehnt, infolge der Gewohnheit der Arbeiter, am Montag und gelegentlich, teilweise oder ganz, auch am Dienstag zu feiern\". (\"Child. Empl. Comm., III. Rep.\", p. VI.) \"Die kleinen Meister haben im allgemeinen eine sehr unregelmäßige Arbeitszeit. Sie verlieren 2 oder 3 Tage, und dann arbeiten sie die ganze Nacht, um den Verlust aufzuholen ... Sie beschäftigen immer ihre eignen Kinder, wenn sie welche haben.\" (l.c.p. VII.) \"Der Mangel an Regelmäßigkeit beim Arbeitsanfang, der durch die Möglichkeit und die Übung, durch Überarbeit den Verlust einzuholen, gefördert wird.\" (l.c.p. XVIII.) \"Ungeheurer Zeitverlust in Birmingham ... indem sie einen Teil der Zeit bummeln und in der restlichen Zeit sich abschuften.\" (l.c.p. XI.)",
+   "indonesian": "(283) Di tanur tinggi misalnya \"waktu kerja menjelang akhir minggu pada umumnya sangat diperpanjang, akibat kebiasaan pekerja untuk libur pada hari Senin dan sesekali, sebagian atau seluruhnya, juga pada hari Selasa\". (\"Child. Empl. Comm., III. Rep.\", hlm. VI.) \"Majikan kecil pada umumnya mempunyai waktu kerja yang sangat tidak teratur. Mereka kehilangan 2 atau 3 hari, dan kemudian bekerja sepanjang malam untuk mengejar kerugian ... Mereka selalu mempekerjakan anak-anak mereka sendiri, bila mereka mempunyai.\" (l.c. hlm. VII.) \"Kekurangan keteraturan pada awal kerja, yang didorong kemungkinan dan praktik untuk melalui kerja berlebih mengejar kerugian.\" (l.c. hlm. XVIII.) \"Kehilangan waktu sangat besar di Birmingham ... dengan mereka bermalas-malasan sebagian waktu dan dalam waktu tersisa bekerja keras.\" (l.c. hlm. XI.)"
+  },
+  {
+   "id": "KAP-45.43",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(284) \"Child. Empl. Comm., IV. Rep.\", p. XXXII. \"Die Ausdehnung des Eisenbahnsystems soll diese Gewohnheit, plötzliche Ordres zu erteilen, sehr gefördert haben; für die Arbeiter ergeben sich daraus Hetztempo, Vernachlässigung der Essenszeiten und Überstunden.\" (l.c.p. XXXI.)",
+   "indonesian": "(284) \"Child. Empl. Comm., IV. Rep.\", hlm. XXXII. \"Perluasan sistem kereta api dikatakan sangat mendorong kebiasaan memberikan pesanan tiba-tiba ini; bagi pekerja dari itu timbul tempo terburu-buru, pengabaian waktu makan, dan jam berlebih.\" (l.c. hlm. XXXI.)"
+  },
+  {
+   "id": "KAP-45.44",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(285) \"Child. Empl. Comm., IV. Rep.\", p. XXXV, n. 235 und 237.",
+   "indonesian": "(285) \"Child. Empl. Comm., IV. Rep.\", hlm. XXXV, no. 235 dan 237."
+  },
+  {
+   "id": "KAP-45.45",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(286) l.c.p. 127, n.56.",
+   "indonesian": "(286) l.c. hlm. 127, no. 56."
+  },
+  {
+   "id": "KAP-45.46",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(287) \"Was den Verlust anbelangt, der dem Handel durch nicht rechtzeitiges Erfüllen der Ordres zur Verschiffung entsteht, so erinnere ich mich, daß dies das Lieblingsargument der Fabrikherren 1832 war. Nichts, was jetzt zu diesem Gegenstand angeführt werden kann, könnte soviel Gewicht haben wie damals, als der Dampf noch nicht alle Entfernungen halbiert und neue Regelungen des Verkehrs eingeführt hatte. Diese Behauptung erwies sich damals, als wirklich die Probe aufs Exempel gemacht wurde, als nicht stichhaltig und würde gewiß auch jetzt einer Nachprüfung nicht standhalten.\" (\"Reports of Insp. of Fact., 31st Oct. 1862\", p. 54, 44.)",
+   "indonesian": "(287) \"Apa yang menyangkut kerugian yang timbul bagi perdagangan oleh tidak dipenuhinya pesanan tepat waktu untuk pengapalan, saya ingat bahwa ini adalah argumen kesukaan tuan pabrik tahun 1832. Tidak ada yang kini dapat dikemukakan untuk objek ini yang dapat mempunyai bobot sebanyak ketika itu, ketika uap belum membagi dua semua jarak dan memperkenalkan pengaturan baru lalu lintas. Klaim ini terbukti ketika itu, ketika sungguh ujian atas contoh dibuat, tidak bertahan dan pasti juga kini tidak akan tahan pemeriksaan ulang.\" (\"Reports of Insp. of Fact., 31st Oct. 1862\", hlm. 54, 44.)"
+  },
+  {
+   "id": "KAP-45.47",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(288) \"Chil. Empl. Comm., III. Rep.\", p. XVIII, n. 118.",
+   "indonesian": "(288) \"Chil. Empl. Comm., III. Rep.\", hlm. XVIII, no. 118."
+  },
+  {
+   "id": "KAP-45.48",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(289) John Bellers bemerkt schon 1699: \"Die Ungewißheit der Mode vergrößert die Zahl der notleidenden Armen. Sie birgt zwei große Mißstände in sich: 1. die Gesellen leiden im Winter Not aus Mangel an Arbeit, da die Schnittwarenhändler und Webermeister nicht wagen, ihre Kapitalien zur Beschäftigung von Gesellen zu verauslagen, bevor der Frühling kommt und sie wissen, was dann Mode sein wird; 2. im Frühling sind nicht genug Gesellen da, so daß die Webermeister viele Lehrlinge heranziehen müssen, um den Handel des Königreichs in einem viertel oder halben Jahr versorgen zu können, wodurch der Ackersmann vom Pflug gerissen, das flache Land von Arbeitern entblößt, die Städte sich zu einem großen Teil mit Bettlern füllen und manche, die sich zu betteln schämen, im Winter dem Hungertode ausgeliefert werden.\" (\"Essays about the Poor, Manufactures etc.\", p. 9.)",
+   "indonesian": "(289) John Bellers sudah mencatat tahun 1699: \"Ketidakpastian mode memperbesar jumlah orang miskin yang menderita. Mode mengandung dua keburukan besar: 1. para pekerja menderita kekurangan pada musim dingin karena kekurangan pekerjaan, karena pedagang kain potong dan majikan penenun tidak berani mengeluarkan kapital mereka untuk mempekerjakan pekerja sebelum musim semi datang dan mereka tahu apa yang ketika itu akan menjadi mode; 2. pada musim semi tidak cukup pekerja ada, sehingga majikan penenun harus menarik banyak magang untuk dapat menyediakan perdagangan kerajaan dalam seperempat atau setengah tahun, yang dengannya petani ditarik dari bajak, pedesaan dikosongkan dari pekerja, kota-kota sebagian besar diisi pengemis, dan banyak yang malu mengemis pada musim dingin diserahkan kepada kematian kelaparan.\" (\"Essays about the Poor, Manufactures etc.\", hlm. 9.)"
+  },
+  {
+   "id": "KAP-45.49",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(290) \"Child. Empl. Comm., V. Rep.\", p. 171, n.34.",
+   "indonesian": "(290) \"Child. Empl. Comm., V. Rep.\", hlm. 171, no. 34."
+  },
+  {
+   "id": "KAP-45.50",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(291) So heißt es z.B. in den Zeugenaussagen von Bradforder Exporthändlern: \"Unter diesen Umständen ist es klar, daß Jungen nicht länger als vom 8 Uhr morgens bis 7 oder 71/2 Uhr abends in den Warenhäusern beschäftigt zu werden brauchen. Es ist nur eine Frage von Extra-Auslage und Extra-Händen. Die Jungen brauchten nicht so spät in die Nacht hinein zu arbeiten, wären einige Anwender nicht so profithungrig; eine Extramaschine kostet nur 16 oder 18 Pfd.St. ... Alle Schwierigkeiten entspringen aus ungenügenden Vorrichtungen und Raummangel.\" (l.c.p. 171, n.35, 36 u. 38.)",
+   "indonesian": "(291) Demikian misalnya dalam kesaksian saksi pedagang ekspor Bradford dikatakan: \"Dalam keadaan ini jelas bahwa anak laki-laki tidak perlu dipekerjakan lebih lama daripada dari pukul 8 pagi sampai pukul 7 atau 7 1/2 sore di gudang komoditas. Itu hanya pertanyaan pengeluaran ekstra dan tangan ekstra. Anak laki-laki tidak perlu bekerja begitu larut ke malam, seandainya beberapa pemakai tidak begitu lapar laba; mesin ekstra hanya berharga 16 atau 18 pon sterling ... Semua kesulitan timbul dari anstalt yang tidak cukup dan kekurangan ruang.\" (l.c. hlm. 171, no. 35, 36, dan 38.)"
+  },
+  {
+   "id": "KAP-45.51",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(292) l.c.[p. 81, n.32.] Ein Londoner Fabrikant, der übrigens die zwangsweise Regulation des Arbeitstags als Schutzmittel der Arbeiter gegen die Fabrikanten und der Fabrikanten selbst gegen den Großhandel betrachtet, sagt aus: \"Der Druck in unsrem Geschäft ist verursacht durch die Verschiffer, die z.B. Ware mit einem Segelschiff verschicken wollen, um für eine bestimmte Saison an Ort und Stelle zu sein und zugleich die Frachtdifferenz zwischen Segelschiff und Dampfschiff einzustecken, oder von zwei Dampfschiffen das frühere wählen, um vor ihren Konkurrenten auf dem auswärtigen Markt zu erscheinen.\"",
+   "indonesian": "(292) l.c. [hlm. 81, no. 32.] Seorang pabrikan London, yang selain itu memandang pengaturan paksa hari kerja sebagai alat perlindungan pekerja melawan pabrikan dan pabrikan sendiri melawan perdagangan besar, memberi keterangan: \"Tekanan dalam usaha kami disebabkan pengapal, yang misalnya ingin mengapalkan komoditas dengan kapal layar untuk berada di tempat untuk musim tertentu dan sekaligus mengantongi selisih ongkos angkut antara kapal layar dan kapal uap, atau dari dua kapal uap memilih yang lebih awal untuk tampil sebelum pesaing mereka di pasar luar negeri.\""
+  },
+  {
+   "id": "KAP-45.52",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(293) \"Dem könnte abgeholfen werden\", sagt ein Fabrikant, \"auf Kosten einer Erweiterung der Werke unter dem Druck eines allgemeinen Parlamentsakts.\" (l.c.p. X, n. 38.)",
+   "indonesian": "(293) \"Itu dapat ditolong\", kata seorang pabrikan, \"atas biaya perluasan karya di bawah tekanan undang-undang parlemen umum.\" (l.c. hlm. X, no. 38.)"
+  },
+  {
+   "id": "KAP-45.53",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(294) l.c.p. XV, n .72 sqq.",
+   "indonesian": "(294) l.c. hlm. XV, no. 72 dan seterusnya."
+  },
+  {
+   "id": "KAP-45.54",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(295) \"Reports of Insp. of Fact., 31st Oct. 1865\", p. 127.",
+   "indonesian": "(295) \"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 127."
+  },
+  {
+   "id": "KAP-45.55",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(296) Man hat erfahrungsmäßig gefunden, daß ungefähr 25 Kubikzoll Luft bei jeder Atmung mittlerer Intensität von einem gesunden Durchschnittsindividuum konsumiert werden, und ungefähr 20 Atmungen per Minute vorgehen. Der Luftkonsum eines Individuums in 24 Stunden ergäbe danach ungefähr 720.000 Kubikzoll oder 416 Kubikfuß. Man weiß aber, daß einmal eingeatmete Luft nicht mehr zu demselben Prozeß dienen kann, bevor sie in der großen Werkstätte der Natur gereinigt wird. Nach den Experimenten von Valentin und Brunner scheint ein gesunder Mann ungefähr 1.300 Kubikzoll Kohlensäure per Stunde auszuatmen; dies ergäbe ungefähr 8 Unzen solider Kohle, von der Lunge in 24 Stunden abgeworfen. \"Jeder Mann sollte wenigstens 800 Kubikfuß haben.\" (Huxley.)",
+   "indonesian": "(296) Orang telah menemukan secara pengalaman bahwa kira-kira 25 inci kubik udara pada setiap pernapasan intensitas sedang dikonsumsi individu rata-rata yang sehat, dan kira-kira 20 pernapasan per menit terjadi. Konsumsi udara seorang individu dalam 24 jam dengan itu menghasilkan kira-kira 720.000 inci kubik atau 416 kaki kubik. Tetapi orang tahu udara yang sekali dihirup tidak lagi dapat berguna untuk proses yang sama sebelum dibersihkan dalam bengkel besar alam. Menurut eksperimen Valentin dan Brunner seorang laki-laki sehat tampaknya mengembuskan kira-kira 1.300 inci kubik asam karbonat per jam; ini menghasilkan kira-kira 8 ons karbon padat, yang dibuang paru-paru dalam 24 jam. \"Setiap laki-laki harus sekurang-kurangnya mempunyai 800 kaki kubik.\" (Huxley.)"
+  },
+  {
+   "id": "KAP-45.56",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(297) Nach dem englischen Fabrikakt können die Eltern Kinder unter 14 Jahren nicht in die \"kontrollierten\" Fabriken schicken, ohne ihnen zugleich Elementarunterricht erteilen zu lassen. Der Fabrikant ist verantwortlich für die Befolgung des Gesetzes. \"Fabrikunterricht ist obligatorisch, und er gehört zu den Arbeitsbedingungen.\" (\"Reports of Insp. of Fact., 31st Oct. 1865\", p. 111.)",
+   "indonesian": "(297) Menurut Undang-Undang Pabrik Inggris orang tua tidak dapat mengirim anak di bawah 14 tahun ke pabrik \"terkontrol\" tanpa sekaligus membiarkan pengajaran dasar diberikan kepada mereka. Pabrikan bertanggung jawab untuk ketaatan pada undang-undang. \"Pengajaran pabrik wajib, dan ia termasuk syarat kerja.\" (\"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 111.)"
+  },
+  {
+   "id": "KAP-45.57",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(298) Über die vorteilhaftesten Erfolge der Verbindung von Gymnastik (für Jungen auch militärischer Exerzitien) mit Zwangsunterricht der Fabrikkinder und Armenschüler sieh die Rede von N. W. Senior im 7. jährlichen Kongreß der \"National Association for the Promotion of Social Science\" in \"Report of Proceedings etc.\", Lond. 1863, p. 63, 64, ebenso den Bericht der Fabrikinspektoren für 31. Okt. 1865, p.118, 119, 120, 126 sqq.",
+   "indonesian": "(298) Tentang hasil paling menguntungkan penggabungan gimnastik (untuk anak laki-laki juga latihan militer) dengan pengajaran paksa anak pabrik dan murid miskin lihat pidato N. W. Senior dalam kongres tahunan ke-7 \"National Association for the Promotion of Social Science\" dalam \"Report of Proceedings etc.\", London 1863, hlm. 63, 64, demikian pula laporan inspektur pabrik untuk 31 Oktober 1865, hlm. 118, 119, 120, 126 dan seterusnya."
+  },
+  {
+   "id": "KAP-45.58",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(299) \"Reports of Insp. of Fact.\", l.c. p.118, 119. Ein naiver Seidenfabrikant erklärt den Untersuchungskommissären der \"Child. Empl. Comm.\": \"Ich durchaus überzeugt, daß das wahre Geheimnis der Produktion tüchtiger Arbeiter gefunden ist in der Vereinigung der Arbeit mit Unterricht von der Periode der Kindheit an. Natürlich muß die Arbeit weder zu anstrengend noch widerlich und ungesund sein. Ich wünschte, meine eignen Kinder hätten Arbeit und Spiel zur Abwechslung von der Schule.\" (\"Child. Empl. Comm., V. Rep.\", p. 82, n.36.)",
+   "indonesian": "(299) \"Reports of Insp. of Fact.\", l.c. hlm. 118, 119. Seorang pabrikan sutra naif menyatakan kepada komisioner penyelidikan \"Child. Empl. Comm.\": \"Saya sepenuhnya yakin bahwa rahasia sejati produksi pekerja cakap ditemukan dalam persatuan kerja dengan pengajaran sejak periode masa kanak-kanak. Tentu saja kerja tidak boleh terlalu melelahkan maupun menjijikkan dan tidak sehat. Saya berharap anak-anak saya sendiri mempunyai kerja dan permainan sebagai pergantian dari sekolah.\" (\"Child. Empl. Comm., V. Rep.\", hlm. 82, no. 36.)"
+  },
+  {
+   "id": "KAP-45.59",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(300) Senior, l.c.p. 66. Wie die große Industrie auf einem gewissen Höhegrad durch die Umwälzung der materiellen Produktionsweise und der gesellschaftlichen Produktionsverhältnisse auch die Köpfe umwälzt, zeigt schlagend ein Vergleich zwischen der Rede des N. W. Senior von 1863 und seiner Philippika gegen das Fabrikgesetz von 1833 oder ein Vergleich der Ansichten des erwähnten Kongresses mit der Tatsache, daß es in gewissen ländlichen Teilen Englands armen Eltern immer noch bei Strafe des Hungertods verboten ist, ihre Kinder zu erziehen. So z.B. berichtet Herr Snell als gewöhnliche Praxis in Somersetshire, daß, wenn eine arme Person Pfarreihilfe anspricht, sie gezwungen wird, ihre Kinder aus der Schule zu nehmen. So erzählt Herr Wollaston, Pfarrer zu Feltham, von Fällen, wo alle Unterstützung gewissen Familien versagt wurde, \"weil sie ihre Jungen zur Schule schickten\"!",
+   "indonesian": "(300) Senior, l.c. hlm. 66. Bagaimana industri besar pada tingkat tinggi tertentu melalui perombakan cara produksi material dan hubungan produksi sosial juga merombak kepala, ditunjukkan secara mencolok perbandingan antara pidato N. W. Senior tahun 1863 dan filipikanya melawan undang-undang pabrik tahun 1833 atau perbandingan pandangan kongres yang disebut dengan fakta bahwa di bagian pedesaan tertentu Inggris orang tua miskin masih di bawah hukuman kematian kelaparan dilarang mendidik anak-anak mereka. Demikian misalnya Tuan Snell melaporkan sebagai praktik biasa di Somersetshire bahwa, bila orang miskin menuntut bantuan paroki, ia dipaksa mengambil anak-anaknya dari sekolah. Demikian Tuan Wollaston, pastor di Feltham, menceritakan kasus di mana semua dukungan ditolak kepada keluarga tertentu, \"karena mereka mengirim anak laki-laki mereka ke sekolah\"!"
+  },
+  {
+   "id": "KAP-45.60",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(301) Wo handwerksmäßige Maschinen, durch Menschenkraft getrieben, direkt oder indirekt mit entwickelter und daher mechanische Triebkraft voraussetzender Maschinerie konkurrieren, geht eine große Umwandlung vor mit Bezug auf den Arbeiter, der die Maschine treibt. Ursprünglich ersetzte die Dampfmaschine diesen Arbeiter, jetzt soll er die Dampfmaschine ersetzen. Die Spannung und Verausgabung seiner Arbeitskraft wird daher monströs, und nun gar für Unerwachsne, die zu dieser Tortur verurteilt sind! So fand der Kommissär Longe in Coventry und Umgebung Jungen von 10 bis 15 Jahren zum Drehn der Bandstühle verwandt, abgesehn von jüngeren Kindern, die Stühle von kleinerer Dimension zu drehn hatten. \"Es ist außerordentlich mühsame Arbeit. Der Junge ist ein bloßer Ersatz für Dampfkraft.\" (\"Child. Empl. Comm., V. Rep. 1866\", p.114, n.6.) Über die mörderischen Folgen \"diese Systems der Sklaverei\", wie der offizielle Bericht es nennt, l.c. sq.",
+   "indonesian": "(301) Di mana mesin kerajinan tangan, digerakkan tenaga manusia, secara langsung atau tidak langsung bersaing dengan mesin yang dikembangkan dan karena itu mengandaikan tenaga penggerak mekanis, terjadi perubahan besar berkenaan dengan pekerja yang menggerakkan mesin. Semula mesin uap menggantikan pekerja ini, kini ia harus menggantikan mesin uap. Ketegangan dan pengeluaran tenaga kerjanya karena itu mengerikan, dan apalagi untuk yang belum dewasa, yang dihukum untuk siksaan ini! Demikian Komisioner Longe menemukan di Coventry dan sekitarnya anak laki-laki berusia 10 sampai 15 tahun dipakai untuk memutar alat tenun pita, terlepas dari anak-anak lebih muda yang harus memutar alat tenun berdimensi lebih kecil. \"Itu pekerjaan yang luar biasa melelahkan. Anak laki-laki adalah pengganti semata tenaga uap.\" (\"Child. Empl. Comm., V. Rep. 1866\", hlm. 114, no. 6.) Tentang akibat membunuh \"sistem perbudakan ini\", seperti laporan resmi menyebutnya, l.c. dan seterusnya."
+  },
+  {
+   "id": "KAP-45.61",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(302) l.c.p. 3, n. 24.",
+   "indonesian": "(302) l.c. hlm. 3, no. 24."
+  },
+  {
+   "id": "KAP-45.62",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(303) l.c.p. 7, n. 60.",
+   "indonesian": "(303) l.c. hlm. 7, no. 60."
+  },
+  {
+   "id": "KAP-45.63",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(304) \"In einigen Teilen von Hochschottland ... erschienen viele Schafhirten und cotters mit Frau und Kind, nach dem Statistical Account, in Schuhen, die sie selbst gemacht aus Leder, das sie selbst gegerbt, in Kleidern, die keine Hand außer ihrer eignen angetastet, deren Material sie selbst von den Schafen geschoren oder wofür sie den Flachs selbst gebaut hatten. In die Zubereitung der Kleider ging kaum irgendein gekaufter Artikel ein, mit Ausnahme von Pfrieme, Nadel, Fingerhut und sehr wenigen Teilen des im Weben angewandten Eisenwerks. Die Farben wurden von den Weibern selbst von Bäumen, Gesträuchen und Kräutern gewonnen usw.\" (Dugald Stewart, \"Works\", ed. Hamilton, vol. VIII, p. 327-328.)",
+   "indonesian": "(304) \"Di beberapa bagian Skotlandia Tinggi ... banyak gembala dan cotters tampil dengan istri dan anak, menurut Statistical Account, dalam sepatu yang mereka buat sendiri dari kulit yang mereka samak sendiri, dalam pakaian yang tidak disentuh tangan selain tangan mereka sendiri, yang bahannya mereka cukur sendiri dari domba atau yang untuknya mereka menanam rami sendiri. Ke dalam persiapan pakaian hampir tidak ada artikel yang dibeli masuk, kecuali penusuk, jarum, bidal, dan sangat sedikit bagian perkakas besi yang dipakai dalam penenunan. Warna diperoleh perempuan sendiri dari pohon, semak, dan tumbuhan, dan sebagainya.\" (Dugald Stewart, \"Works\", disunting Hamilton, jilid VIII, hlm. 327–328.)"
+  },
+  {
+   "id": "KAP-45.64",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(305) In dem berühmten \"Livre des métiers\" des Etienne Boileau wird unter andrem vorgeschrieben, daß ein Geselle bei seiner Aufnahme unter die Meister einen Eid leiste, \"seine Brüder brüderlich zu lieben, sie zu stützen, jeder in seinem métier, nicht freiwillig die Gewerksgeheimnisse zu verraten und sogar im Interesse der Gesamtheit nicht zur Empfehlung seiner eignen Ware den Käufer auf die Fehler des Machwerks von andren aufmerksam zu machen\".",
+   "indonesian": "(305) Dalam \"Livre des métiers\" terkenal Etienne Boileau antara lain ditentukan bahwa seorang pekerja pada penerimaannya di antara majikan mengucapkan sumpah, \"mencintai saudara-saudaranya secara persaudaraan, mendukung mereka, setiap orang dalam métier-nya, tidak secara sukarela mengkhianati rahasia kerajinan, dan bahkan demi kepentingan keseluruhan tidak untuk rekomendasi komoditasnya sendiri menarik perhatian pembeli pada cacat hasil kerja orang lain\"."
+  },
+  {
+   "id": "KAP-45.65",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(306) \"Die Bourgeoisie kann nicht existieren, ohne die Produktionsinstrumente, also die Produktionsverhältnisse, also sämtliche gesellschaftlichen Verhältnisse fortwährend zu revolutionieren. Unveränderte Beibehaltung der alten Produktionsweise war dagegen die erste Existenzbedingung aller früheren industriellen Klassen. Die fortwährend Umwälzung der Produktion, die ununterbrochene Erschütterung aller gesellschaftlichen Zustände, die ewige Unsicherheit und Bewegung zeichnen die Bourgeoisepoche vor allen früheren aus. Alle festen, eingerosteten Verhältnisse mit ihrem Gefolge von altehrwürdigen Vorstellungen und Anschauungen werden aufgelöst, alle neugebildeten veralten, ehe sie veknöchern können. Alles Ständische und Stehende verdampft, alles Heilige wird entweiht, und die Menschen sind endlich gezwungen, ihre Lebensstellungen, ihre gegenseitigen Beziehungen mit nüchternen Augen anzusehn.\" (F. Engels und Karl Marx, \"Manifest der Kommunistischen Partei\", Lond. 1848, p. 5)",
+   "indonesian": "(306) \"Bourgeoisie tidak dapat ada tanpa terus-menerus merevolusikan instrumen produksi, jadi hubungan produksi, jadi seluruh hubungan sosial. Pemeliharaan tak berubah cara produksi lama sebaliknya adalah syarat keberadaan pertama semua kelas industri sebelumnya. Perombakan terus-menerus produksi, guncangan tak terputus semua keadaan sosial, ketidakpastian dan gerakan abadi membedakan zaman borjuis dari semua zaman sebelumnya. Semua hubungan tetap dan berkarat dengan iringannya pandangan dan pengertian yang dihormati tua larut, semua yang baru terbentuk menua sebelum dapat membatu. Semua yang berdasarkan golongan dan berdiri menguap, semua yang suci dinodai, dan manusia akhirnya dipaksa memandang kedudukan hidup mereka, hubungan timbal balik mereka dengan mata sadar.\" (F. Engels dan Karl Marx, \"Manifest der Kommunistischen Partei\", London 1848, hlm. 5)"
+  },
+  {
+   "id": "KAP-45.66",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(307) \"Ihr nehmt mein Leben, Wenn ihr die Mittel nehmt, wodurch ich lebe.\" (Shakespeare)",
+   "indonesian": "(307) \"Kalian mengambil hidupku, bila kalian mengambil alat yang dengannya aku hidup.\" (Shakespeare)"
+  },
+  {
+   "id": "KAP-45.67",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(308) Ein französischer Arbeiter schreibt bei seiner Rückkehr von San Franzisko: \"Ich hätte nie geglaubt, daß ich fähig wäre, alle die Gewerbe auszuüben, die ich in Kalifornien betrieben habe. Ich war fest überzeugt, daß ich außer zur Buchdruckerei zu nichts gut sei ... Einmal in der Mitte dieser Welt von Abenteurern, welche ihr Handwerk leichter wechseln als ihr Hemde, meiner Treu! ich tat wie die andren. Da das Geschäft der Minenarbeit sich nicht einträglich genug auswies, verließ ich es und zog in die Stadt, wo ich der Reihe nach Typograph, Dachdecker, Bleigießer usw. wurde. Infolge dieser Erfahrung, zu allen Arbeiten tauglich zu sein, fühle ich mich weniger als Molluske und mehr als Mensch.\" (A. Corbon, \"Der l'enseignement professionnel\", 2ème éd. p. 50.)",
+   "indonesian": "(308) Seorang pekerja Prancis menulis pada kepulangannya dari San Francisco: \"Saya tidak pernah percaya bahwa saya mampu menjalankan semua kerajinan yang telah saya jalankan di California. Saya sangat yakin bahwa saya selain untuk percetakan buku tidak baik untuk apa pun ... Sekali di tengah dunia petualang ini, yang mengganti kerajinan mereka lebih mudah daripada kemeja mereka, demi kehormatanku! saya berbuat seperti orang lain. Karena usaha pekerjaan tambang tidak terbukti cukup menguntungkan, saya meninggalkannya dan pindah ke kota, di mana saya berturut-turut menjadi tipograf, tukang atap, penuang timbal, dan sebagainya. Akibat pengalaman ini, cakap untuk semua pekerjaan, saya merasa kurang sebagai moluska dan lebih sebagai manusia.\" (A. Corbon, \"De l'enseignement professionnel\", edisi ke-2, hlm. 50.)"
+  },
+  {
+   "id": "KAP-45.68",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(309) John Bellers, ein wahres Phänomen in der Geschichte der politischen Ökonomie, begriff schon Ende des 17. Jahrhunderts mit vollster Klarheit die notwendige Aufhebung der jetzigen Erziehung und Arbeitseinteilung, welche Hypertrophie und Atrophie auf beiden Extremen der Gesellschaft, wenn auch in entgegengesetzter Richtung, erzeugen. Er sagt u.a. schön: \"Müßig Lernen ist wenig besser als das Lernen von Müßiggang... Körperliche Arbeit hat Gott selbst ursprünglich eingerichtet... Arbeit ist so notwendig für die Gesundheit des Körpers, wie Essen für sein Leben; denn die Schmerzen, welche man sich durch Müßiggang erspart, wird man durch Krankheit bekommen... Arbeit tut Öl auf die Lampe des Lebens, Denken aber entzündet sie... Eine kindisch dumme Beschäftigung\" (dies ahnungsvoll gegen die Basedows und ihre modernen Nachstümper) \"läßt den Geist der Kinder dumm.\" (\"Proposals for raising a Colledge of Industry of all useful Trades and Husbandry\", Lond. 1696, p. 12, 14, 16, 18.)",
+   "indonesian": "(309) John Bellers, fenomena sejati dalam sejarah ekonomi politik, sudah pada akhir abad ke-17 memahami dengan kejelasan penuh penghapusan perlu pendidikan dan pembagian kerja sekarang, yang menghasilkan hipertrofi dan atrofi pada kedua ekstrem masyarakat, meskipun dalam arah berlawanan. Ia antara lain berkata indah: \"Belajar menganggur sedikit lebih baik daripada belajar kemalasan... Kerja tubuh Allah sendiri semula mengaturnya... Kerja sama perlu untuk kesehatan tubuh seperti makan untuk hidupnya; sebab rasa sakit yang dihemat orang melalui kemalasan akan diperolehnya melalui penyakit... Kerja memberi minyak pada lampu hidup, tetapi berpikir menyalakannya... Pekerjaan bodoh kekanak-kanakan\" (ini dengan firasat melawan Basedow dan peniru modern mereka) \"membuat jiwa anak-anak bodoh.\" (\"Proposals for raising a Colledge of Industry of all useful Trades and Husbandry\", London 1696, hlm. 12, 14, 16, 18.)"
+  },
+  {
+   "id": "KAP-45.69",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(310) Diese geht übrigens großenteils auch in kleineren Werkstätten vor, wie wir gesehn bei der Spitzenmanufaktur und Strohflechterei , und wie namentlich auch an den Metallmanufakturen in Sheffield, Birmingham usw. ausführlicher gezeigt werden könnte.",
+   "indonesian": "(310) Kerja ini selain itu sebagian besar juga berlangsung dalam bengkel yang lebih kecil, seperti kita telah melihat pada manufaktur renda dan penganyaman jerami, dan seperti terutama juga pada manufaktur logam di Sheffield, Birmingham, dan sebagainya dapat ditunjukkan lebih rinci."
+  },
+  {
+   "id": "KAP-45.70",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(311) \"Child. Empl. Comm., V. Rep.\", p. XXV, n.162 und II. Rep., p. XXXVIII, n. 285, 289, p. XXV, XXVI, n. 191.",
+   "indonesian": "(311) \"Child. Empl. Comm., V. Rep.\", hlm. XXV, no. 162 dan II. Rep., hlm. XXXVIII, no. 285, 289, hlm. XXV, XXVI, no. 191."
+  },
+  {
+   "id": "KAP-45.71",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(312) \"Fabrikarbeit kann genauso rein und vortrefflich sein wie Hausarbeit, ja vielleicht noch mehr.\" (\"Reports of Insp. of Fact., 31st Oct. 1865\", p. 129.)",
+   "indonesian": "(312) \"Kerja pabrik dapat sama bersih dan unggulnya seperti kerja rumahan, ya mungkin masih lebih.\" (\"Reports of Insp. of Fact., 31st Oct. 1865\", hlm. 129.)"
+  },
+  {
+   "id": "KAP-45.72",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(313) l.c.p. 27, 32.",
+   "indonesian": "(313) l.c. hlm. 27, 32."
+  },
+  {
+   "id": "KAP-45.73",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(314) Massenhafte Belege dazu in den \"Rep. of Insp. of Fact.\".",
+   "indonesian": "(314) Bukti masif untuk itu dalam \"Rep. of Insp. of Fact.\"."
+  },
+  {
+   "id": "KAP-45.74",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(315) \"Child. Empl. Comm., V. Rep.\", p. X, n. 35.",
+   "indonesian": "(315) \"Child. Empl. Comm., V. Rep.\", hlm. X, no. 35."
+  },
+  {
+   "id": "KAP-45.75",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(316) l.c.p. IX, n. 28.",
+   "indonesian": "(316) l.c. hlm. IX, no. 28."
+  },
+  {
+   "id": "KAP-45.76",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(317) l.c.p. XXV, n. 165-167. Vgl. über die Vorzüge des Großbetriebes verglichen mit dem Zwergbetrieb \"Child. Empl. Comm., III. Rep.\", p. 13, n. 144; p. 25, n. 121; p. 26, n. 125; p. 27, n. 140 usw.",
+   "indonesian": "(317) l.c. hlm. XXV, no. 165–167. Bdk. tentang keunggulan usaha besar dibandingkan dengan usaha kerdil \"Child. Empl. Comm., III. Rep.\", hlm. 13, no. 144; hlm. 25, no. 121; hlm. 26, no. 125; hlm. 27, no. 140, dan sebagainya."
+  },
+  {
+   "id": "KAP-45.77",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(318) Die zu maßregelnden Industriezweige sind: Spitzenmanufaktur, Strumpfwirkerei, Strohflechten, Manufaktur von Wearing Apparel mit ihren zahlreichen Arten, künstliche Blumenmacherei, Schuh-, Hut- und Handschuhmacherei, Schneiderei, alle Metallfabriken, von den Hochöfen bis zu den Nadelfabriken usw., Papierfabrik, Glasmanufaktur, Tabaksmanufaktur, India-Rubber Werke, Litzenfabrikation (für die Weberei), Handteppich-Weberei, Regenschirm- und Parasolmanufaktur, Fabrikation von Spindeln und Spulen, Buchdruckerei, Buchbinderei, Schreibmaterialienhandel (Stationery, dazu gehörig Verfertigung von Papierschachteln, Karten, Papierfärben usw.), Seilerei, Manufaktur von Gagatschmuck, Ziegeleien, Hand-Seidenmanufaktur, Coventry-Weberei, Salz-, Talglicht- und Zementierwerke, Zuckerraffinerie, Zwiebackmachen, verschiedne Holz- und andre vermischte Arbeiten.",
+   "indonesian": "(318) Cabang industri yang harus diatur adalah: manufaktur renda, pembuatan kaus kaki, penganyaman jerami, manufaktur Wearing Apparel dengan banyak jenisnya, pembuatan bunga buatan, pembuatan sepatu, topi, dan sarung tangan, penjahitan, semua pabrik logam, dari tanur tinggi sampai pabrik jarum, dan sebagainya, pabrik kertas, manufaktur kaca, manufaktur tembakau, karya India-Rubber, pembuatan tali hias (untuk penenunan), penenunan karpet tangan, manufaktur payung hujan dan payung matahari, pembuatan gelendong dan kumparan, percetakan buku, penjilidan buku, perdagangan bahan tulis (Stationery, termasuk pembuatan kotak kertas, kartu, pewarnaan kertas, dan sebagainya), pembuatan tali, manufaktur perhiasan gagat, tempat pembuatan bata, manufaktur sutra tangan, penenunan Coventry, karya garam, lilin lemak, dan semen, penyulingan gula, pembuatan biskuit, berbagai pekerjaan kayu dan pekerjaan campuran lain."
+  },
+  {
+   "id": "KAP-45.78",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(319) l.c.p. XXV, n. 169.",
+   "indonesian": "(319) l.c. hlm. XXV, no. 169."
+  },
+  {
+   "id": "KAP-45.79",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(319a) Der Factory Acts Extension Act ging durch 12. August 1867. Er reguliert alle Metall-Gießereien, -Schmieden und -Manufakturen, mit Einschluß der Maschinenfabriken, ferner Glas-, Papier-, Guttapercha-, Kautschuk-, Tabakmanufakturen, Buchdruckereien, Buchbindereien, endlich sämtliche Werkstätten, worin mehr als 50 Personen beschäftigt sind. - Der Hours of Labour Regulation Act, passiert 17. August 1867, reguliert die kleinern Werkstätten und die sog. Hausarbeit. - Ich komme auf diese Gesetze, auf den neuen Mining Act von 1872 etc. im II. Band zurück.",
+   "indonesian": "(319a) Factory Acts Extension Act lolos 12 Agustus 1867. Undang-undang itu mengatur semua penuangan, penempaan, dan manufaktur logam, termasuk pabrik mesin, selanjutnya manufaktur kaca, kertas, gutta-percha, karet, tembakau, percetakan buku, penjilidan buku, akhirnya semua bengkel yang di dalamnya lebih dari 50 orang dipekerjakan. — Hours of Labour Regulation Act, disahkan 17 Agustus 1867, mengatur bengkel yang lebih kecil dan apa yang disebut kerja rumahan. — Saya kembali pada undang-undang ini, pada Mining Act baru tahun 1872, dan sebagainya dalam Jilid II."
+  },
+  {
+   "id": "KAP-45.80",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(320) Senior, \"Social Science Congress\", p. 55-58.",
+   "indonesian": "(320) Senior, \"Social Science Congress\", hlm. 55–58."
+  },
+  {
+   "id": "KAP-45.81",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(321) Das Personal der Fabrikinspektion bestand aus 2 Inspektoren, 2 Hilfsinspektoren und 41 Subinspektoren. Acht fernere Subinspektoren wurden 1871 ernannt. Die Gesamtkosten der Vollstreckung der Fabrikgesetze in England, Schottland und Irland beliefen sich 1871/72 auf nur 25.347 Pfd.St., einschließlich der Gerichtskosten bei Prozessen gegen Übertretungen.",
+   "indonesian": "(321) Personel inspeksi pabrik terdiri dari 2 inspektur, 2 inspektur pembantu, dan 41 subinspektur. Delapan subinspektur lebih lanjut ditunjuk tahun 1871. Seluruh biaya pelaksanaan undang-undang pabrik di Inggris, Skotlandia, dan Irlandia tahun 1871/72 hanya 25.347 pon sterling, termasuk biaya pengadilan pada proses melawan pelanggaran."
+  },
+  {
+   "id": "KAP-45.82",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(322) Robert Owen, der Vater der Kooperativfabriken und -boutiquen, der jedoch, wie früher bemerkt, die Illusionen seiner Nachtreter über die Tragweite dieser isolierten Umwandlungselemente keineswegs teilte, ging nicht nur tatsächlich in seinen Versuchen vom Fabriksystem aus, sondern erklärte es auch theoretisch für den Ausgangspunkt der sozialen Revolution. Herr Vissering, Professor der politischen Ökonomie an der Universität zu Leyden, scheint so etwas zu ahnen, wenn er in seinem \"Handboek van Praktische Staathuishoudkunde\", 1860-1862, welches die Plattheiten der Vulgärökonomie in entsprechendster Form vorträgt, für Handwerksbetrieb gegen große Industrie eifert. - {Zur 4. Aufl. - Der \"neue juristische Rattenkönig\", den die englische Gesetzgebung vermittelst der einander widersprechenden Factory Acts, Factory Acts Extension Act und Workshops' Act ins Leben gerufen, wurde endlich unerträglich, und so kam im Factory and Workshop Act 1878 eine Kodifikation der ganzen betreffenden Gesetzgebung zustande. Eine ausführliche Kritik dieses jetzt gültigen Industriekodex Englands kann hier natürlich nicht gegeben werden. Daher mögen folgende Notizen genügen: Der Akt umfaßt 1. Textilfabriken. Hier bleibt so ziemlich alles beim alten: erlaubte Arbeitszeit für Kinder über 10 Jahren: 51/2 Stunden täglich, oder aber 6 Stunden, und dann den Samstag frei; junge Personen und Frauen: 10 Stunden an fünf Tagen, höchstens 61/2 am Samstag. - 2. Nicht-Textilfabriken. Hier sind die Bestimmungen deren von Nr. 1 mehr angenähert als früher, aber noch immer bestehn manche, den Kapitalisten günstige Ausnahmen, die in manchen Fällen durch Spezialerlaubnis des Ministers des Innern noch ausdehnbar sind. - 3. Workshops, definiert ungefähr wie im frühern Akt; soweit Kinder, jugendliche Arbeiter oder Frauen darin beschäftigt, sind Workshops den nicht-textilen Fabriken so ziemlich gleichgestellt, doch wieder mit Erleichterungen im einzelnen. - 4. Workshops, in denen keine Kinder oder jugendliche Arbeiter, sondern nur Personen beiderlei Geschlechts über 18 Jahren beschäftigt werden; für diese Kategorie gelten noch weitre Erleichterungen. - 5. Domestic Workshops, wo nur Familienglieder in der Familienwohnung beschäftigt werden; noch elastischere Bestimmungen und gleichzeitig die Beschränkung, daß der Inspektor ohne besondre ministerielle oder richterliche Erlaubnis nur solche Räume betreten darf, die nicht zugleich als Wohnräume benutzt werden, und endlich die unbedingte Freigebung von Strohflechterei, Spitzenklöppelei und Handschuhmacherei innerhalb der Familie. Bei allen Mängeln ist der Akt immer noch, neben dem schweizerischen Bundesfabrikgesetz vom 23. März 1877, weitaus das beste Gesetz über den Gegenstand. Eine Vergleichung desselben mit dem erwähnten schweizerischen Bundesgesetz ist von besondrem Interesse, weil sie die Vorzüge wie die Nachteile der beiden gesetzgeberischen Methoden - der englischen, \"historischen\", von Fall zu Fall eingreifenden, und der kontinentalen, auf den Traditionen der französischen Revolution aufgebauten, mehr generalisierenden Methode - sehr anschaulich macht. Leider ist der englische Kodex in seiner Anwendung auf Workshops großenteils noch immer toter Buchstabe - wegen unzureichendem Inspektionspersonal. - F. E.}",
+   "indonesian": "(322) Robert Owen, bapak pabrik dan toko koperasi, yang namun, seperti dicatat sebelumnya, sama sekali tidak menganut ilusi pengikutnya tentang jangkauan unsur perubahan terisolasi ini, bukan hanya sesungguhnya dalam percobaannya berangkat dari sistem pabrik, melainkan juga secara teoretis menyatakannya titik berangkat revolusi sosial. Tuan Vissering, profesor ekonomi politik di Universitas Leiden, tampaknya mencium sesuatu semacam itu, ketika dalam \"Handboek van Praktische Staathuishoudkunde\", 1860–1862, yang mengemukakan kedangkalan ekonomi vulgar dalam bentuk paling sesuai, ia bersemangat untuk usaha kerajinan tangan melawan industri besar. — {Untuk edisi ke-4. — \"Raja tikus yuridis baru\", yang dihidupkan perundang-undangan Inggris melalui Factory Acts, Factory Acts Extension Act, dan Workshops' Act yang saling bertentangan, akhirnya menjadi tak tertahankan, dan demikian dalam Factory and Workshop Act 1878 terjadi kodifikasi seluruh perundang-undangan terkait. Kritik rinci kode industri Inggris yang kini berlaku ini di sini tentu saja tidak dapat diberikan. Karena itu catatan berikut boleh cukup: Undang-undang mencakup 1. Pabrik tekstil. Di sini hampir semuanya tetap seperti lama: waktu kerja yang diizinkan untuk anak di atas 10 tahun: 5 1/2 jam setiap hari, atau 6 jam, dan kemudian hari Sabtu bebas; orang muda dan perempuan: 10 jam pada lima hari, paling banyak 6 1/2 pada hari Sabtu. — 2. Pabrik bukan tekstil. Di sini ketentuan lebih didekatkan kepada ketentuan no. 1 daripada dahulu, tetapi masih tetap banyak pengecualian yang menguntungkan kapitalis, yang dalam beberapa kasus melalui izin khusus menteri dalam negeri masih dapat diperluas. — 3. Workshops, didefinisikan kira-kira seperti dalam undang-undang sebelumnya; sejauh anak, pekerja muda, atau perempuan dipekerjakan di dalamnya, workshops hampir disamakan dengan pabrik bukan tekstil, tetapi lagi dengan keringanan dalam rincian. — 4. Workshops, yang di dalamnya tidak ada anak atau pekerja muda, melainkan hanya orang kedua jenis kelamin di atas 18 tahun dipekerjakan; untuk kategori ini berlaku keringanan masih lebih lanjut. — 5. Domestic Workshops, di mana hanya anggota keluarga dalam tempat tinggal keluarga dipekerjakan; ketentuan masih lebih elastis dan pada waktu yang sama pembatasan bahwa inspektur tanpa izin khusus kementerian atau pengadilan hanya boleh memasuki ruang yang tidak sekaligus dipakai sebagai ruang tinggal, dan akhirnya pembebasan tanpa syarat penganyaman jerami, pembuatan renda klos, dan pembuatan sarung tangan di dalam keluarga. Dengan segala kekurangan undang-undang itu masih, di samping undang-undang pabrik federal Swiss 23 Maret 1877, jauh undang-undang terbaik tentang objek itu. Perbandingan undang-undang itu dengan undang-undang federal Swiss yang disebut adalah kepentingan khusus, karena perbandingan itu membuat sangat jelas keunggulan seperti kerugian kedua metode perundang-undangan — metode Inggris, \"historis\", yang campur tangan dari kasus ke kasus, dan metode kontinental, yang dibangun di atas tradisi Revolusi Prancis, yang lebih menggeneralisasikan. Sayangnya kode Inggris dalam penerapannya pada workshops sebagian besar masih huruf mati — karena personel inspeksi yang tidak cukup. — F. E.}"
+  },
+  {
+   "id": "KAP-45.83",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(323) Ausführliche Darstellung der im englischen Ackerbau angewandten Maschinerie findet man in \"Die landwirthschaftliche Geräthe und Maschinen Englands\" von Dr. W. Hamm. 2. Aufl., 1856. In seiner Skizze über den Entwicklungsgang der englischen Agrikultur folgt Herr Hamm zu kritiklos dem Herrn Leonce de Lavergne. {Zur 4. Aufl. - Jetzt natürlich veraltet. - F. E.}",
+   "indonesian": "(323) Gambaran rinci mesin yang dipakai dalam pertanian Inggris orang temukan dalam \"Die landwirthschaftliche Geräthe und Maschinen Englands\" oleh Dr. W. Hamm. Edisi ke-2, 1856. Dalam sketsanya tentang jalan perkembangan pertanian Inggris Tuan Hamm mengikuti terlalu tanpa kritik Tuan Leonce de Lavergne. {Untuk edisi ke-4. — Kini tentu saja usang. — F. E.}"
+  },
+  {
+   "id": "KAP-45.84",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(324) \"Ihr teilt das Volk in zwei feindliche Lager, plumpe Bauern und verweichlichte Zwerge. Lieber Himmel! Eine Nation, zerspalten in landwirtschaftliche und Handelsinteressen, nennt sich gesund, ja hält sich für aufgeklärt und zivilisiert, nicht nur trotz, sondern gerade zufolge dieser ungeheuerlicher und unnatürlichen Trennung.\" (David Urquhart, l.c.p. 119.) Diese Stelle zeigt zugleich die Stärke und die Schwäche einer Art von Kritik, welche die Gegenwart zu be- und verurteilen, aber nicht zu begreifen weiß.",
+   "indonesian": "(324) \"Kalian membagi rakyat menjadi dua kubu musuh, petani kasar dan kurcaci lemah. Ya Tuhan! Sebuah bangsa, terbelah dalam kepentingan pertanian dan perdagangan, menyebut dirinya sehat, ya memandang dirinya tercerahkan dan beradab, bukan hanya meskipun, melainkan justru akibat pemisahan yang mengerikan dan tidak alami ini.\" (David Urquhart, l.c. hlm. 119.) Tempat ini sekaligus menunjukkan kekuatan dan kelemahan jenis kritik yang tahu menilai dan mengutuk masa kini, tetapi tidak memahaminya."
+  },
+  {
+   "id": "KAP-45.85",
+   "section": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+   "english": "(325) Vgl. Liebig, \"Die Chemie in ihrer Anwendung auf Agrikultur und Physiologie\", 7. Auflage, 1862, namentlich auch im Ersten Band die \"Einleitung in die Naturgesetze des Feldbaus\". Die Entwicklung der negativen Seite der modernen Agrikultur, vom naturwissenschaftlichen Standpunkt, ist eins der unsterblichen Verdienste Liebigs. Auch seine historischen Aperçus über die Geschichte der Agrikultur, obgleich nicht ohne grobe Irrtümer, enthalten Lichtblicke. Zu bedauern bleibt, daß er aufs Gratewohl Äußerungen wagt, wie folgende: \"Durch eine weiter getriebne Pulverisierung und häufigeres Pflügen wird der Luftwechsel im Innern poröser Erdteile befördert, und die Oberfläche der Erdteile, auf welche die Luft einwirken soll, vergrößert und erneuert, aber es ist leicht verständlich, daß die Mehrbeträge des Feldes nicht proportionell der auf das Feld verwandten Arbeit sein können, sondern daß sie in einem weit kleineren Verhältnis steigen.\" \"Dieses Gesetz\", fügt Liebig hinzu, \"ist von J. St. Mill zuerst in seinen 'Princ. of Pol. Econ.', v. I, p. 17, in folgender Weise ausgesprochen: 'Daß der Ertrag des Bodens caeteris paribus in einem abnehmenden Verhältnis wächst im Vergleich zum Anwachsen der Zahl der beschäftigten Arbeiter'\" (Herr Mill wiederholt sogar das Ricardosche Schulgesetz in falscher Formel, denn da \"the decrease of the labourers employes\", die Abnahme der angewandten Arbeiter, in England beständig Schritt hielt mit dem Fortschritt der Agrikultur, fände das für und in England erfundne Gesetz wenigstens in England keine Anwendung), \"'ist allgemeine Gesetz der Landwirtschaft', merkwürdig genug, da ihm dessen Grund unbekannt war.\" (Liebig, l.c., Bd. I, p. 143 u. Note.) Abgesehn von irriger Deutung des Wortes \"Arbeit\", worunter Liebig etwas andres versteht als die politische Ökonomie, ist es jedenfalls \"merkwürdig genug\", daß er Herrn J. St. Mill zum ersten Verkünder einer Theorie macht, die James Anderson zur Zeit A. Smiths zuerst veröffentlichte und in verschiedenen Schriften bis in den Anfang des 19. Jahrhunderts hinein wiederholte, die Malthus, überhaupt ein Meister des Plagiats (seine ganze Bevölkerungstheorie ist ein schamloses Plagiat), sich 1815 annexierte, die West zur selben Zeit und unabhängig von Anderson entwickelte, die Ricardo 1817 in Zusammenhang mit der allgemeinen Werttheorie brachte und die von da an unter dem Namen Ricardos die Runde der Welt gemacht hat, die 1820 von James Mill (dem Vater J. St. Mills) vulgarisiert und endlich u.a. auch von Herrn J. St. Mill als bereits Gemeinplatz gewordnes Schuldogma wiederholt wird. Es ist unleugbar, daß J. St. Mill seine jedenfalls \"merkwürdige\" Autorität fast nur ähnlichen Quiproquo verdankt.",
+   "indonesian": "(325) Bdk. Liebig, \"Die Chemie in ihrer Anwendung auf Agrikultur und Physiologie\", edisi ke-7, 1862, terutama juga dalam Jilid Pertama \"Einleitung in die Naturgesetze des Feldbaus\". Perkembangan sisi negatif pertanian modern, dari sudut pandang ilmu alam, adalah salah satu jasa abadi Liebig. Juga apercu historisnya tentang sejarah pertanian, meskipun tidak tanpa kesalahan kasar, berisi kilasan cahaya. Patut disesalkan bahwa ia berani mengemukakan pernyataan secara serampangan, seperti berikut: \"Melalui penghancuran yang diteruskan lebih jauh dan pembajakan yang lebih sering pergantian udara di dalam bagian tanah berpori didorong, dan permukaan bagian tanah, yang atasnya udara harus bekerja, diperbesar dan diperbarui, tetapi mudah dipahami bahwa hasil lebih ladang tidak dapat sebanding dengan kerja yang dipakai pada ladang, melainkan naik dalam perbandingan yang jauh lebih kecil.\" \"Hukum ini\", tambah Liebig, \"pertama kali dinyatakan J. St. Mill dalam 'Princ. of Pol. Econ.', jilid I, hlm. 17, dengan cara berikut: 'Bahwa hasil tanah caeteris paribus naik dalam perbandingan menurun dibandingkan dengan kenaikan jumlah pekerja yang dipekerjakan'\" (Tuan Mill bahkan mengulang hukum sekolah Ricardo dalam rumus salah, sebab karena \"the decrease of the labourers employes\", penurunan pekerja yang dipakai, di Inggris terus-menerus berjalan seiring dengan kemajuan pertanian, hukum yang ditemukan untuk dan di Inggris sekurang-kurangnya di Inggris tidak menemukan penerapan), \"'adalah hukum umum pertanian', cukup aneh, karena dasarnya tidak dikenalnya.\" (Liebig, l.c., jilid I, hlm. 143 dan catatan.) Terlepas dari penafsiran keliru kata \"kerja\", yang di bawahnya Liebig memahami sesuatu lain daripada ekonomi politik, bagaimanapun \"cukup aneh\" bahwa ia membuat Tuan J. St. Mill menjadi pewarta pertama teori yang pertama kali diterbitkan James Anderson pada zaman A. Smith dan diulang dalam berbagai tulisan sampai awal abad ke-19, yang dianeksasi Malthus, pada umumnya ahli plagiat (seluruh teori penduduknya adalah plagiat tidak tahu malu), tahun 1815, yang dikembangkan West pada waktu yang sama dan terlepas dari Anderson, yang dibawa Ricardo tahun 1817 ke dalam hubungan dengan teori nilai umum dan yang sejak itu di bawah nama Ricardo membuat putaran dunia, yang tahun 1820 divulgarkan James Mill (ayah J. St. Mill) dan akhirnya antara lain juga diulang Tuan J. St. Mill sebagai dogma sekolah yang sudah menjadi tempat umum. Tidak dapat disangkal bahwa J. St. Mill berutang otoritasnya yang bagaimanapun \"aneh\" hampir hanya pada quiproquo serupa."
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-45.01",
+  "last_paragraph_id": "KAP-45.85",
+  "sections": [
+   "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)"
+  ]
+ },
+ "reflection_questions": [
+  "Apa maksud gangguan metabolisme manusia–bumi dan pemulihannya secara sistematis?",
+  "Mengapa Marx memasangkan perampokan pekerja dan perampokan tanah?",
+  "Bagaimana membedakan suara Marx, Engels, komisi resmi, dan Liebig dalam unit ini?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-45",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Subbab 10 yang singkat menutup Bab 13 dengan pertanian: mesin membuat pekerja berlebih, petani diganti pekerja upahan, ilmu masuk ke pertanian, kota dan desa dipertentangkan, metabolisme tanah dirusak, dan kemajuan kesuburan jangka pendek merampok sumber bertahan. Catatan kaki (246)–(325) kemudian menjadi aparat raksasa untuk subbab 8–10, dari pena baja dan renda sampai pendidikan, teknologi, keluarga, undang-undang 1878, dan Liebig. Unit ini karena itu sekaligus kesimpulan teoretis bab dan gudang rujukan; membacanya menuntut membedakan teks utama, kutipan sumber, tambahan Engels, dan polemik Marx. Kesimpulan pertanian yang hanya tiga blok menjadi lebih berat karena catatan sesudahnya menunjukkan betapa luas bukti bab ini: undang-undang, pendidikan, teknologi, keluarga, dan ilmu tanah saling mengunci. Pembaca yang hanya mengambil kalimat bumi dan pekerja tanpa aparat itu akan kehilangan mekanisme yang membuat kalimat tersebut lebih dari slogan, sedangkan pembaca yang hanya menumpuk rujukan tanpa kesimpulan akan kehilangan arah argumen Bab 13.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "das Bollwerk der alten Gesellschaft",
+    "heading": "Benteng masyarakat lama yang dihancurkan",
+    "explanation": "Industri besar dalam pertanian paling revolusioner karena menghancurkan benteng masyarakat lama, petani, dan menyusupkan pekerja upahan. Kebutuhan perombakan pedesaan disamakan dengan kota, usaha irasional diganti penerapan ilmu teknologis, dan ikatan keluarga pertanian–manufaktur dirobek. Marx tidak meromantisasi petani lama; bentuk kekanak-kanakan keduanya memang dirobek. Tetapi ia juga melihat prasyarat sintesis lebih tinggi antara pertanian dan industri. Pembaca harus membedakan diagnosis historis Inggris dan Amerika abad ke-19 dari nasib petani di semua tempat dan masa."
+   },
+   {
+    "arabic_phrase": "Stoffwechsel zwischen Mensch und Erde",
+    "heading": "Metabolisme manusia dan bumi",
+    "explanation": "Produksi kapitalistis menumpuk penduduk kota dan mengganggu metabolisme manusia–bumi: unsur tanah yang dikonsumsi sebagai makanan dan pakaian tidak kembali ke tanah, sehingga syarat abadi kesuburan rusak, kesehatan pekerja kota dan kehidupan jiwa pekerja desa dihancurkan. Namun penghancuran keadaan alamiah itu memaksa metabolisme dipulihkan sistematis sebagai hukum pengatur produksi sosial dalam bentuk yang memadai bagi perkembangan manusia. Gagasan ini sering dibaca dalam ekologi modern, tetapi harus dibedakan dari ilmu tanah dan sistem pangan masa kini yang jauh lebih rinci."
+   },
+   {
+    "arabic_phrase": "die Springquellen alles Reichtums",
+    "heading": "Sumber pancaran segala kekayaan",
+    "explanation": "Kalimat penutup bab menyatakan produksi kapitalistis hanya mengembangkan teknik dan kombinasi proses sosial dengan menggali sumber pancaran segala kekayaan: bumi dan pekerja. Setiap kemajuan pertanian adalah kemajuan seni merampok pekerja dan tanah; kesuburan jangka pendek dibeli dengan kehancuran sumber bertahan. Marx memasangkan eksploitasi manusia dan degradasi ekologis dalam satu mekanisme, bukan dua isu terpisah. Klaim sekuat ini perlu diuji dengan sejarah pertanian, teknologi pupuk, dan kebijakan yang berbeda-beda, bukan dijadikan slogan tanpa data."
+   },
+   {
+    "arabic_phrase": "Eine völlige Revolution",
+    "heading": "Revolusi sempurna dalam catatan pakaian",
+    "explanation": "Catatan (275) mengutip kecenderungan sistem pabrik dan revolusi sempurna dalam pembuatan kaus kaki serta pakaian. Catatan-catatan (246)–(275) memberi bukti subbab 8: pena baja Birmingham, pekerja rumahan Tillie, kematian kelaparan, sewa lokal, dan mesin jahit Leicester. Membacanya sesudah subbab 10 memang terbalik dari titik penanda, tetapi pengelompokan sumber mempertahankannya sebagai aparat. Frasa ini mengingatkan revolusi industri berlangsung cabang demi cabang, dengan sisa kerja tangan dan pengecualian undang-undang yang besar, seperti hanya 4.063 dari 120.000 pekerja kaus kaki di bawah Undang-Undang Pabrik."
+   },
+   {
+    "arabic_phrase": "Fabrikunterricht ist obligatorisch",
+    "heading": "Pengajaran pabrik wajib",
+    "explanation": "Catatan (297) menegaskan orang tua tidak dapat mengirim anak di bawah empat belas tahun ke pabrik terkontrol tanpa pengajaran dasar, dan pabrikan bertanggung jawab atas ketaatan. Catatan sekitarnya membahas gimnastik, Senior, Owen, dan larangan mendidik anak miskin di Somersetshire. Aparat ini memperkuat subbab 9: pendidikan bukan hadiah, melainkan syarat kerja yang dipaksakan. Namun catatan (300) juga menunjukkan kepala berubah bersama cara produksi; Senior 1863 berbeda dari filipika 1833. Reformasi mengubah bukan hanya aturan, tetapi juga cara elite membayangkan anak pekerja."
+   },
+   {
+    "arabic_phrase": "Quiproquo",
+    "heading": "Quiproquo Mill dan teori kesuburan tanah",
+    "explanation": "Catatan panjang (325) tentang Liebig membela jasa ilmu alamnya sambil menyerang kekeliruan sejarah teori: J. S. Mill bukan pewarta pertama hukum hasil menurun, melainkan Anderson, Malthus, West, Ricardo, dan James Mill mendahului dalam berbagai bentuk. Marx menuduh otoritas Mill berutang pada quiproquo, tertukarnya orang atau gagasan. Bagian ini menunjukkan polemik bibliografis Marx dan kehati-hatian yang dituntut dalam nisbat gagasan. Pembaca modern perlu memeriksa sejarah ekonomi pertanian dari riset terbaru, bukan menerima silsilah Marx tanpa kolasi."
+   }
+  ],
+  "benefits": [
+   "Menghubungkan eksploitasi pekerja dan degradasi tanah dalam satu analisis.",
+   "Menjelaskan metabolisme manusia–bumi sebagai gagasan historis yang perlu diuji modern.",
+   "Membedakan teks utama, catatan kaki, kutipan, dan sisipan Engels.",
+   "Melatih nisbat gagasan secara hati-hati melalui sengketa Liebig–Mill.",
+   "Menunjukkan revolusi industri berjalan tidak merata antar cabang.",
+   "Mengingatkan pendidikan anak pekerja pernah menjadi syarat hukum, bukan hadiah.",
+   "Memberi penutup bab yang merangkum mesin, undang-undang, dan pertanian."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, pikirkan makanan dan pakaian sebagai aliran bahan: dari tanah mana, oleh siapa, dan ke mana sisa kembali. Jangan memakai frasa bumi dan pekerja sebagai slogan tanpa memeriksa rantai pasok nyata. Saat membaca catatan kaki panjang, tandai siapa berbicara — Marx, Engels, komisi, atau Liebig — agar tidak mencampur suara. Dan bila mengutip gagasan terkenal, telusuri siapa pertama mengatakannya; unit ini menunjukkan otoritas dapat lahir dari tertukarnya nama."
+  ],
+  "misconceptions": "Kekeliruan pertama ialah mengira Marx meromantisasi petani lama; ia menyebut bentuk lama kekanak-kanakan dan melihat sintesis lebih tinggi. Kedua, menyamakan metabolisme Marx dengan seluruh ilmu ekologi modern. Ketiga, mengira catatan kaki (246)–(325) hanya untuk subbab 10; catatan itu untuk subbab 8–10 dan dikelompokkan sesudah teks utama. Keempat, menganggap sisipan Engels 1878 kata-kata Marx 1867. Kelima, menerima silsilah teori hasil menurun tanpa memeriksa sumber sejarah ekonomi terbaru.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — teks dasar unit ini melalui MEW 23, termasuk sisipan Engels yang ditandai.",
+   "Justus von Liebig, Die Chemie in ihrer Anwendung auf Agrikultur und Physiologie, edisi ke-7, 1862 — dikutip dan dikritik Marx dalam catatan (325), bukan dibuka tersendiri.",
+   "Dr. W. Hamm, Die landwirthschaftliche Geräthe und Maschinen Englands, edisi ke-2, 1856 — dirujuk Marx dalam catatan (323), bukan dibuka tersendiri."
+  ]
+ },
+ "title_id": "Unit 45 — Bab 13, Subbab 10: Industri Besar dan Pertanian, beserta Catatan Kaki (246)–(325)",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 45",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 85 blok diambil verbatim dari berkas sumber unit proyek src-unit45.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah subbab 10 penutup Bab 13, lalu catatan kaki (246)–(325) subbab 8–10 dikelompokkan sesudah teks utama; seam dan pengelompokan catatan kaki mengikuti susunan sumber digital proyek, dengan penanda halaman/navigasi dibuang dan catatan kaki dalam urutan sumber digital akhir bab/bagian, sehingga penanda catatan dalam teks utama dan isi catatannya dapat terpisah tempat. Ejaan lama sumber, misalnya daß, muß, gesehn, Arteiter, dan pemenggalan kata dengan tanda hubung, dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam; rumus, tabel, angka, dan satuan dipertahankan utuh. Kolasi visual terhadap cetakan edisi ke-4 tahun 1890 dan edisi pertama 1867, keputusan normalisasi ejaan, dan pemeriksaan varian redaksi menjadi cek terbuka auditor. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan kalimat utuh dan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi; negasi, syarat, dan pengecualian dipertahankan.",
+  "Dr. W. Hamm, Die landwirthschaftliche Geräthe und Maschinen Englands, edisi ke-2 1856: Mesin pertanian Inggris; Engels menandai kini usang pada edisi ke-4.",
+  "David Urquhart, l.c. hlm. 119: Bangsa terbelah kepentingan pertanian dan perdagangan.",
+  "Liebig, Die Chemie in ihrer Anwendung auf Agrikultur und Physiologie, edisi ke-7 1862: Sisi negatif pertanian modern dan sengketa nisbat teori Mill.",
+  "Engels dan Marx, Manifest der Kommunistischen Partei, London 1848, hlm. 5: Bourgeoisie merevolusikan instrumen dan hubungan produksi.",
+  "Factory and Workshop Act 1878 dalam sisipan Engels: Kodifikasi undang-undang pabrik dan bengkel Inggris."
+ ]
+}

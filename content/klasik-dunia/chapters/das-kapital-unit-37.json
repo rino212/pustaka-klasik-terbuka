@@ -1,0 +1,581 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak: 68 blok Jerman/Indonesia sejajar 1:1 (KAP-37.01–KAP-37.68); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-37-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-37",
+ "id_number": 37,
+ "number": 37,
+ "sort_order": 37,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890 suntingan Friedrich Engels, dasar teks Marx-Engels-Werke Band 23. Unit 37 seluruhnya berisi isi catatan kaki (86) sampai (151) Bab 13, yang mengikuti urutan sumber digital dikelompokkan sesudah teks utama seksi 1–3: definisi alat dan mesin, sejarah teknologi, motor dan transmisi, pemindahan nilai mesin, tenaga kuda nominal dan terindikasi, lalu kerja perempuan, anak, opiat, pendidikan, dan awal catatan perpanjangan hari kerja sampai ucapan Ashworth. Seam dinyatakan terbuka: unit mulai di tengah deretan catatan, bukan pada awal bab, dan berakhir pada catatan (151); kelanjutannya catatan (152)–(178) ada pada unit 38. Pagar kritis: catatan-catatan ini klaim, kutipan, dan polemik Marx serta Engels abad ke-19, dibedakan dari riset modern sejarah teknologi, kesehatan kerja, dan keluarga; perbudakan, kolonialisme, kerja anak, opium, dan agama dibaca dalam konteks kritis historisnya, bukan ajakan politik masa kini. Istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+ "nav_label": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+ "toc_label": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+ "lessons_for_youth": [
+  "Periksa definisi satuan sebelum percaya statistik teknologi.",
+  "Penemuan besar jarang karya satu orang; hargai kerja kolektif di baliknya.",
+  "Ilmu dapat diambil alih tanpa dibayar penuh oleh pemakainya.",
+  "Biaya teknologi sering dipindahkan ke keluarga dan tubuh anak.",
+  "Catatan kaki dapat memuat argumen terpenting sebuah buku."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-37",
+ "paragraphs": [
+  {
+   "id": "KAP-37.01",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(86) \"It is questionable, if all the mechanical inventions yet made have lightened the day's toil of any human being.\" Mill hätte sagen sollen, \"of any human being not fed by other people's labour\", denn die Maschinerie hat unstreitig die Zahl der vornehmen Müßiggänger sehr vermehrt.",
+   "indonesian": "(86) “Patut dipertanyakan apakah semua penemuan mekanis yang telah dibuat sampai kini telah meringankan jerih payah harian manusia mana pun.” Mill seharusnya berkata, “manusia mana pun yang tidak diberi makan oleh kerja orang lain”, sebab mesin tak dapat disangkal telah sangat menambah jumlah penganggur terhormat."
+  },
+  {
+   "id": "KAP-37.02",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(87) Sieh z.B. Huttons \"Course of Mathematics\".",
+   "indonesian": "(87) Lihat misalnya Hutton, “Course of Mathematics”."
+  },
+  {
+   "id": "KAP-37.03",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(88) \"Von diesem Gesichtspunkt aus läßt sich denn auch eine scharfe Grenze zwischen Werkzeug und Maschine ziehn: Spaten, Hammer, Meißel usw., Hebel- und Schraubenwerke, für welche, mögen sie übrigens noch so künstlich sein, der Mensch die bewegende Kraft ist ... dies alles fällt unter den Begriff des Werkzeugs; während der Pflug mit der ihn bewegenden Tierkraft, Wind- usw. Mühlen zu den Maschinen zu zählen sind.\" (Wilhelm Schulz, \"Die Bewegung der Produktion\", Zürich 1843, p. 38.) Eine in mancher Hinsicht lobenswerte Schrift.",
+   "indonesian": "(88) “Dari sudut pandang ini dapat ditarik batas tajam antara alat dan mesin: sekop, palu, pahat, dan sebagainya, perkakas tuas dan sekrup, yang untuknya, betapa pun artifisialnya selain itu, manusia adalah kekuatan penggerak … semua ini masuk pengertian alat; sedangkan bajak dengan kekuatan hewan yang menggerakkannya, kincir angin dan sebagainya, harus dihitung sebagai mesin.” (Wilhelm Schulz, “Die Bewegung der Produktion”, Zürich 1843, hlm. 38.) Sebuah tulisan yang dalam beberapa hal patut dipuji."
+  },
+  {
+   "id": "KAP-37.04",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(89) Schon vor ihm wurden, wenn auch sehr unvollkommene, Maschinen zum Vorspinnen angewandt, wahrscheinlich zuerst in Italien. Eine kritische Geschichte der Technologie würde überhaupt nachweisen, wie wenig irgendeine Erfindung des 18. Jahrhunderts einem einzelnen Individuum gehört. Bisher existiert kein solches Werk. Darwin hat das Interesse auf die Geschichte der natürlichen Technologie gelenkt, d.h. auf die Bildung der Pflanzen- und Tierorgane als Produktionsinstrumente für das Leben der Pflanzen und Tiere. Verdient die Bildungsgeschichte der produktiven Organe des Gesellschaftsmenschen, der materiellen Basis jeder besondren Gesellschaftsorganisation, nicht gleiche Aufmerksamkeit? Und wäre sie nicht leichter zu liefern, da, wie Vico sagt, die Menschengeschichte sich dadurch von der Naturgeschichte unterscheidet, daß wir die eine gemacht und die andre nicht gemacht haben? Die Technologie enthüllt das aktive Verhalten des Menschen zur Natur, den unmittelbaren Produktionsprozeß seines Lebens, damit auch seiner gesellschaftlichen Lebensverhältnisse und der ihnen entquellenden geistigen Vorstellungen. Selbst alle Religionsgeschichte, die von dieser materiellen Basis abstrahiert, ist - unkritisch. Es ist in der Tat viel leichter, durch Analyse den irdischen Kern der religiösen Nebelbildungen zu finden, als umgekehrt, aus den jedesmaligen wirklichen Lebensverhältnissen ihre verhimmelten Formen zu entwickeln. Die letztre ist die einzig materialistische und daher wissenschaftliche Methode. Die Mängel des abstrakt naturwissenschaftlichen Materialismus, der den geschichtlichen Prozeß ausschließt, ersieht man schon aus den abstrakten und ideologischen Vorstellungen seiner Wortführer, sobald sie sich über ihre Spezialität hinauswagen.",
+   "indonesian": "(89) Sudah sebelum dia dipakai mesin-mesin, walaupun sangat tidak sempurna, untuk pemintalan awal, barangkali pertama-tama di Italia. Sejarah kritis teknologi pada umumnya akan membuktikan betapa sedikit penemuan abad ke-18 mana pun menjadi milik individu tunggal. Sampai kini karya semacam itu belum ada. Darwin telah mengarahkan perhatian kepada sejarah teknologi alam, yakni pembentukan organ tumbuhan dan hewan sebagai instrumen produksi bagi kehidupan tumbuhan dan hewan. Tidakkah sejarah pembentukan organ-organ produktif manusia masyarakat, basis material setiap organisasi masyarakat yang khas, patut mendapat perhatian yang sama? Dan tidakkah sejarah itu lebih mudah diberikan, karena, seperti kata Vico, sejarah manusia berbeda dari sejarah alam karena yang satu kita buat dan yang lain tidak kita buat? Teknologi menyingkapkan perilaku aktif manusia terhadap alam, proses produksi langsung hidupnya, dengan itu juga hubungan-hubungan hidup kemasyarakatannya dan gambaran-gambaran rohani yang mengalir darinya. Bahkan seluruh sejarah agama yang mengabstraksi dari basis material ini adalah — tidak kritis. Sesungguhnya jauh lebih mudah menemukan, melalui analisis, inti duniawi dari bentukan-bentukan kabut religius daripada sebaliknya mengembangkan, dari hubungan-hubungan hidup nyata setiap masa, bentuk-bentuknya yang disurgakan. Yang terakhir adalah satu-satunya metode materialistis dan karena itu ilmiah. Kekurangan materialisme ilmu alam abstrak, yang meniadakan proses sejarah, sudah tampak dari gambaran-gambaran abstrak dan ideologis para juru bicaranya begitu mereka berani melampaui spesialitas mereka."
+  },
+  {
+   "id": "KAP-37.05",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(90) Namentlich in der ursprünglichen Form des mechanischen Webstuhls erkennt man den alten Webstuhl auf den ersten Blick wieder. Wesentlich verändert erscheint er in seiner modernen Form.",
+   "indonesian": "(90) Terutama dalam bentuk asli alat tenun mekanis orang mengenali kembali alat tenun lama pada pandangan pertama. Berubah secara esensial ia tampil dalam bentuk modernnya."
+  },
+  {
+   "id": "KAP-37.06",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(91) Erst seit ungefähr 1850 wird ein stets wachsender Teil der Werkzeuge der Arbeitsmaschinen maschinenmäßig in England fabriziert, obgleich nicht von denselben Fabrikanten, welche die Maschinen selbst machen. Maschinen zur Fabrikation solcher mechanischen Werkzeuge sind z.B. die automatic bobbin-making engine, card-setting engine, Maschinen zum Machen der Weberlitzen, Maschinen zum Schmieden von mule und throstle Spindeln.",
+   "indonesian": "(91) Baru sejak kira-kira 1850 bagian yang selalu tumbuh dari alat-alat mesin kerja dibuat secara mesin di Inggris, meskipun bukan oleh pabrikan yang sama yang membuat mesin-mesin itu sendiri. Mesin untuk fabrikasi alat mekanis semacam itu misalnya automatic bobbin-making engine, card-setting engine, mesin untuk membuat gun alat tenun, mesin untuk menempa gelendong mule dan throstle."
+  },
+  {
+   "id": "KAP-37.07",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(92) Moses von Ägypten sagt: \"Du sollst dem Ochsen, der drischt, nicht das Maul verbinden.\" Die christlich germanischen Philanthropen legten dagegen dem Leibeignen, den sie als Triebkraft zum Mahlen verwandten, eine große hölzerne Scheibe um den Hals, damit er kein Mehl mit der Hand zum Mund bringen könne.",
+   "indonesian": "(92) Musa dari Mesir berkata: “Janganlah engkau memberangus mulut lembu yang sedang mengirik.” Sebaliknya para filantrop Kristen-Jerman memasang cakram kayu besar di leher budak tanah yang mereka pakai sebagai kekuatan penggerak untuk menggiling, agar ia tidak dapat membawa tepung dengan tangan ke mulutnya."
+  },
+  {
+   "id": "KAP-37.08",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(93) Teils Mangel an lebendigem Wassergefäll, teils Kampf gegen sonstigen Wasserüberfluß zwangen die Holländer zur Anwendung des Winds als Triebkraft. Die Windmühle selbst erhielten sie aus Deutschland, wo diese Erfindung einen artigen Kampf zwischen Adel, Pfaffen und Kaiser hervorrief, wem denn von den drei der Wind \"gehöre\". Luft macht eigen, hieß es in Deutschland, während der Wind Holland frei macht. Was er hier eigen machte, war nicht der Holländer, sondern der Grund und Boden für den Holländer. Noch 1836 wurden 12.000 Windmühlen von 6.000 Pferdekraft in Holland verwandt, um zwei Dritteile des Lands vor Rückverwandlung in Morast zu schützen.",
+   "indonesian": "(93) Sebagian kekurangan terjunan air hidup, sebagian perjuangan melawan kelebihan air lainnya memaksa orang Belanda memakai angin sebagai kekuatan penggerak. Kincir angin itu sendiri mereka terima dari Jerman, tempat penemuan ini menimbulkan pertarungan lucu antara bangsawan, pendeta, dan kaisar, kepada siapa dari ketiganya angin “menjadi milik”. Udara membuat milik, demikian dikatakan di Jerman, sedangkan angin membuat Belanda bebas. Yang dibuatnya menjadi milik di sini bukanlah orang Belanda, melainkan tanah bagi orang Belanda. Masih pada 1836 dipakai 12.000 kincir angin berkekuatan 6.000 tenaga kuda di Belanda untuk melindungi dua pertiga negeri dari berubah kembali menjadi rawa."
+  },
+  {
+   "id": "KAP-37.09",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(94) Sie wurde zwar schon sehr verbessert durch Watts erste, sogenannte einfach wirkende Kampfmaschine, blieb aber in dieser Form bloße Hebemaschine für Wasser und Salzsole.",
+   "indonesian": "(94) Ia memang sudah sangat diperbaiki oleh mesin uap pertama Watt, yang disebut bekerja tunggal, tetapi dalam bentuk ini tetap semata-mata mesin pengangkat air dan air garam."
+  },
+  {
+   "id": "KAP-37.10",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(95) \"Die Vereinigung aller dieser einfachen Instrumente, durch einen einzigen Motor in Bewegung gesetzt, bildet eine Maschine.\" (Babbage, l.c.[p. 136.])",
+   "indonesian": "(95) “Penyatuan semua instrumen sederhana ini, yang digerakkan oleh satu motor tunggal, membentuk sebuah mesin.” (Babbage, l.c. [hlm. 136.])"
+  },
+  {
+   "id": "KAP-37.11",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(96) John C. Morton verlas Dezember 1859 in der Society of Arts einen Aufsatz über \"die in der Agrikultur angewandten Kräfte\". Es heißt darin u.a.: \"Jede Verbeßrung, welche die Gleichförmigkeit des Bodens fördert, macht die Dampfmaschine zur Erzeugung rein mechanischer Kraft anwendbarer ... Pferdekraft wird erheischt, wo krumme Hecken und andre Hindernisse gleichförmige Aktion verhindern. Diese Hindernisse schwinden täglich mehr. In Operationen, die mehr Ausübung des Willens und weniger wirkliche Kraft erfordern, ist die durch den menschlichen Geist von Minute zu Minute gelenkte Kraft, also Menschenkraft, allein anwendbar.\" Herr Morton reduziert dann Dampfkraft, Pferdekraft und Menschenkraft auf die bei Dampfmaschinen gewöhnliche Maßeinheit, nämlich die Kraft, 33.000 Pfund in der Minute um einen Fuß zu heben, und berechnet die Kosten einer Dampfpferdekraft bei der Dampfmaschine auf 3 d. und beim Pferde auf 51/2 d. per Stunde. Ferner kann das Pferd bei voller Erhaltung seiner Gesundheit nur 8 Stunden täglich angewandt werden. Durch Dampfkraft können mindestens 3 von je 7 Pferden auf bebautem Land während des ganzen Jahrs erspart werden, zu einem Kostenpreis, nicht größer als dem der entlaßnen Pferde während der 3 oder 4 Monate, wo sie allein wirklich vernutzt werden. In den Agrikulturoperationen, worin die Dampfkraft angewandt werden kann, verbessert sie endlich, verglichen mit der Pferdekraft, die Qualität des Machwerks. Um das Werk der Dampfmaschine zu verrichten, müßten 66 Arbeiter per Stunde zu zusammen 15 sh., und um das der Pferde zu verrichten, 32 Mann zu zusammen 8 sh per Stunde angewandt werden.",
+   "indonesian": "(96) John C. Morton pada Desember 1859 membacakan di Society of Arts sebuah karangan tentang “kekuatan-kekuatan yang dipakai dalam pertanian”. Di dalamnya antara lain dikatakan: “Setiap perbaikan yang memajukan keseragaman tanah membuat mesin uap lebih dapat dipakai untuk menghasilkan kekuatan mekanis murni … Tenaga kuda dituntut di tempat pagar lengkung dan rintangan lain menghalangi aksi seragam. Rintangan-rintangan ini lenyap setiap hari semakin banyak. Dalam operasi yang menuntut lebih banyak pelaksanaan kehendak dan lebih sedikit kekuatan nyata, kekuatan yang diarahkan roh manusia dari menit ke menit, jadi kekuatan manusia, satu-satunya yang dapat dipakai.” Tuan Morton kemudian mereduksi kekuatan uap, kekuatan kuda, dan kekuatan manusia kepada satuan ukuran yang biasa pada mesin uap, yakni kekuatan mengangkat 33.000 pon dalam semenit setinggi satu kaki, dan menghitung biaya satu tenaga kuda uap pada mesin uap sebesar 3 d. dan pada kuda sebesar 5 1/2 d. per jam. Selanjutnya kuda, dengan pemeliharaan penuh kesehatannya, hanya dapat dipakai 8 jam setiap hari. Melalui kekuatan uap setidaknya 3 dari setiap 7 kuda di tanah yang dibudidayakan dapat dihemat sepanjang tahun, dengan harga biaya tidak lebih besar daripada harga kuda yang dilepas selama 3 atau 4 bulan ketika mereka satu-satunya sungguh dimanfaatkan. Akhirnya dalam operasi pertanian tempat kekuatan uap dapat dipakai, ia, dibandingkan dengan kekuatan kuda, memperbaiki mutu hasil kerja. Untuk mengerjakan pekerjaan mesin uap harus dipakai 66 pekerja per jam dengan total 15 sh., dan untuk mengerjakan pekerjaan kuda-kuda, 32 orang dengan total 8 sh. per jam."
+  },
+  {
+   "id": "KAP-37.12",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(97) Faulhaber, 1625; De Cous, 1688.",
+   "indonesian": "(97) Faulhaber, 1625; De Cous, 1688."
+  },
+  {
+   "id": "KAP-37.13",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(98) Die moderne Erfindung der Turbinen befreit die industrielle Ausbeutung der Wasserkraft von vielen frühern Schranken.",
+   "indonesian": "(98) Penemuan modern turbin membebaskan eksploitasi industri kekuatan air dari banyak batas terdahulu."
+  },
+  {
+   "id": "KAP-37.14",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(99) \"In der Frühzeit der Textilmanufaktur war der Standort der Fabrik von der Existenz eines Wasserlaufs abhängig, der genügend Gefälle hatte, um ein Wasserrad zu drehen; und obwohl nun die Einrichtung der Wassermühlen den Beginn der Auflösung des Systems der Hausindustrie bedeutete, stellten die Mühlen, die notwendigerweise an Wasserläufen gelegen sein mußten und häufig in beträchtlicher Entfernung voneinander standen, eher einen Teil eines ländlichen als eines städtischen Systems dar; erst durch die Einführung der Dampfkraft als Ersatz für den Wasserlauf wurden die Fabriken in Städten und an Orten zusammengedrängt, wo Kohle und Wasser, die zur Dampferzeugung benötigt wurden, in ausreichender Menge vorhanden waren. Die Dampfmaschine ist die Mutter der Industriestädte.\" (A. Redgrave in \"Reports of the Insp. of Fact. 30th April 1860\", p. 36.)",
+   "indonesian": "(99) “Pada masa awal manufaktur tekstil, letak pabrik bergantung pada keberadaan aliran air yang mempunyai terjunan cukup untuk memutar kincir air; dan meskipun kini pendirian kincir air berarti awal pelarutan sistem industri rumah, kincir-kincir itu, yang harus terletak di aliran air dan sering berjarak cukup jauh satu sama lain, lebih merupakan bagian sistem pedesaan daripada sistem perkotaan; baru melalui pengenalan kekuatan uap sebagai pengganti aliran air pabrik-pabrik dikumpulkan di kota-kota dan di tempat-tempat tempat batu bara dan air, yang diperlukan untuk menghasilkan uap, tersedia dalam jumlah cukup. Mesin uap adalah ibu kota-kota industri.” (A. Redgrave dalam “Reports of the Insp. of Fact. 30th April 1860”, hlm. 36.)"
+  },
+  {
+   "id": "KAP-37.15",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(100) Vom Standpunkt der manufakturmäßigen Teilung war Weben keine einfache, sondern vielmehr eine komplizierte handwerksmäßige Arbeit, und so ist der mechanische Webstuhl eine Maschine, die sehr Mannigfaltiges verrichtet. Es ist überhaupt eine falsche Vorstellung, daß die moderne Maschinerie sich ursprünglich solcher Operationen bemächtigt, welche die manufakturmäßige Teilung der Arbeit vereinfacht hatte. Spinnen und Weben wurden während der Manufakturperiode in neue Arten gesondert und ihre Werkzeugen verbessert und variiert, aber der Arbeitsprozeß selbst, in keiner Weise geteilt, blieb handwerksmäßig. Es ist nicht die Arbeit, sondern das Arbeitsmittel, wovon die Maschine ausgeht.",
+   "indonesian": "(100) Dari sudut pandang pembagian kerja manufaktur, menenun bukanlah kerja kerajinan yang sederhana, melainkan yang rumit, dan demikianlah alat tenun mekanis adalah mesin yang mengerjakan hal yang sangat beraneka ragam. Pada umumnya adalah gambaran yang keliru bahwa mesin modern mula-mula menguasai operasi-operasi yang telah disederhanakan oleh pembagian kerja manufaktur. Memintal dan menenun selama periode manufaktur dipisahkan menjadi jenis-jenis baru dan alat-alatnya diperbaiki serta divariasikan, tetapi proses kerja itu sendiri, yang sama sekali tidak terbagi, tetap bersifat kerajinan. Bukan kerja, melainkan alat kerja, yang darinya mesin berangkat."
+  },
+  {
+   "id": "KAP-37.16",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(101) Vor der Epoche der großen Industrie war die Wollmanufaktur die herrschende Manufaktur Englands. In ihr wurden daher während der ersten Hälfte des 18. Jahrhunderts die meisten Experimente gemacht. Der Baumwolle, deren mechanische Verarbeitung minder mühvolle Vorbereitungen erfordert, kamen die an der Schafwolle gemachten Erfahrungen zugut, wie später umgekehrt die mechanische Wollindustrie sich auf Grundlage der mechanischen Baumwollspinnerei und Weberei entwickelt. Einzelne Elemente der Wollmanufaktur sind erst seit den letzten Dezennien dem Fabriksystem einverleibt worden, z.B. das Wollkämmen. \"Die Anwendung mechanischer Kraft auf den Prozeß des Wollkämmens ... , die seit der Einführung der 'Kämmaschine', speziell der Listerschen, in großem Ausmaß erfolgt ... , hatte unzweifelhaft die Wirkung, daß eine große Anzahl von Arbeitern aus der Arbeit geworfen wurde. Wolle wurde vorher mit der Hand gekämmt, zumeist in der Cottage des Kämmers. Jetzt wird sie ganz allgemein in der Fabrik gekämmt, und Handarbeit ist, abgesehen von einigen besonderen Arten von Arbeit, bei denen handgekämmte Wolle noch vorgezogen wird, verdrängt worden. Viele von den Handkämmern fanden Arbeit in den Fabriken, aber das Arbeitsprodukt des Handkämmers ist im Verhältnis zu dem der Maschine so klein, daß eine sehr große Zahl von Kämmern ohne Beschäftigung geblieben ist.\" (\"Rep. of Insp. of Fact. for 31st Oct. 1856\", p. 16.)",
+   "indonesian": "(101) Sebelum zaman industri besar, manufaktur wol adalah manufaktur yang berkuasa di Inggris. Karena itu di dalamnya selama paruh pertama abad ke-18 kebanyakan eksperimen dibuat. Kapas, yang pengolahan mekanisnya menuntut persiapan yang kurang melelahkan, memperoleh manfaat dari pengalaman yang dibuat pada wol domba, seperti kemudian sebaliknya industri wol mekanis berkembang atas dasar pemintalan dan penenunan kapas mekanis. Unsur-unsur tersendiri manufaktur wol baru sejak dasawarsa-dasawarsa terakhir dimasukkan ke dalam sistem pabrik, misalnya penyisiran wol. “Penerapan kekuatan mekanis pada proses penyisiran wol … , yang sejak pengenalan ‘mesin sisir’, khususnya mesin Lister, terjadi dalam skala besar … , tanpa ragu berakibat sejumlah besar pekerja terlempar dari kerja. Wol sebelumnya disisir dengan tangan, kebanyakan di pondok penyisir. Kini wol umumnya disisir di pabrik, dan kerja tangan, terlepas dari beberapa jenis kerja khusus tempat wol sisir tangan masih lebih disukai, telah digeser. Banyak penyisir tangan menemukan kerja di pabrik-pabrik, tetapi produk kerja penyisir tangan dalam perbandingan terhadap produk mesin begitu kecil sehingga jumlah penyisir yang sangat besar tetap tanpa pekerjaan.” (“Rep. of Insp. of Fact. for 31st Oct. 1856”, hlm. 16.)"
+  },
+  {
+   "id": "KAP-37.17",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(102) \"Das Prinzip des Fabriksystems besteht also darin ... die Teilung des Arbeitsprozesses in seine wesentlichen Bestandteile an die Stelle der Verteilung oder Abstufung der Arbeit unter die einzelnen Handwerker zu setzen.\" (Ure, l.c.p. 20.)",
+   "indonesian": "(102) “Prinsip sistem pabrik jadi terdiri dalam … mengganti pembagian atau penjenjangan kerja di antara para perajin tersendiri dengan pembagian proses kerja menjadi unsur-unsur esensialnya.” (Ure, l.c. hlm. 20.)"
+  },
+  {
+   "id": "KAP-37.18",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(103) Der mechanische Webstuhl in seiner ersten Form besteht hauptsächlich aus Holz, der verbesserte, moderne, aus Eisen. Wie sehr im Anfang die alte Form des Produktionsmittels seine neue Form beherrscht, zeigt u.a. die oberflächlichste Vergleichung des modernen Dampfwebstuhls mit dem alten, der modernen Blasinstrumente in Eisengießereien mit der ersten unbehiflichen mechanischen Wiedergeburt des gewöhnlichen Blasbalgs, und vielleicht schlagender als alles andre eine vor der Erfindung der jetzigen Lokomotiven versuchte Lokomotive, die in der Tat zwei Füße hatte, welche sie abwechselnd wie ein Pferd aufhob. Erst nach weitrer Entwicklung der Mechanik und gehäufter praktischer Erfahrung wird die Form die Form gänzlich durch das mechanische Prinzip bestimmt und daher gänzlich emanzipiert von der überlieferten Körperform des Werkzeugs, das sich zur Maschine entpuppt.",
+   "indonesian": "(103) Alat tenun mekanis dalam bentuk pertamanya terutama terdiri dari kayu, yang diperbaiki, modern, dari besi. Betapa pada awalnya bentuk lama alat produksi menguasai bentuk barunya ditunjukkan antara lain oleh perbandingan paling dangkal alat tenun uap modern dengan yang lama, instrumen tiup modern di pengecoran besi dengan kelahiran kembali mekanis pertama yang kikuk dari ububan biasa, dan barangkali lebih mencolok daripada semuanya lokomotif yang dicoba sebelum penemuan lokomotif sekarang, yang sesungguhnya mempunyai dua kaki yang diangkatnya bergantian seperti kuda. Baru sesudah perkembangan mekanika lebih lanjut dan pengalaman praktis yang terkumpul bentuk ditentukan sepenuhnya oleh prinsip mekanis dan karena itu sepenuhnya dibebaskan dari bentuk tubuh tradisional alat yang menetas menjadi mesin."
+  },
+  {
+   "id": "KAP-37.19",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(104) Des Yankee Eli Whitney cottongin war bis zur neuesten Zeit im wesentlichen weniger verändert worden als irgendeine andre Maschine des 18. Jahrhunderts. Erst in den letzten Dezennien (vor 1867) hat ein andrer Amerikaner, Herr Emery von Albany, New York, Whitneys Maschine durch eine ebenso einfache als wirksame Verbeßrung antiquiert.",
+   "indonesian": "(104) Cotton-gin Eli Whitney dari Yankee sampai masa terbaru pada dasarnya kurang berubah daripada mesin abad ke-18 mana pun lainnya. Baru dalam dasawarsa-dasawarsa terakhir (sebelum 1867) orang Amerika lain, Tuan Emery dari Albany, New York, membuat mesin Whitney kuno melalui perbaikan yang sama sederhana dan manjur."
+  },
+  {
+   "id": "KAP-37.20",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(105) \"The Industry of Nations\", Lond. 1855, Part II, p. 239. Es heißt ebendaselbst: \"So einfach und äußerlich unbedeutend, wie dieses Zubehör zur Drehbank erscheinen mag, glauben wir doch nicht zu viel zu behaupten, wenn wir feststellen, daß sein Einfluß auf die bessere und ausgedehntere Verwendung von Maschinen ebenso groß gewesen ist wie der, den Watts Verbesserungen der Dampfmaschine hervorgerufen haben. Seine Einführung hatte sofort eine Vervollkommnung und Verbilligung aller Maschinen zur Folge und trieb zu weiteren Erfindungen und Verbesserungen.\"",
+   "indonesian": "(105) “The Industry of Nations”, London 1855, Bagian II, hlm. 239. Di tempat yang sama dikatakan: “Betapa sederhana dan lahiriah tak berarti pelengkap mesin bubut ini mungkin tampak, kami toh tidak percaya menyatakan terlalu banyak jika kami menetapkan bahwa pengaruhnya atas pemakaian mesin yang lebih baik dan lebih luas sama besarnya dengan pengaruh yang ditimbulkan perbaikan mesin uap Watt. Pengenalannya segera berakibat penyempurnaan dan pemurahan semua mesin dan mendorong penemuan serta perbaikan lebih lanjut.”"
+  },
+  {
+   "id": "KAP-37.21",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(106) Eine dieser Maschinen in London zum Schmieden von paddle-wheel shafts führt den Namen \"Thor\". Sie schmiedet einen Schaft von 161/2 Tonnen Gewicht mit derselben Leichtigkeit, wie der Schmied ein Hufeisen.",
+   "indonesian": "(106) Salah satu mesin ini di London untuk menempa poros roda dayung menyandang nama “Thor”. Ia menempa poros seberat 16 1/2 ton dengan kemudahan yang sama seperti pandai besi menempa tapal kuda."
+  },
+  {
+   "id": "KAP-37.22",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(107) Die in Holz arbeitenden Maschinen, die auch auf kleinem Maßstab angewandt werden können, sind meist amerikanische Erfindung.",
+   "indonesian": "(107) Mesin-mesin yang bekerja pada kayu, yang juga dapat dipakai dalam skala kecil, kebanyakan penemuan Amerika."
+  },
+  {
+   "id": "KAP-37.23",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(108) Die Wissenschaft kostet dem Kapitalisten überhaupt \"nichts\", was ihn durchaus nicht hindert, sie zu exploitieren. Die \"fremde\" Wissenschaft wird dem Kapital einverleibt wie fremde Arbeit. \"Kapitalistische\" Aneignung und \"persönliche\" Aneignung, sei es von Wissenschaft, sei es von materiellem Reichtum, sind aber ganz und gar disparate Dinge. Dr. Ure selbst bejammerte die grobe Unbekanntschaft seiner lieben, Maschinen exploitierenden Fabrikanten mit der Mechanik, und Liebig weiß von der haarsträubenden Unwissenheit der englischen chemischen Fabrikanten in der Chemie zu erzählen.",
+   "indonesian": "(108) Ilmu sama sekali “tidak menelan biaya apa pun” bagi kapitalis, yang sama sekali tidak menghalanginya mengeksploitasinya. Ilmu “asing” dimasukkan ke dalam kapital seperti kerja asing. Akan tetapi pengambilalihan “kapitalis” dan pengambilalihan “pribadi”, entah ilmu entah kekayaan material, adalah hal yang sama sekali berbeda. Dr. Ure sendiri meratapi ketidaktahuan kasar para pabrikan kesayangannya yang mengeksploitasi mesin tentang mekanika, dan Liebig tahu bercerita tentang ketidaktahuan yang mengerikan para pabrikan kimia Inggris dalam kimia."
+  },
+  {
+   "id": "KAP-37.24",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(109) Ricardo faßt diese, übrigens von ihm ebensowenig wie der allgemeine Unterschied zwischen Arbeitsprozeß und Verwertungsprozeß entwickelte Wirkung der Maschinen manchmal so vorzugsweise ins Auge, daß er gelegentlich den Wertbestandteil vergißt, den Maschinen an das Produkt abgeben, und sie ganz und gar mit den Naturkräften zusammenwirft. So z.B. \"Adam Smith unterschätzt nirgends die Dienste, die Naturkräfte und Maschinerie uns leisten, aber er unterscheidet sehr richtig die Natur des Wertes, den sie den Waren zusetzen ... da sie ihre Arbeit kostenlos tun, setzt ihr uns geleisteter Beistand dem Tauschwert nichts zu\". (Ricardo, l.c.p. 336, 337.) Ricardos Bemerkung ist natürlich richtig gegen. J. B. Say, der sich vorfaselt, die Maschinen leisteten den \"Dienst\", Wert zu schaffen, der Teil des \"Profits\" bilde.",
+   "indonesian": "(109) Ricardo kadang-kadang begitu mengutamakan akibat mesin ini, yang selain itu olehnya sama sedikitnya dikembangkan seperti perbedaan umum antara proses kerja dan proses valorisasi, sehingga sesekali ia melupakan bagian nilai yang diserahkan mesin kepada produk dan mencampurkannya sepenuhnya dengan kekuatan-kekuatan alam. Demikian misalnya “Adam Smith di mana pun tidak meremehkan jasa yang diberikan kekuatan alam dan mesin kepada kita, tetapi ia membedakan dengan sangat tepat sifat nilai yang ditambahkannya kepada komoditas … karena mereka mengerjakan kerjanya tanpa biaya, bantuan yang mereka berikan kepada kita tidak menambahkan apa pun kepada nilai tukar”. (Ricardo, l.c. hlm. 336, 337.) Catatan Ricardo tentu benar melawan J. B. Say, yang mengkhayalkan mesin memberikan “jasa” menciptakan nilai, yang membentuk bagian “keuntungan”."
+  },
+  {
+   "id": "KAP-37.25",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(109a) {Note zur 3. Aufl. - Eine \"Pferdekraft\" ist gleich der Kraft von 33.000 Fußpfund in der Minute, d.h. der Kraft, die 33.000 Pfund in der Minute um 1 Fuß (englisch) hebt oder 1 Pfund um 33.000 Fuß. Dies ist die oben gemeinte Pferdekraft. In der gewöhnlichen Geschäftssprache und auch hie und da in Zitaten dieses Buchs wird aber unterschieden zwischen \"nominellen\" und \"kommerziellen\" oder \"indizierten\" Pferdekräften derselben Maschine. Die alte oder nominelle Pferdekraft wird berechnet ausschließlich aus Kolbenhub und Zylinderdurchmesser und läßt Dampfdruck und Kolbengeschwindigkeit ganz außer Berücksichtigung. D.h., faktisch sagt sie aus: Diese Dampfmaschine hat z.B. 50 Pferdekraft, wenn sie mit demselben schwachen Dampfdruck und derselben geringen Kolbengeschwindigkeit getrieben wird wie zur Zeit von Boulton und Watt. Letztere beiden Faktoren sind aber seitdem enorm gewachsen. Um die von einer Maschine heute wirklich gelieferte mechanische Kraft zu messen, wurde der Indikator erfunden, der den Dampfdruck anzeigt. Die Kolbengeschwindigkeit läßt sich leicht feststellen. So ist das Maß der \"indizierten\" oder \"kommerziellen\" Pferdekraft einer Maschine eine mathematische Formel, welche Zylinderdurchmesser, Höhe des Kolbenhubs, Kolbengeschwindigkeit und Dampfdruck gleichzeitig berücksichtigt und damit anzeigt, wievielmal die Maschine in der Minute 33.000 Fußpfund wirklich leistet. Eine nominelle Pferdekraft kann daher in Wirklichkeit drei, vier, selbst fünf indizierte oder wirkliche Pferdekräfte leisten. Dies zur Erklärung verschiedner späterer Zitate. - F. E.}",
+   "indonesian": "(109a) {Catatan untuk edisi ke-3. — Satu “tenaga kuda” sama dengan kekuatan 33.000 kaki-pon dalam semenit, yakni kekuatan yang mengangkat 33.000 pon dalam semenit setinggi 1 kaki (Inggris) atau 1 pon setinggi 33.000 kaki. Inilah tenaga kuda yang dimaksud di atas. Akan tetapi dalam bahasa bisnis biasa dan juga di sana-sini dalam kutipan buku ini dibedakan antara tenaga kuda “nominal” dan “komersial” atau “terindikasi” dari mesin yang sama. Tenaga kuda lama atau nominal dihitung semata-mata dari langkah piston dan diameter silinder dan sama sekali tidak mempertimbangkan tekanan uap dan kecepatan piston. Yakni, secara faktual ia menyatakan: mesin uap ini misalnya mempunyai 50 tenaga kuda jika digerakkan dengan tekanan uap lemah yang sama dan kecepatan piston rendah yang sama seperti pada zaman Boulton dan Watt. Akan tetapi kedua faktor terakhir ini sejak itu tumbuh sangat besar. Untuk mengukur kekuatan mekanis yang kini sungguh diberikan mesin, ditemukan indikator, yang menunjukkan tekanan uap. Kecepatan piston mudah ditetapkan. Demikianlah ukuran tenaga kuda “terindikasi” atau “komersial” suatu mesin adalah rumus matematis yang sekaligus mempertimbangkan diameter silinder, tinggi langkah piston, kecepatan piston, dan tekanan uap dan dengan itu menunjukkan berapa kali mesin dalam semenit sungguh menghasilkan 33.000 kaki-pon. Karena itu satu tenaga kuda nominal dalam kenyataan dapat menghasilkan tiga, empat, bahkan lima tenaga kuda terindikasi atau nyata. Ini untuk menjelaskan berbagai kutipan kemudian. — F. E.}"
+  },
+  {
+   "id": "KAP-37.26",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(110) Der in kapitalistischen Vorstellungen befangne Leser vermißt hier natürlich den \"Zins\", den die Maschine, pro rata ihres Kapitalwerts, dem Produkt zusetzt. Es ist jedoch leicht einzusehn, daß die Maschine, da sie so wenig als irgendein andrer Bestandteil des konstanten Kapitals Neuwert erzeugt, keinen solchen unter dem Namen \"Zins\" zusetzen kann. Es ist ferner klar, daß hier, wo es sich um die Produktion des Mehrwerts handelt, kein Teil desselben unter dem Namen \"Zins\" a priori vorausgesetzt werden kann. Die kapitalistische Rechnungsweise, die prima facie abgeschmackt und den Gesetzen der Wertbildung widersprechend scheint, findet im Dritten Buch dieser Schrift ihre Erklärung.",
+   "indonesian": "(110) Pembaca yang terperangkap dalam gambaran kapitalis tentu merindukan di sini “bunga”, yang ditambahkan mesin, pro rata nilai kapitalnya, kepada produk. Akan tetapi mudah dilihat bahwa mesin, karena ia sama sedikitnya seperti unsur kapital konstan mana pun lainnya menghasilkan nilai baru, tidak dapat menambahkan nilai semacam itu dengan nama “bunga”. Selanjutnya jelas bahwa di sini, tempat yang dipersoalkan adalah produksi nilai lebih, tidak ada bagian nilai lebih yang dapat diandaikan a priori dengan nama “bunga”. Cara hitung kapitalis, yang prima facie tampak hambar dan bertentangan dengan hukum pembentukan nilai, menemukan penjelasannya dalam Buku Ketiga tulisan ini."
+  },
+  {
+   "id": "KAP-37.27",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(111) Dieser von der Maschine zugesetzte Wertbestandteil fällt absolut und relativ, wo sie Pferde verdrängt, überhaupt Arbeitstiere, die nur als Bewegungskraft, nicht als Stoffwechselmaschinen benutzt werden. Nebenbei bemerkt, Descartes mit seiner Definition der Tiere als bloßer Maschinen sieht mit den Augen der Manufakturperiode im Unterschied zum Mittelalter, dem das Tier als Gehilfe des Menschen galt, wie später wieder dem Herrn v. Haller in seiner \"Restauration der Staatswissenschaften\". Daß Descartes ebenso wie Baco eine veränderte Gestalt der Produktion und praktische Beherrschung der Natur durch den Menschen als Resultat der veränderten Denkmethode betrachtete, zeigt sein \"Discours de la Méthode\", wo es u.a. heißt: \"Es ist möglich\" (durch die von ihm in die Philosophie eingeführte Methode), \"zu Kenntnissen zu gelangen, die für das Leben sehr nützlich sind, und an Stelle jener spekulativen Philosophie, die man in den Schulen lehrt, eine praktische Philosophie zu finden, durch die wir die Kräfte und die Wirksamkeit des Feuers, des Wassers, der Luft, der Gestirne und aller anderen uns umgebenden Körper - indem wir sie ebenso genau kennen wie die verschiedenen Gewerbe unserer Handwerker - auch ebenso zu all den Gebrauchszwecken verwenden könnten, für die sie geeignet sind, und uns so zu Meistern und Besitzern der Natur machen können\", und so \"zur Vervollkommnung des menschlichen Lebens beitragen.\" In der Vorrede zu Sir Dudley Norths, \"Discourses upon Trade\" (1691) heißt es, die Methode des Descartes, auf die politischen Ökonomie angewandt, habe sie von alten Märchen und abergläubischen Vorstellungen über Geld, Handel usw. zu befreien angefangen. Im Durchschnitt schließen sich jedoch die englischen Ökonomen der frühern Zeit an Baco und Hobbes als ihre Philosophen an, während Locke später \"der Philosoph\" kat exochn der politischen Ökonomie für England, Frankreich und Italien ward.",
+   "indonesian": "(111) Bagian nilai yang ditambahkan mesin ini turun secara absolut dan relatif di tempat ia menggeser kuda, pada umumnya hewan kerja, yang hanya dipakai sebagai kekuatan gerak, bukan sebagai mesin metabolisme. Sambil lalu dicatat, Descartes dengan definisinya tentang hewan sebagai mesin belaka melihat dengan mata periode manufaktur dalam perbedaan terhadap Abad Pertengahan, yang baginya hewan berlaku sebagai pembantu manusia, seperti kemudian lagi bagi Tuan von Haller dalam “Restauration der Staatswissenschaften”-nya. Bahwa Descartes sama seperti Bacon memandang bentuk produksi yang berubah dan penguasaan praktis alam oleh manusia sebagai hasil metode berpikir yang berubah ditunjukkan oleh “Discours de la Méthode”-nya, tempat antara lain dikatakan: “Mungkin” (melalui metode yang diperkenalkannya ke dalam filsafat) “mencapai pengetahuan yang sangat berguna bagi kehidupan, dan mengganti filsafat spekulatif yang diajarkan di sekolah-sekolah dengan filsafat praktis, yang melaluinya kita, dengan mengenal kekuatan dan kerja api, air, udara, bintang-bintang, dan semua tubuh lain yang mengelilingi kita sama tepatnya seperti berbagai Gewerbe perajin kita, juga dapat memakainya untuk semua tujuan guna yang cocok baginya, dan dengan demikian menjadikan diri kita tuan dan pemilik alam”, dan demikian “menyumbang penyempurnaan kehidupan manusia”. Dalam kata pengantar “Discourses upon Trade” Sir Dudley North (1691) dikatakan metode Descartes, yang diterapkan pada ekonomi politik, telah mulai membebaskannya dari dongeng lama dan gambaran takhayul tentang uang, perdagangan, dan sebagainya. Akan tetapi rata-rata para ekonom Inggris masa lebih awal berpaut pada Bacon dan Hobbes sebagai filsuf mereka, sedangkan Locke kemudian menjadi “filsuf” kat’ exochēn ekonomi politik bagi Inggris, Prancis, dan Italia."
+  },
+  {
+   "id": "KAP-37.28",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(112) Nach einem Jahresbericht der Handelskammer zu Essen (Okt. 1863) produzierte 1862 die Kruppsche Gußstahlfabrik mittelst 161 Schmelz-, Glüh- und Zementöfen, 32 Dampfmaschinen (im Jahr 1800 war das ungefähr die Gesamtzahl der in Manchester angewandten Dampfmaschinen) und 14 Dampfhämmern, welche zusammen 1.236 Pferdekraft repräsentieren, 49 Schmiedeessen, 203 Werkzeugmaschinen und zirka 2.400 Arbeitern - 13 Millionen Pfund Gußstahl. Hier noch nicht 2 Arbeiter auf 1 Pferdekraft.",
+   "indonesian": "(112) Menurut laporan tahunan Kamar Dagang Essen (Oktober 1863), pada 1862 pabrik baja cor Krupp memproduksi dengan 161 tungku lebur, pijar, dan sementasi, 32 mesin uap (pada tahun 1800 itu kira-kira jumlah total mesin uap yang dipakai di Manchester) dan 14 palu uap, yang bersama-sama mewakili 1.236 tenaga kuda, 49 perapian tempa, 203 mesin perkakas dan kira-kira 2.400 pekerja — 13 juta pon baja cor. Di sini belum 2 pekerja per 1 tenaga kuda."
+  },
+  {
+   "id": "KAP-37.29",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(113) Babbage berechnet, daß in Java 117% dem Baumwollwert fast nur durch die Spinnarbeit zugesetzt werden. Zur selben Zeit (1832) betrug in England der Gesamtwert, den Maschinerie und Arbeit der Baumwolle bei der Feinspinnerei zusetzten, ungefähr 33% auf den Wert des Rohmaterials. (\"On the Economy of Machinery\", p. 165, 166.)",
+   "indonesian": "(113) Babbage menghitung bahwa di Jawa 117% ditambahkan kepada nilai kapas hampir hanya oleh kerja pemintalan. Pada masa yang sama (1832) di Inggris nilai total yang ditambahkan mesin dan kerja kepada kapas pada pemintalan halus berjumlah kira-kira 33% atas nilai bahan mentah. (“On the Economy of Machinery”, hlm. 165, 166.)"
+  },
+  {
+   "id": "KAP-37.30",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(114) Beim Maschinendruck außerdem Farbe erspart.",
+   "indonesian": "(114) Pada cetak mesin selain itu warna dihemat."
+  },
+  {
+   "id": "KAP-37.31",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(115) Vgl. \"Paper read by Dr. Watson, Reporter on Products to the Government of India, before the Society of Arts\", 17. April 1860.",
+   "indonesian": "(115) Bandingkan “Paper read by Dr. Watson, Reporter on Products to the Government of India, before the Society of Arts”, 17 April 1860."
+  },
+  {
+   "id": "KAP-37.32",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(116) \"Diese stummen Agenten\" (die Maschinen) \"sind immer das Produkt von viel weniger Arbeit als jene, die sie verdrängen, selbst dann, wenn sie gleichen Geldwert haben.\" (Ricardo, l.c.p. 40.)",
+   "indonesian": "(116) “Agen-agen bisu ini” (mesin-mesin) “selalu produk kerja yang jauh lebih sedikit daripada kerja yang digesernya, bahkan ketika mereka mempunyai nilai uang yang sama.” (Ricardo, l.c. hlm. 40.)"
+  },
+  {
+   "id": "KAP-37.33",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(116a) Note zur 2. Ausgabe. In einer kommunistischen Gesellschaft hätte daher die Maschinerie einen ganz andren Spielraum als in der bürgerlichen Gesellschaft.",
+   "indonesian": "(116a) Catatan untuk edisi ke-2. Dalam masyarakat komunis karena itu mesin akan mempunyai ruang gerak yang sama sekali lain daripada dalam masyarakat borjuis."
+  },
+  {
+   "id": "KAP-37.34",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(117) \"Die Anwender der Arbeit wollen nicht unnötig zwei Schichten von Kindern unter dreizehn in Dienst nehmen ... Eine Gruppe von Fabrikanten, die Spinner von Wollgarn, verwendet tatsächlich heute selten Kinder unter dreizehn Jahren, d.h. Halbzeitler. Sie haben verbesserte und neue Maschinen verschiedener Art eingeführt, durch die eine Verwendung von Kindern\" (d.h. unter 13 J.) \"ganz überflüssig wurde; als Beispiel will ich zur Illustration für diese Verminderung der Zahl der Kinder einen Arbeitsprozeß erwähnen, bei dem an die bestehenden Maschinen ein Apparat, genannt Anstückmaschine, angeschlossen wurde, durch den die Arbeit von sechs oder vier Halbzeitlern, je nach der Beschaffenheit der einzelnen Maschine, von einer jugendlichen Person\" (über 13 J.) \"geleistet werden kann ... Das Halbzeitsystem\" stimulierte \"die Erfindung der Anstückmaschine.\" (\"Reports of Insp. of Fact. for 31st Oct. 1858\", [p. 42, 43].)",
+   "indonesian": "(117) “Para pemakai kerja tidak ingin mempekerjakan tanpa perlu dua regu anak di bawah tiga belas tahun … Sekelompok pabrikan, para pemintal benang wol, sesungguhnya hari ini jarang memakai anak di bawah tiga belas tahun, yakni pekerja paruh waktu. Mereka telah memperkenalkan mesin yang diperbaiki dan baru berbagai jenis, yang melaluinya pemakaian anak” (yakni di bawah 13 tahun) “menjadi sama sekali berlebih; sebagai contoh saya akan menyebut untuk ilustrasi pengurangan jumlah anak ini suatu proses kerja tempat pada mesin yang ada dipasang aparatus, disebut mesin penyambung, yang melaluinya kerja enam atau empat pekerja paruh waktu, menurut sifat mesin tersendiri, dapat dikerjakan oleh satu orang muda” (di atas 13 tahun) “… Sistem paruh waktu” merangsang “penemuan mesin penyambung.” (“Reports of Insp. of Fact. for 31st Oct. 1858”, [hlm. 42, 43].)"
+  },
+  {
+   "id": "KAP-37.35",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(118) \"Maschinerie ... kann häufig solange nicht verwendet werden, solange die Arbeit\" (er meint Lohn) \"nicht steigt.\" (Ricardo, l.c.p. 479.)",
+   "indonesian": "(118) “Mesin … sering tidak dapat dipakai selama kerja” (maksudnya upah) “tidak naik.” (Ricardo, l.c. hlm. 479.)"
+  },
+  {
+   "id": "KAP-37.36",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(119) Sieh \"Report of the Social Science Congress at Edinburgh. Octob. 1863\".",
+   "indonesian": "(119) Lihat “Report of the Social Science Congress at Edinburgh. Octob. 1863”."
+  },
+  {
+   "id": "KAP-37.37",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(120) Dr. Edward Smith wurde während der den Amerikanischen Bürgerkrieg begleitenden Baumwollkrise von der englischen Regierung nach Lancashire, Cheshire usw. geschickt, zur Berichterstattung über den Gesundheitszustand der Baumwollarbeiter. Er berichtet u.a.: Hygienisch habe die Krise, abgesehn von der Verbannung der Arbeiter aus der Fabrikatmosphäre, vielerlei andre Vorteile. Die Arbeiterfrauen fänden jetzt die nötige Muße, ihren Kindern die Brust zu reichen, statt sie mit Godfrey's Cordial (einem Opiat) zu vergiften. Sie hätten die Zeit gewonnen, kochen zu lernen. Unglücklicherweise fiel diese Kochkunst in einen Augenblick, wo sie nichts zu essen hatten. Aber man sieht, wie das Kapital die für die Konsumtion nötige Familienarbeit usurpiert hat zu seiner Selbstverwertung. Ebenso wurde die Krise benutzt, um in eignen Schulen die Töchter der Arbeiter nähen zu lehren. Eine amerikanische Revolution und eine Weltkrise erheischt, damit die Arbeitermädchen, die für die ganze Welt spinnen, nähen lernen!",
+   "indonesian": "(120) Dr. Edward Smith selama krisis kapas yang menyertai Perang Saudara Amerika dikirim pemerintah Inggris ke Lancashire, Cheshire, dan sebagainya, untuk melaporkan keadaan kesehatan pekerja kapas. Ia antara lain melaporkan: secara higienis krisis itu, terlepas dari pengusiran pekerja dari atmosfer pabrik, mempunyai banyak keuntungan lain. Perempuan pekerja kini menemukan waktu luang yang perlu untuk menyusui anak mereka, alih-alih meracuninya dengan Godfrey's Cordial (suatu opiat). Mereka telah memperoleh waktu untuk belajar memasak. Sayangnya seni memasak ini jatuh pada saat mereka tidak mempunyai apa-apa untuk dimakan. Tetapi orang melihat bagaimana kapital telah merampas kerja keluarga yang perlu untuk konsumsi demi valorisasi dirinya. Demikian pula krisis dipakai untuk mengajar anak perempuan pekerja menjahit di sekolah-sekolah tersendiri. Revolusi Amerika dan krisis dunia diperlukan agar gadis-gadis pekerja, yang memintal untuk seluruh dunia, belajar menjahit!"
+  },
+  {
+   "id": "KAP-37.38",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(121) \"Die Zahl der Arbeiter hat sehr zugenommen, weil man immer mehr Männer durch Frauenarbeit und vor allem Erwachsenen- durch Kinderarbeit ersetzt. Drei Mädchen im Alter von 13 Jahren mit Löhnen von 6 bis 8 sh. die Woche haben einen Mann reifen Alters mit einem Lohn von 18 bis 45 sh. verdrängt.\" (Th. de Quincey, \"The Logic of Politic. Econ.\", Lond. 1844, Note zu p. 147.) Da gewisse Funktionen der Familie, z.B. Warten und Säugen der Kinder usw., nicht ganz unterdrückt werden können, müssen die vom Kapital konfiszierten Familienmütter mehr oder minder Stellvertreter dingen. Die Arbeiten, welche der Familienkonsum erheischt, wie Nähen, Flicken usw., müssen durch Kauf fertiger Waren ersetzt werden. Der verminderten Ausgabe von häuslicher Arbeit entspricht also vermehrte Geldausgabe. Die Produktionskosten der Arbeiterfamilie wachsen daher und gleichen die Mehreinnahme aus. Es kommt hinzu, daß Ökonomie und Zweckmäßigkeit in Vernutzung und Bereitung der Lebensmittel unmöglich werden. Über diese von der offiziellen politischen Ökonomie verheimlichten Tatsachen findet man reichliches Material in den \"Reports\" der Fabrikinspektoren, der \"Children's Employment Commission\" und namentlich auch den \"Reports on Public Health\".",
+   "indonesian": "(121) “Jumlah pekerja sangat bertambah, karena orang semakin mengganti laki-laki dengan kerja perempuan dan terutama orang dewasa dengan kerja anak. Tiga gadis berumur 13 tahun dengan upah 6 sampai 8 sh. seminggu telah menggeser seorang laki-laki umur matang dengan upah 18 sampai 45 sh.” (Th. de Quincey, “The Logic of Politic. Econ.”, London 1844, catatan pada hlm. 147.) Karena fungsi-fungsi tertentu keluarga, misalnya menjaga dan menyusui anak dan sebagainya, tidak dapat ditekan sepenuhnya, ibu-ibu keluarga yang disita kapital harus lebih kurang menyewa pengganti. Pekerjaan yang dituntut konsumsi keluarga, seperti menjahit, menambal, dan sebagainya, harus diganti dengan pembelian komoditas jadi. Karena itu pengeluaran kerja rumah tangga yang berkurang berpadanan dengan pengeluaran uang yang bertambah. Biaya produksi keluarga pekerja karena itu tumbuh dan mengimbangi pemasukan tambahan. Ditambah lagi ekonomi dan kesesuaian tujuan dalam memanfaatkan dan menyiapkan bahan makanan menjadi mustahil. Tentang fakta-fakta yang dirahasiakan ekonomi politik resmi ini orang menemukan bahan berlimpah dalam “Reports” inspektur pabrik, “Children's Employment Commission”, dan terutama juga “Reports on Public Health”."
+  },
+  {
+   "id": "KAP-37.39",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(122) Im Kontrast zur großen Tatsache, daß die Beschränkung der Weiber- und Kinderarbeit in den englischen Fabriken von den erwachsnen männlichen Arbeitern dem Kapital aberobert wurde, findet man noch in den jüngsten Berichten der \"Children's Employment Commission\" wahrhaft empörende und durchaus sklavenhändlerische Züge der Arbeitereltern mit Bezug auf den Kinderschacher. Der kapitalistische Pharisäer aber, wie man aus denselben \"Reports\" sehn kann, denunziert diese von ihm selbst geschaffne, verewigte und exploitierte Bestialität, die er sonst \"Freiheit der Arbeit\" tauft. \"Arbeit von kleinen Kindern wurde zu Hilfe genommen ... sogar um für ihr eigen täglich Brot zu arbeiten. Ohne die Kraft, eine so über alles Maß schwere Arbeit zu ertragen, ohne Belehrung, die ihrer künftigen Lebensführung zustatten käme, wurden sie in eine physisch und moralisch verseuchte Umgebung hineingestoßen. Der jüdische Historiker hat über die Zerstörung Jerusalems durch Titus die Bemerkung gemacht, es sei kein Wunder gewesen, daß die Stadt vernichtet, ja so völlig vernichtet worden sei, wenn eine unmenschliche Mutter ihren eigenen Sprößling opferte, um die Gier hemmungslosen Hungers zu stillen.\" (\"Public Economy Concentrated\", Carlisle 1833, p. 66.)",
+   "indonesian": "(122) Dalam kontras terhadap fakta besar bahwa pembatasan kerja perempuan dan anak di pabrik-pabrik Inggris direbut dari kapital oleh pekerja laki-laki dewasa, orang masih menemukan dalam laporan terbaru “Children's Employment Commission” ciri-ciri orang tua pekerja yang sungguh memuakkan dan sepenuhnya bersifat pedagang budak berkenaan dengan perdagangan anak. Akan tetapi orang Farisi kapitalis, seperti dapat dilihat dari “Reports” yang sama, mencela kebinatangan yang diciptakan, diabadikan, dan dieksploitasi oleh dirinya sendiri ini, yang selain itu dibaptisnya “kebebasan kerja”. “Kerja anak-anak kecil dipakai sebagai bantuan … bahkan untuk bekerja demi roti harian mereka sendiri. Tanpa kekuatan menahan kerja yang begitu berat melampaui segala ukuran, tanpa pengajaran yang akan bermanfaat bagi jalan hidup mereka kelak, mereka didorong ke dalam lingkungan yang tercemar secara fisik dan moral. Sejarawan Yahudi tentang penghancuran Yerusalem oleh Titus telah membuat catatan bahwa bukanlah keajaiban kota itu dimusnahkan, bahkan dimusnahkan begitu sepenuhnya, ketika seorang ibu yang tak manusiawi mengorbankan anaknya sendiri untuk memuaskan kerakusan lapar yang tak terkendali.” (“Public Economy Concentrated”, Carlisle 1833, hlm. 66.)"
+  },
+  {
+   "id": "KAP-37.40",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(123) A. Redgrave in \"Reports of Insp. of Fact. for 31st October 1858\", p. 40, 41.",
+   "indonesian": "(123) A. Redgrave dalam “Reports of Insp. of Fact. for 31st October 1858”, hlm. 40, 41."
+  },
+  {
+   "id": "KAP-37.41",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(124) \"Children's Employment Commission, V. Report\", London 1866, p. 81, n. 31. {Zur 4 Aufl. - Die Seidenindustrie von Bethnal Green ist jetzt fast vernichtet. - F. E.}",
+   "indonesian": "(124) “Children's Employment Commission, V. Report”, London 1866, hlm. 81, no. 31. {Untuk edisi ke-4. — Industri sutra Bethnal Green kini hampir musnah. — F. E.}"
+  },
+  {
+   "id": "KAP-37.42",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(125) \"Child. Employm. Comm., III. Report\", Lond. 1864, p. 53, n. 15.",
+   "indonesian": "(125) “Child. Employm. Comm., III. Report”, London 1864, hlm. 53, no. 15."
+  },
+  {
+   "id": "KAP-37.43",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(126) l.c., \"V. Report\", p.XXII, n. 137.",
+   "indonesian": "(126) l.c., “V. Report”, hlm. XXII, no. 137."
+  },
+  {
+   "id": "KAP-37.44",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(127) \"Sixth Report on Public Health\", Lond. 1864, p. 34.",
+   "indonesian": "(127) “Sixth Report on Public Health”, London 1864, hlm. 34."
+  },
+  {
+   "id": "KAP-37.45",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(128) \"Sie\" (die Untersuchung von 1861) \" ... zeigte überdies, daß, während unter den beschriebenen Umständen die Kleinkinder an der Vernachlässigung und schlechten Behandlung zugrunde gehen, die durch die Arbeit ihrer Mütter bedingt sind, die Mütter in erschreckendem Ausmaß die natürlichen Regungen gegenüber ihren Sprößlingen verlieren - gewöhnlich kümmert sie deren Tod nicht sehr, und manchmal ... ergreifen sie direkte Maßnahmen, um ihn herbeizuführen.\" (l.c.)",
+   "indonesian": "(128) “Ia” (penyelidikan 1861) “… selain itu menunjukkan bahwa, sementara dalam keadaan yang digambarkan bayi-bayi binasa karena pengabaian dan perlakuan buruk yang disebabkan oleh kerja ibu mereka, para ibu dalam ukuran yang menakutkan kehilangan dorongan alamiah terhadap anak mereka — biasanya kematian anak itu tidak banyak mereka pedulikan, dan kadang-kadang … mereka mengambil langkah langsung untuk menimbulkannya.” (l.c.)"
+  },
+  {
+   "id": "KAP-37.46",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(129) l.c.p. 454.",
+   "indonesian": "(129) l.c. hlm. 454."
+  },
+  {
+   "id": "KAP-37.47",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(130) l.c.p. 454-462. \"Reports by Dr. Henry Julian Hunter on the excessive mortality of infants in some rural districts of England.\"",
+   "indonesian": "(130) l.c. hlm. 454–462. “Reports by Dr. Henry Julian Hunter on the excessive mortality of infants in some rural districts of England.”"
+  },
+  {
+   "id": "KAP-37.48",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(131) l.c.p. 35 u. p. 455, 456.",
+   "indonesian": "(131) l.c. hlm. 35 dan hlm. 455, 456."
+  },
+  {
+   "id": "KAP-37.49",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(132) l.c.p. 456.",
+   "indonesian": "(132) l.c. hlm. 456."
+  },
+  {
+   "id": "KAP-37.50",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(133) Wie in den englischen Fabrikdistrikten, so dehnt sich auch in den Agrikulturdistrikten der Opiumkonsum unter den erwachsnen Arbeitern und Arbeiterinnen täglich aus. \"Den Verkauf von Opiaten voranzutreiben ... ist das große Ziel einiger unternehmender Großhändler. Von Drogisten werden sie als der gangbarste Artikel angesehen.\"(l.c.p. 459.) Säuglinge, die Opiate empfingen, \"verschrumpelten in kleine alte Männchen oder verschrumpften zu kleinen Affen\". (l.c.p. 460.) Man sieht, wie Indien und China sich an England rächen.",
+   "indonesian": "(133) Seperti di distrik-distrik pabrik Inggris, demikian pula di distrik-distrik pertanian konsumsi opium di kalangan pekerja laki-laki dan perempuan dewasa meluas setiap hari. “Memajukan penjualan opiat … adalah tujuan besar beberapa pedagang besar yang giat berusaha. Oleh para penjual obat opiat dianggap artikel yang paling laris.” (l.c. hlm. 459.) Bayi yang menerima opiat “menyusut menjadi laki-laki tua kecil atau menyusut menjadi monyet kecil”. (l.c. hlm. 460.) Orang melihat bagaimana India dan Tiongkok membalas dendam kepada Inggris."
+  },
+  {
+   "id": "KAP-37.51",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(134) l.c.p. 37.",
+   "indonesian": "(134) l.c. hlm. 37."
+  },
+  {
+   "id": "KAP-37.52",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(135) \"Reports of Insp. of Fact. for 31st Oct. 1862\", p. 59. Dieser Fabrikinspektor war früher Arzt.",
+   "indonesian": "(135) “Reports of Insp. of Fact. for 31st Oct. 1862”, hlm. 59. Inspektur pabrik ini sebelumnya dokter."
+  },
+  {
+   "id": "KAP-37.53",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(136) Leonard Horner in \"Reports of Insp. of Fact. for 30th April 1857\", p. 17.",
+   "indonesian": "(136) Leonard Horner dalam “Reports of Insp. of Fact. for 30th April 1857”, hlm. 17."
+  },
+  {
+   "id": "KAP-37.54",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(137) id. in \"Reports of Insp. of Fact. for 31st Oct. 1855\", p. 18, 19.",
+   "indonesian": "(137) id. dalam “Reports of Insp. of Fact. for 31st Oct. 1855”, hlm. 18, 19."
+  },
+  {
+   "id": "KAP-37.55",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(138) Sir John Kincaid in \"Reports of Insp. of Fact. for 31st Oct. 1858\", p. 31, 32.",
+   "indonesian": "(138) Sir John Kincaid dalam “Reports of Insp. of Fact. for 31st Oct. 1858”, hlm. 31, 32."
+  },
+  {
+   "id": "KAP-37.56",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(139) Leonard Horner in \"Reports etc. for 30th Apr. 1857\", p. 17, 18.",
+   "indonesian": "(139) Leonard Horner dalam “Reports etc. for 30th Apr. 1857”, hlm. 17, 18."
+  },
+  {
+   "id": "KAP-37.57",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(140) Sir J. Kincaid [in] \"Rep. Insp. Fact. 31st Oct. 1856\", p. 66.",
+   "indonesian": "(140) Sir J. Kincaid [dalam] “Rep. Insp. Fact. 31st Oct. 1856”, hlm. 66."
+  },
+  {
+   "id": "KAP-37.58",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(141) A. Redgrave in \"Reports of Insp. of Fact. for 31st Oct. 1857\", p. 41-43. In den englischen Industriezweigen, wo der eigentliche Fabrikakt (nicht der zuletzt im Text angeführte Print Work's Act) seit längerer Zeit herrscht, sind die Hindernisse gegen die Erziehungsklauseln in den letzten Jahren einigermaßen überwältigt worden. In den nicht dem Fabrikgesetz unterworfenen Industrien herrschen noch sehr die Ansichten des Glasfabrikanten J. Geddes, der den Untersuchungskommissär White dahin belehrt: \"Soviel ich sehn kann, ist das größre Quantum Erziehung, welches ein Teil der Arbeiterklasse seit den letzten Jahren genoß, vom Übel. Es ist gefährlich, indem es sie zu unabhängig macht.\" (\"Children's Empl. Commission, IV. Report\", London 1865, p. 253.)",
+   "indonesian": "(141) A. Redgrave dalam “Reports of Insp. of Fact. for 31st Oct. 1857”, hlm. 41–43. Dalam cabang-cabang industri Inggris tempat undang-undang pabrik yang sesungguhnya (bukan Print Work's Act yang terakhir disebut dalam teks) sejak lama berkuasa, rintangan terhadap klausul pendidikan dalam tahun-tahun terakhir agak teratasi. Dalam industri yang tidak tunduk pada undang-undang pabrik masih sangat berkuasa pandangan pabrikan kaca J. Geddes, yang mengajari komisaris penyelidikan White: “Sejauh saya dapat melihat, kuantum pendidikan yang lebih besar, yang dinikmati sebagian kelas pekerja sejak tahun-tahun terakhir, adalah celaka. Itu berbahaya, karena membuatnya terlalu mandiri.” (“Children's Empl. Commission, IV. Report”, London 1865, hlm. 253.)"
+  },
+  {
+   "id": "KAP-37.59",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(142) \"Herr E., ein Fabrikant, unterrichtete mich, daß er ausschließlich Weiber bei seinen mechanischen Webstühlen beschäftigt; er gebe verheirateten Weibern den Vorzug, besonders solchen mit Familie zu Hause, die von ihnen für den Unterhalt abhängt; sie sind viel aufmerksamer und gelehriger als unverheiratete und zur äußersten Anstrengung ihrer Kräfte gezwungen, um die notwendigen Lebensmittel beizuschaffen. So werden die Tugenden, die eigentümlichen Tugenden des weiblichen Charakters, zu seinem Schaden verkehrt - so wird alles Sittliche und Zarte ihrer Natur zum Mittel ihrer Sklaverei und ihres Leidens gemacht.\" (\"Ten Hours' Factory Bill. The Speech of Lord Ashley, 15th March\", London 1844, p. 20.)",
+   "indonesian": "(142) “Tuan E., seorang pabrikan, memberitahu saya bahwa ia semata-mata mempekerjakan perempuan pada alat tenun mekanisnya; ia memberi keutamaan kepada perempuan menikah, khususnya yang berkeluarga di rumah yang bergantung padanya untuk nafkah; mereka jauh lebih penuh perhatian dan mudah diajar daripada yang tidak menikah dan dipaksa mengerahkan kekuatannya sehabis-habisnya untuk memperoleh bahan makanan yang perlu. Demikianlah kebajikan, kebajikan khas karakter perempuan, dibalik merugikannya — demikianlah semua yang moral dan lembut dalam sifatnya dijadikan sarana perbudakan dan penderitaannya.” (“Ten Hours' Factory Bill. The Speech of Lord Ashley, 15th March”, London 1844, hlm. 20.)"
+  },
+  {
+   "id": "KAP-37.60",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(143) \"Seit der allgemeinen Einführung von kostspieligen Maschinen ist die menschliche Natur weit über ihre durchschnittliche Kraft beansprucht worden.\" (Robert Owen, \"Observations on the effects of the manufacturing system\", 2nd ed., London 1817, [p. 16].)",
+   "indonesian": "(143) “Sejak pengenalan umum mesin yang mahal, sifat manusia telah dibebani jauh melampaui kekuatan rata-ratanya.” (Robert Owen, “Observations on the effects of the manufacturing system”, edisi ke-2, London 1817, [hlm. 16].)"
+  },
+  {
+   "id": "KAP-37.61",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(144) Die Engländer, die gern die erste empirische Erscheinungsform einer Sache als ihren Grund betrachten, geben oft den großen herodischen Kinderraub, den das Kapital in den Anfängen des Fabriksystems an den Armen- und Waisenhäusern verübte und wodurch es sich ein ganz willenloses Menschenmaterial einverleibte, als Grund der langen Arbeitszeit in den Fabriken an. So z.B. Fielden, selbst englischer Fabrikant: \"Es ist klar, daß die lange Arbeitszeit durch den Umstand herbeigeführt wurde, daß man eine so große Anzahl verlassener Kinder aus verschiednen Teilen des Landes bekommen hat, so daß die Fabrikherren von den Arbeitern unabhängig waren und sie, nachdem sie erst einmal mit Hilfe des auf diese Weise aufgetriebenen armseligen Menschenmaterials die lange Arbeitszeit zur Gewohnheit gemacht hatten, diese auch ihren Nachbarn leichter aufzwingen konnten.\" (J. Fielden, \"The Curse of the Factory System\", Lond. 1836, p. 11.) Mit Bezug auf Weiberarbeit sagt Fabrikinspektor Saunders im Fabrikbericht von 1844: \" Unter den Arbeiterinnen gibt es Frauen, die hintereinander für viele Wochen, mit Ausfall nur weniger Tage, von 6 Uhr morgens bis 12 Uhr nachts beschäftigt werden, mit weniger als 2 Stunden für Mahlzeiten, so daß ihnen für 5 Tage in der Woche von den 24 Tagesstunden nur 6 bleiben, um von und nach Haus zu gehn und im Bett auszuruhn.\"",
+   "indonesian": "(144) Orang Inggris, yang senang memandang bentuk penampakan empiris pertama suatu hal sebagai alasannya, sering memberikan perampasan anak Herodes besar-besaran, yang dilakukan kapital pada awal sistem pabrik terhadap rumah miskin dan yatim dan yang melaluinya ia memasukkan bahan manusia yang sama sekali tak berkehendak, sebagai alasan panjangnya waktu kerja di pabrik-pabrik. Demikian misalnya Fielden, sendiri pabrikan Inggris: “Jelas bahwa waktu kerja yang panjang ditimbulkan oleh keadaan bahwa orang telah memperoleh jumlah anak terlantar yang begitu besar dari berbagai bagian negeri, sehingga tuan-tuan pabrik mandiri dari para pekerja dan mereka, sesudah sekali dengan bantuan bahan manusia menyedihkan yang diperoleh dengan cara ini menjadikan waktu kerja panjang kebiasaan, juga dapat lebih mudah memaksakannya kepada tetangga mereka.” (J. Fielden, “The Curse of the Factory System”, London 1836, hlm. 11.) Berkenaan dengan kerja perempuan inspektur pabrik Saunders berkata dalam laporan pabrik 1844: “Di kalangan pekerja perempuan ada perempuan yang berturut-turut selama banyak minggu, dengan kegagalan hanya beberapa hari, dipekerjakan dari pukul 6 pagi sampai pukul 12 malam, dengan kurang dari 2 jam untuk makan, sehingga bagi mereka selama 5 hari dalam seminggu dari 24 jam harian hanya tersisa 6 untuk pergi dari dan ke rumah dan beristirahat di tempat tidur.”"
+  },
+  {
+   "id": "KAP-37.62",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(145) \"Der Anlaß ... zur Schädigung der empfindlichen beweglichen Teile des metallenen Mechanismus kann im Stillstand liegen.\" (Ure, l.c.p. 281.)",
+   "indonesian": "(145) “Sebab … kerusakan bagian-bagian bergerak yang peka dari mekanisme logam dapat terletak dalam keadaan diam.” (Ure, l.c. hlm. 281.)"
+  },
+  {
+   "id": "KAP-37.63",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(146) Der schon früher erwähnte \"Manchester Spinner\" (\"Times\", 26. Nov. 1862) zählt unter den Kosten der Maschinerie auf: \"Er\" (nämlich der \"Abzug für Verschleiß der Maschinerie\") \"hat auch den Zweck, den Verlust zu decken, der fortgesetzt dadurch entsteht, daß Maschinen, bevor sie verschlissen sind, durch andre von neuer und besserer Konstruktion außer Gebrauch gesetzt werden.\"",
+   "indonesian": "(146) “Pemintal Manchester” yang sudah disebut sebelumnya (“Times”, 26 Nov. 1862) menghitung di antara biaya mesin: “Ia” (yakni “potongan untuk keausan mesin”) “juga bertujuan menutup kerugian yang terus-menerus timbul karena mesin, sebelum aus, disingkirkan dari pemakaian oleh mesin lain dengan konstruksi baru dan lebih baik.”"
+  },
+  {
+   "id": "KAP-37.64",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(147) \"Man schätzt im großen, daß eine einzige Maschine nach einem neuen Modell zu konstruieren fünfmal soviel kostet als die Rekonstruktion derselben Maschine nach demselben Modell.\" (Babbage, l.c.p. 211, 212.)",
+   "indonesian": "(147) “Ditaksir secara besar-besaran bahwa mengonstruksi satu mesin menurut model baru menelan biaya lima kali sebanyak rekonstruksi mesin yang sama menurut model yang sama.” (Babbage, l.c. hlm. 211, 212.)"
+  },
+  {
+   "id": "KAP-37.65",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(148) \"Seit einigen Jahren sind so bedeutende und zahlreiche Verbesserungen in der Tüllfabrikation gemacht worden, daß eine gut erhaltne Maschine zum ursprünglichen Kostenpreis von 1.200 Pfd.St. einige Jahre später zu 60 Pfd.St. verkauft wurde ... Die Verbeßrungen folgten sich mit solcher Geschwindigkeit, daß Maschinen unvollendet in der Hand ihrer Bauer blieben, weil sie durch glücklichere Erfindungen bereits veraltet waren.\" In dieser Sturm- und Drangperiode dehnten daher die Tüllfabrikanten bald die ursprüngliche Arbeitszeit von 8 Stunden mit doppelter Mannschaft auf 24 Stunden aus. (l.c.p. 233.)",
+   "indonesian": "(148) “Sejak beberapa tahun perbaikan yang begitu berarti dan banyak telah dibuat dalam fabrikasi tule sehingga mesin yang terpelihara baik dengan harga biaya asal 1.200 pound sterling beberapa tahun kemudian dijual seharga 60 pound sterling … Perbaikan menyusul dengan kecepatan sedemikian rupa sehingga mesin tetap tak selesai di tangan pembangunnya, karena sudah kuno oleh penemuan yang lebih beruntung.” Karena itu dalam periode Sturm und Drang ini para pabrikan tule segera memperluas waktu kerja asal 8 jam dengan regu ganda menjadi 24 jam. (l.c. hlm. 233.)"
+  },
+  {
+   "id": "KAP-37.66",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(149) \"Es ist selbstverständlich, daß mit der Ebbe und Flut des Marktes und dem abwechselnden Wachsen und Schrumpfen der Nachfrage die Gelegenheiten ständig wiederkehren werden, wo der Fabrikant zusätzliches zirkulierendes Kapital anwenden kann, ohne zusätzliches fixes Kapital zu verwenden ... wenn zusätzliche Mengen an Rohmaterial ohne zusätzliche Ausgaben für Gebäude und Maschinerie verarbeitet werden können.\" (R. Torrens, \"On Wages and Combination\", Lond. 1834, p. 64.)",
+   "indonesian": "(149) “Sudah jelas bahwa dengan pasang surut pasar dan tumbuh menyusutnya permintaan yang bergantian akan senantiasa kembali kesempatan tempat pabrikan dapat memakai kapital sirkulasi tambahan tanpa memakai kapital tetap tambahan … jika jumlah bahan mentah tambahan dapat diolah tanpa pengeluaran tambahan untuk bangunan dan mesin.” (R. Torrens, “On Wages and Combination”, London 1834, hlm. 64.)"
+  },
+  {
+   "id": "KAP-37.67",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(150) Der im Text erwähnte Umstand ist nur der Vollständigkeit wegen erwähnt, da ich erst im Dritten Buch die Profitrate, d.h. das Verhältnis des Mehrwerts zum vorgeschoßnen Gesamtkapital, behandle.",
+   "indonesian": "(150) Keadaan yang disebut dalam teks hanya disebut demi kelengkapan, karena saya baru dalam Buku Ketiga membahas tingkat keuntungan, yakni perbandingan nilai lebih terhadap kapital total yang dimajukan."
+  },
+  {
+   "id": "KAP-37.68",
+   "section": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+   "english": "(151) \"When a labourer\", said Mr. Ashworth, \"lays down his spade, he renders useless, for that period, a capital worth 18 d. When one of our people leaves the mill, he renders useless a capital that has cost 100.000 pounds.\" (Senior, \"Letters on the Factory Act\", Lond. 1837, p. 14.)",
+   "indonesian": "(151) “Ketika seorang buruh”, kata Tuan Ashworth, “meletakkan sekopnya, ia membuat tidak berguna, untuk periode itu, kapital senilai 18 d. Ketika salah seorang dari orang-orang kita meninggalkan pabrik, ia membuat tidak berguna kapital yang telah menelan biaya 100.000 pound.” (Senior, “Letters on the Factory Act”, London 1837, hlm. 14.)"
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-37.01",
+  "last_paragraph_id": "KAP-37.68",
+  "sections": [
+   "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa sisipan Marx pada kalimat Mill mengubah makna pertanyaan tentang penemuan mekanis?",
+  "Apa beda tenaga kuda nominal dan terindikasi, dan mengapa perbedaan itu penting membaca statistik pabrik?",
+  "Bagaimana catatan tentang Godfrey's Cordial menghubungkan kerja pabrik perempuan dengan konsumsi dan kesehatan keluarga?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-37",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Sebagai deretan catatan, unit ini adalah dapur bukti Bab 13. Marx mengumpulkan definisi Schulz, sejarah penemuan yang tidak milik individu tunggal, contoh motor air, angin, dan uap, perhitungan Morton dan Babbage, bantahan terhadap Ricardo dan Say tentang nilai yang ditambahkan mesin, penjelasan Engels tentang tenaga kuda nominal melawan terindikasi, serta laporan inspektur dan komisi tentang perempuan, anak, opiat, kematian bayi, dan pendidikan. Benang merahnya: mesin tidak menciptakan nilai dari ketiadaan; ia memindahkan nilainya sedikit demi sedikit, sedangkan ilmu dan kerja orang lain dapat diambil alih kapital tanpa dibayar penuh. Catatan yang tampak sampingan, seperti lembu pengirik, kincir angin Belanda, dan kota industri, menunjukkan bahwa bentuk teknik selalu terikat hubungan sosial dan kekuasaan atas sumber daya. Membaca unit ini menuntut kesabaran mengikuti lompatan catatan, dari definisi alat ke kincir angin, dari tenaga kuda ke opiat, dari Descartes ke laporan kesehatan. Lompatan itu bukan kekacauan semata; ia memperlihatkan cara Marx membangun bab dari sejarah teknik, ekonomi politik, laporan negara, dan filsafat sekaligus. Auditor perlu memeriksa setiap kutipan pada sumber aslinya karena Marx memilih, memotong, dan menilai bahan itu untuk polemiknya. Pembaca umum cukup menangkap pola berulangnya: pengetahuan dan alat yang lahir dari kerja sosial bersama dapat menjadi kekuasaan privat, sedangkan biaya pemakaiannya dipindahkan kepada perempuan, anak, dan keluarga pekerja yang paling sedikit dilindungi hukum serta upah.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "of any human being not fed by other people's labour",
+    "heading": "Koreksi atas kalimat Mill",
+    "explanation": "Marx mengoreksi kalimat Mill dengan sisipan tajam: penemuan mekanis mungkin meringankan jerih orang yang hidup dari kerja orang lain, sambil menambah penganggur terhormat. Koreksi ini merangkum pertanyaan distributif seluruh bab, yakni siapa memperoleh waktu luang dari produktivitas dan siapa menanggung kerja yang lebih rapat. Kutipan Inggris dipertahankan dalam teks Jerman dan diterjemahkan penuh agar sisipan Marx tidak hilang."
+   },
+   {
+    "arabic_phrase": "Die Technologie enthüllt das aktive Verhalten des Menschen zur Natur",
+    "heading": "Teknologi dan perilaku terhadap alam",
+    "explanation": "Catatan (89) adalah manifesto metode: teknologi menyingkapkan perilaku aktif manusia terhadap alam dan proses produksi hidupnya, sehingga sejarah organ produktif masyarakat layak perhatian seperti sejarah organ alam Darwin. Marx menolak sejarah agama yang mengabstraksi dari basis material, tetapi klaim materialistis ini harus dibaca sebagai posisi filsafat abad ke-19, dibedakan dari kajian agama dan teknologi modern yang lebih beragam metodenya."
+   },
+   {
+    "arabic_phrase": "Die Dampfmaschine ist die Mutter der Industriestädte",
+    "heading": "Mesin uap dan kota industri",
+    "explanation": "Kutipan Redgrave menjelaskan mengapa pabrik berpindah dari aliran air pedesaan ke kota batu bara: uap membebaskan letak pabrik dari terjunan air. Mesin uap disebut ibu kota industri karena konsentrasi pabrik, pekerja, dan kebutuhan batu bara serta air membentuk kota. Contoh ini menunjukkan teknologi mengubah geografi, bukan hanya kecepatan produksi, dan perubahan letak itu mengubah pasar kerja serta kehidupan keluarga."
+   },
+   {
+    "arabic_phrase": "Es ist nicht die Arbeit, sondern das Arbeitsmittel",
+    "heading": "Berangkat dari alat kerja",
+    "explanation": "Catatan (100) membalik dugaan umum: mesin modern tidak berangkat dari operasi yang sudah disederhanakan pembagian kerja manufaktur, melainkan dari alat kerja. Memintal dan menenun tetap kerajinan rumit ketika alatnya dimekanisasi. Pembedaan ini menjaga analisis tetap teknis: yang direvolusi pertama adalah instrumen, lalu organisasi kerja menyesuaikan diri di sekeliling sistem mesin dan motor sentralnya."
+   },
+   {
+    "arabic_phrase": "Godfrey's Cordial",
+    "heading": "Opiat dan kerja keluarga",
+    "explanation": "Nama opiat dalam catatan (120) menandai biaya keluarga dari sistem pabrik: ibu yang bekerja tidak sempat menyusui dan anak ditenangkan dengan opium. Ketika krisis kapas menutup pabrik, perempuan memperoleh waktu menyusui dan belajar memasak, tetapi tidak mempunyai makanan. Ironi Marx menunjukkan kapital telah merampas kerja keluarga untuk valorisasi dirinya; data kesehatan ini laporan zamannya dan perlu dibedakan dari epidemiologi modern."
+   },
+   {
+    "arabic_phrase": "Freiheit der Arbeit",
+    "heading": "Kebebasan kerja sebagai sarkasme",
+    "explanation": "Frasa kebebasan kerja dalam catatan (122) adalah sasaran sarkasme Marx terhadap orang Farisi kapitalis yang mencela perdagangan anak oleh orang tua, padahal kebinatangan itu diciptakan dan dieksploitasi sistem yang dibelanya. Ia tidak membebaskan orang tua dari tanggung jawab, tetapi menolak moralisme yang menyembunyikan struktur upah rendah. Konteks kerja anak dibaca kritis historis, bukan untuk menormalkan praktik serupa masa kini."
+   }
+  ],
+  "benefits": [
+   "Melihat catatan kaki sebagai bukti dan polemik, bukan hiasan di bawah teks utama.",
+   "Membedakan alat, mesin, motor, dan sistem mesin melalui contoh sejarah teknologi.",
+   "Memahami tenaga kuda nominal melawan terindikasi agar statistik pabrik tidak dibaca mentah.",
+   "Menolak gagasan mesin menciptakan nilai tanpa kerja; mesin memindahkan nilai dan menghemat kerja.",
+   "Menghubungkan kerja perempuan dan anak dengan konsumsi keluarga, kesehatan bayi, dan pendidikan.",
+   "Menilai kutipan laporan resmi secara kritis: siapa melapor, untuk siapa, dan dengan kepentingan apa.",
+   "Mengenali tambahan editorial Engels bertanda F. E. dan membedakannya dari teks Marx."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit catatan ini melatih kebiasaan memeriksa sumber di balik klaim besar. Ketika membaca statistik tentang otomasi, tanyakan definisi satuannya seperti Marx dan Engels membedakan tenaga kuda nominal dan terindikasi; angka yang sama dapat menyembunyikan perubahan kekuatan nyata. Ketika membaca kisah penemu tunggal, ingat catatan (89) bahwa penemuan abad ke-18 jarang milik satu individu. Dan ketika teknologi disebut membebaskan waktu, tanyakan waktu siapa yang dibebaskan, siapa yang kehilangan penghasilan, dan pekerjaan perawatan apa yang dipindahkan ke keluarga tanpa dihitung."
+  ],
+  "misconceptions": "Pertama, catatan kaki bukan berarti kurang penting; sebagian argumen metode dan bukti terkuat Marx ada di sini. Kedua, ilmu yang dipakai kapitalis tanpa biaya tidak berarti ilmu itu tanpa kerja; biayanya ditanggung masyarakat dan penemu terdahulu. Ketiga, tenaga kuda nominal bukan kekuatan nyata mesin, sebagaimana dijelaskan Engels. Keempat, laporan tentang opiat, kematian bayi, dan perdagangan anak adalah kesaksian dan kutipan zamannya yang dipilih Marx untuk polemik, sehingga pembaca modern harus membedakannya dari data kesehatan dan perlindungan anak masa kini tanpa mengabaikan kekerasan historisnya.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini, dibaca melalui teks Marx-Engels-Werke Band 23 pada sumber yang dinyatakan.",
+   "Wilhelm Schulz, Die Bewegung der Produktion, Zürich 1843 — definisi alat dan mesinnya dikutip Marx dalam catatan (88).",
+   "Robert Owen, Observations on the effects of the manufacturing system, edisi ke-2, London 1817 — dikutip Marx dalam catatan (143) tentang sifat manusia yang dibebani melampaui kekuatan rata-rata."
+  ]
+ },
+ "title_id": "Unit 37 — Bab 13, Catatan Kaki (86)–(151): Teknologi, Nilai Mesin, Kerja Perempuan dan Anak",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 37",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 68 blok diambil verbatim dari berkas sumber unit proyek src-unit37.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Seluruh unit adalah isi catatan kaki (86)–(151) Bab 13 yang dikelompokkan sesudah teks utama mengikuti urutan sumber digital, bukan teks utama baru; unit mulai dan berhenti di tengah deretan catatan. Tambahan editorial Engels bertanda kurung kurawal dan F. E. pada catatan (109a) dan (124) dipertahankan. Kutipan Inggris, judul karya, dan singkatan l.c. dipertahankan dalam teks Jerman dan diterjemahkan atau dijelaskan seperlunya. Catatan kaki mengikuti urutan sumber digital dikelompokkan di akhir bab/bagian, sehingga penanda dan isi catatan dapat berada pada unit berbeda; hal itu dinyatakan terbuka, bukan disembunyikan. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi; negasi, syarat, dan pengecualian dipertahankan utuh. Cek terbuka auditor: kolasi visual cetakan edisi ke-4 1890, varian redaksi edisi pertama 1867, ketepatan angka tabel dan kutipan sekunder, serta keputusan normalisasi ejaan lama.",
+  "J. St. Mill tentang penemuan mekanis: Sisipan tentang orang yang diberi makan kerja orang lain adalah tambahan Marx.",
+  "Wilhelm Schulz, Die Bewegung der Produktion, Zürich 1843, hlm. 38: Batas alat dan mesin menurut kekuatan penggerak.",
+  "Darwin dan Vico: Teknologi alam dan perbedaan sejarah manusia dari sejarah alam.",
+  "Babbage tentang penyatuan instrumen: Satu motor menggerakkan instrumen sederhana membentuk mesin.",
+  "John C. Morton, Society of Arts, Desember 1859: Kekuatan uap, kuda, dan manusia dalam pertanian.",
+  "A. Redgrave, Reports of the Insp. of Fact. 30 April 1860, hlm. 36: Mesin uap sebagai ibu kota industri.",
+  "Ure tentang prinsip sistem pabrik, hlm. 20: Pembagian proses kerja mengganti penjenjangan perajin.",
+  "The Industry of Nations, London 1855, Bagian II, hlm. 239: Pengaruh pelengkap mesin bubut dibandingkan perbaikan Watt.",
+  "Ricardo tentang jasa kekuatan alam dan mesin, hlm. 336-337: Melawan J. B. Say tentang mesin menciptakan nilai.",
+  "Catatan editor F. E. edisi ke-3 tentang tenaga kuda: Menjelaskan tenaga kuda nominal, komersial, dan terindikasi.",
+  "Descartes, Discours de la Méthode; Dudley North, Discourses upon Trade 1691: Hewan sebagai mesin, penguasaan alam, dan ekonomi politik.",
+  "Babbage, On the Economy of Machinery, hlm. 165-166: Nilai tambah pemintalan kapas di Jawa dan Inggris.",
+  "Ricardo tentang agen bisu, hlm. 40: Mesin produk kerja lebih sedikit daripada yang digesernya.",
+  "Dr. Edward Smith tentang krisis kapas dan Godfrey's Cordial: Kesehatan pekerja kapas Lancashire dan Cheshire.",
+  "Th. de Quincey, The Logic of Politic. Econ., London 1844, catatan hlm. 147: Tiga gadis 13 tahun menggeser laki-laki dewasa.",
+  "Public Economy Concentrated, Carlisle 1833, hlm. 66: Kerja anak kecil dan perbandingan kehancuran Yerusalem.",
+  "Lord Ashley, Ten Hours' Factory Bill, London 1844, hlm. 20: Perempuan menikah pada alat tenun mekanis.",
+  "J. Fielden, The Curse of the Factory System, London 1836, hlm. 11: Anak terlantar dan waktu kerja panjang.",
+  "Senior, Letters on the Factory Act, London 1837, hlm. 14: Ucapan Ashworth tentang sekop dan kapital 100.000 pound."
+ ]
+}

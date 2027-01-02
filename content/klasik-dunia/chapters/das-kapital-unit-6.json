@@ -1,0 +1,514 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang: 59 blok Jerman/Indonesia sejajar 1:1 (KAP-6.01–KAP-6.59); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-6-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-6",
+ "id_number": 6,
+ "number": 6,
+ "sort_order": 6,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, edisi yang disunting Friedrich Engels sesudah wafatnya Marx dan yang menjadi dasar teks Marx-Engels-Werke Band 23. Unit 6 memuat akhir Bab 1 subbab 3 bagian A (bentuk ekuivalen dan Aristoteles), bagian 4 Keseluruhan Bentuk Nilai Sederhana, lalu B Bentuk Nilai Total atau Terbentang, C Bentuk Nilai Umum, dan D Bentuk Uang sampai ambang bentuk harga. Dinyatakan terbuka bahwa unit ini berhenti di tengah kalimat pembuka bentuk harga, tepat sesudah kata-kata \"bentuk harga kain linen adalah:\", pada seam antarunit proyek, bukan pada akhir subbagian Marx; persamaan harga dan subbab 4 tentang fetisisme komoditas ada pada unit sesudahnya. Catatan kaki yang penandanya muncul di sini, (22a), (23), dan (24), isinya dikelompokkan mengikuti urutan sumber digital di akhir bab/bagian. Teks Yunani Aristoteles dalam sumber digital tampil dalam transliterasi huruf besar yang rusak dan dipertahankan verbatim. Pagar kritis: klaim Marx adalah klaim abad ke-19 yang harus dibedakan dari riset modern dan bukan ajakan politik masa kini; perbudakan, kolonialisme, kerja anak, dan agama yang muncul dalam teks dibaca dalam konteks kritis-historisnya, bukan dibenarkan. Terjemahan Indonesia dan syarah adalah tulisan baru untuk proyek, dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, dan Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+ "nav_label": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+ "toc_label": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+ "lessons_for_youth": [
+  "Nilai tampil dalam hubungan antar komoditas, bukan sebagai sifat fisik yang terlihat pada benda itu sendiri.",
+  "Bentuk uang lahir bertahap dari bentuk nilai sederhana, terbentang, dan umum; pahami kekurangan tiap tahap.",
+  "Kedudukan ekuivalen umum adalah hasil penerimaan sosial, bukan keajaiban alami emas atau uang.",
+  "Batas historis masyarakat dapat menghalangi pemikir besar sekalipun; Aristoteles adalah contohnya.",
+  "Bedakan klaim teori Marx abad ke-19 dari riset modern, dan uji keduanya dengan bukti."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah ",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-6",
+ "paragraphs": [
+  {
+   "id": "KAP-6.01",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die beiden zuletzt entwickelten Eigentümlichkeiten der Äquivalentform werden noch faßbarer, wenn wir zu dem großen Forscher zurückgehn, der die Wertform, wie so viele Denkformen, Gesellschaftsformen und Naturformen zuerst analysiert hat. Es ist dies Aristoteles.",
+   "indonesian": "Dua keistimewaan bentuk ekuivalen yang terakhir dikembangkan akan menjadi lebih mudah dipahami apabila kita kembali kepada peneliti besar yang pertama-tama menganalisis bentuk nilai, sebagaimana ia menganalisis begitu banyak bentuk pikiran, bentuk masyarakat, dan bentuk alam. Peneliti itu adalah Aristoteles."
+  },
+  {
+   "id": "KAP-6.02",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Zunächst spricht Aristoteles klar aus, daß die Geldform der Ware nur die weiter entwickelte Gestalt der einfachen Wertform ist, d.h. des Ausdrucks des Werts einer Ware in irgendeiner beliebigen andren Ware, denn er sagt:",
+   "indonesian": "Pertama-tama Aristoteles menyatakan dengan jelas bahwa bentuk uang komoditas hanyalah wujud yang lebih berkembang dari bentuk nilai sederhana, yaitu ungkapan nilai suatu komoditas dalam komoditas lain mana pun yang sebarang, sebab ia berkata:"
+  },
+  {
+   "id": "KAP-6.03",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "\"5 POLSTER = 1 HAUS\" KLIUAI PENTE ANTI OIK IAZ",
+   "indonesian": "\"5 BANTAL = 1 RUMAH\" KLIUAI PENTE ANTI OIK IAZ"
+  },
+  {
+   "id": "KAP-6.04",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "\"unterscheidet sich nicht\" von:",
+   "indonesian": "\"tidak berbeda\" dari:"
+  },
+  {
+   "id": "KAP-6.05",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "\"5 POLSTER = SOUNDSO VIEL GELD\" KLIUAI PENTE ANTI ... OSOU AI PENTE K LINAI",
+   "indonesian": "\"5 BANTAL = SEKIAN UANG\" KLIUAI PENTE ANTI ... OSOU AI PENTE K LINAI"
+  },
+  {
+   "id": "KAP-6.06",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Er sieht ferner ein, daß das Wertverhältnis, worin dieser Wertausdruck steckt, seinerseits bedingt, daß das Haus dem Polster qualitativ gleichgesetzt wird und daß diese sinnlich verschiednen Dinge ohne solche Wesensgleichheit nicht als kommensurable Größen aufeinander beziehbar wären. \"Der Austausch\", sagt er,\" kann nicht sein ohne die Gleichheit, die Gleichheit aber nicht ohne die Kommensurabilität\" (\"out isothz mh oushz summetria z\"). Hier aber stutzt er und gibt die weitere Analyse der Wertform auf. \"Es ist aber in Wahrheit unmöglich (th men oun alhdeia adunaton), daß so verschiedenartige Dinge kommensurabel\", d.h. qualitativ gleich seien. Diese Gleichsetzung kann nur etwas der wahren Natur der Dinge Fremdes sein, also nur \"Notbehelf für das praktische Bedürfnis\".",
+   "indonesian": "Selanjutnya ia memahami bahwa hubungan nilai, tempat ungkapan nilai ini berada, pada gilirannya mensyaratkan bahwa rumah disetarakan secara kualitatif dengan bantal dan bahwa benda-benda yang berbeda secara indrawi ini, tanpa kesamaan hakikat semacam itu, tidak dapat dihubungkan satu sama lain sebagai besaran-besaran yang terukur bersama. \"Pertukaran\", katanya, \"tidak dapat ada tanpa kesetaraan, tetapi kesetaraan tidak dapat ada tanpa keterukuran bersama\" (\"out isothz mh oushz summetria z\"). Namun di sini ia berhenti dan melepaskan analisis lebih lanjut tentang bentuk nilai. \"Namun dalam kebenaran adalah mustahil (th men oun alhdeia adunaton) bahwa benda-benda yang begitu berbeda jenisnya terukur bersama\", yaitu setara secara kualitatif. Penyetaraan ini hanya dapat menjadi sesuatu yang asing bagi hakikat sejati benda-benda, jadi hanya \"jalan keluar darurat bagi kebutuhan praktis\"."
+  },
+  {
+   "id": "KAP-6.07",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Aristoteles sagt uns also selbst, woran seine weitere Analyse scheitert, nämlich am Mangel des Wertbegriffs. Was ist das Gleiche, d.h. die gemeinschaftliche Substanz, die das Haus für den Polster im Wertausdruck des Polsters vorstellt? So etwas kann \"in Wahrheit nicht existieren\", sagt Aristoteles. Warum? Das Haus stellt dem Polster gegenüber ein Gleiches vor, soweit es das in beiden, dem Polster und dem Haus, wirklich Gleiche vorstellt. Und das ist - menschliche Arbeit.",
+   "indonesian": "Jadi Aristoteles sendiri memberi tahu kita di mana analisis lanjutnya kandas, yaitu pada ketiadaan konsep nilai. Apakah yang setara itu, yaitu substansi bersama, yang diwakili rumah bagi bantal dalam ungkapan nilai bantal? Sesuatu semacam itu \"dalam kebenaran tidak dapat ada\", kata Aristoteles. Mengapa? Rumah mewakili sesuatu yang setara berhadapan dengan bantal, sejauh ia mewakili yang sungguh-sungguh setara dalam keduanya, bantal dan rumah. Dan itu adalah — kerja manusia."
+  },
+  {
+   "id": "KAP-6.08",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Daß aber in der Form der Warenwerte alle Arbeiten als gleiche menschliche Arbeit und daher als gleichgeltend ausgedrückt sind, konnte Aristoteles nicht aus der Wertform selbst herauslesen, weil die griechische Gesellschaft auf der Sklavenarbeit beruhte, daher die Ungleichheit der Menschen und ihrer Arbeitskräfte zur Naturbasis hatte. Das Geheimnis des Wertausdrucks, die Gleichheit und gleiche Gültigkeit aller Arbeiten, weil und insofern sie menschliche Arbeit überhaupt sind, kann nur entziffert werden, sobald der Begriff der menschlichen Gleichheit bereits die Festigkeit eines Volksvorurteils besitzt. Das ist aber erst möglich in einer Gesellschaft, worin die Warenform die allgemeine Form des Arbeitsprodukts, also auch das Verhältnis der Menschen zueinander als Warenbesitzer das herrschende gesellschaftliche Verhältnis ist. Das Genie des Aristoteles glänzt grade darin, daß er im Wertausdruck der Waren ein Gleichheitsverhältnis entdeckt. Nur die historische Schranke der Gesellschaft, worin er lebte, verhindert ihn herauszufinden, worin denn \"in Wahrheit\" dies Gleichheitsverhältnis besteht.",
+   "indonesian": "Namun bahwa dalam bentuk nilai-nilai komoditas semua kerja dinyatakan sebagai kerja manusia yang setara dan karena itu berlaku setara, tidak dapat dibaca Aristoteles dari bentuk nilai itu sendiri, karena masyarakat Yunani bertumpu pada kerja budak dan karena itu menjadikan ketidaksetaraan manusia dan tenaga kerja mereka sebagai basis alaminya. Rahasia ungkapan nilai, yaitu kesetaraan dan keberlakuan yang setara dari semua kerja karena dan sejauh kerja-kerja itu adalah kerja manusia pada umumnya, hanya dapat dipecahkan sandinya apabila konsep kesetaraan manusia telah memiliki keteguhan suatu prasangka rakyat. Akan tetapi itu hanya mungkin dalam masyarakat tempat bentuk komoditas adalah bentuk umum produk kerja, jadi juga hubungan manusia satu sama lain sebagai pemilik komoditas adalah hubungan sosial yang berkuasa. Kejeniusan Aristoteles bersinar justru dalam hal ia menemukan hubungan kesetaraan dalam ungkapan nilai komoditas. Hanya batas historis masyarakat tempat ia hidup yang menghalanginya menemukan dalam hal apakah \"dalam kebenaran\" hubungan kesetaraan ini berada."
+  },
+  {
+   "id": "KAP-6.09",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "4. DAS GANZE DER EINFACHE WERTFORM",
+   "indonesian": "4. KESELURUHAN BENTUK NILAI SEDERHANA"
+  },
+  {
+   "id": "KAP-6.10",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die einfache Wertform einer Ware ist enthalten in ihrem Wertverhältnis zu einer verschiedenartigen Ware oder im Austauschverhältnis mit derselben. Der Wert der Ware A wird qualitativ ausgedrückt durch die unmittelbare Austauschbarkeit der Ware B mit der Ware A. Er wird quantitativ ausgedrückt durch die Austauschbarkeit eines bestimmten Quantums der Ware B mit dem gegebenen Quantum der Ware A. In andren Worten: Der Wert einer Ware ist selbständig ausgedrückt durch seine Darstellung als \"Tauschwert\". Wenn es im Eingang dieses Kapitels in der gang und gäben Manier hieß: Die Ware ist Gebrauchswert und Tauschwert, so war dies, genau gesprochen, falsch. Die Ware ist Gebrauchswert oder Gebrauchsgegenstand und \"Wert\". Sie stellt sich dar als dies Doppelte, was sie ist, sobald ihr Wert eine eigne, von ihrer Naturalform verschiedene Erscheinungsform besitzt, die des Tauschwerts, und sie besitzt diese Form niemals isoliert betrachtet, sondern stets nur im Wert- oder Austauschverhältnis zu einer zweiten, verschiedenartigen Ware. Weiß man das jedoch einmal, so tut jene Sprechweise keinen Harm, sondern dient zur Abkürzung.",
+   "indonesian": "Bentuk nilai sederhana suatu komoditas terkandung dalam hubungan nilainya dengan komoditas yang berbeda jenis atau dalam hubungan pertukarannya dengan komoditas itu. Nilai komoditas A dinyatakan secara kualitatif melalui keterpertukaran langsung komoditas B dengan komoditas A. Nilai itu dinyatakan secara kuantitatif melalui keterpertukaran sejumlah tertentu komoditas B dengan jumlah komoditas A yang diberikan. Dengan kata lain: nilai suatu komoditas dinyatakan secara mandiri melalui penampilannya sebagai \"nilai tukar\". Apabila pada awal bab ini, dengan cara yang lazim, dikatakan: komoditas adalah nilai guna dan nilai tukar, maka itu, tepatnya, keliru. Komoditas adalah nilai guna atau benda guna dan \"nilai\". Ia menampilkan diri sebagai kegandaan yang memang adalah dirinya itu, begitu nilainya memiliki bentuk penampilan tersendiri yang berbeda dari bentuk alaminya, yaitu bentuk nilai tukar, dan bentuk ini tidak pernah dimilikinya apabila ia dipandang terisolasi, melainkan selalu hanya dalam hubungan nilai atau hubungan pertukaran dengan komoditas kedua yang berbeda jenis. Namun apabila hal itu sekali diketahui, cara bicara tadi tidak menimbulkan kerugian, melainkan berfungsi sebagai singkatan."
+  },
+  {
+   "id": "KAP-6.11",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Unsere Analyse bewies, daß die Wertform oder der Wertausdruck der Ware aus der Natur des Warenwerts entspringt, nicht umgekehrt Wert und Wertgröße aus ihrer Ausdrucksweise als Tauschwert. Dies ist jedoch der Wahn sowohl der Merkantilisten und ihrer modernen Aufwärmer, wie Ferrier, Ganilh usw. (22), als auch ihrer Antipoden, der modernen Freihandels-Commis-Voyageurs, wie Bastiat und Konsorten. Die Merkantilisten legen das Hauptgewicht auf die qualitative Seite des Wertausdrucks, daher auf die Äquivalentform der Ware, die im Geld ihre fertige Gestalt besitzt - die modernen Freihandelshausierer dagegen, die ihre Ware um jeden Preis losschlagen müssen, auf die quantitative Seite der relativen Wertform. Für sie existiert folglich weder Wert noch Wertgröße der Ware außer in dem Ausdruck durch das Austauschverhältnis, daher nur im Zettel des täglichen Preiskurants. Der Schotte Macleod, in seiner Funktion, die kreuzverwirrten Vorstellungen von Lombardstreet möglichst gelehrt herauszuputzen, bildet die gelungene Synthese zwischen den abergläubigen Merkantilisten und den aufgeklärten Freihandelshausierern.",
+   "indonesian": "Analisis kita membuktikan bahwa bentuk nilai atau ungkapan nilai komoditas muncul dari hakikat nilai komoditas, bukan sebaliknya nilai dan besaran nilai muncul dari cara pengungkapannya sebagai nilai tukar. Namun inilah khayalan baik kaum merkantilis dan penghangat ulang modern mereka, seperti Ferrier, Ganilh, dan sebagainya (22), maupun antipoda mereka, para commis-voyageur perdagangan bebas modern, seperti Bastiat dan kawan-kawan. Kaum merkantilis meletakkan bobot utama pada sisi kualitatif ungkapan nilai, karena itu pada bentuk ekuivalen komoditas, yang memiliki wujud selesainya dalam uang — sebaliknya para penjaja keliling perdagangan bebas modern, yang harus menjual komoditas mereka berapa pun harganya, meletakkan bobot pada sisi kuantitatif bentuk nilai relatif. Karena itu bagi mereka tidak ada nilai maupun besaran nilai komoditas di luar ungkapan melalui hubungan pertukaran, jadi hanya dalam catatan daftar harga harian. Orang Skotlandia Macleod, dalam fungsinya memoles seilmiah mungkin bayangan-bayangan Lombard Street yang simpang siur, membentuk sintesis yang berhasil antara kaum merkantilis yang takhayul dan para penjaja keliling perdagangan bebas yang tercerahkan."
+  },
+  {
+   "id": "KAP-6.12",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die nähere Betrachtung des im Wertverhältnis zur Ware B enthaltenen Wertausdrucks der Ware A hat gezeigt, daß innerhalb desselben die Naturalform der Ware A nur als Gestalt von Gebrauchswert, die Naturalform der Ware B nur als Wertform oder Wertgestalt gilt. Der in der Ware eingehüllte innere Gegensatz von Gebrauchswert und Wert wird also dargestellt durch einen äußeren Gegensatz, d.h. durch das Verhältnis zweier Waren, worin die eine Ware, deren Wert ausgedrückt werden soll, unmittelbar nur als Gebrauchswert, die andre Ware hingegen, worin Wert ausgedrückt wird, unmittelbar nur als Tauschwert gilt. Die einfache Wertform einer Ware ist also die einfache Erscheinungsform des in ihr enthaltenen Gegensatzes von Gebrauchswert und Wert.",
+   "indonesian": "Pengamatan lebih dekat atas ungkapan nilai komoditas A yang terkandung dalam hubungan nilai dengan komoditas B telah menunjukkan bahwa di dalam hubungan itu bentuk alami komoditas A hanya berlaku sebagai wujud nilai guna, sedangkan bentuk alami komoditas B hanya berlaku sebagai bentuk nilai atau wujud nilai. Pertentangan batin antara nilai guna dan nilai yang terselubung dalam komoditas dengan demikian ditampilkan melalui pertentangan lahiriah, yaitu melalui hubungan dua komoditas, tempat komoditas yang satu, yang nilainya hendak dinyatakan, secara langsung hanya berlaku sebagai nilai guna, sedangkan komoditas yang lain, tempat nilai dinyatakan, secara langsung hanya berlaku sebagai nilai tukar. Jadi bentuk nilai sederhana suatu komoditas adalah bentuk penampilan sederhana dari pertentangan antara nilai guna dan nilai yang terkandung di dalamnya."
+  },
+  {
+   "id": "KAP-6.13",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Das Arbeitsprodukt ist in allen gesellschaftlichen Zuständen Gebrauchsgegenstand, aber nur eine historisch bestimmte Entwicklungsepoche, welche die in der Produktion eines Gebrauchsdings verausgabte Arbeit als seine \"gegenständliche\" Eigenschaft darstellt, d.h. als seinen Wert, verwandelt das Arbeitsprodukt in Ware. Es folgt daher, daß die einfache Wertform der Ware zugleich die einfache Warenform des Arbeitsprodukts ist, daß also auch die Entwicklung der Warenform mit der Entwicklung der Wertform zusammenfällt.",
+   "indonesian": "Produk kerja dalam semua keadaan sosial adalah benda guna, tetapi hanya satu zaman perkembangan yang ditentukan secara historis, yang menampilkan kerja yang dikeluarkan dalam produksi suatu benda guna sebagai sifat \"kebendaannya\", yaitu sebagai nilainya, yang mengubah produk kerja menjadi komoditas. Karena itu berlakulah bahwa bentuk nilai sederhana komoditas sekaligus adalah bentuk komoditas sederhana produk kerja, sehingga juga perkembangan bentuk komoditas bertepatan dengan perkembangan bentuk nilai."
+  },
+  {
+   "id": "KAP-6.14",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Der erste Blick zeigt das Unzulängliche der einfachen Wertform, dieser Keimform, die erst durch eine Reihe von Metamorphosen zur Preisform heranreift.",
+   "indonesian": "Pandangan pertama menunjukkan ketidakcukupan bentuk nilai sederhana, bentuk benih ini, yang baru melalui serangkaian metamorfosis matang menjadi bentuk harga."
+  },
+  {
+   "id": "KAP-6.15",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Der Ausdruck in irgendwelcher Ware B unterscheidet den Wert der Ware A nur von ihrem eignen Gebrauchswert und setzt sie daher auch nur in ein Austauschverhältnis zu irgendeiner einzelnen von ihr selbst verschiednen Warenart, statt ihre qualitative Gleichheit und quantitative Proportionalität mit allen andren Waren darzustellen. Der einfachen relativen Wertform einer Ware entspricht die einzelne Äquivalentform einer andren Ware. So besitzt der Rock, im relativen Wertausdruck der Leinwand, nur Äquivalentform oder Form unmittelbarer Austauschbarkeit mit Bezug auf diese einzelne Warenart Leinwand.",
+   "indonesian": "Ungkapan dalam komoditas B mana pun hanya membedakan nilai komoditas A dari nilai gunanya sendiri dan karena itu juga hanya menempatkannya dalam hubungan pertukaran dengan satu jenis komoditas tertentu yang berbeda dari dirinya, bukannya menampilkan kesetaraan kualitatif dan proporsionalitas kuantitatifnya dengan semua komoditas lain. Bentuk nilai relatif sederhana suatu komoditas berpadanan dengan bentuk ekuivalen tunggal komoditas lain. Demikianlah jas, dalam ungkapan nilai relatif kain linen, hanya memiliki bentuk ekuivalen atau bentuk keterpertukaran langsung berkenaan dengan jenis komoditas tunggal ini, kain linen."
+  },
+  {
+   "id": "KAP-6.16",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Indes geht die einzelne Wertform von selbst in eine vollständigere Form über. Vermittelst derselben wird der Wert einer Ware A zwar in nur einer Ware von andrer Art ausgedrückt. Welcher Art aber diese zweite Ware, ob Rock, ob Eisen, ob Weizen usw., ist durchaus gleichgültig. Je nachdem sie also zu dieser oder jener andren Warenart in ein Wertverhältnis tritt, entstehn verschiedne einfache Wertausdrücke einer und derselben Ware.(22a) Die Anzahl ihrer möglichen Wertausdrücke ist nur beschränkt durch die Anzahl von ihr verschiedner Warenarten. Ihr vereinzelter Wertausdruck verwandelt sich daher in die stets verlängerbare Reihe ihrer verschiednen einfachen Wertausdrücke.",
+   "indonesian": "Namun bentuk nilai tunggal dengan sendirinya beralih ke bentuk yang lebih lengkap. Melalui bentuk itu nilai komoditas A memang hanya dinyatakan dalam satu komoditas yang berbeda jenis. Akan tetapi jenis apakah komoditas kedua itu, apakah jas, besi, gandum, dan sebagainya, sama sekali tidak penting. Jadi, bergantung pada apakah ia memasuki hubungan nilai dengan jenis komoditas yang ini atau yang itu, timbullah ungkapan-ungkapan nilai sederhana yang berbeda dari komoditas yang satu dan sama itu.(22a) Jumlah ungkapan nilainya yang mungkin hanya dibatasi oleh jumlah jenis komoditas yang berbeda darinya. Karena itu ungkapan nilainya yang tunggal berubah menjadi deret ungkapan-ungkapan nilai sederhananya yang berbeda dan selalu dapat diperpanjang."
+  },
+  {
+   "id": "KAP-6.17",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "B) TOTALE ODER ENTFALTETE WERTFORM",
+   "indonesian": "B) BENTUK NILAI TOTAL ATAU TERBENTANG"
+  },
+  {
+   "id": "KAP-6.18",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "z Ware A = u Ware B oder = v Ware C oder = w Ware D oder = x Ware E oder = etc.",
+   "indonesian": "z komoditas A = u komoditas B atau = v komoditas C atau = w komoditas D atau = x komoditas E atau = dan sebagainya."
+  },
+  {
+   "id": "KAP-6.19",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "(20 Ellen Leinwand = 1 Rock oder = 10 Pfd. Tee oder = 40 Pfd. Kaffee oder = 1 Quarter Weizen oder = 2 Unzen Gold oder = 1/2 Tonne Eisen oder = etc. )",
+   "indonesian": "(20 ellen kain linen = 1 jas atau = 10 pon teh atau = 40 pon kopi atau = 1 quarter gandum atau = 2 ons emas atau = 1/2 ton besi atau = dan sebagainya.)"
+  },
+  {
+   "id": "KAP-6.20",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "1. DIE ENTFALTETE RELATIVE WERTFORM",
+   "indonesian": "1. BENTUK NILAI RELATIF TERBENTANG"
+  },
+  {
+   "id": "KAP-6.21",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die Wert einer Ware, der Leinwand z.B., ist jetzt ausgedrückt in zahllosen andren Elementen der Warenwelt. Jeder andre Warenkörper wird zum Spiegel des Leinwandwerts.(23) So erscheint dieser Wert selbst erst wahrhaft als Gallerte unterschiedsloser menschlicher Arbeit. Denn die ihn bildende Arbeit ist nun ausdrücklich als Arbeit dargestellt, der jede andre menschliche Arbeit gleichgilt, welche Naturalform sie immer besitze und ob sie sich daher in Rock oder Weizen oder Eisen oder Gold usw. vergegenständliche. Durch ihre Wertform steht die Leinwand daher jetzt auch in gesellschaftlichem Verhältnis nicht mehr zu nur einer einzelnen andren Warenart, sondern zur Warenwelt. Als Ware ist sie Bürger dieser Welt. Zugleich liegt in der endlosen Reihe seiner Ausdrücke, daß der Warenwert gleichgültig ist gegen die besondre Form des Gebrauchswerts, worin er erscheint.",
+   "indonesian": "Nilai suatu komoditas, misalnya kain linen, kini dinyatakan dalam unsur-unsur lain dunia komoditas yang tak terhitung. Setiap tubuh komoditas lain menjadi cermin nilai kain linen.(23) Dengan demikian nilai ini sendiri barulah sungguh-sungguh tampil sebagai agar-agar kerja manusia yang tak terbedakan. Sebab kerja yang membentuknya kini secara tegas ditampilkan sebagai kerja yang disetarai oleh setiap kerja manusia lain, bentuk alami apa pun yang dimilikinya dan karena itu apakah ia mewujudkan diri dalam jas atau gandum atau besi atau emas, dan sebagainya. Melalui bentuk nilainya, kain linen karena itu kini juga berada dalam hubungan sosial bukan lagi hanya dengan satu jenis komoditas lain, melainkan dengan dunia komoditas. Sebagai komoditas ia adalah warga dunia ini. Sekaligus, dalam deret ungkapannya yang tak berujung terkandung bahwa nilai komoditas tidak peduli terhadap bentuk khusus nilai guna tempat ia tampil."
+  },
+  {
+   "id": "KAP-6.22",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "In der ersten Form: 20 Ellen Leinwand = 1 Rock kann es zufällige Tatsache sein, daß diese zwei Waren in einem bestimmten quantitativen Verhältnisse austauschbar sind. In der zweiten Form leuchtet dagegen sofort ein von der zufälligen Erscheinung wesentlich unterschiedner und sie bestimmender Hintergrund durch. Der Wert der Leinwand bleibt gleich groß, ob in Rock oder Kaffee oder Eisen etc. dargestellt, in zahllos verschiednen Waren, den verschiedensten Besitzern angehörig. Das zufällige Verhältnis zweier individueller Warenbesitzer fällt fort. Es wird offenbar, daß nicht der Austausch die Wertgröße der Ware, sondern umgekehrt die Wertgröße der Ware ihre Austauschverhältnisse reguliert.",
+   "indonesian": "Dalam bentuk pertama: 20 ellen kain linen = 1 jas, dapatlah menjadi kenyataan kebetulan bahwa kedua komoditas ini terpertukarkan dalam perbandingan kuantitatif tertentu. Sebaliknya dalam bentuk kedua segera tampak latar belakang yang pada hakikatnya berbeda dari penampilan kebetulan dan menentukannya. Nilai kain linen tetap sama besar, apakah ditampilkan dalam jas atau kopi atau besi dan sebagainya, dalam komoditas yang tak terhitung berbeda, milik pemilik-pemilik yang paling berbeda. Hubungan kebetulan dua pemilik komoditas individual lenyap. Menjadi jelas bahwa bukan pertukaran yang mengatur besaran nilai komoditas, melainkan sebaliknya besaran nilai komoditas yang mengatur hubungan-hubungan pertukarannya."
+  },
+  {
+   "id": "KAP-6.23",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "2. DIE BESONDRE ÄQUIVALENTFORM",
+   "indonesian": "2. BENTUK EKUIVALEN KHUSUS"
+  },
+  {
+   "id": "KAP-6.24",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Jede Ware, Rock, Tee, Weizen, Eisen usw., gilt im Wertausdruck der Leinwand als Äquivalent und daher als Wertkörper. Die bestimmte Naturalform jeder dieser Waren ist jetzt eine besondre Äquivalentform neben vielen andren. Ebenso gelten die mannigfaltigen in den verschiedenen Warenkörpern enthaltenen bestimmten, konkreten, nützlichen Arbeitsarten jetzt als ebenso viele besondre Verwirklichungs- oder Erscheinungsformen menschlicher Arbeit schlechthin.",
+   "indonesian": "Setiap komoditas, jas, teh, gandum, besi, dan sebagainya, berlaku dalam ungkapan nilai kain linen sebagai ekuivalen dan karena itu sebagai tubuh nilai. Bentuk alami tertentu setiap komoditas ini kini adalah satu bentuk ekuivalen khusus di samping banyak bentuk lain. Demikian pula jenis-jenis kerja tertentu, konkret, dan berguna yang beraneka ragam yang terkandung dalam berbagai tubuh komoditas kini berlaku sebagai sekian banyak bentuk perwujudan atau bentuk penampilan khusus kerja manusia belaka."
+  },
+  {
+   "id": "KAP-6.25",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "3. MÄNGEL DER TOTALEN ODER ENTFALTETEN WERTFORM",
+   "indonesian": "3. KEKURANGAN BENTUK NILAI TOTAL ATAU TERBENTANG"
+  },
+  {
+   "id": "KAP-6.26",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Erstens ist der relative Wertausdruck der Ware unfertig, weil seine Darstellungsreihe nie abschließt. Die Kette, worin eine Wertgleichung sich zur andern fügt, bleibt fortwährend verlängerbar durch jede neu auftretende Warenart, welche das Material eines neuen Wertausdrucks liefert. Zweitens bildet sie eine bunte Mosaik auseinanderfallender und verschiedenartiger Wertausdrücke. Wird endlich, wie dies geschehn muß, der relative Wert jeder Ware in dieser entfalteten Form ausgedrückt, so ist die relative Wertform jeder Ware eine von der relativen Wertform jeder andren Ware verschiedne endlose Reihe von Wertausdrücken. - Die Mängel der entfalteten relativen Wertform spiegeln sich wider in der ihr entsprechenden Äquivalentform. Da die Naturalform jeder einzelnen Warenart hier eine besondre Äquivalentform neben unzähligen andren besondren Äquivalentformen ist, existieren überhaupt nur beschränkte Äquivalentformen, von denen jede die andre ausschließt. Ebenso ist die in jedem besondren Warenäquivalent enthaltene bestimmte, konkrete, nützliche Arbeitsart nur be- sondre, also nicht erschöpfende Erscheinungsform der menschlichen Arbeit. Diese besitzt ihre vollständige oder totale Erscheinungsform zwar in dem Gesamtumkreis jener besondren Erscheinungsformen. Aber so besitzt sie keine einheitliche Erscheinungsform.",
+   "indonesian": "Pertama, ungkapan nilai relatif komoditas tidak selesai, karena deret penampilannya tidak pernah tertutup. Rantai tempat satu persamaan nilai bergabung dengan persamaan lain tetap terus dapat diperpanjang oleh setiap jenis komoditas baru yang muncul dan menyediakan bahan bagi ungkapan nilai baru. Kedua, ia membentuk mosaik warna-warni ungkapan-ungkapan nilai yang tercerai dan berbeda-beda jenis. Akhirnya, apabila — sebagaimana harus terjadi — nilai relatif setiap komoditas dinyatakan dalam bentuk terbentang ini, maka bentuk nilai relatif setiap komoditas adalah deret ungkapan nilai tak berujung yang berbeda dari bentuk nilai relatif setiap komoditas lain. — Kekurangan bentuk nilai relatif terbentang tercermin dalam bentuk ekuivalen yang berpadanan dengannya. Karena bentuk alami setiap jenis komoditas tunggal di sini adalah satu bentuk ekuivalen khusus di samping bentuk-bentuk ekuivalen khusus lain yang tak terhitung, yang ada hanyalah bentuk-bentuk ekuivalen terbatas, yang masing-masing mengecualikan yang lain. Demikian pula jenis kerja tertentu, konkret, dan berguna yang terkandung dalam setiap ekuivalen komoditas khusus hanyalah bentuk penampilan khusus, jadi tidak tuntas, dari kerja manusia. Kerja manusia memang memiliki bentuk penampilan lengkap atau totalnya dalam keseluruhan lingkup bentuk-bentuk penampilan khusus itu. Namun dengan demikian ia tidak memiliki bentuk penampilan yang menyatu."
+  },
+  {
+   "id": "KAP-6.27",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die entfaltete relative Wertform besteht jedoch nur aus einer Summe einfacher relativer Wertausdrücke oder Gleichungen der ersten Form, wie:",
+   "indonesian": "Akan tetapi bentuk nilai relatif terbentang hanya terdiri atas sejumlah ungkapan nilai relatif sederhana atau persamaan bentuk pertama, seperti:"
+  },
+  {
+   "id": "KAP-6.28",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "20 Ellen Leinwand = 1 Rock 20 Ellen Leinwand = 10 Pfd. Tee usw.",
+   "indonesian": "20 ellen kain linen = 1 jas 20 ellen kain linen = 10 pon teh dan sebagainya."
+  },
+  {
+   "id": "KAP-6.29",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Jede dieser Gleichungen enthält aber rückbezüglich auch die identische Gleichung:",
+   "indonesian": "Namun setiap persamaan ini secara timbal balik juga mengandung persamaan identik:"
+  },
+  {
+   "id": "KAP-6.30",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "1 Rock = 20 Ellen Leinwand 10 Pfd. Tee = 20 Ellen Leinwand usw.",
+   "indonesian": "1 jas = 20 ellen kain linen 10 pon teh = 20 ellen kain linen dan sebagainya."
+  },
+  {
+   "id": "KAP-6.31",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "In der Tat: Wenn ein Mann seine Leinwand mit vielen andren Waren austauscht und daher ihren Wert in einer Reihe von andren Waren ausdrückt, so müssen notwendig auch die vielen andren Warenbesitzer ihre Waren mit Leinwand austauschen und daher die Werte ihrer verschiednen Waren in derselben dritten Ware ausdrücken, in Leinwand. - Kehren wir also die Reihe: 20 Ellen Leinwand = 1 Rock oder = 10 Pfd. Tee oder = usw. um, d.h., drücken wir die der Sache nach schon in der Reihe enthaltene Rückbeziehung aus, so erhalten wir:",
+   "indonesian": "Sungguh: apabila seseorang mempertukarkan kain linennya dengan banyak komoditas lain dan karena itu menyatakan nilainya dalam sederet komoditas lain, maka banyak pemilik komoditas lain itu pun dengan sendirinya harus mempertukarkan komoditas mereka dengan kain linen dan karena itu menyatakan nilai komoditas mereka yang berbeda-beda dalam komoditas ketiga yang sama, yaitu kain linen. — Jadi apabila kita membalik deret: 20 ellen kain linen = 1 jas atau = 10 pon teh atau = dan sebagainya, yaitu menyatakan hubungan timbal balik yang menurut hakikatnya sudah terkandung dalam deret itu, kita memperoleh:"
+  },
+  {
+   "id": "KAP-6.32",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "C) ALLGEMEINE WERTFORM",
+   "indonesian": "C) BENTUK NILAI UMUM"
+  },
+  {
+   "id": "KAP-6.33",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "1 Rock =\t}20 Ellen Leinwand 10 Pfd. Tee = 40 Pfd. Kaffee = 1 Qrtr. Weizen = 2 Unzen Gold = 1/2 Tonne Eisen = x Ware A = usw. Ware =",
+   "indonesian": "1 jas = }20 ellen kain linen 10 pon teh = 40 pon kopi = 1 qrtr. gandum = 2 ons emas = 1/2 ton besi = x komoditas A = dan sebagainya komoditas ="
+  },
+  {
+   "id": "KAP-6.34",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "1. VERÄNDERTER CHARAKTER DER WERTFORM",
+   "indonesian": "1. KARAKTER BENTUK NILAI YANG BERUBAH"
+  },
+  {
+   "id": "KAP-6.35",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die Waren stellen ihre Werte jetzt 1. einfach dar, weil in einer einzigen Ware und 2. einheitlich, weil in derselben Ware. Ihre Wertform ist einfach und gemeinschaftlich, daher allgemein.",
+   "indonesian": "Komoditas kini menampilkan nilainya 1. secara sederhana, karena dalam satu komoditas tunggal, dan 2. secara menyatu, karena dalam komoditas yang sama. Bentuk nilai mereka sederhana dan bersama, karena itu umum."
+  },
+  {
+   "id": "KAP-6.36",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die Formen I und II kamen beide nur dazu, den Wert einer Ware als etwas von ihrem eigne Gebrauchswert oder ihrem Warenkörper Unterschiedenes auszudrücken.",
+   "indonesian": "Bentuk I dan II keduanya hanya sampai pada menyatakan nilai suatu komoditas sebagai sesuatu yang berbeda dari nilai gunanya sendiri atau tubuh komoditasnya."
+  },
+  {
+   "id": "KAP-6.37",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die erste Form ergab Wertgleichungen wie: 1 Rock = 20 Ellen Leinwand, 10 Pfd. Tee = 1/2 Tonne Eisen usw. Der Rockwert wird als Leinwandgleiches, der Teewert als Eisengleiches usw. ausgedrückt, aber Leinwandgleiches und Eisengleiches, diese Wertausdrücke von Rock und Tee, sind ebenso verschieden wie Leinwand und Eisen. Diese Form kommt offenbar praktisch nur vor in den ersten Anfängen, wo Arbeitsprodukte durch zufälligen und gelegentlichen Austausch in Waren verwandelt werden.",
+   "indonesian": "Bentuk pertama menghasilkan persamaan-persamaan nilai seperti: 1 jas = 20 ellen kain linen, 10 pon teh = 1/2 ton besi, dan sebagainya. Nilai jas dinyatakan sebagai yang setara-kain linen, nilai teh sebagai yang setara-besi, dan sebagainya, tetapi yang setara-kain linen dan yang setara-besi, ungkapan-ungkapan nilai jas dan teh ini, sama berbedanya seperti kain linen dan besi. Jelas bentuk ini secara praktis hanya muncul pada permulaan pertama, ketika produk-produk kerja diubah menjadi komoditas melalui pertukaran yang kebetulan dan sesekali."
+  },
+  {
+   "id": "KAP-6.38",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die zweite Form unterscheidet vollständiger als die erste den Wert einer Ware von ihrem eignen Gebrauchswert, denn der Wert des Rocks z.B. tritt jetzt seiner Naturalform in allen möglichen Formen gegenüber, als Leinwandgleiches, Eisengleiches, Teegleiches usw., alles andre, nur nicht Rockgleiches. Andrerseits ist hier jeder gemeinsame Wertausdruck der Waren direkt ausgeschlossen, denn im Wertausdruck je einer Ware erscheinen jetzt alle andren Waren nur in der Form von Äquivalenten. Die entfaltete Wertform kommt zuerst tatsächlich vor, sobald ein Arbeitsprodukt, Vieh z.B., nicht mehr ausnahmsweise, sondern schon gewohnheitsmäßig mit verschiednen andren Waren ausgetauscht wird.",
+   "indonesian": "Bentuk kedua membedakan nilai suatu komoditas dari nilai gunanya sendiri secara lebih lengkap daripada bentuk pertama, sebab nilai jas, misalnya, kini berhadapan dengan bentuk alaminya dalam semua bentuk yang mungkin, sebagai yang setara-kain linen, yang setara-besi, yang setara-teh, dan sebagainya, segala sesuatu yang lain, hanya bukan yang setara-jas. Sebaliknya di sini setiap ungkapan nilai bersama komoditas secara langsung terlarang, sebab dalam ungkapan nilai setiap komoditas kini semua komoditas lain hanya tampil dalam bentuk ekuivalen. Bentuk nilai terbentang pertama kali sungguh-sungguh muncul begitu suatu produk kerja, misalnya ternak, tidak lagi secara pengecualian, melainkan sudah secara kebiasaan dipertukarkan dengan berbagai komoditas lain."
+  },
+  {
+   "id": "KAP-6.39",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die neugewonnene Form drückt die Werte der Warenwelt in einer und derselben von ihr abgesonderten Warenart aus, z.B. in Leinwand, und stellt so die Werte aller Waren dar durch ihre Gleichheit mit Leinwand. Als Leinwandgleiches ist der Wert jetzt nicht nur von ihrem eignen Gebrauchswert unterschieden, sondern von allem Gebrauchswert, und ebendadurch als das ihr mit allen Waren Gemeinsame ausgedrückt. Erst diese Form bezieht daher wirklich die Waren aufeinander als Werte oder läßt sie einander als Tauschwerte erscheinen.",
+   "indonesian": "Bentuk yang baru diperoleh ini menyatakan nilai-nilai dunia komoditas dalam satu jenis komoditas yang sama yang dipisahkan darinya, misalnya dalam kain linen, dan dengan demikian menampilkan nilai semua komoditas melalui kesetaraan mereka dengan kain linen. Sebagai yang setara-kain linen, nilai kini tidak hanya dibedakan dari nilai gunanya sendiri, melainkan dari semua nilai guna, dan justru dengan itu dinyatakan sebagai yang bersama bagi dirinya dengan semua komoditas. Karena itu barulah bentuk ini sungguh-sungguh menghubungkan komoditas satu sama lain sebagai nilai atau membuat mereka tampil satu sama lain sebagai nilai tukar."
+  },
+  {
+   "id": "KAP-6.40",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die beiden früheren Formen drücken den Wert je einer Ware, sei es in einer einzigen verschiedenartigen Ware, sei es in einer Reihe vieler von ihr verschiednen Waren aus. Beidemal ist es sozusagen das Privatgeschäft der einzelnen Ware, sich eine Wertform zu geben, und sie vollbringt es ohne Zutun der andren Waren. Diese spielen ihr gegenüber die bloß passive Rolle des Äquivalents. Die allgemeine Wertform entsteht dagegen nur als gemeinsames Werk der Warenwelt. Eine Ware gewinnt nur allgemeinen Wertausdruck, weil gleichzeitig alle andren Waren ihren Wert in demselben Äquivalent ausdrücken, und jede neu auftretende Warenart muß das nachmachen. Es kommt damit zum Vorschein, daß die Wertgegenständlichkeit der Waren, weil sie das bloß \"gesellschaftliche Dasein\" dieser Dinge ist, auch nur durch ihre allseitige gesellschaftliche Beziehung ausgedrückt werden kann, ihre Wertform daher gesellschaftlich gültige Form sein muß.",
+   "indonesian": "Kedua bentuk terdahulu menyatakan nilai setiap komoditas, entah dalam satu komoditas berbeda jenis, entah dalam sederet banyak komoditas yang berbeda darinya. Dalam kedua hal itu, dapat dikatakan urusan pribadi komoditas tunggal untuk memberi dirinya suatu bentuk nilai, dan ia melakukannya tanpa campur tangan komoditas lain. Komoditas-komoditas lain memainkan peran pasif belaka sebagai ekuivalen berhadapan dengannya. Sebaliknya bentuk nilai umum hanya timbul sebagai karya bersama dunia komoditas. Suatu komoditas hanya memperoleh ungkapan nilai umum karena pada saat yang sama semua komoditas lain menyatakan nilainya dalam ekuivalen yang sama, dan setiap jenis komoditas baru yang muncul harus meniru hal itu. Dengan demikian tampak bahwa kebendaan-nilai komoditas, karena ia hanyalah \"keberadaan sosial\" benda-benda ini, juga hanya dapat dinyatakan melalui hubungan sosial mereka yang menyeluruh, sehingga bentuk nilainya haruslah bentuk yang berlaku secara sosial."
+  },
+  {
+   "id": "KAP-6.41",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "In der Form von Leinwandgleichen erscheinen jetzt alle Waren nicht nur als qualitativ Gleiche, Werte überhaupt, sondern zugleich als quantitativ vergleichbare Wertgrößen. Weil sie ihre Wertgrößen in einem und demselben Material, in Leinwand bespiegeln, spiegeln sich diese Wertgrößen wechselseitig wider. Z.B. 10 Pfd. Tee = 20 Ellen Leinwand, und 40 Pfd. Kaffee = 20 Ellen Leinwand. Also 10 Pfd. Tee = 40 Pfd. Kaffee. Oder in 1 Pfd. Kaffee steckt nur 1/4 soviel Wertsubstanz, Arbeit, als in 1 Pfd. Tee.",
+   "indonesian": "Dalam bentuk yang setara-kain linen, semua komoditas kini tampil bukan hanya sebagai yang setara secara kualitatif, sebagai nilai pada umumnya, melainkan sekaligus sebagai besaran nilai yang dapat dibandingkan secara kuantitatif. Karena mereka mencerminkan besaran nilainya dalam satu bahan yang sama, dalam kain linen, besaran-besaran nilai ini saling mencerminkan satu sama lain. Misalnya 10 pon teh = 20 ellen kain linen, dan 40 pon kopi = 20 ellen kain linen. Jadi 10 pon teh = 40 pon kopi. Atau dalam 1 pon kopi hanya terkandung 1/4 substansi nilai, yaitu kerja, sebanyak yang terkandung dalam 1 pon teh."
+  },
+  {
+   "id": "KAP-6.42",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die allgemeine relative Wertform der Warenwelt drückt der von ihr ausgeschlossenen Äquivalentware, der Leinwand, den Charakter des allgemeinen Äquivalents auf. Ihre eigne Naturalform ist die gemeinsame Wertgestalt dieser Welt, die Leinwand daher mit allen andren Waren unmittelbar austauschbar. Ihre Körperform gilt als die sichtbare Inkarnation, die allgemeine gesellschaftliche Verpuppung aller menschlichen Arbeit. Die Weberei, die Privatarbeit, welche Leinwand produziert, befindet sich zugleich in allgemein gesellschaftlicher Form, der Form der Gleichheit mit allen andren Arbeiten. Die zahllosen Gleichungen, woraus die allgemeine Wertform besteht, setzen der Reihe nach die in der Leinwand verwirklichte Arbeit jeder in andrer Ware enthaltenen Arbeit gleich und machen dadurch die Weberei zur allgemeinen Erscheinungsform menschlicher Arbeit überhaupt. So ist die im Warenwert vergegenständlichte Arbeit nicht nur negativ dargestellt als Arbeit, worin von allen konkreten Formen und nützlichen Eigenschaften der wirklichen Arbeiten abstrahiert wird. Ihre eigne positive Natur tritt ausdrücklich hervor. Sie ist die Reduktion aller wirkliche Arbeiten auf den ihnen gemeinsamen Charakter menschlicher Arbeit, auf die Verausgabung menschlicher Arbeitskraft.",
+   "indonesian": "Bentuk nilai relatif umum dunia komoditas membubuhkan pada komoditas ekuivalen yang dikecualikan darinya, yaitu kain linen, karakter ekuivalen umum. Bentuk alaminya sendiri adalah wujud nilai bersama dunia ini, karena itu kain linen dapat dipertukarkan secara langsung dengan semua komoditas lain. Bentuk tubuhnya berlaku sebagai penjelmaan yang terlihat, kepompong sosial umum, dari semua kerja manusia. Penenunan, kerja pribadi yang memproduksi kain linen, sekaligus berada dalam bentuk sosial umum, bentuk kesetaraan dengan semua kerja lain. Persamaan-persamaan tak terhitung yang membentuk bentuk nilai umum menyetarakan berturut-turut kerja yang diwujudkan dalam kain linen dengan setiap kerja yang terkandung dalam komoditas lain dan dengan demikian menjadikan penenunan bentuk penampilan umum kerja manusia pada umumnya. Demikianlah kerja yang diwujudkan dalam nilai komoditas tidak hanya ditampilkan secara negatif sebagai kerja yang di dalamnya diabstraksikan dari semua bentuk konkret dan sifat berguna kerja-kerja nyata. Hakikat positifnya sendiri tampil secara tegas. Ia adalah reduksi semua kerja nyata kepada karakter bersama mereka sebagai kerja manusia, kepada pengeluaran tenaga kerja manusia."
+  },
+  {
+   "id": "KAP-6.43",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die allgemeine Wertform, welche die Arbeitsprodukte als bloße Gallerten unterschiedsloser menschlicher Arbeit darstellt, zeigt durch ihr eignes Gerüste, daß sie der gesellschaftliche Ausdruck der Warenwelt ist. So offenbart sie, daß innerhalb dieser Welt der allgemein menschliche Charakter der Arbeit ihren spezifisch gesellschaftlichen Charakter bildet.",
+   "indonesian": "Bentuk nilai umum, yang menampilkan produk-produk kerja sebagai agar-agar belaka kerja manusia yang tak terbedakan, menunjukkan melalui kerangkanya sendiri bahwa ia adalah ungkapan sosial dunia komoditas. Dengan demikian ia mengungkapkan bahwa di dalam dunia ini karakter manusiawi umum kerja membentuk karakter sosial khususnya."
+  },
+  {
+   "id": "KAP-6.44",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "2. ENTWICKLUNGSVERHÄLTNIS VON RELATIVER WERTFORM UND ÄQUIVALENTFORM",
+   "indonesian": "2. HUBUNGAN PERKEMBANGAN BENTUK NILAI RELATIF DAN BENTUK EKUIVALEN"
+  },
+  {
+   "id": "KAP-6.45",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Dem Entwicklungsgrad der relativen Wertform entspricht der Entwicklungsgrad der Äquivalentform. Aber, und dies ist wohl zu merken, die Entwicklung der Äquivalentform ist nur Ausdruck und Resultat der Entwicklung der relativen Wertform.",
+   "indonesian": "Tingkat perkembangan bentuk ekuivalen berpadanan dengan tingkat perkembangan bentuk nilai relatif. Namun, dan ini patut diperhatikan, perkembangan bentuk ekuivalen hanyalah ungkapan dan hasil perkembangan bentuk nilai relatif."
+  },
+  {
+   "id": "KAP-6.46",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die einfache oder vereinzelte relative Wertform einer Ware macht eine andre Ware zum einzelnen Äquivalent. Die entfaltete Form des relativen Werts, dieser Ausdruck des Werts einer Ware in allen andren Waren, prägt ihnen die Form verschiedenartiger besonderer Äquivalente auf. Endlich erhält eine besondre Warenart die allgemeine Äquivalentform, weil alle andren Waren sie zum Material ihrer einheitlichen, allgemeinen Wertform machen.",
+   "indonesian": "Bentuk nilai relatif sederhana atau tunggal suatu komoditas menjadikan komoditas lain ekuivalen tunggal. Bentuk terbentang nilai relatif, ungkapan nilai suatu komoditas dalam semua komoditas lain ini, membubuhkan pada komoditas-komoditas itu bentuk ekuivalen khusus yang beraneka ragam. Akhirnya satu jenis komoditas khusus memperoleh bentuk ekuivalen umum, karena semua komoditas lain menjadikannya bahan bentuk nilai mereka yang menyatu dan umum."
+  },
+  {
+   "id": "KAP-6.47",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "In demselben Grad aber, worin sich die Wertform überhaupt entwickelt, entwickelt sich auch der Gegensatz zwischen ihren beiden Polen, der relativen Wertform und Äquivalentform.",
+   "indonesian": "Namun dalam tingkat yang sama dengan perkembangan bentuk nilai pada umumnya, berkembang pula pertentangan antara kedua kutubnya, bentuk nilai relatif dan bentuk ekuivalen."
+  },
+  {
+   "id": "KAP-6.48",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Schon die erste Form - 20 Ellen Leinwand = 1 Rock - enthält diesen Gegensatz, fixiert ihn aber nicht. Je nachdem dieselbe Gleichung vorwärts oder rückwärts gelesen wird, befindet sich jedes der beiden Warenextreme, wie Leinwand und Rock, gleichmäßig bald in der relativen Wertform, bald in der Äquivalentform. Es kostet hier noch Mühe, den polarischen Gegensatz festzuhalten.",
+   "indonesian": "Bentuk pertama saja — 20 ellen kain linen = 1 jas — sudah mengandung pertentangan ini, tetapi tidak memantapkannya. Bergantung pada apakah persamaan yang sama dibaca maju atau mundur, masing-masing dari kedua ujung komoditas, seperti kain linen dan jas, sama-sama kadang berada dalam bentuk nilai relatif, kadang dalam bentuk ekuivalen. Di sini masih memerlukan usaha untuk mempertahankan pertentangan kutub itu."
+  },
+  {
+   "id": "KAP-6.49",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "In den Form II kann immer nur je eine Warenart ihren relativen Wert total entfalten oder besitzt sie selbst nur entfaltete relative Wertform, weil und sofern alle andren Waren sich ihr gegenüber in der Äquivalentform befinden. Hier kann man nicht mehr die zwei Seiten der Wertgleichung - wie 20 Ellen Leinwand = 1 Rock oder = 10 Pfd. Tee oder = 1 Qrtr. Weizen etc. - umsetzen, ohne ihren Gesamtcharakter zu verändern und sie aus der totalen in die allgemeine Wertform zu verwandeln.",
+   "indonesian": "Dalam Bentuk II selalu hanya satu jenis komoditas yang dapat membentangkan nilai relatifnya secara total, atau ia sendiri hanya memiliki bentuk nilai relatif terbentang, karena dan sejauh semua komoditas lain berhadapan dengannya dalam bentuk ekuivalen. Di sini kedua sisi persamaan nilai — seperti 20 ellen kain linen = 1 jas atau = 10 pon teh atau = 1 qrtr. gandum dan sebagainya — tidak lagi dapat dipertukarkan tanpa mengubah karakter keseluruhannya dan mengubahnya dari bentuk total menjadi bentuk nilai umum."
+  },
+  {
+   "id": "KAP-6.50",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die letztere Form, Form III, endlich gibt der Warenwelt allgemeingesellschaftliche relative Wertform, weil und sofern, mit einer einzigen Ausnahme, alle ihr angehörigen Waren von der allgemeinen Äquivalentform ausgeschlossen sind. Eine Ware, die Leinwand, befindet sich daher in der Form unmittelbarer Austauschbarkeit mit allen andren Waren oder in unmittelbar gesellschaftlicher Form, weil und sofern alle andren Waren sich nicht darin befinden.(24)",
+   "indonesian": "Bentuk terakhir, Bentuk III, akhirnya memberi dunia komoditas bentuk nilai relatif yang berlaku sosial umum, karena dan sejauh, dengan satu-satunya pengecualian, semua komoditas yang termasuk di dalamnya dikecualikan dari bentuk ekuivalen umum. Karena itu satu komoditas, kain linen, berada dalam bentuk keterpertukaran langsung dengan semua komoditas lain atau dalam bentuk sosial langsung, karena dan sejauh semua komoditas lain tidak berada di dalamnya.(24)"
+  },
+  {
+   "id": "KAP-6.51",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Umgekehrt ist die Ware, die als allgemeines Äquivalent figuriert, von der einheitlichen und daher allgemeinen relativen Wertform der Warenwelt ausgeschlossen. Sollte die Leinwand, d.h. irgendeine in allgemeiner Äquivalentform befindliche Ware, auch zugleich an der allgemeinen relativen Wertform teilnehmen, so müßte sie sich selbst zum Äquivalent dienen. Wir erhielten dann: 20 Ellen Leinwand = 20 Ellen Leinwand, eine Tautologie, worin weder Wert noch Wertgröße ausgedrückt ist. Um den relativen Wert des allgemeinen Äquivalents auszudrücken, müssen wir vielmehr die Form III umkehren. Es besitzt keine mit den andren Waren gemeinschaftliche relative Wertform, sondern sein Wert drückt sich relativ aus in der endlosen Reihe aller andren Warenkörper. So erscheint jetzt die entfaltete relative Wertform oder Form II als die spezifische relative Wertform der Äquivalentware.",
+   "indonesian": "Sebaliknya komoditas yang berperan sebagai ekuivalen umum dikecualikan dari bentuk nilai relatif dunia komoditas yang menyatu dan karena itu umum. Apabila kain linen, yaitu komoditas mana pun yang berada dalam bentuk ekuivalen umum, juga sekaligus ikut serta dalam bentuk nilai relatif umum, ia harus melayani dirinya sendiri sebagai ekuivalen. Kita lalu memperoleh: 20 ellen kain linen = 20 ellen kain linen, suatu tautologi yang di dalamnya tidak dinyatakan nilai maupun besaran nilai. Untuk menyatakan nilai relatif ekuivalen umum, kita sebaliknya harus membalik Bentuk III. Ia tidak memiliki bentuk nilai relatif yang bersama dengan komoditas lain, melainkan nilainya dinyatakan secara relatif dalam deret tak berujung semua tubuh komoditas lain. Demikianlah bentuk nilai relatif terbentang atau Bentuk II kini tampil sebagai bentuk nilai relatif khusus komoditas ekuivalen."
+  },
+  {
+   "id": "KAP-6.52",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "3. ÜBERGANG AUS DER ALLGEMEINEN WERTFORM ZUR GELDFORM",
+   "indonesian": "3. PERALIHAN DARI BENTUK NILAI UMUM KE BENTUK UANG"
+  },
+  {
+   "id": "KAP-6.53",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die allgemeine Äquivalentform ist eine Form des Werts überhaupt. Sie kann also jeder Ware zukommen. Andrerseits befindet sich eine Ware nur in allgemeiner Äquivalentform (Form III), weil und sofern sie durch alle andren Waren als Äquivalent ausgeschlossen wird. Und erst vom Augenblick, wo diese Ausschließung sich endgültig auf eine spezifische Warenart beschränkt, hat die einheitliche relative Wertform der Warenwelt objektive Festigkeit und allgemein gesellschaftliche Gültigkeit gewonnen.",
+   "indonesian": "Bentuk ekuivalen umum adalah satu bentuk nilai pada umumnya. Karena itu ia dapat melekat pada setiap komoditas. Sebaliknya suatu komoditas hanya berada dalam bentuk ekuivalen umum (Bentuk III) karena dan sejauh ia dikecualikan oleh semua komoditas lain sebagai ekuivalen. Dan barulah sejak saat pengecualian ini secara definitif terbatas pada satu jenis komoditas khusus, bentuk nilai relatif dunia komoditas yang menyatu memperoleh keteguhan objektif dan keberlakuan sosial umum."
+  },
+  {
+   "id": "KAP-6.54",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die spezifische Warenart nun, mit deren Naturalform die Äquivalentform gesellschaftlich verwächst, wird zur Geldware oder funktioniert als Geld. Es wird ihre spezifisch gesellschaftliche Funktion, und daher ihr gesellschaftliches Monopol, innerhalb der Warenwelt die Rolle des allgemeinen Äquivalents zu spielen. Diesen bevorzugten Platz hat unter den Waren, welche in Form II als besondre Äquivalente der Leinwand figurieren und in Form III ihren relativen Wert gemeinsam in Leinwand ausdrücken eine bestimmte Ware historisch erobert, das Gold. Setzen wir daher in Form III die Ware Gold an die Stelle der Ware Leinwand, so erhalten wir:",
+   "indonesian": "Jenis komoditas khusus, yang bentuk alaminya menyatu secara sosial dengan bentuk ekuivalen, kini menjadi komoditas uang atau berfungsi sebagai uang. Menjadi fungsi sosial khususnya, dan karena itu monopoli sosialnya, untuk memainkan peran ekuivalen umum di dalam dunia komoditas. Tempat istimewa ini, di antara komoditas yang dalam Bentuk II berperan sebagai ekuivalen khusus kain linen dan dalam Bentuk III menyatakan nilai relatifnya bersama-sama dalam kain linen, telah direbut secara historis oleh satu komoditas tertentu, yaitu emas. Jadi apabila dalam Bentuk III kita menempatkan komoditas emas menggantikan komoditas kain linen, kita memperoleh:"
+  },
+  {
+   "id": "KAP-6.55",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "D) GELDFORM",
+   "indonesian": "D) BENTUK UANG"
+  },
+  {
+   "id": "KAP-6.56",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "20 Ellen Leinwand =\t}2 Unzen Gold 1 Rock = 10 Pfd. Tee = 40 Pfd. Kaffee = 1 Qrtr. Weizen = 1/2 Tonne Eisen = x Ware A =",
+   "indonesian": "20 ellen kain linen = }2 ons emas 1 jas = 10 pon teh = 40 pon kopi = 1 qrtr. gandum = 1/2 ton besi = x komoditas A ="
+  },
+  {
+   "id": "KAP-6.57",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Es finden wesentliche Veränderungen statt beim Übergang von Form I zu Form II, von Form II zu Form III. Dagegen unterscheidet Form IV sich durch nichts von Form III, außer daß jetzt statt Leinwand Gold die allgemeine Äquivalentform besitzt. Gold bleibt in Form IV, was die Leinwand in Form III war - allgemeines Äquivalent. Der Fortschritt besteht nur darin , daß die Form unmittelbarer allgemeiner Austauschbarkeit oder die allgemeine Äquivalentform jetzt durch gesellschaftliche Gewohnheit endgültig mit der spezifischen Naturalform der Ware Gold verwachsen ist.",
+   "indonesian": "Terjadi perubahan-perubahan hakiki pada peralihan dari Bentuk I ke Bentuk II, dari Bentuk II ke Bentuk III. Sebaliknya Bentuk IV tidak berbeda dalam hal apa pun dari Bentuk III, kecuali bahwa kini bukan kain linen melainkan emas yang memiliki bentuk ekuivalen umum. Emas tetap dalam Bentuk IV sebagaimana kain linen dalam Bentuk III — ekuivalen umum. Kemajuannya hanya terletak dalam hal bahwa bentuk keterpertukaran umum langsung atau bentuk ekuivalen umum kini, melalui kebiasaan sosial, secara definitif telah menyatu dengan bentuk alami khusus komoditas emas."
+  },
+  {
+   "id": "KAP-6.58",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Gold tritt den andren Waren nur als Geld gegenüber, weil es ihnen bereits zuvor als Ware gegenüberstand. Gleich allen andren Waren funktionierte es auch als Äquivalent, sei es als einzelnes Äquivalent in vereinzelten Austauschakten, sei es als besondres Äquivalent neben andren Warenäquivalenten. Nach und nach funktionierte es in engeren oder weiteren Kreisen als allgemeines Äquivalent. Sobald es das Monopol dieser Stelle im Wertausdruck der Warenwelt erobert hat, wird es Geldware, und erst von dem Augenblick, wo es bereits Geldware geworden ist, unterscheidet sich Form IV von Form III, oder ist die allgemeine Wertform verwandelt in die Geldform.",
+   "indonesian": "Emas hanya berhadapan dengan komoditas lain sebagai uang karena sebelumnya ia sudah berhadapan dengan mereka sebagai komoditas. Seperti semua komoditas lain, ia juga berfungsi sebagai ekuivalen, entah sebagai ekuivalen tunggal dalam tindakan-tindakan pertukaran tunggal, entah sebagai ekuivalen khusus di samping ekuivalen komoditas lain. Sedikit demi sedikit ia berfungsi dalam lingkaran yang lebih sempit atau lebih luas sebagai ekuivalen umum. Begitu ia merebut monopoli tempat ini dalam ungkapan nilai dunia komoditas, ia menjadi komoditas uang, dan barulah sejak saat ia sudah menjadi komoditas uang, Bentuk IV berbeda dari Bentuk III, atau bentuk nilai umum berubah menjadi bentuk uang."
+  },
+  {
+   "id": "KAP-6.59",
+   "section": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+   "english": "Die einfache relative Wertausdruck einer Ware, z.B. der Leinwand, in der bereits als Geldware funktionierenden Ware, z.B. dem Gold, ist Preisform. Die \"Preisform\" der Leinwand daher:",
+   "indonesian": "Ungkapan nilai relatif sederhana suatu komoditas, misalnya kain linen, dalam komoditas yang sudah berfungsi sebagai komoditas uang, misalnya emas, adalah bentuk harga. Karena itu \"bentuk harga\" kain linen adalah:"
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-6.01",
+  "last_paragraph_id": "KAP-6.59",
+  "sections": [
+   "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa Aristoteles, menurut Marx, menemukan kesetaraan dalam pertukaran tetapi tidak menemukan substansi bersama berupa kerja manusia?",
+  "Apa kekurangan bentuk nilai total atau terbentang yang membuat bentuk umum diperlukan?",
+  "Mengapa bentuk uang secara logis hampir sama dengan bentuk umum, dan apa yang berubah ketika emas menjadi ekuivalen umum?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-6",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit ini menutup analisis bentuk nilai Bab 1 dengan gerakan yang sangat teratur: dari Aristoteles yang menemukan kesetaraan dalam pertukaran tetapi berhenti sebelum konsep nilai, melalui keseluruhan bentuk sederhana, bentuk total atau terbentang, bentuk umum, sampai bentuk uang dan ambang bentuk harga. Benang merahnya ialah bahwa nilai tidak menempel sebagai sifat fisik pada tubuh komoditas, melainkan hanya tampil ketika komoditas-komoditas dihubungkan satu sama lain. Setiap bentuk berikutnya memperbaiki kekurangan bentuk sebelumnya: bentuk sederhana hanya menghubungkan dua komoditas, bentuk terbentang menghubungkan satu komoditas dengan seluruh dunia komoditas tetapi dalam deret tak berujung dan mosaik ekuivalen khusus, dan bentuk umum menyatukan ungkapan semua komoditas dalam satu ekuivalen umum. Ketika kedudukan ekuivalen umum itu secara sosial dan historis menyatu dengan emas, lahirlah bentuk uang; ungkapan nilai relatif dalam komoditas uang itulah bentuk harga. Dengan itu Marx menunjukkan genesis bentuk uang dari dalam logika bentuk nilai sendiri, bukan dari kesepakatan sewenang-wenang atau sifat alami emas. Pembaca perlu membedakan klaim analitis abad ke-19 ini dari riset ekonomi dan sejarah modern yang dapat menguji, membatasi, atau menolaknya.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Die beiden zuletzt entwickelten Eigentümlichkeiten der Äquivalentform",
+    "heading": "Kembali kepada Aristoteles",
+    "explanation": "Marx membuka unit dengan kembali kepada Aristoteles karena dua keistimewaan bentuk ekuivalen — nilai guna menjadi bentuk penampilan nilai dan kerja konkret menjadi bentuk kerja sosial — lebih mudah dipahami lewat penemu awal analisis bentuk nilai. Pujian ini bukan hiasan erudisi. Aristoteles dipakai sebagai saksi bahwa persoalan kesetaraan dalam pertukaran sudah terlihat jauh sebelum masyarakat komoditas modern, tetapi juga sebagai contoh batas historis analisis: ia melihat persoalannya, lalu berhenti. Dengan cara itu Marx menghubungkan logika bentuk nilai dengan sejarah masyarakat yang membuat logika itu dapat atau tidak dapat dibaca."
+   },
+   {
+    "arabic_phrase": "5 POLSTER = 1 HAUS",
+    "heading": "Lima bantal dan satu rumah",
+    "explanation": "Persamaan lima bantal sama dengan satu rumah, dan lima bantal sama dengan sekian uang, menunjukkan menurut Marx bahwa Aristoteles sudah memahami bentuk uang sebagai perkembangan bentuk nilai sederhana. Benda yang berbeda secara indrawi disetarakan, dan penyetaraan itu mensyaratkan keterukuran bersama. Aristoteles menyebut penyetaraan itu mustahil dalam kebenaran dan hanya jalan keluar darurat bagi kebutuhan praktis. Marx membalik penilaian itu: yang tampak mustahil bagi Aristoteles adalah substansi bersama berupa kerja manusia, yang belum dapat ia konsepkan karena masyarakatnya bertumpu pada kerja budak dan ketidaksetaraan manusia."
+   },
+   {
+    "arabic_phrase": "Die Ware ist Gebrauchswert oder Gebrauchsgegenstand und \"Wert\"",
+    "heading": "Koreksi atas cara bicara lazim",
+    "explanation": "Marx mengoreksi rumusan awal yang lazim, komoditas adalah nilai guna dan nilai tukar, karena tepatnya komoditas adalah nilai guna dan nilai; nilai tukar adalah bentuk penampilan nilai ketika nilai itu tampil berhadapan dengan komoditas lain. Perbedaan ini penting agar pembaca tidak mengira nilai tukar adalah sifat kedua yang menempel pada benda terisolasi. Komoditas tidak pernah memiliki bentuk nilai tukar sendirian, melainkan selalu hanya dalam hubungan nilai atau pertukaran dengan komoditas kedua yang berbeda jenis. Cara bicara lama boleh dipakai sebagai singkatan hanya sesudah hal itu dipahami."
+   },
+   {
+    "arabic_phrase": "20 Ellen Leinwand = 1 Rock oder = 10 Pfd. Tee",
+    "heading": "Bentuk terbentang dan cermin dunia komoditas",
+    "explanation": "Dalam bentuk total atau terbentang, nilai kain linen dinyatakan dalam jas, teh, kopi, gandum, emas, besi, dan seterusnya tanpa akhir. Setiap tubuh komoditas lain menjadi cermin nilai kain linen, sehingga kerja pembentuknya tampak sebagai kerja manusia yang tak terbedakan dan kain linen menjadi warga dunia komoditas. Namun bentuk ini cacat: deretnya tidak pernah tertutup, ungkapannya mosaik yang tercerai, dan ekuivalennya hanya khusus-khusus yang saling mengecualikan. Kekurangan itu mendorong peralihan ke bentuk umum, ketika deret dibalik dan semua komoditas menyatakan nilainya dalam satu ekuivalen yang sama."
+   },
+   {
+    "arabic_phrase": "Die allgemeine Wertform entsteht dagegen nur als gemeinsames Werk der Warenwelt",
+    "heading": "Bentuk umum sebagai karya bersama",
+    "explanation": "Kalimat ini menandai lompatan kualitatif bentuk umum. Pada bentuk sederhana dan terbentang, memberi diri bentuk nilai masih tampak sebagai urusan pribadi komoditas tunggal, sedangkan komoditas lain pasif menjadi ekuivalen. Bentuk umum sebaliknya hanya lahir sebagai karya bersama dunia komoditas: satu komoditas memperoleh ungkapan umum karena semua komoditas lain menyatakan nilainya dalam ekuivalen yang sama. Karena kebendaan-nilai hanyalah keberadaan sosial benda-benda itu, bentuk nilainya pun harus berlaku secara sosial. Di sinilah nilai tampil sebagai yang bersama bagi semua komoditas, terpisah dari semua nilai guna."
+   },
+   {
+    "arabic_phrase": "Gold tritt den andren Waren nur als Geld gegenüber, weil es ihnen bereits zuvor als Ware gegenüberstand",
+    "heading": "Emas menjadi uang, bukan lahir sebagai uang",
+    "explanation": "Emas hanya berhadapan dengan komoditas lain sebagai uang karena sebelumnya ia sudah berhadapan dengan mereka sebagai komoditas dan berfungsi sebagai ekuivalen tunggal, khusus, lalu umum dalam lingkaran yang makin luas. Bentuk uang tidak berbeda secara logis dari bentuk umum kecuali kedudukan ekuivalen umum kini melalui kebiasaan sosial menyatu secara definitif dengan bentuk alami emas. Karena itu daya uang bukan sifat gaib logamnya, melainkan monopoli sosial atas peran ekuivalen umum. Ungkapan nilai relatif dalam emas sebagai komoditas uang adalah bentuk harga, yang persamaannya dilanjutkan unit berikutnya."
+   }
+  ],
+  "benefits": [
+   "Menjelaskan mengapa Aristoteles dapat menemukan kesetaraan dalam pertukaran tetapi tidak sampai pada konsep nilai, yaitu karena masyarakat Yunani bertumpu pada kerja budak dan ketidaksetaraan manusia.",
+   "Memperjelas perbedaan nilai dan nilai tukar: nilai tukar adalah bentuk penampilan nilai dalam hubungan dengan komoditas lain, bukan sifat benda yang terisolasi.",
+   "Menunjukkan genesis bentuk uang langkah demi langkah dari bentuk sederhana, terbentang, dan umum, sehingga uang tidak tampak lahir dari kesepakatan sewenang-wenang.",
+   "Melatih pembaca melihat kekurangan tiap bentuk nilai dan alasan peralihan ke bentuk berikutnya, bukan menghafal urutan bentuk sebagai dogma.",
+   "Menegaskan bahwa kedudukan ekuivalen umum adalah hasil hubungan sosial dunia komoditas, bukan sifat alami kain linen, emas, atau komoditas mana pun.",
+   "Memberi alat membedakan perubahan nilai dari perubahan ungkapannya, karena besaran nilai mengatur hubungan pertukaran dan bukan sebaliknya menurut analisis Marx.",
+   "Menyiapkan pembaca memasuki Bab 2 tentang pertukaran dan Bab 3 tentang uang dengan memahami bentuk harga sebagai ungkapan nilai relatif dalam komoditas uang."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, latihan paling berguna dari unit ini adalah membalik persamaan. Tuliskan harga ponsel dalam beras, dalam buku, dalam jam kerja, dan dalam rupiah, lalu tanyakan mengapa hanya satu ungkapan yang terasa wajar dalam kehidupan sehari-hari. Latihan itu memperlihatkan perjalanan dari bentuk terbentang yang melelahkan menuju ekuivalen umum yang praktis. Kemudian tanyakan mengapa emas, kertas, atau saldo digital dapat diterima semua orang: jawabannya bukan karena bendanya ajaib, melainkan karena kedudukan ekuivalen umum diterima secara sosial. Terakhir, uji batas klaim Marx dengan riset modern tentang harga, uang fiat, dan pasar digital, agar kekaguman pada analisis bentuk tidak berubah menjadi penerimaan tanpa kritik."
+  ],
+  "misconceptions": "Beberapa kesalahpahaman perlu diluruskan. Pertama, Marx tidak mengatakan Aristoteles bodoh; ia memuji kejeniusan Aristoteles menemukan hubungan kesetaraan dan menyalahkan batas historis masyarakat budak yang menghalangi langkah berikutnya, dan perbudakan di sini dibaca dalam konteks kritis, bukan dibenarkan. Kedua, bentuk umum tidak berarti semua komoditas secara fisik sama; yang disetarakan adalah mereka sebagai nilai, sedangkan nilai gunanya tetap berbeda. Ketiga, emas tidak menjadi uang karena secara alami paling mulia; ia merebut monopoli ekuivalen umum secara historis dan sosial. Keempat, bentuk harga belum sama dengan harga pasar yang berfluktuasi; ia adalah ungkapan nilai relatif dalam komoditas uang, dan penyimpangan harga dari nilai dibahas kemudian. Kelima, analisis bentuk nilai adalah klaim teori abad ke-19 yang harus dibedakan dari bukti ekonomi modern, bukan ajakan politik masa kini.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini, dibaca melalui teks Marx-Engels-Werke Band 23 pada sumber yang dinyatakan.",
+   "Aristoteles, Ethica Nicomachea, buku V — sumber persamaan lima bantal dan satu rumah serta pembahasan kesetaraan dan keterukuran bersama yang dikutip dan dinilai Marx dalam unit ini.",
+   "David Ricardo, On the Principles of Political Economy and Taxation, 1817 — latar ekonomi politik klasik tentang nilai dan kerja yang menjadi lawan bicara analisis bentuk nilai Marx."
+  ]
+ },
+ "title_id": "Unit 6 — Bab 1, 3. Bentuk Nilai: Aristoteles, Keseluruhan Bentuk Sederhana, Bentuk Total, Bentuk Umum, dan Peralihan ke Bentuk Uang",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 6",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 59 blok diambil verbatim dari berkas sumber unit proyek src-unit6.txt, yang mengikuti MEW 23 (teks edisi ke-4 tahun 1890) pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah akhir Bab 1.3.A sampai Bab 1.3.D bentuk uang dan ambang bentuk harga. Unit berhenti di tengah kalimat bentuk harga (seam antarunit); teks Yunani Aristoteles rusak dalam sumber digital dan dipertahankan verbatim. Catatan kaki mengikuti urutan sumber digital dan dikelompokkan di akhir bab/bagian sesuai susunan sumber proyek, sehingga penanda catatan dalam teks utama dan isi catatannya dapat terpisah tempat atau unit. Ejaan lama sumber (misalnya daß, muß) dan pemenggalan kata dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam. Cek terbuka untuk Ren: kolasi visual terhadap cetakan edisi 1890, keputusan normalisasi ejaan, dan varian redaksi edisi pertama 1867 (khususnya Bab 1 yang dirombak Marx pada edisi-edisi berikutnya) belum dilakukan dalam paket ini. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi.",
+  "Aristoteles, Ethica Nicomachea V, persamaan 5 bantal = 1 rumah: Teks Yunani dalam sumber digital tampil dalam transliterasi huruf besar yang rusak (KLIUAI PENTE ANTI OIK IAZ); dipertahankan verbatim, kolasi cetakan 1890 cek terbuka.",
+  "Aristoteles tentang pertukaran, kesetaraan, dan keterukuran bersama: Frasa Yunani dalam kurung tampil rusak dalam sumber digital dan dipertahankan apa adanya.",
+  "Ferrier dan Ganilh, merkantilis modern (catatan 22): Isi catatan (22) telah dikelompokkan pada unit sebelumnya mengikuti urutan sumber proyek.",
+  "Bastiat dan kawan-kawan, perdagangan bebas modern: Disebut sebagai antipoda merkantilis pada sisi kuantitatif bentuk nilai relatif.",
+  "Macleod dan Lombard Street: Disebut sebagai sintesis merkantilis takhayul dan penjaja perdagangan bebas.",
+  "Catatan kaki (22a), (23), (24): Isi catatan dikelompokkan di akhir bab/bagian mengikuti urutan sumber digital; penanda (23) di blok 20 dan (24) di blok 49."
+ ]
+}

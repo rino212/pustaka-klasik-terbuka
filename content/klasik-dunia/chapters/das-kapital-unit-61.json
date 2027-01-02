@@ -1,0 +1,554 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan: 66 blok Jerman/Indonesia sejajar 1:1 (KAP-61.01–KAP-61.66); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-61-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-61",
+ "id_number": 61,
+ "number": 61,
+ "sort_order": 61,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890 suntingan Friedrich Engels, dasar teks Marx-Engels-Werke Band 23. Unit 61 melanjutkan Bab 23, Hukum Umum Akumulasi Kapitalis, subbab 5 Ilustrasi, bagian e tentang proletariat pertanian Inggris yang sudah berjalan pada unit sebelumnya: ia mulai di tengah laporan Dr. Hunter tentang 5.375 pondok buruh tani, menyusuri dua belas county, lalu menganalisis kelebihan penduduk relatif pedesaan dan sistem gang, dan masuk bagian f Irlandia sampai tabel ternak, tanah, dan pajak penghasilan serta konsentrasi kapital Irlandia. Seam awal dan akhir adalah jahitan pengerjaan proyek di tengah subbab, bukan batas bab Marx; kelanjutan Irlandia ada pada Unit 62. Tabel Langtoft, ukuran kamar Kent, dan Tabel A–E Irlandia dipertahankan sebagai blok tabel. Catatan kaki penanda (168a)–(188) dalam teks utama isinya dikelompokkan pada unit berikutnya mengikuti susunan sumber proyek. Pagar kritis: klaim, statistik, dan penilaian dalam unit ini adalah klaim Karl Marx abad ke-19 berdasarkan laporan resmi dan penulis zamannya; ia harus dibedakan dari riset sejarah, demografi, dan ekonomi modern yang dapat mengoreksi angka, sebab, dan generalisasinya. Unit ini bukan ajakan politik, kekerasan, atau kebijakan masa kini, dan istilah ras, bangsa, moral, serta gender dari sumber dipertahankan sebagai bahasa zaman itu untuk diaudit, bukan dianjurkan. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+ "nav_label": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+ "toc_label": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+ "lessons_for_youth": [
+  "Kepadatan hunian dapat lahir dari pengosongan tanah, bukan semata pertambahan penduduk.",
+  "Kekurangan buruh musiman dan pengangguran dapat hidup berdampingan dalam cadangan buruh.",
+  "Kerja anak yang murah menekan upah orang dewasa dan merusak pendidikan.",
+  "Rente dapat naik ketika penduduk dan produk total turun.",
+  "Alat produksi menjadi kapital melalui hubungan sosial penguasaan kerja orang lain."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-61",
+ "paragraphs": [
+  {
+   "id": "KAP-61.01",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Dr. Hunter untersuchte 5.375 Landarbeiter-Cottages, nicht nur in den reinen Agrikulturdistrikten, sondern in allen Grafschaften Englands. Unter diesen 5.375 hatten 2.195 nur eine Schlafstube (oft zugleich Wohnstube), 2.930 nur 2 und 250 mehr als 2. Ich will für ein Dutzend Grafschaften eine kurze Blütenlese geben.",
+   "indonesian": "Dr. Hunter meneliti 5.375 pondok buruh tani, bukan hanya di distrik-distrik pertanian murni, melainkan di semua county Inggris. Dari 5.375 pondok itu, 2.195 hanya mempunyai satu kamar tidur (sering sekaligus ruang keluarga), 2.930 hanya 2, dan 250 lebih dari 2. Saya akan memberikan cuplikan singkat untuk selusin county."
+  },
+  {
+   "id": "KAP-61.02",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "1. Bedfordshire.",
+   "indonesian": "1. Bedfordshire."
+  },
+  {
+   "id": "KAP-61.03",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Wrestlingworth: Schlafzimmer ungefähr 12 Fuß lang und 10 breit, obgleich viele kleiner sind. Die kleine einstöckige Hütte wird oft durch Bretter in zwei Schlafstuben geteilt, oft ein Bett in einer Küche 5 Fuß 6 Zoll hoch. Miete 3 Pfd.St. Die Mieter haben ihre eignen Abtritte zu bauen, der Hauseigentümer liefert nur ein Loch. So oft einer einen Abtritt baut, wird letzterer von der ganzen Nachbarschaft benutzt. Ein Haus namens Richardson von unerreichbarer Schöne. Seine Mörtelwände bauschten aus wie ein Damenkleid beim Knix. Ein Giebelende war konvex, das andre konkav, und auf dem letztren stand unglücklicherweise ein Schornstein, ein krummes Rohr von Lehm und Holz gleich einem Elefantenrüssel. Ein langer Stock diente als Stütze, um den Fall des Schornsteins zu verhindern. Tür und Fenster rautenförmig. Von 17 besuchten Häusern nur 4 mit mehr als 1 Schlafzimmer und diese 4 überstopft. Die einschläfrigen Cots bargen 3 Erwachsne mit 3 Kindern, ein verheiratetes Paar mit 6 Kindern usw.",
+   "indonesian": "Wrestlingworth: kamar tidur kira-kira 12 kaki panjang dan 10 kaki lebar, meskipun banyak yang lebih kecil. Pondok kecil satu lantai sering dibagi dengan papan menjadi dua kamar tidur, sering pula satu tempat tidur berada di dapur setinggi 5 kaki 6 inci. Sewa 3 pound sterling. Para penyewa harus membangun jamban mereka sendiri; pemilik rumah hanya menyediakan lubangnya. Begitu seseorang membangun jamban, jamban itu dipakai seluruh lingkungan. Sebuah rumah bernama Richardson yang keindahannya tak tertandingi. Dinding plesternya menggelembung seperti gaun perempuan ketika memberi hormat. Satu ujung atap pelananya cembung, yang lain cekung, dan di atas yang terakhir, sialnya, berdiri cerobong, pipa bengkok dari tanah liat dan kayu seperti belalai gajah. Sebatang tongkat panjang berfungsi sebagai penopang agar cerobong tidak roboh. Pintu dan jendela berbentuk belah ketupat. Dari 17 rumah yang dikunjungi hanya 4 yang mempunyai lebih dari 1 kamar tidur, dan keempatnya pun sesak berlebihan. Pondok-pondok berkamar tidur satu menampung 3 orang dewasa dengan 3 anak, sepasang suami istri dengan 6 anak, dan sebagainya."
+  },
+  {
+   "id": "KAP-61.04",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Dunton: Hohe Hausrenten, von 4 bis 5 Pfd.St., Wochenlohn der Männer 10 sh. Sie hoffen, durch Strohflechten der Familie die Miete herauszuschlagen. Je höher die Hausmiete, desto größer die Zahl, die sich zusammentun muß, um sie zu zahlen. Sechs Erwachsne, die mit 4 Kindern in einer Schlafstube, zahlen dafür 3 Pfd.St. 10 sh. Das wohlfeilste Haus in Dunton, von der Außenseite 15 Fuß lang, 10 breit, vermietet für 3 Pfd.St. Nur eins von den 14 untersuchten Häusern hatte zwei Schlafstuben. Etwas vor dem Dorf ein Haus, von den Insassen bekotet vor seinen Außenwänden, die untern 9 Zoll der Tür verschwunden durch reinen Verfaulungsprozeß, einige Ziegelsteine von innen sinnreich des Abends beim Zuschließen vorgeschoben und mit etwas Matte verhangen. Ein halbes Fenster, samt Glas und Rahmen, war ganz den Weg alles Fleisches gegangen. Hier, ohne Möbel, hudelten 3 Erwachsne und 5 Kinder zusammen. Dunton ist nicht schlimmer als der Rest der Biggleswade Union.",
+   "indonesian": "Dunton: sewa rumah tinggi, dari 4 sampai 5 pound sterling, upah mingguan laki-laki 10 shilling. Mereka berharap, dengan menganyam jerami, keluarga dapat menutup uang sewa. Semakin tinggi sewa rumah, semakin besar jumlah orang yang harus bergabung untuk membayarnya. Enam orang dewasa yang tinggal dengan 4 anak dalam satu kamar tidur membayar 3 pound sterling 10 shilling untuk itu. Rumah termurah di Dunton, dari luar 15 kaki panjang, 10 kaki lebar, disewakan seharga 3 pound sterling. Hanya satu dari 14 rumah yang diteliti mempunyai dua kamar tidur. Sedikit di luar desa ada sebuah rumah, dinding luarnya dikotori tinja para penghuni, 9 inci terbawah pintunya hilang karena proses pembusukan murni, beberapa bata dari dalam dengan cerdik didorong pada malam hari saat mengunci dan ditutupi sedikit tikar. Separuh jendela, beserta kaca dan rangkanya, telah sepenuhnya menempuh jalan segala daging. Di sini, tanpa perabot, 3 orang dewasa dan 5 anak berdesakan bersama. Dunton tidak lebih buruk daripada bagian lain Biggleswade Union."
+  },
+  {
+   "id": "KAP-61.05",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "2. Berkshire.",
+   "indonesian": "2. Berkshire."
+  },
+  {
+   "id": "KAP-61.06",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Beenham: Juni 1864 lebte ein Mann, Frau, 4 Kinder in einem Cot (einstöckigen Cottage). Eine Tochter kam heim aus dem Dienst mit Scharlachfieber. Sie starb. Ein Kind erkrankte und starb. Die Mutter und ein Kind litten am Typhus, als Dr. Hunter gerufen wurde. Der Vater und ein Kind schliefen auswärts, aber die Schwierigkeit, Isolierung zu sichern, zeigte sich hier, denn im vollgepfropften Markt des elenden Dorfs lag das Leinen des fiebergeschlagnen Hauses, auf Wäsche wartend. - Die Miete von H.'s Haus 1 sh. wöchentlich; das eine Schlafzimmer für ein Paar und 6 Kinder. Ein Haus vermietet zu 8 d. (wöchentlich), 14 Fuß 6 Zoll lang, 7 Fuß breit, Küche 6 Fuß hoch; das Schlafzimmer ohne Fenster, Feuerplatz, Tür noch Öffnung, außer nach dem Gang zu, kein Garten. Ein Mann lebte hier vor kurzem mit zwei erwachsnen Töchtern und einem aufwachsenden Sohn; Vater und Sohn schliefen auf dem Bett, die Mädchen auf dem Hausgang. Jede hatte ein Kind, solange die Familie hier lebte, aber eine ging zum Workhouse für ihre Entbindung und kehrte dann heim.",
+   "indonesian": "Beenham: Juni 1864 seorang laki-laki, istri, dan 4 anak tinggal di sebuah cot (pondok satu lantai). Seorang anak perempuan pulang dari tempat ia bekerja sebagai pelayan dengan demam skarlatina. Ia meninggal. Seorang anak jatuh sakit dan meninggal. Ibu dan seorang anak menderita tifus ketika Dr. Hunter dipanggil. Ayah dan seorang anak tidur di luar, tetapi kesulitan memastikan isolasi tampak di sini, sebab di pasar desa malang yang penuh sesak itu tergeletak kain linen rumah yang dilanda demam, menunggu dicuci. — Sewa rumah H. 1 shilling per minggu; satu-satunya kamar tidur untuk sepasang suami istri dan 6 anak. Sebuah rumah disewakan 8 pence (per minggu), 14 kaki 6 inci panjang, 7 kaki lebar, dapur setinggi 6 kaki; kamar tidurnya tanpa jendela, perapian, pintu, maupun lubang, kecuali ke arah lorong, tanpa kebun. Belum lama ini seorang laki-laki tinggal di sini dengan dua anak perempuan dewasa dan seorang anak laki-laki yang sedang tumbuh; ayah dan anak laki-laki tidur di tempat tidur, gadis-gadis di lorong rumah. Masing-masing mempunyai seorang anak selama keluarga itu tinggal di sini, tetapi yang satu pergi ke workhouse untuk melahirkan lalu pulang kembali."
+  },
+  {
+   "id": "KAP-61.07",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "3. Buckinghamshire.",
+   "indonesian": "3. Buckinghamshire."
+  },
+  {
+   "id": "KAP-61.08",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "30 Cottages - auf 1.000 Acres Land - enthalten hier ungefähr 130-140 Personen. Die Pfarrei von Bradenham umfaßt 1.000 Acres; sie hatte 1851 36 Häuser und eine Bevölkerung von 84 Manns- und 54 Weibspersonen. Diese geschlechtliche Ungleichheit geheilt 1861, wo sie 98 männlichen und 87 weiblichen Geschlechts zählte, Zuwachs in 10 Jahren von 14 Männern und 33 Weibern. Unterdes hatte die Häuserzahl um l abgenommen.",
+   "indonesian": "30 pondok — di atas 1.000 acre tanah — di sini menampung kira-kira 130–140 orang. Paroki Bradenham meliputi 1.000 acre; pada 1851 ia mempunyai 36 rumah dan penduduk 84 laki-laki dan 54 perempuan. Ketidakseimbangan jenis kelamin ini sembuh pada 1861, ketika ia menghitung 98 laki-laki dan 87 perempuan, pertambahan dalam 10 tahun sebanyak 14 laki-laki dan 33 perempuan. Sementara itu jumlah rumah berkurang 1."
+  },
+  {
+   "id": "KAP-61.09",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Winslow: Großer Teil davon neu gebaut in gutem Stil; Nachfrage nach Häusern scheint bedeutend, weil sehr armselige Cots vermietet zu 1 sh. und 1 sh. 3 d. per Woche.",
+   "indonesian": "Winslow: sebagian besarnya dibangun baru dengan gaya yang baik; permintaan akan rumah tampaknya besar, karena cot yang sangat menyedihkan disewakan 1 shilling dan 1 shilling 3 pence per minggu."
+  },
+  {
+   "id": "KAP-61.10",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Water Eaton: Hier haben die Eigentümer im Angesicht wachsender Bevölkerung ungefähr 20% der existierenden Häuser zerstört. Ein armer Arbeiter, der ungefähr 4 Meilen zu seinem Werk zu gehn hatte, antwortete auf die Frage, ob er kein Cot näher finden könnte: \"Nein, sie werden sich verdammt hüten, einen Mann mit meiner großen Familie aufzunehmen.\"",
+   "indonesian": "Water Eaton: di sini para pemilik, di hadapan penduduk yang bertambah, telah menghancurkan kira-kira 20% rumah yang ada. Seorang buruh miskin, yang harus berjalan kira-kira 4 mil ke tempat kerjanya, menjawab pertanyaan apakah ia tidak dapat menemukan cot yang lebih dekat: “Tidak, mereka akan sangat berhati-hati untuk tidak menerima laki-laki dengan keluarga sebesar keluarga saya.”"
+  },
+  {
+   "id": "KAP-61.11",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Tinker's End, bei Winslow: Eine Schlafstube, worin 4 Erwachsne und 5 Kinder, 11 Fuß lang, 9 Fuß breit, 6 Fuß 5 Zoll hoch am höchsten Punkt; ein andres 11 Fuß 7 Zoll lang, 9 Fuß breit, 5 Fuß 10 Zoll hoch, beherbergte 6 Personen. Jede dieser Familien hatte weniger Raum als nötig für einen Galeerensträfling. Kein Haus hatte mehr als ein Schlafzimmer, keins eine Hintertür. Wasser sehr selten. Wochenmiete von 1 sh. 4 d. zu 2 sh. In 16 untersuchten Häusern nur ein einziger Mann, der 10 sh. wöchentlich verdiente. Das Luftreservoir, jeder Person in dem erwähnten Falle gegönnt, entspricht dem, das ihr zugut käme, wenn des Nachts eingeschlossen in eine Schachtel von 4 Fuß Kubik. Allerdings bieten die alten Hütten eine Masse naturwüchsiger Ventilation.",
+   "indonesian": "Tinker's End, dekat Winslow: satu kamar tidur tempat 4 orang dewasa dan 5 anak tinggal, 11 kaki panjang, 9 kaki lebar, 6 kaki 5 inci tinggi pada titik tertinggi; kamar lain 11 kaki 7 inci panjang, 9 kaki lebar, 5 kaki 10 inci tinggi, menampung 6 orang. Setiap keluarga ini mempunyai ruang lebih sedikit daripada yang diperlukan bagi seorang narapidana kapal galai. Tidak ada rumah yang mempunyai lebih dari satu kamar tidur, tidak ada yang mempunyai pintu belakang. Air sangat langka. Sewa mingguan dari 1 shilling 4 pence sampai 2 shilling. Di 16 rumah yang diteliti hanya ada satu laki-laki yang berpenghasilan 10 shilling per minggu. Cadangan udara yang diberikan kepada setiap orang dalam kasus yang disebut itu setara dengan yang akan ia peroleh jika pada malam hari dikurung dalam kotak 4 kaki kubik. Memang pondok-pondok lama menawarkan banyak ventilasi yang tumbuh secara alami."
+  },
+  {
+   "id": "KAP-61.12",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "4. Cambridgeshire.",
+   "indonesian": "4. Cambridgeshire."
+  },
+  {
+   "id": "KAP-61.13",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Gamblingay gehört verschiednen Eigentümern. Es enthält die lumpigsten Cots, die man irgendwo finden kann. Viel Strohflechterei. Eine tödliche Mattheit, eine hoffnungslose Ergebung in Schmutz beherrscht Gamblingay. Die Vernachlässigung in seinem Zentrum wird zur Tortur an den Extremitäten, Nord und Süd, wo die Häuser stückweis abfaulen. Die abwesenden Landlords lassen dem armen Nest flott zur Ader. Die Mieten sind sehr hoch; 8 bis 9 Personen gepackt in ein einschläfriges Zimmer, in zwei Fällen 6 Erwachsne mit je 1 und 2 Kindern in einer kleinen Schlafstube.",
+   "indonesian": "Gamblingay dimiliki berbagai pemilik. Ia berisi cot paling compang-camping yang dapat ditemukan di mana pun. Banyak penganyaman jerami. Kelambanan yang mematikan, kepasrahan tanpa harapan terhadap kotoran menguasai Gamblingay. Pengabaian di pusatnya menjadi siksaan di ujung-ujungnya, utara dan selatan, tempat rumah-rumah membusuk sepotong demi sepotong. Para tuan tanah yang absen mengisap darah sarang malang itu dengan leluasa. Sewanya sangat tinggi; 8 sampai 9 orang dijejalkan ke dalam kamar berkamar tidur satu, dalam dua kasus 6 orang dewasa masing-masing dengan 1 dan 2 anak dalam satu kamar tidur kecil."
+  },
+  {
+   "id": "KAP-61.14",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "5. Essex.",
+   "indonesian": "5. Essex."
+  },
+  {
+   "id": "KAP-61.15",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "In dieser Grafschaft gehn in vielen Pfarreien Abnahme von Personen und Cottages Hand in Hand. In nicht weniger als 22 Pfarreien hat jedoch die Häuserzerstörung den Bevölkerungsanwachs nicht aufgehalten oder nicht die Expulsion bewirkt, welche unter dem Namen \"Wanderung nach den Städten\" überall vorgeht. In Fingringhoe, einer Pfarrei von 3.443 Acres, standen 1851 145 Häuser, 1861 nur noch 110, aber das Volk wollte nicht fort und brachte es fertig, selbst unter dieser Behandlung zuzunehmen. Zu Ramsden Crays bewohnten 1851 252 Personen 61 Häuser, aber 1861 waren 262 Personen in 49 Häuser gequetscht. In Basildon lebten 1851 auf 1.827 Acres 157 Personen in 35 Häusern, am Ende des Dezenniums 180 Personen in 27 Häusern. In den Pfarreien von Fingringhoe, South Fambridge, Widford, Basildon und Ramsden Crays lebten 1851 auf 8.449 Acres 1.392 Personen in 316 Häusern, 1861 auf demselben Areal 1473 Personen in 249 Häusern.",
+   "indonesian": "Di county ini, di banyak paroki, penurunan jumlah orang dan pondok berjalan seiring. Namun di tidak kurang dari 22 paroki, penghancuran rumah tidak menghentikan pertambahan penduduk atau tidak menimbulkan pengusiran yang di mana-mana berlangsung dengan nama “migrasi ke kota-kota”. Di Fingringhoe, paroki seluas 3.443 acre, pada 1851 berdiri 145 rumah, pada 1861 hanya 110 lagi, tetapi rakyat tidak mau pergi dan berhasil, bahkan di bawah perlakuan ini, bertambah. Di Ramsden Crays pada 1851 252 orang menghuni 61 rumah, tetapi pada 1861 262 orang dijejalkan ke dalam 49 rumah. Di Basildon pada 1851 di atas 1.827 acre tinggal 157 orang dalam 35 rumah, pada akhir dasawarsa 180 orang dalam 27 rumah. Di paroki Fingringhoe, South Fambridge, Widford, Basildon, dan Ramsden Crays pada 1851 di atas 8.449 acre tinggal 1.392 orang dalam 316 rumah, pada 1861 di atas areal yang sama 1.473 orang dalam 249 rumah."
+  },
+  {
+   "id": "KAP-61.16",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "6. Herefordshire.",
+   "indonesian": "6. Herefordshire."
+  },
+  {
+   "id": "KAP-61.17",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Diese kleine Grafschaft hat mehr gelitten vom \"Eviktionsgeist\" als irgendeine andre in England. Zu Madley gehören die überstopften Cottages, meist mit 2 Schlafzimmern, großenteils den Pächtern. Sie vermieten selbe leicht zu 3 oder 4 Pfd.St. per Jahr und zahlen Wochenlohn von 9 sh.!",
+   "indonesian": "County kecil ini telah lebih menderita karena “semangat pengusiran” daripada county mana pun di Inggris. Di Madley pondok-pondok yang sesak berlebihan, kebanyakan dengan 2 kamar tidur, sebagian besar milik para penyewa tanah. Mereka menyewakannya dengan mudah seharga 3 atau 4 pound sterling per tahun dan membayar upah mingguan 9 shilling!"
+  },
+  {
+   "id": "KAP-61.18",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "7. Huntingdonshire.",
+   "indonesian": "7. Huntingdonshire."
+  },
+  {
+   "id": "KAP-61.19",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Hartford hatte 1851 87 Häuser, kurz nachher 19 Cottages zerstört in dieser kleinen Pfarrei von 1.720 Acres; Einwohnerschaft 1831: 452 Personen, 1851: 382 und 1861: 341. Vierzehn einschläfrige Cots untersucht. In einem 1 verheiratetes Paar, 3 erwachsne Söhne, 1 erwachsnes Mädchen, 4 Kinder, zusammen 10; in einem andren 3 Erwachsne, 6 Kinder. Eine dieser Stuben, worin 8 Personen schliefen, war 12 Fuß 10 Zoll lang, 12 Fuß 2 Zoll breit, 6 Fuß 9 Zoll hoch; Durchschnittsmaß, ohne Abzug der Vorsprünge, ergab ungefähr 130 Kubikfuß per Kopf. In den 14 Schlafstuben 34 Erwachsne und 33 Kinder. Diese Cottages selten mit Gärtchen versehn, aber viele der Insassen konnten kleine Fetzen Land, 10 oder 12 sh. per rood (1/4 Acre) pachten. Diese allotments sind entfernt von den abtrittslosen Häusern. Die Familie muß entweder zu ihrer Parzelle gehn, um ihre Exkremente abzulagern, oder, wie es mit Respekt zu melden hier geschieht, die Schublade eines Schranks damit füllen. Sobald sie voll, wird sie ausgezogen und dort entleert, wo ihr Inhalt nötig ist. In Japan geht der Zirkellauf der Lebensbedingungen reinlicher vonstatten.",
+   "indonesian": "Hartford pada 1851 mempunyai 87 rumah, tak lama sesudah itu 19 pondok dihancurkan di paroki kecil seluas 1.720 acre ini; penduduk 1831: 452 orang, 1851: 382, dan 1861: 341. Empat belas cot berkamar tidur satu diteliti. Di satu cot ada 1 pasangan suami istri, 3 anak laki-laki dewasa, 1 gadis dewasa, 4 anak, bersama-sama 10; di cot lain 3 orang dewasa, 6 anak. Salah satu kamar ini, tempat 8 orang tidur, berukuran 12 kaki 10 inci panjang, 12 kaki 2 inci lebar, 6 kaki 9 inci tinggi; ukuran rata-rata, tanpa mengurangi tonjolan, menghasilkan kira-kira 130 kaki kubik per kepala. Di 14 kamar tidur itu ada 34 orang dewasa dan 33 anak. Pondok-pondok ini jarang dilengkapi kebun kecil, tetapi banyak penghuni dapat menyewa potongan-potongan kecil tanah, 10 atau 12 shilling per rood (1/4 acre). Allotment ini jauh dari rumah-rumah tanpa jamban. Keluarga harus pergi ke petaknya untuk membuang kotorannya, atau, sebagaimana di sini terjadi dan perlu dilaporkan dengan hormat, mengisi laci sebuah lemari dengannya. Begitu penuh, laci itu ditarik keluar dan dikosongkan di tempat isinya diperlukan. Di Jepang sirkulasi syarat-syarat kehidupan berlangsung lebih bersih."
+  },
+  {
+   "id": "KAP-61.20",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "8. Lincolnshire.",
+   "indonesian": "8. Lincolnshire."
+  },
+  {
+   "id": "KAP-61.21",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Langtoft: Ein Mann wohnt hier in Wrights Haus mit seiner Frau, ihrer Mutter und 5 Kindern; das Haus hat Vorderküche, Spülkammer, Schlafzimmer über der Vorderküche; Vorderküche und Schlafstube 12 Fuß 2 Zoll lang, 9 Fuß 5 Zoll breit, die ganze Grundfläche 21 Fuß 3 Zoll lang, 9 Fuß 5 Zoll breit. Die Schlafstube ist ein Dachraum. Die Wände laufen zuckerhutig an der Decke zusammen, und ein Klappfenster öffnet sich in der Front. Warum wohnte er hier? Garten? Außerordentlich winzig. Miete? Hoch, 1 sh. 3 d. per Woche. Nah seiner Arbeit? Nein, 6 Meilen entfernt, so daß er täglich 12 Meilen hin und her vermarschiert. Er wohnte da, weil es ein vermietbares Cot war und weil er ein Cot für sich allein haben wollte, irgendwo, zu irgendeinem Preis, in irgendeinem Zustand. Folgendes ist die Statistik von 12 Häusern in Langtoft mit 12 Schlafstuben, 38 Erwachsnen und 36 Kindern:",
+   "indonesian": "Langtoft: seorang laki-laki tinggal di sini di rumah Wright bersama istrinya, ibu istrinya, dan 5 anak; rumah itu mempunyai dapur depan, ruang cuci piring, kamar tidur di atas dapur depan; dapur depan dan kamar tidur 12 kaki 2 inci panjang, 9 kaki 5 inci lebar, seluruh luas dasar 21 kaki 3 inci panjang, 9 kaki 5 inci lebar. Kamar tidur adalah ruang loteng. Dinding-dindingnya menyatu seperti kerucut gula di langit-langit, dan jendela lipat membuka ke depan. Mengapa ia tinggal di sini? Kebun? Luar biasa kecil. Sewa? Tinggi, 1 shilling 3 pence per minggu. Dekat pekerjaannya? Tidak, 6 mil jauhnya, sehingga ia setiap hari berjalan 12 mil pulang-pergi. Ia tinggal di sana karena itu adalah cot yang dapat disewa dan karena ia ingin mempunyai cot untuk dirinya sendiri, di mana pun, dengan harga berapa pun, dalam keadaan apa pun. Berikut adalah statistik 12 rumah di Langtoft dengan 12 kamar tidur, 38 orang dewasa, dan 36 anak:"
+  },
+  {
+   "id": "KAP-61.22",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "12 HÄUSER IN LANGTOFT",
+   "indonesian": "12 RUMAH DI LANGTOFT"
+  },
+  {
+   "id": "KAP-61.23",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Häuser\tSchlaf- stuben\tEr- wachs- ne\tKinder\tPer- sonen- zahl\tHäuser\tSchlaf- stuben\tEr- wachs- ne\tKinder\tPer- sonen- zahl 1\t1\t3\t5\t8\t1\t1\t3\t3\t6 1\t1\t4\t3\t7\t1\t1\t3\t2\t5 1\t1\t4\t4\t8\t1\t1\t2\t0\t2 1\t1\t5\t4\t9\t1\t1\t2\t3\t5 1\t1\t2\t2\t4\t1\t1\t3\t3\t6 1\t1\t5\t3\t8\t1\t1\t2\t4\t6",
+   "indonesian": "Rumah\tKamar tidur\tOrang dewasa\tAnak\tJumlah orang\tRumah\tKamar tidur\tOrang dewasa\tAnak\tJumlah orang 1\t1\t3\t5\t8\t1\t1\t3\t3\t6 1\t1\t4\t3\t7\t1\t1\t3\t2\t5 1\t1\t4\t4\t8\t1\t1\t2\t0\t2 1\t1\t5\t4\t9\t1\t1\t2\t3\t5 1\t1\t2\t2\t4\t1\t1\t3\t3\t6 1\t1\t5\t3\t8\t1\t1\t2\t4\t6"
+  },
+  {
+   "id": "KAP-61.24",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "9. Kent.",
+   "indonesian": "9. Kent."
+  },
+  {
+   "id": "KAP-61.25",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Kennington, höchst traurig überfüllt 1859, als die Diphtherie erschien und der Kirchspielsarzt eine amtliche Untersuchung über die Lage der ärmeren Volksklasse veranstaltete. Er fand, daß in dieser Ortschaft, wo viel Arbeit nötig, verschiedne Cots zerstört und keine neuen erbaut worden waren. In einem Bezirk standen 4 Häuser, birdcages (Vogelkäfige) benamst; jedes hatte 4 Zimmer mit den folgenden Dimensionen in Fuß und Zoll:",
+   "indonesian": "Kennington, sangat menyedihkan penuh sesak pada 1859, ketika difteri muncul dan dokter paroki mengadakan penyelidikan resmi atas keadaan kelas rakyat yang lebih miskin. Ia menemukan bahwa di tempat ini, tempat banyak pekerjaan diperlukan, berbagai cot telah dihancurkan dan tidak ada yang baru dibangun. Di satu distrik berdiri 4 rumah, dinamai birdcages (sangkar burung); masing-masing mempunyai 4 kamar dengan dimensi berikut dalam kaki dan inci:"
+  },
+  {
+   "id": "KAP-61.26",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Küche\t9,5 x 8,11 x 6,6 Spülkammer\t8,6 x 4,60 x 6,6 Schlafzimmer\t8,5 x 5,10 x 6,3 Schlafzimmer\t8,3 x 8,40 x 6,3",
+   "indonesian": "Dapur\t9,5 x 8,11 x 6,6 Ruang cuci piring\t8,6 x 4,60 x 6,6 Kamar tidur\t8,5 x 5,10 x 6,3 Kamar tidur\t8,3 x 8,40 x 6,3"
+  },
+  {
+   "id": "KAP-61.27",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "10. Northamptonshire.",
+   "indonesian": "10. Northamptonshire."
+  },
+  {
+   "id": "KAP-61.28",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Brixworth, Pitsford und Floore: In diesen Dörfern lungern im Winter 20-30 Mann aus Arbeitsmangel auf den Straßen herum. Die Pächter bestellen nicht immer hinreichend das Korn- und Wurzelland, und der Landlord hat es passend gefunden, alle seine Pachten in 2 oder 3 zusammenzuwerfen. Daher Mangel an Beschäftigung. Während von der einen Seite des Grabens das Feld nach Arbeit schreit, werfen ihm die geprellten Arbeiter von der andren Seite sehnsüchtige Blicke zu. Fieberhaft überarbeitet im Sommer und halbverhungert im Winter, ist es kein Wunder, wenn sie in ihrem eignen Dialekt sagen, daß \"the parson and gentlefolks seem frit to death at them\"(168a).",
+   "indonesian": "Brixworth, Pitsford, dan Floore: di desa-desa ini pada musim dingin 20–30 laki-laki berkeliaran di jalan karena kekurangan pekerjaan. Para penyewa tanah tidak selalu menggarap tanah gandum dan umbi secukupnya, dan tuan tanah menganggap patut menggabungkan semua sewanya menjadi 2 atau 3. Karena itu kekurangan pekerjaan. Sementara dari satu sisi parit ladang menjerit meminta kerja, para buruh yang tertipu dari sisi lain melemparkan pandangan penuh kerinduan kepadanya. Demam karena kerja berlebihan di musim panas dan setengah kelaparan di musim dingin, tidak mengherankan jika dalam dialek mereka sendiri mereka mengatakan bahwa “the parson and gentlefolks seem frit to death at them” (pendeta dan orang-orang terhormat tampaknya ketakutan setengah mati terhadap mereka)(168a)."
+  },
+  {
+   "id": "KAP-61.29",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Zu Floore Beispiele von Paaren mit 4, 5, 6 Kindern in einer Schlafstube kleinster Ausgabe, ditto 3 Erwachsne mit 5 Kindern, ditto ein Paar mit Großvater und 6 scharlachkranken Kindern etc.; in 2 Häusern mit 2 Schlafstuben 2 Familien von je 8 und 9 Erwachsnen.",
+   "indonesian": "Di Floore ada contoh pasangan dengan 4, 5, 6 anak dalam satu kamar tidur edisi terkecil, demikian pula 3 orang dewasa dengan 5 anak, demikian pula sepasang suami istri dengan kakek dan 6 anak sakit skarlatina, dan sebagainya; di 2 rumah dengan 2 kamar tidur ada 2 keluarga masing-masing 8 dan 9 orang dewasa."
+  },
+  {
+   "id": "KAP-61.30",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "11. Wiltshire.",
+   "indonesian": "11. Wiltshire."
+  },
+  {
+   "id": "KAP-61.31",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Stratton: 31 Häuser besucht, 8 mit nur einer Schlafstube; Penhill in derselben Pfarrei. Ein Cot vermietet zu 1 sh. 3 d. wöchentlich an 4 Erwachsne und 4 Kinder, hatte außer guten Wänden nichts Gutes an sich, vom Estrich aus rauhgehaunen Steinen bis zum faulen Strohdach.",
+   "indonesian": "Stratton: 31 rumah dikunjungi, 8 hanya dengan satu kamar tidur; Penhill di paroki yang sama. Sebuah cot disewakan 1 shilling 3 pence per minggu kepada 4 orang dewasa dan 4 anak, selain dinding yang baik tidak mempunyai apa pun yang baik, dari lantai batu kasar sampai atap jerami yang busuk."
+  },
+  {
+   "id": "KAP-61.32",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "12. Worcestershire.",
+   "indonesian": "12. Worcestershire."
+  },
+  {
+   "id": "KAP-61.33",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Hauszerstörung hier nicht ganz so arg; doch von 1851-1861 vermehrte sich das Personal per Haus von 4,2 zu 4,6 Individuen.",
+   "indonesian": "Penghancuran rumah di sini tidak seburuk itu; namun dari 1851–1861 jumlah penghuni per rumah bertambah dari 4,2 menjadi 4,6 individu."
+  },
+  {
+   "id": "KAP-61.34",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Badsey: Viele Cots und Gärtchen hier. Einige Pächter erklären die Cots \"a great nuisance here, because they bring the poor\". (Die Cots großer Mißstand, weil sie die Armen herbringen.) Auf die Äußerung eines Gentleman:",
+   "indonesian": "Badsey: banyak cot dan kebun kecil di sini. Beberapa penyewa tanah menyatakan cot itu “a great nuisance here, because they bring the poor”. (Cot itu gangguan besar, karena mereka membawa orang miskin.) Atas ucapan seorang gentleman:"
+  },
+  {
+   "id": "KAP-61.35",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "\"Die Armen sind deswegen um nichts besser dran; wenn man 500 Cots baut, gehn sie wie die Wecken ab, in der Tat, je mehr man davon baut, desto mehr sind nötig\" -",
+   "indonesian": "“Orang miskin karena itu tidak lebih baik keadaannya; jika orang membangun 500 cot, cot itu akan laku seperti roti, sesungguhnya, semakin banyak yang dibangun, semakin banyak yang diperlukan” —"
+  },
+  {
+   "id": "KAP-61.36",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "die Häuser bringen nach ihm die Einwohner hervor, die naturgesetzlich auf \"die Mittel der Behausung\" drücken -, bemerkt Dr. Hunter:",
+   "indonesian": "rumah-rumah menurutnya melahirkan penghuni yang secara hukum alam menekan “sarana tempat tinggal” —, Dr. Hunter berkomentar:"
+  },
+  {
+   "id": "KAP-61.37",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "\"Nun, diese Armen müssen irgendwoher kommen, und da keine besondre Attraktion, wie milde Gaben, in Badsey existiert, muß Repulsion von einem noch unbequemeren Platz existieren, der sie hierhin treibt. Könnte jeder ein Cot und ein Stückchen Land in der Nähe seines Arbeitsplatzes finden, so würde er solche sicher Badsey vorziehn, wo er für seine Handvoll Boden zweimal soviel zahlt als der Pächter für den seinen.\"",
+   "indonesian": "“Nah, orang miskin ini harus datang dari suatu tempat, dan karena tidak ada daya tarik khusus, seperti pemberian amal, di Badsey, pasti ada penolakan dari tempat yang masih lebih tidak nyaman yang mendorong mereka ke sini. Jika setiap orang dapat menemukan cot dan sepotong tanah di dekat tempat kerjanya, ia tentu akan lebih memilihnya daripada Badsey, tempat ia untuk segenggam tanahnya membayar dua kali lipat dari yang dibayar penyewa tanah untuk tanahnya.”"
+  },
+  {
+   "id": "KAP-61.38",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Die beständige Emigration nach den Städten, die beständige \"Überzähligmachung\" auf dem Land durch Konzentration von Pachtungen, Verwandlung von Acker in Weide, Maschinerie usw. und die beständige Eviktion der Landbevölkerung durch Zerstörung der Cottages gehn Hand in Hand. Je menschenleerer der Distrikt, desto größer seine \"relative Übervölkerung\", desto größer ihr Druck auf die Beschäftigungsmittel, desto größer der absolute Überschuß des Landvolks über seine Behausungsmittel, desto größer also in den Dörfern die lokale Überpopulation und die pestilenzialischste Menschenzusammenpackung. Die Verdichtung des Menschenknäuels in zerstreuten kleinen Dörfern und Marktflecken entspricht der gewaltsamen Menschenentleerung auf der Oberfläche des Landes. Die ununterbrochne \"Überzähligmachung\" der Landarbeiter trotz ihrer abnehmenden Anzahl und mit der wachsenden Masse ihres Produkts ist die Wiege ihres Pauperismus. Ihr eventueller Pauperismus ist ein Motiv ihrer Eviktion und die Hauptquelle ihrer Wohnlichkeitsmisere, welche die letzte Widerstandsfähigkeit bricht und sie zu reinen Sklaven der Grundherrn (169) und Pächter macht, so daß das Minimum des Arbeitslohns sich zum Naturgesetz für sie befestigt. Andrerseits ist das Land trotz seiner beständigen \"relativen Übervölkerung\" zugleich untervölkert. Dies zeigt sich nicht nur lokal auf solchen Punkten, wo der Menschenabfluß nach den Städten, Minen, Eisenbahnbauten usw. zu rasch vorgeht, es zeigt sich überall sowohl zur Erntezeit als im Frühling und Sommer während der zahlreichen Momente, wo die sehr sorgfältige und intensive englische Agrikultur Extrahände braucht. Es sind der Landarbeiter stets zu viel für die mittleren und stets zu wenig für die ausnahmsweisen oder temporären Bedürfnisse des Landbaus.(170) Daher findet man in den offiziellen Dokumenten die widerspruchs- volle Klage derselben Orte über gleichzeitigen Arbeitsmangel und Arbeitsüberfluß registriert. Der temporäre oder lokale Arbeitsmangel bewirkt keine Erhöhung des Arbeitslohns, sondern Pressung von Weibern und Kindern in den Feldbau und Herabsteigen zu stets niedrigeren Altersstufen. Sobald die Weiber- und Kinderausbeutung größeren Spielraum gewinnt, wird sie ihrerseits ein neues Mittel zur Überzähligmachung des männlichen Landarbeiters und Niederhaltung seines Lohns. Im Osten Englands blüht eine schöne Frucht dieses cercle vicieux - das sog. Gangsystem (Gang- oder Bandensystem), worauf ich hier kurz zurückkomme.(171)",
+   "indonesian": "Emigrasi tetap ke kota-kota, “pembuatan berlebih” yang tetap di pedesaan melalui konsentrasi penyewaan tanah, pengubahan tanah garapan menjadi padang rumput, mesin, dan sebagainya, serta pengusiran tetap penduduk desa melalui penghancuran pondok berjalan seiring. Semakin kosong distrik dari manusia, semakin besar “kelebihan penduduk relatifnya”, semakin besar tekanannya pada sarana pekerjaan, semakin besar kelebihan mutlak rakyat desa atas sarana tempat tinggalnya, semakin besar pula di desa-desa kelebihan penduduk setempat dan penjejalan manusia yang paling menular. Pemadatan gumpalan manusia di desa-desa kecil dan kota pasar yang tersebar sepadan dengan pengosongan manusia secara paksa di permukaan pedesaan. “Pembuatan berlebih” buruh tani yang tak terputus, meskipun jumlah mereka menurun dan massa produk mereka bertambah, adalah buaian pauperisme mereka. Pauperisme mereka yang akhirnya terjadi adalah motif pengusiran mereka dan sumber utama kesengsaraan tempat tinggal mereka, yang mematahkan daya tahan terakhir dan menjadikan mereka budak murni para tuan tanah (169) dan penyewa tanah, sehingga minimum upah kerja mengukuh bagi mereka menjadi hukum alam. Di pihak lain pedesaan, meskipun “kelebihan penduduk relatifnya” tetap, sekaligus kekurangan penduduk. Ini tampak bukan hanya setempat pada titik-titik tempat aliran manusia ke kota, tambang, pembangunan rel kereta, dan sebagainya berlangsung terlalu cepat, melainkan di mana-mana baik pada musim panen maupun pada musim semi dan musim panas selama banyak momen ketika pertanian Inggris yang sangat cermat dan intensif membutuhkan tangan tambahan. Buruh tani selalu terlalu banyak untuk kebutuhan pertanian yang rata-rata dan selalu terlalu sedikit untuk kebutuhan yang luar biasa atau sementara.(170) Karena itu dalam dokumen resmi ditemukan keluhan yang bertentangan dari tempat yang sama tentang kekurangan kerja dan kelebihan kerja yang bersamaan. Kekurangan kerja sementara atau setempat tidak menimbulkan kenaikan upah kerja, melainkan penekanan perempuan dan anak ke dalam pertanian dan penurunan ke tingkat usia yang selalu lebih rendah. Begitu eksploitasi perempuan dan anak memperoleh ruang gerak yang lebih besar, ia pada gilirannya menjadi sarana baru untuk membuat buruh tani laki-laki “berlebih” dan menahan upahnya tetap rendah. Di Inggris timur mekar buah yang indah dari cercle vicieux ini — sistem gang yang disebut demikian (sistem gang atau regu), yang di sini saya singgung kembali secara singkat.(171)"
+  },
+  {
+   "id": "KAP-61.39",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Das Gangsystem haust fast ausschließlich in Lincolnshire, Huntingdonshire, Cambridgeshire, Norfolk, Suffolk und Nottinghamshire, sporadisch in den benachbarten Grafschaften von Northampton, Bedford und Rutland. Als Beispiel diene hier Lincolnshire. Ein großer Teil dieser Grafschaft ist neu, früheres Moor oder auch, wie in andren der genannten östlichen Grafschaften, der See erst abgewonnenes Land. Die Dampfmaschine hat für die Entwässerung Wunder gewirkt. Früherer Morast und Sandboden trägt jetzt ein üppiges Kornmeer und die höchsten Grundrenten. Dasselbe gilt von dem künstlich gewonnenen Alluvialland, wie in der Insel von Axholme und den andren Pfarreien am Ufer des Trent. Im Maß, wie die neuen Pachten entstanden, wurden nicht nur keine neuen Cottages gebaut, sondern alte niedergerissen, die Arbeitszufuhr aber verschafft aus den meilenweit entfernten offnen Dörfern längs den Landstraßen, die an Hügelrücken vorbeischlängeln. Dort hatte die Bevölkerung früher allein Schutz vor den langanhaltenden Winterüberschwemmungen gefunden. Auf den Pachten von 400 bis 1.000 Acres ansässige Arbeiter (sie heißen hier \"confined labourers\") dienen ausschließlich zur permanenten schweren und mit Pferden verrichteten Landarbeit. Auf je 100 Acres (1 Acre = 40,49 Aren oder 1,584 preußische Morgen) kommt im Durchschnitt kaum eine Cottage. Ein Fenlandpächter z.B. sagt aus vor der Untersuchungskommission:",
+   "indonesian": "Sistem gang hampir semata-mata berdiam di Lincolnshire, Huntingdonshire, Cambridgeshire, Norfolk, Suffolk, dan Nottinghamshire, secara sporadis di county tetangga Northampton, Bedford, dan Rutland. Sebagai contoh di sini Lincolnshire. Sebagian besar county ini baru, bekas rawa atau juga, seperti di county timur lain yang disebut, tanah yang baru direbut dari laut. Mesin uap telah membuat keajaiban untuk pengeringan. Bekas rawa dan tanah berpasir kini memikul lautan gandum yang subur dan rente tanah tertinggi. Hal yang sama berlaku untuk tanah aluvial yang diperoleh secara buatan, seperti di Pulau Axholme dan paroki lain di tepi Trent. Seiring tanah sewa baru muncul, bukan hanya tidak ada pondok baru dibangun, melainkan pondok lama dirobohkan, tetapi pasokan kerja diperoleh dari desa-desa terbuka yang bermil-mil jauhnya di sepanjang jalan raya yang berkelok melewati punggung bukit. Di sana penduduk sebelumnya semata-mata menemukan perlindungan dari banjir musim dingin yang lama. Di tanah sewa seluas 400 sampai 1.000 acre, buruh yang menetap (di sini mereka disebut “confined labourers”) melayani semata-mata pekerjaan tanah permanen yang berat dan dilakukan dengan kuda. Untuk setiap 100 acre (1 acre = 40,49 are atau 1,584 Morgen Prusia) rata-rata hampir tidak ada satu pondok. Seorang penyewa tanah Fenland misalnya memberi keterangan di hadapan komisi penyelidikan:"
+  },
+  {
+   "id": "KAP-61.40",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "\"Meine Pachtung erstreckt sich über 320 Acres, alles Kornland. Sie hat keine Cottage. Ein Arbeiter wohnt jetzt bei mir. Ich habe vier Pferdemänner in der Umgegend logierend. Das leichte Werk, wozu zahlreiche Hände nötig, wird durch Gänge vollbracht.\"(172)",
+   "indonesian": "“Tanah sewa saya meliputi 320 acre, semuanya tanah gandum. Ia tidak mempunyai pondok. Seorang buruh kini tinggal pada saya. Saya mempunyai empat laki-laki kuda yang menginap di sekitar. Pekerjaan ringan, yang membutuhkan banyak tangan, dilakukan oleh gang.”(172)"
+  },
+  {
+   "id": "KAP-61.41",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Der Boden erheischt viel leichtes Feldwerk wie Ausjäten des Unkrauts, Behackung, gewisse Düngeroperationen, Auflesen der Steine usw. Es wird verrichtet durch die Gänge oder organisierten Banden, deren Wohnsitz in den offnen Ortschaften.",
+   "indonesian": "Tanah membutuhkan banyak pekerjaan ladang ringan seperti menyiangi gulma, mencangkul, operasi pemupukan tertentu, memungut batu, dan sebagainya. Pekerjaan itu dilakukan oleh gang atau regu terorganisasi, yang tempat tinggalnya di tempat-tempat terbuka."
+  },
+  {
+   "id": "KAP-61.42",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Der Gang besteht aus 10 bis 40 oder 50 Personen, nämlich Weibern, jungen Personen beiderlei Geschlechts (13-18 Jahr), obgleich Jungen meist mit dem 13. Jahr ausscheiden, endlich Kindern beiderlei Geschlechts (6 bis 13 Jahr). An der Spitze steht der Gangmaster (Gangmeister), immer ein gewöhnlicher Landarbeiter, meist ein sog. schlechter Kerl, Liederjahn, unstet, versoffen, aber mit einem gewissen Unternehmungsgeist und savoir-faire. Er wirbt den Gang, der unter ihm arbeitet, nicht unter dem Pächter. Mit letztrem akkordiert er meist auf Stückwerk, und sein Einkommen, das im Durchschnitt nicht sehr hoch über das eines gewöhnlichen Landarbeiters steigt (173), hängt fast ganz ab vom Geschick, womit er in kürzester Zeit möglichst viel Arbeit aus seiner Bande flüssig zu machen weiß. Die Pächter haben entdeckt, daß Frauenzimmer nur unter männlicher Diktatur ordentlich arbeiten, daß aber Frauenzimmer und Kinder, wenn einmal im Zug, mit wahrem Ungestüm, was schon Fourier wußte, ihre Lebenskraft verausgaben, während der erwachsne männliche Arbeiter so heimtückisch ist, damit, soviel er kann, hauszuhalten. Der Gangmeister zieht von einem Gut zum andren und beschäftigt so seine Bande 6-8 Monate im Jahr. Seine Kundschaft ist daher viel einträglicher und sicherer für die Arbeiterfamilien als die des einzelnen Pächters, welcher nur gelegentlich Kinder beschäftigt. Dieser Umstand befestigt seinen Einfluß in den offnen Ortschaften so sehr, daß Kinder meist nur durch seine Vermittlung dingbar sind. Individuelles Verpumpen der letztren, getrennt vom Gang, bildet sein Nebengeschäft.",
+   "indonesian": "Gang terdiri dari 10 sampai 40 atau 50 orang, yaitu perempuan, orang muda kedua jenis kelamin (13–18 tahun), meskipun anak laki-laki kebanyakan keluar pada usia 13 tahun, akhirnya anak-anak kedua jenis kelamin (6 sampai 13 tahun). Di puncaknya berdiri gangmaster (kepala gang), selalu buruh tani biasa, kebanyakan apa yang disebut orang jahat, pengembara, tidak tetap, pemabuk, tetapi dengan semangat usaha tertentu dan savoir-faire. Ia merekrut gang yang bekerja di bawahnya, bukan di bawah penyewa tanah. Dengan yang terakhir ia kebanyakan berunding untuk kerja borongan, dan penghasilannya, yang rata-rata tidak naik sangat tinggi di atas penghasilan buruh tani biasa (173), hampir sepenuhnya bergantung pada keterampilan ia membuat sebanyak mungkin kerja mengalir dari regunya dalam waktu tersingkat. Para penyewa tanah telah menemukan bahwa perempuan hanya bekerja dengan benar di bawah kediktatoran laki-laki, tetapi bahwa perempuan dan anak, sekali bergerak, dengan amukan sejati, sebagaimana sudah diketahui Fourier, menghabiskan daya hidup mereka, sedangkan buruh laki-laki dewasa begitu licik untuk menghematnya sebanyak yang ia bisa. Kepala gang berpindah dari satu tanah ke tanah lain dan dengan demikian mempekerjakan regunya 6–8 bulan dalam setahun. Pelanggannya karena itu jauh lebih menguntungkan dan lebih aman bagi keluarga buruh daripada pelanggan penyewa tanah tunggal, yang hanya sesekali mempekerjakan anak. Keadaan ini mengukuhkan pengaruhnya di tempat-tempat terbuka sedemikian rupa sehingga anak kebanyakan hanya dapat disewa melalui perantaraannya. Penyewaan individual anak-anak itu, terpisah dari gang, membentuk usaha sampingannya."
+  },
+  {
+   "id": "KAP-61.43",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Die \"Schattenseiten\" des Systems sind die Überarbeit der Kinder und jungen Personen, die ungeheuren Märsche, die sie täglich zu und von den 5, 6 und manchmal 7 Meilen entfernten Gütern zurücklegen, endlich die Demoralisation des \"Gangs\". Obgleich der Gangmeister, der in einigen Gegenden \"the driver\" (Treiber) heißt, mit einem langen Stabe ausgerüstet ist, wendet er solchen jedoch nur selten an, und Klage über brutale Behandlung ist Ausnahme. Er ist ein demokratischer Kaiser oder eine Art Rattenfänger von Hameln. Er bedarf also der Popularität unter seinen Untertanen und fesselt sie an sich durch das unter seinen Auspizien blühende Zigeunertum. Rohe Ungebundenheit, lustige Ausgelassenheit und obszönste Frechheit leihen dem Gangs Flügel. Meist zahlt der Gangmeister in einer Kneipe aus und kehrt dann wohl wankend, rechts und links gestützt auf ein stämmiges Frauenmensch, an der Spitze des Zuges heim, die Kinder und jungen Personen hinterher tollend, Spott und Zotenlieder singend. Auf dem Rückweg ist das, was Fourier \"Phanerogamie\" nennt, an der Tagesordnung. Die Schwängerung dreizehn- und vierzehnjähriger Mädchen durch ihre männlichen Altersgenossen ist häufig. Die offnen Dörfer, welche das Kontingent des Gangs stellen, werden Sodoms und Gomorrhas (174) und liefern doppelt soviel uneheliche Geburten als der Rest des Königreichs. Was in dieser Schule gezüchtete Mädchen als verheiratete Frauen in der Moralität leisten, ward schon früher angedeutet. Ihre Kinder, soweit Opium ihnen nicht den Garaus macht, sind geborne Rekruten des Gangs.",
+   "indonesian": "“Sisi bayangan” sistem ini adalah kerja berlebihan anak dan orang muda, perjalanan luar biasa yang setiap hari mereka tempuh ke dan dari tanah yang berjarak 5, 6, dan kadang-kadang 7 mil, akhirnya demoralisasi “gang”. Meskipun kepala gang, yang di beberapa daerah disebut “the driver” (penggiring), dilengkapi tongkat panjang, ia namun hanya jarang menggunakannya, dan keluhan tentang perlakuan brutal adalah pengecualian. Ia adalah kaisar demokratis atau semacam penangkap tikus dari Hameln. Karena itu ia membutuhkan popularitas di kalangan bawahannya dan mengikat mereka kepadanya melalui kehidupan gipsi yang mekar di bawah naungannya. Ketidakikatan kasar, kegembiraan riang, dan kelancangan paling cabul memberi sayap kepada gang. Kebanyakan kepala gang membayar di kedai minuman dan kemudian pulang mungkin terhuyung, ditopang kanan-kiri oleh perempuan yang kekar, di kepala iring-iringan, anak-anak dan orang muda di belakangnya bersorak, menyanyikan lagu ejekan dan cabul. Dalam perjalanan pulang, apa yang disebut Fourier “phanerogami” menjadi hal sehari-hari. Kehamilan gadis berusia tiga belas dan empat belas tahun oleh teman laki-laki sebayanya sering terjadi. Desa-desa terbuka yang menyediakan kontingen gang menjadi Sodom dan Gomora (174) dan menghasilkan dua kali lipat kelahiran di luar nikah dibandingkan bagian lain kerajaan. Apa yang dicapai gadis yang dibesarkan di sekolah ini sebagai perempuan bersuami dalam moralitas sudah disinggung sebelumnya. Anak-anak mereka, sejauh opium tidak menghabisi mereka, adalah rekrut gang sejak lahir."
+  },
+  {
+   "id": "KAP-61.44",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Der Gang in seiner eben beschriebenen klassischen Form heißt öffentlicher, gemeiner oder Wandergang (public, common or tramping gang). Es gibt nämlich auch Privatgänge (private gangs). Sie sind zusammengesetzt wie der Gemeingang, zählen aber weniger Köpfe und arbeiten, statt unter dem Gangmeister, unter einem alten Bauernknecht, den der Pächter nicht besser zu verwenden weiß. Der Zigeunerhumor verschwindet hier, aber nach allen Zeugenaussagen verschlechtern sich Zahlung und Behandlung der Kinder.",
+   "indonesian": "Gang dalam bentuk klasiknya yang baru saja digambarkan disebut gang publik, umum, atau pengembara (public, common or tramping gang). Ada pula gang pribadi (private gangs). Susunannya seperti gang umum, tetapi menghitung lebih sedikit kepala dan bekerja, bukan di bawah kepala gang, melainkan di bawah pelayan tani tua yang tidak diketahui penyewa tanah cara menggunakannya dengan lebih baik. Humor gipsi hilang di sini, tetapi menurut semua keterangan saksi, pembayaran dan perlakuan anak memburuk."
+  },
+  {
+   "id": "KAP-61.45",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Das Gangsystem, das sich seit den letzten Jahren beständig ausdehnt (175), existiert offenbar nicht dem Gangmeister zulieb. Es existiert zur Bereiche- rung der großen Pächter (176), resp. Grundherrn (177). Für den Pächter gibts keine sinnreichere Methode, sein Arbeiterpersonal tief unter dem normalen Niveau zu halten und dennoch für alles Extrawerk stets die Extrahand bereit zu haben, mit möglichst wenig Geld möglichst viel Arbeit herauszuschlagen (178) und den erwachsnen männlichen Arbeiter \"überzählig\" zu machen. Nach der früheren Auseinandersetzung versteht man, wenn einerseits die größere oder geringere Beschäftigungslosigkeit des Landmanns zugestanden, andrerseits zugleich das Gangsystem wegen Mangels an männlicher Arbeit und ihrer Wanderung nach den Städten für \"notwendig\" erklärt wird.(179) Das unkrautreine Feld und das Menschenunkraut von Lincolnshire usw. sind Pol und Gegenpol der kapitalistischen Produktion.(180)",
+   "indonesian": "Sistem gang, yang sejak tahun-tahun terakhir terus meluas (175), jelas tidak ada demi kepala gang. Ia ada untuk memperkaya penyewa tanah besar (176), masing-masing tuan tanah (177). Bagi penyewa tanah tidak ada metode yang lebih cerdik untuk menahan personal buruhnya jauh di bawah tingkat normal dan namun untuk semua kerja ekstra selalu mempunyai tangan ekstra siap, dengan uang sesedikit mungkin memeras kerja sebanyak mungkin (178) dan membuat buruh laki-laki dewasa “berlebih”. Menurut uraian sebelumnya dapat dipahami jika di satu pihak pengangguran buruh desa yang lebih besar atau lebih kecil diakui, di pihak lain sekaligus sistem gang karena kekurangan kerja laki-laki dan migrasi mereka ke kota dinyatakan “perlu”.(179) Ladang yang bersih dari gulma dan gulma manusia Lincolnshire dan sebagainya adalah kutub dan kutub lawan produksi kapitalis.(180)"
+  },
+  {
+   "id": "KAP-61.46",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "F) IRLAND",
+   "indonesian": "F) IRLANDIA"
+  },
+  {
+   "id": "KAP-61.47",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Zum Schluß dieses Abschnitts müssen wir noch einen Augenblick nach Irland wandern. Zunächst die Tatsachen, worauf es hier ankommt.",
+   "indonesian": "Sebagai penutup bagian ini kita harus sekali lagi mengembara sebentar ke Irlandia. Pertama-tama fakta-fakta yang penting di sini."
+  },
+  {
+   "id": "KAP-61.48",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Irlands Bevölkerung war 1841 auf 8.222.664 Personen angewachsen, 1851 auf 6.623.985 zusammengeschmolzen, 1861 auf 5.850.309, 1866 auf 51/5 Million. ungefähr auf ihr Niveau von 1801. Die Abnahme begann mit dem Hungerjahr 1846, so daß Irland in weniger als 20 Jahren mehr als 5/16 seiner Volksmenge verlor.(181) Seine Gesamtemigration von Mai 1851 bis Juli 1865 zählte 1.591.487 Personen, die Emigration während der letzten 5 Jahre 1861-1865 mehr als eine halbe Million. Die Zahl der bewohnten Häuser verminderte sich von 1851-1861 um 52.990. Von 1851-1861 wuchs die Zahl der Pachthöfe von 15 - 30 Acres um 61.000, die der Pachthöfe über 30 Acres um 109.000, während die Gesamtzahl aller Pachten um 120.000 abnahm, eine Abnahme, die also ausschließlich der Vernichtung von Pachten unter 15 Acres, alias ihrer Zentralisation geschuldet ist.",
+   "indonesian": "Penduduk Irlandia pada 1841 telah bertambah menjadi 8.222.664 orang, pada 1851 menyusut menjadi 6.623.985, pada 1861 menjadi 5.850.309, pada 1866 menjadi 5 1/5 juta, kira-kira pada tingkatnya tahun 1801. Penurunan dimulai dengan tahun kelaparan 1846, sehingga Irlandia dalam waktu kurang dari 20 tahun kehilangan lebih dari 5/16 jumlah penduduknya.(181) Emigrasi totalnya dari Mei 1851 sampai Juli 1865 berjumlah 1.591.487 orang, emigrasi selama 5 tahun terakhir 1861–1865 lebih dari setengah juta. Jumlah rumah yang dihuni berkurang dari 1851–1861 sebanyak 52.990. Dari 1851–1861 jumlah tanah sewa pertanian 15–30 acre bertambah 61.000, tanah sewa di atas 30 acre bertambah 109.000, sedangkan jumlah total semua tanah sewa berkurang 120.000, penurunan yang karena itu semata-mata disebabkan pemusnahan tanah sewa di bawah 15 acre, alias sentralisasinya."
+  },
+  {
+   "id": "KAP-61.49",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Die Abnahme der Volksmenge war natürlich im großen und ganzen von einer Abnahme der Produktenmasse begleitet. Für unsren Zweck genügt es, die 5 Jahre 1861 - 1865 zu betrachten, während deren über 1/2 Million emigrierte und die absolute Volkszahl um mehr als 1/8 Million sank. (s. Tab. A.)",
+   "indonesian": "Penurunan jumlah penduduk secara alami pada garis besar disertai penurunan massa produk. Untuk tujuan kita cukup meninjau 5 tahun 1861–1865, selama itu lebih dari 1/2 juta orang beremigrasi dan jumlah penduduk mutlak turun lebih dari 1/8 juta. (Lihat Tabel A.)"
+  },
+  {
+   "id": "KAP-61.50",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Tabelle A Viehstand Jahr\tPferde\t\tHornvieh Gesamtzahl\tAbnahme\t\t\tGesamtzahl\tAbnahme\tZunahme 1860\t619.811\t\t\t\t3.606.374 1861\t614.232\t5.579\t\t\t3.471.688\t134.686 1862\t602.894\t11.338\t\t\t3.254.890\t216.798 1863\t579.978\t22.916\t\t\t3.144.231\t110.659 1864\t562.158\t17.820\t\t\t3.262.294\t\t118.063 1865\t557.867\t14.291\t\t\t3.493.414\t\t231.120 Jahr\tSchafe\t\tSchweine Gesamtzahl\tAbnahme\tZunahme\t\tGesamtzahl\tAbnahme\tZunahme 1860\t3.542.080\t\t\t\t1.271.072 1861\t3.556.050\t\t13.970\t\t1.102.042\t169.030 1862\t3.456.132\t99.918\t\t\t1.154.324\t\t52.282 1863\t3.308.204\t147.928\t\t\t1.067.458\t86.866 1864\t3.366.941\t\t53.737\t\t1.058.480\t8.978 1865\t3.688.742\t\t321.801\t\t1.299.893\t\t241.413",
+   "indonesian": "Tabel A Jumlah ternak Tahun\tKuda\t\tSapi Jumlah total\tPenurunan\t\t\tJumlah total\tPenurunan\tPertambahan 1860\t619.811\t\t\t\t3.606.374 1861\t614.232\t5.579\t\t\t3.471.688\t134.686 1862\t602.894\t11.338\t\t\t3.254.890\t216.798 1863\t579.978\t22.916\t\t\t3.144.231\t110.659 1864\t562.158\t17.820\t\t\t3.262.294\t\t118.063 1865\t557.867\t14.291\t\t\t3.493.414\t\t231.120 Tahun\tDomba\t\tBabi Jumlah total\tPenurunan\tPertambahan\t\tJumlah total\tPenurunan\tPertambahan 1860\t3.542.080\t\t\t\t1.271.072 1861\t3.556.050\t\t13.970\t\t1.102.042\t169.030 1862\t3.456.132\t99.918\t\t\t1.154.324\t\t52.282 1863\t3.308.204\t147.928\t\t\t1.067.458\t86.866 1864\t3.366.941\t\t53.737\t\t1.058.480\t8.978 1865\t3.688.742\t\t321.801\t\t1.299.893\t\t241.413"
+  },
+  {
+   "id": "KAP-61.51",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Aus der vorhergehenden Tabelle ergibt sich:",
+   "indonesian": "Dari tabel sebelumnya diperoleh:"
+  },
+  {
+   "id": "KAP-61.52",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Pferde\tHornvieh\tSchafe\tSchweine Absolute Abnahme\tAbsolute Abnahme\tAbsolute Zunahme\tAbsolute Zunahme 71.944\t112.960\t146.662\t28.821",
+   "indonesian": "Kuda\tSapi\tDomba\tBabi Penurunan mutlak\tPenurunan mutlak\tPertambahan mutlak\tPertambahan mutlak 71.944\t112.960\t146.662\t28.821"
+  },
+  {
+   "id": "KAP-61.53",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "(182)",
+   "indonesian": "(182)"
+  },
+  {
+   "id": "KAP-61.54",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Wenden wir uns jetzt zum Ackerbau, der die Lebensmittel für Vieh und Mensch liefert. In der folgenden Tabelle ist Ab- oder Zunahme für jedes einzelne Jahr mit Bezug auf das unmittelbar vorhergehende berechnet. Die Kornfrucht umfaßt Weizen, Hafer, Gerste, Roggen, Bohnen und Erbsen, die Grünfrucht Kartoffeln, Turnips, Mangold- und Runkelrübe, Kohl, gelbe Rüben, Parsnips, Wicke usw.",
+   "indonesian": "Kita sekarang beralih ke pertanian, yang menyediakan bahan makanan bagi ternak dan manusia. Dalam tabel berikut penurunan atau pertambahan untuk setiap tahun dihitung terhadap tahun yang langsung mendahuluinya. Tanaman biji-bijian meliputi gandum, haver, jelai, rye, kacang, dan ercis, tanaman hijau meliputi kentang, turnip, mangold dan bit pakan, kubis, wortel kuning, parsnip, vetch, dan sebagainya."
+  },
+  {
+   "id": "KAP-61.55",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Tabelle B Zu- oder Abnahme des zum Fruchtbau und als Ware (resp.) Weide benutzten Bodenareals in Acres Korn- frucht\tGrünfrucht\tGrasland und Klee\tFlachs\tAlles zu Ackerbau und Viehzucht dienendes Land Jahr\tAb- nahme\tAb- nahme\tZu- nahme\tAb- nahme\tZu- nahme\tAb- nahme\tZu- nahme\tAb- nahme\tZu- nahme 1861\t15.701\t36.974\t\t47.969\t\t\t19.271\t81.373 1862\t72.734\t74.785\t\t\t6.623\t\t2.055\t138.841 1863\t144.719\t19.358\t\t\t7.724\t\t63.922\t92.431 1864\t122.437\t2.317\t\t\t47.486\t\t87.761\t\t10.493 1865\t72.450\t\t25.421\t\t68.970\t50.159\t\t28.218 1861-65\t428.041\t108.013\t\t\t82.834\t\t122.850\t339.37",
+   "indonesian": "Tabel B Pertambahan atau penurunan areal tanah yang digunakan untuk tanaman buah dan sebagai komoditas (masing-masing) padang rumput dalam acre Tanaman biji-bijian\tTanaman hijau\tPadang rumput dan semanggi\tRami\tSemua tanah yang melayani pertanian dan peternakan Tahun\tPenurunan\tPenurunan\tPertambahan\tPenurunan\tPertambahan\tPenurunan\tPertambahan\tPenurunan\tPertambahan 1861\t15.701\t36.974\t\t47.969\t\t\t19.271\t81.373 1862\t72.734\t74.785\t\t\t6.623\t\t2.055\t138.841 1863\t144.719\t19.358\t\t\t7.724\t\t63.922\t92.431 1864\t122.437\t2.317\t\t\t47.486\t\t87.761\t\t10.493 1865\t72.450\t\t25.421\t\t68.970\t50.159\t\t28.218 1861–65\t428.041\t108.013\t\t\t82.834\t\t122.850\t339.37"
+  },
+  {
+   "id": "KAP-61.56",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Im Jahr 1865 kamen unter der Rubrik \"Grasland\" 127.470 Acres hinzu, hauptsächlich weil das Areal unter der Rubrik \"unbenutztes, wüstes Land und Bog (Torfmoor)\" um 101.543 Acres abnahm. Vergleichen wir 1865 mit 1854, so Abnahme in Kornfrucht 246.667 Qrs. wovon 48.999 Weizen, 166.605 Hafer, 29.892 Gerste usw.; Abnahme an Kartoffeln, obgleich das Areal ihrer Bebauung 1865 wuchs, 446.398 Tonnen usw. (s. Tab. C.)",
+   "indonesian": "Pada tahun 1865 di bawah rubrik “padang rumput” bertambah 127.470 acre, terutama karena areal di bawah rubrik “tanah tak terpakai, tanah kosong dan bog (rawa gambut)” berkurang 101.543 acre. Jika kita membandingkan 1865 dengan 1854, maka penurunan tanaman biji-bijian 246.667 quarter, di antaranya 48.999 gandum, 166.605 haver, 29.892 jelai, dan sebagainya; penurunan kentang, meskipun areal penanamannya pada 1865 bertambah, 446.398 ton, dan sebagainya. (Lihat Tabel C.)"
+  },
+  {
+   "id": "KAP-61.57",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Von der Bewegung der Bevölkerung und Bodenproduktion Irlands gehen wir über zur Bewegung in der Börse seiner Landlords, größeren Pächtern und industriellen Kapitalisten. Sie spiegelt sich im Ab und Zu der Einkommenssteuer. Zum Verständnis der folgenden Tabelle D sei bemerkt, daß Rubrik D (Profite mit Ausnahme der Pächterprofite) auch sog. \"professionelle\" Profite einbegreift, d.h. die Einkommen von Advokaten, Ärzten usw. die nicht besonders aufgezählten Rubriken C und E aber die Einnahmen von Beamten, Offizieren, Staatssinekuristen, Staatsgläubigern usw.",
+   "indonesian": "Dari pergerakan penduduk dan produksi tanah Irlandia kita beralih ke pergerakan di bursa para tuan tanahnya, penyewa tanah yang lebih besar, dan kapitalis industrinya. Ia tercermin dalam naik-turunnya pajak penghasilan. Untuk memahami Tabel D berikut perlu dicatat bahwa rubrik D (profit kecuali profit penyewa tanah) juga mencakup profit yang disebut “profesional”, yaitu penghasilan advokat, dokter, dan sebagainya, sedangkan rubrik C dan E yang tidak dirinci tersendiri mencakup penerimaan pejabat, perwira, pemegang sinekur negara, kreditor negara, dan sebagainya."
+  },
+  {
+   "id": "KAP-61.58",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Tabelle D Der Einkommensteuer unterliegende Einkommen in Pfd.St. (184) 1860\t1861\t1862\t1863\t1864\t1865 Rubrik A Grundrente\t12.893.829\t13.003.554\t13.308.938\t13.494.091\t13.470.700\t13.801.616 Rubrik B Pächterprofite\t2.765.387\t2.773.644\t2.937.899\t2.938.823\t2.930.874\t2.946.072 Rubrik D Industrielle etc. Profite\t4.891.652\t4.836.203\t4.858.800\t4.858.800\t4.546.147\t4.850.199 Sämtliche Rubriken A bis E\t22.962.885\t22.998.394\t23.597.574\t23.597.574\t23.236.298\t23.930.340",
+   "indonesian": "Tabel D Penghasilan yang dikenai pajak penghasilan dalam pound sterling (184) 1860\t1861\t1862\t1863\t1864\t1865 Rubrik A Rente tanah\t12.893.829\t13.003.554\t13.308.938\t13.494.091\t13.470.700\t13.801.616 Rubrik B Profit penyewa tanah\t2.765.387\t2.773.644\t2.937.899\t2.938.823\t2.930.874\t2.946.072 Rubrik D Profit industri dan sebagainya\t4.891.652\t4.836.203\t4.858.800\t4.858.800\t4.546.147\t4.850.199 Semua rubrik A sampai E\t22.962.885\t22.998.394\t23.597.574\t23.597.574\t23.236.298\t23.930.340"
+  },
+  {
+   "id": "KAP-61.59",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Tabelle C Zu- oder Abnahme in dem Areal des bebauten Bodens, dem Produkt per Acre, und dem Gesamtprodukt. 1865 verglichen mit 1864 (183) Acres bebautes Land\tZu- oder Abnahme 1865\tProdukt per Acre\tZu- oder Abnahme 1865\tTotalprodukt Produkt\t\t\t\t\t\tZu- oder Abnahme 1865 1864\t1865\t+\t-\t1864\t1865\t+\t-\t1864\t1865\t+\t- Zentner\tZentner\tZentner\tZentner\tQrs.\tQrs.\tQrs.\tQrs. Weizen\t276.483\t266.989\t-\t9.494\t13,3\t13,0\t-\t0,3\t875.782\t826.783\t-\t48.999 Hafer\t1.814.886\t1.735.228\t-\t69.658\t12,1\t12,3\t0,2\t-\t7.826.332\t7.659.272\t-\t166.605 Gerste\t172.700\t177.102\t4.402\t-\t15,9\t14,9\t-\t1,0\t761.909\t732.017\t-\t29.892 Bere\t}\t8.894\t10.091\t1.197\t-\t16,4\t14,8\t-\t1,6\t15.160\t13.989\t- Roggen\t8,5\t10,4\t1,9\t-\t12.680\t18.364\t5.684\t1.171 Tonnen\tTonnen\tTonnen\tTonnen\tTonnen\tTonnen\tTonnen\tTonnen Kartoffeln\t1.039.724\t1.066.260\t26.536\t-\t4,1\t3,6\t-\t0,5\t4.312.388\t3.865.909\t-\t446.398 Turnips\t337.355\t334.212\t-\t3.143\t10,3\t9,9\t-\t0,4\t3.467.569\t3.301.683\t-\t165.976 Mangoldwurzel\t14.073\t14.389\t316\t-\t10,5\t13,3\t2,8\t-\t147.284\t191.937\t44.653\t- Kohl\t31.821\t33.622\t1.801\t-\t9,3\t10,4\t1,1\t-\t297.375\t350.252\t52.877\t- Flachs\t301.693\t251.433\t-\t50.260\t34,2*\t25,2*\t-\t9,0*\t64.506\t39.561\t-\t24.945 Heu\t1.609.569\t1.678.493\t68.924\t-\t1,6\t1,8\t0,2\t-\t2.607.153\t3.068.707\t461.554\t-",
+   "indonesian": "Tabel C Pertambahan atau penurunan areal tanah yang digarap, produk per acre, dan produk total. 1865 dibandingkan dengan 1864 (183) Acre tanah garapan\tPertambahan atau penurunan 1865\tProduk per acre\tPertambahan atau penurunan 1865\tProduk total Produk\t\t\t\t\tPertambahan atau penurunan 1865 1864\t1865\t+\t-\t1864\t1865\t+\t-\t1864\t1865\t+\t- Kuintal\tKuintal\tKuintal\tKuintal\tQuarter\tQuarter\tQuarter\tQuarter Gandum\t276.483\t266.989\t-\t9.494\t13,3\t13,0\t-\t0,3\t875.782\t826.783\t-\t48.999 Haver\t1.814.886\t1.735.228\t-\t69.658\t12,1\t12,3\t0,2\t-\t7.826.332\t7.659.272\t-\t166.605 Jelai\t172.700\t177.102\t4.402\t-\t15,9\t14,9\t-\t1,0\t761.909\t732.017\t-\t29.892 Bere\t}\t8.894\t10.091\t1.197\t-\t16,4\t14,8\t-\t1,6\t15.160\t13.989\t- Rye\t8,5\t10,4\t1,9\t-\t12.680\t18.364\t5.684\t1.171 Ton\tTon\tTon\tTon\tTon\tTon\tTon\tTon Kentang\t1.039.724\t1.066.260\t26.536\t-\t4,1\t3,6\t-\t0,5\t4.312.388\t3.865.909\t-\t446.398 Turnip\t337.355\t334.212\t-\t3.143\t10,3\t9,9\t-\t0,4\t3.467.569\t3.301.683\t-\t165.976 Akar mangold\t14.073\t14.389\t316\t-\t10,5\t13,3\t2,8\t-\t147.284\t191.937\t44.653\t- Kubis\t31.821\t33.622\t1.801\t-\t9,3\t10,4\t1,1\t-\t297.375\t350.252\t52.877\t- Rami\t301.693\t251.433\t-\t50.260\t34,2*\t25,2*\t-\t9,0*\t64.506\t39.561\t-\t24.945 Jerami kering\t1.609.569\t1.678.493\t68.924\t-\t1,6\t1,8\t0,2\t-\t2.607.153\t3.068.707\t461.554\t-"
+  },
+  {
+   "id": "KAP-61.60",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "* Stones zu 14 Pfd.",
+   "indonesian": "* Stone seberat 14 pound."
+  },
+  {
+   "id": "KAP-61.61",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Unter Rubrik D betrug die Zunahme des Einkommens im Jahresdurchschnitt von 1853-1864 nur 0,93, während sie in derselben Periode in Großbritannien 4,58 betrug. Die folgende Tabelle zeigt die Verteilung der Profite (mit Ausschluß der Pächterprofite) für die Jahre 1864 und 1865:",
+   "indonesian": "Di bawah rubrik D pertambahan penghasilan dalam rata-rata tahunan dari 1853–1864 hanya 0,93, sedangkan dalam periode yang sama di Britania Raya 4,58. Tabel berikut menunjukkan distribusi profit (dengan pengecualian profit penyewa tanah) untuk tahun 1864 dan 1865:"
+  },
+  {
+   "id": "KAP-61.62",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Tabelle E Rubrik D. Einkommen aus Profiten (über 60 Pfd.St.) in Irland (185) 1864\t1865 Pfd.St.\tVerteilt unter Personen\tPfd.St.\tVerteilt unter Personen Jährliche Gesamteinnahmen von\t4.368.610\t17.467\t4.669.979\t18.081 Jährliche Einkommen über 60 und unter 100 Pfd.St.\t238.726\t5.015\t222.575\t4.703 Von der jährl. Gesamteinnahme\t1.979.066\t11.321\t2.028.571\t12.184 Rest der jährl. Gesamteinnahme von\t2.150.818\t1.131\t2.418.833\t1.194 Davon\t{\t1.073.906\t1.010\t1.097.927\t1.044 1.076.912\t121\t1.320.906\t150 430.535\t95\t584.458\t122 646.377\t26\t736.448\t28 262.819\t3\t274.528\t3",
+   "indonesian": "Tabel E Rubrik D. Penghasilan dari profit (di atas 60 pound sterling) di Irlandia (185) 1864\t1865 Pound sterling\tTerbagi di antara orang\tPound sterling\tTerbagi di antara orang Penerimaan total tahunan sebesar\t4.368.610\t17.467\t4.669.979\t18.081 Penghasilan tahunan di atas 60 dan di bawah 100 pound sterling\t238.726\t5.015\t222.575\t4.703 Dari penerimaan total tahunan\t1.979.066\t11.321\t2.028.571\t12.184 Sisa penerimaan total tahunan sebesar\t2.150.818\t1.131\t2.418.833\t1.194 Di antaranya\t{\t1.073.906\t1.010\t1.097.927\t1.044 1.076.912\t121\t1.320.906\t150 430.535\t95\t584.458\t122 646.377\t26\t736.448\t28 262.819\t3\t274.528\t3"
+  },
+  {
+   "id": "KAP-61.63",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "England, ein Land entwickelter kapitalistischer Produktion und vorzugsweise industriell, wäre verblutet an einem Volksaderlaß gleich dem irischen. Aber Irland ist gegenwärtig nur ein durch einen breiten Wassergraben abgezäunter Agrikulturdistrikt Englands, dem es Korn, Wolle, Vieh, industrielle und militärische Rekruten liefert.",
+   "indonesian": "Inggris, negeri produksi kapitalis yang berkembang dan terutama industri, akan kehabisan darah karena pengurasan darah rakyat seperti yang Irlandia. Tetapi Irlandia dewasa ini hanya distrik pertanian Inggris yang dipagari parit air lebar, yang kepadanya ia memasok gandum, wol, ternak, rekrut industri dan militer."
+  },
+  {
+   "id": "KAP-61.64",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Die Entvölkerung hat viel Land außer Bebauung geworfen, das Bodenprodukt sehr vermindert (186), und, trotz des erweiterten Areals der Viehzucht, in einigen ihrer Zweige absolute Abnahme erzeugt, in andren kaum nennenswerten, durch beständige Rückschritte unterbrochnen Fortschritt. Dennoch stiegen mit dem Fall der Volksmasse fortwährend Bodenrenten und Pachtprofite, obgleich letztere nicht so konstant wie die erstren. Der Grund ist leicht verständlich. Einerseits verwandelte sich mit der Zusammenwerfung der Pachtungen und der Verwandlung von Ackerland in Viehweide ein größerer Teil des Gesamtprodukts in Mehrprodukt. Das Mehrpro- dukt wuchs, obgleich das Gesamtprodukt, wovon es einen Bruchteil bildet, abnahm. Andrerseits stieg der Geldwert dieses Mehrprodukts noch rascher als seine Masse, infolge der seit den letzten 20 und ganz besonders seit den letzten 10 Jahren steigenden englischen Marktpreise für Fleisch, Wolle usw.",
+   "indonesian": "Pengosongan penduduk telah melempar banyak tanah keluar dari penggarapan, sangat mengurangi produk tanah (186), dan, meskipun areal peternakan meluas, dalam beberapa cabangnya menimbulkan penurunan mutlak, dalam cabang lain kemajuan yang hampir tidak berarti, yang terputus oleh kemunduran tetap. Namun dengan jatuhnya massa penduduk, rente tanah dan profit penyewaan terus naik, meskipun yang terakhir tidak sekonstan yang pertama. Alasannya mudah dipahami. Di satu pihak, dengan penggabungan tanah sewa dan pengubahan tanah garapan menjadi padang ternak, bagian yang lebih besar dari produk total berubah menjadi produk lebih. Produk lebih bertambah, meskipun produk total, yang darinya ia membentuk pecahan, berkurang. Di pihak lain nilai uang produk lebih ini naik masih lebih cepat daripada massanya, akibat harga pasar Inggris untuk daging, wol, dan sebagainya yang naik sejak 20 tahun terakhir dan terutama sejak 10 tahun terakhir."
+  },
+  {
+   "id": "KAP-61.65",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Zersplitterte Produktionsmittel, die den Produzenten selbst als Beschäftigungs- und Subsistenzmittel dienen, ohne sich durch Einverleibung fremder Arbeit zu verwerten, sind ebensowenig Kapital, als das von seinem eigenen Produzenten verzehrte Produkt Ware ist. Wenn mit der Volksmasse auch die Masse der in der Agrikultur angewandten Produktionsmittel abnahm, so nahm die Masse des in ihr angewandten Kapitals zu, weil ein Teil früher zersplitterter Produktionsmittel in Kapital verwandelt ward.",
+   "indonesian": "Alat produksi yang terpecah-pecah, yang melayani produsen sendiri sebagai sarana pekerjaan dan subsistensi, tanpa memperbesar nilai melalui penggabungan kerja orang lain, sama sedikitnya adalah kapital seperti produk yang dikonsumsi produsennya sendiri adalah komoditas. Jika bersama massa penduduk massa alat produksi yang dipakai dalam pertanian juga berkurang, maka massa kapital yang dipakai di dalamnya bertambah, karena sebagian alat produksi yang sebelumnya terpecah-pecah berubah menjadi kapital."
+  },
+  {
+   "id": "KAP-61.66",
+   "section": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+   "english": "Das außerhalb der Agrikultur, in Industrie und Handel angelegte Gesamtkapital Irlands akkumulierte während der letzten zwei Dezennien langsam und unter beständiger großer Fluktuation. Um so rascher entwickelte sich dagegen die Konzentration seiner individuellen Bestandteile. Endlich, wie gering immerhin sein absolutes Wachstum, relativ, im Verhältnis zur zusammengeschmolzenen Volkszahl, war es angeschwollen.",
+   "indonesian": "Seluruh kapital Irlandia yang ditanam di luar pertanian, dalam industri dan perdagangan, berakumulasi selama dua dasawarsa terakhir secara lambat dan di bawah fluktuasi besar yang tetap. Sebaliknya konsentrasi unsur-unsur individualnya berkembang jauh lebih cepat. Akhirnya, betapa kecil pun pertumbuhan mutlaknya, secara relatif, dalam perbandingan dengan jumlah penduduk yang menyusut, ia telah membengkak."
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-61.01",
+  "last_paragraph_id": "KAP-61.66",
+  "sections": [
+   "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa distrik yang semakin kosong dari manusia dapat mempunyai kelebihan penduduk relatif yang semakin besar?",
+  "Bagaimana sistem gang menguntungkan penyewa tanah besar sekaligus membuat buruh laki-laki dewasa berlebih?",
+  "Apa yang ditunjukkan kenaikan rente Irlandia bersama penurunan penduduk terhadap dogma keseimbangan melalui pengosongan penduduk?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-61",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit ini memperlihatkan bagaimana akumulasi kapital di pedesaan Inggris dan Irlandia menghasilkan sekaligus kekosongan dan kepenuhan. Laporan Hunter menunjukkan pondok dihancurkan, sewa tinggi, satu kamar tidur menampung banyak orang, penyakit dan ketiadaan jamban, sementara tanah sewa digabungkan dan padang rumput meluas. Marx menolak membaca kepadatan desa sebagai kelebihan penduduk mutlak: kepadatan setempat lahir dari pengosongan tanah, konsentrasi penyewaan, mesin, dan pengusiran. Karena itu pedesaan dapat kekurangan tangan pada panen dan kelebihan tangan pada musim biasa; kekurangan sementara tidak menaikkan upah, melainkan menarik perempuan dan anak ke kerja lebih murah. Sistem gang adalah bentuk terorganisasi dari logika itu: regu perempuan dan anak berjalan jauh, bekerja di bawah kepala gang, dan membuat laki-laki dewasa berlebih. Di Irlandia pola yang sama tampak dalam statistik besar: penduduk jatuh sesudah kelaparan, tanah sewa kecil lenyap, ternak dan padang rumput berubah tidak searah, tetapi rente dan profit naik. Produk total dapat turun sementara produk lebih dan nilai uangnya naik, karena tanah dan alat produksi terkonsentrasi. Unit ini karena itu menghubungkan pengalaman rumah tangga, organisasi kerja anak, dan statistik nasional dalam satu argumen tentang kelebihan penduduk relatif.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Je menschenleerer der Distrikt, desto größer seine \"relative Übervölkerung\"",
+    "heading": "Semakin kosong, semakin berlebih",
+    "explanation": "Frasa ini merangkum paradoks pokok unit. Distrik yang dikosongkan dari penduduk justru menghasilkan tekanan lebih besar pada pekerjaan dan tempat tinggal yang tersisa. Marx membedakan jumlah penduduk mutlak dari hubungan penduduk dengan sarana kerja dan hunian yang dikuasai secara kapitalis. Kepadatan pondok bukan bukti alamiah bahwa manusia terlalu banyak, melainkan akibat penghancuran rumah, konsentrasi tanah, dan pembatasan akses pada tanah. Membaca frasa ini mencegah penjelasan Malthusian yang menyalahkan kelahiran semata."
+   },
+   {
+    "arabic_phrase": "Es sind der Landarbeiter stets zu viel für die mittleren und stets zu wenig für die ausnahmsweisen oder temporären Bedürfnisse des Landbaus",
+    "heading": "Terlalu banyak dan terlalu sedikit sekaligus",
+    "explanation": "Kalimat ini menjelaskan mengapa keluhan kekurangan buruh dan pengangguran dapat muncul bersamaan. Pertanian kapitalis membutuhkan cadangan besar untuk panen dan musim sibuk, tetapi tidak memberi pekerjaan tetap sepanjang tahun. Kelebihan pada masa rata-rata menekan upah, sedangkan kekurangan sesaat tidak otomatis menaikkannya karena majikan beralih ke perempuan, anak, dan regu gang. Cadangan buruh dengan demikian bukan sisa pasif, melainkan syarat fleksibilitas produksi dan penahan upah."
+   },
+   {
+    "arabic_phrase": "Das unkrautreine Feld und das Menschenunkraut von Lincolnshire usw. sind Pol und Gegenpol der kapitalistischen Produktion",
+    "heading": "Ladang bersih dan manusia yang dianggap gulma",
+    "explanation": "Metafora penutup analisis gang ini mempertentangkan ketertiban ladang dengan kerusakan manusia yang menghasilkannya. Ladang bersih dari gulma dicapai melalui kerja anak dan perempuan yang murah, perjalanan jauh, dan demoralisasi yang dilaporkan saksi. Marx tidak menyalahkan orang tua semata; catatan kaki unit berikutnya menegaskan banyak orang tua membenci sistem itu tetapi tertekan kemiskinan dan majikan. Frasa ini mengajak pembaca menanyakan biaya manusia di balik hasil pertanian yang tampak efisien."
+   },
+   {
+    "arabic_phrase": "F) IRLAND",
+    "heading": "Irlandia sebagai cermin besar",
+    "explanation": "Judul bagian ini menandai peralihan dari contoh county Inggris ke kasus Irlandia dalam skala nasional. Di Irlandia pengosongan penduduk, emigrasi, lenyapnya tanah sewa kecil, dan perubahan ternak dapat dihitung melalui tabel resmi. Marx memakai Irlandia untuk menguji dogma bahwa pengurangan penduduk memulihkan keseimbangan dan kesejahteraan. Data yang ia susun justru menunjukkan rente dan profit naik ketika penduduk jatuh. Bagian ini harus dibaca kritis terhadap statistik dan sebab kelaparan menurut riset modern."
+   },
+   {
+    "arabic_phrase": "Dennoch stiegen mit dem Fall der Volksmasse fortwährend Bodenrenten und Pachtprofite",
+    "heading": "Rente naik ketika rakyat berkurang",
+    "explanation": "Kalimat ini adalah kesimpulan statistik Tabel A sampai E. Penurunan penduduk dan produk total tidak berarti penurunan pendapatan pemilik tanah dan penyewa besar. Penggabungan tanah dan peralihan ke padang ternak memperbesar bagian produk yang menjadi produk lebih, sedangkan harga daging dan wol menaikkan nilai uangnya. Marx menunjukkan distribusi dapat membaik bagi pemilik justru ketika masyarakat menyusut. Angka pajak penghasilan perlu diaudit, tetapi arah pertentangan itu inti argumennya."
+   },
+   {
+    "arabic_phrase": "Zersplitterte Produktionsmittel, die den Produzenten selbst als Beschäftigungs- und Subsistenzmittel dienen, ohne sich durch Einverleibung fremder Arbeit zu verwerten, sind ebensowenig Kapital, als das von seinem eigenen Produzenten verzehrte Produkt Ware ist",
+    "heading": "Alat produksi belum tentu kapital",
+    "explanation": "Definisi ini mencegah penyamaan setiap alat atau tanah dengan kapital. Alat yang terpecah dan dipakai produsen untuk hidup, tanpa menggabungkan kerja orang lain untuk memperbesar nilai, belum berfungsi sebagai kapital. Ia menjadi kapital ketika terkonsentrasi dan dipakai menguasai kerja upahan. Begitu pula produk yang dimakan produsennya bukan komoditas. Perbedaan bentuk sosial ini penting untuk memahami mengapa massa alat produksi dapat turun sementara massa kapital naik di Irlandia."
+   }
+  ],
+  "benefits": [
+   "Bedakan kelebihan penduduk relatif dari jumlah penduduk mutlak sebelum menyalahkan kelahiran atau migrasi.",
+   "Periksa hunian, sewa, dan penghancuran rumah sebagai bagian dari pasar kerja, bukan masalah sampingan.",
+   "Kenali kerja anak dan perempuan murah sebagai mekanisme penahan upah, bukan sekadar bantuan keluarga.",
+   "Baca statistik ternak, tanah, dan pajak bersama-sama agar kenaikan rente tidak disembunyikan penurunan produk.",
+   "Bedakan alat produksi milik produsen dari kapital yang menguasai kerja orang lain.",
+   "Jangan menerima laporan resmi abad ke-19 tanpa memeriksa definisi, cakupan, dan bias pelapornya.",
+   "Hubungkan pengalaman satu pondok dengan konsentrasi tanah dan perubahan penggunaan lahan."
+  ],
+  "youth_application": [
+   "Untuk pembaca muda, unit ini melatih cara membaca berita tentang kekurangan pekerja, rumah mahal, dan migrasi secara lebih tajam. Tanyakan siapa yang menguasai tanah dan rumah, pekerjaan apa yang hanya musiman, siapa yang ditarik sebagai tenaga murah, dan siapa yang memperoleh kenaikan rente atau profit. Jangan meniru bahasa menghina terhadap perempuan, anak, atau orang Irlandia dalam sumber; gunakan data untuk memahami tekanan struktural dan lindungi anak dari kerja yang merusak sekolah serta kesehatan."
+  ],
+  "misconceptions": "Kekeliruan umum ialah menganggap pondok penuh membuktikan penduduk secara alami terlalu banyak, menganggap sistem gang terutama kesalahan moral orang tua, dan menganggap penurunan penduduk Irlandia pasti menaikkan kesejahteraan yang tinggal. Marx justru menunjukkan kepadatan setempat, kerja gang, dan kemiskinan bertahan karena konsentrasi tanah, penghancuran hunian, dan kebutuhan cadangan buruh. Kekeliruan lain ialah membaca tabel sebagai bukti final tanpa audit statistik modern.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — teks dasar melalui MEW 23.",
+   "Public Health. Seventh Report, 1864, London, 1865 — laporan Dr. Hunter tentang pondok buruh tani yang dikutip Marx.",
+   "Children's Employment Commission, Sixth Report, London, 1867 — laporan sistem gang pertanian yang dirujuk penanda catatan unit ini."
+  ]
+ },
+ "title_id": "Unit 61 — Bab 23, 5e–f. Pondok Buruh Tani Inggris, Sistem Gang, dan Irlandia: Tabel Ternak, Tanah, dan Penghasilan",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 61",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 66 blok diambil verbatim dari berkas sumber unit proyek src-unit61.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Penanda halaman dan navigasi sudah dibuang dalam sumber proyek; catatan kaki mengikuti urutan sumber digital pada akhir bab atau bagian terkait, sehingga penanda dalam teks utama dan isi catatan dapat terpisah unit. Tabel A–E dipertahankan sebagai blok tabel dengan tab dan angka sumber; ejaan lama, pemenggalan Bereiche- rung dan Mehrpro- dukt, serta angka 339.37 pada Tabel B yang tampak terpotong dipertahankan verbatim untuk kolasi. Ejaan lama, pemenggalan kata akhir baris, angka, rumus, dan tabel dipertahankan apa adanya dan tidak dinormalkan diam-diam. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi; negasi, syarat, dan pengecualian dipertahankan. Cek terbuka: kolasi visual cetakan edisi ke-4 1890 dan varian cetakan pertama 1867, keputusan normalisasi ejaan dan pemenggalan, ketepatan tabel dan statistik resmi, serta kutipan sekunder.",
+  "Dr. Hunter, laporan pondok buruh tani dalam Public Health. Seventh Report, 1864: Angka 5.375 pondok dan rincian county mengikuti laporan Hunter sebagaimana disajikan Marx; kolasi laporan asli cek terbuka.",
+  "Dr. Hunter tentang Badsey: Jawaban Hunter kepada gentleman tentang cot dan tanah dekat tempat kerja.",
+  "Kesaksian penyewa tanah Fenland, Child. Empl. Comm. VI Report: Tanah 320 acre tanpa pondok dan pekerjaan ringan oleh gang; rujukan catatan (172) ada di Unit 63.",
+  "Statistik Irlandia Tabel A–E dan pajak penghasilan: Tabel ternak, tanah, produk, dan penghasilan; definisi rubrik dan angka perlu kolasi sumber statistik Irlandia."
+ ]
+}
