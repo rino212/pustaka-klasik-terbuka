@@ -759,12 +759,12 @@ for (const { data: book } of hadithBooks) {
   const labels = textLabels(book);
   const tocItems = fasals.map(f => {
     const units = own.filter(u => u.data.fasal_number === f.number);
-    const head = f.number === 0 ? 'Muqaddimah' : `${sectionLabel(book)} ${f.number} — ${f.title_id}`;
+    const head = f.number === 0 ? 'Muqaddimah' : stripUnitPrefix(f.title_id);
     if (!units.length) {
       const lintas = (f.contained_in && own.find(u => u.data.page_slug === f.contained_in))
         || own.find(u => String(u.data.fasal_title_id || '').includes(`${sectionLabel(book)} ${f.number} —`));
-      if (lintas) return `<li><a href="${esc(lintas.data.page_slug)}.html"><span class="num">${f.number}</span><span class="t">${esc(head)}</span><span class="st">Termuat dalam unit lintas kitab</span></a></li>`;
-      return `<li><span class="soon"><span class="num">${f.number === 0 ? '۞' : f.number}</span><span class="t">${esc(head)}</span><span class="st">Dalam penyiapan</span></span></li>`;
+      if (lintas) return `<li><a href="${esc(lintas.data.page_slug)}.html"><span class="num">${esc(sectionLabel(book))} ${f.number}</span><span class="t">${esc(head)}</span><span class="st">Termuat dalam unit lintas kitab</span></a></li>`;
+      return `<li><span class="soon"><span class="num">${f.number === 0 ? '۞' : `${esc(sectionLabel(book))} ${f.number}`}</span><span class="t">${esc(head)}</span><span class="st">Dalam penyiapan</span></span></li>`;
     }
     return units.map(({ data: u }) =>
       `<li><a href="${esc(u.page_slug)}.html"><span class="num">${u.fasal_number === 0 ? '۞' : esc(unitLabel(u, book))}</span><span class="t">${esc(u.fasal_number === 0 ? stripUnitPrefix(u.title_id) : stripUnitPrefix(u.title_id))}</span><span class="st">${esc(u.status)}</span></a></li>`).join('');
