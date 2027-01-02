@@ -1,0 +1,680 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 179 — Kagero–Tenarai — Capung yang Lenyap dan Perempuan di Bawah Pohon: 89 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-179.01–GNJ-179.89); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-179-done",
+  "glossary": [
+    {
+      "definition": "Koto enam senar Jepang yang dimainkan Kaoru untuk menyamarkan keluhan.",
+      "term": "wagon"
+    },
+    {
+      "definition": "Capung atau laron; lambang kefanaan dalam sajak penutup bab.",
+      "term": "kagero"
+    },
+    {
+      "definition": "Latihan menulis; judul Bab 55 tempat Ukifune ditemukan dan kemudian menulis sajak.",
+      "term": "Tenarai"
+    },
+    {
+      "definition": "Biksu agung berpangkat tinggi dalam hierarki Buddha Jepang.",
+      "term": "sozu"
+    },
+    {
+      "definition": "Guru atau biksu senior, terutama dalam tradisi esoterik.",
+      "term": "ajari"
+    },
+    {
+      "definition": "Ritual doa dan mudra untuk menyembuhkan atau mengusir roh yang merasuki.",
+      "term": "kaji"
+    },
+    {
+      "definition": "Konsep ritual zaman itu bahwa kematian menimbulkan pencemaran yang membatasi gerak dan upacara.",
+      "term": "kekotoran kematian"
+    }
+  ],
+  "id": "tale-of-genji-unit-179",
+  "id_number": 179,
+  "intro": "Unit ini menutup Bab 54 Kagero dan membuka Bab 55 Tenarai dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari bahasa Jepang klasik dan bukan dari terjemahan Inggris. Tanka kepala Bab 55 adalah karya Yosano Akiko, ditandai (Akiko), bukan matan Murasaki. Kaoru membayangkan memperoleh Ippon bersama Nyoninomiya dan meremehkan Miya no Kimi, lalu sajak capung menandai kefanaan. Di Tenarai, perempuan yang dikira mati ditemukan hidup di Uji-in. Hubungan istana, poligami, ketimpangan kuasa, kematian dan duka, serta pandangan zaman tentang roh dan kekotoran kematian dibaca kritis, bukan sebagai ajaran atau romantisasi.",
+  "kicker_label": "Unit 179 — Kagero–Tenarai — Capung yang Lenyap dan Perempuan di Bawah Pohon",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 179 — Kagero–Tenarai — Capung yang Lenyap dan Perempuan di Bawah Pohon. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 179 — Kagero–Tenarai — Capung yang Lenyap dan Perempuan di Bawah Pohon",
+  "number": 179,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-179",
+  "paragraphs": [
+    {
+      "english": "聞いていて美しいお身の上であると思うことで知らず知らず歎息の声の洩れて出たのを、怪しむ人があるかもしれぬと思う紛らわしに、女房たちが前へ出した和琴を、調子もそのままでかき鳴らす薫であった。律の調べは秋の季によく合うと言われるものであったから、気も入れて弾かぬ琴の音であるが、みずから感じの悪いものとは思われぬものの、長くも弾いていなかったのを、熱心に聞きいっていた人たちはかえって残り多さも出て苦しんだ。自分の母宮もこの姫宮に劣る御身分ではない、ただ后腹というわずかな違いがあっただけで朱雀院の帝の御待遇も、当帝の一品の宮を尊重あそばすのに変わりはなかったにもかかわらず、この宮をめぐる雰囲気とそれとに違ったもののあるのは不思議である。明石の女のもたらしたものはことごとく高華なものであったとこんなことを思う続きに薫は運命が自分を置いた所はすぐれた所であるに違いない、まして女二の宮とともに一品の宮までも妻に得ていたならばどれほど輝かしい運命であったであろうと思ったのは無理なことと言わねばならない。",
+      "id": "GNJ-179.01",
+      "indonesian": "Karena mendengar dan berpikir betapa indah kedudukan beliau, tanpa sadar suara keluh bocor keluar; untuk menyamarkannya agar tidak ada orang yang curiga, Kaoru memetik wagon yang dikeluarkan para dayang ke depan, dengan nada apa adanya. Laras ritsu dikatakan sangat cocok dengan musim gugur, sehingga bunyi koto yang dimainkan tanpa memasukkan perasaan pun tidak terasa buruk bagi dirinya, tetapi orang-orang yang mendengarkan dengan tekun justru menderita karena timbul rasa belum puas, padahal ia tidak lama memainkannya. Ibu Kaoru pun kedudukannya tidak kalah dari Putri ini; hanya ada perbedaan kecil karena lahir dari permaisuri, dan perlakuan Kaisar Suzaku-in pun tidak berbeda dari Kaisar sekarang yang menghormati Putri Ippon, namun aneh ada perbedaan antara suasana yang mengelilingi Putri ini dan suasana itu. Segala yang dibawa perempuan Akashi adalah hal yang mulia dan cemerlang; melanjutkan pikiran seperti itu Kaoru berpikir tempat nasib menempatkannya pasti tempat yang unggul, apalagi jika bersama Putri Nyoninomiya ia memperoleh Putri Ippon pula sebagai istri, betapa cemerlang nasibnya, dan pikiran itu harus dikatakan tidak masuk akal.",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "宮の君はここの西の対の一所を自室に賜わって住んでいた。若い女房たちが何人もいる気配がそこにして皆月夜の庭の景色を見ていた。そうであったあの人も浮舟らと同じ桐壺の帝の御孫であったと薫は思い出して、",
+      "id": "GNJ-179.02",
+      "indonesian": "Miya no Kimi menerima satu tempat di paviliun seberang barat di sini sebagai kamarnya dan tinggal di sana. Terasa ada beberapa dayang muda di sana dan semuanya melihat pemandangan taman malam bulan. Kaoru teringat bahwa orang itu pun, seperti Ukifune dan sebagainya, adalah cucu Kaisar Kiritsubo, lalu berkata sendiri,",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "「式部卿の宮様に私を愛していただいたものなのだから」",
+      "id": "GNJ-179.03",
+      "indonesian": "“Karena saya dicintai Pangeran Shikibukyo.”",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "と独言を言いその座敷の前へ行ってみた。美しい姿の童女が略服になって、二、三人縁側へ出ていたが、薫を見て晴れがましいというように中へ隠れてしまった。これが普通の所の情景であると今見て来た廊の座敷と比べて薫は思った。南の隅の間のそばで咳払いをすると、少し年のいったような女房が出て来た。",
+      "id": "GNJ-179.04",
+      "indonesian": "Ia mengucapkan kata sendiri itu dan pergi ke depan ruang tersebut. Anak-anak perempuan berpenampilan indah menjadi berpakaian sederhana, dua tiga orang keluar ke beranda, tetapi melihat Kaoru mereka bersembunyi ke dalam seolah merasa segan. Kaoru membandingkan dengan ruang serambi yang baru dilihatnya dan berpikir inilah pemandangan tempat biasa. Ketika ia berdeham di dekat ruang sudut selatan, seorang dayang yang agak berumur keluar.",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "「人知れず好意を持っている者ですなどと申せば、それはだれも言うことだとお聞きになるでしょうし、またそうした若い人たちの口真似をすることも私にはできません。それよりも言葉でない実質的な御用に立つことはないかと捜しております」",
+      "id": "GNJ-179.05",
+      "indonesian": "“Jika saya berkata saya adalah orang yang diam-diam menaruh simpati dan sebagainya, Anda akan mendengar itu sebagai hal yang dikatakan siapa pun, dan meniru ucapan orang muda seperti itu pun tidak dapat saya lakukan. Lebih dari itu saya mencari apakah ada keperluan nyata bukan kata-kata yang dapat saya bantu.”",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "と言うと、その女は女王にも取り次がず、賢がって、",
+      "id": "GNJ-179.06",
+      "indonesian": "Ketika ia berkata demikian, perempuan itu tidak meneruskan kepada sang Ratu, berlagak pandai, dan berkata,",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "「思いがけぬお身の上におなりあそばしましたことにつきましても、宮様がどんなにいろいろなお望みを姫君の将来にかけておいでになりましたかと思われまして、悲しゅうございます。いつも御親切に仰せくださいまして、お宮仕えにおいでになりました御非難のお言葉なども、ごもっともだと女王様は言っておいでになることでございますよ」",
+      "id": "GNJ-179.07",
+      "indonesian": "“Mengenai menjadi kedudukan yang tak terduga pun, terpikir betapa sang Pangeran menggantungkan berbagai harapan pada masa depan sang Putri, dan itu menyedihkan. Anda selalu berkata dengan baik hati, dan kata-kata celaan karena beliau datang mengabdi di istana pun sang Ratu berkata memang masuk akal.”",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "こんなことを言う。並み並みの家の娘などのように聞こえることもはばからず言う女であるといやな気のした薫は、",
+      "id": "GNJ-179.08",
+      "indonesian": "Ia mengucapkan hal seperti itu. Kaoru merasa tidak enak terhadap perempuan yang berkata tanpa segan terdengar seperti anak perempuan keluarga biasa, lalu berkata,",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "「もとから血族であるためというようなことでなしに、好意を持つ男として、何かの御用をお命じくだすったらうれしいだろうと思います。うとうとしくお取り次ぎでお話などをしてくださるだけでは私も尽くしたいことがお尽くしできない」",
+      "id": "GNJ-179.09",
+      "indonesian": "“Bukan karena sejak awal kami kerabat sedarah dan sebagainya, melainkan sebagai lelaki yang menaruh simpati, saya berpikir akan gembira jika Anda memerintahkan keperluan apa pun. Hanya berbicara melalui perantara secara renggang dan sebagainya, saya tidak dapat mengabdikan hal yang ingin saya abdikan.”",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "と言った。そうであったというふうに女房たちは思い、姫君を引き動かすばかりにしたはずであったから、",
+      "id": "GNJ-179.10",
+      "indonesian": "Demikian ia berkata. Para dayang berpikir memang begitu, dan pasti telah membuat sang Putri tergerak, sehingga terdengar suara,",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "「松も昔の（たれをかも知る人にせん高砂の）と申すような孤立のたよりなさの思われます私を、血族の者とお認めくださいましておっしゃってくださいますあなたは頼もしい方に思われます」",
+      "id": "GNJ-179.11",
+      "indonesian": "“Saya yang merasa kesepian tak berdaya seperti dikatakan pinus pun masa lalu—siapa yang akan kujadikan orang yang kukenal, pinus Takasago—Anda yang mengakui saya sebagai kerabat sedarah dan berkata demikian terasa sebagai orang yang dapat diandalkan.”",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "取り次ぎの者に言うというふうにでもなしに、こういう声は若々しく愛嬌があって優しい味があった。ただの女房としてであればよい感じに受け取れたであろうが、今の身になっては、すぐに人に逢ってこれだけの言葉もみずから発しなければならぬものと思うようになったかと考えるとこの人を飽き足らぬものに薫は思われた。容貌も必ず艶な人であろうと思い、見たい心も覚えたが、この人がまた宮のお心を乱す原因になることであろうと思われ、絶対の信用の持てない人は相手にしたくない気にもなった。この人こそは最上の家庭に生まれ、大事がられて育った、典型的な姫君というのに不足のない人で、他に幾人もない身の上だったのであるが、自分として頼もしい女性と思われぬのはどうしたことであろう、僧のような父宮に育てられ、都を離れた山里で大人になった人が姉女王にもせよ中の君にもせよ、皆完全な貴女になっていたではないか、このはかない性情の人、軽々しい人と今の心からは軽侮の念で見られる人も、こうしたわずかな接触で覚えさせた感じは悪いものでなかった、と薫は八の宮の姫君たちのことばかりがなつかしまれるのであった。",
+      "id": "GNJ-179.12",
+      "indonesian": "Bukan dalam bentuk berkata kepada perantara, suara seperti ini muda, penuh pesona, dan mempunyai rasa lembut. Jika hanya sebagai dayang biasa, itu akan diterima sebagai kesan baik, tetapi memikirkan bahwa dalam kedudukan sekarang ia menjadi berpikir harus segera menemui orang dan mengucapkan kata-kata sebanyak ini sendiri, Kaoru merasa orang ini kurang memuaskan. Penampilannya pun pasti orang yang memikat, dan ia merasa ingin melihat, tetapi berpikir orang ini pula akan menjadi sebab yang mengacaukan hati sang Pangeran, dan merasa tidak ingin berhadapan dengan orang yang tidak dapat dipercaya mutlak. Orang inilah yang lahir di keluarga terbaik, dibesarkan dengan disayangi, tidak kurang sebagai putri teladan, dan kedudukannya tidak ada duanya, tetapi mengapa bagi dirinya ia tidak terasa sebagai perempuan yang dapat diandalkan? Orang yang dibesarkan ayah seperti biksu dan menjadi dewasa di desa gunung jauh dari ibu kota, baik kakak Ratu maupun Nakanokimi, bukankah semuanya menjadi perempuan bangsawan sempurna? Orang yang sifatnya rapuh dan ringan ini, yang dari hati sekarang dipandang dengan rasa meremehkan, kesan yang dibuatnya melalui kontak sekecil ini pun tidak buruk; demikian Kaoru hanya merindukan para putri Pangeran Hachi.",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "宇治の姫君たちとはどれもこれも恨めしい結果に終わったのであったとつくづくと思い続けていた夕方に、はかない姿でかげろう蜻蛉の飛びちがうのを見て、",
+      "id": "GNJ-179.13",
+      "indonesian": "Pada sore hari ketika ia terus berpikir sungguh-sungguh bahwa dengan para putri Uji semuanya berakhir dengan hasil yang menyebalkan, ia melihat capung terbang bersilangan dalam sosok yang rapuh, lalu berkata sendiri seperti biasa,",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "ありと見て手にはとられず見ればまた行くへもしらず消えしかげろふ",
+      "id": "GNJ-179.14",
+      "indonesian": "Terlihat ada, tetapi tak dapat diambil dengan tangan; ketika dilihat lagi, entah ke mana perginya, capung yang lenyap.",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "「あはれともうしともいはじかげろふのあるかなきかに消ゆる世なれば」と例のように独言を言っていた。",
+      "id": "GNJ-179.15",
+      "indonesian": "“Aku tidak akan berkata kasihan atau menyebalkan, karena dunia ini lenyap ada atau tiada seperti capung.” Demikian ia berkata sendiri seperti biasa.",
+      "section": "54 Kagerō (54 蜻蛉)"
+    },
+    {
+      "english": "ほど近き法の御山をたのみたる女郎花",
+      "id": "GNJ-179.16",
+      "indonesian": "Ominaeshi yang mengandalkan gunung ajaran yang dekat",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "かと見ゆるなりけれ （晶子）",
+      "id": "GNJ-179.17",
+      "indonesian": "tampak seperti itu. (Akiko)",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "そのころ比叡の横川に某僧都といって人格の高い僧があった。八十を越えた母と五十くらいの妹を持っていた。この親子の尼君が昔かけた願果たしに大和の初瀬へ参詣した。僧都は親しくてよい弟子としている阿闍梨を付き添わせてやったのであって、仏像、経巻の供養を初瀬では行なわせた。そのほかにも功徳のことを多くして帰る途中の奈良坂という山越えをしたころから大尼君のほうが病気になった。このままで京へまで伴ってはどんなことになろうもしれぬと、一行の人々は心配して宇治の知った人の家へ一日とまって静養させることにしたが、容体が悪くなっていくようであったから横川へしらせの使いを出した。僧都は今年じゅう山から降りないことを心に誓っていたのであったが、老いた母を旅中で死なせることになってはならぬと胸を騒がせてすぐに宇治へ来た。",
+      "id": "GNJ-179.18",
+      "indonesian": "Pada masa itu di Yokawa, Hiei, ada seorang biksu agung bernama Sozu tertentu yang kepribadiannya tinggi. Ia mempunyai ibu berusia lebih dari delapan puluh dan adik perempuan sekitar lima puluh. Ibu dan anak biarawati ini pergi berziarah ke Hase di Yamato untuk memenuhi nazar yang dahulu mereka buat. Sang Sozu menyertakan ajari yang dekat dan menjadi murid baik, dan di Hase menyuruh mengadakan persembahan arca Buddha dan gulungan sutra. Selain itu mereka melakukan banyak perbuatan pahala, dan sejak melintasi gunung bernama Narazaka dalam perjalanan pulang, biarawati tua jatuh sakit. Orang-orang rombongan khawatir apa yang akan terjadi jika membawanya sampai ibu kota dalam keadaan ini, dan memutuskan menginap sehari di rumah kenalan di Uji untuk membiarkannya beristirahat, tetapi keadaannya tampaknya memburuk, sehingga mereka mengirim utusan kabar ke Yokawa. Sang Sozu telah bersumpah dalam hati tahun ini tidak turun gunung, tetapi dadanya berdebar berpikir tidak boleh membiarkan ibu tua mati dalam perjalanan, dan segera datang ke Uji.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "ほかから見ればもう惜しまれる年齢でもない尼君であるが、孝心深い僧都は自身もし、また弟子の中の祈祷の効験をよく現わす僧などにも命じていたこの客室での騒ぎを家主は聞き、その人は御嶽参詣のために精進潔斎をしているころであったため、高齢の人が大病になっていてはいつ死穢の家になるかもしれぬと不安がり、迷惑そうに蔭で言っているのを聞き、道理なことであると気の毒に思われたし、またその家は狭く、座敷もきたないため、もう京へ伴ってもよいほどに病人はなっていたが、陰陽道の神のために方角がふさがり、尼君たちの住居のほうへは帰って行かれぬので、お亡れになった朱雀院の御領で、宇治の院という所はこの近くにあるはずだと僧都は思い出し、その院守を知っていたこの人は、一、二日宿泊をさせてほしいと頼みにやると、ちょうど昨日初瀬へ家族といっしょに行ったと言い、貧相な番人の翁を使いは伴って帰って来た。",
+      "id": "GNJ-179.19",
+      "indonesian": "Dari pandangan luar biarawati itu bukan lagi usia yang disayangkan, tetapi Sozu yang sangat berbakti sendiri dan memerintahkan pula biksu di antara murid yang doanya sering menampakkan khasiat; pemilik rumah mendengar keributan di kamar tamu ini, dan karena orang itu sedang berpantang menyucikan diri untuk ziarah Mitake, ia gelisah bahwa bila orang lanjut usia sakit berat, rumah kapan pun dapat menjadi rumah tercemar kematian, dan berkata di balik bayangan dengan tampang terganggu; sang Sozu mendengarnya, merasa kasihan karena itu masuk akal, dan rumah itu sempit serta ruangnya kotor, sehingga pasien sudah menjadi cukup baik untuk dibawa ke ibu kota, tetapi karena arah tertutup oleh dewa Onmyodo, mereka tidak dapat pulang ke arah kediaman para biarawati; ia teringat tanah milik mendiang Kaisar Suzaku-in, tempat bernama Uji-in pasti ada di dekat sini, dan orang ini mengenal penjaga istana itu, sehingga menyuruh pergi meminta menginap satu dua hari; penjaga itu katanya kemarin pergi ke Hase bersama keluarga, dan utusan kembali membawa kakek penjaga yang miskin.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「おいでになるのでございましたらがらっとしております寝殿をお使いになるほかはございませんでしょう。初瀬や奈良へおいでになる方はいつもそこへお泊まりになります」",
+      "id": "GNJ-179.20",
+      "indonesian": "“Jika Anda datang, tidak ada selain memakai shinden yang kosong melompong. Orang yang pergi ke Hase atau Nara selalu menginap di sana.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と翁は言った。",
+      "id": "GNJ-179.21",
+      "indonesian": "Demikian kata kakek itu.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「それでけっこうだ。官有の邸だけれどほかの人もいなくて気楽だろうから」",
+      "id": "GNJ-179.22",
+      "indonesian": "“Itu cukup. Meski kediaman milik pemerintah, tidak ada orang lain sehingga santai.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "僧都はこう言って、また弟子を検分に出した。番人の翁はこうした旅人を迎えるのに馴れていて、短時間に簡単な設備を済ませて迎えに来た。僧都は尼君たちよりも先に行った。非常に荒れていて恐ろしい気のする所であると僧都はあたりをながめて、",
+      "id": "GNJ-179.23",
+      "indonesian": "Sang Sozu berkata demikian dan menyuruh murid lagi pergi memeriksa. Kakek penjaga terbiasa menyambut pengembara seperti ini, dalam waktu singkat menyelesaikan perlengkapan sederhana dan datang menjemput. Sang Sozu pergi mendahului para biarawati. Ia memandang sekeliling dan berpikir tempat ini sangat rusak dan menakutkan, lalu berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「坊様たち、お経を読め」",
+      "id": "GNJ-179.24",
+      "indonesian": "“Para biksu, bacalah sutra.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "などと言っていた。初瀬へついて行った阿闍梨と、もう一人同じほどの僧が何を懸念したのか、下級僧にふさわしく強い恰好をした一人に炬火を持たせて、人もはいって来ぬ所になっている庭の後ろのほうを見まわりに行った。森かと見えるほど繁った大木の下の所を、気味の悪い場所であると思ってながめていると、そこに白いものの拡がっているのが目にはいった。あれは何であろうと立ちどまって炬火を明るくさせて見ると、それはすわった人の姿であった。",
+      "id": "GNJ-179.25",
+      "indonesian": "Ia mengucapkan hal seperti itu. Ajari yang ikut ke Hase dan seorang biksu lain yang setara, entah mengkhawatirkan apa, menyuruh seorang yang berpenampilan kuat sesuai biksu rendahan memegang obor, dan pergi berkeliling melihat arah belakang taman yang menjadi tempat orang pun tidak masuk. Ketika memandang tempat di bawah pohon besar yang rimbun sampai tampak seperti hutan dan berpikir itu tempat yang menyeramkan, sesuatu yang putih membentang masuk ke mata. Apa gerangan itu, mereka berhenti dan menyuruh obor diterangkan lalu melihat; itu sosok orang yang duduk.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「狐が化けているのだろうか。不届な、正体を見あらわしてやろう」",
+      "id": "GNJ-179.26",
+      "indonesian": "“Apakah rubah menyamar? Kurang ajar, akan kusingkapkan wujud aslinya.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言った一人の阿闍梨は少し白い物へ近づきかけた。",
+      "id": "GNJ-179.27",
+      "indonesian": "Seorang ajari yang berkata demikian sedikit hendak mendekati benda putih itu.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「およしなさい。悪いものですよ」",
+      "id": "GNJ-179.28",
+      "indonesian": "“Hentikan. Itu hal buruk.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "もう一人の阿闍梨はこう言ってとめながら、変化を退ける指の印を組んでいるのであったが、さすがにそのほうを見入っていた。髪の毛がさかだってしまうほどの恐怖の覚えられることでありながら、炬火を持った僧は無思慮に大胆さを見せ、近くへ行ってよく見ると、それは長くつやつやとした髪を持ち、大きい木の根の荒々しいのへ寄ってひどく泣いている女なのであった。",
+      "id": "GNJ-179.29",
+      "indonesian": "Ajari lain berkata demikian sambil menahan dan membentuk mudra jari penolak perubahan, tetapi tetap memandang ke arah itu. Meski ketakutan sampai rambut berdiri, biksu pemegang obor menunjukkan keberanian tanpa pikir, pergi dekat dan melihat baik-baik; itu perempuan yang mempunyai rambut panjang berkilau, bersandar pada akar pohon besar yang kasar, dan menangis hebat.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「珍しいことですね。僧都様のお目にかけたい気がします」",
+      "id": "GNJ-179.30",
+      "indonesian": "“Aneh ya. Saya merasa ingin memperlihatkannya kepada Sozu.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「そう、不思議千万なことだ」",
+      "id": "GNJ-179.31",
+      "indonesian": "“Ya, sungguh sangat misterius.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言い、一人の阿闍梨は師へ報告に行った。",
+      "id": "GNJ-179.32",
+      "indonesian": "Dengan berkata demikian, seorang ajari pergi melapor kepada guru.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「狐が人に化けることは昔から聞いているが、まだ自分は見たことがない」",
+      "id": "GNJ-179.33",
+      "indonesian": "“Rubah menyamar menjadi manusia sejak dahulu kudengar, tetapi aku belum pernah melihatnya.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こう言いながら僧都は庭へおりて来た。",
+      "id": "GNJ-179.34",
+      "indonesian": "Sambil berkata demikian sang Sozu turun ke taman.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "尼君たちがこちらへ移って来る用意に召使の男女がいろいろの物を運び込む騒ぎの済んだあとで、ただ四、五人だけがまた庭の怪しい物を見に出たが、さっき見たのと少しも変わっていない。怪しくてそのまま次の刻に移るまでもながめていた。",
+      "id": "GNJ-179.35",
+      "indonesian": "Setelah keributan pelayan laki-laki dan perempuan membawa masuk berbagai benda untuk persiapan para biarawati pindah ke sini selesai, hanya empat lima orang lagi keluar melihat benda misterius di taman, tetapi tidak berubah sedikit pun dari yang tadi dilihat. Karena misterius, mereka memandangnya sampai beralih ke jam berikutnya begitu saja.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「早く夜が明けてしまえばいい。人か何かよく見きわめよう」",
+      "id": "GNJ-179.36",
+      "indonesian": "“Semoga malam cepat terang. Akan kulihat baik-baik manusia atau apa.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言い、心で真言の頌を読み、印を作っていたが、そのために明らかになったか、僧都は、",
+      "id": "GNJ-179.37",
+      "indonesian": "Dengan berkata demikian ia membaca pujian mantra dalam hati dan membuat mudra, tetapi apakah karena itu menjadi jelas, sang Sozu berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「これは人だ。決して怪しいものではない。そばへ寄って聞いてみるがよい。死んではいない。あるいはまた死んだ者を捨てたのが蘇生したのかもしれぬ」",
+      "id": "GNJ-179.38",
+      "indonesian": "“Ini manusia. Sama sekali bukan benda misterius. Mendekatlah dan tanyakan. Ia tidak mati. Atau mungkin orang mati yang dibuang hidup kembali.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言った。",
+      "id": "GNJ-179.39",
+      "indonesian": "Demikian ia berkata.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「そんなことはないでしょう。この院の中へ死人を人の捨てたりすることはできないことでございます。真実の人間でございましても、狐とか木精とかいうものが誘拐してつれて来たのでしょう。かわいそうなことでございます。そうした魔物の住む所なのでございましょう」",
+      "id": "GNJ-179.40",
+      "indonesian": "“Tidak mungkin begitu. Ke dalam istana ini orang tidak dapat membuang mayat. Sekalipun manusia sungguhan, rubah atau roh pohon dan sebagainya pasti menculik dan membawanya datang. Kasihan. Ini pasti tempat tinggal iblis seperti itu.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と一人の阿闍梨は言い、番人の翁を呼ぼうとすると山響の答えるのも無気味であった。翁は変な恰好をし、顔をつき出すふうにして出て来た。",
+      "id": "GNJ-179.41",
+      "indonesian": "Seorang ajari berkata demikian dan hendak memanggil kakek penjaga, tetapi gema gunung yang menjawab pun menyeramkan. Kakek keluar dengan penampilan aneh dan cara menjulurkan wajah.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「ここに若い女の方が住んでおられるのですか。こんなことが起こっているが」",
+      "id": "GNJ-179.42",
+      "indonesian": "“Apakah di sini tinggal perempuan muda? Hal seperti ini terjadi.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言って、見ると、",
+      "id": "GNJ-179.43",
+      "indonesian": "Ketika berkata demikian dan melihat, kakek menjawab,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「狐の業ですよ。この木の下でときどき奇態なことをして見せます。一昨年の秋もここに住んでおります人の子供の二歳になりますのを取って来てここへ捨ててありましたが、私どもは馴れていまして格別驚きもしませんじゃった」",
+      "id": "GNJ-179.44",
+      "indonesian": "“Itu perbuatan rubah. Di bawah pohon ini kadang ia melakukan hal aneh dan memperlihatkannya. Musim gugur tahun sebelum lalu pun anak orang yang tinggal di sini, yang berusia dua tahun, diambil dan dibuang di sini, tetapi kami terbiasa dan tidak terlalu terkejut.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「その子供は死んでしまったのか」",
+      "id": "GNJ-179.45",
+      "indonesian": "“Apakah anak itu mati?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「いいえ、生き返りました。狐はそうした人騒がせはしますが無力なものでさあ」",
+      "id": "GNJ-179.46",
+      "indonesian": "“Tidak, hidup kembali. Rubah memang membuat orang ribut seperti itu, tetapi tidak berdaya.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "なんでもなく思うらしい。",
+      "id": "GNJ-179.47",
+      "indonesian": "Ia tampaknya menganggapnya bukan apa-apa.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「夜ふけに召し上がりましたもののにおいを嗅いで出て来たのでしょう」",
+      "id": "GNJ-179.48",
+      "indonesian": "“Ia pasti mencium bau makanan yang dimakan larut malam dan keluar.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「ではそんなものの仕事かもしれん。まあとっくと見るがいい」",
+      "id": "GNJ-179.49",
+      "indonesian": "“Kalau begitu mungkin pekerjaan benda seperti itu. Coba lihat baik-baik.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "僧都は弟子たちにこう命じた。初めから怖気を見せなかった僧がそばへ寄って行った。",
+      "id": "GNJ-179.50",
+      "indonesian": "Sang Sozu memerintahkan murid-muridnya demikian. Biksu yang sejak awal tidak memperlihatkan ketakutan mendekat ke sisi sosok itu.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「幽鬼か、神か、狐か、木精か、高僧のおいでになる前で正体を隠すことはできないはずだ、名を言ってごらん、名を」",
+      "id": "GNJ-179.51",
+      "indonesian": "“Hantu, dewa, rubah, atau roh pohon, di hadapan biksu agung yang datang kau pasti tidak dapat menyembunyikan wujud asli; sebutkan namamu, namamu.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言って着物の端を手で引くと、その者は顔を襟に引き入れてますます泣く。",
+      "id": "GNJ-179.52",
+      "indonesian": "Dengan berkata demikian ia menarik ujung pakaian dengan tangan; sosok itu memasukkan wajah ke kerah dan semakin menangis.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「聞き分けのない幽鬼だ。顔を隠そうたって隠せるか」",
+      "id": "GNJ-179.53",
+      "indonesian": "“Hantu yang tidak mengerti. Sekalipun hendak menyembunyikan wajah, dapatkah tersembunyi?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こう言いながら顔を見ようとするのであったが、心では昔話にあるような目も鼻もない女鬼かもしれぬと恐ろしいのを、勇敢さを人に知らせたい欲望から、着物を引いて脱がせようとすると、その者はうつ伏しになって、声もたつほど泣く。何にもせよこんな不思議な現われは世にないことであるから、どうなるかを最後まで見ようと皆の思っているうちに雨になり、次第に強い降りになってきそうであった。",
+      "id": "GNJ-179.54",
+      "indonesian": "Sambil berkata demikian ia hendak melihat wajah, tetapi dalam hati takut mungkin itu iblis perempuan tanpa mata dan hidung seperti dalam cerita lama; karena keinginan memperlihatkan keberanian kepada orang, ketika ia menarik pakaian dan hendak menanggalkannya, sosok itu tengkurap dan menangis sampai suara terdengar. Bagaimanapun penampakan misterius seperti ini tidak ada di dunia, sehingga ketika semua berpikir akan melihat sampai akhir apa yang terjadi, hujan turun dan tampaknya akan menjadi hujan deras berangsur-angsur.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「このまま置けば死にましょう。垣根の所へまででも出しましょう」",
+      "id": "GNJ-179.55",
+      "indonesian": "“Jika dibiarkan begini ia akan mati. Keluarkan sampai tempat pagar saja.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と一人が言う。",
+      "id": "GNJ-179.56",
+      "indonesian": "Demikian kata seorang.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「真の人間の姿だ。人間の命のそこなわれるのがわかっていながら捨てておくのは悲しいことだ。池の魚、山の鹿でも人に捕えられて死にかかっているのを助けないでおくのは非常に悲しいことなのだから、人間の命は短いものなのだからね、一日だって保てる命なら、それだけでも保たせないではならない。鬼か神に魅入られても、また人に置き捨てにされ、悪だくみなどでこうした目にあうことになった人でも、それは天命で死ぬのではない、横死をすることになるのだから、御仏は必ずお救いになるはずのものなのだ。生きうるか、どうかもう少し手当をして湯を飲ませなどもして試みてみよう。それでも死ねばしかたがないだけだ」",
+      "id": "GNJ-179.57",
+      "indonesian": "“Itu sosok manusia sungguhan. Mengetahui nyawa manusia rusak tetapi membuangnya adalah hal menyedihkan. Bahkan ikan kolam dan rusa gunung, bila ditangkap orang dan hampir mati, tidak menolongnya adalah hal sangat menyedihkan, apalagi nyawa manusia pendek; jika nyawa dapat dipertahankan sehari saja, sebanyak itu pun harus dipertahankan. Sekalipun dirasuki iblis atau dewa, atau dibuang orang dan karena tipu muslihat jahat mengalami hal seperti ini, itu bukan mati karena takdir langit, melainkan mati tidak wajar, sehingga Buddha pasti akan menyelamatkannya. Dapat hidup atau tidak, mari coba rawat sedikit lagi dan beri minum air panas dan sebagainya. Jika tetap mati, apa boleh buat.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と僧都は言い、その強がりの僧に抱かせて家の中へ運ばせるのを、弟子たちの中に、",
+      "id": "GNJ-179.58",
+      "indonesian": "Sang Sozu berkata demikian dan menyuruh biksu sok berani itu menggendong dan membawanya masuk rumah; di antara murid ada yang mengecam,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「よけいなことだがなあ。重い病人のおられる所へ、えたいの知れないものをつれて行くのでは穢れが生じて結果はおもしろくないことになるがなあ」",
+      "id": "GNJ-179.59",
+      "indonesian": "“Hal yang tidak perlu. Membawa benda yang tidak diketahui asal-usulnya ke tempat orang sakit berat, kekotoran akan timbul dan hasilnya tidak menyenangkan.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と非難する者もあった。また、",
+      "id": "GNJ-179.60",
+      "indonesian": "Ada pula yang berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「変化のものであるにせよ、みすみすまだ生きている人をこんな大雨に打たせて死なせてしまうのはあわれむべきことだから」",
+      "id": "GNJ-179.61",
+      "indonesian": "“Sekalipun benda perubahan, membiarkan orang yang jelas masih hidup dipukul hujan deras seperti ini sampai mati adalah hal yang patut dikasihani.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こう言う者もあった。下の者は物をおおぎょうに言いふらすものであるからと思い、あまり人の寄って来ない陰のほうの座敷へ拾った人を寝させた。",
+      "id": "GNJ-179.62",
+      "indonesian": "Dengan berkata demikian. Karena berpikir orang bawahan membesar-besarkan dan menyebarkan hal, mereka menidurkan orang yang dipungut itu di ruang sisi bayangan yang tidak banyak didatangi orang.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "尼君たちの車が着き、大尼君がおろされる時に苦しがると言って皆は騒いだ。",
+      "id": "GNJ-179.63",
+      "indonesian": "Kereta para biarawati tiba, dan ketika biarawati tua diturunkan, semua ribut berkata ia menderita.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "少し静まってから僧都は弟子に、",
+      "id": "GNJ-179.64",
+      "indonesian": "Setelah sedikit tenang, sang Sozu bertanya kepada murid,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「あの婦人はどうなったか」",
+      "id": "GNJ-179.65",
+      "indonesian": "“Bagaimana perempuan itu?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と問うた。",
+      "id": "GNJ-179.66",
+      "indonesian": "Demikian ia bertanya.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「なよなよとしていましてものも申しません。確かによみがえったとも思われません。何かに魂を取られている人なのでしょう」",
+      "id": "GNJ-179.67",
+      "indonesian": "“Ia lemah lunglai dan tidak berkata apa pun. Tampaknya tidak benar-benar hidup kembali. Ia pasti orang yang jiwanya diambil sesuatu.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こう答えているのを僧都の妹の尼君が聞いて、",
+      "id": "GNJ-179.68",
+      "indonesian": "Biarawati adik sang Sozu mendengar jawaban seperti itu, lalu bertanya,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「何でございますの」",
+      "id": "GNJ-179.69",
+      "indonesian": "“Apa itu?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と尋ねた。こんなことがあったのだと僧都は語り、",
+      "id": "GNJ-179.70",
+      "indonesian": "Demikian ia bertanya. Sang Sozu menceritakan hal seperti ini terjadi, lalu berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「自分は六十何年生きているがまだ見たこともないことにあった」",
+      "id": "GNJ-179.71",
+      "indonesian": "“Aku hidup enam puluh sekian tahun tetapi bertemu hal yang belum pernah kulihat.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言うのを聞いて、尼君は、",
+      "id": "GNJ-179.72",
+      "indonesian": "Mendengar ia berkata demikian, sang biarawati berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「まあ、私が初瀬でお籠りをしている時に見た夢があったのですよ。どんな人なのでしょう、ともかく見せてください」",
+      "id": "GNJ-179.73",
+      "indonesian": "“Aduh, ada mimpi yang kulihat ketika mengurung diri di Hase. Orang seperti apa gerangan, bagaimanapun perlihatkan kepadaku.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "泣きながら尼君は言うのであった。",
+      "id": "GNJ-179.74",
+      "indonesian": "Sambil menangis sang biarawati berkata demikian.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「すぐその遣戸の向こう側に置きましたよ。すぐ御覧なさい」",
+      "id": "GNJ-179.75",
+      "indonesian": "“Kutaruh tepat di seberang pintu geser itu. Segera lihatlah.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "兄の言葉を聞いて尼君は急いでそのほうへ行った。だれもそばにいず打ちやられてあった人は若くて美しく、白い綾の服一重ねを着て、紅の袴をはいていた。薫香のにおいがかんばしくついていてかぎりもなく気品が高い。自分の恋い悲しんでいる死んだ娘が帰って来たのであろうと尼君は言い、女房をやって自身の室へ抱き入れさせた。発見された場所がどんな無気味なものであったかを知らない女たちは、恐ろしいとも思わずそれをしたのである。生きているようでもないが、さすがに目をほのかにあけて見上げた時、",
+      "id": "GNJ-179.76",
+      "indonesian": "Mendengar kata kakaknya, sang biarawati bergegas pergi ke arah itu. Orang yang ditinggalkan tanpa siapa pun di sisinya muda dan cantik, mengenakan pakaian sutra bermotif putih satu lapis dan memakai hakama merah. Bau dupa melekat harum dan keanggunannya tak bertepi. Sang biarawati berkata putrinya yang mati dan ia rindukan serta sedihkan pasti telah kembali, menyuruh dayang menggendongnya masuk ke kamarnya sendiri. Para perempuan yang tidak tahu betapa menyeramkan tempat ditemukannya melakukan itu tanpa merasa takut. Ia tampaknya tidak hidup, tetapi ketika mata samar-samar dibuka dan menengadah, sang biarawati berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「何かおっしゃいよ。どんなことでこんなふうになっていらっしゃるのですか」",
+      "id": "GNJ-179.77",
+      "indonesian": "“Katakan sesuatu. Karena hal apa Anda menjadi seperti ini?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と尼君は言ってみたが、依然失心状態が続く。湯を持って来させて自身から口へ注ぎ入れなどするが、衰弱は加わっていくばかりと見えた。",
+      "id": "GNJ-179.78",
+      "indonesian": "Sang biarawati mencoba berkata demikian, tetapi keadaan pingsan tetap berlanjut. Ia menyuruh membawa air panas dan menuangkannya sendiri ke mulut dan sebagainya, tetapi kelemahan tampaknya hanya bertambah.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「この人を拾うことができて、そしてまた死なせてしまう悲しみを味わわなければならぬだろうか」",
+      "id": "GNJ-179.79",
+      "indonesian": "“Dapat memungut orang ini, lalu haruskah aku merasakan kesedihan membiarkannya mati lagi?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と尼君は言い、",
+      "id": "GNJ-179.80",
+      "indonesian": "Demikian kata sang biarawati, lalu berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「この人は死にそうですよ。加持をしてください」",
+      "id": "GNJ-179.81",
+      "indonesian": "“Orang ini tampaknya akan mati. Lakukanlah kaji.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と初瀬へ行った阿闍梨へ頼んだ。",
+      "id": "GNJ-179.82",
+      "indonesian": "Ia meminta kepada ajari yang pergi ke Hase.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「だからむだな世話焼きをされるものだと言ったことだった」",
+      "id": "GNJ-179.83",
+      "indonesian": "“Karena itu tadi kukatakan jangan melakukan perawatan yang sia-sia.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "この人はつぶやいたが、憑きもののために経を読んで祈っていた。僧都もそこへちょっと来て、",
+      "id": "GNJ-179.84",
+      "indonesian": "Orang ini bergumam, tetapi membaca sutra dan berdoa untuk benda yang merasuki. Sang Sozu pun datang sebentar ke sana dan berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「どうかね。何がこうさせたかをよく物怪を懲らして言わせるがよい」",
+      "id": "GNJ-179.85",
+      "indonesian": "“Bagaimana? Tegurlah baik-baik roh jahat dan buat ia mengatakan apa yang menyebabkan ini.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言っていたが、女は弱々しく今にも消えていく命のように見えた。",
+      "id": "GNJ-179.86",
+      "indonesian": "Ia berkata demikian, tetapi perempuan itu lemah dan tampak nyawanya akan lenyap sekarang juga.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「むずかしいらしい。思いがけぬ死穢に触れることになって、われわれはここから出られなくなるだろうし、身分のある人らしく思われるから、死んでもそのまま捨てることはならないだろう。困ったことにかかり合ったものだ」",
+      "id": "GNJ-179.87",
+      "indonesian": "“Tampaknya sulit. Kita akan menyentuh kekotoran kematian yang tak terduga dan tidak dapat keluar dari sini, dan karena ia tampak orang berkedudukan, sekalipun mati tidak boleh dibuang begitu saja. Kita terjerat hal yang merepotkan.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "弟子たちはこんなことを言っているのである。",
+      "id": "GNJ-179.88",
+      "indonesian": "Para murid mengucapkan hal seperti itu.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「まあ静かにしてください。人にこの人のことは言わないでくださいよ。めんどうが起こるといけませんから」",
+      "id": "GNJ-179.89",
+      "indonesian": "“Aduh, tenanglah. Jangan katakan tentang orang ini kepada orang lain. Jika keributan timbul, tidak baik.”",
+      "section": "55 Tenarai (55 手習)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-179.01",
+    "last_paragraph_id": "GNJ-179.89",
+    "paragraph_count": 89,
+    "sections": [
+      "54 Kagerō (54 蜻蛉)",
+      "55 Tenarai (55 手習)"
+    ]
+  },
+  "reflection_questions": [
+    "Mengapa Kaoru menganggap Miya no Kimi kurang memuaskan justru ketika ia berani berbicara untuk dirinya?",
+    "Apa makna sajak capung bagi hubungan Kaoru dengan para putri Uji dan bagi hidup manusia umumnya?",
+    "Bagaimana ucapan sang Sozu tentang nyawa sehari menantang ketakutan para murid pada kekotoran kematian?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-179",
+  "sort_order": 179,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Menunjukkan ambisi status dapat menyatu dengan hasrat dalam bayangan poligami Kaoru.",
+      "Mengungkap standar ganda terhadap perempuan yang diam dan perempuan yang berani menjawab.",
+      "Memberi lambang capung untuk kefanaan hidup, cinta, dan reputasi yang tak dapat digenggam.",
+      "Membedakan tanka Yosano Akiko dari matan Murasaki agar atribusi karya tetap jujur.",
+      "Memperlihatkan label gaib dapat membahayakan perempuan rentan yang membutuhkan pertolongan.",
+      "Menegaskan belas kasih praktis: nyawa sehari pun layak dipertahankan dan dirawat.",
+      "Mengajarkan pembaca menahan gosip bunuh diri ketika fakta bertahan hidup belum diketahui."
+    ],
+    "global_meaning": "Bagian akhir Kagero memperlihatkan Kaoru menutupi keluhannya dengan memetik wagon, lalu membayangkan nasib cemerlang jika ia memperoleh Putri Ippon sebagai istri bersama Nyoninomiya. Keinginan berpoligami dengan dua putri kekaisaran menunjukkan ambisi status yang menyatu dengan hasrat. Ia kemudian mengunjungi Miya no Kimi, menawarkan bantuan sebagai lelaki yang bersimpati, tetapi menilai perempuan itu kurang memuaskan karena berani berbicara sendiri melalui perantara. Penilaian itu memperlihatkan standar ganda: perempuan yang terlalu tertutup dirindukan, perempuan yang menjawab dianggap ringan. Kaoru kembali membandingkan semua perempuan dengan putri-putri Pangeran Hachi di Uji, yang justru berakhir menyebalkan baginya. Sajak capung yang terlihat tetapi tak dapat digenggam dan lenyap entah ke mana menjadi lambang kefanaan hubungan, reputasi, dan hidup. Bab Tenarai lalu berpindah kepada Sozu Yokawa, ibu tuanya yang sakit, dan adik biarawati yang pulang ziarah Hase. Mereka menginap di Uji-in yang rusak, tempat para biksu menemukan perempuan muda menangis di bawah pohon besar. Ketakutan pada rubah, roh pohon, dan kekotoran kematian bertabrakan dengan ajaran belas kasih sang Sozu yang memerintahkan perempuan itu dibawa masuk dan dirawat. Sang biarawati mengaitkannya dengan mimpi di Hase dan putrinya yang mati, lalu merawatnya. Unit berakhir dengan perempuan itu masih pingsan, para murid mengkhawatirkan kekotoran dan kesulitan, dan perintah membungkam kabar. Pembaca mengetahui perempuan itu Ukifune, sehingga dugaan bunuh diri sebelumnya dibalik menjadi kisah bertahan hidup yang rapuh. Perpindahan dari istana ke Uji-in yang rusak juga mengubah pusat perhatian cerita: dari laki-laki bangsawan yang menilai perempuan, kepada komunitas religius yang harus memutuskan apakah perempuan tak dikenal layak ditolong. Keputusan itu tidak bebas dari rasa takut, prasangka gaib, dan kepentingan menjaga kesucian, tetapi tetap membuka ruang hidup baru bagi Ukifune di luar jaringan Kaoru dan Niou. Karena itu unit ini menjadi jembatan penting menuju pemulihan dan pilihan hidupnya berikutnya.",
+    "misconceptions": "Kesalahpahaman yang harus dihindari ialah menganggap tanka kepala bab sebagai karya Murasaki, padahal itu karya Yosano Akiko. Perempuan di bawah pohon juga bukan rubah atau roh; ketakutan para biksu adalah pandangan zaman dan situasi gelap. Sang Sozu tidak membuktikan sebab gaib, melainkan memilih merawat manusia yang masih hidup. Pandangan tentang kekotoran kematian, karma, dan roh adalah pandangan tokoh serta zamannya, bukan ajaran proyek dan bukan panduan menghadapi krisis. Sang biarawati yang menganggap perempuan itu pengganti putrinya juga perlu dibaca dengan hati-hati, sebab kasih sayang yang lahir dari duka dapat berubah menjadi beban identitas bagi orang yang ditolong.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "女二の宮とともに一品の宮までも妻に得ていたならば",
+        "explanation": "Bayangan memperoleh Ippon sebagai istri bersama Nyoninomiya memperlihatkan hasrat Kaoru tidak berhenti pada satu perkawinan. Dua putri kekaisaran dibayangkan sebagai penanda nasib cemerlang, bukan sebagai pribadi dengan kehendak sendiri. Frasa ini membuka ambisi status dalam poligami istana Heian dan mengajak pembaca menilai ketimpangan kuasa yang membuat perempuan bangsawan pun dijadikan lambang keberuntungan laki-laki.",
+        "heading": "Bayangan memperoleh Ippon sebagai istri bersama Nyoninomiya memperlihatkan hasrat Kaoru tidak berhenti…"
+      },
+      {
+        "arabic_phrase": "すぐに人に逢ってこれだけの言葉もみずから発しなければならぬものと思うようになったか",
+        "explanation": "Kaoru meremehkan Miya no Kimi karena ia dianggap segera menemui orang dan mengucapkan kata-kata sendiri. Padahal keberanian berbicara lahir dari kedudukan rapuh setelah ayahnya wafat dan ia turun menjadi pelayan. Frasa ini menunjukkan standar ganda kesopanan perempuan: diam dianggap anggun, menjawab dianggap ringan, tanpa mempertimbangkan kebutuhan bertahan hidup yang memaksa perempuan itu bersuara.",
+        "heading": "Kaoru meremehkan Miya no Kimi karena ia dianggap segera menemui orang dan mengucapkan kata-kata sendiri."
+      },
+      {
+        "arabic_phrase": "ありと見て手にはとられず見ればまた行くへもしらず消えしかげろふ",
+        "explanation": "Sajak capung yang terlihat ada tetapi tak dapat diambil tangan dan lenyap entah ke mana memberi judul serta lambang Bab Kagero. Capung merangkum perempuan-perempuan Uji, reputasi, dan hidup yang tidak dapat digenggam Kaoru. Keindahan sajak ini tidak menghapus kritik terhadap cara Kaoru memperlakukan perempuan sebagai bayangan yang ingin dimiliki, lalu diratapi ketika hilang dari kendalinya.",
+        "heading": "Sajak capung yang terlihat ada tetapi tak dapat diambil tangan dan lenyap entah ke mana memberi judul…"
+      },
+      {
+        "arabic_phrase": "ほど近き法の御山をたのみたる女郎花",
+        "explanation": "Tanka kepala Bab Tenarai adalah karya penerjemah Yosano Akiko, ditandai Akiko, bukan matan Murasaki Shikibu. Citra ominaeshi yang mengandalkan gunung ajaran dekat mengantisipasi perempuan rapuh yang berlindung pada komunitas biarawati. Membedakan suara Yosano dari matan penting agar pembaca tidak menganggap tafsir penerjemah modern sebagai kata-kata pengarang abad ke-11.",
+        "heading": "Tanka kepala Bab Tenarai adalah karya penerjemah Yosano Akiko, ditandai Akiko, bukan matan Murasaki Shikibu."
+      },
+      {
+        "arabic_phrase": "狐が化けているのだろうか",
+        "explanation": "Pertanyaan apakah rubah menyamar memperlihatkan pandangan zaman yang menafsirkan perempuan tak dikenal di tempat sepi sebagai makhluk gaib. Ketakutan itu hampir membuat para biksu memperlakukannya kasar dan menarik pakaiannya. Frasa ini perlu dibaca kritis: label gaib dapat menjadi alasan kekerasan terhadap perempuan rentan, sedangkan belas kasih menuntut pengakuan kemanusiaannya terlebih dahulu.",
+        "heading": "Pertanyaan apakah rubah menyamar memperlihatkan pandangan zaman yang menafsirkan perempuan tak dikenal di…"
+      },
+      {
+        "arabic_phrase": "一日だって保てる命なら、それだけでも保たせないではならない",
+        "explanation": "Ucapan sang Sozu bahwa nyawa yang dapat dipertahankan sehari pun harus dipertahankan adalah poros etis unit ini. Ia menolak membuang perempuan itu karena takut kekotoran kematian atau roh jahat. Frasa ini menegaskan nilai hidup yang rapuh dan menjadi koreksi terhadap perhitungan reputasi istana sebelumnya, yang lebih sibuk membungkam skandal daripada menyelamatkan perempuan yang hilang.",
+        "heading": "Ucapan sang Sozu bahwa nyawa yang dapat dipertahankan sehari pun harus dipertahankan adalah poros etis…"
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Yosano Akiko, Shinshin'yaku Genji Monogatari (1939).",
+      "Ivan Morris, The World of the Shining Prince (1964)."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini mengajarkan untuk tidak menilai orang dari keberaniannya berbicara atau diamnya saja, karena keadaan hidup sangat memengaruhi cara seseorang melindungi diri. Ketika menemukan orang yang tampak putus asa atau tidak sadar, tindakan menolong dan mencari bantuan yang aman jauh lebih penting daripada merekam, menggosipkan, atau memberi label. Sajak capung juga mengingatkan waktu bersama orang terdekat rapuh, sehingga perhatian nyata hari ini lebih berharga daripada penyesalan sesudah kehilangan. Menolong tanpa memaksa orang membuka seluruh kisahnya adalah bentuk hormat yang penting."
+    ]
+  },
+  "title_id": "Unit 179 — Kagero–Tenarai — Capung yang Lenyap dan Perempuan di Bawah Pohon",
+  "title_original": "Genji Monogatari — Unit 179",
+  "toc_label": "Unit 179 — Kagero–Tenarai — Capung yang Lenyap dan Perempuan di Bawah Pohon",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan Indonesia baru dari Jepang modern Yosano Akiko, bukan langsung dari bahasa Jepang klasik abad ke-11 dan bukan dari terjemahan Inggris Waley, Seidensticker, atau Tyler. Tanka kepala Bab 55 karya Yosano Akiko dibedakan dari matan Murasaki. Sajak capung dan kutipan sajak Takasago diterjemahkan maknanya. Nama memakai ejaan Hepburn tanpa makron. Kolasi cetakan fisik belum dilakukan."
+  ]
+}

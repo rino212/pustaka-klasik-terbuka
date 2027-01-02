@@ -1,0 +1,475 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 180 — Tenarai — Ukifune Sadar dan Meminta Menjadi Biarawati: 55 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-180.01–GNJ-180.55); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-180-done",
+  "glossary": [
+    {
+      "definition": "Desa di Sakamoto, kaki Gunung Hiei, tempat rumah para biarawati.",
+      "term": "Ono"
+    },
+    {
+      "definition": "Kawasan kuil di Gunung Hiei tempat sang Sozu mengurung diri.",
+      "term": "Yokawa"
+    },
+    {
+      "definition": "Roh atau makhluk gaib yang dalam pandangan zaman dapat merasuki dan menyakiti manusia.",
+      "term": "mononoke"
+    },
+    {
+      "definition": "Lima aturan dasar umat Buddha awam yang diterima Ukifune, belum pentahbisan biarawati penuh.",
+      "term": "lima sila"
+    },
+    {
+      "definition": "Bodhisattwa belas kasih yang diyakini melindungi Ukifune dan memberi sang biarawati mimpi.",
+      "term": "Kannon"
+    },
+    {
+      "definition": "Pintu berengsel di sisi bangunan istana atau vila.",
+      "term": "tsumado"
+    },
+    {
+      "definition": "Tokoh kisah bambu yang ditemukan kakek, dipakai sebagai perbandingan penemuan Ukifune.",
+      "term": "Putri Kaguya"
+    }
+  ],
+  "id": "tale-of-genji-unit-180",
+  "id_number": 180,
+  "intro": "Unit ini melanjutkan Bab 55 Tenarai dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari bahasa Jepang klasik dan bukan dari terjemahan Inggris. Ukifune yang dikira bunuh diri ternyata hidup, dirawat biarawati di Ono, dan meminta menjadi biarawati. Keinginan mati, duka, pandangan zaman tentang roh perasuk, karma, dan kekotoran kematian dibaca kritis dan penuh empati, bukan romantisasi, bukan ajaran proyek, dan bukan panduan menyakiti diri. Bila pembaca mengalami pikiran menyakiti diri, carilah bantuan orang tepercaya atau layanan darurat setempat segera.",
+  "kicker_label": "Unit 180 — Tenarai — Ukifune Sadar dan Meminta Menjadi Biarawati",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 180 — Tenarai — Ukifune Sadar dan Meminta Menjadi Biarawati. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 180 — Tenarai — Ukifune Sadar dan Meminta Menjadi Biarawati",
+  "number": 180,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-180",
+  "paragraphs": [
+    {
+      "english": "と口固めをしておいて、尼君は親の病よりもこの人をどんなにしても生かせたいということで夢中になり、親身の者のようにじっと添っていた。知らない人であったが、容貌が非常に美しい人であったから、このまま死なせたくないと惜しんで、どの女房も皆よく世話をした。さすがにときどきは目をあけて見上げなどするが、いつも涙を流しているのを見て、",
+      "id": "GNJ-180.01",
+      "indonesian": "Setelah membungkam mulut mereka demikian, sang biarawati, lebih daripada penyakit ibunya, menjadi tergila-gila ingin bagaimanapun menghidupkan orang ini dan terus melekat seperti kerabat sendiri. Meski orang tak dikenal, karena penampilannya sangat cantik, semua dayang merasa sayang jika membiarkannya mati begitu saja dan merawatnya baik-baik. Kadang ia membuka mata dan menengadah, tetapi melihat ia selalu meneteskan air mata, sang biarawati berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「まあ悲しい。私の恋しい死んだ子の代わりに仏様が私の所へ導いて来てくだすった方だと思って私は喜んでますのに、このままになってはかえって以前にました物思いをする私になるでしょう。宿縁があればこそこうして出逢うことになったあなたと私に違いないのですよ。なんとか少しでもものをお言いなさいよ」",
+      "id": "GNJ-180.02",
+      "indonesian": "“Aduh, sedihnya. Saya gembira menganggap Anda orang yang Buddha tuntun ke tempat saya sebagai pengganti anak saya yang mati dan saya rindukan, tetapi jika tetap seperti ini, saya justru akan menjadi orang yang merenung melebihi sebelumnya. Pasti karena ada hubungan nasib, Anda dan saya bertemu seperti ini. Katakanlah sesuatu walau sedikit.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こう長々と言われたあとで、やっと、",
+      "id": "GNJ-180.03",
+      "indonesian": "Setelah dikatakan panjang lebar demikian, akhirnya pasien berkata dengan suara rendah,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「生きることができましても、私はもうこの世にいらない人間でございます。人に見せないでこの川へ落としてしまってください」",
+      "id": "GNJ-180.04",
+      "indonesian": "“Sekalipun dapat hidup, saya sudah menjadi manusia yang tidak diperlukan di dunia ini. Jangan perlihatkan kepada orang, jatuhkan saja saya ke sungai ini.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "低い声で病人は言った。何にもせよ珍しくものを言いだしたことをうれしく尼君は思った。",
+      "id": "GNJ-180.05",
+      "indonesian": "Demikian pasien berkata dengan suara rendah. Bagaimanapun, sang biarawati gembira karena ia mulai berkata, hal yang langka.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「悲しいことを、まあどうしてそんなことをお言いになりますの、どうしてそんな所に来ておいでになったの」",
+      "id": "GNJ-180.06",
+      "indonesian": "“Hal yang menyedihkan, aduh mengapa Anda berkata seperti itu, mengapa Anda datang ke tempat seperti itu?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と尋ねても、もうそれきり何も言わなかった。身体にひょっと傷でもできているのではないかと思って調べてみたが、疵らしい疵もなく、ただ美しいばかりであったから、心は驚きに満たされ、さらに悲しみを覚え、実際兄の弟子たちの言うように、変化のものであってしばらく人の心を乱そうがためにこんな姿で現われたのではないかと疑われもした。",
+      "id": "GNJ-180.07",
+      "indonesian": "Ketika ditanya demikian pun, ia tidak berkata apa pun lagi sesudah itu. Sang biarawati memeriksa apakah mungkin ada luka di tubuh, tetapi tidak ada luka yang tampak seperti luka, hanya cantik saja, sehingga hatinya dipenuhi keheranan dan semakin merasakan kesedihan; sungguh, seperti kata murid-murid kakaknya, ia bahkan curiga orang ini benda perubahan yang muncul dalam sosok seperti ini untuk sementara mengacaukan hati orang.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "一行は二日ほどここに滞留していて、老尼と拾った若い貴女のために祈りをし、加持をする声が絶え間もなく聞こえていた。宇治の村の人で、僧都に以前仕えたことのあった男が、宇治の院に僧都が泊まっていると聞いて訪ねて来ていろいろと話をするのを聞いていると、",
+      "id": "GNJ-180.08",
+      "indonesian": "Rombongan tinggal di sini sekitar dua hari, dan suara berdoa serta melakukan kaji untuk biarawati tua dan perempuan bangsawan muda yang dipungut terdengar tanpa henti. Seorang lelaki desa Uji yang dahulu pernah mengabdi kepada sang Sozu mendengar Sozu menginap di Uji-in, datang berkunjung dan berbicara berbagai hal; ketika mendengarkannya, ia berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「以前の八の宮様の姫君で、右大将が通って来ておいでになった方が、たいした御病気でもなしににわかにお亡れになったといってこの辺では騒ぎになっております。そのお葬式のお手つだいに行ったりしたものですから昨日は伺うことができませんでした」",
+      "id": "GNJ-180.09",
+      "indonesian": "“Putri mendiang Pangeran Hachi yang dahulu, orang yang didatangi Jenderal Kanan, katanya tanpa penyakit berat tiba-tiba wafat dan daerah ini ribut. Karena saya pergi membantu pemakamannya dan sebagainya, kemarin saya tidak dapat berkunjung.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こんなことも言っている。そうした貴女の霊魂を鬼が奪って持って来たのがこの人ではあるまいかと思われた尼君は、今は目に見ているが跡形もなく消えてしまう人のように思われ、危うくも恐ろしくも拾った姫君を思った。女房らが、",
+      "id": "GNJ-180.10",
+      "indonesian": "Ia mengucapkan hal seperti ini pula. Sang biarawati berpikir jangan-jangan orang ini adalah jiwa perempuan bangsawan seperti itu yang dirampas iblis dan dibawa datang; ia merasa perempuan yang dipungut itu, meski sekarang terlihat mata, seperti orang yang akan lenyap tanpa bekas, dan menganggapnya berbahaya serta menakutkan. Para dayang berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「昨夜ここから見えた灯はそんな大きい野べ送りの灯とも見えなんだけれど」",
+      "id": "GNJ-180.11",
+      "indonesian": "“Cahaya yang terlihat dari sini tadi malam tidak tampak seperti cahaya pengantaran ke padang yang besar seperti itu.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言うと、",
+      "id": "GNJ-180.12",
+      "indonesian": "Ketika mereka berkata demikian, lelaki itu memberi penjelasan seperti ini,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「わざわざ簡単になすったのですよ」",
+      "id": "GNJ-180.13",
+      "indonesian": "“Mereka sengaja membuatnya sederhana.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こんな説明をした。死穢に触れた男であるから病人の家に近づかせてはならないと言い、立ち話をさせただけで追い返した。",
+      "id": "GNJ-180.14",
+      "indonesian": "Karena lelaki itu orang yang menyentuh kekotoran kematian, dikatakan ia tidak boleh didekatkan ke rumah pasien; hanya diajak bicara sambil berdiri lalu disuruh pulang.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「大将さんが八の宮の姫君を奥様にしていらっしゃったのは、お亡くなりになってもうだいぶ時がたっていることだのに、だれのことをいうのだろう。姫宮と結婚をしておいでになる方だから、そんな隠れた愛人などをお持ちになるはずもないことだし」",
+      "id": "GNJ-180.15",
+      "indonesian": "“Jenderal menjadikan Putri Pangeran Hachi sebagai istri, tetapi beliau sudah wafat dan waktu cukup lama berlalu, jadi siapa yang dimaksud? Karena beliau menikah dengan sang Putri, beliau pasti tidak mempunyai kekasih tersembunyi seperti itu.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "とも尼君は言っていた。",
+      "id": "GNJ-180.16",
+      "indonesian": "Demikian pula sang biarawati berkata.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "大尼君の病気は癒えてしまった。それに方角の障りもなくなったことであるから、こうした怪異めいたことを見る所に長くいるのはよろしくないといって、僧都の一行は帰ることになった。拾った貴女はまだ弱々しく見えた。途中が心配である、いたいたしいことであると女房たちは言い合っていた。二つの車の一台の僧都と大尼君の乗ったのにはその人に奉仕している尼が二人乗り、次の車には尼夫人が病の人を自身とともに乗せ、ほかに一人の女房を乗せて出た。車をやり通させずに所々でとめて病人に湯を飲ませたりした。比叡の坂本の小野という所にこの尼君たちの家はあった。そこへの道程は長かった。途中で休息する所を考えておけばよかったと言いながらも小野の家へ夜ふけになって帰り着いた。僧都は母を、尼君はこの知らぬ人を世話して皆抱きおろして休ませた。",
+      "id": "GNJ-180.17",
+      "indonesian": "Penyakit biarawati tua sembuh. Selain itu halangan arah pun sudah tidak ada, sehingga dikatakan tidak baik lama berada di tempat melihat hal seperti keanehan ini, dan rombongan sang Sozu memutuskan pulang. Perempuan bangsawan yang dipungut masih tampak lemah. Para dayang saling berkata perjalanan mengkhawatirkan dan menyedihkan. Pada satu dari dua kereta, yang dinaiki sang Sozu dan biarawati tua, naik dua biarawati yang melayani orang itu; pada kereta berikutnya, Nyonya biarawati menaikkan orang sakit bersama dirinya dan menaikkan seorang dayang lagi, lalu berangkat. Mereka tidak membiarkan kereta berjalan terus, berhenti di berbagai tempat dan memberi pasien minum air panas dan sebagainya. Rumah para biarawati ini berada di tempat bernama Ono, Sakamoto, Hiei. Jalan ke sana panjang. Sambil berkata seandainya memikirkan tempat beristirahat di tengah jalan, mereka tiba kembali di rumah Ono larut malam. Sang Sozu merawat ibunya, sang biarawati merawat orang tak dikenal ini, semuanya digendong turun dan dibiarkan beristirahat.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "老いた尼君はいつもすぐれた健康を持っているのではない上、遠い旅をしたあとであったから、その後しばらくはわずらっていたもののようやく快癒したふうの見えたために僧都は横川の寺へ帰った。身もとの知れない若い女の病人を伴って来たというようなことは僧としてよい噂にならぬことであったから、初めから知らぬ人には何も話さなかった。尼君もまた同行した人たちに口固めをしているのであって、もし捜しに来る人もあったならばと思うことがこの人を不安にしていた。どうしてあの田舎人ばかりのいる所にこの人がこぼされたように落ちていたのであろう、初瀬へでも参詣した人が途中で病気になったのを継母などという人が悪意で捨てさせたのであろうと、このごろではそんな想像をするようになった。河へ流してほしいと言った一言以外にまだ今まで何も言わないのであったからたよりなく思った。そのうち健康にさせて手もとで養うことにしたいと尼君は願っているのであるが、いつまでも寝たままで起き上がれそうにもなく、重態な様子でその人はいたから、このまま衰弱して死んでしまうのではなかろうかと思われはするものの無関心にはなれそうもなかった。初瀬で見た夢の話もして、宇治で初めから祈らせていた阿闍梨にも尼君はそっと祈祷をさせていた。それでもはかばかしくないことに気をもんで尼君は僧都の所へ手紙を書いた。",
+      "id": "GNJ-180.18",
+      "indonesian": "Biarawati tua tidak selalu mempunyai kesehatan unggul, ditambah sesudah perjalanan jauh, sehingga sesudah itu beberapa lama menderita, tetapi akhirnya tampak sembuh, karena itu sang Sozu kembali ke kuil Yokawa. Hal seperti membawa pulang pasien perempuan muda yang asal-usulnya tidak diketahui bukanlah gosip baik bagi seorang biksu, sehingga sejak awal ia tidak bercerita apa pun kepada orang tak dikenal. Sang biarawati pun membungkam mulut orang-orang yang ikut, dan pikiran bagaimana jika ada orang yang datang mencari membuat orang ini gelisah. Mengapa di tempat yang hanya ada orang desa itu orang ini terjatuh seperti tumpah? Barangkali orang yang berziarah ke Hase dan sebagainya jatuh sakit di tengah jalan lalu orang seperti ibu tiri dengan niat jahat menyuruh membuangnya; akhir-akhir ini ia mulai membayangkan seperti itu. Karena selain satu kata minta dialirkan ke sungai, sampai sekarang ia belum berkata apa pun, sang biarawati merasa tak berdaya. Ia berharap membuatnya sehat dan merawatnya di sisinya, tetapi orang itu terus tidur dan tampaknya tidak dapat bangun, berada dalam keadaan berat, sehingga terpikir jangan-jangan ia melemah dan mati begitu saja, namun sang biarawati tampaknya tidak dapat menjadi acuh tak acuh. Ia menceritakan mimpi yang dilihat di Hase dan diam-diam menyuruh ajari yang sejak awal disuruh berdoa di Uji melakukan doa pula. Meski begitu, gelisah karena tidak ada kemajuan, sang biarawati menulis surat ke tempat sang Sozu.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "ぜひ下山してくださいまして私の病人を助けてくださいまし。重態なようでしかも今日まで死なずにいることのできた人には、何かがきっと憑いていて禍いをしているものらしく思われます。私の仏のお兄様、京へまでお出になるのはよろしくないかもしれませんが、ここへまでおいでくださるだけのことはお籠りに障ることでもないではございませんか。",
+      "id": "GNJ-180.19",
+      "indonesian": "Tolong turun gunung dan selamatkan pasien saya. Ia tampaknya dalam keadaan berat, tetapi orang yang sampai hari ini dapat tidak mati pasti dirasuki sesuatu yang menimbulkan bencana. Kakak Buddha saya, pergi sampai ibu kota mungkin tidak baik, tetapi datang sampai sini saja bukankah tidak menghalangi pengurungan diri Anda?",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "などと、切な願いを言い続けたものであった。不思議なことである、今までまだ死なずにおられた人を、あの時うちやっておけばむろん死んだに違いない、前生の因縁があったからこそ、自分が見つけることにもなったのであろう、試みにどこまでも助けることに骨を折ってみよう、それでとめられない命であったなら、その人の業が尽きたのだとあきらめてしまおうと僧都は思って山をおりた。",
+      "id": "GNJ-180.20",
+      "indonesian": "Surat itu terus mengucapkan permohonan yang menyayat seperti itu. Sang Sozu berpikir hal misterius: orang yang sampai sekarang belum mati, jika saat itu ditinggalkan tentu pasti mati; karena ada sebab-akibat kehidupan lampau, ia sendiri menemukannya; cobalah bersusah payah menolongnya sampai mana pun, dan jika nyawa itu tidak dapat ditahan, pasrahlah bahwa karma orang itu telah habis; lalu ia turun gunung.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "うれしく思った尼君は僧都を拝みながら今までの経過を話した。",
+      "id": "GNJ-180.21",
+      "indonesian": "Sang biarawati yang gembira menyembah sang Sozu sambil menceritakan perjalanan sampai sekarang.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「こんなに長わずらいをする人というものはどこかしら病人らしい気味悪さが自然にでてくるものですが、そんなことはないのでございますよ。少しも衰えたふうはなくて、きれいで清らかなのですよ。そうした人ですから危篤にも見えながら生きられるのでしょうね」",
+      "id": "GNJ-180.22",
+      "indonesian": "“Orang yang lama menderita seperti ini biasanya secara alami mengeluarkan rasa menyeramkan seperti pasien di suatu tempat, tetapi hal seperti itu tidak ada. Ia tidak tampak melemah sedikit pun, cantik dan bersih. Karena orang seperti itu, meski tampak kritis ia dapat hidup, bukan?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "尼君は真心から病人を愛して泣く泣く言うのであった。",
+      "id": "GNJ-180.23",
+      "indonesian": "Sang biarawati mencintai pasien dengan tulus dan berkata sambil menangis.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「はじめ見た時から珍しい美貌の人だったね。どんなふうでいます」",
+      "id": "GNJ-180.24",
+      "indonesian": "“Sejak pertama melihat, ia orang berwajah sangat cantik yang langka. Bagaimana keadaannya?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言い、僧都は病室をのぞいた。",
+      "id": "GNJ-180.25",
+      "indonesian": "Dengan berkata demikian, sang Sozu mengintip kamar sakit.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「実際この人はすぐれた麗人だね。前生での功徳の報いでこうした容姿を得て生まれたのだろうが、また宿命の中にどんな障りがあってこんな目にあうことになったのだろう。何かほかから思いあたるような話を聞きましたか」",
+      "id": "GNJ-180.26",
+      "indonesian": "“Sungguh orang ini perempuan cantik yang unggul. Ia pasti lahir memperoleh penampilan seperti ini sebagai balasan pahala kehidupan lampau, tetapi halangan apa dalam nasibnya sehingga mengalami hal seperti ini? Apakah Anda mendengar cerita yang teringat dari tempat lain?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「少しもございません。そんなことを考える必要はないと思います。私へ初瀬の観音様がくだすった人ですもの」",
+      "id": "GNJ-180.27",
+      "indonesian": "“Tidak ada sedikit pun. Saya pikir tidak perlu memikirkan hal seperti itu. Ia orang yang Kannon Hase berikan kepada saya.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と尼君は言う。",
+      "id": "GNJ-180.28",
+      "indonesian": "Demikian kata sang biarawati.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「それにはそれの順序がありますよ。虚無から人の出てくるものではないからね」",
+      "id": "GNJ-180.29",
+      "indonesian": "“Untuk itu ada urutannya. Manusia tidak keluar dari ketiadaan.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "などと僧都は言い、不思議な女性のために修法を始めた。宮中からのお召しさえ辞退して山にこもっている自分が、だれとも知らぬ女のために自身で祈祷をしていることが評判になっては困ることであると僧都も思い、弟子たちも言って、修法の声を人に聞かすまいと隠すようにした。いろいろと非難がましく言う弟子たちに僧都は、",
+      "id": "GNJ-180.30",
+      "indonesian": "Sang Sozu mengucapkan hal seperti itu dan memulai ritual untuk perempuan misterius itu. Sang Sozu berpikir, dirinya yang menolak panggilan istana kekaisaran sekalipun dan mengurung diri di gunung, jika menjadi gosip bahwa ia sendiri berdoa untuk perempuan yang tidak diketahui siapa, itu merepotkan; para murid pun berkata demikian, dan mereka menyembunyikan agar suara ritual tidak terdengar orang. Kepada murid-murid yang berkata menyalahkan berbagai hal, sang Sozu berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「静かにするがよい。自分は無慚の僧で、御仏の戒めを知らず知らず破っていたことも多かったであろうが、女に関することだけではまだ人の譏りを受けず、みずから認める過失はなかった。年六十を過ぎた今になって世の非難を受けてもしかたのないことに関与するのも、前生からの約束事だろう」",
+      "id": "GNJ-180.31",
+      "indonesian": "“Tenanglah. Aku biksu tanpa malu dan pasti banyak tanpa sadar melanggar ajaran Buddha, tetapi hanya dalam hal perempuan aku belum menerima celaan orang dan tidak mempunyai kesalahan yang kuakui sendiri. Sekarang setelah berusia lebih dari enam puluh, terlibat dalam hal yang tidak apa-apa menerima celaan dunia pun pasti perjanjian dari kehidupan lampau.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言った。",
+      "id": "GNJ-180.32",
+      "indonesian": "Demikian ia berkata.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「悪口好きな人たちに悪く解釈され、評判が立ちますればそれが根本の仏法の疵になることでございましょう」",
+      "id": "GNJ-180.33",
+      "indonesian": "“Jika ditafsirkan buruk oleh orang yang suka berkata jahat dan gosip berdiri, itu akan menjadi luka bagi ajaran Buddha yang mendasar.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "快く思っていない弟子はこんな答えをした。自分のする修法の間に効験のない場合にはと非常な決心までもして夜明けまで続けた加持のあとで、他の人に物怪を移し、どんなものがこうまで人を苦しめるかと話をさせるため、弟子の阿闍梨がとりどりにまた加持をした。そうしていると先月以来少しも現われて来なかった物怪が法に懲らされてものを言いだした。",
+      "id": "GNJ-180.34",
+      "indonesian": "Murid yang tidak merasa senang memberi jawaban seperti ini. Sang Sozu bahkan membuat tekad luar biasa bagaimana jika selama ritualnya tidak ada khasiat, dan sesudah kaji yang dilanjutkan sampai fajar, untuk memindahkan roh jahat kepada orang lain dan membuatnya bercerita benda apa yang menyiksa orang sampai seperti ini, para ajari murid bergantian melakukan kaji lagi. Ketika melakukan itu, roh jahat yang sejak bulan lalu tidak muncul sedikit pun, ditegur oleh ajaran, mulai berkata.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「自分はここへまで来て、こんなに懲らされるはずの者ではない。生きている時にはよく仏の勤めをした僧であったが、少しの憾みをこの世に遺したために、成仏ができずさまよい歩くうちに、美しい人の幾人もいる所へ住みつくことになり、一人は死なせてしまったが、この人は自身から人生を恨んで、どうしても死にたいということを夜昼言っていたから、自分の近づくのに都合がよくて、暗い晩に一人でいたのを取って来たのだ。けれども観音がいろいろにして守っておられるため、とうとうこの僧都に負けてしまった。もう帰る」",
+      "id": "GNJ-180.35",
+      "indonesian": "“Aku bukan orang yang seharusnya datang sampai sini dan ditegur seperti ini. Ketika hidup aku biksu yang sering melakukan tugas Buddha, tetapi karena meninggalkan sedikit dendam di dunia ini, tidak dapat menjadi Buddha dan berjalan mengembara; aku menetap di tempat banyak orang cantik, seorang telah kubuat mati, tetapi orang ini sendiri membenci hidup dan siang malam berkata bagaimanapun ingin mati, sehingga mudah bagiku mendekat; pada malam gelap ia seorang diri dan kubawa datang. Namun karena Kannon melindunginya dengan berbagai cara, akhirnya aku kalah dari Sozu ini. Aku pulang sekarang.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "叫ぶようにこれは言われたのである。",
+      "id": "GNJ-180.36",
+      "indonesian": "Hal ini dikatakan seperti berteriak.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「そう言う者はだれか」",
+      "id": "GNJ-180.37",
+      "indonesian": "“Siapa yang berkata demikian?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と問うたが、移してあった人が単純な者でわきまえの少なかったせいか、それをつまびらかに言うことをなしえなかった。",
+      "id": "GNJ-180.38",
+      "indonesian": "Ketika ditanya demikian, karena orang yang dipindahkan roh itu orang sederhana dan sedikit pengetahuannya, ia tidak dapat mengatakannya dengan rinci.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "浮舟の姫君はこの時気分が癒り、意識が少し確かになって見まわすと、一人として知った顔はなく、皆老いた僧、顔のゆがんだ尼たちだけであったから、未知の国へ来た気がして非常に悲しくなった。以前のことを思い出そうとするが、どこに住んでいたとも、何という人で自分があったかということすらしかと記憶から呼び出すことができないのであった。ただ自分は入水する決心をして身を投げに行ったということが意識に上ってきた。そしてどこへ来たのであろうとしいて過去を思い出してみると、生きていることがもう堪えがたく悲しいことに思われて、家の人の寝たあとで妻戸をあけて外へ出てみると、風が強く吹いていて川波の音響も荒かったため、一人であることが恐ろしくなり、前後も考えて見ず縁側から足を下へおろしたが、どちらへ向いて行ってよいかもわからず、今さら家の中へ帰って行くこともできず、気強く自殺を思い立ちながら、人に見つけられるような恥にあうよりは鬼でも何でも自分を食べて死なせてほしいと口で言いながらそのままじっと縁側によりかかっていた所へ、きれいな男が出て来て、「さあおいでなさい私の所へ」と言い、抱いて行く気のしたのを、宮様と申した方がされることと自分は思ったが、そのまま失心したもののようであった。",
+      "id": "GNJ-180.39",
+      "indonesian": "Putri Ukifune saat ini perasaannya sembuh, kesadarannya sedikit pasti, dan ketika memandang sekeliling, tidak ada seorang pun wajah yang dikenal, hanya biksu tua dan biarawati berwajah menyimpang semuanya, sehingga ia merasa datang ke negeri tak dikenal dan sangat sedih. Ia mencoba mengingat hal sebelumnya, tetapi di mana ia tinggal, bahkan orang bernama apa dirinya, tidak dapat dipanggil dengan pasti dari ingatan. Hanya kesadaran bahwa ia bertekad masuk air dan pergi melemparkan diri naik ke permukaan. Lalu ketika memaksa mengingat masa lalu ke mana ia datang, hidup terasa sudah tak tertahankan sedihnya; sesudah orang rumah tidur ia membuka pintu tsumado dan keluar, angin bertiup kuat dan bunyi gelombang sungai pun kasar, sehingga menjadi takut seorang diri; tanpa memikirkan sebelum sesudah ia menurunkan kaki dari beranda ke bawah, tetapi tidak tahu harus pergi menghadap ke mana, dan sekarang tidak dapat kembali masuk rumah; sambil bertekad kuat bunuh diri, ia berkata dengan mulut lebih baik iblis atau apa pun memakannya dan membuatnya mati daripada mengalami malu ditemukan orang, dan tetap bersandar di beranda; ke sana lelaki cantik keluar dan berkata, “Ayo datanglah ke tempatku,” dan terasa menggendongnya pergi; ia mengira itu hal yang dilakukan sosok yang disebut Pangeran, tetapi tampaknya ia pingsan begitu saja.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "知らぬ所へ自分をすわらせてその男は消えてしまったのを見て、自分はこんなことになって、目的とした自殺も遂げられなかったと思い、ひどく泣いていたと思うがそれからのことは何も記憶にない。今人々の語っているのを聞くとそれから多くの日がたったようである。どんなに醜態を人の前にさらした自分で、どんなに知らぬ人の介抱を受けてきたのかと思うと恥ずかしく、そしてしまいには今のように蘇生をしてしまったのであると思われるのが残念で、かえって失心状態であった今日までは意識してではなくものもときどきは食べてきた浮舟の姫君であったが、今は少しの湯さえ飲もうとしない。",
+      "id": "GNJ-180.40",
+      "indonesian": "Melihat lelaki itu mendudukkannya di tempat tak dikenal lalu lenyap, ia berpikir dirinya menjadi seperti ini dan bunuh diri yang menjadi tujuan pun tidak tercapai, lalu menangis hebat, tetapi sesudah itu tidak ada ingatan apa pun. Mendengar orang-orang sekarang bercerita, tampaknya banyak hari telah berlalu sejak itu. Memikirkan betapa memalukan dirinya memperlihatkan keadaan di hadapan orang dan betapa ia menerima perawatan orang tak dikenal, ia merasa malu, dan akhirnya menyesal tampaknya hidup kembali seperti sekarang; sebaliknya sampai hari ini ketika dalam keadaan pingsan, bukan dengan sadar ia kadang makan sesuatu, tetapi Putri Ukifune sekarang tidak mau minum sedikit air panas pun.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「どうしてそんなにたよりないふうをばかりお見せになりますか。もうずっと発熱することもなくなって、病苦はあなたから去ったように見えるのを私は喜んでいますのに」",
+      "id": "GNJ-180.41",
+      "indonesian": "“Mengapa Anda hanya memperlihatkan keadaan tak berdaya seperti itu? Saya gembira melihat Anda sudah lama tidak demam dan penderitaan penyakit tampaknya pergi dari Anda.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "こう言って、尼夫人という緊張した看病人がそばを離れず世話をしていた。他の女房たちも惜しい美貌の浮舟の君の恢復を祈って皆真心を尽くして世話をした。浮舟の心では今もどうかして死にたいと願うのであったが、あのあぶない時にすら助かった人の命であったから、望んでいる死は近寄って来ず、恢復のほうへこの人は運ばれていった。ようやく頭を上げることができるようになり、食事もするようになったころにかえって重い病中よりも顔の痩せが見えてきた。この人の命を取りとめえたことがうれしく、そのうち健康体になるであろうと尼君は喜んでいるのに、",
+      "id": "GNJ-180.42",
+      "indonesian": "Dengan berkata demikian, perawat tegang bernama Nyonya biarawati tidak meninggalkan sisinya dan merawat. Dayang lain pun berdoa untuk pemulihan Ukifune yang wajah cantiknya sayang dan semuanya merawat dengan tulus. Dalam hati Ukifune sekarang pun berharap bagaimanapun ingin mati, tetapi karena nyawanya adalah nyawa orang yang bahkan pada saat berbahaya itu tertolong, kematian yang diharapkan tidak mendekat, dan orang ini dibawa ke arah pemulihan. Ketika akhirnya dapat mengangkat kepala dan mulai makan, sebaliknya daripada masa sakit berat, wajahnya tampak kurus. Sang biarawati gembira dapat menyelamatkan nyawa orang ini dan berpikir lambat laun ia akan menjadi tubuh sehat, tetapi Ukifune berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「尼にしてくださいませ、そうなってしまえば生きてもよいという気になれるでしょうから」",
+      "id": "GNJ-180.43",
+      "indonesian": "“Jadikan saya biarawati, karena jika menjadi demikian saya akan merasa boleh hidup.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言い、浮舟は出家を望んだ。",
+      "id": "GNJ-180.44",
+      "indonesian": "Dengan berkata demikian, Ukifune mengharapkan meninggalkan keduniawian.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「いたいたしいあなたをどうしてそんなことにされますか」",
+      "id": "GNJ-180.45",
+      "indonesian": "“Anda yang menyedihkan, mengapa dijadikan hal seperti itu?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と尼君は言い、頭の頂の髪少しを切り、五戒だけを受けさせた。それだけで安心はできないのであるが、賢しげにしいてそれを実現させてくれとも言えなかった。山の僧都は、",
+      "id": "GNJ-180.46",
+      "indonesian": "Sang biarawati berkata demikian, memotong sedikit rambut di puncak kepala, dan menyuruhnya menerima lima sila saja. Hanya dengan itu ia tidak dapat tenang, tetapi tidak dapat berkata dengan pandai memaksa mewujudkannya. Sozu gunung berkata,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「もう大丈夫です。このくらいのところで快癒を御仏におすがりすることはやめたらいいでしょう」",
+      "id": "GNJ-180.47",
+      "indonesian": "“Sudah tidak apa-apa. Pada tingkat seperti ini sebaiknya berhenti mengandalkan Buddha untuk kesembuhan.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と言い残して寺へ帰った。",
+      "id": "GNJ-180.48",
+      "indonesian": "Ia meninggalkan kata itu dan kembali ke kuil.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "予期もせぬ夢のような人が現われたものであるというように尼君は恢復期の浮舟を喜んで、しいて勧めて起こし、髪を自身で梳いてやった。長い病中打ちやられてあった髪であるが、はなはだしくは乱れていないで、まもなく縺れもほぐれて梳きおろされてしまうと、つやつやと光沢が出てきれいに見えた。「百年に一とせ足らぬ九十九髪」というような人たちの中へ、目もくらむような美しい天女が降って来たように見えるのも、跡なくかき消される姿ではないかという危うさを尼君に覚えさせることになった。",
+      "id": "GNJ-180.49",
+      "indonesian": "Seolah orang seperti mimpi yang tak terduga muncul, sang biarawati bergembira atas Ukifune masa pemulihan, memaksa menganjurkan bangun, dan menyisir rambutnya sendiri. Rambut yang selama sakit panjang ditinggalkan tidak terlalu kacau, dan segera kusut terurai dan disisir turun, kilau berkilau keluar dan tampak cantik. Di tengah orang-orang seperti “sembilan puluh sembilan rambut kurang satu tahun dari seratus tahun”, tampak bidadari cantik yang membuat mata silau turun, dan itu membuat sang biarawati merasakan bahaya bahwa sosok itu mungkin lenyap tanpa bekas.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「なぜあなたに人情がわからないのでしょう。私がどんなにあなたを愛しているかしれないのに、物隠しをしてばかりおいでになりますね。どこの何という家の方で、なぜ宇治というような所へ来ておいでになりましたの」",
+      "id": "GNJ-180.50",
+      "indonesian": "“Mengapa Anda tidak mengerti perasaan manusia? Padahal saya sangat mencintai Anda, Anda hanya menyembunyikan hal. Anda orang dari rumah apa di mana, dan mengapa datang ke tempat seperti Uji?”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "尼君から熱心に聞かれて浮舟の姫君は恥ずかしく思った。",
+      "id": "GNJ-180.51",
+      "indonesian": "Ketika ditanya dengan tekun oleh sang biarawati, Putri Ukifune merasa malu.",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「重くわずらっておりましたうちに皆忘れてしまったのでしょうか、どんなふうにどこにいたかを少しも覚えていないのですよ。ただね、私は夕方ごとに庭へ近い所に出て寂しい景色をながめていたらしゅうございます。そんな時に近くにあった大木の蔭から人が出て来まして私をつれて行ったという気がします。それ以外のことは自分ながらも、だれであるかも思い出されないのですよ」",
+      "id": "GNJ-180.52",
+      "indonesian": "“Selama menderita berat mungkin saya melupakan semuanya; bagaimana dan di mana saya berada sedikit pun tidak saya ingat. Hanya, saya tampaknya setiap sore keluar ke tempat dekat taman dan memandang pemandangan sepi. Pada saat seperti itu orang keluar dari bayangan pohon besar di dekat dan terasa membawa saya pergi. Selain itu, bahkan siapa diri saya tidak dapat saya ingat.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と姫君は可憐なふうで言い、",
+      "id": "GNJ-180.53",
+      "indonesian": "Sang Putri berkata dengan cara menggemaskan, lalu menyampaikan sambil menangis,",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "「私がまだ生きているということをだれにも知られたくないと思います。それを人が知ってしまっては悲しゅうございます」",
+      "id": "GNJ-180.54",
+      "indonesian": "“Saya berpikir tidak ingin diketahui siapa pun bahwa saya masih hidup. Jika orang mengetahuinya, saya sedih.”",
+      "section": "55 Tenarai (55 手習)"
+    },
+    {
+      "english": "と告げて泣いた。あまり聞かれるのが苦しいふうであったから尼君はそれ以上を尋ねようとしなかった。かぐや姫を竹の中に見つけた翁よりも貴重な発見をしたように思われるこの人は、どんな隙から消えていくかもしれぬということが不安に思われてならぬ尼夫人であった。この家の人も貴族であった。若いほうの尼君は高級官吏の妻であったが、良人に死に別れたあとで、一人よりない娘を大事に育てていて、よい公達を婿にすることができ、その世話を楽しんでしていたのであるが、娘は病になって死んだ。それを非常に悲しみ尼になってこの山里へ移って来たのである。忘れる時もなく恋しい娘の形見とも思うことのできる人を見つけたいとつれづれなあまりに願っていた人が、意外な、容貌も様子も死んだ子にまさった姫君を拾いえたのであったから、現実のことともこれを思うことができず、変わりなしにこの幸福の続いていくかどうかをあやぶみながらもうれしく思っている尼君であった。年はいっているがきれいで、品がよく、身のとりなしにも気高いところがあった。ここは浮舟のいた宇治の山荘よりは水の音も静かで優しかった。庭の作りも雅味があって、木の姿が皆よく、前の植え込みの灌木や草も上手に作られてあった。",
+      "id": "GNJ-180.55",
+      "indonesian": "Karena tampaknya menderita ditanya terlalu banyak, sang biarawati tidak mencoba bertanya lebih dari itu. Orang ini yang terasa melakukan penemuan lebih berharga daripada kakek yang menemukan Putri Kaguya di dalam bambu, Nyonya biarawati gelisah tak tertahankan bahwa ia mungkin lenyap dari celah mana pun. Orang rumah ini pun bangsawan. Biarawati yang lebih muda adalah istri pejabat tinggi, tetapi sesudah berpisah mati dengan suami, membesarkan dengan sayang anak perempuan satu-satunya, dapat menjadikan bangsawan baik menantu, dan bergembira merawatnya, tetapi anak itu sakit dan mati. Sangat sedih karenanya, ia menjadi biarawati dan pindah ke desa gunung ini. Orang yang karena terlalu sepi berharap menemukan orang yang dapat dianggap kenang-kenangan anak yang dirindukan tanpa saat lupa, dapat memungut Putri yang tak terduga, penampilan dan keadaannya melebihi anak yang mati, sehingga tidak dapat menganggap ini hal nyata, dan sambil meragukan apakah kebahagiaan ini berlanjut tanpa berubah, sang biarawati gembira. Meski berumur, ia cantik, anggun, dan cara membawa diri pun mempunyai hal mulia. Di sini bunyi air lebih tenang dan lembut daripada vila gunung Uji tempat Ukifune berada. Pembuatan taman pun mempunyai rasa anggun, bentuk pohon semuanya baik, dan semak serta rumput tanaman depan dibuat dengan pandai.",
+      "section": "55 Tenarai (55 手習)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-180.01",
+    "last_paragraph_id": "GNJ-180.55",
+    "paragraph_count": 55,
+    "sections": [
+      "55 Tenarai (55 手習)"
+    ]
+  },
+  "reflection_questions": [
+    "Bagaimana kasih sang biarawati menyelamatkan Ukifune sekaligus membebaninya sebagai pengganti putri yang mati?",
+    "Mengapa kerahasiaan keberadaan Ukifune penting bagi keselamatan dan kendali dirinya?",
+    "Apa arti permintaan menjadi biarawati bagi Ukifune, dan mengapa jawaban lima sila belum memuaskannya?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-180",
+  "sort_order": 180,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Memperlihatkan perawatan tulus dapat menyelamatkan nyawa meski identitas pasien belum diketahui.",
+      "Mengajarkan empati terhadap keinginan mati tanpa meromantisasi atau menuruti permintaan berbahaya.",
+      "Menunjukkan duka perawat dapat memberi kasih sekaligus beban identitas pengganti.",
+      "Mengungkap tekanan gosip terhadap biksu yang merawat pasien perempuan.",
+      "Menjelaskan permintaan menjadi biarawati sebagai pencarian identitas dan kendali hidup baru.",
+      "Menegaskan privasi dan kerahasiaan lokasi penting bagi penyintas yang menghindari bahaya.",
+      "Memberi gambaran pemulihan yang bertahap: tubuh membaik sebelum batin merasa aman."
+    ],
+    "global_meaning": "Sang biarawati merawat perempuan tak dikenal itu seperti pengganti putrinya yang mati dan mengaitkan pertemuan mereka dengan hubungan nasib. Ucapan pertama Ukifune justru permintaan agar ia dibuang ke sungai tanpa diperlihatkan kepada orang, tanda keputusasaan dan rasa malu yang dalam. Kabar dari lelaki desa Uji tentang putri Pangeran Hachi yang tiba-tiba wafat membuat para biarawati mengira perempuan itu jiwa yang dirampas iblis, tetapi mereka tetap membawanya ke Ono di Sakamoto, Hiei, dengan kereta, berhenti memberi air panas, dan membungkam kabar demi reputasi sang Sozu maupun keselamatan pasien. Karena keadaan Ukifune tidak membaik, sang biarawati menulis surat memohon kakaknya turun gunung. Sang Sozu melakukan ritual tersembunyi meski murid-murid khawatir gosip merusak ajaran Buddha; roh yang berbicara melalui perantara mengaku biksu yang gagal menjadi Buddha karena dendam dan membawa Ukifune ketika ia ingin mati. Sesudah itu kesadaran Ukifune kembali. Ia mengingat malam ia keluar rumah, takut di tepi sungai, dan merasa digendong lelaki cantik yang dikiranya Niou, lalu pingsan. Ia malu dirawat orang tak dikenal dan menyesal hidup kembali, menolak minum, tetapi tubuhnya berangsur pulih. Permintaannya menjadi biarawati hanya dijawab pemotongan sedikit rambut dan lima sila. Ia menolak membuka identitas dan memohon keberadaannya dirahasiakan. Unit ini memperlihatkan pemulihan yang tidak lurus: tubuh membaik, tetapi keinginan menghilang dan kebutuhan mengendalikan siapa yang tahu tentang dirinya tetap kuat. Rumah Ono yang taman dan bunyi airnya lebih tenang daripada vila Uji memberi latar pemulihan yang berbeda: Ukifune tidak lagi berada di tempat ia diawasi Kaoru atau didatangi Niou, melainkan di komunitas perempuan tua yang merawatnya tanpa menuntut penjelasan lengkap. Ketenangan itu belum berarti bebas sepenuhnya, karena sang biarawati tetap ingin mengetahui asal-usulnya dan melihatnya sebagai pengganti anak, tetapi jarak dari ibu kota membuka kemungkinan identitas baru yang tidak ditentukan oleh persaingan dua bangsawan.",
+    "misconceptions": "Jangan menganggap roh perasuk sebagai penjelasan tunggal yang membebaskan manusia dari tanggung jawab; pengakuan roh adalah pandangan zaman dalam cerita dan tidak menghapus peran Kaoru, Niou, serta struktur istana yang membuat Ukifune putus asa. Jangan pula menganggap pemotongan sedikit rambut berarti Ukifune telah resmi menjadi biarawati penuh, karena teks hanya menyebut lima sila. Karma dan hubungan nasib adalah pandangan tokoh, bukan ajaran proyek dan bukan alasan menyalahkan korban. Pembaca juga tidak boleh menyimpulkan Ukifune telah pulih hanya karena dapat makan dan mengangkat kepala; teks menunjukkan keinginan mati dan rasa malu masih menyertai perbaikan tubuhnya. Menghormati proses itu berarti tidak memaksa kesimpulan cepat tentang masa depannya.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "私の恋しい死んだ子の代わりに仏様が私の所へ導いて来てくだすった方",
+        "explanation": "Sang biarawati menganggap Ukifune orang yang Buddha tuntun sebagai pengganti anaknya yang mati. Kasih sayang itu menyelamatkan, tetapi juga membebani Ukifune dengan identitas pengganti. Frasa ini mengajak pembaca membedakan perawatan tulus dari kebutuhan perawat mengisi dukanya sendiri, karena orang yang ditolong tetap berhak menjadi dirinya, bukan kenang-kenangan orang lain.",
+        "heading": "Sang biarawati menganggap Ukifune orang yang Buddha tuntun sebagai pengganti anaknya yang mati."
+      },
+      {
+        "arabic_phrase": "人に見せないでこの川へ落としてしまってください",
+        "explanation": "Permintaan Ukifune agar tidak diperlihatkan kepada orang dan dijatuhkan ke sungai menunjukkan keputusasaan serta rasa malu yang ekstrem. Teks mempertahankannya sebagai tanda penderitaan, bukan sebagai pilihan yang diromantisasi. Pembaca modern perlu menanggapinya dengan empati dan dukungan keselamatan: orang yang mengucapkan keinginan mati membutuhkan pendampingan, bukan dituruti atau dijadikan bahan gosip.",
+        "heading": "Permintaan Ukifune agar tidak diperlihatkan kepada orang dan dijatuhkan ke sungai menunjukkan keputusasaan…"
+      },
+      {
+        "arabic_phrase": "前生の因縁があったからこそ、自分が見つけることにもなったのであろう",
+        "explanation": "Sang Sozu menafsirkan penemuan Ukifune sebagai sebab-akibat kehidupan lampau. Pandangan karma ini adalah pandangan tokoh dan zamannya, yang mendorongnya menolong sampai tuntas. Frasa ini menunjukkan keyakinan religius dapat menjadi motivasi belas kasih, tetapi tidak boleh dipakai menyalahkan korban atas penderitaan yang dialaminya atau menganggap kekerasan sebagai takdir yang pantas.",
+        "heading": "Sang Sozu menafsirkan penemuan Ukifune sebagai sebab-akibat kehidupan lampau."
+      },
+      {
+        "arabic_phrase": "女に関することだけではまだ人の譏りを受けず",
+        "explanation": "Sang Sozu membela diri bahwa hanya dalam hal perempuan ia belum menerima celaan orang. Ucapan ini memperlihatkan tekanan reputasi bahkan pada biksu tua yang menolong pasien perempuan. Frasa tersebut mengungkap standar kesucian dan gosip yang membuat perawatan lintas jenis kelamin dicurigai, padahal kebutuhan medis dan kemanusiaan seharusnya menjadi pertimbangan utama.",
+        "heading": "Sang Sozu membela diri bahwa hanya dalam hal perempuan ia belum menerima celaan orang."
+      },
+      {
+        "arabic_phrase": "尼にしてくださいませ、そうなってしまえば生きてもよいという気になれるでしょうから",
+        "explanation": "Permintaan menjadi biarawati adalah cara Ukifune membayangkan hidup yang dapat diterima sesudah kehancuran reputasi dan hubungan. Ia mencari identitas baru yang memutusnya dari Kaoru, Niou, dan dunia istana. Jawaban hanya memotong sedikit rambut dan memberi lima sila menunjukkan keinginannya belum sepenuhnya diakui, sehingga pemulihan batinnya masih bergantung pada pengakuan pilihan hidupnya sendiri.",
+        "heading": "Permintaan menjadi biarawati adalah cara Ukifune membayangkan hidup yang dapat diterima sesudah kehancuran…"
+      },
+      {
+        "arabic_phrase": "私がまだ生きているということをだれにも知られたくないと思います",
+        "explanation": "Keinginan agar tidak ada yang tahu ia masih hidup adalah inti kebutuhan Ukifune akan kendali dan keamanan. Kerahasiaan di sini bukan sekadar malu, melainkan perlindungan dari laki-laki dan jaringan istana yang sebelumnya menempatkannya dalam bahaya. Frasa ini mengajarkan penghormatan privasi penyintas: membuka identitas atau lokasi tanpa persetujuan dapat mengembalikan risiko yang sedang ia hindari.",
+        "heading": "Keinginan agar tidak ada yang tahu ia masih hidup adalah inti kebutuhan Ukifune akan kendali dan keamanan."
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Yosano Akiko, Shinshin'yaku Genji Monogatari (1939).",
+      "Norma Field, The Splendor of Longing in the Tale of Genji (1987)."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini menekankan pentingnya menanggapi ucapan ingin mati dengan serius: dengarkan tanpa menghakimi, jangan tinggalkan orang itu sendirian bila ada risiko segera, dan hubungi orang dewasa tepercaya, tenaga kesehatan, atau layanan darurat setempat. Menghormati privasi juga penting; jangan menyebarkan lokasi atau kisah seseorang yang sedang menghindar dari hubungan berbahaya. Dukungan yang aman memberi pilihan dan waktu, bukan memaksa bercerita. Pemulihan tidak harus berjalan lurus; hari yang lebih baik dan hari yang berat dapat bergantian, dan keduanya layak diterima tanpa penilaian."
+    ]
+  },
+  "title_id": "Unit 180 — Tenarai — Ukifune Sadar dan Meminta Menjadi Biarawati",
+  "title_original": "Genji Monogatari — Unit 180",
+  "toc_label": "Unit 180 — Tenarai — Ukifune Sadar dan Meminta Menjadi Biarawati",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan Indonesia baru dari Jepang modern Yosano Akiko, bukan langsung dari bahasa Jepang klasik abad ke-11 dan bukan dari terjemahan Inggris Waley, Seidensticker, atau Tyler. Ucapan keinginan mati, pengakuan roh perasuk, dan ingatan malam Ukifune dipertahankan apa adanya dengan pagar kritis dan empati dalam pengantar serta syarah. Nama memakai ejaan Hepburn tanpa makron. Kolasi cetakan fisik belum dilakukan."
+  ]
+}

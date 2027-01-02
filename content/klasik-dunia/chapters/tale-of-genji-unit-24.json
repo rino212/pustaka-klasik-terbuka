@@ -1,0 +1,562 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 24 — Akhir Momiji no Ga dan Awal Hana no En: Lelucon Ikat Pinggang, Fujitsubo Menjadi Chugu, dan Bulan Samar: 70 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-24.01–GNJ-24.70); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-24-done",
+  "glossary": [
+    {
+      "definition": "Pakaian resmi lelaki bangsawan Heian yang dipakai dalam kehidupan istana.",
+      "term": "noshi"
+    },
+    {
+      "definition": "Sekat lipat bergambar yang dipakai membagi ruangan.",
+      "term": "byobu"
+    },
+    {
+      "definition": "Permaisuri utama Kaisar, kedudukan yang diberikan kepada Fujitsubo.",
+      "term": "chugu"
+    },
+    {
+      "definition": "Balairung utama istana tempat perjamuan sakura diadakan.",
+      "term": "Shishinden"
+    },
+    {
+      "definition": "Tari gagaku musim semi yang ditarikan Genji pada perjamuan bunga.",
+      "term": "Shun'oden"
+    },
+    {
+      "definition": "Paviliun dan sebutan nyogo ibu Putra Mahkota yang bersaing dengan Fujitsubo.",
+      "term": "Kokiden"
+    }
+  ],
+  "id": "tale-of-genji-unit-24",
+  "id_number": 24,
+  "intro": "Unit ini menutup Momiji no Ga dan membuka Hana no En dalam terjemahan Indonesia baru dari Jepang modern Yosano Akiko, bukan Jepang klasik dan bukan Waley. Sajak kepala bab Hana no En adalah karya Yosano Akiko, ditandai namanya, bukan matan Murasaki. Hubungan istana, poligami, paksaan dan ketimpangan kuasa seksual ketika Genji menangkap perempuan tak dikenal di Kokiden, serta hubungan Genji-Fujitsubo dibaca kritis sebagai dunia abad ke-11, bukan romantisasi atau panduan.",
+  "kicker_label": "Unit 24 — Akhir Momiji no Ga dan Awal Hana no En: Lelucon Ikat Pinggang, Fujitsubo Menjadi Chugu, dan Bulan Samar",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 24 — Akhir Momiji no Ga dan Awal Hana no En: Lelucon Ikat Pinggang, Fujitsubo Menjadi Chugu, dan Bulan Samar. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 24 — Akhir Momiji no Ga dan Awal Hana no En: Lelucon Ikat Pinggang, Fujitsubo Menjadi Chugu, dan Bulan Samar",
+  "number": 24,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-24",
+  "paragraphs": [
+    {
+      "english": "と言って、源氏は直衣だけを手でさげて屏風の後ろへはいった。中将はおかしいのをこらえて源氏が隠れた屏風を前から横へ畳み寄せて騒ぐ。年を取っているが美人型の華奢なからだつきの典侍が以前にも情人のかち合いに困った経験があって、あわてながらも源氏をあとの男がどうしたかと心配して、床の上にすわって慄えていた。自分であることを気づかれないようにして去ろうと源氏は思ったのであるが、だらしなくなった姿を直さないで、冠をゆがめたまま逃げる後ろ姿を思ってみると、恥な気がしてそのまま落ち着きを作ろうとした。中将はぜひとも自分でなく思わせなければならないと知って物を言わない。ただ怒ったふうをして太刀を引き抜くと、",
+      "id": "GNJ-24.01",
+      "indonesian": "Ia berkata demikian, lalu Genji masuk ke belakang byobu hanya dengan membawa noshi di tangan. Chujo menahan rasa lucu, melipat byobu tempat Genji bersembunyi dari depan ke samping, dan membuat keributan. Naishi no Suke yang sudah tua tetapi bertubuh ramping tipe perempuan cantik pernah mengalami kesulitan karena kekasih yang bertabrakan; sambil panik ia khawatir apa yang dilakukan lelaki sesudahnya terhadap Genji, duduk di atas tempat tidur dan gemetar. Genji berpikir hendak pergi tanpa diketahui bahwa itu dirinya, tetapi membayangkan sosok belakangnya melarikan diri tanpa merapikan penampilan yang berantakan dan dengan mahkota miring, ia merasa malu dan berusaha membuat dirinya tenang begitu saja. Chujo tahu ia harus membuat Genji mengira bukan dirinya, jadi ia tidak berbicara. Ia hanya berpura-pura marah dan mencabut tachi, lalu",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「あなた、あなた」",
+      "id": "GNJ-24.02",
+      "indonesian": "\"Anda, Anda.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "典侍は頭中将を拝んでいるのである。中将は笑い出しそうでならなかった。平生派手に作っている外見は相当な若さに見せる典侍も年は五十七、八で、この場合は見得も何も捨てて二十前後の公達の中にいて気をもんでいる様子は醜態そのものであった。わざわざ恐ろしがらせよう自分でないように見せようとする不自然さがかえって源氏に真相を教える結果になった。自分と知ってわざとしていることであると思うと、どうでもなれという気になった。いよいよ頭中将であることがわかるとおかしくなって、抜いた太刀を持つ肱をとらえてぐっとつねると、中将は見顕わされたことを残念に思いながらも笑ってしまった。",
+      "id": "GNJ-24.03",
+      "indonesian": "Naishi no Suke sedang menyembah To no Chujo. Chujo hampir tidak dapat menahan tawa. Penampilan Naishi no Suke yang biasanya dibuat mencolok membuatnya tampak cukup muda, tetapi umurnya lima puluh tujuh atau lima puluh delapan; dalam keadaan ini ia membuang gengsi dan segalanya, berada di antara bangsawan muda berumur sekitar dua puluh tahun dan cemas, sehingga tampak benar-benar memalukan. Ketidakwajaran Chujo yang sengaja menakut-nakuti dan berusaha tampak bukan dirinya justru berakibat memberi tahu Genji kebenarannya. Ketika Genji berpikir Chujo tahu itu dirinya dan sengaja melakukannya, ia menjadi masa bodoh. Ketika akhirnya jelas itu To no Chujo, ia merasa lucu, menangkap siku yang memegang tachi tercabut dan mencubitnya kuat-kuat; Chujo menyesal telah dikenali, tetapi tertawa.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「本気なの、ひどい男だね。ちょっとこの直衣を着るから」",
+      "id": "GNJ-24.04",
+      "indonesian": "\"Kau serius, lelaki yang kejam. Sebentar, aku akan memakai noshi ini.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "と源氏が言っても、中将は直衣を放してくれない。",
+      "id": "GNJ-24.05",
+      "indonesian": "Meskipun Genji berkata demikian, Chujo tidak melepaskan noshi itu.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「じゃ君にも脱がせるよ」",
+      "id": "GNJ-24.06",
+      "indonesian": "\"Kalau begitu, kau juga akan kutelanjangi.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "と言って、中将の帯を引いて解いてから、直衣を脱がせようとすると、脱ぐまいと抵抗した。引き合っているうちに縫い目がほころんでしまった。",
+      "id": "GNJ-24.07",
+      "indonesian": "Ia berkata demikian, menarik dan melepaskan ikat pinggang Chujo, lalu hendak menanggalkan noshinya, tetapi Chujo melawan karena tidak mau menanggalkan. Ketika mereka saling menarik, jahitan menjadi terlepas.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「包むめる名や洩り出でん引きかはしかくほころぶる中の衣に",
+      "id": "GNJ-24.08",
+      "indonesian": "\"Nama yang terbungkus mungkin bocor keluar; saling menarik, pakaian hubungan kita terlepas seperti ini.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "明るみへ出ては困るでしょう」",
+      "id": "GNJ-24.09",
+      "indonesian": "Kalau keluar ke tempat terang, akan merepotkan, bukan?\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "と中将が言うと、",
+      "id": "GNJ-24.10",
+      "indonesian": "Ketika Chujo berkata demikian,",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "隠れなきものと知る知る夏衣きたるをうすき心とぞ見る",
+      "id": "GNJ-24.11",
+      "indonesian": "\"Sambil tahu itu tidak dapat disembunyikan, pakaian musim panas yang dikenakan kupandang sebagai hati yang tipis.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "と源氏も負けてはいないのである。双方ともだらしない姿になって行ってしまった。",
+      "id": "GNJ-24.12",
+      "indonesian": "Genji pun tidak kalah. Keduanya pergi dengan penampilan berantakan.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "源氏は友人に威嚇されたことを残念に思いながら宿直所で寝ていた。驚かされた典侍は翌朝残っていた指貫や帯などを持たせてよこした。",
+      "id": "GNJ-24.13",
+      "indonesian": "Genji menyesal telah diancam sahabatnya dan tidur di tempat jaga malam. Naishi no Suke yang dikejutkan, keesokan paginya menyuruh orang membawa sashi-nuki dan ikat pinggang dan sebagainya yang tertinggal.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「恨みても云ひがひぞなき立ち重ね引きて帰りし波のなごりに",
+      "id": "GNJ-24.14",
+      "indonesian": "\"Meskipun kubenci, tidak ada gunanya mengatakannya; pada sisa ombak yang berulang kali menarik lalu kembali,",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "悲しんでおります。恋の楼閣のくずれるはずの物がくずれてしまいました」",
+      "id": "GNJ-24.15",
+      "indonesian": "aku bersedih. Menara cinta yang seharusnya runtuh telah runtuh.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "という手紙が添えてあった。面目なく思うのであろうと源氏はなおも不快に昨夜を思い出したが、気をもみ抜いていた女の様子にあわれんでやってよいところもあったので返事を書いた。",
+      "id": "GNJ-24.16",
+      "indonesian": "Surat semacam itu disertakan. Genji teringat malam kemarin dengan semakin tidak senang, berpikir perempuan itu pasti merasa kehilangan muka, tetapi ada bagian yang patut dikasihani dari keadaan perempuan yang telah cemas habis-habisan, sehingga ia menulis balasan.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "荒だちし波に心は騒がねどよせけん磯をいかが恨みぬ",
+      "id": "GNJ-24.17",
+      "indonesian": "Hatiku tidak berguncang oleh ombak yang mengamuk, tetapi bagaimana mungkin aku tidak membenci pantai tempat ombak itu mendekat?",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "とだけである。帯は中将の物であった。自分のよりは少し色が濃いようであると、源氏が昨夜の直衣に合わせて見ている時に、直衣の袖がなくなっているのに気がついた。なんというはずかしいことだろう、女をあさる人になればこんなことが始終あるのであろうと源氏は反省した。頭中将の宿直所のほうから、",
+      "id": "GNJ-24.18",
+      "indonesian": "Hanya itu. Ikat pinggang itu milik Chujo. Tampak warnanya sedikit lebih pekat daripada miliknya; ketika Genji mencocokkannya dengan noshi semalam, ia menyadari lengan noshi telah hilang. Betapa memalukan; apabila menjadi orang yang memburu perempuan, hal semacam ini pasti selalu terjadi, pikir Genji sambil merenung. Dari tempat jaga malam To no Chujo,",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "何よりもまずこれをお綴じつけになる必要があるでしょう。",
+      "id": "GNJ-24.19",
+      "indonesian": "\"Sebelum apa pun, Anda perlu menjahitkan ini.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "と書いて直衣の袖を包んでよこした。どうして取られたのであろうと源氏はくやしかった。中将の帯が自分の手にはいっていなかったらこの争いは負けになるのであったとうれしかった。帯と同じ色の紙に包んで、",
+      "id": "GNJ-24.20",
+      "indonesian": "Dengan tulisan demikian, lengan noshi dibungkus dan dikirim. Genji kesal memikirkan bagaimana lengan itu dapat diambil. Ia gembira berpikir apabila ikat pinggang Chujo tidak masuk ke tangannya, pertarungan ini akan menjadi kekalahan. Ia membungkusnya dengan kertas berwarna sama seperti ikat pinggang, lalu",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "中絶えばかごとや負ふと危ふさに縹の帯はとりてだに見ず",
+      "id": "GNJ-24.21",
+      "indonesian": "\"Apabila hubungan terputus, aku takut akan memikul celaan; karena cemas itu, ikat pinggang biru muda bahkan tidak kulihat setelah kuambil.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "と書いて源氏は持たせてやった。女の所で解いた帯に他人の手が触れるとその恋は解消してしまうとも言われているのである。中将からまた折り返して、",
+      "id": "GNJ-24.22",
+      "indonesian": "Genji menulis demikian dan menyuruh orang membawanya. Konon dikatakan apabila tangan orang lain menyentuh ikat pinggang yang dilepas di tempat perempuan, cinta itu akan bubar. Dari Chujo segera dibalas lagi,",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "君にかく引き取られぬる帯なればかくて絶えぬる中とかこたん",
+      "id": "GNJ-24.23",
+      "indonesian": "\"Karena ikat pinggang ini ditarik dan diambil olehmu seperti ini, aku akan mengeluh bahwa hubungan kita terputus seperti ini.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "なんといっても責任がありますよ。",
+      "id": "GNJ-24.24",
+      "indonesian": "Bagaimanapun, ada tanggung jawabmu.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "と書いてある。昼近くになって殿上の詰め所へ二人とも行った。取り澄ました顔をしている源氏を見ると中将もおかしくてならない。その日は自身も蔵人頭として公用の多い日であったから至極まじめな顔を作っていた。しかしどうかした拍子に目が合うと互いにほほえまれるのである。だれもいぬ時に中将がそばへ寄って来て言った。",
+      "id": "GNJ-24.25",
+      "indonesian": "Demikian tertulis. Menjelang tengah hari keduanya pergi ke tempat jaga di istana. Melihat Genji berwajah dibuat tenang, Chujo pun merasa sangat lucu. Hari itu ia sendiri sebagai kepala kurodo mempunyai banyak urusan resmi, jadi ia membuat wajah sangat serius. Namun apabila pada suatu kesempatan mata mereka bertemu, keduanya saling tersenyum. Ketika tidak ada orang, Chujo mendekat dan berkata:",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「隠し事には懲りたでしょう」",
+      "id": "GNJ-24.26",
+      "indonesian": "\"Engkau kapok dengan rahasia, bukan?\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "尻目で見ている。優越感があるようである。",
+      "id": "GNJ-24.27",
+      "indonesian": "Ia memandang dengan ekor mata. Tampak ada rasa unggul.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「なあに、それよりもせっかく来ながら無駄だった人が気の毒だ。まったくは君やっかいな女だね」",
+      "id": "GNJ-24.28",
+      "indonesian": "\"Ah, lebih dari itu, orang yang susah payah datang tetapi sia-sia itu menyedihkan. Benar-benar, kau perempuan yang merepotkan, ya.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "秘密にしようと言い合ったが、それからのち中将はどれだけあの晩の騒ぎを言い出して源氏を苦笑させたかしれない。それは恋しい女のために受ける罰でもないのである。女は続いて源氏の心を惹こうとしていろいろに技巧を用いるのを源氏はうるさがっていた。中将は妹にもその話はせずに、自分だけが源氏を困らせる用に使うほうが有利だと思っていた。よい外戚をお持ちになった親王方も帝の殊寵される源氏には一目置いておいでになるのであるが、この頭中将だけは、負けていないでもよいという自信を持っていた。ことごとに競争心を見せるのである。左大臣の息子の中でこの人だけが源氏の夫人と同腹の内親王の母君を持っていた。源氏の君はただ皇子であるという点が違っているだけで、自分も同じ大臣といっても最大の権力のある大臣を父として、皇女から生まれてきたのである、たいして違わない尊貴さが自分にあると思うものらしい。人物も怜悧で何の学問にも通じたりっぱな公子であった。つまらぬ事までも二人は競争して人の話題になることも多いのである。",
+      "id": "GNJ-24.29",
+      "indonesian": "Mereka saling berkata akan merahasiakannya, tetapi sesudah itu entah berapa kali Chujo mengungkit keributan malam itu dan membuat Genji tersenyum pahit. Itu bukan hukuman yang diterima demi perempuan yang dicintai. Perempuan itu terus menggunakan berbagai teknik untuk menarik hati Genji, dan Genji merasa terganggu. Chujo tidak menceritakan hal itu kepada adik perempuannya pun; ia menganggap lebih menguntungkan menggunakannya sendiri untuk menyusahkan Genji. Para pangeran yang mempunyai keluarga ibu yang baik pun segan kepada Genji yang sangat disayangi Kaisar, tetapi To no Chujo ini mempunyai keyakinan bahwa ia tidak perlu kalah. Ia memperlihatkan semangat bersaing dalam segala hal. Di antara anak lelaki Menteri Kiri, hanya orang ini yang mempunyai ibu putri kekaisaran yang seibu dengan istri Genji. Genji hanya berbeda dalam hal ia pangeran; dirinya pun, meskipun sama-sama anak menteri, ayahnya adalah menteri berkuasa terbesar dan ia lahir dari putri kekaisaran, sehingga ia tampaknya berpikir kemuliaan yang ada padanya tidak banyak berbeda. Orangnya pun cerdas, menguasai segala ilmu, dan merupakan bangsawan muda yang hebat. Keduanya bersaing bahkan dalam hal remeh dan sering menjadi bahan pembicaraan orang.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "この七月に皇后の冊立があるはずであった。源氏は中将から参議に上った。帝が近く譲位をあそばしたい思召しがあって、藤壺の宮のお生みになった若宮を東宮にしたくお思いになったが将来御後援をするのに適当な人がない。母方の御伯父は皆親王で実際の政治に携わることのできないのも不文律になっていたから、母宮をだけでも后の位に据えて置くことが若宮の強味になるであろうと思召して藤壺の宮を中宮に擬しておいでになった。弘徽殿の女御がこれに平らかでないことに道理はあった。",
+      "id": "GNJ-24.30",
+      "indonesian": "Pada bulan ketujuh ini seharusnya ada pengangkatan permaisuri. Genji naik dari chunagon menjadi sangi. Kaisar mempunyai keinginan segera turun takhta dan ingin menjadikan Pangeran Muda yang dilahirkan Fujitsubo sebagai Putra Mahkota, tetapi tidak ada orang yang cocok untuk mendukungnya kelak. Paman-paman dari pihak ibu semuanya pangeran dan tidak dapat terlibat dalam politik nyata, yang juga telah menjadi aturan tidak tertulis; karena itu Kaisar menganggap menempatkan setidaknya ibu pangeran pada kedudukan permaisuri akan menjadi kekuatan Pangeran Muda, sehingga beliau bermaksud menjadikan Fujitsubo chugu. Wajar nyogo Kokiden tidak tenang karenanya.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「しかし皇太子の即位することはもう近い将来のことなのだから、その時は当然皇太后になりうるあなたなのだから、気をひろくお持ちなさい」",
+      "id": "GNJ-24.31",
+      "indonesian": "\"Namun naik takhtanya Putra Mahkota sudah merupakan masa depan dekat; ketika itu engkau tentu dapat menjadi ibu suri, jadi lapangkanlah hatimu.\"",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "帝はこんなふうに女御を慰めておいでになった。皇太子の母君で、入内して二十幾年になる女御をさしおいて藤壺を后にあそばすことは当を得たことであるいはないかもしれない。例のように世間ではいろいろに言う者があった。",
+      "id": "GNJ-24.32",
+      "indonesian": "Kaisar menghibur nyogo dengan cara demikian. Mengesampingkan nyogo ibu Putra Mahkota yang telah masuk istana dua puluh tahun lebih dan menjadikan Fujitsubo permaisuri mungkin bukan tindakan yang tepat. Seperti biasa, di masyarakat ada berbagai orang yang berkata macam-macam.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "儀式のあとで御所へおはいりになる新しい中宮のお供を源氏の君もした。后と一口に申し上げても、この方の御身分は后腹の内親王であった。全い宝玉のように輝やくお后と見られたのである。それに帝の御寵愛もたいしたものであったから、満廷の官人がこの后に奉仕することを喜んだ。道理のほかまでの好意を持った源氏は、御輿の中の恋しいお姿を想像して、いよいよ遠いはるかな、手の届きがたいお方になっておしまいになったと心に歎かれた。気が変になるほどであった。",
+      "id": "GNJ-24.33",
+      "indonesian": "Sesudah upacara, Genji pun mengiringi chugu baru yang masuk istana. Meskipun sama-sama disebut permaisuri, kedudukan orang ini adalah putri kekaisaran yang lahir dari permaisuri. Ia tampak sebagai permaisuri yang bersinar seperti permata utuh. Lagi pula kasih sayang Kaisar sangat besar, sehingga semua pejabat istana gembira melayani permaisuri ini. Genji yang mempunyai kebaikan melampaui kewajaran membayangkan sosok tercinta di dalam tandu dan meratap dalam hati bahwa ia telah menjadi orang yang semakin jauh, samar, dan tidak terjangkau tangan. Ia hampir menjadi gila karenanya.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "つきもせぬ心の闇にくるるかな雲井に人を見るにつけても",
+      "id": "GNJ-24.34",
+      "indonesian": "Tidak pernah padam, hatiku gelap dan muram; setiap kali melihat orang di istana awan pun demikian.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "こう思われて悲しいのである。",
+      "id": "GNJ-24.35",
+      "indonesian": "Ia merasa demikian dan bersedih.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "若宮のお顔は御生育あそばすにつれてますます源氏に似ておいきになった。だれもそうした秘密に気のつく者はないようである。何をどう作り変えても源氏と同じ美貌を見うることはないわけであるが、この二人の皇子は月と日が同じ形で空にかかっているように似ておいでになると世人も思った。",
+      "id": "GNJ-24.36",
+      "indonesian": "Wajah Pangeran Muda, seiring pertumbuhannya, semakin mirip Genji. Tampaknya tidak ada orang yang menyadari rahasia semacam itu. Bagaimanapun diubah, tidak mungkin melihat ketampanan yang sama seperti Genji, tetapi masyarakat pun menganggap kedua pangeran ini mirip seperti bulan dan matahari tergantung di langit dengan bentuk yang sama.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "（訳注） この巻も前二巻と同年の秋に始まって、源氏十九歳の秋までが書かれている。",
+      "id": "GNJ-24.37",
+      "indonesian": "(Catatan penerjemah) Bab ini pun dimulai pada musim gugur tahun yang sama dengan dua bab sebelumnya, dan ditulis sampai musim gugur ketika Genji berumur sembilan belas tahun.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "春の夜のもやにそひたる月ならん手枕",
+      "id": "GNJ-24.38",
+      "indonesian": "Apakah itu bulan yang bersandar pada kabut malam musim semi? Lengan bantal",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "かしぬ我が仮ぶしに （晶子）",
+      "id": "GNJ-24.39",
+      "indonesian": "yang kupinjam untuk tidur sementara ini. (Akiko)",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "二月の二十幾日に紫宸殿の桜の宴があった。玉座の左右に中宮と皇太子の御見物の室が設けられた。弘徽殿の女御は藤壺の宮が中宮になっておいでになることで、何かのおりごとに不快を感じるのであるが、催し事の見物は好きで、東宮席で陪観していた。日がよく晴れて青空の色、鳥の声も朗らかな気のする南庭を見て親王方、高級官人をはじめとして詩を作る人々は皆探韵をいただいて詩を作った。源氏は、",
+      "id": "GNJ-24.40",
+      "indonesian": "Pada tanggal dua puluhan bulan kedua ada perjamuan bunga sakura di Shishinden. Di kiri dan kanan takhta dibuat ruangan tontonan untuk chugu dan Putra Mahkota. Nyogo Kokiden merasa tidak senang setiap ada kesempatan karena Fujitsubo menjadi chugu, tetapi ia suka menonton acara dan ikut menonton di tempat Putra Mahkota. Hari cerah baik, warna langit biru dan suara burung pun terasa ceria; melihat taman selatan, para pangeran, pejabat tinggi, dan orang-orang yang membuat puisi semuanya menerima rima undian dan membuat puisi. Genji berkata:",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「春という字を賜わる」",
+      "id": "GNJ-24.41",
+      "indonesian": "\"Saya menerima aksara musim semi.\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "と、自身の得る韵字を披露したが、その声がすでに人よりすぐれていた。次は頭中将で、この順番を晴れがましく思うことであろうと見えたが、きわめて無難に得た韵字を告げた。声づかいに貫目があると思われた。その他の人は臆してしまったようで、態度も声もものにならぬのが多かった。地下の詩人はまして、帝も東宮も詩のよい作家で、またよい批評家でおありになったし、そのほかにもすぐれた詩才のある官人の多い時代であったから、恥ずかしくて、清い広庭に出て行くことが、ちょっとしたことなのであるが難事に思われた。博士などがみすぼらしい風采をしながらも場馴れて進退するのにも御同情が寄ったりして、この御覧になる方々はおもしろく思召された。奏せられる音楽も特にすぐれた人たちが選ばれていた。春の永日がようやく入り日の刻になるころ、春鶯囀の舞がおもしろく舞われた。源氏の紅葉賀の青海波の巧妙であったことを忘れがたく思召して、東宮が源氏へ挿の花を下賜あそばして、ぜひこの舞に加わるようにと切望あそばされた。辞しがたくて、一振りゆるゆる袖を反す春鶯囀の一節を源氏も舞ったが、だれも追随しがたい巧妙さはそれだけにも見えた。左大臣は恨めしいことも忘れて落涙していた。",
+      "id": "GNJ-24.42",
+      "indonesian": "Ia mengumumkan aksara rima yang diperolehnya, dan suaranya saja sudah lebih unggul daripada orang lain. Berikutnya To no Chujo; tampaknya ia menganggap urutan ini membanggakan, tetapi ia mengumumkan aksara rima yang diperolehnya dengan sangat aman. Cara suaranya dianggap mempunyai bobot. Orang lain tampak menjadi gugup, dan banyak yang sikap maupun suaranya tidak menjadi apa-apa. Apalagi penyair kalangan bawah: Kaisar dan Putra Mahkota adalah pembuat puisi yang baik dan juga kritikus yang baik, dan selain itu zaman itu banyak pejabat berbakat puisi unggul, sehingga mereka malu dan keluar ke taman luas yang jernih, walaupun hal kecil, terasa sebagai pekerjaan sulit. Para hakase dan sebagainya, sambil berpenampilan menyedihkan tetapi terbiasa dengan tempat itu dan bergerak maju mundur, juga mendapat simpati, dan para penonton menganggapnya menarik. Musik yang dimainkan pun dipilih orang-orang yang sangat unggul. Ketika hari panjang musim semi akhirnya tiba pada waktu matahari terbenam, tari Shun'oden ditarikan dengan menarik. Putra Mahkota, yang tidak dapat melupakan betapa pandainya Genji menari Seigaiha pada Momiji no Ga, menganugerahkan bunga sisipan kepada Genji dan sangat menginginkan ia ikut dalam tarian ini. Karena sulit menolak, Genji menari satu bagian Shun'oden sambil membalikkan lengan baju perlahan sekali; kepandaian yang tidak dapat diikuti siapa pun tampak hanya dari itu. Menteri Kiri melupakan hal yang menyebalkan dan meneteskan air mata.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「頭中将はどうしたか、早く出て舞わぬか」",
+      "id": "GNJ-24.43",
+      "indonesian": "\"To no Chujo bagaimana? Cepat keluar dan menarilah.\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "次いでその仰せがあって、柳花苑という曲を、これは源氏のよりも長く、こんなことを予期して稽古がしてあったか上手に舞った。それによって中将は御衣を賜わった。花の宴にこのことのあるのを珍しい光栄だと人々は見ていた。高級の官人もしまいには皆舞ったが、暗くなってからは芸の巧拙がよくわからなくなった。詩の講ぜられる時にも源氏の作は簡単には済まなかった。句ごとに讃美の声が起こるからである。博士たちもこれを非常によい作だと思った。こんな時にもただただその人が光になっている源氏を、父君陛下がおろそかに思召すわけはない。中宮はすぐれた源氏の美貌がお目にとまるにつけても、東宮の母君の女御がどんな心でこの人を憎みうるのであろうと不思議にお思いになり、そのあとではまたこんなふうに源氏に関心を持つのもよろしくない心であると思召した。",
+      "id": "GNJ-24.44",
+      "indonesian": "Kemudian titah itu ada, dan Chujo menari lagu Ryukaen; lagu ini lebih panjang daripada lagu Genji, dan entah ia telah berlatih mengantisipasi hal semacam ini, ia menari dengan pandai. Karena itu Chujo dianugerahi pakaian kekaisaran. Orang-orang memandang adanya hal ini pada perjamuan bunga sebagai kehormatan langka. Pejabat tinggi pun akhirnya semuanya menari, tetapi setelah gelap, baik buruknya seni tidak lagi jelas. Ketika puisi dibacakan pun karya Genji tidak selesai dengan sederhana, karena setiap baris menimbulkan suara pujian. Para hakase pun menganggapnya karya yang sangat baik. Pada saat semacam ini pun, ayahnya Kaisar tidak mungkin menganggap remeh Genji yang hanya menjadi cahaya. Setiap kali ketampanan Genji yang unggul terlihat oleh chugu, ia heran dengan hati bagaimana nyogo ibu Putra Mahkota dapat membenci orang ini; sesudah itu ia kembali menganggap memperhatikan Genji seperti ini pun adalah hati yang tidak baik.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "大かたに花の姿を見ましかばつゆも心のおかれましやは",
+      "id": "GNJ-24.45",
+      "indonesian": "Seandainya secara umum kulihat sosok bunga, mungkinkah hatiku tertinggal bahkan setetes embun?",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "こんな歌はだれにもお見せになるはずのものではないが、どうして伝わっているのであろうか。夜がふけてから南殿の宴は終わった。",
+      "id": "GNJ-24.46",
+      "indonesian": "Lagu semacam ini tidak mungkin diperlihatkan kepada siapa pun, tetapi bagaimana dapat tersampaikan? Setelah malam larut, perjamuan di Nanden berakhir.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "公卿が皆退出するし、中宮と東宮はお住居の御殿へお帰りになって静かになった。明るい月が上ってきて、春の夜の御所の中が美しいものになっていった。酔いを帯びた源氏はこのままで宿直所へはいるのが惜しくなった。殿上の役人たちももう寝んでしまっているこんな夜ふけにもし中宮へ接近する機会を拾うことができたらと思って、源氏は藤壺の御殿をそっとうかがってみたが、女房を呼び出すような戸口も皆閉じてしまってあったので、歎息しながら、なお物足りない心を満たしたいように弘徽殿の細殿の所へ歩み寄ってみた。三の口があいている。女御は宴会のあとそのまま宿直に上がっていたから、女房たちなどもここには少しよりいないふうがうかがわれた。この戸口の奥にあるくるる戸もあいていて、そして人音がない。こうした不用心な時に男も女もあやまった運命へ踏み込むものだと思って源氏は静かに縁側へ上がって中をのぞいた。だれももう寝てしまったらしい。若々しく貴女らしい声で、「朧月夜に似るものぞなき」と歌いながらこの戸口へ出て来る人があった。源氏はうれしくて突然袖をとらえた。女はこわいと思うふうで、",
+      "id": "GNJ-24.47",
+      "indonesian": "Para pejabat tinggi semuanya keluar, chugu dan Putra Mahkota pulang ke istana tempat tinggal mereka, dan keadaan menjadi tenang. Bulan terang naik dan bagian dalam istana pada malam musim semi menjadi indah. Genji yang mabuk merasa sayang masuk ke tempat jaga malam begitu saja. Ia berpikir apabila pada malam larut semacam ini, ketika para pejabat istana pun sudah tidur, ia dapat menangkap kesempatan mendekati chugu, lalu diam-diam mengintip istana Fujitsubo; tetapi pintu tempat memanggil dayang pun semuanya tertutup, sehingga sambil menghela napas dan seolah ingin memenuhi hati yang masih kurang, ia mendekati hosodono Kokiden. Pintu ketiga terbuka. Karena nyogo sesudah perjamuan langsung naik untuk bermalam, tampak dayang dan sebagainya di sini hanya sedikit. Pintu putar di dalam pintu ini pun terbuka dan tidak ada suara orang. Genji berpikir pada saat lengah semacam ini lelaki dan perempuan melangkah ke nasib yang salah, lalu diam-diam naik ke serambi dan mengintip ke dalam. Tampaknya semua orang sudah tidur. Ada orang keluar ke pintu ini sambil menyanyikan \"tidak ada yang menyerupai bulan samar\" dengan suara muda dan seperti perempuan bangsawan. Genji gembira dan tiba-tiba menangkap lengan bajunya. Perempuan itu tampak merasa takut dan berkata:",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「気味が悪い、だれ」",
+      "id": "GNJ-24.48",
+      "indonesian": "\"Menakutkan, siapa?\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "と言ったが、",
+      "id": "GNJ-24.49",
+      "indonesian": "Ia berkata demikian, tetapi",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「何もそんなこわいものではありませんよ」",
+      "id": "GNJ-24.50",
+      "indonesian": "\"Bukan sesuatu yang menakutkan seperti itu.\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "と源氏は言って、さらに、",
+      "id": "GNJ-24.51",
+      "indonesian": "Genji berkata demikian, lalu selanjutnya berbisik:",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "深き夜の哀れを知るも入る月のおぼろげならぬ契りとぞ思ふ",
+      "id": "GNJ-24.52",
+      "indonesian": "Mengetahui kesedihan malam yang dalam pun, bulan yang masuk kupikir adalah ikatan yang tidak samar.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "とささやいた。抱いて行った人を静かに一室へおろしてから三の口をしめた。この不謹慎な闖入者にあきれている女の様子が柔らかに美しく感ぜられた。慄え声で、",
+      "id": "GNJ-24.53",
+      "indonesian": "Ia membisikkan demikian. Setelah menurunkan orang yang dibawanya dalam gendongan dengan tenang di sebuah ruangan, ia menutup pintu ketiga. Sikap perempuan yang terheran-heran pada penyusup tidak sopan ini terasa lembut dan indah. Dengan suara gemetar ia berkata:",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「ここに知らぬ人が」",
+      "id": "GNJ-24.54",
+      "indonesian": "\"Di sini ada orang yang tidak dikenal.\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "と言っていたが、",
+      "id": "GNJ-24.55",
+      "indonesian": "Ia berkata demikian, tetapi",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「私はもう皆に同意させてあるのだから、お呼びになってもなんにもなりませんよ。静かに話しましょうよ」",
+      "id": "GNJ-24.56",
+      "indonesian": "\"Saya sudah membuat semua orang menyetujuinya, jadi meskipun Anda memanggil, tidak akan ada gunanya. Marilah berbicara dengan tenang.\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "この声に源氏であると知って女は少し不気味でなくなった。困りながらも冷淡にしたくはないと女は思っている。源氏は酔い過ぎていたせいでこのままこの女と別れることを残念に思ったか、女も若々しい一方で抵抗をする力がなかったか、二人は陥るべきところへ落ちた。可憐な相手に心の惹かれる源氏は、それからほどなく明けてゆく夜に別れを促されるのを苦しく思った。女はまして心を乱していた。",
+      "id": "GNJ-24.57",
+      "indonesian": "Dari suara ini perempuan itu mengetahui itu Genji dan menjadi sedikit tidak merasa seram. Meskipun kesulitan, perempuan itu berpikir tidak ingin bersikap dingin. Entah karena Genji terlalu mabuk sehingga merasa sayang berpisah dengan perempuan ini begitu saja, atau perempuan itu di satu sisi muda dan tidak mempunyai kekuatan melawan, keduanya jatuh ke tempat yang seharusnya mereka jatuh. Genji yang hatinya tertarik pada pasangan yang menggemaskan, sesudah itu merasa menderita didesak berpisah oleh malam yang segera terang. Perempuan itu lebih lagi mengacaukan hatinya.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「ぜひ言ってください、だれであるかをね。どんなふうにして手紙を上げたらいいのか、これきりとはあなただって思わないでしょう」",
+      "id": "GNJ-24.58",
+      "indonesian": "\"Katakanlah pasti, siapa Anda. Bagaimana cara saya mengirim surat? Anda pun tidak berpikir ini hanya sekali, bukan?\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "などと源氏が言うと、",
+      "id": "GNJ-24.59",
+      "indonesian": "Ketika Genji berkata demikian dan sebagainya,",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "うき身世にやがて消えなば尋ねても草の原をば訪はじとや思ふ",
+      "id": "GNJ-24.60",
+      "indonesian": "Apabila tubuh yang menyedihkan ini segera lenyap dari dunia, meskipun engkau mencariku, apakah engkau berpikir tidak akan mengunjungi padang rumput?",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "という様子にきわめて艶な所があった。",
+      "id": "GNJ-24.61",
+      "indonesian": "Dalam sikapnya ada bagian yang sangat genit.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「そう、私の言ったことはあなたのだれであるかを捜す努力を惜しんでいるように聞こえましたね」",
+      "id": "GNJ-24.62",
+      "indonesian": "\"Begitu, kata-kata saya terdengar seolah saya menghemat usaha mencari siapa Anda, ya.\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "と言って、また、",
+      "id": "GNJ-24.63",
+      "indonesian": "Ia berkata demikian, lalu lagi:",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「何れぞと露のやどりをわかむ間に小笹が原に風もこそ吹け",
+      "id": "GNJ-24.64",
+      "indonesian": "\"Yang mana, selama membedakan tempat tinggal embun, angin mungkin bertiup di padang bambu kecil.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "私との関係を迷惑にお思いにならないのだったら、お隠しになる必要はないじゃありませんか。わざとわからなくするのですか」",
+      "id": "GNJ-24.65",
+      "indonesian": "Apabila Anda tidak menganggap hubungan dengan saya merepotkan, bukankah Anda tidak perlu menyembunyikannya? Apakah Anda sengaja membuatnya tidak diketahui?\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "と言い切らぬうちに、もう女房たちが起き出して女御を迎えに行く者、あちらから下がって来る者などが廊下を通るので、落ち着いていられずに扇だけをあとのしるしに取り替えて源氏はその室を出てしまった。",
+      "id": "GNJ-24.66",
+      "indonesian": "Sebelum selesai berkata, para dayang sudah bangun; orang yang pergi menjemput nyogo dan orang yang turun dari sana melewati koridor, sehingga Genji tidak dapat tenang dan hanya menukar kipas sebagai tanda sesudahnya, lalu keluar dari ruangan itu.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "源氏の桐壺には女房がおおぜいいたから、主人が暁に帰った音に目をさました女もあるが、忍び歩きに好意を持たないで、",
+      "id": "GNJ-24.67",
+      "indonesian": "Di Kiritsubo Genji ada banyak dayang; ada perempuan yang terbangun oleh suara tuan pulang pada fajar, tetapi mereka tidak menyukai jalan-jalan sembunyi-sembunyi dan",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "「いつもいつも、まあよくも続くものですね」",
+      "id": "GNJ-24.68",
+      "indonesian": "\"Selalu, selalu, betapa dapat berlanjut seperti ini, ya.\"",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "という意味を仲間で肱や手を突き合うことで言って、寝入ったふうを装うていた。寝室にはいったが眠れない源氏であった。美しい感じの人だった。女御の妹たちであろうが、処女であったから五の君か六の君に違いない。太宰帥親王の夫人や頭中将が愛しない四の君などは美人だと聞いたが、かえってそれであったらおもしろい恋を経験することになるのだろうが、六の君は東宮の後宮へ入れるはずだとか聞いていた、その人であったら気の毒なことになったというべきである。幾人もある右大臣の娘のどの人であるかを知ることは困難なことであろう。もう逢うまいとは思わぬ様子であった人が、なぜ手紙を往復させる方法について何ごとも教えなかったのであろうなどとしきりに考えられるのも心が惹かれているといわねばならない。思いがけぬことの行なわれたについても、藤壺にはいつもああした隙がないと、昨夜の弘徽殿のつけこみやすかったことと比較して主人の女御にいくぶんの軽蔑の念が起こらないでもなかった。",
+      "id": "GNJ-24.69",
+      "indonesian": "Mereka menyampaikan arti semacam itu dengan saling menyikut atau menyentuh tangan di antara mereka, lalu berpura-pura tertidur. Genji masuk kamar tidur tetapi tidak dapat tidur. Orang yang terasa indah. Pasti adik perempuan nyogo, tetapi karena ia perawan, pasti Putri Kelima atau Putri Keenam. Istri Pangeran Dazai no Sochi dan Putri Keempat yang tidak dicintai To no Chujo konon cantik; apabila justru orang itu, ia akan mengalami cinta yang menarik, tetapi Putri Keenam konon akan dimasukkan ke istana belakang Putra Mahkota; apabila orang itu, harus dikatakan menjadi hal yang menyedihkan. Sulit mengetahui putri yang mana di antara banyak anak perempuan Menteri Kanan. Orang yang tampak tidak berpikir tidak akan bertemu lagi, mengapa tidak mengajarkan apa pun tentang cara surat menyurat; Genji terus memikirkan hal semacam itu pun harus dikatakan hatinya tertarik. Mengenai hal tak terduga yang dilakukan, ia membandingkan Fujitsubo yang selalu tidak mempunyai celah semacam itu dengan Kokiden semalam yang mudah dimasuki, dan tidak dapat tidak timbul sedikit rasa meremehkan kepada nyogo pemilik tempat itu.",
+      "section": "08 Hana no En (08 花宴)"
+    },
+    {
+      "english": "この日は後宴であった。終日そのことに携わっていて源氏はからだの閑暇がなかった。十三絃の箏の琴の役をこの日は勤めたのである。昨日の宴よりも長閑な気分に満ちていた。中宮は夜明けの時刻に南殿へおいでになったのである。弘徽殿の有明の月に別れた人はもう御所を出て行ったであろうかなどと、源氏の心はそのほうへ飛んで行っていた。気のきいた良清や惟光に命じて見張らせておいたが、源氏が宿直所のほうへ帰ると、",
+      "id": "GNJ-24.70",
+      "indonesian": "Hari ini adalah perjamuan lanjutan. Sepanjang hari Genji terlibat dalam hal itu dan tidak mempunyai waktu luang tubuh. Hari ini ia bertugas memainkan koto wagon. Suasananya penuh rasa tenang yang lebih daripada perjamuan kemarin. Chugu datang ke Nanden pada waktu fajar. Hati Genji terbang ke arah itu, memikirkan apakah orang yang berpisah di bawah bulan fajar Kokiden sudah keluar istana. Ia menyuruh Yoshikiyo dan Koremitsu yang cerdik mengawasi, tetapi ketika Genji pulang ke arah tempat jaga malam,",
+      "section": "08 Hana no En (08 花宴)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-24.01",
+    "last_paragraph_id": "GNJ-24.70",
+    "paragraph_count": 70,
+    "sections": [
+      "07 Momiji no Ga (07 紅葉賀)",
+      "08 Hana no En (08 花宴)"
+    ]
+  },
+  "reflection_questions": [
+    "Mengapa rahasia hubungan dapat menjadi alat kuasa bagi To no Chujo?",
+    "Apa alasan politik pengangkatan Fujitsubo menjadi chugu?",
+    "Mengapa pertemuan bulan samar harus dibaca kritis dan bukan diromantisasi?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-24",
+  "sort_order": 24,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Pembaca belajar bahwa humor istana dapat bergantung pada rasa malu orang yang lebih lemah.",
+      "Pertukaran ikat pinggang dan lengan pakaian menunjukkan benda sehari-hari menjadi tanda rahasia dan reputasi.",
+      "Pengangkatan Fujitsubo menjadi chugu memperlihatkan perkawinan istana sebagai politik dukungan anak.",
+      "Sajak istana awan mengajarkan membaca citraan tinggi tanpa melupakan akibat nyata hubungan terlarang.",
+      "Sajak Akiko di kepala bab melatih pembaca membedakan lapisan pengarang dan penerjemah modern.",
+      "Perjamuan sakura memperlihatkan bakat Genji sekaligus kecemburuan dan persaingan To no Chujo.",
+      "Pertemuan bulan samar menuntut penilaian kritis atas persetujuan, mabuk, dan ketimpangan kuasa."
+    ],
+    "global_meaning": "Unit ini bergerak dari lelucon kamar Gen Naishi no Suke menuju perubahan besar kedudukan Fujitsubo dan pertemuan malam yang menentukan dalam Hana no En. To no Chujo yang menyamar sebagai kekasih lama menakut-nakuti Genji dan Naishi no Suke, lalu keduanya bergulat, merobek pakaian, dan bertukar sajak tentang nama yang bocor serta pakaian musim panas yang tipis. Keesokan harinya lengan noshi dan ikat pinggang menjadi alat saling mengejek; kepercayaan tentang ikat pinggang yang disentuh orang lain menunjukkan bagaimana benda pakaian dibaca sebagai tanda hubungan. Persaingan itu tidak berhenti sebagai humor, karena To no Chujo menyimpan rahasia untuk menyusahkan Genji dan merasa kedudukannya hampir setara. Sementara itu Fujitsubo diangkat menjadi chugu agar anaknya yang kelak menjadi Putra Mahkota mempunyai dukungan, menggeser nyogo Kokiden yang telah lama masuk istana dan menjadi ibu Putra Mahkota sekarang. Genji mengiringi tandu Fujitsubo dan merasa ia semakin jauh di istana awan. Bab Hana no En dibuka sajak Akiko tentang bulan berkabut, lalu perjamuan sakura memperlihatkan lagi keunggulan puisi dan tari Genji. Pada malam hari Genji yang mabuk mencari celah mendekati Fujitsubo, gagal, lalu masuk ke bagian Kokiden yang pintunya terbuka. Ia menangkap lengan perempuan muda yang menyanyikan bulan samar, membawanya ke ruangan, dan hubungan terjadi dalam keadaan perempuan itu takut, terkejut, dan tidak mempunyai kekuatan melawan yang cukup. Fajar memaksa mereka berpisah hanya dengan tukar kipas, tanpa nama yang jelas. Unit ini juga memperlihatkan tiga tingkat kuasa yang bekerja bersamaan. Pertama, kuasa reputasi membuat lelucon ikat pinggang dan lengan pakaian berbahaya karena nama dapat bocor. Kedua, kuasa politik membuat pengangkatan Fujitsubo menjadi chugu menentukan masa depan anak dan melukai Kokiden. Ketiga, kuasa tubuh dan kedudukan membuat Genji dapat masuk ke ruang perempuan Kokiden dan menangkap orang yang tidak dikenalnya. Ketiganya dibungkus bahasa yang halus: sajak pakaian musim panas, sajak istana awan, dan nyanyian bulan samar. Kehalusan itu adalah kekuatan sastra Genji Monogatari, tetapi pembaca masa kini tidak wajib menerima penilaian zamannya. Dengan membedakan keindahan ungkapan dari kebenaran tindakan, pembaca dapat menghargai teks klasik sambil tetap menolak paksaan dan penyalahgunaan kedudukan.",
+    "misconceptions": "Kesalahpahaman yang perlu diluruskan ialah menyebut pertemuan di Kokiden cinta pada pandangan pertama yang saling menyetujui. Teks menyatakan perempuan itu takut, terkejut, dan tidak mempunyai kekuatan melawan yang cukup, sedangkan Genji mabuk dan sengaja masuk melalui pintu terbuka. Kesalahpahaman lain ialah menganggap sajak kepala bab karya Murasaki, padahal tanda Akiko menunjukkan itu karya penerjemah Yosano.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "典侍は頭中将を拝んでいる",
+        "explanation": "Naishi no Suke menyembah To no Chujo karena mengira lelaki yang mencabut tachi adalah kekasih lama yang marah. Ketakutan perempuan tua di antara dua bangsawan muda dijadikan tontonan lucu oleh teks. Pembaca kritis perlu melihat bahwa lelucon itu bergantung pada rasa malu dan kepanikan orang yang kedudukannya lebih lemah dalam adegan tersebut.",
+        "heading": "Naishi no Suke menyembah To no Chujo karena mengira lelaki yang mencabut tachi adalah kekasih lama yang marah."
+      },
+      {
+        "arabic_phrase": "包むめる名や洩り出でん",
+        "explanation": "Sajak To no Chujo tentang nama terbungkus yang mungkin bocor menghubungkan pakaian yang terlepas dengan rahasia hubungan yang dapat tersebar. Ia mengancam Genji bukan dengan kekerasan sungguhan, melainkan dengan kemungkinan nama buruk. Dalam istana, reputasi adalah alat kuasa, dan rahasia cinta dapat disimpan untuk dipakai berulang kali dalam persaingan.",
+        "heading": "Sajak To no Chujo tentang nama terbungkus yang mungkin bocor menghubungkan pakaian yang terlepas dengan…"
+      },
+      {
+        "arabic_phrase": "藤壺の宮を中宮に擬しておいでになった",
+        "explanation": "Keputusan Kaisar menjadikan Fujitsubo chugu bertujuan memberi kekuatan kepada pangeran kecil yang hendak dijadikan Putra Mahkota. Kedudukan permaisuri bukan sekadar kehormatan pribadi, melainkan dukungan politik bagi anak. Keputusan itu melukai Kokiden yang telah dua puluh tahun lebih di istana, sehingga persaingan antaristri lahir dari susunan kekuasaan, bukan semata sifat perempuan.",
+        "heading": "Keputusan Kaisar menjadikan Fujitsubo chugu bertujuan memberi kekuatan kepada pangeran kecil yang hendak…"
+      },
+      {
+        "arabic_phrase": "つきもせぬ心の闇にくるるかな",
+        "explanation": "Sajak Genji tentang hati yang gelap dan tidak pernah padam ketika melihat Fujitsubo di istana awan menunjukkan pengangkatan chugu membuatnya semakin tidak terjangkau. Bahasa langit dan awan meninggikan Fujitsubo, tetapi juga mengubah hubungan terlarang menjadi kerinduan puitis. Pembaca perlu mengingat ada anak, suami Kaisar, dan akibat politik di balik citraan itu.",
+        "heading": "Sajak Genji tentang hati yang gelap dan tidak pernah padam ketika melihat Fujitsubo di istana awan…"
+      },
+      {
+        "arabic_phrase": "春の夜のもやにそひたる月ならん",
+        "explanation": "Sajak kepala bab tentang bulan yang bersandar pada kabut malam musim semi adalah karya Yosano Akiko, ditandai namanya, bukan matan Murasaki. Citraan bulan samar menyiapkan pertemuan Genji dengan perempuan yang kelak dikenal melalui bulan samar. Membedakan suara penerjemah modern dari pengarang abad ke-11 penting agar pembaca tidak mencampur lapisan teks.",
+        "heading": "Sajak kepala bab tentang bulan yang bersandar pada kabut malam musim semi adalah karya Yosano Akiko,…"
+      },
+      {
+        "arabic_phrase": "朧月夜に似るものぞなき",
+        "explanation": "Nyanyian tidak ada yang menyerupai bulan samar menarik perhatian Genji kepada perempuan yang keluar dari pintu Kokiden. Ia menangkap lengan bajunya sebelum mengetahui siapa dia. Keindahan suara dan bulan tidak boleh menghapus fakta bahwa perempuan itu takut, bertanya siapa, dan kemudian berada dalam keadaan sulit melawan Genji yang mabuk dan berkuasa.",
+        "heading": "Nyanyian tidak ada yang menyerupai bulan samar menarik perhatian Genji kepada perempuan yang keluar dari…"
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Yosano Akiko, Shinshin'yaku Genji Monogatari (1939).",
+      "Haruo Shirane, The Bridge of Dreams: A Poetics of The Tale of Genji (1987)."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini menegaskan bahwa menangkap, menahan, atau membawa seseorang yang takut bukanlah romansa, walaupun diceritakan dengan bulan dan sajak indah. Persetujuan harus jelas dan bebas, dan mabuk atau kedudukan tinggi tidak menjadi alasan. Pembaca juga dapat belajar tidak memakai rahasia orang lain sebagai bahan lelucon atau alat menekan, karena reputasi yang rusak dapat melukai jauh melampaui momen bercanda. Dalam kehidupan sekarang, izin memasuki ruang pribadi, menyentuh, atau melanjutkan kedekatan harus jelas, bebas, dan dapat ditarik kembali. Apabila seseorang takut, mabuk, terkejut, atau tidak mampu melawan, tindakan yang benar adalah berhenti, menjauh, dan memastikan keselamatannya, bukan menafsirkan diam sebagai persetujuan."
+    ]
+  },
+  "title_id": "Unit 24 — Akhir Momiji no Ga dan Awal Hana no En: Lelucon Ikat Pinggang, Fujitsubo Menjadi Chugu, dan Bulan Samar",
+  "title_original": "Genji Monogatari — Unit 24",
+  "toc_label": "Unit 24 — Akhir Momiji no Ga dan Awal Hana no En: Lelucon Ikat Pinggang, Fujitsubo Menjadi Chugu, dan Bulan Samar",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Diterjemahkan baru dari Jepang modern Yosano Akiko, bukan Jepang klasik dan bukan Waley. Sajak kepala bab Hana no En adalah karya Akiko dan dibedakan dari matan Murasaki. Catatan penerjemah Yosano tentang rentang waktu Momiji no Ga diterjemahkan apa adanya. Nama tanpa makron."
+  ]
+}

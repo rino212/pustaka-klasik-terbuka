@@ -1,0 +1,681 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 17 — Wakamurasaki: Genji Mendesak dan Merencanakan Penculikan Sang Putri: 90 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-17.01–GNJ-17.90); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-17-done",
+  "glossary": [
+    {
+      "definition": "Judul bab kelima Genji Monogatari, merujuk pada putri kecil yang kelak dikenal sebagai Murasaki.",
+      "term": "Wakamurasaki"
+    },
+    {
+      "definition": "Gelar dayang istana; dalam unit ini pengasuh senior sang putri yang bernegosiasi dengan Genji.",
+      "term": "Shonagon"
+    },
+    {
+      "definition": "Pakaian resmi laki-laki bangsawan Heian untuk keperluan sehari-hari di istana.",
+      "term": "noshi"
+    },
+    {
+      "definition": "Kediaman Genji di ibu kota, tempat ia berencana membawa sang putri.",
+      "term": "Nijo no In"
+    },
+    {
+      "definition": "Puisi Jepang klasik lima baris yang dipakai tokoh untuk merayu, menolak, dan menyampaikan perasaan secara tidak langsung.",
+      "term": "waka"
+    },
+    {
+      "definition": "Pengiring setia Genji yang menjadi perantara dan penjaga malam pengganti dalam unit ini.",
+      "term": "Koremitsu"
+    }
+  ],
+  "id": "tale-of-genji-unit-17",
+  "id_number": 17,
+  "intro": "Unit ini berasal dari bab Wakamurasaki. Terjemahan Indonesia ini dibuat baru dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari bahasa Jepang klasik abad ke-11 dan bukan dari terjemahan Inggris mana pun. Pagar isi: unit ini memuat anak yang diambil dan dibesarkan dalam bayang-bayang perkawinan kelak, paksaan, dan ketimpangan kuasa seksual khas istana Heian; bacalah secara kritis sebagai dunia abad ke-11, bukan ajaran proyek, bukan romantisasi, dan bukan panduan hubungan. Pandangan tentang karma dan ikatan kehidupan sebelumnya adalah pandangan tokoh dan zamannya.",
+  "kicker_label": "Unit 17 — Wakamurasaki: Genji Mendesak dan Merencanakan Penculikan Sang Putri",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 17 — Wakamurasaki: Genji Mendesak dan Merencanakan Penculikan Sang Putri. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 17 — Wakamurasaki: Genji Mendesak dan Merencanakan Penculikan Sang Putri",
+  "number": 17,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-17",
+  "paragraphs": [
+    {
+      "english": "「宮様のお邸へおつれになることになっておりますが、お母様の御生前にいろんな冷酷なことをなさいました奥さまがいらっしゃるのでございますから、それがいっそずっとお小さいとか、また何でもおわかりになる年ごろになっていらっしゃるとかすればいいのでございますが、中途半端なお年で、おおぜいお子様のいらっしゃる中で軽い者にお扱われになることになってはと、尼君も始終それを苦労になさいましたが、宮様のお内のことを聞きますと、まったく取り越し苦労でなさそうなんでございますから、あなた様のお気まぐれからおっしゃってくださいますことも、遠い将来にまでにはたとえどうなりますにしましても、お救いの手に違いないと私どもは思われますが、奥様になどとは想像も許されませんようなお子供らしさでございまして、普通のあの年ごろよりももっともっと赤様なのでございます」",
+      "id": "GNJ-17.01",
+      "indonesian": "“Sudah ditetapkan bahwa beliau akan dibawa ke kediaman Pangeran, tetapi di sana ada nyonya yang semasa ibu beliau masih hidup telah melakukan berbagai hal yang kejam, jadi seandainya beliau jauh lebih kecil, atau sebaliknya sudah mencapai usia yang memahami segalanya, tentu akan lebih baik; namun pada usia yang serba tanggung ini, jika di tengah banyak anak beliau diperlakukan sebagai orang yang tidak penting, hal itulah yang selalu dikhawatirkan oleh biksuni, tetapi ketika mendengar keadaan di kediaman Pangeran, tampaknya itu sama sekali bukan kekhawatiran yang berlebihan, sehingga apa yang Tuan katakan karena dorongan hati sesaat pun, apa pun yang terjadi dalam masa depan yang jauh, kami anggap pastilah merupakan tangan pertolongan, tetapi beliau masih begitu kekanak-kanakan sehingga tidak terbayangkan menjadi seorang istri, dan jauh lebih seperti bayi daripada anak seusianya pada umumnya.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と少納言が言った。",
+      "id": "GNJ-17.02",
+      "indonesian": "Demikian kata Shonagon.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「そんなことはどうでもいいじゃありませんか、私が繰り返し繰り返しこれまで申し上げてあることをなぜ無視しようとなさるのですか。その幼稚な方を私が好きでたまらないのは、こればかりは前生の縁に違いないと、それを私が客観的に見ても思われます。許してくだすって、この心持ちを直接女王さんに話させてくださいませんか。",
+      "id": "GNJ-17.03",
+      "indonesian": "“Bukankah hal seperti itu tidak perlu dipersoalkan? Mengapa Anda hendak mengabaikan apa yang telah berulang kali saya sampaikan sampai sekarang? Bahwa saya begitu menyukai gadis yang masih kekanak-kanakan itu, hal ini pastilah merupakan ikatan dari kehidupan sebelumnya, dan bahkan bila saya memandangnya secara objektif pun saya merasa demikian. Izinkanlah saya menyampaikan perasaan ini langsung kepada sang putri.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "あしわかの浦にみるめは難くともこは立ちながら帰る波かは",
+      "id": "GNJ-17.04",
+      "indonesian": "Di teluk Ashiwaka, meski sulit melihat rumput laut di dasar air, bukankah ombak yang datang ini akan pulang sambil tetap berdiri di sini?",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "私をお見くびりになってはいけません」",
+      "id": "GNJ-17.05",
+      "indonesian": "Janganlah Anda meremehkan saya.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "源氏がこう言うと、",
+      "id": "GNJ-17.06",
+      "indonesian": "Ketika Genji berkata demikian,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「それはもうほんとうにもったいなく思っているのでございます。",
+      "id": "GNJ-17.07",
+      "indonesian": "“Hal itu sungguh kami anggap sebagai kehormatan yang terlalu besar.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "寄る波の心も知らで和歌の浦に玉藻なびかんほどぞ浮きたる",
+      "id": "GNJ-17.08",
+      "indonesian": "Tanpa mengetahui hati ombak yang mendekat, betapa mengambangnya diriku yang hendak melayangkan rumput laut permata di teluk Waka.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "このことだけは御信用ができませんけれど」",
+      "id": "GNJ-17.09",
+      "indonesian": "Hanya hal ini saja yang tidak dapat kami percayai.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "物馴れた少納言の応接のしように、源氏は何を言われても不快には思われなかった。「年を経てなど越えざらん逢坂の関」という古歌を口ずさんでいる源氏の美音に若い女房たちは酔ったような気持ちになっていた。女王は今夜もまた祖母を恋しがって泣いていた時に、遊び相手の童女が、",
+      "id": "GNJ-17.10",
+      "indonesian": "Terhadap cara Shonagon yang berpengalaman dalam melayani tamu, Genji tidak merasa tidak senang apa pun yang dikatakan kepadanya. Para dayang muda seolah mabuk mendengar suara indah Genji yang menyenandungkan lagu lama, “Bertahun-tahun berlalu, mengapa aku tidak melintasi Pos Osaka?” Pada malam itu sang putri kembali menangis merindukan neneknya, ketika gadis kecil teman bermainnya berkata,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「直衣を着た方が来ていらっしゃいますよ。宮様が来ていらっしゃるのでしょう」",
+      "id": "GNJ-17.11",
+      "indonesian": "“Ada tuan yang mengenakan noshi datang. Barangkali Pangeran yang datang.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言ったので、起きて来て、",
+      "id": "GNJ-17.12",
+      "indonesian": "Karena gadis itu berkata demikian, sang putri bangun dan datang, lalu berkata,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「少納言、直衣着た方どちら、宮様なの」",
+      "id": "GNJ-17.13",
+      "indonesian": "“Shonagon, di mana tuan yang mengenakan noshi itu? Apakah itu Pangeran?”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "こう言いながら乳母のそばへ寄って来た声がかわいかった。これは父宮ではなかったが、やはり深い愛を小女王に持つ源氏であったから、心がときめいた。",
+      "id": "GNJ-17.14",
+      "indonesian": "Suara sang putri yang sambil berkata demikian mendekati pengasuhnya terdengar menggemaskan. Orang itu bukanlah ayahnya sang pangeran, tetapi karena ia adalah Genji yang juga menyimpan cinta yang dalam kepada putri kecil itu, hatinya berdebar.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「こちらへいらっしゃい」",
+      "id": "GNJ-17.15",
+      "indonesian": "“Kemarilah.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言ったので、父宮でなく源氏の君であることを知った女王は、さすがにうっかりとしたことを言ってしまったと思うふうで、乳母のそばへ寄って、",
+      "id": "GNJ-17.16",
+      "indonesian": "Karena Genji berkata demikian, sang putri yang mengetahui bahwa orang itu bukan ayahnya melainkan Genji merasa seolah telah mengatakan sesuatu yang ceroboh, lalu mendekati pengasuhnya dan berkata,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「さあ行こう。私は眠いのだもの」",
+      "id": "GNJ-17.17",
+      "indonesian": "“Ayo pergi. Aku mengantuk, tahu.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言う。",
+      "id": "GNJ-17.18",
+      "indonesian": "Demikian katanya.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「もうあなたは私に御遠慮などしないでもいいんですよ。私の膝の上へお寝みなさい」",
+      "id": "GNJ-17.19",
+      "indonesian": "“Anda tidak perlu lagi sungkan kepada saya. Tidurlah di pangkuan saya.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と源氏が言った。",
+      "id": "GNJ-17.20",
+      "indonesian": "Demikian kata Genji.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「お話しいたしましたとおりでございましょう。こんな赤様なのでございます」",
+      "id": "GNJ-17.21",
+      "indonesian": "“Bukankah seperti yang telah saya ceritakan? Beliau masih bayi seperti ini.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "乳母に源氏のほうへ押し寄せられて、女王はそのまま無心にすわっていた。源氏が御簾の下から手を入れて探ってみると柔らかい着物の上に、ふさふさとかかった端の厚い髪が手に触れて美しさが思いやられるのである。手をとらえると、父宮でもない男性の近づいてきたことが恐ろしくて、",
+      "id": "GNJ-17.22",
+      "indonesian": "Setelah didorong oleh pengasuhnya ke arah Genji, sang putri duduk begitu saja dengan polos. Ketika Genji memasukkan tangan dari bawah tirai dan meraba, di atas pakaian yang lembut tangannya menyentuh rambut tebal di ujung yang tergerai lebat, sehingga keindahannya dapat dibayangkan. Ketika Genji menangkap tangannya, sang putri merasa takut karena seorang laki-laki yang bukan ayahnya telah mendekat, lalu berkata,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「私、眠いと言っているのに」",
+      "id": "GNJ-17.23",
+      "indonesian": "“Padahal aku sudah bilang mengantuk.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言って手を引き入れようとするのについて源氏は御簾の中へはいって来た。",
+      "id": "GNJ-17.24",
+      "indonesian": "Sambil berkata demikian ia hendak menarik tangannya masuk, dan mengikuti gerakan itu Genji masuk ke dalam tirai.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「もう私だけがあなたを愛する人なんですよ。私をお憎みになってはいけない」",
+      "id": "GNJ-17.25",
+      "indonesian": "“Sekarang hanya sayalah orang yang mencintai Anda. Janganlah membenci saya.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "源氏はこう言っている。少納言が、",
+      "id": "GNJ-17.26",
+      "indonesian": "Genji berkata demikian. Shonagon berkata dengan gelisah,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「よろしくございません。たいへんでございます。お話しになりましても何の効果もございませんでしょうのに」",
+      "id": "GNJ-17.27",
+      "indonesian": "“Itu tidak pantas. Ini keterlaluan. Sekalipun Tuan berbicara kepadanya, bukankah tidak akan ada hasilnya?”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と困ったように言う。",
+      "id": "GNJ-17.28",
+      "indonesian": "Demikian katanya dengan kebingungan.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「いくら何でも私はこの小さい女王さんを情人にしようとはしない。まあ私がどれほど誠実であるかを御覧なさい」",
+      "id": "GNJ-17.29",
+      "indonesian": "“Bagaimanapun juga, saya tidak akan menjadikan putri kecil ini kekasih saya. Lihatlah betapa tulusnya saya.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "外には霙が降っていて凄い夜である。",
+      "id": "GNJ-17.30",
+      "indonesian": "Di luar hujan es turun, dan malam itu terasa mengerikan.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「こんなに小人数でこの寂しい邸にどうして住めるのですか」",
+      "id": "GNJ-17.31",
+      "indonesian": "“Dengan orang sesedikit ini, bagaimana Anda dapat tinggal di kediaman yang sepi ini?”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言って源氏は泣いていた。捨てて帰って行けない気がするのであった。",
+      "id": "GNJ-17.32",
+      "indonesian": "Sambil berkata demikian Genji menangis. Ia merasa tidak dapat meninggalkan mereka dan pulang.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「もう戸をおろしておしまいなさい。こわいような夜だから、私が宿直の男になりましょう。女房方は皆女王さんの室へ来ていらっしゃい」",
+      "id": "GNJ-17.33",
+      "indonesian": "“Turunkanlah pintu sekarang. Karena malam ini menakutkan, sayalah yang akan menjadi penjaga malam. Para dayang, datanglah semuanya ke kamar sang putri.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言って、馴れたことのように女王さんを帳台の中へ抱いてはいった。だれもだれも意外なことにあきれていた。乳母は心配をしながらも普通の闖入者を扱うようにはできぬ相手に歎息をしながら控えていた。小女王は恐ろしがってどうするのかと慄えているので肌も毛穴が立っている。かわいく思う源氏はささやかな異性を単衣に巻きくるんで、それだけを隔てに寄り添っていた。この所作がわれながら是認しがたいものとは思いながらも愛情をこめていろいろと話していた。",
+      "id": "GNJ-17.34",
+      "indonesian": "Sambil berkata demikian, seolah sudah terbiasa, Genji menggendong sang putri masuk ke dalam kelambu tempat tidur. Semua orang terheran-heran atas hal yang tak terduga itu. Pengasuhnya, sambil merasa khawatir, hanya dapat menahan diri sambil mendesah karena lawannya bukanlah penyusup biasa yang dapat diperlakukan sembarangan. Putri kecil itu ketakutan dan gemetar memikirkan apa yang akan terjadi, sehingga kulitnya merinding. Genji yang merasa sayang membungkus tubuh kecil dari jenis kelamin lain itu dengan pakaian tunggal, dan berbaring di sisinya hanya dengan penghalang itu. Sambil berpikir bahwa tindakannya sendiri sulit dibenarkan, ia berbicara berbagai hal dengan penuh kasih sayang.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「ねえ、いらっしゃいよ、おもしろい絵がたくさんある家で、お雛様遊びなんかのよくできる私の家へね」",
+      "id": "GNJ-17.35",
+      "indonesian": "“Hei, marilah ke rumah saya, rumah yang memiliki banyak gambar menarik dan tempat Anda dapat bermain boneka hina dengan leluasa.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "こんなふうに小さい人の気に入るような話をしてくれる源氏の柔らかい調子に、姫君は恐ろしさから次第に解放されていった。しかし不気味であることは忘れずに、眠り入ることはなくて身じろぎしながら寝ていた。この晩は夜通し風が吹き荒れていた。",
+      "id": "GNJ-17.36",
+      "indonesian": "Mendengar nada lembut Genji yang menceritakan hal-hal yang menyenangkan bagi anak kecil itu, sang putri berangsur-angsur terbebas dari rasa takut. Namun ia tidak melupakan rasa ngeri itu, tidak dapat tertidur, dan berbaring sambil terus bergerak gelisah. Sepanjang malam itu angin bertiup kencang tanpa henti.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「ほんとうにお客様がお泊まりにならなかったらどんなに私たちは心細かったでしょう。同じことなら女王様がほんとうの御結婚のできるお年であればね」",
+      "id": "GNJ-17.37",
+      "indonesian": "“Sungguh, seandainya tamu itu tidak menginap, betapa cemasnya kita. Kalau saja sang putri sudah berusia cukup untuk benar-benar menikah, tentu akan lebih baik.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "などと女房たちはささやいていた。心配でならない乳母は帳台の近くに侍していた。風の少し吹きやんだ時はまだ暗かったが、帰る源氏はほんとうの恋人のもとを別れて行く情景に似ていた。",
+      "id": "GNJ-17.38",
+      "indonesian": "Demikian para dayang berbisik-bisik. Pengasuh yang sangat khawatir berjaga di dekat kelambu tempat tidur. Ketika angin sedikit reda, hari masih gelap, tetapi Genji yang hendak pulang tampak seperti pemandangan seseorang yang berpisah dari kekasihnya yang sebenarnya.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「かわいそうな女王さんとこんなに親しくなってしまった以上、私はしばらくの間もこんな家へ置いておくことは気がかりでたまらない。私の始終住んでいる家へお移ししよう。こんな寂しい生活をばかりしていらっしゃっては女王さんが神経衰弱におなりになるから」",
+      "id": "GNJ-17.39",
+      "indonesian": "“Setelah menjadi sedekat ini dengan sang putri yang malang, saya merasa sangat gelisah membiarkannya tinggal di rumah seperti ini walau hanya sebentar. Saya akan memindahkannya ke rumah tempat saya selalu tinggal. Jika terus hidup dalam kesepian seperti ini, sang putri akan menjadi lemah saraf.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と源氏が言った。",
+      "id": "GNJ-17.40",
+      "indonesian": "Demikian kata Genji.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「宮様もそんなにおっしゃいますが、あちらへおいでになることも、四十九日が済んでからがよろしかろうと存じております」",
+      "id": "GNJ-17.41",
+      "indonesian": "“Pangeran pun berkata demikian, tetapi saya kira lebih baik beliau pergi ke sana setelah upacara empat puluh sembilan hari selesai.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「お父様のお邸ではあっても、小さい時から別の所でお育ちになったのだから、私に対するお気持ちと親密さはそう違わないでしょう。今からいっしょにいることが将来の障りになるようなことは断じてない。私の愛が根底の深いものになるだけだと思う」",
+      "id": "GNJ-17.42",
+      "indonesian": "“Sekalipun itu kediaman ayahnya, karena sejak kecil beliau dibesarkan di tempat lain, perasaan dan kedekatannya kepada saya tentu tidak jauh berbeda. Berada bersama sejak sekarang sama sekali tidak akan menjadi penghalang di masa depan. Saya kira hal itu hanya akan membuat cinta saya berakar dalam.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と女王の髪を撫でながら源氏は言って顧みながら去った。深く霧に曇った空も艶であって、大地には霜が白かった。ほんとうの恋の忍び歩きにも適した朝の風景であると思うと、源氏は少し物足りなかった。近ごろ隠れて通っている人の家が途中にあるのを思い出して、その門をたたかせたが内へは聞こえないらしい。しかたがなくて供の中から声のいい男を選んで歌わせた。",
+      "id": "GNJ-17.43",
+      "indonesian": "Sambil membelai rambut sang putri Genji berkata demikian, lalu pergi sambil menoleh ke belakang. Langit yang tertutup kabut tebal pun tampak anggun, dan di tanah embun beku berwarna putih. Ketika berpikir bahwa pemandangan pagi itu cocok pula untuk kunjungan cinta yang sebenarnya secara sembunyi-sembunyi, Genji merasa sedikit tidak puas. Ia teringat bahwa di tengah jalan ada rumah seseorang yang akhir-akhir ini ia kunjungi secara diam-diam, lalu menyuruh mengetuk pintunya, tetapi tampaknya suara itu tidak terdengar ke dalam. Karena tidak ada jalan lain, ia memilih seorang laki-laki bersuara bagus dari para pengiringnya dan menyuruhnya bernyanyi.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "朝ぼらけ霧立つ空の迷ひにも行き過ぎがたき妹が門かな",
+      "id": "GNJ-17.44",
+      "indonesian": "Saat fajar menyingsing, dalam kebingungan langit berkabut, sulitlah aku melewati gerbang kekasihku.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "二度繰り返させたのである。気のきいたふうをした下仕えの女中を出して、",
+      "id": "GNJ-17.45",
+      "indonesian": "Ia menyuruh lagu itu diulang dua kali. Mereka mengeluarkan pelayan perempuan yang tampak cerdik, lalu menyuruhnya berkata,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "立ちとまり霧の籬の過ぎうくば草の戸ざしに障りしもせじ",
+      "id": "GNJ-17.46",
+      "indonesian": "Jika engkau berhenti dan sulit melewati pagar berkabut, pintu rumput yang tertutup ini pun tidak akan menjadi penghalang.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言わせた。女はすぐに門へはいってしまった。それきりだれも出て来ないので、帰ってしまうのも冷淡な気がしたが、夜がどんどん明けてきそうで、きまりの悪さに二条の院へ車を進めさせた。",
+      "id": "GNJ-17.47",
+      "indonesian": "Perempuan itu segera masuk ke dalam gerbang. Setelah itu tidak ada lagi orang yang keluar, sehingga pulang begitu saja terasa dingin, tetapi hari tampaknya akan segera terang, dan karena merasa malu Genji menyuruh keretanya maju ke Nijo no In.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "かわいかった小女王を思い出して、源氏は独り笑みをしながら又寝をした。朝おそくなって起きた源氏は手紙をやろうとしたが、書く文章も普通の恋人扱いにはされないので、筆を休め休め考えて書いた。よい絵なども贈った。",
+      "id": "GNJ-17.48",
+      "indonesian": "Teringat putri kecil yang menggemaskan itu, Genji tidur lagi sambil tersenyum sendiri. Ketika bangun agak siang, Genji hendak mengirim surat, tetapi karena tulisan itu tidak dapat memperlakukan sang putri seperti kekasih biasa, ia menulis sambil berulang kali menghentikan penanya untuk berpikir. Ia juga mengirim gambar-gambar yang bagus.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "今日は按察使大納言家へ兵部卿の宮が来ておいでになった。以前よりもずっと邸が荒れて、広くて古い家に小人数でいる寂しさが宮のお心を動かした。",
+      "id": "GNJ-17.49",
+      "indonesian": "Hari itu Pangeran Hyobukyo datang ke kediaman keluarga Dainagon Azechi. Kediaman itu jauh lebih rusak daripada sebelumnya, dan kesepian tinggal dengan sedikit orang di rumah yang luas dan tua itu menggerakkan hati Pangeran.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「こんな所にしばらくでも小さい人がいられるものではない。やはり私の邸のほうへつれて行こう。たいしたむずかしい所ではないのだよ。乳母は部屋をもらって住んでいればいいし、女王は何人も若い子がいるからいっしょに遊んでいれば非常にいいと思う」",
+      "id": "GNJ-17.50",
+      "indonesian": "“Di tempat seperti ini, anak sekecil itu tidak dapat tinggal walau hanya sebentar. Lebih baik kubawa saja ke kediamanku. Itu bukanlah tempat yang begitu sulit. Pengasuhnya dapat tinggal dengan menerima sebuah kamar, dan karena sang putri akan bersama banyak anak muda, mereka dapat bermain bersama, itu akan sangat baik menurutku.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "などとお言いになった。そばへお呼びになった小女王の着物には源氏の衣服の匂いが深く沁んでいた。",
+      "id": "GNJ-17.51",
+      "indonesian": "Demikian Pangeran berkata. Pada pakaian putri kecil yang dipanggil ke sisinya, bau pakaian Genji meresap dalam.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「いい匂いだね。けれど着物は古くなっているね」",
+      "id": "GNJ-17.52",
+      "indonesian": "“Baunya harum, ya. Tetapi pakaiannya sudah tua.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "心苦しく思召す様子だった。",
+      "id": "GNJ-17.53",
+      "indonesian": "Pangeran tampak merasa iba.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「今までからも病身な年寄りとばかりいっしょにいるから、時々は邸のほうへよこして、母と子の情合いのできるようにするほうがよいと私は言ったのだけれど、絶対的にお祖母さんはそれをおさせにならなかったから、邸のほうでも反感を起こしていた。そしてついにその人が亡くなったからといってつれて行くのは済まないような気もする」",
+      "id": "GNJ-17.54",
+      "indonesian": "“Karena sampai sekarang ia selalu bersama orang tua yang sakit-sakitan, aku pernah berkata bahwa sesekali ia sebaiknya dikirim ke kediamanku agar rasa kasih ibu dan anak dapat terjalin, tetapi neneknya sama sekali tidak mengizinkan hal itu, sehingga pihak kediamanku pun menimbulkan rasa tidak suka. Dan sekarang, hanya karena orang itu telah meninggal, membawanya pergi terasa seperti hal yang tidak patut.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と宮がお言いになる。",
+      "id": "GNJ-17.55",
+      "indonesian": "Demikian kata Pangeran.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「そんなに早くあそばす必要はございませんでしょう。お心細くても当分はこうしていらっしゃいますほうがよろしゅうございましょう。少し物の理解がおできになるお年ごろになりましてからおつれなさいますほうがよろしいかと存じます」",
+      "id": "GNJ-17.56",
+      "indonesian": "“Tidak perlu terburu-buru seperti itu, bukan? Sekalipun merasa cemas, untuk sementara lebih baik beliau tetap seperti ini. Saya kira lebih baik Tuan membawanya setelah beliau mencapai usia yang sedikit memahami berbagai hal.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "少納言はこう答えていた。",
+      "id": "GNJ-17.57",
+      "indonesian": "Shonagon menjawab demikian.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「夜も昼もお祖母様が恋しくて泣いてばかりいらっしゃいまして、召し上がり物なども少のうございます」",
+      "id": "GNJ-17.58",
+      "indonesian": "“Siang dan malam beliau hanya menangis merindukan neneknya, dan makanan yang beliau santap pun sedikit.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "とも歎いていた。実際姫君は痩せてしまったが、上品な美しさがかえって添ったかのように見える。",
+      "id": "GNJ-17.59",
+      "indonesian": "Ia juga mengeluh demikian. Memang sang putri telah menjadi kurus, tetapi keanggunan yang berkelas justru tampak bertambah.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「なぜそんなにお祖母様のことばかりをあなたはお思いになるの、亡くなった人はしかたがないんですよ。お父様がおればいいのだよ」",
+      "id": "GNJ-17.60",
+      "indonesian": "“Mengapa engkau hanya memikirkan nenekmu seperti itu? Orang yang telah meninggal tidak dapat diapa-apakan. Bukankah cukup ada ayahmu?”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と宮は言っておいでになった。日が暮れるとお帰りになるのを見て、心細がって姫君が泣くと、宮もお泣きになって、",
+      "id": "GNJ-17.61",
+      "indonesian": "Demikian kata Pangeran. Ketika hari gelap dan Pangeran hendak pulang, sang putri merasa cemas dan menangis, Pangeran pun ikut menangis, lalu berkata,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「なんでもそんなに悲しがってはしかたがない。今日明日にでもお父様の所へ来られるようにしよう」",
+      "id": "GNJ-17.62",
+      "indonesian": "“Bagaimanapun, bersedih seperti itu tidak ada gunanya. Hari ini atau besok akan kuatur agar engkau dapat datang ke tempat ayahmu.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "などと、いろいろになだめて宮はお帰りになった。母も祖母も失った女の将来の心細さなどを女王は思うのでなく、ただ小さい時から片時の間も離れず付き添っていた祖母が死んだと思うことだけが非常に悲しいのである。子供ながらも悲しみが胸をふさいでいる気がして遊び相手はいても遊ぼうとしなかった。それでも昼間は何かと紛れているのであったが、夕方ごろからめいりこんでしまう。こんなことで小さいおからだがどうなるかと思って、乳母も毎日泣いていた。その日源氏の所からは惟光をよこした。",
+      "id": "GNJ-17.63",
+      "indonesian": "Setelah menenangkannya dengan berbagai cara, Pangeran pulang. Sang putri tidak memikirkan kecemasan masa depan seorang perempuan yang kehilangan ibu dan neneknya, ia hanya merasa sangat sedih karena nenek yang sejak ia kecil tidak pernah berpisah darinya walau sesaat telah meninggal. Meskipun masih anak-anak, ia merasa kesedihan menyumbat dadanya, dan sekalipun ada teman bermain ia tidak mau bermain. Pada siang hari ia masih dapat teralihkan oleh berbagai hal, tetapi menjelang sore ia menjadi murung. Memikirkan apa yang akan terjadi pada tubuh kecil itu, pengasuhnya pun menangis setiap hari. Hari itu dari tempat Genji, Koremitsu dikirim datang.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "伺うはずですが宮中からお召しがあるので失礼します。おかわいそうに拝見した女王さんのことが気になってなりません。",
+      "id": "GNJ-17.64",
+      "indonesian": "“Saya seharusnya datang berkunjung, tetapi karena ada panggilan dari istana, mohon maaf saya tidak dapat datang. Saya tidak dapat berhenti memikirkan sang putri yang saya lihat dengan rasa iba.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "源氏からの挨拶はこれで惟光が代わりの宿直をするわけである。",
+      "id": "GNJ-17.65",
+      "indonesian": "Salam dari Genji adalah demikian, dan Koremitsu menjadi penjaga malam pengganti.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「困ってしまう。将来だれかと御結婚をなさらなければならない女王様を、これではもう源氏の君が奥様になすったような形をお取りになるのですもの。宮様がお聞きになったら私たちの責任だと言っておしかりになるでしょう」",
+      "id": "GNJ-17.66",
+      "indonesian": "“Ini menyulitkan. Terhadap sang putri yang kelak harus menikah dengan seseorang, dengan cara ini Genji seolah telah mengambil bentuk seakan beliau adalah istrinya. Jika Pangeran mendengarnya, beliau akan memarahi kita dan mengatakan bahwa itu tanggung jawab kita.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「ねえ女王様、お気をおつけになって、源氏の君のことは宮様がいらっしゃいました時にうっかり言っておしまいにならないようになさいませね」",
+      "id": "GNJ-17.67",
+      "indonesian": "“Hei, sang putri, berhati-hatilah, jangan sampai tanpa sengaja engkau menyebut-nyebut Genji ketika Pangeran datang, ya.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と少納言が言っても、小女王は、それが何のためにそうしなければならないかがわからないのである。少納言は惟光の所へ来て、身にしむ話をした。",
+      "id": "GNJ-17.68",
+      "indonesian": "Sekalipun Shonagon berkata demikian, putri kecil itu tidak mengerti mengapa hal itu harus dilakukan. Shonagon datang ke tempat Koremitsu dan menceritakan hal yang menyentuh hati.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「将来あるいはそうおなりあそばす運命かもしれませんが、ただ今のところはどうしてもこれは不つりあいなお間柄だと私らは存じますのに、御熱心に御縁組のことをおっしゃるのですもの、御酔興か何かと私どもは思うばかりでございます。今日も宮様がおいでになりまして、女の子だからよく気をつけてお守りをせい、うっかり油断をしていてはいけないなどとおっしゃいました時は、私ども何だか平気でいられなく思われました。昨晩のことなんか思い出すものですから」",
+      "id": "GNJ-17.69",
+      "indonesian": "“Di masa depan mungkin memang takdir beliau akan menjadi seperti itu, tetapi untuk saat ini kami menganggap ini adalah hubungan yang sama sekali tidak seimbang, namun beliau dengan bersungguh-sungguh membicarakan perjodohan, sehingga kami hanya dapat menganggapnya sebagai kegemaran sesaat atau semacamnya. Hari ini pun ketika Pangeran datang dan berkata bahwa karena beliau anak perempuan harus dijaga baik-baik dan tidak boleh lengah, kami merasa tidak dapat tetap tenang. Itu karena kami teringat peristiwa tadi malam.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "などと言いながらも、あまりに歎いて見せては姫君の処女であることをこの人に疑わせることになると用心もしていた。惟光もどんな関係なのかわからない気がした。帰って惟光が報告した話から、源氏はいろいろとその家のことが哀れに思いやられてならないのであったが、形式的には良人らしく一泊したあとであるから、続いて通って行かねばならぬが、それはさすがに躊躇された。酔興な結婚をしたように世間が批評しそうな点もあるので、心がおけて行けないのである。二条の院へ迎えるのが良策であると源氏は思った。手紙は始終送った。日が暮れると惟光を見舞いに出した。",
+      "id": "GNJ-17.70",
+      "indonesian": "Sambil berkata demikian, ia juga berhati-hati karena jika terlalu menunjukkan keluh kesah, hal itu akan membuat orang ini meragukan keperawanan sang putri. Koremitsu pun merasa tidak mengerti hubungan macam apa itu. Dari laporan yang disampaikan Koremitsu setelah pulang, Genji merasa berbagai hal tentang rumah itu sangat menyedihkan, tetapi karena secara formal ia telah menginap semalam seolah sebagai suami, ia seharusnya terus datang berkunjung, namun hal itu justru membuatnya ragu. Ada pula kemungkinan masyarakat akan mengkritiknya seolah ia melakukan pernikahan karena kegemaran sesaat, sehingga hatinya ciut dan ia tidak dapat pergi. Genji berpikir bahwa menyambut sang putri di Nijo no In adalah kebijakan yang baik. Surat terus ia kirimkan. Ketika hari gelap, ia mengirim Koremitsu untuk menjenguk.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "やむをえぬ用事があって出かけられないのを、私の不誠実さからだとお思いにならぬかと不安です。",
+      "id": "GNJ-17.71",
+      "indonesian": "“Saya cemas jangan-jangan Anda mengira saya tidak dapat pergi karena ketidaksetiaan saya, padahal ada urusan yang tidak dapat dihindari.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "などという手紙が書かれてくる。",
+      "id": "GNJ-17.72",
+      "indonesian": "Surat semacam itu ditulis dan dikirimkan.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「宮様のほうから、にわかに明日迎えに行くと言っておよこしになりましたので、取り込んでおります。長い馴染の古いお邸を離れますのも心細い気のすることと私どもめいめい申し合っております」",
+      "id": "GNJ-17.73",
+      "indonesian": "“Dari pihak Pangeran, tiba-tiba diberitahukan bahwa besok beliau akan datang menjemput, sehingga kami sedang sibuk. Meninggalkan kediaman lama yang telah lama akrab ini pun terasa mencemaskan, demikian kami saling membicarakan.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言葉数も少なく言って、大納言家の女房たちは今日はゆっくりと話し相手になっていなかった。忙しそうに物を縫ったり、何かを仕度したりする様子がよくわかるので、惟光は帰って行った。源氏は左大臣家へ行っていたが、例の夫人は急に出て来て逢おうともしなかったのである。面倒な気がして、源氏は東琴（和琴に同じ）を手すさびに弾いて、「常陸には田をこそ作れ、仇心かぬとや君が山を越え、野を越え雨夜来ませる」という田舎めいた歌詞を、優美な声で歌っていた。惟光が来たというので、源氏は居間へ呼んで様子を聞こうとした。惟光によって、女王が兵部卿の宮邸へ移転する前夜であることを源氏は聞いた。源氏は残念な気がした。宮邸へ移ったあとで、そういう幼い人に結婚を申し込むということも物好きに思われることだろう。小さい人を一人盗んで行ったという批難を受けるほうがまだよい。確かに秘密の保ち得られる手段を取って二条の院へつれて来ようと源氏は決心した。",
+      "id": "GNJ-17.74",
+      "indonesian": "Dengan kata-kata yang sedikit itu, para dayang keluarga Dainagon hari itu tidak dapat menjadi teman bicara dengan santai. Karena tampak jelas mereka sibuk menjahit sesuatu atau menyiapkan sesuatu, Koremitsu pulang. Genji telah pergi ke kediaman Menteri Kiri, tetapi nyonya yang dimaksud tiba-tiba tidak keluar dan tidak mau menemuinya. Merasa hal itu merepotkan, Genji memainkan azuma-koto (sama dengan wagon) untuk mengisi waktu, dan dengan suara yang anggun menyanyikan lirik yang terkesan pedesaan, “Di Hitachi orang membuat sawah, apakah karena hati yang berkhianat engkau melintasi gunung, melintasi padang, dan datang pada malam hujan?” Karena dikatakan Koremitsu datang, Genji memanggilnya ke ruang duduk dan hendak menanyakan keadaan. Dari Koremitsu, Genji mendengar bahwa malam itu adalah malam sebelum sang putri pindah ke kediaman Pangeran Hyobukyo. Genji merasa kecewa. Setelah pindah ke kediaman Pangeran, melamar anak sekecil itu untuk menikah pun akan dianggap sebagai kegemaran yang aneh. Lebih baik menerima celaan bahwa ia telah mencuri seorang anak kecil. Genji memutuskan untuk membawanya ke Nijo no In dengan mengambil cara yang benar-benar dapat menjaga rahasia.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「明日夜明けにあすこへ行ってみよう。ここへ来た車をそのままにして置かせて、随身を一人か二人仕度させておくようにしてくれ」",
+      "id": "GNJ-17.75",
+      "indonesian": "“Besok saat fajar aku akan pergi ke sana. Biarkan kereta yang datang ke sini tetap di sini, dan siapkan satu atau dua pengawal.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "という命令を受けて惟光は立った。源氏はそののちもいろいろと思い悩んでいた。人の娘を盗み出した噂の立てられる不名誉も、もう少しあの人が大人で思い合った仲であればその犠牲も自分は払ってよいわけであるが、これはそうでもないのである。父宮に取りもどされる時の不体裁も考えてみる必要があると思ったが、その機会をはずすことはどうしても惜しいことであると考えて、翌朝は明け切らぬ間に出かけることにした。",
+      "id": "GNJ-17.76",
+      "indonesian": "Setelah menerima perintah itu, Koremitsu berangkat. Setelah itu Genji masih memikirkan berbagai hal dengan gelisah. Ketidak hormatan karena tersebar rumor bahwa ia mencuri anak orang, seandainya orang itu sedikit lebih dewasa dan mereka saling mencintai, pengorbanan itu layak ia bayar, tetapi keadaan ini tidaklah demikian. Ia berpikir perlu pula mempertimbangkan rasa malu ketika anak itu diambil kembali oleh ayahnya sang pangeran, tetapi karena merasa sangat sayang melewatkan kesempatan itu, ia memutuskan berangkat keesokan paginya sebelum hari benar-benar terang.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "夫人は昨夜の気持ちのままでまだ打ち解けてはいなかった。",
+      "id": "GNJ-17.77",
+      "indonesian": "Sang istri masih dalam perasaan tadi malam dan belum juga terbuka hatinya.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「二条の院にぜひしなければならないことのあったのを私は思い出したから出かけます。用を済ませたらまた来ることにしましょう」",
+      "id": "GNJ-17.78",
+      "indonesian": "“Saya teringat ada hal yang harus dilakukan di Nijo no In, jadi saya akan pergi. Setelah urusan selesai, saya akan datang lagi.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と源氏は不機嫌な妻に告げて、寝室をそっと出たので、女房たちも知らなかった。自身の部屋になっているほうで直衣などは着た。馬に乗せた惟光だけを付き添いにして源氏は大納言家へ来た。門をたたくと何の気なしに下男が門をあけた。車を静かに中へ引き込ませて、源氏の伴った惟光が妻戸をたたいて、しわぶきをすると、少納言が聞きつけて出て来た。",
+      "id": "GNJ-17.79",
+      "indonesian": "Genji memberitahu istrinya yang sedang tidak senang itu, lalu diam-diam keluar dari kamar tidur, sehingga para dayang pun tidak mengetahuinya. Di bagian yang menjadi kamarnya sendiri ia mengenakan noshi dan sebagainya. Hanya ditemani Koremitsu yang menunggang kuda, Genji datang ke kediaman Dainagon. Ketika pintu diketuk, seorang pelayan laki-laki membuka pintu tanpa berpikir apa-apa. Kereta ditarik masuk perlahan, dan Koremitsu yang menyertai Genji mengetuk pintu samping lalu berdeham, sehingga Shonagon mendengarnya dan keluar.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「来ていらっしゃるのです」",
+      "id": "GNJ-17.80",
+      "indonesian": "“Beliau datang.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言うと、",
+      "id": "GNJ-17.81",
+      "indonesian": "Ketika Koremitsu berkata demikian,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「女王様はやすんでいらっしゃいます。どちらから、どうしてこんなにお早く」",
+      "id": "GNJ-17.82",
+      "indonesian": "“Sang putri sedang beristirahat. Dari mana, mengapa sepagi ini?”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と少納言が言う。源氏が人の所へ通って行った帰途だと解釈しているのである。",
+      "id": "GNJ-17.83",
+      "indonesian": "Demikian kata Shonagon. Ia menafsirkan bahwa Genji sedang dalam perjalanan pulang dari mengunjungi seseorang.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「宮様のほうへいらっしゃるそうですから、その前にちょっと一言お話をしておきたいと思って」",
+      "id": "GNJ-17.84",
+      "indonesian": "“Katanya beliau akan pindah ke tempat Pangeran, jadi sebelum itu saya ingin membicarakan satu hal sebentar.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と源氏が言った。",
+      "id": "GNJ-17.85",
+      "indonesian": "Demikian kata Genji.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「どんなことでございましょう。まあどんなに確かなお返辞がおできになりますことやら」",
+      "id": "GNJ-17.86",
+      "indonesian": "“Hal apakah itu? Entah jawaban pasti macam apa yang dapat beliau berikan.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "少納言は笑っていた。源氏が室内へはいって行こうとするので、この人は当惑したらしい。",
+      "id": "GNJ-17.87",
+      "indonesian": "Shonagon tertawa. Karena Genji hendak masuk ke dalam ruangan, orang itu tampaknya kebingungan.",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「不行儀に女房たちがやすんでおりまして」",
+      "id": "GNJ-17.88",
+      "indonesian": "“Para dayang sedang beristirahat dengan tidak sopan.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "「まだ女王さんはお目ざめになっていないのでしょうね。私がお起こししましょう。もう朝霧がいっぱい降る時刻だのに、寝ているというのは」",
+      "id": "GNJ-17.89",
+      "indonesian": "“Sang putri belum bangun, bukan? Saya akan membangunkannya. Padahal sudah saatnya kabut pagi turun lebat, tetapi ia masih tidur.”",
+      "section": "05 Wakamurasaki (05 若紫)"
+    },
+    {
+      "english": "と言いながら寝室へはいる源氏を少納言は止めることもできなかった。源氏は無心によく眠っていた姫君を抱き上げて目をさまさせた。女王は父宮がお迎えにおいでになったのだと、まだまったくさめない心では思っていた。髪を撫でて直したりして、",
+      "id": "GNJ-17.90",
+      "indonesian": "Sambil berkata demikian Genji masuk ke kamar tidur, dan Shonagon tidak dapat menghentikannya. Genji mengangkat sang putri yang tidur nyenyak dengan polos dan membangunkannya. Sang putri, dengan hati yang belum sepenuhnya sadar, mengira ayahnya sang pangeran telah datang menjemputnya. Sambil membelai dan merapikan rambutnya,",
+      "section": "05 Wakamurasaki (05 若紫)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-17.01",
+    "last_paragraph_id": "GNJ-17.90",
+    "paragraph_count": 90,
+    "sections": [
+      "05 Wakamurasaki (05 若紫)"
+    ]
+  },
+  "reflection_questions": [
+    "Bagaimana bahasa ikatan kehidupan sebelumnya dipakai Genji untuk membenarkan keinginannya, dan apa akibatnya bagi posisi Shonagon?",
+    "Apa perbedaan antara perlindungan yang dibutuhkan sang putri yang berduka dan kepemilikan yang diklaim Genji dalam unit ini?",
+    "Mengapa Genji lebih memilih celaan karena mencuri anak daripada melamar secara terbuka setelah sang putri pindah ke rumah ayahnya?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-17",
+  "sort_order": 17,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Pembaca memahami bagaimana bahasa takdir dan karma dipakai tokoh Heian untuk membenarkan keinginan pribadi.",
+      "Unit ini melatih pembaca membedakan perlindungan, cinta, dan penguasaan dalam hubungan yang timpang usia dan kuasa.",
+      "Adegan duka sang putri memperlihatkan ketajaman Murasaki menggambarkan psikologi anak yang kehilangan pengasuh utamanya.",
+      "Sajak-sajak yang dipertukarkan menunjukkan peran puisi sebagai alat rayuan, penolakan halus, dan penjagaan muka di istana.",
+      "Pembaca melihat kedudukan pengasuh seperti Shonagon yang harus melindungi anak majikannya tanpa kuasa formal yang besar.",
+      "Unit ini membuka pemahaman tentang perkawinan dan pengasuhan perempuan bangsawan Heian yang ditentukan keluarga dan status.",
+      "Kontras antara keindahan alam pagi dan tindakan Genji mengajarkan pembacaan sastra yang tidak berhenti pada permukaan estetis."
+    ],
+    "global_meaning": "Unit ini melanjutkan bab Wakamurasaki pada saat Genji mendesak agar putri kecil yang kelak dikenal sebagai Murasaki diserahkan kepadanya, sedangkan Shonagon, pengasuh sang putri, menolak dengan alasan usia anak itu yang masih sangat muda dan kedudukan istri-istri di kediaman ayahnya. Genji membenarkan keinginannya dengan bahasa ikatan kehidupan sebelumnya dan sajak-sajak rayuan, lalu pada malam berhujan es ia masuk ke balik tirai, menggendong sang putri ke kelambu, dan bermalam di sisinya sambil berjanji tidak akan menjadikannya kekasih. Pagi harinya ia pergi, singgah menggoda perempuan lain, kemudian mengirim surat dan gambar. Ayah sang putri, Pangeran Hyobukyo, datang, mencium bau pakaian Genji pada pakaian anaknya, dan berencana membawanya ke kediamannya sendiri. Shonagon menunda kepindahan itu, tetapi Genji, yang merasa secara formal telah bermalam sebagai suami dan takut kehilangan kesempatan, memutuskan menculik anak itu ke Nijo no In sebelum ayahnya menjemput. Unit berakhir ketika Genji tiba sebelum fajar, masuk ke kamar tidur, dan mengangkat sang putri yang masih mengira ayahnya yang datang. Ketegangan unit terletak pada perbedaan antara bahasa cinta Genji dan kenyataan bahwa yang dihadapinya adalah anak yatim yang berduka, takut, dan tidak memahami maksud orang dewasa di sekelilingnya.",
+    "misconceptions": "Kesalahpahaman yang perlu diluruskan ialah anggapan bahwa karena Genji berjanji tidak menjadikan sang putri kekasih dan memperlakukannya dengan lembut, peristiwa ini dapat disebut kisah cinta yang wajar. Teks sendiri menunjukkan anak itu takut, menangis merindukan neneknya, dan tidak memahami maksud Genji, sedangkan Genji merencanakan penculikan tanpa persetujuan ayahnya. Membaca unit ini sebagai romantisasi akan mengabaikan pagar isi yang ditegaskan sejak awal, yaitu bahwa dunia istana abad ke-11 harus dibaca kritis, bukan dijadikan teladan hubungan masa kini. Pembaca yang memperhatikan urutan peristiwa, penutur dialog, dan negasi dalam teks akan melihat bahwa kelembutan bahasa Genji tidak menghapus paksaan yang mendasari rencana penculikan itu sejak awal sampai akhir unit ini.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "前生の縁に違いない",
+        "explanation": "Ungkapan ikatan kehidupan sebelumnya dipakai Genji untuk memberi dasar metafisis pada keinginannya yang sangat pribadi. Dengan menyebutnya takdir, ia mengalihkan tanggung jawab dari pilihannya sendiri dan membuat penolakan Shonagon tampak seperti melawan kehendak yang lebih tinggi. Pembaca perlu melihat fungsi retoris ungkapan ini dalam dunia Heian yang percaya karma dan reinkarnasi, bukan menerimanya sebagai pembenaran moral atas tindakan Genji terhadap seorang anak.",
+        "heading": "Ungkapan ikatan kehidupan sebelumnya dipakai Genji untuk memberi dasar metafisis pada keinginannya yang…"
+      },
+      {
+        "arabic_phrase": "女王は今夜もまた祖母を恋しがって泣いていた",
+        "explanation": "Kalimat ini menegaskan keadaan emosional sang putri yang sebenarnya: ia menangis karena merindukan nenek yang baru meninggal, bukan karena menanti kekasih. Kontras antara duka anak itu dan rayuan Genji menjadi pusat kritik pembacaan unit ini. Murasaki menunjukkan kesepian dan kerentanan sang putri secara konkret, sehingga kehadiran Genji tidak dapat dibaca hanya sebagai pertolongan romantis tanpa memperhatikan ketimpangan usia dan kuasa.",
+        "heading": "Kalimat ini menegaskan keadaan emosional sang putri yang sebenarnya: ia menangis karena merindukan nenek…"
+      },
+      {
+        "arabic_phrase": "私だけがあなたを愛する人なんですよ",
+        "explanation": "Pernyataan bahwa hanya dirinyalah yang mencintai sang putri adalah klaim kepemilikan yang diucapkan kepada anak yang baru kehilangan ibu dan neneknya. Kata-kata itu menutup ruang bagi ayah, pengasuh, dan keluarga lain, serta menempatkan Genji sebagai satu-satunya sumber kasih. Dalam konteks istana Heian, bahasa semacam ini menunjukkan bagaimana cinta, perlindungan, dan penguasaan atas perempuan bercampur menjadi satu, dan pembaca modern diajak membedakan ketiganya secara kritis.",
+        "heading": "Pernyataan bahwa hanya dirinyalah yang mencintai sang putri adalah klaim kepemilikan yang diucapkan kepada…"
+      },
+      {
+        "arabic_phrase": "いくら何でも私はこの小さい女王さんを情人にしようとはしない",
+        "explanation": "Janji Genji bahwa bagaimanapun ia tidak akan menjadikan putri kecil itu kekasihnya penting karena menunjukkan ia sendiri sadar batas yang dilanggarnya. Namun janji itu diucapkan setelah ia masuk ke balik tirai dan sebelum ia bermalam di kelambu yang sama, sehingga kata-kata dan tindakan tidak sepenuhnya sejalan. Ketegangan inilah yang membuat adegan ini tidak sederhana: ada pengekangan, tetapi juga ada pelanggaran terhadap ruang dan rasa aman seorang anak.",
+        "heading": "Janji Genji bahwa bagaimanapun ia tidak akan menjadikan putri kecil itu kekasihnya penting karena…"
+      },
+      {
+        "arabic_phrase": "ほんとうの恋の忍び歩きにも適した朝の風景",
+        "explanation": "Pemandangan pagi berkabut dan berembun beku digambarkan cocok untuk kunjungan cinta sembunyi-sembunyi, dan Genji merasa sedikit tidak puas karena perpisahannya bukan perpisahan kekasih dewasa. Narasi memperlihatkan bagaimana estetika Heian membingkai bahkan tindakan yang problematis dengan keindahan musim dan cahaya. Pembaca diajak menikmati ketajaman pengamatan Murasaki sekaligus menyadari bahwa keindahan bahasa tidak menghapus persoalan kuasa dalam peristiwa yang diceritakan.",
+        "heading": "Pemandangan pagi berkabut dan berembun beku digambarkan cocok untuk kunjungan cinta sembunyi-sembunyi, dan…"
+      },
+      {
+        "arabic_phrase": "小さい人を一人盗んで行ったという批難を受けるほうがまだよい",
+        "explanation": "Genji secara sadar menimbang celaan masyarakat dan memilih dicela karena mencuri seorang anak daripada tampak aneh melamar anak sekecil itu setelah ia pindah ke rumah ayahnya. Pertimbangan ini menunjukkan reputasi dan kesempatan lebih menentukan daripada persetujuan sang putri atau ayahnya. Frasa ini menjadi kunci membaca unit secara kritis, karena narator tidak menyembunyikan bahwa rencana Genji adalah penculikan, betapa pun lembut bahasa yang ia gunakan sebelumnya.",
+        "heading": "Genji secara sadar menimbang celaan masyarakat dan memilih dicela karena mencuri seorang anak daripada…"
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Yosano Akiko, Shinshin'yaku Genji Monogatari (1939).",
+      "Norma Field, The Splendor of Longing in the Tale of Genji (1987)."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini berguna untuk melatih kepekaan terhadap batas dan persetujuan: kata-kata manis, hadiah, dan janji perlindungan tidak otomatis berarti hubungan itu sehat, apalagi bila ada perbedaan usia dan kuasa yang besar. Pelajar dapat belajar menanyakan siapa yang berhak memutuskan, siapa yang dilindungi, dan siapa yang menanggung risiko, lalu menerapkan pertanyaan itu pada bacaan, pergaulan, dan media yang meromantisasi hubungan timpang. Sikap kritis semacam ini tidak mengurangi penghargaan pada keindahan sastra klasik, melainkan membuat penghargaan itu lebih dewasa dan bertanggung jawab."
+    ]
+  },
+  "title_id": "Unit 17 — Wakamurasaki: Genji Mendesak dan Merencanakan Penculikan Sang Putri",
+  "title_original": "Genji Monogatari — Unit 17",
+  "toc_label": "Unit 17 — Wakamurasaki: Genji Mendesak dan Merencanakan Penculikan Sang Putri",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan baru dari Jepang modern Yosano Akiko (Aozora Bunko), bukan dari Jepang klasik dan bukan dari Waley, Seidensticker, atau Tyler. Nama ditulis tanpa makron sesuai SPEC. Sajak waka diterjemahkan maknanya dengan mempertahankan citraan ombak, teluk, dan kabut. Kolasi cetakan fisik belum dilakukan;"
+  ]
+}

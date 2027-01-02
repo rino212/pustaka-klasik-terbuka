@@ -1,0 +1,652 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 21 — Akhir Suetsumuhana dan Awal Momiji no Ga: Tari Seigaiha: 85 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-21.01–GNJ-21.85); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-21-done",
+  "glossary": [
+    {
+      "definition": "Nama yang melekat pada putri Hitachi dari sajak coretan Genji tentang bunga safflower.",
+      "term": "Suetsumuhana"
+    },
+    {
+      "definition": "Tari istana terkenal yang ditarikan Genji dan To no Chujo dalam uji musik.",
+      "term": "Seigaiha"
+    },
+    {
+      "definition": "Judul bab ketujuh, Perjamuan Daun Maple, merujuk kunjungan kekaisaran ke Suzakuin.",
+      "term": "Momiji no Ga"
+    },
+    {
+      "definition": "Nyogo kesayangan Kaisar dan ibu tiri Genji, sasaran cinta terlarangnya.",
+      "term": "Fujitsubo"
+    },
+    {
+      "definition": "Makhluk surgawi bersuara merdu dalam kepercayaan Buddha, perbandingan suara nyanyian penari.",
+      "term": "Karyobinga"
+    },
+    {
+      "definition": "Perayaan Tahun Baru ketika bangsawan muda berkeliling menyanyi dan menari.",
+      "term": "otoko-toka"
+    }
+  ],
+  "id": "tale-of-genji-unit-21",
+  "id_number": 21,
+  "intro": "Unit ini menutup bab Suetsumuhana dan membuka bab Momiji no Ga. Terjemahan Indonesia ini dibuat baru dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari bahasa Jepang klasik dan bukan dari terjemahan Inggris mana pun. Tanka kepala bab Momiji no Ga adalah karya Yosano Akiko, ditandai (Akiko), dan catatan penerjemah dalam teks diterjemahkan apa adanya. Pagar isi: ejekan atas rupa perempuan, poligami istana Heian, dan hubungan Genji dengan Fujitsubo, ibu tirinya, dibaca kritis sebagai dunia abad ke-11, bukan romantisasi dan bukan panduan.",
+  "kicker_label": "Unit 21 — Akhir Suetsumuhana dan Awal Momiji no Ga: Tari Seigaiha",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 21 — Akhir Suetsumuhana dan Awal Momiji no Ga: Tari Seigaiha. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 21 — Akhir Suetsumuhana dan Awal Momiji no Ga: Tari Seigaiha",
+  "number": 21,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-21",
+  "paragraphs": [
+    {
+      "english": "と歌い、また、「霰雪白紛紛、幼者形不蔽」と吟じていたが、白楽天のその詩の終わりの句に鼻のことが言ってあるのを思って源氏は微笑された。頭中将があの自分の新婦を見たらどんな批評をすることだろう、何の譬喩を用いて言うだろう、自分の行動に目を離さない人であるから、そのうちこの関係に気がつくであろうと思うと源氏は救われがたい気がした。女王が普通の容貌の女であったら、源氏はいつでもその人から離れて行ってもよかったであろうが、醜い姿をはっきりと見た時から、かえってあわれむ心が強くなって、良人らしく、物質的の補助などもよくしてやるようになった。黒貂の毛皮でない絹、綾、綿、老いた女たちの着料になる物、門番の老人に与える物までも贈ったのである。こんなことは自尊心のある女には堪えがたいことに違いないが常陸の宮の女王はそれを素直に喜んで受けるのに源氏は安心して、せめてそうした世話をよくしてやりたいという気になり、生活費などものちには与えた。",
+      "id": "GNJ-21.01",
+      "indonesian": "Demikian ia bernyanyi, dan juga melantunkan, “Hujan es dan salju putih beterbangan, tubuh anak muda tidak tertutup,” tetapi ketika teringat bahwa pada bait akhir puisi Bai Juyi itu dikatakan hal tentang hidung, Genji tersenyum. Jika To no Chujo melihat pengantin perempuannya itu, kritik macam apa yang akan ia katakan, perumpamaan apa yang akan ia pakai, dan karena ia orang yang tidak melepaskan mata dari tindakan Genji, ia tentu akan segera menyadari hubungan ini, demikian Genji berpikir dan merasa tidak tertolong. Jika sang putri adalah perempuan berwajah biasa, Genji kapan pun boleh pergi meninggalkannya, tetapi sejak melihat dengan jelas penampilannya yang jelek, hati yang mengasihani justru menjadi kuat, dan ia menjadi seperti suami, melakukan bantuan materiil dan sebagainya dengan baik. Ia mengirim sutra yang bukan kulit sable hitam, kain aya, kapas, benda yang menjadi bahan pakaian perempuan tua, sampai benda yang diberikan kepada orang tua penjaga gerbang. Hal seperti ini pastilah tak tertahankan bagi perempuan yang mempunyai harga diri, tetapi karena putri Pangeran Hitachi menerimanya dengan jujur dan gembira, Genji merasa lega dan menjadi ingin setidaknya merawatnya dengan baik seperti itu, dan kemudian ia juga memberikan biaya hidup dan sebagainya.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "灯影で見た空蝉の横顔が美しいものではなかったが、姿態の優美さは十分の魅力があった。常陸の宮の姫君はそれより品の悪いはずもない身分の人ではないか、そんなことを思うと上品であるということは身柄によらぬことがわかる。男に対する洗練された態度、正義の観念の強さ、ついには負けて退却をしたなどと源氏は何かのことにつけて空蝉が思い出された。",
+      "id": "GNJ-21.02",
+      "indonesian": "Wajah samping Utsusemi yang dilihat dalam cahaya lampu bukanlah hal yang cantik, tetapi keanggunan posturnya mempunyai daya tarik yang cukup. Putri Pangeran Hitachi bukanlah orang yang statusnya seharusnya lebih tidak berkelas daripada itu, ketika memikirkan hal seperti itu, dapat diketahui bahwa berkelas tidak bergantung pada kedudukan. Sikap halus terhadap laki-laki, kuatnya gagasan keadilan, akhirnya kalah dan mundur, dan sebagainya, pada berbagai kesempatan Genji teringat Utsusemi.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "その年の暮れの押しつまったころに、源氏の御所の宿直所へ大輔の命婦が来た。源氏は髪を梳かせたりする用事をさせるのには、恋愛関係などのない女で、しかも戯談の言えるような女を選んで、この人などがよくその役に当たるのである。呼ばれない時でも大輔はそうした心安さからよく桐壺へ来た。",
+      "id": "GNJ-21.03",
+      "indonesian": "Pada masa akhir tahun itu yang semakin mendesak, Dayu no Myobu datang ke tempat jaga malam Genji di istana. Genji, untuk menyuruh melakukan keperluan seperti menyisir rambut, memilih perempuan yang tidak mempunyai hubungan cinta dan sebagainya dan yang dapat bercanda, dan orang ini sering mendapat peran itu. Sekalipun pada saat tidak dipanggil, Dayu karena keakraban seperti itu sering datang ke Kiritsubo.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「変なことがあるのでございますがね。申し上げないでおりますのも意地が悪いようにとられることですし、困ってしまって上がったのでございます」",
+      "id": "GNJ-21.04",
+      "indonesian": "“Ada hal yang aneh, ya. Tidak menceritakannya pun akan dianggap seolah saya berniat buruk, dan karena kesulitan saya naik datang.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "微笑を見せながらそのあとを大輔は言わない。",
+      "id": "GNJ-21.05",
+      "indonesian": "Sambil memperlihatkan senyum Dayu tidak mengatakan kelanjutannya.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「なんだろう。私には何も隠すことなんかない君だと思っているのに」",
+      "id": "GNJ-21.06",
+      "indonesian": "“Apa gerangan? Padahal saya mengira engkau orang yang tidak menyembunyikan apa pun dari saya.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「いいえ、私自身のことでございましたら、もったいないことですがあなた様に御相談に上がって申し上げます。この話だけは困ってしまいました」",
+      "id": "GNJ-21.07",
+      "indonesian": "“Tidak, jika ini hal saya sendiri, sekalipun lancang saya akan datang berkonsultasi dan menceritakannya kepada Tuan. Hanya cerita ini yang membuat saya kesulitan.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "なお言おうとしないのを、源氏は例のようにこの女がまた思わせぶりを始めたと見ていた。",
+      "id": "GNJ-21.08",
+      "indonesian": "Terhadap Dayu yang tetap tidak hendak berbicara, Genji melihatnya seperti biasa perempuan ini mulai lagi berpura-pura memberi harapan.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「常陸の宮から参ったのでございます」",
+      "id": "GNJ-21.09",
+      "indonesian": "“Ini datang dari Pangeran Hitachi.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "こう言って命婦は手紙を出した。",
+      "id": "GNJ-21.10",
+      "indonesian": "Sambil berkata demikian Myobu mengeluarkan surat.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「じゃ何も君が隠さねばならぬわけもないじゃないか」",
+      "id": "GNJ-21.11",
+      "indonesian": "“Kalau begitu tidak ada alasan engkau harus menyembunyikannya, bukan?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "こうは言ったが、受け取った源氏は当惑した。もう古くて厚ぼったくなった檀紙に薫香のにおいだけはよくつけてあった。ともかくも手紙の体はなしているのである。歌もある。",
+      "id": "GNJ-21.12",
+      "indonesian": "Sekalipun berkata demikian, Genji yang menerimanya kebingungan. Pada kertas dan yang sudah tua dan menjadi tebal, hanya bau dupa yang melekat dengan baik. Bagaimanapun bentuk surat itu terpenuhi. Ada sajak pula.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "唐衣君が心のつらければ袂はかくぞそぼちつつのみ",
+      "id": "GNJ-21.13",
+      "indonesian": "Pakaian Tang, karena hati Tuan begitu menyakitkan, lengan bajuku basah kuyup seperti ini tanpa henti.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "何のことかと思っていると、おおげさな包みの衣裳箱を命婦は前へ出した。",
+      "id": "GNJ-21.14",
+      "indonesian": "Ketika Genji berpikir apa ini, Myobu mengeluarkan ke depan kotak pakaian dengan bungkusan yang berlebihan.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「これがきまり悪くなくてきまりの悪いことってございませんでしょう。お正月のお召にというつもりでわざわざおつかわしになったようでございますから、お返しする勇気も私にございません。私の所へ置いておきましても先様の志を無視することになるでしょうから、とにかくお目にかけましてから処分をいたすことにしようと思うのでございます」",
+      "id": "GNJ-21.15",
+      "indonesian": "“Tidak ada hal yang tidak memalukan sememalukan ini, bukan? Karena tampaknya beliau sengaja mengirimkannya dengan maksud untuk pakaian Tahun Baru Tuan, saya pun tidak mempunyai keberanian mengembalikannya. Jika saya letakkan di tempat saya, hal itu akan mengabaikan maksud pihak sana, jadi saya berpikir bagaimanapun setelah memperlihatkannya kepada Tuan saya akan mengambil tindakan.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「君の所へ留めて置かれたらたいへんだよ。着物の世話をしてくれる家族もないのだからね、御親切をありがたく受けるよ」",
+      "id": "GNJ-21.16",
+      "indonesian": "“Jika ditinggalkan di tempatmu akan menjadi masalah besar. Ia tidak mempunyai keluarga yang mengurus pakaian, jadi aku menerima kebaikan hatinya dengan terima kasih.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "とは言ったが、もう戯談も口から出なかった。それにしてもまずい歌である。これは自作に違いない、侍従がおれば筆を入れるところなのだが、そのほかには先生はないのだからと思うと、その人の歌作に苦心をする様子が想像されておかしくて、",
+      "id": "GNJ-21.17",
+      "indonesian": "Sekalipun berkata demikian, canda tidak lagi keluar dari mulut Genji. Bagaimanapun sajak itu buruk. Ini pastilah karya sendiri, jika ada Jiju ia akan memasukkan pena perbaikan, tetapi selain itu tidak ada guru, ketika memikirkan hal itu terbayang keadaan orang itu bersusah payah membuat sajak dan terasa lucu, sehingga Genji berkata,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「もったいない貴婦人と言わなければならないのかもしれない」",
+      "id": "GNJ-21.18",
+      "indonesian": "“Mungkin harus dikatakan wanita bangsawan yang terlalu mulia.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と言いながら源氏は微笑して手紙と贈り物の箱をながめていた。命婦は真赤になっていた。臙脂の我慢のできないようないやな色に出た直衣で、裏も野暮に濃い、思いきり下品なその端々が外から見えているのである。悪感を覚えた源氏が、女の手紙の上へ無駄書きをするようにして書いているのを命婦が横目で見ていると、",
+      "id": "GNJ-21.19",
+      "indonesian": "Sambil berkata demikian Genji tersenyum dan memandang surat dan kotak hadiah. Myobu menjadi merah padam. Itu noshi yang keluar dengan warna merah menyala yang tak tertahankan dan tidak menyenangkan, lapisannya pun tebal dengan kampungan, dan ujung-ujungnya yang sangat rendahan terlihat dari luar. Ketika Myobu melihat dengan lirikan Genji yang merasakan keengganan menulis seolah membuat coretan sia-sia di atas surat perempuan itu, tertulis,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "なつかしき色ともなしに何にこの末摘花を袖に触れけん",
+      "id": "GNJ-21.20",
+      "indonesian": "Tanpa menjadi warna yang dirindukan, mengapa bunga safflower ini menyentuh lengan bajuku?",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "色濃き花と見しかども、とも読まれた。花という字にわけがありそうだと、月のさし込んだ夜などに時々見た女王の顔を命婦は思い出して、源氏のいたずら書きをひどいと思いながらもしまいにはおかしくなった。",
+      "id": "GNJ-21.21",
+      "indonesian": "Dapat pula dibaca, “Sekalipun kulihat sebagai bunga berwarna pekat.” Karena pada huruf bunga tampaknya ada alasan, Myobu teringat wajah sang putri yang kadang dilihat pada malam bulan masuk dan sebagainya, dan sekalipun menganggap coretan iseng Genji keterlaluan, akhirnya ia merasa lucu.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「くれなゐのひとはな衣うすくともひたすら朽たす名をし立てずば",
+      "id": "GNJ-21.22",
+      "indonesian": "“Sekalipun pakaian bunga merah itu tipis, asalkan tidak membiarkan nama membusuk dengan sepenuh hati,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "その我慢も人生の勤めでございますよ」",
+      "id": "GNJ-21.23",
+      "indonesian": "kesabaran itu pun adalah kewajiban hidup, ya.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "理解があるらしくこんなことを言っている命婦もたいした女ではないが、せめてこれだけの才分でもあの人にあればよかったと源氏は残念な気がした。身分が身分である、自分から捨てられたというような気の毒な名は立てさせたくないと思うのが源氏の真意だった。ここへ伺候して来る人の足音がしたので、",
+      "id": "GNJ-21.24",
+      "indonesian": "Myobu yang mengatakan hal seperti ini seolah mempunyai pengertian pun bukan perempuan yang luar biasa, tetapi Genji merasa sayang seandainya setidaknya bakat sebesar ini ada pada orang itu. Status adalah status, ia tidak ingin membuat orang itu menyandang nama menyedihkan seolah dibuang oleh dirinya, itulah maksud sebenarnya Genji. Karena terdengar langkah kaki orang yang datang melayani ke sini, Genji berkata,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「これを隠そうかね。男はこんな真似も時々しなくてはならないのかね」",
+      "id": "GNJ-21.25",
+      "indonesian": "“Apakah ini akan kusembunyikan? Laki-laki kadang-kadang harus melakukan tingkah seperti ini juga, ya?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "源氏はいまいましそうに言った。なぜお目にかけたろう、自分までが浅薄な人間に思われるだけだったと恥ずかしくなり命婦はそっと去ってしまった。",
+      "id": "GNJ-21.26",
+      "indonesian": "Genji berkata dengan tampak kesal. Mengapa ia memperlihatkannya, hal itu hanya membuat dirinya pun dianggap manusia dangkal, Myobu merasa malu dan pergi diam-diam.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "翌日命婦が清涼殿に出ていると、その台盤所を源氏がのぞいて、",
+      "id": "GNJ-21.27",
+      "indonesian": "Keesokan harinya ketika Myobu berada di Seiryoden, Genji mengintip tempat hidangan itu dan berkata,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「さあ返事だよ。どうも晴れがましくて堅くなってしまったよ」",
+      "id": "GNJ-21.28",
+      "indonesian": "“Ayo, ini balasannya. Entah bagaimana karena terlalu resmi menjadi kaku.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と手紙を投げた。おおぜいいた女官たちは源氏の手紙の内容をいろいろに想像した。「たたらめの花のごと、三笠の山の少女をば棄てて」という歌詞を歌いながら源氏は行ってしまった。また赤い花の歌であると思うと、命婦はおかしくなって笑っていた。理由を知らない女房らは口々に、",
+      "id": "GNJ-21.29",
+      "indonesian": "Sambil berkata demikian ia melemparkan surat. Para dayang istana yang banyak membayangkan berbagai isi surat Genji. Sambil menyanyikan lirik, “Seperti bunga tatarame, gadis Gunung Mikasa kubuang,” Genji pergi. Ketika berpikir itu lagi-lagi lagu bunga merah, Myobu merasa lucu dan tertawa. Para dayang yang tidak mengetahui alasannya berkata bergantian,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「なぜひとり笑いをしていらっしゃるの」",
+      "id": "GNJ-21.30",
+      "indonesian": "“Mengapa Anda tertawa sendiri?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と言った。",
+      "id": "GNJ-21.31",
+      "indonesian": "Demikian mereka berkata.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「いいえ寒い霜の朝にね、『たたらめの花のごと掻練好むや』という歌のように、赤くなった鼻を紛らすように赤い掻練を着ていたのをいつか見つかったのでしょう」",
+      "id": "GNJ-21.32",
+      "indonesian": "“Tidak, pada pagi embun beku yang dingin, ya, seperti lagu ‘Seperti bunga tatarame, apakah engkau suka kain kake-nuri’, ia mengenakan kake-nuri merah seolah menyamarkan hidung yang menjadi merah, dan hal itu suatu kali ketahuan, barangkali.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と大輔の命婦が言うと、",
+      "id": "GNJ-21.33",
+      "indonesian": "Ketika Dayu no Myobu berkata demikian,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「わざわざあんな歌をお歌いになるほど赤い鼻の人もここにはいないでしょう。左近の命婦さんか肥後の采女がいっしょだったのでしょうか、その時は」",
+      "id": "GNJ-21.34",
+      "indonesian": "“Di sini tentu tidak ada orang berhidung merah sampai Tuan sengaja menyanyikan lagu seperti itu. Apakah saat itu bersama Myobu Sakon atau Uneme Higo?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "などと、その人たちは源氏の謎の意味に自身らが関係のあるようにもないようにも言って騒いでいた。",
+      "id": "GNJ-21.35",
+      "indonesian": "Demikian dan sebagainya, orang-orang itu ribut mengatakan seolah mereka sendiri berhubungan atau tidak berhubungan dengan makna teka-teki Genji.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "命婦が持たせてよこした源氏の返書を、常陸の宮では、女房が集まって大騒ぎして読んだ。",
+      "id": "GNJ-21.36",
+      "indonesian": "Surat balasan Genji yang disuruh Myobu bawa, di Pangeran Hitachi para dayang berkumpul dan membacanya dengan keributan besar.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "逢はぬ夜を隔つる中の衣手に重ねていとど身も沁みよとや",
+      "id": "GNJ-21.37",
+      "indonesian": "Apakah engkau bermaksud membuat tubuhku semakin meresap, dengan menumpuk lengan pakaian yang memisahkan malam-malam tanpa pertemuan?",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "ただ白い紙へ無造作に書いてあるのが非常に美しい。",
+      "id": "GNJ-21.38",
+      "indonesian": "Ditulis begitu saja pada kertas putih biasa, hal itu sangat indah.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "三十日の夕方に宮家から贈った衣箱の中へ、源氏が他から贈られた白い小袖の一重ね、赤紫の織物の上衣、そのほかにも山吹色とかいろいろな物を入れたのを命婦が持たせてよこした。",
+      "id": "GNJ-21.39",
+      "indonesian": "Pada sore hari tanggal tiga puluh, ke dalam kotak pakaian yang dikirim dari keluarga Pangeran, Myobu menyuruh orang membawa benda yang dimasukkan Genji: satu set kosode putih yang dihadiahkan dari tempat lain, pakaian atas tenunan ungu kemerahan, dan selain itu benda berwarna yamabuki dan berbagai benda lain.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「こちらでお作りになったのがよい色じゃなかったというあてつけの意味があるのではないでしょうか」",
+      "id": "GNJ-21.40",
+      "indonesian": "“Bukankah ada makna sindiran bahwa yang dibuat di sini warnanya tidak baik?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と一人の女房が言うように、だれも常識で考えてそうとれるのであるが、",
+      "id": "GNJ-21.41",
+      "indonesian": "Seperti yang dikatakan seorang dayang, siapa pun yang berpikir dengan akal sehat dapat menafsirkannya demikian, tetapi para perempuan tua memutuskan demikian.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「でもあれだって赤くて、重々しいできばえでしたよ。まさかこちらの好意がむだになるということはないはずですよ」",
+      "id": "GNJ-21.42",
+      "indonesian": "“Tetapi itu pun merah dan hasil yang berat, ya. Tidak mungkin kebaikan hati pihak sini menjadi sia-sia, bukan?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "老いた女どもはそう決めてしまった。",
+      "id": "GNJ-21.43",
+      "indonesian": "Para perempuan tua memutuskan demikian.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「お歌だって、こちらのは意味が強く徹底しておできになっていましたよ。御返歌は技巧が勝ち過ぎてますね」",
+      "id": "GNJ-21.44",
+      "indonesian": "“Sajak pun, sajak pihak sini maknanya kuat dan tuntas dibuat, ya. Sajak balasan terlalu unggul tekniknya, ya.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "これもその連中の言うことである。末摘花も大苦心をした結晶であったから、自作を紙に書いておいた。",
+      "id": "GNJ-21.45",
+      "indonesian": "Ini pun perkataan kelompok itu. Suetsumuhana pun karena itu kristal usaha besar, menulis karyanya sendiri di kertas dan menyimpannya.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "元三日が過ぎてまた今年は男踏歌であちらこちらと若い公達が歌舞をしてまわる騒ぎの中でも、寂しい常陸の宮を思いやっていた源氏は、七日の白馬の節会が済んでから、お常御殿を下がって、桐壺で泊まるふうを見せながら夜がふけてから末摘花の所へ来た。これまでに変わってこの家が普通の家らしくなっていた。女王の姿も少し女らしいところができたように思われた。すっかり見違えるほどの人にできればどんなに犠牲の払いがいがあるであろうなどとも源氏は思っていた。日の出るころまでもゆるりと翌朝はとどまっていたのである。東側の妻戸をあけると、そこから向こうへ続いた廊がこわれてしまっているので、すぐ戸口から日がはいってきた。少しばかり積もっていた雪の光も混じって室内の物が皆よく見えた。源氏が直衣を着たりするのをながめながら横向きに寝た末摘花の頭の形もその辺の畳にこぼれ出している髪も美しかった。この人の顔も美しく見うる時が至ったらと、こんなことを未来に望みながら格子を源氏が上げた。かつてこの人を残らず見てしまった雪の夜明けに後悔されたことも思い出して、ずっと上へは格子を押し上げずに、脇息をそこへ寄せて支えにした。源氏が髪の乱れたのを直していると、非常に古くなった鏡台とか、支那出来の櫛箱、掻き上げの箱などを女房が運んで来た。さすがに普通の所にはちょっとそろえてあるものでもない男専用の髪道具もあるのを源氏はおもしろく思った。",
+      "id": "GNJ-21.46",
+      "indonesian": "Setelah tiga hari pertama tahun baru berlalu dan tahun ini pun di tengah keributan otoko-toka, para bangsawan muda berkeliling menyanyi dan menari ke sana kemari, Genji yang memikirkan Pangeran Hitachi yang sepi, setelah upacara Kuda Putih tanggal tujuh selesai, turun dari istana tetap, memperlihatkan sikap bermalam di Kiritsubo, dan setelah malam larut datang ke tempat Suetsumuhana. Berbeda dari sampai sekarang, rumah ini menjadi seperti rumah biasa. Penampilan sang putri pun terasa sedikit mempunyai sisi kewanitaan. Jika dapat dibuat menjadi orang yang sama sekali tidak dikenali, betapa pengorbanan akan terbayar, demikian pula Genji berpikir. Keesokan paginya ia tinggal dengan santai sampai saat matahari terbit. Ketika membuka pintu samping sisi timur, karena lorong yang berlanjut ke seberang dari sana telah rusak, matahari langsung masuk dari pintu. Cahaya salju yang menumpuk sedikit pun bercampur dan benda-benda di dalam ruangan semuanya terlihat baik. Sambil memandang Genji mengenakan noshi dan sebagainya, bentuk kepala Suetsumuhana yang tidur menyamping dan rambut yang tumpah ke tatami di sekitar itu pun indah. Genji berharap pada masa depan hal seperti ini, seandainya tiba saat wajah orang ini pun dapat terlihat cantik, dan menaikkan kisi-kisi. Teringat pula penyesalan pada fajar bersalju ketika ia telah melihat orang ini seluruhnya, ia tidak mendorong kisi-kisi ke atas terlalu jauh dan mendekatkan sandaran siku ke sana sebagai penopang. Ketika Genji merapikan rambutnya yang berantakan, dayang membawa meja rias yang sangat tua, kotak sisir buatan Tiongkok, kotak kake-age, dan sebagainya. Genji merasa menarik bahwa ada pula alat rambut khusus laki-laki yang memang tidak begitu lengkap tersedia di tempat biasa.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "末摘花が現代人風になったと見えるのは三十日に贈られた衣箱の中の物がすべてそのまま用いられているからであるとは源氏の気づかないところであった。よい模様であると思った袿にだけは見覚えのある気がした。",
+      "id": "GNJ-21.47",
+      "indonesian": "Bahwa Suetsumuhana tampak menjadi orang modern adalah karena benda-benda dalam kotak pakaian yang dihadiahkan tanggal tiga puluh semuanya dipakai apa adanya, hal itu adalah titik yang tidak disadari Genji. Hanya pada uchiki yang ia kira bermotif baik ia merasa ada ingatan pernah melihatnya.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「春になったのですからね。今日は声も少しお聞かせなさいよ、鶯よりも何よりもそれが待ち遠しかったのですよ」",
+      "id": "GNJ-21.48",
+      "indonesian": "“Karena sudah musim semi, ya. Hari ini perdengarkanlah sedikit suara Anda juga, daripada burung uguisu atau apa pun, itulah yang saya nantikan.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と言うと、「さへづる春は」（百千鳥囀る春は物ごとに改まれどもわれぞ古り行く）とだけをやっと小声で言った。",
+      "id": "GNJ-21.49",
+      "indonesian": "Ketika Genji berkata demikian, sang putri hanya akhirnya berkata dengan suara kecil, “Musim semi yang berkicau” (Musim semi ketika seratus ribu burung berkicau, sekalipun segala hal berubah, hanya aku yang menjadi tua).",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「ありがとう。二年越しにやっと報いられた」",
+      "id": "GNJ-21.50",
+      "indonesian": "“Terima kasih. Setelah melintasi dua tahun akhirnya terbayar.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と笑って、「忘れては夢かとぞ思ふ」という古歌を口にしながら帰って行く源氏を見送るが、口を被うた袖の蔭から例の末摘花が赤く見えていた。見苦しいことであると歩きながら源氏は思った。",
+      "id": "GNJ-21.51",
+      "indonesian": "Sambil tertawa dan mengucapkan lagu lama, “Jika kulupakan, kukira mimpi,” Genji yang pulang diantar pergi, tetapi dari bayangan lengan baju yang menutupi mulut, Suetsumuhana yang biasa terlihat merah. Sambil berjalan Genji berpikir itu hal yang tidak pantas dilihat.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "二条の院へ帰って源氏の見た、半分だけ大人のような姿の若紫がかわいかった。紅い色の感じはこの人からも受け取れるが、こんなになつかしい紅もあるのだったと見えた。無地の桜色の細長を柔らかに着なした人の無邪気な身の取りなしが美しくかわいいのである。昔風の祖母の好みでまだ染めてなかった歯を黒くさせたことによって、美しい眉も引き立って見えた。自分のすることであるがなぜつまらぬいろいろな女を情人に持つのだろう、こんなに可憐な人とばかりいないでと源氏は思いながらいつものように雛遊びの仲間になった。紫の君は絵をかいて彩色したりもしていた。何をしても美しい性質がそれにあふれて見えるようである。源氏もいっしょに絵をかいた。髪の長い女をかいて、鼻に紅をつけて見た。絵でもそんなのは醜い。源氏はまた鏡に写る美しい自身の顔を見ながら、筆で鼻を赤く塗ってみると、どんな美貌にも赤い鼻の一つ混じっていることは見苦しく思われた。若紫が見て、おかしがって笑った。",
+      "id": "GNJ-21.52",
+      "indonesian": "Kembali ke Nijo no In, Wakamurasaki yang dilihat Genji, berpenampilan setengah dewasa, menggemaskan. Kesan warna merah dapat diterima dari orang ini pula, tetapi ternyata ada merah yang dirindukan seperti ini. Gerak tubuh polos orang yang mengenakan hosonaga warna sakura polos dengan lembut indah dan menggemaskan. Karena gigi yang belum dihitamkan menurut selera kuno neneknya dibuat hitam, alis yang cantik pun tampak menonjol. Sekalipun ini perbuatannya sendiri, mengapa ia mempunyai berbagai perempuan membosankan sebagai kekasih, padahal tidak hanya bersama orang yang begitu menggemaskan ini, demikian Genji berpikir sambil seperti biasa menjadi teman bermain boneka hina. Putri Murasaki menggambar dan mewarnai pula. Apa pun yang dilakukan, sifat cantiknya seolah meluap terlihat padanya. Genji pun ikut menggambar. Ia menggambar perempuan berambut panjang dan mencoba memberi merah pada hidung. Dalam gambar pun hal seperti itu jelek. Genji juga sambil melihat wajah cantiknya sendiri yang tercermin di cermin, mencoba mengecat hidungnya merah dengan pena, dan sekalipun pada ketampanan apa pun satu hidung merah bercampur terasa tidak pantas dilihat. Wakamurasaki melihatnya, merasa lucu, dan tertawa.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「私がこんな不具者になったらどうだろう」",
+      "id": "GNJ-21.53",
+      "indonesian": "“Bagaimana jika saya menjadi orang cacat seperti ini?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と言うと、",
+      "id": "GNJ-21.54",
+      "indonesian": "Ketika Genji berkata demikian,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「いやでしょうね」",
+      "id": "GNJ-21.55",
+      "indonesian": "“Tidak mau, ya.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "と言って、しみ込んでしまわないかと紫の君は心配していた。源氏は拭く真似だけをして見せて、",
+      "id": "GNJ-21.56",
+      "indonesian": "Sambil berkata demikian Putri Murasaki khawatir jangan-jangan warna itu meresap. Genji hanya memperlihatkan pura-pura mengusap, lalu berkata,",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「どうしても白くならない。ばかなことをしましたね。陛下はどうおっしゃるだろう」",
+      "id": "GNJ-21.57",
+      "indonesian": "“Bagaimanapun tidak menjadi putih. Saya melakukan hal bodoh, ya. Baginda akan berkata apa?”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "まじめな顔をして言うと、かわいそうでならないように同情して、そばへ寄って硯の水入れの水を檀紙にしませて、若紫が鼻の紅を拭く。",
+      "id": "GNJ-21.58",
+      "indonesian": "Ketika ia berkata dengan wajah serius, Wakamurasaki bersimpati seolah sangat kasihan, mendekat ke sisinya, membasahi kertas dan dengan air tempat air batu tinta, dan mengusap merah di hidung Genji.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "「平仲の話のように墨なんかをこの上に塗ってはいけませんよ。赤いほうはまだ我慢ができる」",
+      "id": "GNJ-21.59",
+      "indonesian": "“Seperti cerita Heichu, jangan mengoleskan tinta dan sebagainya di atas ini, ya. Yang merah masih dapat ditahan.”",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "こんなことをしてふざけている二人は若々しく美しい。",
+      "id": "GNJ-21.60",
+      "indonesian": "Kedua orang yang bermain-main seperti ini muda dan cantik.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "初春らしく霞を帯びた空の下に、いつ花を咲かせるのかとたよりなく思われる木の多い中に、梅だけが美しく花を持っていて特別なすぐれた木のように思われたが、緑の階隠しのそばの紅梅はことに早く咲く木であったから、枝がもう真赤に見えた。",
+      "id": "GNJ-21.61",
+      "indonesian": "Di bawah langit awal musim semi yang berkabut, di antara banyak pohon yang terasa tidak menentu kapan akan berbunga, hanya ume yang mempunyai bunga indah dan terasa seperti pohon unggul khusus, tetapi ume merah di sisi tangga hijau adalah pohon yang khususnya cepat berbunga, sehingga cabangnya sudah terlihat merah padam.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "くれなゐの花ぞあやなく疎まるる梅の立枝はなつかしけれど",
+      "id": "GNJ-21.62",
+      "indonesian": "Bunga merah entah mengapa dijauhi, sekalipun cabang ume yang tegak dirindukan.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "そんなことをだれが予期しようぞと源氏は歎息した。末摘花、若紫、こんな人たちはそれからどうなったか。",
+      "id": "GNJ-21.63",
+      "indonesian": "Siapa yang akan menduga hal seperti itu, Genji mendesah. Suetsumuhana, Wakamurasaki, orang-orang seperti ini setelah itu menjadi bagaimana?",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "（訳注） この巻は「若紫」の巻と同年の一月から始まっている。",
+      "id": "GNJ-21.64",
+      "indonesian": "(Catatan penerjemah) Bab ini dimulai dari bulan satu tahun yang sama dengan bab Wakamurasaki.",
+      "section": "06 Suetsumuhana (06 末摘花)"
+    },
+    {
+      "english": "青海の波しづかなるさまを舞ふ若き心",
+      "id": "GNJ-21.65",
+      "indonesian": "Hati muda yang menari wujud ombak Seigaiha yang tenang",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "は下に鳴れども （晶子）",
+      "id": "GNJ-21.66",
+      "indonesian": "sekalipun di bawahnya berbunyi. (Akiko)",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "朱雀院の行幸は十月の十幾日ということになっていた。その日の歌舞の演奏はことに選りすぐって行なわれるという評判であったから、後宮の人々はそれが御所でなくて陪観のできないことを残念がっていた。帝も藤壺の女御にお見せになることのできないことを遺憾に思召して、当日と同じことを試楽として御前でやらせて御覧になった。",
+      "id": "GNJ-21.67",
+      "indonesian": "Kunjungan kekaisaran ke Suzakuin ditetapkan pada tanggal belasan bulan sepuluh. Karena beredar kabar pertunjukan lagu dan tari hari itu khususnya dipilih dengan cermat, orang-orang istana belakang menyesali hal itu bukan di istana sehingga tidak dapat menyaksikan. Kaisar pun merasa sayang tidak dapat memperlihatkannya kepada nyogo Fujitsubo, dan menyuruh melakukan hal yang sama dengan hari itu sebagai uji musik di hadapannya lalu melihatnya.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "源氏の中将は青海波を舞ったのである。二人舞の相手は左大臣家の頭中将だった。人よりはすぐれた風采のこの公子も、源氏のそばで見ては桜に隣った深山の木というより言い方がない。夕方前のさっと明るくなった日光のもとで青海波は舞われたのである。地をする音楽もことに冴えて聞こえた。同じ舞ながらも面づかい、足の踏み方などのみごとさに、ほかでも舞う青海波とは全然別な感じであった。舞い手が歌うところなどは、極楽の迦陵頻伽の声と聞かれた。源氏の舞の巧妙さに帝は御落涙あそばされた。陪席した高官たちも親王方も同様である。歌が終わって袖が下へおろされると、待ち受けたようににぎわしく起こる楽音に舞い手の頬が染まって常よりもまた光る君と見えた。東宮の母君の女御は舞い手の美しさを認識しながらも心が平らかでなかったのである。",
+      "id": "GNJ-21.68",
+      "indonesian": "Chujo Genji menari Seigaiha. Pasangan tari berdua adalah To no Chujo dari keluarga Menteri Kiri. Bangsawan ini yang penampilannya unggul dari orang lain pun, jika dilihat di sisi Genji, tidak ada cara menyebutnya selain pohon gunung dalam yang bertetangga dengan sakura. Di bawah sinar matahari yang tiba-tiba terang sebelum sore, Seigaiha ditarikan. Musik pengiring pun terdengar khususnya jernih. Sekalipun tari yang sama, karena kehebatan penggunaan wajah, cara menginjak kaki, dan sebagainya, terasa sama sekali berbeda dari Seigaiha yang ditarikan di tempat lain. Bagian penari menyanyi terdengar sebagai suara Karyobinga di surga. Karena kepandaian tari Genji, Kaisar meneteskan air mata. Pejabat tinggi dan para pangeran yang hadir pun sama. Ketika lagu selesai dan lengan baju diturunkan ke bawah, pada bunyi musik yang timbul ramai seolah telah menunggu, pipi penari memerah dan ia terlihat sebagai Pangeran Bercahaya lebih dari biasa. Nyogo ibu Putra Mahkota, sekalipun mengakui keindahan penari, hatinya tidak tenang.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「神様があの美貌に見入ってどうかなさらないかと思われるね、気味の悪い」",
+      "id": "GNJ-21.69",
+      "indonesian": "“Saya khawatir dewa terpikat ketampanan itu dan melakukan sesuatu, menakutkan.”",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "こんなことを言うのを、若い女房などは情けなく思って聞いた。",
+      "id": "GNJ-21.70",
+      "indonesian": "Ketika ia mengatakan hal seperti ini, para dayang muda mendengarkannya dengan merasa tidak senang.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "藤壺の宮は自分にやましい心がなかったらまして美しく見える舞であろうと見ながらも夢のような気があそばされた。その夜の宿直の女御はこの宮であった。",
+      "id": "GNJ-21.71",
+      "indonesian": "Putri Fujitsubo, sambil melihat tari yang jika hatinya tidak merasa bersalah akan terlihat lebih cantik lagi, merasa seperti bermimpi. Nyogo yang berjaga malam itu adalah putri ini.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「今日の試楽は青海波が王だったね。どう思いましたか」",
+      "id": "GNJ-21.72",
+      "indonesian": "“Uji musik hari ini Seigaiha adalah rajanya, ya. Bagaimana menurutmu?”",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "宮はお返辞がしにくくて、",
+      "id": "GNJ-21.73",
+      "indonesian": "Putri sulit menjawab dan hanya berkata,",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「特別に結構でございました」",
+      "id": "GNJ-21.74",
+      "indonesian": "“Sangat bagus secara khusus.”",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "とだけ。",
+      "id": "GNJ-21.75",
+      "indonesian": "Hanya demikian.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "「もう一人のほうも悪くないようだった。曲の意味の表現とか、手づかいとかに貴公子の舞はよいところがある。専門家の名人は上手であっても、無邪気な艶な趣をよう見せないよ。こんなに試楽の日に皆見てしまっては朱雀院の紅葉の日の興味がよほど薄くなると思ったが、あなたに見せたかったからね」",
+      "id": "GNJ-21.76",
+      "indonesian": "“Orang satunya pun tampaknya tidak buruk. Dalam ungkapan makna lagu dan penggunaan tangan, tari bangsawan mempunyai sisi yang baik. Maestro ahli sekalipun pandai, tidak dapat memperlihatkan pesona polos yang anggun. Jika pada hari uji musik semua orang telah melihatnya seperti ini, minat pada hari daun maple Suzakuin akan sangat berkurang, demikian kupikir, tetapi karena ingin memperlihatkannya kepadamu.”",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "など仰せになった。",
+      "id": "GNJ-21.77",
+      "indonesian": "Demikian Kaisar berkata dan sebagainya.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "翌朝源氏は藤壺の宮へ手紙を送った。",
+      "id": "GNJ-21.78",
+      "indonesian": "Keesokan paginya Genji mengirim surat kepada Putri Fujitsubo.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "どう御覧くださいましたか。苦しい思いに心を乱しながらでした。",
+      "id": "GNJ-21.79",
+      "indonesian": "Bagaimana Anda melihatnya? Saya dalam keadaan hati kacau karena pikiran yang menyakitkan.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "物思ふに立ち舞ふべくもあらぬ身の袖うち振りし心知りきや",
+      "id": "GNJ-21.80",
+      "indonesian": "Tubuh yang karena memikirkan berbagai hal seharusnya tidak dapat bangkit menari, apakah engkau mengetahui hati yang mengibaskan lengan baju ini?",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "失礼をお許しください。",
+      "id": "GNJ-21.81",
+      "indonesian": "Mohon maafkan kelancangan saya.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "とあった。目にくらむほど美しかった昨日の舞を無視することがおできにならなかったのか、宮はお書きになった。",
+      "id": "GNJ-21.82",
+      "indonesian": "Demikian tertulis. Apakah karena tidak dapat mengabaikan tari kemarin yang cantik sampai membutakan mata, Putri menulis.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "から人の袖ふることは遠けれど起ち居につけて哀れとは見き",
+      "id": "GNJ-21.83",
+      "indonesian": "Sekalipun mengibaskan lengan baju orang Tang adalah hal yang jauh, dalam bangkit dan duduk aku melihatnya dengan iba.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "一観衆として。",
+      "id": "GNJ-21.84",
+      "indonesian": "Sebagai seorang penonton.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    },
+    {
+      "english": "たまさかに得た短い返事も、受けた源氏にとっては非常な幸福であった。支那における青海波の曲の起源なども知って作られた歌であることから、もう十分に后らしい見識を備えていられると源氏は微笑して、手紙を仏の経巻のように拡げて見入っていた。",
+      "id": "GNJ-21.85",
+      "indonesian": "Balasan pendek yang diperoleh sesekali pun, bagi Genji yang menerimanya adalah kebahagiaan yang luar biasa. Karena sajak itu dibuat dengan mengetahui asal-usul lagu Seigaiha di Tiongkok dan sebagainya, Genji tersenyum berpikir Putri sudah mempunyai wawasan yang cukup sebagai permaisuri, dan membuka surat itu seperti gulungan kitab Buddha lalu memandangnya dengan terpikat.",
+      "section": "07 Momiji no Ga (07 紅葉賀)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-21.01",
+    "last_paragraph_id": "GNJ-21.85",
+    "paragraph_count": 85,
+    "sections": [
+      "06 Suetsumuhana (06 末摘花)",
+      "07 Momiji no Ga (07 紅葉賀)"
+    ]
+  },
+  "reflection_questions": [
+    "Bagaimana nama Suetsumuhana lahir, dan mengapa asal-usulnya penting bagi pembacaan kritis bab ini?",
+    "Apakah bantuan materiil Genji kepada sang putri merupakan penebusan, kewajiban, atau penjagaan nama baiknya sendiri?",
+    "Mengapa tari Seigaiha yang indah justru membangkitkan rasa bersalah Fujitsubo dan air mata Kaisar?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-21",
+  "sort_order": 21,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Pembaca memahami asal-usul nama Suetsumuhana dari coretan sajak Genji yang mengejek.",
+      "Unit ini memperlihatkan bantuan materiil sebagai bentuk tanggung jawab yang bercampur iba dan harga diri.",
+      "Perbandingan dengan Utsusemi membuka kritik atas hubungan antara status kelahiran dan kehalusan budi.",
+      "Catatan penerjemah tentang kronologi mengajarkan pembaca memperhatikan susunan waktu bab-bab Genji.",
+      "Tanka kepala bab Momiji no Ga dibedakan sebagai karya Yosano Akiko, bukan matan Murasaki.",
+      "Tari Seigaiha memperlihatkan peran seni pertunjukan dalam reputasi dan hasrat di istana Heian.",
+      "Pertukaran surat Genji dan Fujitsubo membuka kembali tema cinta terlarang dengan ibu tirinya."
+    ],
+    "global_meaning": "Unit ini menutup bab Suetsumuhana dan membuka bab Momiji no Ga. Genji yang telah melihat wajah sang putri justru semakin mengasihaninya, mengirim bantuan materiil dan biaya hidup, sambil membandingkannya dengan Utsusemi yang berkelas karena sikap, bukan status. Pada akhir tahun sang putri mengirim surat dan pakaian Tahun Baru berwarna merah menyala dengan sajak karyanya sendiri; Genji menertawakannya, mencoretkan sajak tentang bunga safflower yang menyentuh lengan bajunya, dan dari coretan itulah nama Suetsumuhana melekat. Ia tetap membalas surat dan mengirim pakaian yang lebih pantas, karena tidak ingin perempuan itu menyandang nama dibuang. Sesudah Tahun Baru ia mengunjunginya lagi, mendengar suaranya untuk pertama kali setelah melintasi dua tahun, lalu pulang ke Nijo no In dan bermain dengan Wakamurasaki, mengecat hidungnya merah untuk bercanda dan membandingkan merah yang dirindukan pada ume dan Wakamurasaki dengan merah yang dijauhi pada Suetsumuhana. Catatan penerjemah menegaskan bab Suetsumuhana dimulai Januari tahun yang sama dengan Wakamurasaki. Bab Momiji no Ga dibuka tanka Yosano Akiko, lalu uji musik untuk kunjungan ke Suzakuin: Genji menari Seigaiha bersama To no Chujo dengan begitu indah hingga Kaisar menangis, Fujitsubo gelisah karena rasa bersalah, dan pertukaran surat keesokan harinya memperlihatkan cinta terlarang Genji kepadanya.",
+    "misconceptions": "Kesalahpahaman yang perlu diluruskan ialah menganggap Genji telah menebus kesalahannya sepenuhnya karena mengirim pakaian dan biaya hidup kepada Suetsumuhana. Teks menunjukkan ia tetap menertawakan sajak dan pakaian sang putri, mencoretkan ejekan bunga safflower, dan bercanda mengecat hidungnya merah di hadapan Wakamurasaki. Demikian pula keindahan tari Seigaiha dan balasan surat Fujitsubo tidak membuat hubungan Genji dengan ibu tirinya menjadi kisah cinta yang patut diromantisasi; rasa bersalah Fujitsubo dan kedudukan Kaisar yang dikhianati adalah bagian yang tidak boleh dihilangkan dari pembacaan. Pembaca yang setia pada bukti teks akan membedakan keindahan bahasa Murasaki dan Yosano dari penilaian moral atas tindakan tokoh-tokohnya, serta tidak membiarkan pesona Genji menghapus penderitaan perempuan yang berada di sekelilingnya.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "醜い姿をはっきりと見た時から、かえってあわれむ心が強くなって",
+        "explanation": "Sejak melihat dengan jelas penampilan yang jelek, hati Genji yang mengasihani justru menguat dan ia mulai memberi bantuan materiil. Kalimat ini merangkum ambiguitas bab Suetsumuhana: perlindungan lahir bukan dari cinta, melainkan dari iba dan rasa bersalah setelah mengejar bayangan. Pembaca perlu menilai apakah bantuan itu menghormati sang putri sebagai manusia, atau menempatkannya sebagai beban yang diterima dengan syukur tanpa pilihan, sebagaimana ditunjukkan penerimaannya yang jujur dan gembira.",
+        "heading": "Sejak melihat dengan jelas penampilan yang jelek, hati Genji yang mengasihani justru menguat dan ia mulai…"
+      },
+      {
+        "arabic_phrase": "上品であるということは身柄によらぬことがわかる",
+        "explanation": "Genji menyadari berkelas tidak bergantung pada kedudukan ketika membandingkan Utsusemi dengan putri Hitachi. Kesadaran ini penting karena menggugat hierarki status istana Heian yang biasanya menentukan nilai perempuan. Namun kesadaran itu tidak mengubah perilaku Genji secara mendasar; ia tetap menilai perempuan dari daya tariknya bagi dirinya. Pembaca diajak melihat jarak antara pengertian yang sesekali muncul dalam batin Genji dan tindakan nyata yang tetap berpusat pada hasrat dan harga dirinya.",
+        "heading": "Genji menyadari berkelas tidak bergantung pada kedudukan ketika membandingkan Utsusemi dengan putri Hitachi."
+      },
+      {
+        "arabic_phrase": "何にこの末摘花を袖に触れけん",
+        "explanation": "Coretan sajak Genji tentang bunga safflower yang menyentuh lengan bajunya memberi nama Suetsumuhana kepada sang putri. Nama yang indah itu lahir dari ejekan atas hidung merah dan pakaian merahnya, sehingga identitas perempuan itu dalam tradisi pembaca dibentuk oleh tatapan laki-laki yang mengecewakannya. Frasa ini mengajarkan pembaca memperhatikan asal-usul nama tokoh dan tidak menganggapnya netral, karena di balik bunyi yang puitis tersimpan kekejaman kecil yang dilakukan Genji di hadapan Myobu.",
+        "heading": "Coretan sajak Genji tentang bunga safflower yang menyentuh lengan bajunya memberi nama Suetsumuhana kepada…"
+      },
+      {
+        "arabic_phrase": "自分から捨てられたというような気の毒な名は立てさせたくない",
+        "explanation": "Genji tidak ingin sang putri menyandang nama menyedihkan seolah dibuang oleh dirinya, dan itulah maksud sebenarnya ia tetap membalas surat dan mengirim pakaian. Perlindungan reputasi ini nyata manfaatnya dalam masyarakat yang menghukum perempuan yang ditinggalkan, tetapi motifnya juga menjaga nama Genji sendiri sebagai laki-laki yang tidak membuang. Pembaca perlu menimbang campuran kepedulian dan harga diri ini tanpa menyederhanakannya menjadi kebajikan murni atau kepura-puraan belaka.",
+        "heading": "Genji tidak ingin sang putri menyandang nama menyedihkan seolah dibuang oleh dirinya, dan itulah maksud…"
+      },
+      {
+        "arabic_phrase": "くれなゐの花ぞあやなく疎まるる梅の立枝はなつかしけれど",
+        "explanation": "Sajak Genji membandingkan bunga merah yang entah mengapa dijauhi dengan cabang ume yang dirindukan, merangkum perlakuan berbeda terhadap merah pada hidung Suetsumuhana dan merah pada Wakamurasaki serta ume. Warna yang sama dinilai berlawanan bergantung pada siapa yang memakainya, menunjukkan selera istana yang sewenang-wenang. Murasaki membiarkan Genji sendiri mengucapkan kejanggalan itu, sehingga pembaca dapat melihat kritik yang tersirat tanpa narator harus berkhotbah secara langsung.",
+        "heading": "Sajak Genji membandingkan bunga merah yang entah mengapa dijauhi dengan cabang ume yang dirindukan,…"
+      },
+      {
+        "arabic_phrase": "自分にやましい心がなかったらまして美しく見える舞であろう",
+        "explanation": "Fujitsubo melihat tari Seigaiha sambil berpikir tari itu akan tampak lebih cantik lagi jika hatinya tidak merasa bersalah. Rasa bersalah itu merujuk pada hubungan terlarangnya dengan Genji, anak tirinya, yang menjadi rahasia besar istana. Keindahan tari, air mata Kaisar, dan kegelisahan Fujitsubo bertumpuk dalam satu adegan, memperlihatkan bagaimana seni istana menjadi panggung bagi cinta terlarang dan ketimpangan kuasa yang harus dibaca kritis, bukan diromantisasi.",
+        "heading": "Fujitsubo melihat tari Seigaiha sambil berpikir tari itu akan tampak lebih cantik lagi jika hatinya tidak…"
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Yosano Akiko, Shinshin'yaku Genji Monogatari (1939).",
+      "Norma Field, The Splendor of Longing in the Tale of Genji (1987)."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini mengajak memeriksa nama panggilan dan lelucon yang melekat pada seseorang: sebutan yang terdengar puitis dapat lahir dari ejekan atas rupa, dan orang yang diejek jarang berkuasa menolaknya. Pelajar juga dapat belajar bahwa membantu orang yang pernah kita kecewakan adalah kewajiban, tetapi bantuan itu harus menghormati martabatnya, bukan menjadikannya bukti kebaikan kita. Dalam pergaulan masa kini, berhenti menertawakan kekurangan fisik dan berani memperbaiki kesalahan adalah penerapan langsung dari pembacaan kritis bab ini."
+    ]
+  },
+  "title_id": "Unit 21 — Akhir Suetsumuhana dan Awal Momiji no Ga: Tari Seigaiha",
+  "title_original": "Genji Monogatari — Unit 21",
+  "toc_label": "Unit 21 — Akhir Suetsumuhana dan Awal Momiji no Ga: Tari Seigaiha",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan baru dari Jepang modern Yosano Akiko (Aozora Bunko), bukan dari Jepang klasik dan bukan dari Waley, Seidensticker, atau Tyler. Tanka kepala bab dan catatan penerjemah dibedakan dari matan Murasaki. Nama tanpa makron sesuai SPEC, termasuk Fujitsubo dan To no Chujo. Kolasi cetakan fisik belum dilakukan;"
+  ]
+}

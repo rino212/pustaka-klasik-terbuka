@@ -1,0 +1,505 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 38 — Suma: Musim Gugur Pengasingan dan Rencana Akashi: 60 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-38.01–GNJ-38.60); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-38-done",
+  "glossary": [
+    {
+      "definition": "Alat musik petik Jepang yang dimainkan Genji di Suma.",
+      "term": "koto"
+    },
+    {
+      "definition": "Penyekat lipat tempat lukisan Genji ditempelkan.",
+      "term": "byobu"
+    },
+    {
+      "definition": "Kepala pemerintahan wilayah Kyushu yang rombongannya melewati Suma.",
+      "term": "Daini"
+    },
+    {
+      "definition": "Pejabat sekretariat kekaisaran; kedudukan yang pernah direkomendasikan Genji.",
+      "term": "kurodo"
+    },
+    {
+      "definition": "Pakaian istana santai yang dikenakan Genji.",
+      "term": "naoshi"
+    },
+    {
+      "definition": "Kuil dewa pelindung pelayaran tempat putri Akashi berziarah.",
+      "term": "Sumiyoshi"
+    },
+    {
+      "definition": "Gelar perempuan istana; Kiritsubo adalah ibu Genji.",
+      "term": "koi"
+    }
+  ],
+  "id": "tale-of-genji-unit-38",
+  "id_number": 38,
+  "intro": "Unit ini melanjutkan Bab 12 Suma dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari Jepang klasik dan bukan dari Waley. Suzaku menyesali Genji, musim gugur dan musim dingin pengasingan berlalu dengan sajak angsa liar dan bulan pertengahan musim gugur, keluarga Daini dan Gosetsu melewati Suma, Ibu Suri menekan surat-menyurat, dan pendeta Akashi mulai merencanakan perkawinan putrinya dengan Genji. Hubungan istana Heian, poligami dan selir, paksaan serta ketimpangan kuasa seksual, anak yang diambil dan dibesarkan untuk dinikahi, hubungan Genji-Fujitsubo, kematian dan duka dibaca kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan; pandangan tentang perempuan, karma, roh pendendam, dan status kelahiran adalah pandangan tokoh dan zamannya.",
+  "kicker_label": "Unit 38 — Suma: Musim Gugur Pengasingan dan Rencana Akashi",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 38 — Suma: Musim Gugur Pengasingan dan Rencana Akashi. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 38 — Suma: Musim Gugur Pengasingan dan Rencana Akashi",
+  "number": 38,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-38",
+  "paragraphs": [
+    {
+      "english": "となつかしい調子で仰せられる、それにはお心の底からあふれるような愛が示されていることであったから、尚侍の涙はほろほろとこぼれた。",
+      "id": "GNJ-38.01",
+      "indonesian": "Ketika Kaisar mengatakannya dengan nada rindu, di dalamnya tampak cinta yang meluap dari dasar hatinya, sehingga air mata Oborozukiyo jatuh berlinang.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「そら、涙が落ちる、どちらのために」",
+      "id": "GNJ-38.02",
+      "indonesian": "\"Lihat, air mata jatuh. Untuk siapa itu?\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と帝はお言いになった。",
+      "id": "GNJ-38.03",
+      "indonesian": "Demikian Kaisar berkata.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「今まで私に男の子のないのが寂しい。東宮を院のお言葉どおりに自分の子のように私は考えているのだが、いろいろな人間が間にいて、私の愛が徹底しないから心苦しくてならない」",
+      "id": "GNJ-38.04",
+      "indonesian": "\"Sampai sekarang aku kesepian karena tidak mempunyai anak laki-laki. Pangeran Mahkota kuanggap seperti anakku sendiri sesuai kata mendiang Kaisar, tetapi banyak orang berada di antara kami dan cintaku tidak sampai sepenuhnya, sehingga hatiku sangat tersiksa.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "などとお語りになる。御意志によらない政治を行なう者があって、それを若いお心の弱さはどうなされようもなくて御煩悶が絶えないらしい。",
+      "id": "GNJ-38.05",
+      "indonesian": "Demikian Kaisar bercerita. Rupanya ada orang yang menjalankan politik tidak sesuai kehendaknya, dan hati mudanya yang lemah tidak dapat berbuat apa-apa, sehingga kegelisahannya tidak pernah berhenti.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "秋風が須磨の里を吹くころになった。海は少し遠いのであるが、須磨の関も越えるほどの秋の波が立つと行平が歌った波の音が、夜はことに高く響いてきて、堪えがたく寂しいものは謫居の秋であった。居間に近く宿直している少数の者も皆眠っていて、一人の源氏だけがさめて一つ家の四方の風の音を聞いていると、すぐ近くにまで波が押し寄せて来るように思われた。落ちるともない涙にいつか枕は流されるほどになっている。琴を少しばかり弾いてみたが、自身ながらもすごく聞こえるので、弾きさして、",
+      "id": "GNJ-38.06",
+      "indonesian": "Tiba musim angin musim gugur bertiup di desa Suma. Laut agak jauh, tetapi suara ombak yang dikatakan Yukihira dalam sajaknya, bahwa ombak musim gugur naik melampaui pos Suma, terutama pada malam hari terdengar tinggi, dan yang tak tertahankan sepinya adalah musim gugur dalam pengasingan. Sedikit orang yang berjaga dekat ruang tinggal semuanya tidur, dan hanya Genji sendiri terjaga mendengar suara angin dari empat sisi rumah; ia merasa ombak mendesak sampai sangat dekat. Tanpa disadari air mata yang jatuh membuat bantal seolah hanyut. Ia mencoba memainkan koto sebentar, tetapi bahkan bagi dirinya sendiri bunyinya terdengar mengerikan, sehingga ia berhenti di tengah dan bersajak,",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "恋ひわびて泣く音に紛ふ浦波は思ふ方より風や吹くらん",
+      "id": "GNJ-38.07",
+      "indonesian": "Ombak teluk yang bercampur suara tangisku karena rindu yang menyiksa, apakah angin bertiup dari arah orang yang kupikirkan?",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と歌っていた。惟光たちは悽惨なこの歌声に目をさましてから、いつか起き上がって訳もなくすすり泣きの声を立てていた。その人たちの心を源氏が思いやるのも悲しかった。自分一人のために、親兄弟も愛人もあって離れがたい故郷に別れて漂泊の人に彼らはなっているのであると思うと、自分の深い物思いに落ちたりしていることは、その上彼らを心細がらせることであろうと源氏は思って、昼間は皆といっしょに戯談を言って旅愁を紛らそうとしたり、いろいろの紙を継がせて手習いをしたり、珍しい支那の綾などに絵を描いたりした。その絵を屏風に貼らせてみると非常におもしろかった。源氏は京にいたころ、風景を描くのに人の話した海陸の好風景を想像して描いたが、写生のできる今日になって描かれる絵は生き生きとした生命があって傑作が多かった。",
+      "id": "GNJ-38.08",
+      "indonesian": "Demikian ia bersajak. Koremitsu dan yang lain terbangun oleh suara sajak yang menyedihkan itu, lalu tanpa sadar bangkit dan mulai terisak tanpa sebab. Genji yang memikirkan hati mereka pun sedih. Ia berpikir, hanya karena dirinya, mereka berpisah dari kampung halaman yang sulit ditinggalkan padahal mempunyai orang tua, saudara, dan kekasih, lalu menjadi pengembara; jika ia tenggelam dalam lamunan dalam, itu akan membuat mereka semakin cemas. Karena itu pada siang hari ia bercanda bersama semua orang untuk mengalihkan kesedihan perjalanan, menyambung berbagai kertas untuk latihan menulis, dan menggambar di atas kain aya Tiongkok yang langka. Ketika gambar itu ditempelkan pada byobu, hasilnya sangat menarik. Ketika di ibu kota, Genji menggambar pemandangan dengan membayangkan pemandangan laut dan darat yang baik dari cerita orang, tetapi gambar yang dibuat sekarang, ketika ia dapat menggambar dari pengamatan langsung, mempunyai kehidupan yang hidup dan banyak yang menjadi karya unggul.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「現在での大家だといわれる千枝とか、常則とかいう連中を呼び寄せて、ここを密画に描かせたい」",
+      "id": "GNJ-38.09",
+      "indonesian": "\"Aku ingin memanggil orang-orang yang kini disebut maestro, seperti Chie dan Tsunenori, dan menyuruh mereka melukis tempat ini secara rinci.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "とも人々は言っていた。美しい源氏と暮らしていることを無上の幸福に思って、四、五人はいつも離れずに付き添っていた。庭の秋草の花のいろいろに咲き乱れた夕方に、海の見える廊のほうへ出てながめている源氏の美しさは、あたりの物が皆素描の画のような寂しい物であるだけいっそう目に立って、この世界のものとは思えないのである。柔らかい白の綾に薄紫を重ねて、藍がかった直衣を、帯もゆるくおおように締めた姿で立ち「釈迦牟尼仏弟子」と名のって経文を暗誦みしている声もきわめて優雅に聞こえた。幾つかの船が唄声を立てながら沖のほうを漕ぎまわっていた。形はほのかで鳥が浮いているほどにしか見えぬ船で心細い気がするのであった。上を通る一列の雁の声が楫の音によく似ていた。涙を払う源氏の手の色が、掛けた黒木の数珠に引き立って見える美しさは、故郷の女恋しくなっている青年たちの心を十分に緩和させる力があった。",
+      "id": "GNJ-38.10",
+      "indonesian": "Demikian pula orang-orang berkata. Empat lima orang yang menganggap hidup bersama Genji yang indah sebagai kebahagiaan tertinggi selalu mendampinginya tanpa berpisah. Pada senja ketika bunga rumput musim gugur di taman mekar beraneka warna, keindahan Genji yang keluar ke koridor yang menghadap laut dan memandang tampak semakin menonjol justru karena benda-benda di sekitarnya semua sepi seperti lukisan sketsa, hingga tidak terasa berasal dari dunia ini. Ia berdiri mengenakan aya putih lembut berlapis ungu muda dan naoshi kebiruan yang diikat longgar dan besar; suaranya ketika menyebut diri murid Buddha Shakyamuni dan menghafal sutra terdengar sangat anggun. Beberapa kapal mendayung di lepas pantai sambil menyanyi. Bentuknya samar, hanya tampak seperti burung mengapung, dan menimbulkan rasa cemas. Suara barisan angsa liar yang lewat di atas sangat mirip suara dayung. Warna tangan Genji yang menyeka air mata tampak menonjol oleh tasbih kayu hitam yang dikenakannya; keindahan itu cukup kuat menenangkan hati para pemuda yang merindukan perempuan di kampung halaman.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "初雁は恋しき人のつらなれや旅の空飛ぶ声の悲しき",
+      "id": "GNJ-38.11",
+      "indonesian": "Angsa liar pertama, apakah mereka barisan orang yang kurindukan? Suara mereka terbang di langit perjalanan terdengar sedih.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と源氏が言う。良清、",
+      "id": "GNJ-38.12",
+      "indonesian": "Demikian Genji berkata. Yoshikiyo bersajak,",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "かきつらね昔のことぞ思ほゆる雁はそのよの友ならねども",
+      "id": "GNJ-38.13",
+      "indonesian": "Ketika berbaris, masa lalu teringat, meski angsa liar bukan teman dari dunia itu.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "民部大輔惟光、",
+      "id": "GNJ-38.14",
+      "indonesian": "Koremitsu, Wakil Menteri Urusan Sipil, bersajak,",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "心から常世を捨てて鳴く雁を雲のよそにも思ひけるかな",
+      "id": "GNJ-38.15",
+      "indonesian": "Angsa liar yang meninggalkan dunia abadi atas kehendak sendiri dan bersuara, bahkan dari seberang awan kupikirkan.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "前右近丞が、",
+      "id": "GNJ-38.16",
+      "indonesian": "Mantan Wakil Kapten Pengawal Kanan bersajak,",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「常世出でて旅の空なるかりがねも列に後れぬほどぞ慰む",
+      "id": "GNJ-38.17",
+      "indonesian": "\"Angsa liar yang keluar dari dunia abadi dan berada di langit perjalanan pun terhibur karena tidak tertinggal dari barisan.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "仲間がなかったらどんなだろうと思います」",
+      "id": "GNJ-38.18",
+      "indonesian": "Jika tidak mempunyai kawan, akan bagaimana jadinya, pikirku.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と言った。常陸介になった親の任地へも行かずに彼はこちらへ来ているのである。煩悶はしているであろうが、いつもはなやかな誇りを見せて、屈託なくふるまう青年である。明るい月が出て、今日が中秋の十五夜であることに源氏は気がついた。宮廷の音楽が思いやられて、どこでもこの月をながめているであろうと思うと、月の顔ばかりが見られるのであった。「二千里外故人心」と源氏は吟じた。青年たちは例のように涙を流して聞いているのである。",
+      "id": "GNJ-38.19",
+      "indonesian": "Demikian ia berkata. Ia datang ke sini tanpa pergi ke tempat tugas ayahnya yang menjadi Gubernur Hitachi. Ia mungkin gelisah, tetapi pemuda itu selalu memperlihatkan kebanggaan yang cerah dan berperilaku tanpa beban. Bulan terang terbit, dan Genji menyadari hari ini malam kelima belas pertengahan musim gugur. Ia teringat musik istana dan berpikir di mana pun orang memandang bulan ini, yang terlihat hanya wajah bulan. \"Hati orang di kampung halaman dua ribu ri jauhnya,\" Genji melantunkan. Para pemuda mendengarkan sambil meneteskan air mata seperti biasa.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "この月を入道の宮が「霧や隔つる」とお言いになった去年の秋が恋しく、それからそれへといろいろな場合の初恋人への思い出に心が動いて、しまいには声を立てて源氏は泣いた。",
+      "id": "GNJ-38.20",
+      "indonesian": "Musim gugur tahun lalu, ketika Putri yang menjadi biarawani berkata tentang bulan ini, \"Apakah kabut yang memisahkan?\" dirindukannya; dari satu hal ke hal lain hatinya bergerak oleh kenangan tentang kekasih pertamanya dalam berbagai kesempatan, dan akhirnya Genji menangis bersuara.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「もうよほど更けました」",
+      "id": "GNJ-38.21",
+      "indonesian": "\"Malam sudah jauh larut.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と言う者があっても源氏は寝室へはいろうとしない。",
+      "id": "GNJ-38.22",
+      "indonesian": "Meskipun ada yang berkata demikian, Genji tidak mau masuk kamar tidur.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "見るほどぞしばし慰むめぐり合はん月の都ははるかなれども",
+      "id": "GNJ-38.23",
+      "indonesian": "Hanya selama memandang, aku terhibur sebentar; ibu kota bulan tempat kita akan bertemu kembali masih jauh.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "その去年の同じ夜に、なつかしい御調子で昔の話をいろいろあそばすふうが院によく似ておいでになった帝も源氏は恋しく思い出していた。「恩賜御衣今在此」と口ずさみながら源氏は居間へはいった。恩賜の御衣もそこにあるのである。",
+      "id": "GNJ-38.24",
+      "indonesian": "Pada malam yang sama tahun lalu, Kaisar yang dengan nada rindu menceritakan berbagai kisah lama dan sangat mirip mendiang Kaisar juga dirindukan Genji. Sambil bergumam, \"Pakaian anugerah kekaisaran kini ada di sini,\" Genji masuk ruang tinggal. Pakaian anugerah itu pun ada di sana.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "憂しとのみひとへに物は思ほえで左右にも濡るる袖かな",
+      "id": "GNJ-38.25",
+      "indonesian": "Bukan hanya menyedihkan yang kupikirkan; kedua lengan basah oleh air mata.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "とも歌われた。",
+      "id": "GNJ-38.26",
+      "indonesian": "Demikian pula ia bersajak.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "このころに九州の長官の大弐が上って来た。大きな勢力を持っていて一門郎党の数が多く、また娘たくさんな大弐ででもあったから、婦人たちにだけ船の旅をさせた。そして所々で陸を行く男たちと海の一行とが合流して名所の見物をしながら来たのであるが、どこよりも風景の明媚な須磨の浦に源氏の大将が隠栖していられるということを聞いて、若いお洒落な年ごろの娘たちは、だれも見ぬ船の中にいながら身なりを気に病んだりした。その中に源氏の情人であった五節の君は、須磨に上陸ができるのでもなくて哀愁の情に堪えられないものがあった。源氏の弾く琴の音が浦風の中に混じってほのかに聞こえて来た時、この寂しい海べと薄倖な貴人とを考え合わせて、人並みの感情を持つ者は皆泣いた。大弐は源氏へ挨拶をした。",
+      "id": "GNJ-38.27",
+      "indonesian": "Pada masa ini Daini, kepala wilayah Kyushu, naik ke ibu kota. Ia mempunyai kekuasaan besar, banyak anggota keluarga dan pengikut, serta banyak anak perempuan, sehingga hanya para perempuan yang disuruh bepergian dengan kapal. Di berbagai tempat laki-laki yang berjalan darat dan rombongan laut bergabung sambil melihat tempat terkenal; ketika mendengar bahwa di teluk Suma yang pemandangannya paling indah di mana pun, Jenderal Genji sedang mengasingkan diri, para gadis muda yang sedang gemar berdandan, meski berada di dalam kapal yang tak dilihat siapa pun, mencemaskan penampilan mereka. Di antara mereka, Gosetsu no Kimi yang pernah menjadi kekasih Genji tidak dapat mendarat di Suma dan merasakan kesedihan yang tak tertahankan. Ketika suara koto Genji terdengar samar bercampur angin teluk, semua orang yang mempunyai perasaan biasa menangis memikirkan pantai sepi ini dan bangsawan malang itu. Daini menyampaikan salam kepada Genji.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「はるかな田舎から上ってまいりました私は、京へ着けばまず伺候いたしまして、あなた様から都のお話を伺わせていただきますことを空想したものでございました。意外な政変のために御隠栖になっております土地を今日通ってまいります。非常にもったいないことと存じ、悲しいことと思うのでございます。親戚と知人とがもう京からこの辺へ迎えにまいっておりまして、それらの者がうるそうございますから、お目にかかりに出ないのでございますが、またそのうち別に伺わせていただきます」",
+      "id": "GNJ-38.28",
+      "indonesian": "\"Saya yang naik dari pedesaan jauh ini dahulu membayangkan, jika tiba di ibu kota, pertama-tama akan menghadap Tuan dan mendengar cerita ibu kota dari Tuan. Hari ini saya melewati tanah tempat Tuan mengasingkan diri karena perubahan politik yang tak terduga. Saya menganggapnya sangat disayangkan dan menyedihkan. Kerabat dan kenalan sudah datang menjemput dari ibu kota sampai sekitar sini dan mereka merepotkan, sehingga saya tidak keluar untuk bertemu, tetapi lain kali saya akan menghadap secara terpisah.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "というのであって、子の筑前守が使いに行ったのである。源氏が蔵人に推薦して引き立てた男であったから、心中に悲しみながらも人目をはばかってすぐに帰ろうとしていた。",
+      "id": "GNJ-38.29",
+      "indonesian": "Demikian isinya, dan putranya, Gubernur Chikuzen, pergi sebagai utusan. Ia laki-laki yang direkomendasikan Genji menjadi kurodo dan diangkat kedudukannya, sehingga meski sedih dalam hati, ia takut pada pandangan orang dan hendak segera pulang.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「京を出てからは昔懇意にした人たちともなかなか逢えないことになっていたのに、わざわざ訪ねて来てくれたことを満足に思う」",
+      "id": "GNJ-38.30",
+      "indonesian": "\"Sejak keluar dari ibu kota, aku sulit bertemu orang-orang yang dahulu akrab, jadi aku senang kau sengaja datang mengunjungiku.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と源氏は言った。大弐への返答もまたそんなものであった。筑前守は泣く泣く帰って、源氏の住居の様子などを報告すると、大弐をはじめとして、京から来ていた迎えの人たちもいっしょに泣いた。五節の君は人に隠れて源氏へ手紙を送った。",
+      "id": "GNJ-38.31",
+      "indonesian": "Demikian Genji berkata. Balasan kepada Daini pun kurang lebih demikian. Gubernur Chikuzen pulang sambil menangis dan melaporkan keadaan tempat tinggal Genji; Daini dan orang-orang penjemput yang datang dari ibu kota ikut menangis. Gosetsu no Kimi diam-diam mengirim surat kepada Genji.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "琴の音にひきとめらるる綱手縄たゆたふ心君知るらめや",
+      "id": "GNJ-38.32",
+      "indonesian": "Tali penarik yang tertahan oleh suara koto, tahukah Tuan hatiku yang terombang-ambing?",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "音楽の横好きをお笑いくださいますな。",
+      "id": "GNJ-38.33",
+      "indonesian": "Jangan tertawakan kegemaranku yang amatir pada musik.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と書かれてあるのを、源氏は微笑しながらながめていた。若い娘のきまり悪そうなところのよく出ている手紙である。",
+      "id": "GNJ-38.34",
+      "indonesian": "Ketika melihat tulisan itu, Genji memandangnya sambil tersenyum. Surat itu memperlihatkan rasa malu gadis muda dengan baik.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "心ありてひくての綱のたゆたはば打ち過ぎましや須磨の浦波",
+      "id": "GNJ-38.35",
+      "indonesian": "Jika tali penarik yang ditarik dengan perasaan terombang-ambing, akankah aku melewati ombak teluk Suma begitu saja?",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "漁村の海人になってしまうとは思わなかったことです。",
+      "id": "GNJ-38.36",
+      "indonesian": "Aku tidak menyangka akan menjadi nelayan perempuan di desa nelayan.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "これは源氏の書いた返事である。明石の駅長に詩を残した菅公のように源氏が思われて、五節は親兄弟に別れてもここに残りたいと思うほど同情した。",
+      "id": "GNJ-38.37",
+      "indonesian": "Inilah balasan yang ditulis Genji. Genji terasa seperti Sugawara no Michizane yang meninggalkan puisi kepada kepala stasiun Akashi, dan Gosetsu begitu bersimpati hingga ingin tinggal di sini meski berpisah dari orang tua dan saudara.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "京では月日のたつにしたがって光源氏のない寂寥を多く感じた。陛下もそのお一人であった。まして東宮は常に源氏を恋しく思召して、人の見ぬ時には泣いておいでになるのを、乳母たちは哀れに拝見していた。王命婦はその中でもことに複雑な御同情をしているのである。入道の宮は東宮の御地位に動揺をきたすようなことのないかが常に御不安であった。源氏までも失脚してしまった今日では、ただただ心細くのみ思っておいでになった。源氏の御弟の宮たちそのほか親しかった高官たちは初めのころしきりに源氏と文通をしたものである。人の身にしむ詩歌が取りかわされて、それらの源氏の作が世上にほめられることは非常に太后のお気に召さないことであった。",
+      "id": "GNJ-38.38",
+      "indonesian": "Di ibu kota, seiring berlalunya bulan dan hari, ketiadaan Hikaru Genji sangat dirasakan sepi. Kaisar adalah salah satunya. Terlebih Pangeran Mahkota selalu merindukan Genji dan menangis ketika tidak dilihat orang; para ibu susu memandangnya dengan kasihan. Omyobu di antara mereka menunjukkan simpati yang sangat rumit. Putri yang menjadi biarawani selalu cemas jangan sampai kedudukan Pangeran Mahkota goyah. Sekarang setelah Genji pun jatuh, ia hanya merasa sangat cemas. Para pangeran adik Genji dan pejabat tinggi lain yang akrab pada awalnya sering berkirim surat dengan Genji. Puisi dan sajak yang menyentuh hati dipertukarkan, dan karya Genji itu dipuji masyarakat, hal yang sangat tidak disukai Ibu Suri.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「勅勘を受けた人というものは、自由に普通の人らしく生活することができないものなのだ。風流な家に住んで現代を誹謗して鹿を馬だと言おうとする人間に阿る者がある」",
+      "id": "GNJ-38.39",
+      "indonesian": "\"Orang yang menerima kemarahan kekaisaran tidak dapat hidup bebas seperti orang biasa. Ada orang yang menjilat manusia yang tinggal di rumah anggun, mencela zaman sekarang, dan hendak menyebut rusa sebagai kuda.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "とお言いになって、報復の手の伸びて来ることを迷惑に思う人たちは警戒して、もう消息を近来しなくなった。二条の院の姫君は時がたてばたつほど、悲しむ度も深くなっていった。東の対にいた女房もこちらへ移された初めは、自尊心の多い彼女たちであるから、たいしたこともなくて、ただ源氏が特別に心を惹かれているだけの女性であろうと女王を考えていたが、馴れてきて夫人のなつかしく美しい容姿に、誠実な性格に、暖かい思いやりのある人扱いに敬服して、だれ一人暇を乞う者もない。良い家から来ている人たちには夫人も顔を合わせていた。だれよりも源氏が愛している理由がわかったように彼女たちは思うのであった。",
+      "id": "GNJ-38.40",
+      "indonesian": "Demikian Ibu Suri berkata; orang-orang yang merasa terganggu jika tangan pembalasan terulur menjadi waspada dan akhir-akhir ini tidak lagi berkirim kabar. Putri di Nijo-in, semakin waktu berlalu, semakin dalam kesedihannya. Para dayang yang dahulu berada di sayap timur dan dipindahkan ke sini, pada awalnya karena sangat tinggi harga diri, menganggap sang putri hanya perempuan yang sangat menarik hati Genji dan tidak istimewa, tetapi setelah terbiasa, mereka kagum pada penampilan Murasaki yang ramah dan indah, wataknya yang tulus, dan cara memperlakukan orang yang hangat penuh perhatian; tidak seorang pun meminta izin pergi. Kepada orang-orang dari keluarga baik pun sang putri memperlihatkan wajahnya. Mereka merasa memahami alasan Genji mencintainya lebih daripada siapa pun.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "須磨のほうでは紫の女王との別居生活がこのまま続いて行くことは堪えうることでないと源氏は思っているのであるが、自分でさえ何たる宿命でこうした生活をするのかと情けない家に、花のような姫君を迎えるという事はあまりに思いやりのないことであるとまた思い返されもするのである。下男や農民に何かと人の小言を言う事なども居間に近い所で行なわれる時、あまりにもったいないことであると源氏自身で自身を思うことさえもあった。近所で時々煙の立つのを、これが海人の塩を焼く煙なのであろうと源氏は長い間思っていたが、それは山荘の後ろの山で柴を燻べている煙であった。これを聞いた時の作、",
+      "id": "GNJ-38.41",
+      "indonesian": "Di Suma, Genji berpikir kehidupan berpisah dari Putri Murasaki yang terus berlangsung seperti ini tidak dapat ditanggung, tetapi ia juga berpikir kembali bahwa menjemput putri bak bunga ke rumah menyedihkan yang bahkan ia sendiri ragukan karena nasib apa ia hidup demikian adalah terlalu tidak berperasaan. Ketika pelayan rendahan dan petani mengeluh tentang sesuatu di dekat ruang tinggal, Genji bahkan kadang menganggap dirinya sendiri terlalu menyedihkan. Asap yang kadang naik di dekat situ lama dikira Genji asap nelayan membakar garam, tetapi ternyata asap membakar kayu bakar di gunung belakang vila. Sajak ketika mendengar hal itu ialah,",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "山がつの庵に焚けるしばしばも言問ひ来なむ恋ふる里人",
+      "id": "GNJ-38.42",
+      "indonesian": "Kayu bakar yang dibakar di pondok penjaga gunung, sering-seringlah datang bertanya, wahai orang kampung halaman yang kurindukan.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "冬になって雪の降り荒れる日に灰色の空をながめながら源氏は琴を弾いていた。良清に歌を歌わせて、惟光には笛の役を命じた。細かい手を熱心に源氏が弾き出したので、他の二人は命ぜられたことをやめて琴の音に涙を流していた。漢帝が北夷の国へおつかわしになった宮女の琵琶を弾いてみずから慰めていた時の心持ちはましてどんなに悲しいものであったであろう、それが現在のことで、自分の愛人などをそうして遠くへやるとしたら、とそんなことを源氏は想像したが、やがてそれが真実のことのように思われて来て、悲しくなった。源氏は「胡角一声霜後夢」と王昭君を歌った詩の句が口に上った。月光が明るくて、狭い家は奥の隅々まで顕わに見えた。深夜の空が縁側の上にあった。もう落ちるのに近い月がすごいほど白いのを見て、「唯是西行不左遷」と源氏は歌った。",
+      "id": "GNJ-38.43",
+      "indonesian": "Ketika musim dingin tiba dan salju turun mengamuk, sambil memandang langit kelabu Genji memainkan koto. Ia menyuruh Yoshikiyo menyanyi dan memerintahkan Koremitsu memainkan seruling. Karena Genji mulai memainkan teknik halus dengan sungguh-sungguh, dua orang lain berhenti melakukan yang diperintahkan dan meneteskan air mata mendengar suara koto. Betapa lebih sedih perasaan dayang istana yang dikirim Kaisar Han ke negeri barbar utara ketika memainkan biwa untuk menghibur diri; Genji membayangkan jika itu terjadi sekarang dan ia mengirim kekasihnya jauh seperti itu, lalu bayangan itu terasa seperti kenyataan dan ia menjadi sedih. Baris puisi yang menyanyikan Wang Zhaojun, \"Satu suara tanduk barbar, mimpi sesudah embun beku,\" terucap dari mulut Genji. Cahaya bulan terang dan rumah sempit tampak jelas sampai sudut terdalam. Langit tengah malam berada di atas beranda. Melihat bulan yang hampir terbenam begitu putih mengerikan, Genji menyanyikan, \"Hanya ini perjalanan ke barat, bukan pembuangan.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "何方の雲路にわれも迷ひなん月の見るらんことも恥かし",
+      "id": "GNJ-38.44",
+      "indonesian": "Di jalan awan mana aku pun akan tersesat? Bahkan dipandang bulan terasa memalukan.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "とも言った。例のように源氏は終夜眠れなかった。明け方に千鳥が身にしむ声で鳴いた。",
+      "id": "GNJ-38.45",
+      "indonesian": "Demikian pula ia berkata. Seperti biasa Genji tidak dapat tidur sepanjang malam. Pada fajar burung cerek bersuara menyentuh hati.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "友千鳥諸声に鳴く暁は一人寝覚めの床も頼もし",
+      "id": "GNJ-38.46",
+      "indonesian": "Ketika burung cerek kawan bersuara bersama pada fajar, ranjangku yang terjaga sendiri pun terasa dapat diandalkan.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "だれもまだ起きた影がないので、源氏は何度もこの歌を繰り返して唱えていた。まだ暗い間に手水を済ませて念誦をしていることが侍臣たちに新鮮な印象を与えた。この源氏から離れて行く気が起こらないで、仮に京の家へ出かけようとする者もない。",
+      "id": "GNJ-38.47",
+      "indonesian": "Karena belum ada tanda siapa pun bangun, Genji berulang-ulang melantunkan sajak ini. Ia menyelesaikan cuci tangan selagi masih gelap dan melafalkan doa, memberi kesan segar kepada para pengiring. Mereka tidak ingin berpisah dari Genji ini, dan tidak ada yang hendak pergi ke rumahnya di ibu kota sekalipun hanya sementara.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "明石の浦は這ってでも行けるほどの近さであったから、良清朝臣は明石の入道の娘を思い出して手紙を書いて送ったりしたが返書は来なかった。父親の入道から相談したいことがあるからちょっと逢いに来てほしいと言って来た。求婚に応じてくれないことのわかった家を訪問して、失望した顔でそこを出て来る恰好は馬鹿に見えるだろうと、良清は悪いほうへ解釈して行こうとしない。すばらしく自尊心は強くても、現在の国の長官の一族以外にはだれにも尊敬を払わない地方人の心理を知らない入道は、娘への求婚者を皆門外に追い払う態度を取り続けていたが、源氏が須磨に隠栖をしていることを聞いて妻に言った。",
+      "id": "GNJ-38.48",
+      "indonesian": "Teluk Akashi begitu dekat hingga dapat dicapai dengan merangkak, sehingga Yoshikiyo teringat putri pendeta Akashi dan menulis surat mengirimkannya, tetapi balasan tidak datang. Ayahnya, sang pendeta, berkata ada hal yang ingin dibicarakan dan memintanya datang sebentar untuk bertemu. Yoshikiyo menafsirkannya secara buruk: mengunjungi rumah yang jelas tidak menerima lamarannya lalu keluar dengan wajah kecewa akan tampak bodoh, sehingga ia tidak mau pergi. Pendeta itu, yang harga dirinya luar biasa kuat tetapi tidak memahami psikologi orang daerah yang tidak menghormati siapa pun selain keluarga kepala wilayah sekarang, terus bersikap mengusir semua pelamar putrinya dari gerbang; tetapi ketika mendengar Genji mengasingkan diri di Suma, ia berkata kepada istrinya.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「桐壺の更衣のお生みした光源氏の君が勅勘で須磨に来ていられるのだ。私の娘の運命についてある暗示を受けているのだから、どうかしてこの機会に源氏の君に娘を差し上げたいと思う」",
+      "id": "GNJ-38.49",
+      "indonesian": "\"Genji, putra koi Kiritsubo, datang ke Suma karena kemarahan kekaisaran. Aku menerima petunjuk tentang nasib putriku, jadi bagaimana pun pada kesempatan ini aku ingin menyerahkan putriku kepada Genji.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「それはたいへんまちがったお考えですよ。あの方はりっぱな奥様を何人も持っていらっしって、その上陛下の御愛人をお盗みになったことが問題になって失脚をなすったのでしょう。そんな方が田舎育ちの娘などを眼中にお置きになるものですか」",
+      "id": "GNJ-38.50",
+      "indonesian": "\"Itu pikiran yang sangat keliru. Orang itu mempunyai banyak istri yang baik, dan lagi ia jatuh karena mencuri kekasih Kaisar menjadi masalah, bukan? Orang seperti itu tidak akan memandang anak perempuan yang dibesarkan di pedesaan.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と妻は言った。入道は腹を立てて、",
+      "id": "GNJ-38.51",
+      "indonesian": "Demikian istrinya berkata. Sang pendeta marah dan berkata,",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「あなたに口を出させないよ。私には考えがあるのだ。結婚の用意をしておきなさい。機会を作って明石へ源氏の君をお迎えするから」",
+      "id": "GNJ-38.52",
+      "indonesian": "\"Jangan ikut campur. Aku mempunyai pikiran sendiri. Siapkan pernikahan. Aku akan membuat kesempatan dan menjemput Genji ke Akashi.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と勝手ほうだいなことを言うのにも、風変わりな性格がうかがわれた。娘のためにはまぶしい気がするほどの華奢な設備のされてある入道の家であった。",
+      "id": "GNJ-38.53",
+      "indonesian": "Dalam kata-katanya yang sewenang-wenang itu pun tampak wataknya yang aneh. Rumah pendeta dilengkapi perlengkapan mewah yang menyilaukan bagi putrinya.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「なぜそうしなければならないのでしょう。どんなにごりっぱな方でも娘のはじめての結婚に罪があって流されて来ていらっしゃる方を婿にしようなどと、私はそんな気がしません。それも愛してくださればよろしゅうございますが、そんなことは想像もされない。戯談にでもそんなことはおっしゃらないでください」",
+      "id": "GNJ-38.54",
+      "indonesian": "\"Mengapa harus berbuat demikian? Betapa pun baiknya orang itu, untuk pernikahan pertama putriku, aku tidak merasa ingin menjadikan menantu orang yang dibuang karena berdosa. Jika ia mencintainya, baiklah, tetapi hal seperti itu tidak dapat dibayangkan. Jangan katakan hal seperti itu bahkan sebagai lelucon.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と妻が言うと、入道はくやしがって、何か口の中でぶつぶつ言っていた。",
+      "id": "GNJ-38.55",
+      "indonesian": "Ketika istrinya berkata demikian, sang pendeta menyesal dan bergumam sesuatu dalam mulut.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "「罪に問われることは、支那でもここでも源氏の君のようなすぐれた天才的な方には必ずある災厄なのだ、源氏の君は何だと思う、私の叔父だった按察使大納言の娘が母君なのだ。すぐれた女性で、宮仕えに出すと帝王の恩寵が一人に集まって、それで人の嫉妬を多く受けて亡くなられたが、源氏の君が残っておいでになるということは結構なことだ。女という者は皆桐壺の更衣になろうとすべきだ。私が地方に土着した田舎者だといっても、その古い縁故でお近づきは許してくださるだろう」",
+      "id": "GNJ-38.56",
+      "indonesian": "\"Dituduh berdosa adalah bencana yang pasti ada bagi orang jenius unggul seperti Genji, baik di Tiongkok maupun di sini. Tahukah kau siapa Genji? Ibunya adalah putri Dainagon Ansatsushi, pamanku. Ia perempuan unggul; ketika dikirim melayani istana, kasih Kaisar berkumpul padanya seorang, sehingga ia menerima banyak kecemburuan orang dan wafat, tetapi Genji yang tertinggal adalah hal yang menggembirakan. Perempuan harus berusaha menjadi koi Kiritsubo. Meski aku orang pedesaan yang menetap di daerah, karena hubungan lama itu ia akan mengizinkan kita mendekat.\"",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "などと入道は言っていた。この娘はすぐれた容貌を持っているのではないが、優雅な上品な女で、見識の備わっている点などは貴族の娘にも劣らなかった。境遇をみずから知って、上流の男は自分を眼中にも置かないであろうし、それかといって身分相当な男とは結婚をしようと思わない、長く生きていることになって両親に死に別れたら尼にでも自分はなろう、海へ身を投げてもいいという信念を持っていた。入道は大事がって年に二度ずつ娘を住吉の社へ参詣させて、神の恩恵を人知れず頼みにしていた。",
+      "id": "GNJ-38.57",
+      "indonesian": "Demikian sang pendeta berkata. Putri ini tidak mempunyai penampilan unggul, tetapi perempuan anggun dan berkelas, dan dalam hal wawasan tidak kalah dari putri bangsawan. Ia mengetahui keadaannya sendiri: laki-laki kelas atas tidak akan memandangnya, tetapi ia tidak mau menikah dengan laki-laki yang setara kedudukannya; ia mempunyai keyakinan jika hidup lama dan berpisah mati dari orang tuanya, ia akan menjadi biarawani, atau bahkan boleh menenggelamkan diri ke laut. Sang pendeta sangat menyayanginya, menyuruh putrinya berziarah ke kuil Sumiyoshi dua kali setahun, dan diam-diam mengandalkan berkah dewa.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "須磨は日の永い春になってつれづれを覚える時間が多くなった上に、去年植えた若木の桜の花が咲き始めたのにも、霞んだ空の色にも京が思い出されて、源氏の泣く日が多かった。二月二十幾日である、去年京を出た時に心苦しかった人たちの様子がしきりに知りたくなった。また院の御代の最後の桜花の宴の日の父帝、艶な東宮時代の御兄陛下のお姿が思われ、源氏の詩をお吟じになったことも恋しく思い出された。",
+      "id": "GNJ-38.58",
+      "indonesian": "Suma memasuki musim semi yang hari-harinya panjang dan waktu membosankan semakin banyak; bunga sakura pohon muda yang ditanam tahun lalu mulai mekar dan warna langit berkabut mengingatkan ibu kota, sehingga banyak hari Genji menangis. Tanggal dua puluh sekian bulan kedua; ia sangat ingin mengetahui keadaan orang-orang yang membuat hatinya sakit ketika meninggalkan ibu kota tahun lalu. Ia juga teringat ayahnya, Kaisar, pada hari perjamuan bunga sakura terakhir masa mendiang Kaisar, penampilan kakaknya, Kaisar, ketika masih Pangeran Mahkota yang anggun, dan merindukan saat ayahnya melantunkan puisi Genji.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "いつとなく大宮人の恋しきに桜かざしし今日も来にけり",
+      "id": "GNJ-38.59",
+      "indonesian": "Tanpa batas aku merindukan orang-orang istana; hari ketika menghias diri dengan sakura pun telah datang lagi.",
+      "section": "12 Suma (12 須磨)"
+    },
+    {
+      "english": "と源氏は歌った。",
+      "id": "GNJ-38.60",
+      "indonesian": "Demikian Genji bersajak.",
+      "section": "12 Suma (12 須磨)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-38.01",
+    "last_paragraph_id": "GNJ-38.60",
+    "paragraph_count": 60,
+    "sections": [
+      "12 Suma (12 須磨)"
+    ]
+  },
+  "reflection_questions": [
+    "Mengapa Genji berusaha tampak ceria pada siang hari padahal malam hari ia menangis dan tidak tidur?",
+    "Bagaimana ucapan Ibu Suri mengubah perilaku orang-orang yang semula berkirim surat dengan Genji?",
+    "Apakah rencana pendeta Akashi lebih menunjukkan cinta kepada putrinya atau ambisi memulihkan status keluarga? Jelaskan dengan bukti teks."
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-38",
+  "sort_order": 38,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Pembaca belajar melihat pengasingan sebagai hukuman sosial, bukan hanya perpindahan tempat.",
+      "Sajak angsa liar dan bulan melatih pembacaan citra alam sebagai ingatan dan kerinduan.",
+      "Genji yang menghibur pengiringnya menunjukkan tanggung jawab terhadap orang yang ikut berkorban.",
+      "Tekanan Ibu Suri memperlihatkan cara kekuasaan membungkam simpati melalui rasa takut.",
+      "Murasaki yang dihormati dayang menunjukkan martabatnya tumbuh meski ia terisolasi.",
+      "Rencana pendeta Akashi membantu menilai ambisi orang tua yang memakai perkawinan anak.",
+      "Tekad putri Akashi membuka diskusi kritis tentang sempitnya pilihan hidup perempuan Heian, tentang bagaimana status kelahiran, gengsi keluarga, dan harapan perkawinan dapat menekan seseorang bahkan sebelum ia diberi kesempatan menentukan masa depannya sendiri secara bebas dan aman."
+    ],
+    "global_meaning": "Unit ini memperlihatkan pengasingan sebagai pengalaman waktu yang panjang: Suzaku di ibu kota gelisah karena politik dijalankan orang lain dan cintanya kepada Pangeran Mahkota terhalang, sedangkan Genji di Suma melewati musim gugur, bulan pertengahan musim gugur, musim dingin bersalju, lalu musim semi sakura. Alam bukan latar netral; ombak, angsa liar, bulan, asap kayu bakar, dan burung cerek semuanya mengembalikan ingatan kepada Murasaki, Fujitsubo, Suzaku, dan istana. Genji berusaha menghibur pengiring yang berkorban untuknya dengan candaan, latihan menulis, dan lukisan dari pengamatan, tetapi malam hari ia tetap terjaga dan menangis. Kunjungan rombongan Daini dan surat Gosetsu menunjukkan orang masih terpesona oleh Genji, namun takut mendekat terang-terangan. Di ibu kota Ibu Suri mencela orang yang menjilat buangan, sehingga surat-menyurat berhenti dan Murasaki semakin terisolasi, meski para dayang mulai menghormatinya. Di Akashi, pendeta yang ambisius menolak pelamar biasa dan melihat kedatangan Genji sebagai kesempatan bagi putrinya, sementara istrinya menilai rencana itu keliru dan putrinya sendiri bertekad menjadi biarawani atau menenggelamkan diri jika orang tuanya mati. Unit berakhir dengan sakura musim semi yang menghidupkan kembali kenangan istana dan membuka jalan menuju Akashi.",
+    "misconceptions": "Kesalahpahaman yang perlu dihindari ialah menganggap kesetiaan pengiring dan penantian Murasaki sebagai keindahan tanpa beban, atau menganggap rencana pendeta Akashi semata-mata cinta ayah. Teks memperlihatkan hierarki, ketakutan politik, dan ambisi status yang membatasi pilihan semua orang, terutama perempuan. Juga keliru menganggap putri Akashi pasti bahagia jika menikahi Genji; ia sendiri sadar jarak kedudukan dan takut menjadi bahan lamunan seumur hidup. Pandangan tentang karma, status kelahiran, dan perempuan adalah pandangan tokoh zaman itu, bukan ajaran proyek untuk ditiru pembaca masa kini dalam kehidupan sehari-hari mereka.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "堪えがたく寂しいものは謫居の秋であった",
+        "explanation": "Frasa ini merangkum musim gugur pengasingan sebagai kesepian yang tak tertahankan. Ombak yang jauh terdengar dekat pada malam hari, pengiring tidur, dan Genji terjaga sendiri. Kesunyian itu bukan sekadar suasana puitis, melainkan akibat hukuman politik yang memisahkannya dari ibu kota. Pembaca diajak merasakan bagaimana waktu hukuman berjalan lambat dan bagaimana bunyi alam dapat memperbesar kecemasan orang yang tidak tahu kapan ia boleh pulang.",
+        "heading": "Frasa ini merangkum musim gugur pengasingan sebagai kesepian yang tak tertahankan."
+      },
+      {
+        "arabic_phrase": "自分一人のために",
+        "explanation": "Genji menyadari pengiringnya berpisah dari keluarga dan kekasih hanya karena dirinya. Kesadaran ini membuatnya menahan lamunan pada siang hari dan berusaha menghibur mereka. Frasa pendek ini penting karena menunjukkan tanggung jawab pemimpin terhadap orang yang ikut menanggung akibat kejatuhannya. Namun hubungan itu tetap hierarkis: pengiring setia, tetapi pilihan mereka dibatasi oleh kedudukan dan kewajiban kepada tuan yang mereka layani dalam struktur istana Heian.",
+        "heading": "Genji menyadari pengiringnya berpisah dari keluarga dan kekasih hanya karena dirinya."
+      },
+      {
+        "arabic_phrase": "勅勘を受けた人というものは、自由に普通の人らしく生活することができないものなのだ",
+        "explanation": "Ucapan Ibu Suri ini menyatakan orang yang kena kemarahan kekaisaran tidak boleh hidup bebas seperti orang biasa. Ia memakai hukuman untuk membenarkan pengawasan sosial dan memutus surat-menyurat Genji. Frasa ini memperlihatkan bagaimana kekuasaan bekerja melalui rasa takut dan reputasi, bukan hanya perintah resmi. Orang-orang yang semula berkirim puisi berhenti, sehingga pengasingan menjadi semakin sunyi dan Murasaki ikut menanggung isolasi itu.",
+        "heading": "Ucapan Ibu Suri ini menyatakan orang yang kena kemarahan kekaisaran tidak boleh hidup bebas seperti orang…"
+      },
+      {
+        "arabic_phrase": "花のような姫君を迎えるという事はあまりに思いやりのないことである",
+        "explanation": "Genji menahan keinginan menjemput Murasaki karena menganggap membawanya ke rumah menyedihkan adalah tidak berperasaan. Pertimbangan ini tampak melindungi, tetapi juga menunjukkan Murasaki tidak diberi pilihan sendiri. Ia digambarkan seperti bunga yang harus dijaga, bukan pribadi yang dapat memutuskan risiko. Pembaca perlu melihat campuran kasih dan paternalisme dalam hubungan yang sejak awal timpang karena Murasaki diambil ketika masih anak-anak.",
+        "heading": "Genji menahan keinginan menjemput Murasaki karena menganggap membawanya ke rumah menyedihkan adalah tidak…"
+      },
+      {
+        "arabic_phrase": "両親に死に別れたら尼にでも自分はなろう、海へ身を投げてもいい",
+        "explanation": "Tekad putri Akashi untuk menjadi biarawani atau menenggelamkan diri jika orang tuanya mati tanpa menikahkannya memperlihatkan sempitnya pilihan perempuan daerah berkelas. Ia menolak laki-laki setara, tetapi juga tahu laki-laki atas tidak akan memandangnya. Frasa ini bukan romantisasi bunuh diri; ia menunjukkan tekanan status dan perkawinan yang membuat hidup perempuan bergantung pada ayah, suami, atau biara. Proyek tidak mengajarkan tindakan itu sebagai jalan keluar.",
+        "heading": "Tekad putri Akashi untuk menjadi biarawani atau menenggelamkan diri jika orang tuanya mati tanpa…"
+      },
+      {
+        "arabic_phrase": "女という者は皆桐壺の更衣になろうとすべきだ",
+        "explanation": "Ucapan pendeta bahwa perempuan harus berusaha menjadi Kiritsubo memperlihatkan ambisi status yang berbahaya. Kiritsubo dicintai Kaisar, dicemburui, dan wafat; menjadikannya cita-cita berarti mengabaikan penderitaan perempuan demi kenaikan keluarga. Frasa ini penting untuk membaca rencana pendeta secara kritis. Ia melihat putrinya sebagai jalan memulihkan kedudukan keluarga, sedangkan istrinya dan putrinya sendiri lebih sadar akan risiko perkawinan yang tidak seimbang.",
+        "heading": "Ucapan pendeta bahwa perempuan harus berusaha menjadi Kiritsubo memperlihatkan ambisi status yang berbahaya."
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Ivan Morris, The World of the Shining Prince (1964).",
+      "Haruo Shirane, The Bridge of Dreams: A Poetics of The Tale of Genji (1987)."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini mengingatkan bahwa ketika seseorang sedang dijauhi karena tekanan kelompok, pesan kecil dan keberanian yang aman dapat sangat berarti, sedangkan ikut membungkam karena takut memperdalam luka. Genji yang memperhatikan pengiringnya juga memberi contoh bahwa orang yang sedang susah tetap dapat peduli pada orang yang berkorban bersamanya. Sebaliknya, ambisi pendeta Akashi dan tekad putrinya yang ekstrem harus dibaca kritis: masa depan anak tidak boleh ditentukan semata-mata oleh gengsi keluarga, dan rasa putus asa memerlukan dukungan serta pilihan hidup yang aman, bukan romantisasi pengorbanan diri. Pembaca juga diajak membedakan kesetiaan yang dipilih dengan kesadaran dan kesetiaan yang dipaksakan oleh hierarki, serta belajar mencari bantuan ketika tekanan keluarga atau kelompok terasa menutup semua jalan keluar yang masuk akal."
+    ]
+  },
+  "title_id": "Unit 38 — Suma: Musim Gugur Pengasingan dan Rencana Akashi",
+  "title_original": "Genji Monogatari — Unit 38",
+  "toc_label": "Unit 38 — Suma: Musim Gugur Pengasingan dan Rencana Akashi",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan Indonesia baru dari Jepang modern Yosano Akiko, bukan langsung dari Jepang klasik abad ke-11 dan bukan dari terjemahan Inggris Waley, Seidensticker, atau Tyler. Nama ditulis tanpa makron sesuai kunci proyek. Kutipan puisi Tiongkok dipertahankan maknanya dalam terjemahan. Sajak diterjemahkan maknanya dengan citraan dipertahankan. Belum dilakukan kolasi cetakan fisik."
+  ]
+}
