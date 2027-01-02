@@ -1,0 +1,331 @@
+{
+ "author_name": "David Hume",
+ "book_id": "a-treatise-of-human-nature",
+ "book_slug": "a-treatise-of-human-nature",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah A Treatise of Human Nature (1739–1740) karya David Hume (1711–1776), diterjemahkan baru ke bahasa Indonesia langsung dari teks Inggris asli Project Gutenberg #4705; terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 69 unit/1.657 blok sejajar Inggris–Indonesia: Maklumat, Pengantar, Buku I tentang Akal Budi, Buku II tentang Perasaan, Buku III tentang Moral, dan Appendix sampai pengakuan dua kekeliruan lain pada kalimat penutup. Abstract tidak ada dalam sumber ini dan karena itu tidak dimuat, dinyatakan terbuka; daftar isi sumber tidak dimuat. Ejaan lama Inggris dipertahankan dalam teks sumber. Skeptisisme Hume soal sebab-akibat, diri, dan agama adalah posisi Hume sendiri, bukan ajaran proyek dan bukan vonis atas agama mana pun; pandangan zamannya soal perempuan, kesucian, perbudakan, dan kelas dibaca historis-kritis, bukan panduan masa kini, dan teori moral sentimennya bukan fatwa. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Kolasi cetakan fisik 1739–1740 belum dilakukan; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak: 30 blok Inggris/Indonesia sejajar 1:1 (HUM-3.01–HUM-3.30); pembagian 69 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+ "done_key": "pkt-a-treatise-of-human-nature-unit-3-done",
+ "glossary": [
+  {
+   "definition": "Keterkaitan yang dengannya satu ide secara alami memperkenalkan ide lain dalam imajinasi.",
+   "term": "hubungan alami"
+  },
+  {
+   "definition": "Keadaan tertentu yang di dalamnya dua ide dibandingkan, tanpa prinsip penghubung alami.",
+   "term": "hubungan filosofis"
+  },
+  {
+   "definition": "Hubungan objek tetap dan tidak berubah dalam arti ketat; identitas pribadi dibahas kemudian.",
+   "term": "identitas"
+  },
+  {
+   "definition": "Menurut Hume, kumpulan sifat tertentu yang disatukan imajinasi dan diberi nama, bukan ide berbeda dari kumpulan itu.",
+   "term": "substansi"
+  },
+  {
+   "definition": "Ide kompleks seperti tarian atau keindahan yang tidak menerima ide baru tanpa mengubah nama pembedanya.",
+   "term": "modus"
+  },
+  {
+   "definition": "Ide yang dalam dirinya individual dan tertentu, tetapi umum dalam representasi melalui istilah dan kebiasaan.",
+   "term": "ide abstrak"
+  }
+ ],
+ "id": "a-treatise-of-human-nature-unit-3",
+ "id_number": 3,
+ "intro": "Unit ini membedakan hubungan alami dan hubungan filosofis, lalu menguraikan tujuh hubungan filosofis: kemiripan, identitas, ruang dan waktu, kuantitas atau bilangan, derajat sifat, keberlawanan, dan sebab dan akibat. Sesudah itu Hume menolak ide substansi yang berbeda dari kumpulan sifat tertentu, membedakan modus, dan membela Berkeley bahwa ide umum adalah ide khusus yang dilekatkan pada istilah umum melalui kebiasaan.",
+ "kicker_label": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak",
+ "lessons_for_youth": [
+  "Pembaca dapat membedakan hubungan alami yang menggerakkan imajinasi dari hubungan filosofis sebagai perbandingan.",
+  "Tujuh hubungan filosofis memberi daftar kerja untuk menganalisis perbandingan secara teratur.",
+  "Pertanyaan asal-usul substansi melatih menuntut impresi bagi istilah yang terdengar jelas.",
+  "Contoh emas menunjukkan bagaimana sifat baru masuk ke kumpulan yang disebut substansi.",
+  "Perbedaan modus membantu memahami mengapa tarian dan keindahan berubah nama bila idenya berubah.",
+  "Teori ide abstrak menjelaskan bahasa umum tanpa mengandaikan citra kabur atau kapasitas tak terbatas.",
+  "Contoh segitiga melatih memeriksa contoh penyangkal yang disarankan kebiasaan istilah umum."
+ ],
+ "meta_description": "Risalah tentang Kodrat Manusia David Hume — Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak. Terjemahan Indonesia baru dari teks Inggris asli Project Gutenberg #4705 dengan syarah mendalam.",
+ "mode_key": "pkt-a-treatise-of-human-nature-mode",
+ "nav_label": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak",
+ "number": 3,
+ "original_language": {
+  "code": "en",
+  "label": "Teks Inggris"
+ },
+ "page_slug": "a-treatise-of-human-nature-unit-3",
+ "paragraphs": [
+  {
+   "english": "SECT. V. OF RELATIONS.",
+   "id": "HUM-3.01",
+   "indonesian": "SEKSI V. TENTANG HUBUNGAN.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "The word RELATION is commonly used in two senses considerably different from each other. Either for that quality, by which two ideas are connected together in the imagination, and the one naturally introduces the other, after the manner above-explained: or for that particular circumstance, in which, even upon the arbitrary union of two ideas in the fancy, we may think proper to compare them. In common language the former is always the sense, in which we use the word, relation; and it is only in philosophy, that we extend it to mean any particular subject of comparison, without a connecting principle. Thus distance will be allowed by philosophers to be a true relation, because we acquire an idea of it by the comparing of objects: But in a common way we say, THAT NOTHING CAN BE MORE DISTANT THAN SUCH OR SUCH THINGS FROM EACH OTHER, NOTHING CAN HAVE LESS RELATION: as if distance and relation were incompatible.",
+   "id": "HUM-3.02",
+   "indonesian": "Kata HUBUNGAN lazimnya dipakai dalam dua arti yang cukup berbeda satu sama lain. Entah untuk sifat itu, yang dengannya dua ide terkait bersama dalam imajinasi dan yang satu secara alami memperkenalkan yang lain, menurut cara yang dijelaskan di atas: entah untuk keadaan tertentu itu, yang di dalamnya, bahkan pada persatuan sewenang-wenang dua ide dalam khayalan, kita dapat menganggap tepat membandingkannya. Dalam bahasa umum arti pertamalah yang selalu kita pakai untuk kata hubungan; dan hanya dalam filsafat kita meluaskannya untuk berarti pokok perbandingan tertentu apa pun, tanpa prinsip penghubung. Demikianlah jarak akan diakui para filsuf sebagai hubungan sejati, karena kita memperoleh ide tentangnya dengan membandingkan objek: tetapi dengan cara umum kita berkata, BAHWA TIDAK ADA YANG DAPAT LEBIH JAUH DARIPADA BENDA-BENDA SEMACAM ITU SATU SAMA LAIN, TIDAK ADA YANG DAPAT MEMPUNYAI HUBUNGAN LEBIH SEDIKIT: seolah-olah jarak dan hubungan tidak cocok.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "It may perhaps be esteemed an endless task to enumerate all those qualities, which make objects admit of comparison, and by which the ideas of philosophical relation are produced. But if we diligently consider them, we shall find that without difficulty they may be comprised under seven general heads, which may be considered as the sources of all philosophical relation.",
+   "id": "HUM-3.03",
+   "indonesian": "Barangkali dapat dinilai sebagai tugas tanpa akhir menghitung semua sifat yang membuat objek menerima perbandingan, dan yang dengannya ide hubungan filosofis dihasilkan. Tetapi jika kita mempertimbangkannya dengan tekun, kita akan mendapati bahwa tanpa kesulitan sifat-sifat itu dapat dirangkum di bawah tujuh kepala umum, yang dapat dianggap sebagai sumber semua hubungan filosofis.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "(1) The first is RESEMBLANCE: And this is a relation, without which no philosophical relation can exist; since no objects will admit of comparison, but what have some degree of resemblance. But though resemblance be necessary to all philosophical relation, it does not follow, that it always produces a connexion or association of ideas. When a quality becomes very general, and is common to a great many individuals, it leads not the mind directly to any one of them; but by presenting at once too great a choice, does thereby prevent the imagination from fixing on any single object.",
+   "id": "HUM-3.04",
+   "indonesian": "(1) Yang pertama ialah KEMIRIPAN: dan ini adalah hubungan yang tanpanya tidak ada hubungan filosofis dapat ada; karena tidak ada objek yang akan menerima perbandingan selain yang mempunyai derajat kemiripan tertentu. Tetapi meskipun kemiripan perlu bagi semua hubungan filosofis, tidak mengikuti bahwa kemiripan selalu menghasilkan keterkaitan atau asosiasi ide. Ketika suatu sifat menjadi sangat umum, dan sama bagi banyak sekali individu, sifat itu tidak menuntun pikiran secara langsung kepada salah satu darinya; melainkan dengan menghadirkan sekaligus pilihan yang terlalu besar, dengan demikian mencegah imajinasi terpaku pada objek tunggal mana pun.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "(2) IDENTITY may be esteemed a second species of relation. This relation I here consider as applied in its strictest sense to constant and unchangeable objects; without examining the nature and foundation of personal identity, which shall find its place afterwards. Of all relations the most universal is that of identity, being common to every being whose existence has any duration.",
+   "id": "HUM-3.05",
+   "indonesian": "(2) IDENTITAS dapat dinilai sebagai jenis hubungan kedua. Hubungan ini di sini saya pertimbangkan sebagaimana diterapkan dalam arti paling ketatnya kepada objek yang tetap dan tidak berubah; tanpa memeriksa hakikat dan fondasi identitas pribadi, yang akan mendapat tempatnya kemudian. Dari semua hubungan yang paling universal ialah hubungan identitas, karena sama bagi setiap makhluk yang keberadaannya mempunyai durasi apa pun.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "(3) After identity the most universal and comprehensive relations are those of SPACE and TIME, which are the sources of an infinite number of comparisons, such as distant, contiguous, above, below, before, after, etc.",
+   "id": "HUM-3.06",
+   "indonesian": "(3) Sesudah identitas, hubungan yang paling universal dan menyeluruh ialah hubungan RUANG dan WAKTU, yang merupakan sumber jumlah perbandingan yang tak terbatas, seperti jauh, berdekatan, di atas, di bawah, sebelum, sesudah, dan sebagainya.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "(4) All those objects, which admit of QUANTITY, or NUMBER, may be compared in that particular; which is another very fertile source of relation.",
+   "id": "HUM-3.07",
+   "indonesian": "(4) Semua objek yang menerima KUANTITAS, atau BILANGAN, dapat dibandingkan dalam hal tertentu itu; yang merupakan sumber hubungan lain yang sangat subur.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "(5) When any two objects possess the same QUALITY in common, the DEGREES, in which they possess it, form a fifth species of relation. Thus of two objects, which are both heavy, the one may be either of greater, or less weight than the other. Two colours, that are of the same kind, may yet be of different shades, and in that respect admit of comparison.",
+   "id": "HUM-3.08",
+   "indonesian": "(5) Ketika dua objek apa pun menguasai SIFAT yang sama bersama, DERAJAT yang di dalamnya keduanya menguasainya membentuk jenis hubungan kelima. Demikianlah dari dua objek yang keduanya berat, yang satu dapat entah lebih besar entah lebih kecil beratnya daripada yang lain. Dua warna yang jenisnya sama dapat namun berbeda nuansanya, dan dalam hal itu menerima perbandingan.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "(6) The relation of CONTRARIETY may at first sight be regarded as an exception to the rule, THAT NO RELATION OF ANY KIND CAN SUBSIST WITHOUT SOME DEGREE OF RESEMBLANCE. But let us consider, that no two ideas are in themselves contrary, except those of existence and non-existence, which are plainly resembling, as implying both of them an idea of the object; though the latter excludes the object from all times and places, in which it is supposed not to exist.",
+   "id": "HUM-3.09",
+   "indonesian": "(6) Hubungan KEBERLAWANAN pada pandangan pertama dapat dipandang sebagai pengecualian terhadap aturan, BAHWA TIDAK ADA HUBUNGAN JENIS APA PUN DAPAT ADA TANPA DERAJAT KEMIRIPAN TERTENTU. Tetapi marilah kita mempertimbangkan bahwa tidak ada dua ide yang dalam dirinya berlawanan, kecuali ide keberadaan dan ketiadaan, yang jelas mirip, karena keduanya mengandung ide objek; meskipun yang kedua menyingkirkan objek dari semua waktu dan tempat yang di dalamnya objek itu dianggap tidak ada.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "(7) All other objects, such as fire and water, heat and cold, are only found to be contrary from experience, and from the contrariety of their causes or effects; which relation of cause and effect is a seventh philosophical relation, as well as a natural one. The resemblance implied in this relation, shall be explained afterwards.",
+   "id": "HUM-3.10",
+   "indonesian": "(7) Semua objek lain, seperti api dan air, panas dan dingin, hanya didapati berlawanan dari pengalaman, dan dari keberlawanan sebab atau akibatnya; hubungan sebab dan akibat mana merupakan hubungan filosofis ketujuh, maupun hubungan alami. Kemiripan yang terkandung dalam hubungan ini akan dijelaskan kemudian.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "It might naturally be expected, that I should join DIFFERENCE to the other relations. But that I consider rather as a negation of relation, than as anything real or positive. Difference is of two kinds as opposed either to identity or resemblance. The first is called a difference of number; the other of KIND.",
+   "id": "HUM-3.11",
+   "indonesian": "Mungkin secara alami diharapkan bahwa saya akan menggabungkan PERBEDAAN dengan hubungan-hubungan lain. Tetapi hal itu saya anggap lebih sebagai penegasian hubungan, daripada sesuatu yang nyata atau positif. Perbedaan ada dua jenis, sebagaimana berlawanan entah dengan identitas entah dengan kemiripan. Yang pertama disebut perbedaan bilangan; yang lain perbedaan JENIS.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "SECT. VI. OF MODES AND SUBSTANCES",
+   "id": "HUM-3.12",
+   "indonesian": "SEKSI VI. TENTANG MODUS DAN SUBSTANSI",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "I would fain ask those philosophers, who found so much of their reasonings on the distinction of substance and accident, and imagine we have clear ideas of each, whether the idea of substance be derived from the impressions of sensation or of reflection? If it be conveyed to us by our senses, I ask, which of them; and after what manner? If it be perceived by the eyes, it must be a colour; if by the ears, a sound; if by the palate, a taste; and so of the other senses. But I believe none will assert, that substance is either a colour, or sound, or a taste. The idea, of substance must therefore be derived from an impression of reflection, if it really exist. But the impressions of reflection resolve themselves into our passions and emotions: none of which can possibly represent a substance. We have therefore no idea of substance, distinct from that of a collection of particular qualities, nor have we any other meaning when we either talk or reason concerning it.",
+   "id": "HUM-3.13",
+   "indonesian": "Saya ingin bertanya kepada para filsuf itu, yang mendasarkan begitu banyak penalaran mereka pada pembedaan substansi dan aksiden, dan membayangkan kita mempunyai ide yang jelas tentang masing-masing, apakah ide substansi berasal dari impresi sensasi atau impresi refleksi? Jika ide itu disampaikan kepada kita oleh indra kita, saya bertanya, indra yang mana; dan dengan cara apa? Jika ide itu dipersepsi oleh mata, ia haruslah warna; jika oleh telinga, bunyi; jika oleh langit-langit mulut, rasa; dan demikianlah indra lain. Tetapi saya percaya tidak seorang pun akan menegaskan bahwa substansi adalah entah warna, entah bunyi, entah rasa. Ide substansi karena itu harus berasal dari impresi refleksi, jika ia sungguh ada. Tetapi impresi refleksi terurai menjadi perasaan dan emosi kita: tidak satu pun darinya mungkin mewakili substansi. Kita karena itu tidak mempunyai ide substansi, yang berbeda dari ide kumpulan sifat-sifat tertentu, juga kita tidak mempunyai arti lain ketika kita entah berbicara entah bernalar tentangnya.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "The idea of a substance as well as that of a mode, is nothing but a collection of Simple ideas, that are united by the imagination, and have a particular name assigned them, by which we are able to recall, either to ourselves or others, that collection. But the difference betwixt these ideas consists in this, that the particular qualities, which form a substance, are commonly referred to an unknown something, in which they are supposed to inhere; or granting this fiction should not take place, are at least supposed to be closely and inseparably connected by the relations of contiguity and causation. The effect of this is, that whatever new simple quality we discover to have the same connexion with the rest, we immediately comprehend it among them, even though it did not enter into the first conception of the substance. Thus our idea of gold may at first be a yellow colour, weight, malleableness, fusibility; but upon the discovery of its dissolubility in aqua regia, we join that to the other qualities, and suppose it to belong to the substance as much as if its idea had from the beginning made a part of the compound one. The principal of union being regarded as the chief part of the complex idea, gives entrance to whatever quality afterwards occurs, and is equally comprehended by it, as are the others, which first presented themselves.",
+   "id": "HUM-3.14",
+   "indonesian": "Ide substansi maupun ide modus tidak lain adalah kumpulan ide sederhana, yang disatukan oleh imajinasi, dan diberi nama tertentu, yang dengannya kita mampu memanggil kembali, entah kepada diri kita entah kepada orang lain, kumpulan itu. Tetapi perbedaan antara ide-ide ini terletak dalam hal ini, bahwa sifat-sifat tertentu yang membentuk substansi lazimnya dirujuk kepada sesuatu yang tidak dikenal, yang di dalamnya sifat-sifat itu dianggap melekat; atau, seandainya fiksi ini tidak terjadi, sekurang-kurangnya dianggap terkait erat dan tidak dapat dipisahkan oleh hubungan kedekatan dan kausasi. Akibatnya ialah bahwa sifat sederhana baru apa pun yang kita temukan mempunyai keterkaitan yang sama dengan yang lain, segera kita rangkum di antaranya, meskipun sifat itu tidak masuk ke dalam konsepsi pertama substansi. Demikianlah ide kita tentang emas mula-mula dapat berupa warna kuning, berat, dapat ditempa, dapat dilebur; tetapi pada penemuan dapat larutnya dalam air raja, kita menggabungkan hal itu dengan sifat-sifat lain, dan menganggapnya termasuk substansi sama seperti seandainya idenya sejak awal telah menjadi bagian ide majemuk itu. Prinsip persatuan, yang dipandang sebagai bagian utama ide kompleks, memberi jalan masuk kepada sifat apa pun yang kemudian timbul, dan sama dirangkum olehnya, sebagaimana sifat-sifat lain yang mula-mula menampakkan dirinya.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "That this cannot take place in modes, is evident from considering their nature. The simple ideas of which modes are formed, either represent qualities, which are not united by contiguity and causation, but are dispersed in different subjects; or if they be all united together, the uniting principle is not regarded as the foundation of the complex idea. The idea of a dance is an instance of the first kind of modes; that of beauty of the second. The reason is obvious, why such complex ideas cannot receive any new idea, without changing the name, which distinguishes the mode.",
+   "id": "HUM-3.15",
+   "indonesian": "Bahwa hal ini tidak dapat terjadi dalam modus, jelas dari mempertimbangkan hakikatnya. Ide sederhana yang darinya modus dibentuk, entah mewakili sifat-sifat yang tidak disatukan oleh kedekatan dan kausasi, melainkan tersebar dalam subjek-subjek berbeda; entah, jika semuanya disatukan bersama, prinsip penyatu tidak dipandang sebagai fondasi ide kompleks. Ide tarian adalah contoh jenis modus pertama; ide keindahan jenis kedua. Alasannya jelas, mengapa ide kompleks semacam itu tidak dapat menerima ide baru apa pun, tanpa mengubah nama yang membedakan modus itu.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "SECT. VII. OF ABSTRACT IDEAS.",
+   "id": "HUM-3.16",
+   "indonesian": "SEKSI VII. TENTANG IDE ABSTRAK.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "A very material question has been started concerning ABSTRACT or GENERAL ideas, WHETHER THEY BE GENERAL OR PARTICULAR IN THE MIND'S CONCEPTION OF THEM. A great philosopher [3] has disputed the received opinion in this particular, and has asserted, that all general ideas are nothing but particular ones, annexed to a certain term, which gives them a more extensive signification, and makes them recall upon occasion other individuals, which are similar to them. As I look upon this to be one of the greatest and most valuable discoveries that has been made of late years in the republic of letters, I shall here endeavour to confirm it by some arguments, which I hope will put it beyond all doubt and controversy.",
+   "id": "HUM-3.17",
+   "indonesian": "Pertanyaan yang sangat penting telah diajukan tentang ide ABSTRAK atau UMUM, APAKAH IDE ITU UMUM ATAU KHUSUS DALAM KONSEPSI PIKIRAN TENTANGNYA. Seorang filsuf besar [3] telah mempersoalkan pendapat yang diterima dalam hal tertentu ini, dan telah menegaskan bahwa semua ide umum tidak lain adalah ide khusus, yang dilekatkan pada istilah tertentu, yang memberinya makna yang lebih luas, dan membuatnya memanggil kembali pada kesempatan individu-individu lain yang serupa dengannya. Karena saya memandang ini sebagai salah satu penemuan terbesar dan paling berharga yang telah dibuat dalam tahun-tahun belakangan di republik kesusastraan, saya di sini akan berusaha menegaskannya dengan beberapa argumen, yang saya harap akan menempatkannya melampaui segala keraguan dan kontroversi.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "[3] Dr. Berkeley. [Introd.: to ‘Principles of Human Knowledge,’ secs. 18 &c. Cf. also Introd. to this volume paragraphs 183 and ff.—Ed.]",
+   "id": "HUM-3.18",
+   "indonesian": "[3] Dr. Berkeley. [Pengantar Principles of Human Knowledge, seksi 18 dan seterusnya. Bandingkan juga Pengantar jilid ini paragraf 183 dan seterusnya.—Ed.]",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "It is evident, that in forming most of our general ideas, if not all of them, we abstract from every particular degree of quantity and quality, and that an object ceases not to be of any particular species on account of every small alteration in its extension, duration and other properties. It may therefore be thought, that here is a plain dilemma, that decides concerning the nature of those abstract ideas, which have afforded so much speculation to philosophers. The abstract idea of a man represents men of all sizes and all qualities; which it is concluded it cannot do, but either by representing at once all possible sizes and all possible qualities, or by, representing no particular one at all. Now it having been esteemed absurd to defend the former proposition, as implying an infinite capacity in the mind, it has been commonly inferred in favour of the latter: and our abstract ideas have been supposed to represent no particular degree either of quantity or quality. But that this inference is erroneous, I shall endeavour to make appear, first, by proving, that it is utterly impossible to conceive any quantity or quality, without forming a precise notion of its degrees: And secondly by showing, that though the capacity of the mind be not infinite, yet we can at once form a notion of all possible degrees of quantity and quality, in such a manner at least, as, however imperfect, may serve all the purposes of reflection and conversation.",
+   "id": "HUM-3.19",
+   "indonesian": "Jelaslah bahwa, dalam membentuk kebanyakan ide umum kita, jika bukan semuanya, kita mengabstraksikan dari setiap derajat khusus kuantitas dan sifat, dan bahwa suatu objek tidak berhenti menjadi jenis tertentu karena setiap perubahan kecil dalam luas, durasi, dan sifat-sifatnya yang lain. Karena itu dapat dikira bahwa di sini ada dilema jelas yang memutuskan tentang hakikat ide abstrak itu, yang telah memberi begitu banyak spekulasi kepada para filsuf. Ide abstrak tentang manusia mewakili manusia segala ukuran dan segala sifat; yang disimpulkan tidak dapat dilakukannya, kecuali entah dengan mewakili sekaligus semua ukuran yang mungkin dan semua sifat yang mungkin, entah dengan tidak mewakili satu pun yang khusus sama sekali. Nah, karena telah dinilai tidak masuk akal membela proposisi pertama, karena mengandung kapasitas pikiran yang tak terbatas, lazimnya disimpulkan untuk mendukung yang kedua: dan ide abstrak kita telah dianggap tidak mewakili derajat khusus apa pun entah kuantitas entah sifat. Tetapi bahwa kesimpulan ini keliru, saya akan berusaha membuatnya tampak, pertama-tama dengan membuktikan bahwa sama sekali mustahil memikirkan kuantitas atau sifat apa pun tanpa membentuk pengertian tepat tentang derajatnya: dan kedua dengan menunjukkan bahwa, meskipun kapasitas pikiran tidak tak terbatas, namun kita dapat sekaligus membentuk pengertian tentang semua derajat kuantitas dan sifat yang mungkin, sekurang-kurangnya dengan cara yang, betapa pun tidak sempurnanya, dapat melayani semua tujuan refleksi dan percakapan.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "To begin with the first proposition, THAT THE MIND CANNOT FORM ANY NOTION OF QUANTITY OR QUALITY WITHOUT FORMING A PRECISE NOTION OF DEGREES OF EACH; we may prove this by the three following arguments. First, We have observed, that whatever objects are different are distinguishable, and that whatever objects are distinguishable are separable by the thought and imagination. And we may here add, that these propositions are equally true in the inverse, and that whatever objects are separable are also distinguishable, and that whatever objects are distinguishable, are also different. For how is it possible we can separate what is not distinguishable, or distinguish what is not different? In order therefore to know, whether abstraction implies a separation, we need only consider it in this view, and examine, whether all the circumstances, which we abstract from in our general ideas, be such as are distinguishable and different from those, which we retain as essential parts of them. But it is evident at first sight, that the precise length of a line is not different nor distinguishable from the line itself nor the precise degree of any quality from the quality. These ideas, therefore, admit no more of separation than they do of distinction and difference. They are consequently conjoined with each other in the conception; and the general idea of a line, notwithstanding all our abstractions and refinements, has in its appearance in the mind a precise degree of quantity and quality; however it may be made to represent others, which have different degrees of both.",
+   "id": "HUM-3.20",
+   "indonesian": "Untuk mulai dengan proposisi pertama, BAHWA PIKIRAN TIDAK DAPAT MEMBENTUK PENGERTIAN APA PUN TENTANG KUANTITAS ATAU SIFAT TANPA MEMBENTUK PENGERTIAN TEPAT TENTANG DERAJAT MASING-MASING; kita dapat membuktikannya dengan tiga argumen berikut. Pertama, kita telah mengamati bahwa objek apa pun yang berbeda dapat dibedakan, dan bahwa objek apa pun yang dapat dibedakan dapat dipisahkan oleh pikiran dan imajinasi. Dan kita di sini dapat menambahkan bahwa proposisi-proposisi ini sama benarnya dalam kebalikannya, dan bahwa objek apa pun yang dapat dipisahkan juga dapat dibedakan, dan objek apa pun yang dapat dibedakan juga berbeda. Sebab bagaimana mungkin kita dapat memisahkan apa yang tidak dapat dibedakan, atau membedakan apa yang tidak berbeda? Untuk mengetahui karena itu apakah abstraksi mengandung pemisahan, kita hanya perlu mempertimbangkannya dalam pandangan ini, dan memeriksa apakah semua keadaan yang kita abstraksikan dalam ide umum kita adalah keadaan yang dapat dibedakan dan berbeda dari keadaan yang kita pertahankan sebagai bagian esensialnya. Tetapi jelas pada pandangan pertama bahwa panjang tepat suatu garis tidak berbeda maupun dapat dibedakan dari garis itu sendiri, juga derajat tepat sifat apa pun dari sifat itu. Ide-ide ini karena itu tidak menerima pemisahan lebih daripada menerima pembedaan dan perbedaan. Ide-ide itu karena itu terhubung satu sama lain dalam konsepsi; dan ide umum suatu garis, meskipun ada semua abstraksi dan penghalusan kita, mempunyai dalam penampilannya dalam pikiran derajat tepat kuantitas dan sifat; betapa pun ia dapat dibuat mewakili garis lain yang mempunyai derajat berbeda dari keduanya.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "Secondly, it is contest, that no object can appear to the senses; or in other words, that no impression can become present to the mind, without being determined in its degrees both of quantity and quality. The confusion, in which impressions are sometimes involved, proceeds only from their faintness and unsteadiness, not from any capacity in the mind to receive any impression, which in its real existence has no particular degree nor proportion. That is a contradiction in terms; and even implies the flattest of all contradictions, viz. that it is possible for the same thing both to be and not to be.",
+   "id": "HUM-3.21",
+   "indonesian": "Kedua, adalah tetap bahwa tidak ada objek yang dapat tampil kepada indra; atau dengan kata lain, bahwa tidak ada impresi yang dapat menjadi hadir bagi pikiran, tanpa ditentukan dalam derajatnya baik kuantitas maupun sifat. Kekacauan yang di dalamnya impresi kadang-kadang terlibat hanya berasal dari kesamaran dan ketidakmantapannya, bukan dari kapasitas apa pun dalam pikiran untuk menerima impresi apa pun yang dalam keberadaan nyatanya tidak mempunyai derajat maupun proporsi khusus. Itu adalah pertentangan dalam istilah; dan bahkan mengandung pertentangan paling datar dari semuanya, yaitu bahwa mungkin bagi hal yang sama entah ada entah tidak ada.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "Now since all ideas are derived from impressions, and are nothing but copies and representations of them, whatever is true of the one must be acknowledged concerning the other. Impressions and ideas differ only in their strength and vivacity. The foregoing conclusion is not founded on any particular degree of vivacity. It cannot therefore be affected by any variation in that particular. An idea is a weaker impression; and as a strong impression must necessarily have a determinate quantity and quality, the case must be the same with its copy or representative.",
+   "id": "HUM-3.22",
+   "indonesian": "Nah, karena semua ide berasal dari impresi, dan tidak lain adalah salinan dan representasinya, apa pun yang benar tentang yang satu harus diakui tentang yang lain. Impresi dan ide hanya berbeda dalam kekuatan dan kehidupannya. Kesimpulan terdahulu tidak didasarkan pada derajat kehidupan khusus apa pun. Karena itu ia tidak dapat dipengaruhi oleh perubahan apa pun dalam hal tertentu itu. Ide adalah impresi yang lebih lemah; dan sebagaimana impresi yang kuat harus dengan niscaya mempunyai kuantitas dan sifat yang tertentu, keadaannya harus sama dengan salinan atau wakilnya.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "Thirdly, it is a principle generally received in philosophy that everything in nature is individual, and that it is utterly absurd to suppose a triangle really existent, which has no precise proportion of sides and angles. If this therefore be absurd in fact and reality, it must also be absurd in idea; since nothing of which we can form a clear and distinct idea is absurd and impossible. But to form the idea of an object, and to form an idea simply, is the same thing; the reference of the idea to an object being an extraneous denomination, of which in itself it bears no mark or character. Now as it is impossible to form an idea of an object, that is possest of quantity and quality, and yet is possest of no precise degree of either; it follows that there is an equal impossibility of forming an idea, that is not limited and confined in both these particulars. Abstract ideas are therefore in themselves individual, however they may become general in their representation. The image in the mind is only that of a particular object, though the application of it in our reasoning be the same, as if it were universal.",
+   "id": "HUM-3.23",
+   "indonesian": "Ketiga, adalah prinsip yang diterima secara umum dalam filsafat bahwa segala sesuatu dalam alam adalah individual, dan bahwa sama sekali tidak masuk akal mengandaikan segitiga yang sungguh ada, yang tidak mempunyai proporsi tepat sisi dan sudut. Jika hal ini karena itu tidak masuk akal dalam fakta dan realitas, hal itu juga harus tidak masuk akal dalam ide; karena tidak ada yang tentangnya kita dapat membentuk ide yang jelas dan berbeda adalah tidak masuk akal dan mustahil. Tetapi membentuk ide suatu objek, dan membentuk ide semata-mata, adalah hal yang sama; rujukan ide kepada objek adalah penamaan luar, yang dalam dirinya sendiri tidak mempunyai tanda atau watak apa pun. Nah, karena mustahil membentuk ide objek yang menguasai kuantitas dan sifat, namun tidak menguasai derajat tepat salah satu darinya; mengikuti bahwa ada kemustahilan yang sama membentuk ide yang tidak dibatasi dan dikurung dalam kedua hal tertentu ini. Ide abstrak karena itu dalam dirinya individual, betapa pun ia dapat menjadi umum dalam representasinya. Citra dalam pikiran hanyalah citra objek khusus, meskipun penerapannya dalam penalaran kita sama, seolah-olah ia universal.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "This application of ideas beyond their nature proceeds from our collecting all their possible degrees of quantity and quality in such an imperfect manner as may serve the purposes of life, which is the second proposition I proposed to explain. When we have found a resemblance[4] among several objects, that often occur to us, we apply the same name to all of them, whatever differences we may observe in the degrees of their quantity and quality, and whatever other differences may appear among them. After we have acquired a custom of this kind, the hearing of that name revives the idea of one of these objects, and makes the imagination conceive it with all its particular circumstances and proportions. But as the same word is supposed to have been frequently applied to other individuals, that are different in many respects from that idea, which is immediately present to the mind; the word not being able to revive the idea of all these individuals, but only touches the soul, if I may be allowed so to speak, and revives that custom, which we have acquired by surveying them. They are not really and in fact present to the mind, but only in power; nor do we draw them all out distinctly in the imagination, but keep ourselves in a readiness to survey any of them, as we may be prompted by a present design or necessity.",
+   "id": "HUM-3.24",
+   "indonesian": "Penerapan ide melampaui hakikatnya ini berasal dari kita mengumpulkan semua derajat kuantitas dan sifatnya yang mungkin dengan cara tidak sempurna yang dapat melayani tujuan kehidupan, yang merupakan proposisi kedua yang saya usulkan untuk dijelaskan. Ketika kita telah menemukan kemiripan[4] di antara beberapa objek yang sering timbul bagi kita, kita menerapkan nama yang sama kepada semuanya, apa pun perbedaan yang dapat kita amati dalam derajat kuantitas dan sifatnya, dan apa pun perbedaan lain yang dapat tampil di antaranya. Sesudah kita memperoleh kebiasaan semacam ini, pendengaran nama itu menghidupkan kembali ide salah satu objek ini, dan membuat imajinasi memikirkannya dengan semua keadaan dan proporsi khususnya. Tetapi karena kata yang sama dianggap telah sering diterapkan kepada individu-individu lain, yang berbeda dalam banyak hal dari ide itu yang segera hadir bagi pikiran; kata itu, karena tidak mampu menghidupkan kembali ide semua individu ini, hanya menyentuh jiwa, jika saya diizinkan berkata demikian, dan menghidupkan kembali kebiasaan itu, yang telah kita peroleh dengan meninjau mereka. Mereka tidak sungguh-sungguh dan dalam fakta hadir bagi pikiran, melainkan hanya dalam daya; juga kita tidak mengeluarkan semuanya secara berbeda dalam imajinasi, melainkan menjaga diri kita dalam kesiapan meninjau salah satu darinya, sebagaimana kita dapat didorong oleh rancangan atau keharusan sekarang.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "The word raises up an individual idea, along with a certain custom; and that custom produces any other individual one, for which we may have occasion. But as the production of all the ideas, to which the name may be applied, is in most eases impossible, we abridge that work by a more partial consideration, and find but few inconveniences to arise in our reasoning from that abridgment.",
+   "id": "HUM-3.25",
+   "indonesian": "Kata itu membangkitkan ide individual, bersama kebiasaan tertentu; dan kebiasaan itu menghasilkan ide individual lain apa pun, yang untuknya kita dapat berkesempatan. Tetapi karena penghasilan semua ide yang kepadanya nama dapat diterapkan, dalam kebanyakan kasus mustahil, kita mempersingkat pekerjaan itu dengan pertimbangan yang lebih parsial, dan hanya mendapati sedikit ketidaknyamanan timbul dalam penalaran kita dari pemendekan itu.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "[4] It is evident, that even different simple ideas may have a similarity or resemblance to each other; nor is it necessary, that the point or circumstance of resemblance shoud be distinct or separable from that in which they differ. BLUE and GREEN are different simple ideas, but are more resembling than BLUE and SCARLET; tho their perfect simplicity excludes all possibility of separation or distinction. It is the same case with particular sounds, and tastes and smells. These admit of infinite resemblances upon the general appearance and comparison, without having any common circumstance the same. And of this we may be certain, even from the very abstract terms SIMPLE IDEA. They comprehend all simple ideas under them. These resemble each other in their simplicity. And yet from their very nature, which excludes all composition, this circumstance, In which they resemble, Is not distinguishable nor separable from the rest. It is the same case with all the degrees In any quality. They are all resembling and yet the quality, In any individual, Is not distinct from the degree.",
+   "id": "HUM-3.26",
+   "indonesian": "[4] Jelaslah bahwa bahkan ide sederhana yang berbeda dapat mempunyai keserupaan atau kemiripan satu sama lain; juga tidak perlu bahwa titik atau keadaan kemiripan harus berbeda atau dapat dipisahkan dari titik yang di dalamnya ide itu berbeda. BIRU dan HIJAU adalah ide sederhana yang berbeda, tetapi lebih mirip daripada BIRU dan MERAH TUA; meskipun kesederhanaan sempurnanya menyingkirkan segala kemungkinan pemisahan atau pembedaan. Keadaannya sama dengan bunyi, rasa, dan bau tertentu. Semuanya menerima kemiripan tak terbatas pada penampilan dan perbandingan umum, tanpa mempunyai keadaan sama apa pun yang sama. Dan tentang ini kita dapat yakin, bahkan dari istilah abstrak itu sendiri IDE SEDERHANA. Istilah itu merangkum semua ide sederhana di bawahnya. Ide-ide itu mirip satu sama lain dalam kesederhanaannya. Namun dari hakikatnya sendiri, yang menyingkirkan semua susunan, keadaan ini, yang di dalamnya ide itu mirip, tidak dapat dibedakan maupun dipisahkan dari yang lain. Keadaannya sama dengan semua derajat dalam sifat apa pun. Semuanya mirip dan namun sifat itu, dalam individu mana pun, tidak berbeda dari derajatnya.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "For this is one of the most extraordinary circumstances in the present affair, that after the mind has produced an individual idea, upon which we reason, the attendant custom, revived by the general or abstract term, readily suggests any other individual, if by chance we form any reasoning, that agrees not with it. Thus should we mention the word triangle, and form the idea of a particular equilateral one to correspond to it, and should we afterwards assert, that the three angles of a triangle are equal to each other, the other individuals of a scalenum and isosceles, which we overlooked at first, immediately crowd in upon us, and make us perceive the falshood of this proposition, though it be true with relation to that idea, which we had formed. If the mind suggests not always these ideas upon occasion, it proceeds from some imperfection in its faculties; and such a one as is often the source of false reasoning and sophistry. But this is principally the case with those ideas which are abstruse and compounded. On other occasions the custom is more entire, and it is seldom we run into such errors.",
+   "id": "HUM-3.27",
+   "indonesian": "Sebab ini adalah salah satu keadaan paling luar biasa dalam urusan sekarang, bahwa sesudah pikiran telah menghasilkan ide individual, yang atasnya kita bernalar, kebiasaan yang menyertainya, yang dihidupkan kembali oleh istilah umum atau abstrak, segera menyarankan individu lain apa pun, jika kebetulan kita membentuk penalaran apa pun yang tidak cocok dengannya. Demikianlah, seandainya kita menyebut kata segitiga, dan membentuk ide segitiga sama sisi tertentu untuk bersesuaian dengannya, dan seandainya kita sesudah itu menegaskan bahwa tiga sudut segitiga sama satu sama lain, individu-individu lain segitiga sembarang dan sama kaki, yang kita abaikan mula-mula, segera berkerumun masuk kepada kita, dan membuat kita menyadari kepalsuan proposisi ini, meskipun proposisi itu benar berkenaan dengan ide itu yang telah kita bentuk. Jika pikiran tidak selalu menyarankan ide-ide ini pada kesempatan, hal itu berasal dari ketidaksempurnaan apa pun dalam kemampuannya; dan ketidaksempurnaan semacam itu sering menjadi sumber penalaran palsu dan sofistri. Tetapi ini terutama adalah kasus ide yang sukar dipahami dan majemuk. Pada kesempatan lain kebiasaan lebih utuh, dan jarang kita jatuh ke dalam kekeliruan semacam itu.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "Nay so entire is the custom, that the very same idea may be annext to several different words, and may be employed in different reasonings, without any danger of mistake. Thus the idea of an equilateral triangle of an inch perpendicular may serve us in talking of a figure, of a rectilinear figure, of a regular figure, of a triangle, and of an equilateral triangle. All these terms, therefore, are in this case attended with the same idea; but as they are wont to be applied in a greater or lesser compass, they excite their particular habits, and thereby keep the mind in a readiness to observe, that no conclusion be formed contrary to any ideas, which are usually comprized under them.",
+   "id": "HUM-3.28",
+   "indonesian": "Bahkan begitu utuhnya kebiasaan, sehingga ide yang sama persis dapat dilekatkan pada beberapa kata berbeda, dan dapat dipakai dalam penalaran berbeda, tanpa bahaya kekeliruan apa pun. Demikianlah ide segitiga sama sisi dengan garis tegak satu inci dapat melayani kita dalam membicarakan bangun, bangun garis lurus, bangun beraturan, segitiga, dan segitiga sama sisi. Semua istilah ini karena itu, dalam kasus ini, disertai ide yang sama; tetapi karena istilah itu biasa diterapkan dalam lingkup yang lebih besar atau lebih kecil, istilah itu membangkitkan kebiasaan khususnya, dan dengan demikian menjaga pikiran dalam kesiapan mengamati bahwa tidak ada kesimpulan dibentuk yang berlawanan dengan ide apa pun yang lazimnya dirangkum di bawahnya.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "Before those habits have become entirely perfect, perhaps the mind may not be content with forming the idea of only one individual, but may run over several, in order to make itself comprehend its own meaning, and the compass of that collection, which it intends to express by the general term. That we may fix the meaning of the word, figure, we may revolve in our mind the ideas of circles, squares, parallelograms, triangles of different sizes and proportions, and may not rest on one image or idea. However this may be, it is certain that we form the idea of individuals, whenever we use any general term; that we seldom or never can exhaust these individuals; and that those, which remain, are only represented by means of that habit, by which we recall them, whenever any present occasion requires it. This then is the nature of our abstract ideas and general terms; and it is after this manner we account for the foregoing paradox, THAT SOME IDEAS ARE PARTICULAR IN THEIR NATURE, BUT GENERAL IN THEIR REPRESENTATION. A particular idea becomes general by being annexed to a general term; that is, to a term, which from a customary conjunction has a relation to many other particular ideas, and readily recalls them in the imagination.",
+   "id": "HUM-3.29",
+   "indonesian": "Sebelum kebiasaan-kebiasaan itu menjadi sama sekali sempurna, barangkali pikiran tidak puas dengan membentuk ide hanya satu individu, melainkan dapat menelusuri beberapa individu, untuk membuat dirinya memahami artinya sendiri, dan lingkup kumpulan itu, yang hendak dinyatakannya dengan istilah umum. Agar kita menetapkan arti kata bangun, kita dapat memutar dalam pikiran kita ide lingkaran, persegi, jajar genjang, segitiga dengan ukuran dan proporsi berbeda, dan dapat tidak berhenti pada satu citra atau ide. Bagaimanapun hal ini, pastilah bahwa kita membentuk ide individu, kapan pun kita memakai istilah umum apa pun; bahwa kita jarang atau tidak pernah dapat menghabiskan individu-individu ini; dan bahwa individu yang tersisa hanya diwakili melalui kebiasaan itu, yang dengannya kita memanggilnya kembali, kapan pun kesempatan sekarang memerlukannya. Ini karena itu adalah hakikat ide abstrak dan istilah umum kita; dan dengan cara inilah kita menjelaskan paradoks terdahulu, BAHWA BEBERAPA IDE KHUSUS DALAM HAKIKATNYA, TETAPI UMUM DALAM REPRESENTASINYA. Ide khusus menjadi umum dengan dilekatkan pada istilah umum; yaitu, pada istilah yang dari pertautan kebiasaan mempunyai hubungan dengan banyak ide khusus lain, dan dengan siap memanggilnya kembali dalam imajinasi.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  },
+  {
+   "english": "The only difficulty, that can remain on this subject, must be with regard to that custom, which so readily recalls every particular idea, for which we may have occasion, and is excited by any word or sound, to which we commonly annex it. The most proper method, in my opinion, of giving a satisfactory explication of this act of the mind, is by producing other instances, which are analogous to it, and other principles, which facilitate its operation. To explain the ultimate causes of our mental actions is impossible. It is sufficient, if we can give any satisfactory account of them from experience and analogy.",
+   "id": "HUM-3.30",
+   "indonesian": "Satu-satunya kesulitan yang dapat tersisa dalam pokok ini haruslah berkenaan dengan kebiasaan itu, yang begitu siap memanggil kembali setiap ide khusus, yang untuknya kita dapat berkesempatan, dan dibangkitkan oleh kata atau bunyi apa pun, yang kepadanya kita lazimnya melekatkannya. Metode paling tepat, menurut pendapat saya, untuk memberikan penjelasan memuaskan tentang tindakan pikiran ini ialah dengan menghasilkan contoh-contoh lain yang analog dengannya, dan prinsip-prinsip lain yang memudahkan operasinya. Menjelaskan sebab-sebab tertinggi tindakan mental kita adalah mustahil. Cukuplah jika kita dapat memberikan uraian memuaskan apa pun tentangnya dari pengalaman dan analogi.",
+   "section": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak"
+  }
+ ],
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah A Treatise of Human Nature (1739–1740) karya David Hume (1711–1776), diterjemahkan baru ke bahasa Indonesia langsung dari teks Inggris asli Project Gutenberg #4705; terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 69 unit/1.657 blok sejajar Inggris–Indonesia: Maklumat, Pengantar, Buku I tentang Akal Budi, Buku II tentang Perasaan, Buku III tentang Moral, dan Appendix sampai pengakuan dua kekeliruan lain pada kalimat penutup. Abstract tidak ada dalam sumber ini dan karena itu tidak dimuat, dinyatakan terbuka; daftar isi sumber tidak dimuat. Ejaan lama Inggris dipertahankan dalam teks sumber. Skeptisisme Hume soal sebab-akibat, diri, dan agama adalah posisi Hume sendiri, bukan ajaran proyek dan bukan vonis atas agama mana pun; pandangan zamannya soal perempuan, kesucian, perbudakan, dan kelas dibaca historis-kritis, bukan panduan masa kini, dan teori moral sentimennya bukan fatwa. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Kolasi cetakan fisik 1739–1740 belum dilakukan; lisensi terjemahan menunggu keputusan proyek.",
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "HUM-3.01",
+  "last_paragraph_id": "HUM-3.30",
+  "sections": [
+   "Book I. Of The Understanding — Part I. Of Ideas, Their Origin, Composition, Connexion, Abstraction, Etc. — Sect. V. Of Relations.",
+   "Book I. Of The Understanding — Part I. Of Ideas, Their Origin, Composition, Connexion, Abstraction, Etc. — Sect. Vi. Of Modes And Substances",
+   "Book I. Of The Understanding — Part I. Of Ideas, Their Origin, Composition, Connexion, Abstraction, Etc. — Sect. Vii. Of Abstract Ideas."
+  ]
+ },
+ "reflection_questions": [
+  "Hubungan apa yang paling sering kamu pakai tanpa menyadari apakah ia alami atau filosofis?",
+  "Apakah pertanyaan Hume tentang indra mana yang menyampaikan substansi meyakinkan? Mengapa?",
+  "Contoh penyangkal apa yang kebiasaan istilah umum sarankan ketika kamu menyimpulkan dari satu gambar khusus?"
+ ],
+ "rights_status": "David Hume wafat 1776; A Treatise of Human Nature terbit pertama 1739–1740, sehingga bebas hak cipta di Indonesia. Teks dasar Project Gutenberg #4705 dipakai sebagai sumber; terjemahan Indonesia modern tidak disalin, dan terjemahan serta syarah dalam edisi ini tulisan baru proyek. Kolasi cetakan fisik 1739–1740 belum dilakukan.",
+ "slug": "a-treatise-of-human-nature-unit-3",
+ "sort_order": 3,
+ "source": {
+  "name": "Project Gutenberg #4705, A Treatise of Human Nature (1739–1740), teks Inggris asli ejaan lama",
+  "url": ""
+ },
+ "source_name": "Project Gutenberg #4705, A Treatise of Human Nature (1739–1740), teks Inggris asli ejaan lama",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "benefits": [
+   "Pembaca dapat membedakan hubungan alami yang menggerakkan imajinasi dari hubungan filosofis sebagai perbandingan.",
+   "Tujuh hubungan filosofis memberi daftar kerja untuk menganalisis perbandingan secara teratur.",
+   "Pertanyaan asal-usul substansi melatih menuntut impresi bagi istilah yang terdengar jelas.",
+   "Contoh emas menunjukkan bagaimana sifat baru masuk ke kumpulan yang disebut substansi.",
+   "Perbedaan modus membantu memahami mengapa tarian dan keindahan berubah nama bila idenya berubah.",
+   "Teori ide abstrak menjelaskan bahasa umum tanpa mengandaikan citra kabur atau kapasitas tak terbatas.",
+   "Contoh segitiga melatih memeriksa contoh penyangkal yang disarankan kebiasaan istilah umum."
+  ],
+  "global_meaning": "Unit ini menyusun perangkat perbandingan dan bahasa umum yang akan dipakai Hume sepanjang risalah. Kata hubungan mempunyai dua arti: hubungan alami, ketika satu ide secara alami memperkenalkan ide lain dalam imajinasi, dan hubungan filosofis, ketika dua ide yang digabungkan sewenang-wenang dibandingkan dalam hal tertentu. Jarak adalah contohnya: filsuf menyebutnya hubungan sejati, sedangkan bahasa umum berkata benda yang sangat jauh hampir tidak mempunyai hubungan. Tujuh hubungan filosofis kemudian dihitung. Kemiripan diperlukan bagi semua perbandingan, tetapi sifat yang terlalu umum tidak selalu menggerakkan asosiasi karena pilihan yang dihadirkan terlalu besar. Identitas dalam arti ketat diterapkan pada objek tetap dan tidak berubah, tanpa mendahului pembahasan identitas pribadi kemudian. Ruang dan waktu menghasilkan perbandingan jauh, berdekatan, di atas, di bawah, sebelum, dan sesudah. Kuantitas atau bilangan, derajat sifat yang sama, keberlawanan, dan sebab dan akibat melengkapi daftar. Keberlawanan bukan pengecualian karena keberadaan dan ketiadaan sama-sama mengandung ide objek, sedangkan api dan air hanya berlawanan dari pengalaman sebab atau akibatnya. Perbedaan bukan hubungan positif, melainkan penegasian hubungan, entah perbedaan bilangan entah perbedaan jenis. Dari hubungan Hume beralih ke substansi dan modus. Jika ide substansi berasal dari sensasi, indra mana yang menyampaikannya dan sebagai warna, bunyi, atau rasa apa? Jika dari refleksi, perasaan dan emosi mana yang mewakilinya? Karena tidak ada jawaban, substansi tidak lain adalah kumpulan sifat tertentu yang disatukan imajinasi dan diberi nama; emas dapat menerima sifat baru larut dalam air raja ke dalam kumpulan itu. Modus seperti tarian dan keindahan tidak menerima ide baru tanpa mengubah nama. Terakhir, Hume membela penemuan Berkeley bahwa ide umum adalah ide khusus yang dilekatkan pada istilah umum. Pikiran tidak dapat memikirkan garis, manusia, atau segitiga tanpa derajat tepat kuantitas dan sifat; citra yang hadir selalu individual. Keumumannya terletak pada kebiasaan: kata membangkitkan satu individu dan kesiapan memanggil individu serupa lain, seperti segitiga sembarang dan sama kaki yang mengoreksi kesimpulan dari segitiga sama sisi. Menjelaskan sebab tertinggi tindakan mental ini mustahil; uraian dari pengalaman dan analogi dianggap cukup.",
+  "misconceptions": "Kesalahpahaman yang perlu diluruskan ialah bahwa Hume menyangkal keberadaan benda atau sifat ketika ia menolak ide substansi yang berbeda dari kumpulan sifat tertentu. Teks mempertahankan kumpulan sifat, nama, kedekatan, dan kausasi; yang ditolak ialah sesuatu yang tidak dikenal tanpa impresi sensasi atau refleksi yang mewakilinya. Kesalahpahaman lain ialah menganggap ide abstrak berarti pikiran membentuk citra kabur tanpa ukuran dan sifat tepat. Menurut Hume citra selalu individual dan tertentu; keumumannya berasal dari istilah serta kebiasaan memanggil individu serupa lain.",
+  "phrase_sections": [
+   {
+    "explanation": "Ucapan bahasa umum ini menunjukkan mengapa kata hubungan perlu dibedakan. Dalam filsafat jarak adalah hubungan sejati karena diperoleh dengan membandingkan objek, tetapi dalam bahasa umum benda yang sangat jauh dikatakan hampir tidak mempunyai hubungan. Perbedaan arti alami dan filosofis mencegah pembaca mencampurkan asosiasi yang menggerakkan imajinasi dengan setiap pokok perbandingan yang dipilih sewenang-wenang.",
+    "arabic_phrase": "THAT NOTHING CAN BE MORE DISTANT THAN SUCH OR SUCH THINGS FROM EACH OTHER, NOTHING CAN HAVE LESS RELATION",
+    "heading": "Ucapan bahasa umum ini menunjukkan mengapa kata hubungan perlu dibedakan."
+   },
+   {
+    "explanation": "Aturan ini menempatkan kemiripan sebagai syarat semua hubungan filosofis, karena objek yang dibandingkan harus mempunyai derajat kemiripan tertentu. Keberlawanan tampak seperti pengecualian, tetapi keberadaan dan ketiadaan sama-sama mengandung ide objek, sedangkan yang kedua menyingkirkannya dari waktu dan tempat tertentu. Api dan air pun hanya berlawanan melalui pengalaman sebab atau akibatnya, bukan dalam dirinya semata-mata.",
+    "arabic_phrase": "THAT NO RELATION OF ANY KIND CAN SUBSIST WITHOUT SOME DEGREE OF RESEMBLANCE",
+    "heading": "Aturan ini menempatkan kemiripan sebagai syarat semua hubungan filosofis, karena objek yang dibandingkan harus mempunyai derajat kemiripan t"
+   },
+   {
+    "explanation": "Kalimat ini adalah kesimpulan tajam pertanyaan tentang asal-usul ide substansi. Substansi bukan warna, bunyi, atau rasa dari sensasi, dan bukan perasaan atau emosi dari refleksi, sehingga tidak ada ide yang berbeda dari kumpulan sifat tertentu. Kesimpulan ini tidak menyangkal kumpulan sifat itu; ia menolak sesuatu yang tidak dikenal yang dianggap menjadi tempat sifat melekat tanpa impresi yang bersesuaian.",
+    "arabic_phrase": "We have therefore no idea of substance, distinct from that of a collection of particular qualities",
+    "heading": "Kalimat ini adalah kesimpulan tajam pertanyaan tentang asal-usul ide substansi."
+   },
+   {
+    "explanation": "Rumusan Berkeley yang dibela Hume ini menolak citra umum yang kabur tanpa derajat tepat. Ide yang hadir dalam pikiran adalah ide khusus, tetapi istilah yang dilekatkan padanya memberi makna lebih luas dan memanggil kembali individu serupa pada kesempatan. Keumuman karena itu terletak pada pemakaian dan kebiasaan, bukan pada citra yang sekaligus mewakili semua ukuran dan sifat yang mungkin.",
+    "arabic_phrase": "all general ideas are nothing but particular ones, annexed to a certain term",
+    "heading": "Rumusan Berkeley yang dibela Hume ini menolak citra umum yang kabur tanpa derajat tepat."
+   },
+   {
+    "explanation": "Kalimat ini merangkum tiga argumen Hume: panjang tepat tidak terpisah dari garis, impresi selalu tertentu derajatnya, dan segitiga yang ada harus mempunyai proporsi sisi dan sudut yang tepat. Karena ide adalah salinan impresi yang lebih lemah, citranya juga individual. Ia menjadi umum hanya dalam representasi, ketika kebiasaan menjaga kesiapan memanggil individu lain yang dirangkum istilah umum.",
+    "arabic_phrase": "Abstract ideas are therefore in themselves individual, however they may become general in their representation",
+    "heading": "Kalimat ini merangkum tiga argumen Hume: panjang tepat tidak terpisah dari garis, impresi selalu tertentu derajatnya, dan segitiga yang ada "
+   },
+   {
+    "explanation": "Paradoks penutup ini menjelaskan cara istilah umum bekerja tanpa kapasitas pikiran yang tak terbatas. Kata segitiga membangkitkan satu segitiga tertentu, tetapi kebiasaan yang menyertainya segera menghadirkan segitiga sembarang dan sama kaki jika kesimpulan hanya benar untuk segitiga sama sisi. Jika kebiasaan gagal, penalaran palsu dan sofistri dapat timbul, terutama pada ide yang sukar dipahami dan majemuk.",
+    "arabic_phrase": "THAT SOME IDEAS ARE PARTICULAR IN THEIR NATURE, BUT GENERAL IN THEIR REPRESENTATION",
+    "heading": "Paradoks penutup ini menjelaskan cara istilah umum bekerja tanpa kapasitas pikiran yang tak terbatas."
+   }
+  ],
+  "references": [
+   "Berkeley, George, A Treatise Concerning the Principles of Human Knowledge (1710).",
+   "Locke, John, An Essay Concerning Human Understanding (1689).",
+   "Hume, David, An Enquiry Concerning Human Understanding (1748)."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini berguna untuk berpikir tentang kata-kata umum yang dipakai setiap hari, seperti manusia, bangun, keadilan, atau kelompok. Hume mengingatkan bahwa citra yang muncul di kepala selalu khusus, sedangkan kata dapat mewakili banyak individu melalui kebiasaan; karena itu kesimpulan dari satu contoh harus diuji dengan contoh lain yang juga dirangkum kata itu. Contoh segitiga sama sisi sangat jelas untuk pelajaran matematika dan debat: proposisi yang benar bagi satu gambar belum tentu benar bagi semua. Sikap yang dilatih adalah ketepatan istilah dan kesediaan memanggil contoh penyangkal."
+  ]
+ },
+ "title_id": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak",
+ "title_original": "A Treatise of Human Nature — Unit 3",
+ "toc_label": "Unit 3 — Hubungan, Substansi dan Modus, serta Ide Abstrak",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Rute sumber: terjemahan Indonesia baru langsung dari Inggris asli A Treatise of Human Nature (1739–1740), teks dasar Project Gutenberg #4705; ejaan lama seperti phænomenon dan falshood dipertahankan di field english dan diterjemahkan maknanya. Istilah dikunci SPEC: idea=ide, perception=persepsi, custom=kebiasaan, cause and effect=sebab dan akibat. Catatan editor dalam kurung siku pada catatan Berkeley dipertahankan sebagai blok. Abstract tidak ada di sumber ini sehingga tidak dimuat, dinyatakan terbuka. Cek terbuka: kolasi cetakan fisik 1739–1740 belum dilakukan; belum ditinjau ahli independen. Pagar: skeptisisme Hume adalah posisinya, bukan ajaran proyek dan bukan vonis atas agama mana pun.",
+  "Catatan audit Ren 2027-01-02: audit fatal Inggris–Indonesia atas 69 unit (rasio, kata fungsi, negasi, angka, seam, ekor Appendix); koreksi kecil OCR Inggris dan Indonesia dicatat dalam LAPORAN-AUDIT.md paket staging; kata ganti saya/aku produsen tidak diseragamkan; kolasi cetakan 1739–1740 dan Abstract di luar sumber dinyatakan terbuka."
+ ]
+}
