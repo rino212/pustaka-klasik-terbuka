@@ -4287,6 +4287,22 @@ const books = [
     "uploadOrder": 412,
     "readUrl": "baca/der-mann-moses.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "utsman-bin-affan-haikal",
+    "title": "Utsman bin Affan: Antara Kekhalifahan dan Kerajaan",
+    "original": "عثمان بن عفان بين الخلافة والملك",
+    "author": "Muhammad Husain Haikal",
+    "collection": "Khazanah Islam",
+    "category": "Sejarah dan Sirah",
+    "status": "Bagian Haikal tuntas — 19 unit dapat dibaca, Bab 1–3 + fragmen Bab 4 Pemerintahan Utsman hlm cetak 9–95 (hlm 96 kosong) edisi Hindawi; Bab 5 tulisan Jamaluddin Surur tidak dimuat karena belum bebas hak, jadi bukan buku utuh. Teks Arab nyaris tanpa harakat, tanpa transliterasi; kolasi cetakan pertama 1964 dan takhrij kutipan cek terbuka.",
+    "minutes": 900,
+    "color": "linear-gradient(150deg,#713f12,#422006)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Utsman bin Affan: Antara Kekhalifahan dan Kerajaan (عثمان بن عفان بين الخلافة والملك) karya Muhammad Husain Haikal (1888–1956), sejarawan dan sastrawan Mesir, diterjemahkan baru ke bahasa Indonesia langsung dari teks Arabnya berdasarkan edisi Hindawi (cetakan deposit 2013; salinan Hindawi 2014), hlm cetak 9–95. Haikal wafat 8 Desember 1956 sebelum menyelesaikan buku ini: Bab 1–3 tuntas dan Bab 4 Pemerintahan Utsman hanya fragmen sampai hlm cetak 95 (hlm 96 kosong), menurut kata pengantar putranya Ahmad Muhammad Husain Haikal (Kairo, Januari 1964) yang tidak disalin di sini. Bab 5 Akhir Hayat Utsman ditulis Prof. Jamaluddin Surur, yang juga memeriksa naskah Haikal; bab Surur itu TIDAK dimuat karena belum bebas hak cipta. Jadi yang dibaca di sini adalah seluruh bagian Haikal yang ada — 19 unit, Bab 1–3 + fragmen Bab 4 — bukan buku utuh, dan dinyatakan terbuka apa adanya. Haikal menulis kajian sejarah analitis modern, bukan kitab akidah dan bukan fatwa; penilaiannya pandangan penulisnya, dapat disetujui, dikritik, atau dibandingkan. Persaingan Bani Hasyim–Bani Umayyah, Saqifah, baiat Utsman, dan fitnah dibaca berbeda oleh tradisi Sunni dan Syiah; pembaca diajak adil dan tidak menjadikannya vonis masa kini atas sesama Muslim atau kelompok lain. Teks Arab nyaris tanpa harakat apa adanya dari Hindawi, tanpa transliterasi — paragraf hanya Arab–Indonesia. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 413,
+    "readUrl": "baca/utsman-bin-affan-haikal.html",
+    "readLabel": "Baca"
   }
 ];
 
