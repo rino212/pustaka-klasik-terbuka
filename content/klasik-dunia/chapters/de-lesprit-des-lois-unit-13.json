@@ -1,0 +1,668 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X): 50 blok Prancis/Indonesia sejajar 1:1 (EDL-13.01–EDL-13.50); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-13-done",
+  "glossary": [
+    {
+      "definition": "livre = buku; lois = undang-undang; force défensive = kekuatan defensif.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "chapitre = bab; république = republik; sureté = keamanan.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "république = republik; force = kekuatan; rang = pangkat.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "démocratie = demokrasi; aristocratie = aristokrasi.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "roi = raja; constitution = konstitusi; gouvernement républicain = pemerintahan republik; force = kekuatan; république fédérative = republik federatif.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "gouvernement = pemerintahan; citoyens = warga; état = negara.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "association = perserikatan; grandeur = kebesaran.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "république = republik; note = catatan; état = negara; province = provinsi.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "association = perserikatan; conquête = penaklukan; puissance exécutrice = kekuasaan eksekutif; propriété = milik; liberté civile = kebebasan sipil.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "république = republik; force = kekuatan; grandeur = kebesaran.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "roi = raja; états = negara-negara; force = kekuatan.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "sédition = penghasutan; abus = penyalahgunaan; état = negara; confédération = konfederasi; souverain = penguasa.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "république = republik; gouvernement = pemerintahan; force = kekuatan; association = perserikatan; monarchie = monarki.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "chapitre = bab; constitution fédérative = konstitusi federatif; états = negara-negara; nature = alam.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "monarchie = monarki; nature = alam; confédération = konfederasi.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "république fédérative = republik federatif; états = negara-negara; prince = pangeran.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "monarchie = monarki; agrandissement = pembesaran; modération = kesederhanaan; gouvernement = pemerintahan; république fédérative = republik federatif.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "roi = raja; république = republik.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "république fédérative = republik federatif; prince = pangeran.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "chapitre = bab; république fédérative = republik federatif.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "province = provinsi; alliance = persekutuan; république fédérative = republik federatif; constitution = konstitusi; confédération = konfederasi.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "grandeur = kebesaran; puissance = kekuasaan; république = republik; association = perserikatan; province = provinsi.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "suffrages = suara; province = provinsi; puissance = kekuasaan; note = catatan.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "juges = hakim; magistrats = pejabat; loi = undang-undang; république fédérative = republik federatif; note = catatan.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "chapitre = bab; états despotiques = negara despotik; sureté = keamanan.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "république = republik; sureté = keamanan; états despotiques = negara despotik; frontieres = perbatasan; empire = kekaisaran.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "frontieres = perbatasan; états = negara-negara.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "état = negara; roi = raja.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "état despotique = negara despotik; province = provinsi; prince = pangeran; empereur = kaisar; feudataires = vasal.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "chapitre = bab; monarchie = monarki; sureté = keamanan.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "monarchie = monarki; état despotique = negara despotik; places fortes = benteng; frontieres = perbatasan; états despotiques = negara despotik.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "places fortes = benteng; monarchie = monarki; états despotiques = negara despotik; prince = pangeran.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "chapitre = bab; force défensive = kekuatan defensif; états = negara-negara.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "état = negara; force = kekuatan; grandeur = kebesaran; nature = alam.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "grandeur = kebesaran; force = kekuatan; armée = pasukan.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "capitale = ibu kota; frontieres = perbatasan; foiblesse = kelemahan; prince = pangeran.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "capitale = ibu kota; province = provinsi; révolution = revolusi; empire = kekaisaran; conquérant = penakluk.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "puissance = kekuasaan; prince = pangeran; agrandissement = pembesaran; états = negara-negara.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "puissance = kekuasaan; grandeur = kebesaran.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "prince = pangeran; roi = raja; crainte = rasa takut; raison = akal; monarchie = monarki.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "rang = pangkat; gloire = kemuliaan; souverain = penguasa; roi = raja.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "chapitre = bab; force défensive = kekuatan defensif; état = negara; force offensive = kekuatan ofensif.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "lois = undang-undang; puissance = kekuasaan; armée = pasukan; force = kekuatan; pouvoir = kekuasaan.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "guerre = perang; loi = undang-undang.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "chapitre = bab; force = kekuatan; états = negara-negara.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "grandeur = kebesaran; force = kekuatan; puissance = kekuasaan.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "grandeur = kebesaran; monarchie = monarki.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "chapitre = bab; foiblesse = kelemahan; états = negara-negara.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "état = negara; prince = pangeran; fortune = kekayaan; conquête = penaklukan; puissance = kekuasaan.",
+      "term": "Blok 50"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-13",
+  "id_number": 13,
+  "intro": "Unit 13 memuat Buku IX utuh, Bab I–X: dilema republik kecil yang dihancurkan kekuatan asing dan republik besar yang rusak dari dalam, republik federatif sebagai jalan keluar, syarat kesamaan sifat dan model Lykia, keamanan despotisme lewat pemisahan dan monarki lewat benteng, kekuatan defensif menurut kecepatan dan ukuran sedang, renungan monarki universal, kekuatan relatif, dan kelemahan tetangga. Teori perang defensif abad ke-18 ini disajikan sebagai sejarah pemikiran, bukan anjuran militer masa kini. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)",
+  "lessons_for_youth": [
+    "Mengenali dilema republik kecil dan besar.",
+    "Merancang federasi tanpa menghapus kedaulatan anggota.",
+    "Menimbang suara dan beban secara adil seperti Lykia.",
+    "Mencegah anggota membuat persekutuan sendiri yang membahayakan semua.",
+    "Membedakan keamanan persatuan dari pemisahan despotik.",
+    "Menilai pertahanan dari kecepatan, bukan luas semata.",
+    "Menghitung kekuatan secara relatif terhadap tetangga."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)",
+  "number": 13,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-13",
+  "paragraphs": [
+    {
+      "english": "LIVRE IX. Des Lois, dans le rapport qu’elles ont avec la force défensive.",
+      "french": "LIVRE IX. Des Lois, dans le rapport qu’elles ont avec la force défensive.",
+      "id": "EDL-13.01",
+      "indonesian": "BUKU IX. Tentang undang-undang dalam hubungan yang dimilikinya dengan kekuatan defensif.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE PREMIER. — Comment les Républiques pourvoient à leur sureté.",
+      "french": "CHAPITRE PREMIER. — Comment les Républiques pourvoient à leur sureté.",
+      "id": "EDL-13.02",
+      "indonesian": "BAB I. — Bagaimana republik menyediakan keamanannya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Si une république est petite, elle est détruite pas une force étrangere; si elle est grande, elle se détruit par un vice intérieur.",
+      "french": "Si une république est petite, elle est détruite pas une force étrangere; si elle est grande, elle se détruit par un vice intérieur.",
+      "id": "EDL-13.03",
+      "indonesian": "Jika republik kecil, ia dihancurkan oleh kekuatan asing; jika ia besar, ia menghancurkan dirinya oleh keburukan batin.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Ce double inconvénient infecte également les démocraties & les aristocraties, soit qu’elles soient bonnes, soit qu’elles soient mauvaises. Le mal est dans la chose même, il n’y a aucune forme qui puisse y remédier.",
+      "french": "Ce double inconvénient infecte également les démocraties & les aristocraties, soit qu’elles soient bonnes, soit qu’elles soient mauvaises. Le mal est dans la chose même, il n’y a aucune forme qui puisse y remédier.",
+      "id": "EDL-13.04",
+      "indonesian": "Ketidaknyamanan ganda ini menginfeksi sama-sama demokrasi dan aristokrasi, entah mereka baik, entah mereka buruk. Keburukan berada dalam hal itu sendiri, tidak ada bentuk yang dapat mengobatinya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Ainsi il y a grande apparence que les hommes auroient été à la fin obligés de vivre toujours sous le gouvernement d’un seul, s’ils n’avoient imaginé une maniere de constitution qui a tous les avantages intérieurs du gouvernement républicain & la force extérieure du monarchique. Je parle de la république fédérative.",
+      "french": "Ainsi il y a grande apparence que les hommes auroient été à la fin obligés de vivre toujours sous le gouvernement d’un seul, s’ils n’avoient imaginé une maniere de constitution qui a tous les avantages intérieurs du gouvernement républicain & la force extérieure du monarchique. Je parle de la république fédérative.",
+      "id": "EDL-13.05",
+      "indonesian": "Karena itu ada kemungkinan besar bahwa manusia pada akhirnya akan terpaksa hidup selalu di bawah pemerintahan seorang diri, jika mereka tidak membayangkan cara konstitusi yang mempunyai semua keuntungan batin pemerintahan republik dan kekuatan luar pemerintahan monarki. Saya berbicara tentang republik federatif.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Cette forme de gouvernement est une convention, par laquelle plusieurs corps politiques consentent à devenir citoyens d’un état plus grand qu’ils veulent former. C’est une société de sociétés, qui en font une nouvelle, qui peut s’agrandir par de nouveaux associés qui se sont unis.",
+      "french": "Cette forme de gouvernement est une convention, par laquelle plusieurs corps politiques consentent à devenir citoyens d’un état plus grand qu’ils veulent former. C’est une société de sociétés, qui en font une nouvelle, qui peut s’agrandir par de nouveaux associés qui se sont unis.",
+      "id": "EDL-13.06",
+      "indonesian": "Bentuk pemerintahan ini adalah perjanjian, yang olehnya beberapa badan politik menyetujui menjadi warga negara yang lebih besar yang ingin mereka bentuk. Itu adalah masyarakat dari masyarakat-masyarakat, yang membentuk masyarakat baru, yang dapat membesar oleh rekan-rekan baru yang telah bersatu.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Ce furent ces associations qui firent fleurir si long-temps le corps de la Grece. Par elles les Romains attaquerent l’univers, & par elles seules l’univers se défendit contr’eux; & quand Rome fut parvenue au comble de sa grandeur, ce fut par des associations derriere le Danube & le Rhin, associations que la frayeur avoit fait faire, que les Barbares purent lui résister.",
+      "french": "Ce furent ces associations qui firent fleurir si long-temps le corps de la Grece. Par elles les Romains attaquerent l’univers, & par elles seules l’univers se défendit contr’eux; & quand Rome fut parvenue au comble de sa grandeur, ce fut par des associations derriere le Danube & le Rhin, associations que la frayeur avoit fait faire, que les Barbares purent lui résister.",
+      "id": "EDL-13.07",
+      "indonesian": "Perserikatan-perserikatan inilah yang membuat badan Yunani berkembang begitu lama. Oleh mereka orang Romawi menyerang alam semesta, dan oleh mereka saja alam semesta membela diri melawan mereka; dan apabila Roma telah sampai pada puncak kebesarannya, oleh perserikatan di belakang Danube dan Rhein, perserikatan yang dibuat rasa takut, orang Barbar dapat melawannya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "C’est par-là que la Hollande, l’Allemagne, les Ligues Suisses, sont regardées en Europe comme des républiques éternelles. Note: Elle est formée par environ cinquante républiques, toutes différentes les unes des autres. État des Provinces-Unies, par M. Janisson.",
+      "french": "C’est par-là que la Hollande, l’Allemagne, les Ligues Suisses, sont regardées en Europe comme des républiques éternelles. Note: Elle est formée par environ cinquante républiques, toutes différentes les unes des autres. État des Provinces-Unies, par M. Janisson.",
+      "id": "EDL-13.08",
+      "indonesian": "Oleh itulah Belanda, Jerman, Liga Swiss, dipandang di Eropa sebagai republik abadi. Catatan: Ia dibentuk oleh sekitar lima puluh republik, semuanya berbeda satu dari yang lain. Keadaan Provinsi-Provinsi Bersatu, oleh Tuan Janisson.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Les associations des villes étoient autrefois plus nécessaires, qu’elles ne le sont aujourd’hui. Une cité sans puissance couroit de plus grands périls. La conquête lui faisoit prendre, non-seulement la puissance exécutrice & la législative, comme aujourd’hui, mais encore tout ce qu’il y a de propriété parmi les hommes. Note: Liberté civile, biens, femmes, enfans, temples & sépultures même.",
+      "french": "Les associations des villes étoient autrefois plus nécessaires, qu’elles ne le sont aujourd’hui. Une cité sans puissance couroit de plus grands périls. La conquête lui faisoit prendre, non-seulement la puissance exécutrice & la législative, comme aujourd’hui, mais encore tout ce qu’il y a de propriété parmi les hommes. Note: Liberté civile, biens, femmes, enfans, temples & sépultures même.",
+      "id": "EDL-13.09",
+      "indonesian": "Perserikatan kota-kota dahulu lebih diperlukan daripada hari ini. Kota tanpa kekuasaan menghadapi bahaya lebih besar. Penaklukan membuatnya mengambil, bukan hanya kekuasaan eksekutif dan legislatif, seperti hari ini, melainkan juga semua milik yang ada di antara manusia. Catatan: Kebebasan sipil, harta, perempuan, anak-anak, kuil, dan bahkan makam.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Cette sorte de république, capable de résister à la force extérieure, peut se maintenir dans sa grandeur, sans que l’intérieur se corrompe. La forme de cette société prévient tous les inconvéniens.",
+      "french": "Cette sorte de république, capable de résister à la force extérieure, peut se maintenir dans sa grandeur, sans que l’intérieur se corrompe. La forme de cette société prévient tous les inconvéniens.",
+      "id": "EDL-13.10",
+      "indonesian": "Jenis republik ini, yang mampu melawan kekuatan luar, dapat mempertahankan diri dalam kebesarannya, tanpa bagian dalam rusak. Bentuk masyarakat ini mencegah semua ketidaknyamanan.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Celui qui voudroit usurper ne pourroit guere être également accrédité dans tous les états confédérés. S’il se rendoit trop puissant dans l’un, il alarmeroit tous les autres; s’il subjuguoit une partie, celle qui seroit libre encore pourroit lui résister avec des forces indépendantes de celles qu’il auroit usurpées, & l’accabler avant qu’il eût achevé de s’établir.",
+      "french": "Celui qui voudroit usurper ne pourroit guere être également accrédité dans tous les états confédérés. S’il se rendoit trop puissant dans l’un, il alarmeroit tous les autres; s’il subjuguoit une partie, celle qui seroit libre encore pourroit lui résister avec des forces indépendantes de celles qu’il auroit usurpées, & l’accabler avant qu’il eût achevé de s’établir.",
+      "id": "EDL-13.11",
+      "indonesian": "Orang yang ingin merebut kekuasaan hampir tidak dapat sama-sama dipercaya di semua negara konfederasi. Jika ia menjadi terlalu berkuasa di satu negara, ia akan menggelisahkan semua yang lain; jika ia menaklukkan sebagian, bagian yang masih bebas dapat melawannya dengan kekuatan yang bebas dari kekuatan yang telah direbutnya, dan menghancurkannya sebelum ia selesai menegakkan diri.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "S’il arrive quelque sédition chez un des membres confédérés, les autres peuvent l’apaiser. Si quelques abus s’introduisent quelque part, ils sont corrigés par les parties saines. Cet état peut périr d’un côté, sans périr de l’autre; la confédération peut être dissoute, & les confédérés rester souverains.",
+      "french": "S’il arrive quelque sédition chez un des membres confédérés, les autres peuvent l’apaiser. Si quelques abus s’introduisent quelque part, ils sont corrigés par les parties saines. Cet état peut périr d’un côté, sans périr de l’autre; la confédération peut être dissoute, & les confédérés rester souverains.",
+      "id": "EDL-13.12",
+      "indonesian": "Jika terjadi penghasutan di kalangan salah satu anggota konfederasi, yang lain dapat menenangkannya. Jika beberapa penyalahgunaan masuk di suatu tempat, mereka diperbaiki oleh bagian yang sehat. Negara ini dapat binasa di satu sisi, tanpa binasa di sisi lain; konfederasi dapat bubar, dan para anggota konfederasi tetap berdaulat.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Composé de petites républiques, il jouit de la bonté du gouvernement intérieur de chacune; & à l’égard du dehors, il a par la force de l’association tous les avantages des grandes monarchies.",
+      "french": "Composé de petites républiques, il jouit de la bonté du gouvernement intérieur de chacune; & à l’égard du dehors, il a par la force de l’association tous les avantages des grandes monarchies.",
+      "id": "EDL-13.13",
+      "indonesian": "Terdiri atas republik-republik kecil, ia menikmati kebaikan pemerintahan batin masing-masing; dan berkenaan dengan luar, ia mempunyai oleh kekuatan perserikatan semua keuntungan monarki besar.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE II. — Que la constitution fédérative doit être composée d’états de même nature, sur-tout d’états républicains.",
+      "french": "CHAPITRE II. — Que la constitution fédérative doit être composée d’états de même nature, sur-tout d’états républicains.",
+      "id": "EDL-13.14",
+      "indonesian": "BAB II. — Bahwa konstitusi federatif harus terdiri atas negara-negara yang sama sifatnya, terutama negara republik.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Les Cananéens furent détruits, parce que c’étoient de petites monarchies qui ne s’étoient point confédérés, & qui ne se défendirent pas en commun. C’est que la nature des petites monarchies n’est pas la confédération.",
+      "french": "Les Cananéens furent détruits, parce que c’étoient de petites monarchies qui ne s’étoient point confédérés, & qui ne se défendirent pas en commun. C’est que la nature des petites monarchies n’est pas la confédération.",
+      "id": "EDL-13.15",
+      "indonesian": "Orang Kanaan dihancurkan, karena mereka adalah monarki kecil yang tidak berkonfederasi, dan yang tidak membela diri bersama. Itu karena sifat monarki kecil bukanlah konfederasi.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "La république fédérative d’Allemagne est composée de villes libres & de petits états soumis à des princes. L’expérience fait voir qu’elle est plus imparfaite que celle de Hollande & de Suisse.",
+      "french": "La république fédérative d’Allemagne est composée de villes libres & de petits états soumis à des princes. L’expérience fait voir qu’elle est plus imparfaite que celle de Hollande & de Suisse.",
+      "id": "EDL-13.16",
+      "indonesian": "Republik federatif Jerman terdiri atas kota-kota bebas dan negara-negara kecil yang tunduk kepada pangeran. Pengalaman memperlihatkan bahwa ia lebih tidak sempurna daripada republik Belanda dan Swiss.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "L’esprit de la monarchie est la guerre & l’agrandissement; l’esprit de la république est la paix & la modération. Ces deux sortes de gouvernement ne peuvent, que d’une maniere forcée, subsister dans une république fédérative.",
+      "french": "L’esprit de la monarchie est la guerre & l’agrandissement; l’esprit de la république est la paix & la modération. Ces deux sortes de gouvernement ne peuvent, que d’une maniere forcée, subsister dans une république fédérative.",
+      "id": "EDL-13.17",
+      "indonesian": "Semangat monarki adalah perang dan pembesaran; semangat republik adalah perdamaian dan kesederhanaan. Dua jenis pemerintahan ini tidak dapat, kecuali dengan cara terpaksa, bertahan dalam republik federatif.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Aussi voyons-nous dans l’histoire Romaine, que lorsque les Véiens eurent choisi un roi, toutes les petites républiques de Toscane les abandonnerent. Tout fut perdu en Grece, lorsque les rois de Macédoine obtinrent une place parmi les amphictions.",
+      "french": "Aussi voyons-nous dans l’histoire Romaine, que lorsque les Véiens eurent choisi un roi, toutes les petites républiques de Toscane les abandonnerent. Tout fut perdu en Grece, lorsque les rois de Macédoine obtinrent une place parmi les amphictions.",
+      "id": "EDL-13.18",
+      "indonesian": "Karena itu kita melihat dalam sejarah Romawi, bahwa apabila orang Veii telah memilih raja, semua republik kecil Toscana meninggalkan mereka. Segalanya binasa di Yunani, apabila raja-raja Makedonia memperoleh tempat di antara para amfiktion.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "La république fédérative d’Allemagne, composée de princes & de villes libres, subsiste parce que’elle a un chef, qui est en quelque façon le magistrat de l’union, & en quelque façon le monarque.",
+      "french": "La république fédérative d’Allemagne, composée de princes & de villes libres, subsiste parce que’elle a un chef, qui est en quelque façon le magistrat de l’union, & en quelque façon le monarque.",
+      "id": "EDL-13.19",
+      "indonesian": "Republik federatif Jerman, yang terdiri atas pangeran dan kota-kota bebas, bertahan karena ia mempunyai kepala, yang dalam suatu cara adalah pejabat persatuan, dan dalam suatu cara adalah raja.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE III. — Autres choses requises dans la république fédérative.",
+      "french": "CHAPITRE III. — Autres choses requises dans la république fédérative.",
+      "id": "EDL-13.20",
+      "indonesian": "BAB III. — Hal-hal lain yang dituntut dalam republik federatif.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Dans la république de Hollande, une province ne peut faire une alliance sans le consentement des autres. Cette loi est très-bonne, & même nécessaire, dans la république fédérative. Elle manque dans la constitution Germanique, où elle préviendroit les malheurs qui y peuvent arriver à tous les membres, par l’imprudence, l’ambition ou l’avarice d’un seul. Une république qui s’est unie par une confédération politique, s’est donnée entiere, & n’a plus rien à donner.",
+      "french": "Dans la république de Hollande, une province ne peut faire une alliance sans le consentement des autres. Cette loi est très-bonne, & même nécessaire, dans la république fédérative. Elle manque dans la constitution Germanique, où elle préviendroit les malheurs qui y peuvent arriver à tous les membres, par l’imprudence, l’ambition ou l’avarice d’un seul. Une république qui s’est unie par une confédération politique, s’est donnée entiere, & n’a plus rien à donner.",
+      "id": "EDL-13.21",
+      "indonesian": "Dalam republik Belanda, satu provinsi tidak dapat membuat persekutuan tanpa persetujuan yang lain. Undang-undang ini sangat baik, dan bahkan perlu, dalam republik federatif. Ia tidak ada dalam konstitusi Jermanik, tempat ia akan mencegah kemalangan yang dapat terjadi di sana kepada semua anggota, oleh ketidakhati-hatian, ambisi, atau ketamakan seorang saja. Republik yang telah bersatu oleh konfederasi politik telah memberikan dirinya sepenuhnya, dan tidak lagi mempunyai apa pun untuk diberikan.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Il est difficile que les états qui s’associent, soient de même grandeur, & aient une puissance égale. La république des Lyciens étoit une association de vingt-trois villes; les grandes avoient trois voix dans le conseil commun; les médiocres, deux; les petites, une. La république de Hollande est composée de sept provinces, grandes ou petites, qui ont chacune une voix. Note: Strabon, liv. XIV.",
+      "french": "Il est difficile que les états qui s’associent, soient de même grandeur, & aient une puissance égale. La république des Lyciens étoit une association de vingt-trois villes; les grandes avoient trois voix dans le conseil commun; les médiocres, deux; les petites, une. La république de Hollande est composée de sept provinces, grandes ou petites, qui ont chacune une voix. Note: Strabon, liv. XIV.",
+      "id": "EDL-13.22",
+      "indonesian": "Sulit negara-negara yang berserikat sama besar, dan mempunyai kekuasaan sama. Republik orang Lykia adalah perserikatan dua puluh tiga kota; yang besar mempunyai tiga suara dalam dewan bersama; yang sedang, dua; yang kecil, satu. Republik Belanda terdiri atas tujuh provinsi, besar atau kecil, yang masing-masing mempunyai satu suara. Catatan: Strabon, buku XIV.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Les villes de Lycie payoient les charges selon la proportion des suffrages. Les provinces de Hollande ne peuvent suivre cette proportion; il faut qu’elles suivent celle de leur puissance. Note: Ibid.",
+      "french": "Les villes de Lycie payoient les charges selon la proportion des suffrages. Les provinces de Hollande ne peuvent suivre cette proportion; il faut qu’elles suivent celle de leur puissance. Note: Ibid.",
+      "id": "EDL-13.23",
+      "indonesian": "Kota-kota Lykia membayar beban menurut proporsi suara. Provinsi-provinsi Belanda tidak dapat mengikuti proporsi ini; mereka harus mengikuti proporsi kekuasaan mereka. Catatan: Ibid.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "En Lycie, les juges & les magistrats des villes étoient élus par le conseil commun, & selon la proportion que nous avons dite. Dans la république de Hollande, ils ne sont point élus par le conseil commun, & chaque ville nomme ses magistrats. S’il falloit donner un modele d’une belle république fédérative, je prendrois la république de Lycie. Note: Ibid.",
+      "french": "En Lycie, les juges & les magistrats des villes étoient élus par le conseil commun, & selon la proportion que nous avons dite. Dans la république de Hollande, ils ne sont point élus par le conseil commun, & chaque ville nomme ses magistrats. S’il falloit donner un modele d’une belle république fédérative, je prendrois la république de Lycie. Note: Ibid.",
+      "id": "EDL-13.24",
+      "indonesian": "Di Lykia, hakim dan pejabat kota dipilih oleh dewan bersama, dan menurut proporsi yang telah kami katakan. Dalam republik Belanda, mereka tidak dipilih oleh dewan bersama, dan setiap kota menunjuk pejabatnya. Jika harus memberikan model republik federatif yang indah, saya akan mengambil republik Lykia. Catatan: Ibid.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE IV. — Comment les états despotiques pourvoient à leur sureté.",
+      "french": "CHAPITRE IV. — Comment les états despotiques pourvoient à leur sureté.",
+      "id": "EDL-13.25",
+      "indonesian": "BAB IV. — Bagaimana negara despotik menyediakan keamanannya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Comme les républiques pourvoient à leur sureté en s’unissant, les états despotiques le font en se séparant, & en se tenant pour ainsi dire seuls. Ils sacrifient une partie du pays, ravagent les frontieres & les rendent désertes; le corps de l’empire devient inaccessible.",
+      "french": "Comme les républiques pourvoient à leur sureté en s’unissant, les états despotiques le font en se séparant, & en se tenant pour ainsi dire seuls. Ils sacrifient une partie du pays, ravagent les frontieres & les rendent désertes; le corps de l’empire devient inaccessible.",
+      "id": "EDL-13.26",
+      "indonesian": "Sebagaimana republik menyediakan keamanannya dengan bersatu, negara despotik melakukannya dengan memisahkan diri, dan dengan menempatkan diri, dapat dikatakan, sendirian. Mereka mengorbankan sebagian negeri, merusak perbatasan dan menjadikannya gurun; badan kekaisaran menjadi tidak dapat dimasuki.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Il est reçu en géométrie, que plus les corps ont d’étendue, plus leur circonférence est relativement petite. Cette pratique, de dévaster les frontieres, est donc plus tolérable dans les grands états que dans les médiocres.",
+      "french": "Il est reçu en géométrie, que plus les corps ont d’étendue, plus leur circonférence est relativement petite. Cette pratique, de dévaster les frontieres, est donc plus tolérable dans les grands états que dans les médiocres.",
+      "id": "EDL-13.27",
+      "indonesian": "Diterima dalam geometri, bahwa semakin badan mempunyai luas, semakin kelilingnya relatif kecil. Karena itu praktik memusnahkan perbatasan ini lebih dapat ditoleransi dalam negara besar daripada dalam negara sedang.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Cet état fait contre lui-même tout le mal que pourroit faire un cruel ennemi, mais un ennemi qu’on ne pourroit arrêter.",
+      "french": "Cet état fait contre lui-même tout le mal que pourroit faire un cruel ennemi, mais un ennemi qu’on ne pourroit arrêter.",
+      "id": "EDL-13.28",
+      "indonesian": "Negara ini melakukan terhadap dirinya sendiri semua keburukan yang dapat dilakukan musuh kejam, tetapi musuh yang tidak dapat dihentikan orang.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "L’état despotique se conserve par une autre sorte de séparation, qui se fait en mettant les provinces éloignées entre les mains d’un prince qui soit feudataire. Le Mogol, la Perse, les empereurs de la Chine ont leurs feudataires; & les Turcs se sont très-bien trouvés d’avoir mis, entre leurs ennemis & eux, les Tartares, les Moldaves, les Valaques, & autrefois les Transilvains.",
+      "french": "L’état despotique se conserve par une autre sorte de séparation, qui se fait en mettant les provinces éloignées entre les mains d’un prince qui soit feudataire. Le Mogol, la Perse, les empereurs de la Chine ont leurs feudataires; & les Turcs se sont très-bien trouvés d’avoir mis, entre leurs ennemis & eux, les Tartares, les Moldaves, les Valaques, & autrefois les Transilvains.",
+      "id": "EDL-13.29",
+      "indonesian": "Negara despotik memelihara dirinya oleh jenis pemisahan lain, yang dilakukan dengan meletakkan provinsi-provinsi jauh di tangan pangeran yang menjadi vasal. Mogul, Persia, kaisar-kaisar Cina mempunyai vasal mereka; dan orang Turki telah merasa sangat baik telah meletakkan, di antara musuh mereka dan mereka, orang Tatar, Moldavia, Wallachia, dan dahulu orang Transilvania.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE V. — Comment la monarchie pourvoit à sa sureté.",
+      "french": "CHAPITRE V. — Comment la monarchie pourvoit à sa sureté.",
+      "id": "EDL-13.30",
+      "indonesian": "BAB V. — Bagaimana monarki menyediakan keamanannya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "La monarchie ne se détruit pas elle-même comme l’état despotique: mais un état d’une grandeur médiocre pourroit être d’abord envahi. Elle a donc des places fortes qui défendent ses frontieres, & des armées pour défendre ses places fortes. Le plus petit terrain s’y dispute avec art, avec courage, avec opiniâtreté. Les états despotiques font entr’eux des invasions; il n’y a que les monarchies qui fassent la guerre.",
+      "french": "La monarchie ne se détruit pas elle-même comme l’état despotique: mais un état d’une grandeur médiocre pourroit être d’abord envahi. Elle a donc des places fortes qui défendent ses frontieres, & des armées pour défendre ses places fortes. Le plus petit terrain s’y dispute avec art, avec courage, avec opiniâtreté. Les états despotiques font entr’eux des invasions; il n’y a que les monarchies qui fassent la guerre.",
+      "id": "EDL-13.31",
+      "indonesian": "Monarki tidak menghancurkan dirinya sendiri seperti negara despotik: tetapi negara berukuran sedang dapat mula-mula diserbu. Karena itu ia mempunyai benteng yang membela perbatasannya, dan pasukan untuk membela bentengnya. Tanah terkecil diperebutkan di sana dengan seni, dengan keberanian, dengan keteguhan. Negara despotik melakukan penyerbuan di antara mereka; hanya monarki yang melakukan perang.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Les places fortes appartiennent aux monarchies; les états despotiques craignent d’en avoir. Ils n’osent les confier à personne; car personne n’y aime l’état & le prince.",
+      "french": "Les places fortes appartiennent aux monarchies; les états despotiques craignent d’en avoir. Ils n’osent les confier à personne; car personne n’y aime l’état & le prince.",
+      "id": "EDL-13.32",
+      "indonesian": "Benteng termasuk monarki; negara despotik takut mempunyainya. Mereka tidak berani mempercayakannya kepada siapa pun; karena tidak seorang pun di sana mencintai negara dan pangeran.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE VI. — De la force défensive des états en général.",
+      "french": "CHAPITRE VI. — De la force défensive des états en général.",
+      "id": "EDL-13.33",
+      "indonesian": "BAB VI. — Tentang kekuatan defensif negara pada umumnya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Pour qu’un état soit dans sa force, il faut que sa grandeur soit telle, qu’il y ait un rapport de la vîtesse avec laquelle on peut exécuter contre lui quelqu’entreprise, & la promptitude qu’il peut employer pour la rendre vaine. Comme celui qui attaque peut d’abord paroître par-tout, il faut que celui qui défend puisse se montrer par-tout aussi; & par conséquent que l’étendue de l’état soit médiocre, afin qu’elle soit proportionnée au degré de vîtesse que la nature a donné aux hommes pour se transporter d’un lieu à un autre.",
+      "french": "Pour qu’un état soit dans sa force, il faut que sa grandeur soit telle, qu’il y ait un rapport de la vîtesse avec laquelle on peut exécuter contre lui quelqu’entreprise, & la promptitude qu’il peut employer pour la rendre vaine. Comme celui qui attaque peut d’abord paroître par-tout, il faut que celui qui défend puisse se montrer par-tout aussi; & par conséquent que l’étendue de l’état soit médiocre, afin qu’elle soit proportionnée au degré de vîtesse que la nature a donné aux hommes pour se transporter d’un lieu à un autre.",
+      "id": "EDL-13.34",
+      "indonesian": "Agar negara berada dalam kekuatannya, kebesarannya harus sedemikian rupa, sehingga ada hubungan kecepatan yang dengannya orang dapat melaksanakan terhadapnya suatu usaha, dan kecepatan yang dapat dipakainya untuk membuat usaha itu sia-sia. Karena orang yang menyerang dapat mula-mula tampak di mana-mana, orang yang membela harus dapat memperlihatkan diri di mana-mana juga; dan akibatnya luas negara harus sedang, agar ia sebanding dengan derajat kecepatan yang telah diberikan alam kepada manusia untuk berpindah dari satu tempat ke tempat lain.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "La France & l’Espagne sont précisément de la grandeur requise. Les forces se communiquent si bien, qu’elles se portent d’abord là où l’on veut; les armées s’y joignent & passent rapidement d’une frontiere à l’autre, & l’on n’y craint aucune des choses qui ont besoin d’un certain temps pour être exécutées.",
+      "french": "La France & l’Espagne sont précisément de la grandeur requise. Les forces se communiquent si bien, qu’elles se portent d’abord là où l’on veut; les armées s’y joignent & passent rapidement d’une frontiere à l’autre, & l’on n’y craint aucune des choses qui ont besoin d’un certain temps pour être exécutées.",
+      "id": "EDL-13.35",
+      "indonesian": "Prancis dan Spanyol tepat berukuran yang dituntut. Kekuatan berkomunikasi begitu baik, sehingga mereka segera pergi ke tempat yang dikehendaki orang; pasukan bergabung di sana dan melewati dengan cepat dari satu perbatasan ke perbatasan lain, dan orang tidak takut di sana hal-hal yang memerlukan waktu tertentu untuk dilaksanakan.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "En France, par un bonheur admirable, la capitale se trouve plus près des différentes frontieres justement à proportion de leur foiblesse; & le prince y voit mieux chaque partie de son pays, à mesure qu’elle est plus exposée.",
+      "french": "En France, par un bonheur admirable, la capitale se trouve plus près des différentes frontieres justement à proportion de leur foiblesse; & le prince y voit mieux chaque partie de son pays, à mesure qu’elle est plus exposée.",
+      "id": "EDL-13.36",
+      "indonesian": "Di Prancis, oleh keberuntungan mengagumkan, ibu kota berada lebih dekat kepada berbagai perbatasan tepat sebanding dengan kelemahannya; dan pangeran melihat di sana lebih baik setiap bagian negerinya, sebanding dengan bagian itu lebih terbuka.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Mais lorsqu’un vaste état, tel que la Perse, est attaqué, il faut plusieurs mois pour que les troupes dispersées puissent s’assembler; & on ne force pas leur marche pendant tant de temps, comme on fait pendant quinze jours. Si l’armée qui est sur la frontiere est battue, elle est surement dispersée, parce que ses retraites ne sont pas prochaines. L’armée victorieuse, qui ne trouve pas de résistance, s’avance à grandes journées, paroît devant la capitale, & en forme le siege, lorsqu’à peine les gouverneurs des provinces peuvent être avertis d’envoyer du secours. Ceux qui jugent la révolution prochaine, la hâtent en n’obéissant pas. Car des gens fideles, uniquement parce que la punition est proche, ne le sont plus dès qu’elle est éloignée; ils travaillent à leurs intérêts particuliers. L’empire se dissout, la capitale est prise, & le conquérant dispute les provinces avec les gouverneurs.",
+      "french": "Mais lorsqu’un vaste état, tel que la Perse, est attaqué, il faut plusieurs mois pour que les troupes dispersées puissent s’assembler; & on ne force pas leur marche pendant tant de temps, comme on fait pendant quinze jours. Si l’armée qui est sur la frontiere est battue, elle est surement dispersée, parce que ses retraites ne sont pas prochaines. L’armée victorieuse, qui ne trouve pas de résistance, s’avance à grandes journées, paroît devant la capitale, & en forme le siege, lorsqu’à peine les gouverneurs des provinces peuvent être avertis d’envoyer du secours. Ceux qui jugent la révolution prochaine, la hâtent en n’obéissant pas. Car des gens fideles, uniquement parce que la punition est proche, ne le sont plus dès qu’elle est éloignée; ils travaillent à leurs intérêts particuliers. L’empire se dissout, la capitale est prise, & le conquérant dispute les provinces avec les gouverneurs.",
+      "id": "EDL-13.37",
+      "indonesian": "Tetapi apabila negara luas, seperti Persia, diserang, diperlukan beberapa bulan agar pasukan yang tersebar dapat berkumpul; dan orang tidak memaksa perjalanan mereka selama waktu begitu lama, sebagaimana orang melakukannya selama lima belas hari. Jika pasukan yang berada di perbatasan dikalahkan, ia pasti tersebar, karena tempat mundurnya tidak dekat. Pasukan pemenang, yang tidak menemukan perlawanan, maju dengan perjalanan besar, tampak di depan ibu kota, dan mengepungnya, apabila para gubernur provinsi hampir belum dapat diperingatkan untuk mengirim bantuan. Orang yang menilai revolusi dekat mempercepatnya dengan tidak taat. Karena orang setia, hanya karena hukuman dekat, tidak lagi setia begitu hukuman jauh; mereka bekerja untuk kepentingan khusus mereka. Kekaisaran bubar, ibu kota diambil, dan penakluk memperebutkan provinsi dengan para gubernur.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "La vraie puissance d’un prince ne consiste pas tant dans la facilité qu’il y a à conquérir, que dans la difficulté qu’il y a à l’attaquer; & si j’ose parler ainsi, dans l’immutabilité de sa condition. Mais l’agrandissement des états leur fait montrer de nouveaux côtés par où on peut les prendre.",
+      "french": "La vraie puissance d’un prince ne consiste pas tant dans la facilité qu’il y a à conquérir, que dans la difficulté qu’il y a à l’attaquer; & si j’ose parler ainsi, dans l’immutabilité de sa condition. Mais l’agrandissement des états leur fait montrer de nouveaux côtés par où on peut les prendre.",
+      "id": "EDL-13.38",
+      "indonesian": "Kekuasaan sejati pangeran tidak begitu terdiri atas kemudahan menaklukkan, melainkan kesulitan menyerangnya; dan jika saya berani berbicara demikian, ketidakberubahan keadaannya. Tetapi pembesaran negara membuat mereka memperlihatkan sisi baru yang dapat diserang orang.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Ainsi comme les monarques doivent avoir de la sagesse pour augmenter leur puissance, ils ne doivent pas avoir moins de prudence, afin de la borner. En faisant cesser les inconvéniens de la petitesse, il faut qu’ils ayent toujours l’œil sur les inconvéniens de la grandeur.",
+      "french": "Ainsi comme les monarques doivent avoir de la sagesse pour augmenter leur puissance, ils ne doivent pas avoir moins de prudence, afin de la borner. En faisant cesser les inconvéniens de la petitesse, il faut qu’ils ayent toujours l’œil sur les inconvéniens de la grandeur.",
+      "id": "EDL-13.39",
+      "indonesian": "Karena itu sebagaimana para raja harus mempunyai kebijaksanaan untuk menambah kekuasaan mereka, mereka tidak boleh mempunyai lebih sedikit kehati-hatian, untuk membatasinya. Sambil membuat ketidaknyamanan kekecilan berhenti, mereka harus selalu mengawasi ketidaknyamanan kebesaran.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE VII. — Réflexions.",
+      "french": "CHAPITRE VII. — Réflexions.",
+      "id": "EDL-13.40",
+      "indonesian": "BAB VII. — Renungan.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Les ennemis d’un grand prince qui a si long-temps régné, l’ont mille fois accusé, plutôt, je crois, sur leurs craintes que sur leurs raisons, d’avoir formé & conduit le projet de la monarchie universelle. S’il y avoit réussi, rien n’auroit été plus fatal à l’europe, à ses anciens sujets, à lui, à sa famille. Le ciel, qui connoît les vrais avantages, l’a mieux servi par des défaites, qu’il n’auroit fait par des victoires. Au lieu de le rendre le seul roi de l’Europe, il le favorisa plus, en le rendant le plus puissant de tous.",
+      "french": "Les ennemis d’un grand prince qui a si long-temps régné, l’ont mille fois accusé, plutôt, je crois, sur leurs craintes que sur leurs raisons, d’avoir formé & conduit le projet de la monarchie universelle. S’il y avoit réussi, rien n’auroit été plus fatal à l’europe, à ses anciens sujets, à lui, à sa famille. Le ciel, qui connoît les vrais avantages, l’a mieux servi par des défaites, qu’il n’auroit fait par des victoires. Au lieu de le rendre le seul roi de l’Europe, il le favorisa plus, en le rendant le plus puissant de tous.",
+      "id": "EDL-13.41",
+      "indonesian": "Musuh-musuh pangeran besar yang telah memerintah begitu lama telah seribu kali menuduhnya, lebih, saya kira, atas ketakutan mereka daripada atas alasan mereka, telah membentuk dan memimpin rencana monarki universal. Jika ia berhasil di sana, tidak ada yang akan lebih fatal bagi Eropa, bagi rakyat lamanya, baginya, bagi keluarganya. Langit, yang mengenal keuntungan sejati, telah melayaninya lebih baik oleh kekalahan, daripada yang akan dilakukannya oleh kemenangan. Bukannya menjadikannya satu-satunya raja Eropa, ia lebih mendukungnya, dengan menjadikannya paling berkuasa dari semuanya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Sa nation, qui dans les pays étrangers, n’est jamais touchée que de ce qu’elle a quitté; qui en partant de chez elle, regarde la gloire comme le souverain bien, & dans les pays éloignés comme un obstacle à son retour; qui indispose par ses bonnes qualités même, parce qu’elle paroît y joindre du mépris; qui peut supporter les blessures, les périls & les fatigues, & non pas la perte de ses plaisirs; qui n’aime rien tant que sa gaieté, & se console de la perte d’une bataille lorsqu’elle a chanté le général, n’auroit jamais été jusqu’au bout d’une entreprise qui ne peut manquer dans un pays sans manquer dans tous les autres, ni manquer un moment sans manquer pour toujours.",
+      "french": "Sa nation, qui dans les pays étrangers, n’est jamais touchée que de ce qu’elle a quitté; qui en partant de chez elle, regarde la gloire comme le souverain bien, & dans les pays éloignés comme un obstacle à son retour; qui indispose par ses bonnes qualités même, parce qu’elle paroît y joindre du mépris; qui peut supporter les blessures, les périls & les fatigues, & non pas la perte de ses plaisirs; qui n’aime rien tant que sa gaieté, & se console de la perte d’une bataille lorsqu’elle a chanté le général, n’auroit jamais été jusqu’au bout d’une entreprise qui ne peut manquer dans un pays sans manquer dans tous les autres, ni manquer un moment sans manquer pour toujours.",
+      "id": "EDL-13.42",
+      "indonesian": "Bangsanya, yang di negeri asing tidak pernah tersentuh kecuali oleh apa yang telah ditinggalkannya; yang ketika berangkat dari rumahnya memandang kemuliaan sebagai kebaikan tertinggi, dan di negeri jauh sebagai halangan bagi kembalinya; yang membuat orang tidak senang oleh kualitas baiknya sendiri, karena ia tampak menggabungkan penghinaan dengannya; yang dapat menanggung luka, bahaya, dan kelelahan, dan bukan kehilangan kenikmatannya; yang tidak mencintai apa pun sebanyak kegembiraannya, dan menghibur diri atas kehilangan pertempuran apabila ia telah menyanyikan jenderal, tidak akan pernah sampai ke ujung usaha yang tidak dapat gagal di satu negeri tanpa gagal di semua negeri lain, maupun gagal sesaat tanpa gagal selamanya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE VIII. — Cas où la force défensive d’un état est inférieure à sa force offensive.",
+      "french": "CHAPITRE VIII. — Cas où la force défensive d’un état est inférieure à sa force offensive.",
+      "id": "EDL-13.43",
+      "indonesian": "BAB VIII. — Kasus tempat kekuatan defensif negara lebih rendah daripada kekuatan ofensifnya.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "C’étoit le mot du sire de Coucy au roi Charles V, « que les Anglois ne sont jamais si foibles, ni si aisés à vaincre que chez eux. » C’est ce qu’on disoit des Romains; c’est ce qu’éprouverent les Carthaginois; c’est ce qui arrivera à toute puissance qui a envoyé au loin des armées, pour réunir par la force de la discipline & du pouvoir militaire ceux qui sont divisés chez eux par des intérêts politiques ou civils. L’état se trouve foible à cause du mal qui reste toujours, & il a été encore affoibli par le remede.",
+      "french": "C’étoit le mot du sire de Coucy au roi Charles V, « que les Anglois ne sont jamais si foibles, ni si aisés à vaincre que chez eux. » C’est ce qu’on disoit des Romains; c’est ce qu’éprouverent les Carthaginois; c’est ce qui arrivera à toute puissance qui a envoyé au loin des armées, pour réunir par la force de la discipline & du pouvoir militaire ceux qui sont divisés chez eux par des intérêts politiques ou civils. L’état se trouve foible à cause du mal qui reste toujours, & il a été encore affoibli par le remede.",
+      "id": "EDL-13.44",
+      "indonesian": "Itu adalah kata tuan Coucy kepada raja Charles V, «bahwa orang Inggris tidak pernah selemah, maupun semudah dikalahkan seperti di rumah mereka sendiri». Itulah yang dikatakan tentang orang Romawi; itulah yang dialami orang Kartago; itulah yang akan terjadi pada setiap kekuasaan yang telah mengirim pasukan jauh, untuk menyatukan oleh kekuatan disiplin dan kekuasaan militer orang-orang yang terpecah di rumah mereka oleh kepentingan politik atau sipil. Negara berada lemah karena keburukan yang selalu tinggal, dan ia telah dilemahkan lebih lagi oleh obat.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "La maxime du sire de Coucy est une exception à la regle générale, qui veut qu’on n’entreprenne point des guerres lointaines. Et cette exception confirme bien la regle, puisqu’elle n’a lieu que contre ceux qui ont eux-mêmes violé la regle.",
+      "french": "La maxime du sire de Coucy est une exception à la regle générale, qui veut qu’on n’entreprenne point des guerres lointaines. Et cette exception confirme bien la regle, puisqu’elle n’a lieu que contre ceux qui ont eux-mêmes violé la regle.",
+      "id": "EDL-13.45",
+      "indonesian": "Maksim tuan Coucy adalah pengecualian terhadap aturan umum, yang menghendaki orang tidak mengusahakan perang jauh. Dan pengecualian ini menegaskan aturan dengan baik, karena ia hanya berlaku melawan orang yang sendiri telah melanggar aturan.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE IX. — De la force relative des états.",
+      "french": "CHAPITRE IX. — De la force relative des états.",
+      "id": "EDL-13.46",
+      "indonesian": "BAB IX. — Tentang kekuatan relatif negara-negara.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Toute grandeur, toute force, toute puissance est relative. Il faut bien prendre garde qu’en cherchant à augmenter la grandeur réelle, on ne diminue la grandeur relative.",
+      "french": "Toute grandeur, toute force, toute puissance est relative. Il faut bien prendre garde qu’en cherchant à augmenter la grandeur réelle, on ne diminue la grandeur relative.",
+      "id": "EDL-13.47",
+      "indonesian": "Setiap kebesaran, setiap kekuatan, setiap kekuasaan adalah relatif. Orang harus sangat berhati-hati agar sambil berusaha menambah kebesaran nyata, orang tidak mengurangi kebesaran relatif.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Vers le milieu du regne de Louis XIV, la France fut au plus haut point de sa grandeur relative. L’Allemagne n’avoit point encore les grands monarques qu’elle a eus depuis. L’Italie étoit dans le même cas. L’Ecosse & l’Angleterre ne formoient point un corps de monarchie. L’Arragon n’en formoit pas un avec la Castille; les parties séparées de l’Espagne en étoient affoiblies, & l’affoiblissoient. La Moscovie n’étoit pas plus connue en Europe que la Crimée.",
+      "french": "Vers le milieu du regne de Louis XIV, la France fut au plus haut point de sa grandeur relative. L’Allemagne n’avoit point encore les grands monarques qu’elle a eus depuis. L’Italie étoit dans le même cas. L’Ecosse & l’Angleterre ne formoient point un corps de monarchie. L’Arragon n’en formoit pas un avec la Castille; les parties séparées de l’Espagne en étoient affoiblies, & l’affoiblissoient. La Moscovie n’étoit pas plus connue en Europe que la Crimée.",
+      "id": "EDL-13.48",
+      "indonesian": "Menjelang pertengahan pemerintahan Louis XIV, Prancis berada pada titik tertinggi kebesaran relatifnya. Jerman belum mempunyai raja-raja besar yang dimilikinya sejak itu. Italia berada dalam kasus sama. Skotlandia dan Inggris tidak membentuk badan monarki. Aragon tidak membentuknya bersama Kastilia; bagian-bagian Spanyol yang terpisah dilemahkan karenanya, dan melemahkannya. Moskowia tidak lebih dikenal di Eropa daripada Krimea.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "CHAPITRE X. — De la foiblesse des états voisins.",
+      "french": "CHAPITRE X. — De la foiblesse des états voisins.",
+      "id": "EDL-13.49",
+      "indonesian": "BAB X. — Tentang kelemahan negara-negara tetangga.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    },
+    {
+      "english": "Lorsqu’on a pour voisin un état qui est dans sa décadence, on doit bien se garder de hâter sa ruine; parce qu’on est à cet égard dans la situation la plus heureuse où l’on puisse être; n’y ayant rien de si commode pour un prince que d’être auprès d’un autre qui reçoit pour lui tous les coups & tous les outrages de la fortune. Et il est rare que par la conquête d’un pareil état, on augmente autant en puissance réelle, qu’on a perdu en puissance relative.",
+      "french": "Lorsqu’on a pour voisin un état qui est dans sa décadence, on doit bien se garder de hâter sa ruine; parce qu’on est à cet égard dans la situation la plus heureuse où l’on puisse être; n’y ayant rien de si commode pour un prince que d’être auprès d’un autre qui reçoit pour lui tous les coups & tous les outrages de la fortune. Et il est rare que par la conquête d’un pareil état, on augmente autant en puissance réelle, qu’on a perdu en puissance relative.",
+      "id": "EDL-13.50",
+      "indonesian": "Apabila orang mempunyai tetangga negara yang berada dalam kemerosotannya, orang harus sangat menjaga diri tidak mempercepat kehancurannya; karena orang berada dalam hal ini dalam situasi paling bahagia tempat orang dapat berada; karena tidak ada yang senyaman bagi pangeran seperti berada di dekat pangeran lain yang menerima untuknya semua pukulan dan semua penghinaan keberuntungan. Dan jarang oleh penaklukan negara seperti itu, orang menambah kekuasaan nyata sebanyak yang telah hilang orang dalam kekuasaan relatif.",
+      "section": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-13.01",
+    "last_paragraph_id": "EDL-13.50",
+    "sections": [
+      "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)"
+    ]
+  },
+  "reflection_questions": [
+    "Apakah federasi modern masih menyelesaikan dilema republik kecil dan besar?",
+    "Bagaimana suara dan beban seharusnya dibagi antara anggota federasi yang tidak sama besar?",
+    "Mengapa tetangga yang merosot kadang lebih aman dipertahankan daripada ditaklukkan?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-13",
+  "sort_order": 13,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Livre IX",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Livre IX",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Buku IX memindahkan teori prinsip ke keamanan luar. Republik menghadapi dilema ukuran: kecil dihancurkan kekuatan asing, besar menghancurkan diri oleh keburukan batin, dan dilema itu menimpa demokrasi maupun aristokrasi baik atau buruk. Jalan keluarnya republik federatif, perjanjian beberapa badan politik menjadi warga negara lebih besar, masyarakat dari masyarakat yang dapat membesar oleh rekan baru; ia menahan perebut karena kepercayaan tidak sama di semua negara konfederasi, menenangkan penghasutan anggota, memperbaiki penyalahgunaan oleh bagian sehat, dan memberi keuntungan batin republik kecil serta kekuatan luar monarki besar. Syaratnya negara sejenis, terutama republik, karena semangat monarki adalah perang dan pembesaran sedangkan semangat republik perdamaian dan kesederhanaan; Jerman lebih tidak sempurna daripada Belanda dan Swiss, dan hanya bertahan oleh kepala persatuan. Provinsi tidak boleh bersekutu sendiri, suara dan beban dapat ditimbang seperti Lykia yang dijadikan model, sedangkan Belanda memilih suara sama dan beban menurut kekuasaan. Despotisme sebaliknya aman dengan memisah, merusak perbatasan, dan vasal penyangga; monarki dengan benteng dan pasukan. Kekuatan defensif menuntut ukuran sedang agar pertahanan dapat tampil di mana-mana secepat serangan, Prancis dan Spanyol contohnya, sedangkan Persia luas lambat berkumpul dan bubar. Kekuasaan sejati adalah sulit diserang, bukan mudah menaklukkan; monarki universal akan fatal, kekuatan selalu relatif, dan tetangga yang merosot jangan dipercepat kehancurannya karena ia menyerap pukulan keberuntungan. Dengan demikian Buku IX adalah jembatan antara teori kerusakan Buku VIII dan teori ofensif Buku X: ukuran yang salah merusak prinsip dari dalam atau membuka negara kepada kekuatan luar, sedangkan federasi, benteng, pemisahan, dan ukuran sedang adalah jawaban kelembagaan yang berbeda menurut bentuk pemerintahan. Renungan tentang monarki universal dan kekuatan relatif menegaskan bahwa keamanan bukan penumpukan wilayah; pembesaran yang melampaui batas alami mengubah semangat negara dan mengundang koalisi, kelelahan, serta keruntuhan dari dalam. Perbandingan Lykia dan Belanda menunjukkan Montesquieu tidak menganggap satu rumus suara berlaku untuk semua federasi: kota-kota Lykia membayar menurut suara dan pejabatnya dipilih dewan bersama, sedangkan provinsi Belanda bersuara sama tetapi membayar menurut kekuasaan dan menunjuk pejabat sendiri. Model terbaik menurutnya adalah yang menyelaraskan hak memutuskan, beban membayar, dan pemilihan pejabat, sehingga anggota besar tidak mendominasi tanpa tanggung jawab dan anggota kecil tidak menikmati perlindungan tanpa sumbangan.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "Si une république est petite, elle est détruite pas une force étrangere; si elle est grande, elle se détruit par un vice intérieur.",
+        "explanation": "Dilema ukuran ini membuka seluruh buku: keamanan luar dan kesehatan batin menarik republik ke arah berlawanan. Ejaan pas dipertahankan dari transkripsi sumber dan ditandai cek kolasi; maknanya jelas dari pasangan kecil-asing dan besar-batin."
+      },
+      {
+        "arabic_phrase": "Je parle de la république fédérative.",
+        "explanation": "Kalimat pendek ini memperkenalkan penemuan kelembagaan utama buku: federasi menggabungkan keuntungan batin republik dengan kekuatan luar monarki. Tanpa frasa ini, dilema bab pertama tidak mempunyai jalan keluar."
+      },
+      {
+        "arabic_phrase": "C’est une société de sociétés",
+        "explanation": "Definisi federasi sebagai masyarakat dari masyarakat menjaga kedaulatan anggota sambil membentuk negara lebih besar. Karena itu konfederasi dapat bubar dan anggota tetap berdaulat, berbeda dari peleburan menjadi satu negara kesatuan."
+      },
+      {
+        "arabic_phrase": "L’esprit de la monarchie est la guerre & l’agrandissement; l’esprit de la république est la paix & la modération",
+        "explanation": "Pasangan semangat ini menjelaskan syarat kesamaan sifat: mencampur monarki dan republik dalam federasi memaksakan dua logika berlawanan. Jerman menjadi contoh campuran yang lebih tidak sempurna daripada Belanda dan Swiss."
+      },
+      {
+        "arabic_phrase": "les états despotiques le font en se séparant",
+        "explanation": "Keamanan despotisme berlawanan dengan republik: bukan bersatu, melainkan memisah, mengosongkan perbatasan, dan menaruh vasal penyangga. Negara itu melakukan terhadap dirinya keburukan musuh kejam agar tidak dapat dimasuki."
+      },
+      {
+        "arabic_phrase": "Toute grandeur, toute force, toute puissance est relative.",
+        "explanation": "Bab IX merumuskan relativitas kekuatan: menambah kebesaran nyata dapat mengurangi kebesaran relatif bila tetangga ikut menguat. Karena itu penilaian keamanan harus membandingkan, bukan menghitung milik sendiri saja."
+      }
+    ],
+    "benefits": [
+      "Memahami dilema ukuran republik dan alasan federasi diajukan.",
+      "Membedakan federasi masyarakat dari masyarakat dari negara kesatuan.",
+      "Menilai syarat kesamaan sifat anggota federasi.",
+      "Mengenal model Lykia tentang suara dan beban tertimbang.",
+      "Membandingkan keamanan lewat persatuan, pemisahan despotik, dan benteng monarki.",
+      "Mengaitkan kekuatan defensif dengan kecepatan mobilisasi dan ukuran sedang.",
+      "Memakai konsep kekuatan relatif untuk menilai pembesaran negara."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, Buku IX melatih berpikir kelembagaan: masalah keamanan tidak selalu dijawab memperbesar diri, melainkan merancang persatuan yang menjaga kebaikan batin anggota. Dalam organisasi atau aliansi komunitas, tanyakan apakah anggota sejenis tujuannya, siapa boleh membuat perjanjian sendiri, dan bagaimana suara serta beban dibagi. Kekuatan relatif juga mengingatkan bahwa terlihat besar belum tentu aman."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah menyamakan federasi Montesquieu dengan negara kesatuan besar; ia masyarakat dari masyarakat yang anggotanya tetap berdaulat. Kekeliruan kedua ialah mengira campuran monarki-republik sama baiknya; semangat perang dan perdamaian membuatnya terpaksa. Kekeliruan ketiga ialah membaca perusakan perbatasan despotik sebagai strategi yang dipuji; itu tanda negara yang menyakiti dirinya. Kekeliruan keempat ialah menilai kekuatan dari luas saja; kecepatan, jarak, dan kekuatan relatif menentukan pertahanan.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre IX (edisi Garnier, Londres, 1777, tome 1), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), teks pertama untuk varian redaksi"
+    ]
+  },
+  "title_id": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)",
+  "title_original": "De l'esprit des lois — Livre IX. Des Lois, dans le rapport qu’elles ont avec la force défensive (Chapitres I–X)",
+  "toc_label": "Unit 13 — Buku IX. Tentang undang-undang dalam hubungannya dengan kekuatan defensif (Bab I–X)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Livre IX diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 1 (halaman djvu 433–447, tercetak hlm. 259–273), dibaca lewat salinan teks lengkap transkripsi yang sama: 50 blok, 2206 kata Prancis terkirim = kata sumber rentang ini termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan, aparat editor, kepala halaman, dan penomoran halaman dibuang; ejaan abad ke-18 dipertahankan (gouvernemens, foiblesse, connoissons, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (1809 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Beberapa bacaan transkripsi yang tampak keliru dipertahankan apa adanya dan menjadi cek kolasi terbuka untuk Ren terhadap faksimile Garnier 1777 serta varian cetakan pertama 1748; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: C’est une société de sociétés: Substring persis Bab I; definisi republik federatif. [terverifikasi]; Toute grandeur, toute force, toute puissance est relative.: Substring persis Bab IX; relativitas kekuatan. [terverifikasi]; Kata tuan Coucy kepada Charles V: Dinisbatkan Montesquieu dalam Bab VIII; ketepatan historisnya cek terbuka. [cek terbuka]"
+  ]
+}

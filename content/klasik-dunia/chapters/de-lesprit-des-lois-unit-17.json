@@ -1,0 +1,998 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV): 80 blok Prancis/Indonesia sejajar 1:1 (EDL-17.01–EDL-17.80); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-17-done",
+  "glossary": [
+    {
+      "definition": "liberté politique = kebebasan politik; citoyen = warga.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "idée = gagasan.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "constitution = konstitusi; rapport = kaitan.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "sureté = keamanan; opinion = pendapat.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "de droit = menurut hak; de fait = menurut kenyataan.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "lois fondamentales = undang-undang dasar; mœurs = adat; lois civiles = undang-undang perdata.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "gênée = terhalang; abattue = tertindas; lois particulieres = undang-undang khusus.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "liberté du citoyen = kebebasan warga.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "liberté philosophique = kebebasan filosofis; volonté = kehendak.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "accusations = tuduhan; lois criminelles = undang-undang pidana.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "témoins = saksi; accusé = tertuduh; faux témoignages = kesaksian palsu; innocence = ketidakbersalahan.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "connoissances = pengetahuan; jugemens criminels = pengadilan pidana; genre humain = umat manusia.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "procès = pengadilan/perkara; pendu = digantung; bacha = pasya.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "continuation = kelanjutan.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "déposition = keterangan saksi; affirme = menegaskan; nie = menyangkal.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "voix de plus = suara lebih; condamner = menghukum; usage = kebiasaan.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "peines = hukuman; proportion = perbandingan.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "triomphe = kemenangan; arbitraire = kesewenang-wenangan; caprice = kehendak sesaat.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "sortes de crimes = jenis kejahatan; tranquillité = ketenteraman; inflige = menjatuhkan.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "sacrileges simples = penodaan suci sederhana; exercice = pelaksanaan.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "privation = pencabutan; temples = kuil; fidelles = orang beriman; exécrations = kutukan.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "actions cachées = perbuatan tersembunyi; divinité = ketuhanan; inquisition = inkuisisi; consciences = hati nurani.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "venger = membalas; supplices = hukuman siksaan; être infini = wujud tak berhingga.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "blasphémé = menghujat; écorché = dikuliti; échafaud = panggung hukuman; exécuteur = algojo.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "continence = kesucian/pengendalian diri; amendes = denda; infamie = kehinaan; juridiction correctionnelle = yurisdiksi perbaikan.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "enlevement = penculikan; viol = pemerkosaan; sureté publique = keamanan publik.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "exil = pengasingan; corrections = perbaikan; ordre établi = ketertiban yang ditetapkan.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "lésion de police = pelanggaran ketertiban; restreins = membatasi.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "talion = talion/pembalasan setimpal; peine de mort = hukuman mati; biens = harta; peine corporelle = hukuman badan.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "puisé dans la nature = digali dari hakikat.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "modération = kesederhanaan; prudence = kehati-hatian.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "magie = sihir; hérésie = bidah; circonspect = berhati-hati; soupçons = kecurigaan.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "protestator = protestator; invisibles = tak terlihat; magicien = penyihir; sans mesure = tanpa ukuran.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "indignation = kemarahan; révélation = wahyu; miracle = mukjizat.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "fer chaud = besi panas; preuves incertaines = bukti tidak pasti.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "empoisonné = meracuni; lépreux = orang kusta; haine publique = kebencian publik.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "punir l’hérésie = menghukum bidah.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "crime contre nature = kejahatan melawan hakikat.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "horreur = kengerian; proscrire = melarang; flétrissures = cap buruk; tyrannie = tirani.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "caché = tersembunyi; calomnie = fitnah; faction des verds = faksi hijau.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "singulier = aneh; obscur = kabur; peine du feu = hukuman api.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "coutume = kebiasaan; éducation domestique = pendidikan rumah tangga; police exacte = ketertiban cermat.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "douce = lembut; délices = kesenangan; renaître = lahir kembali.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "lese-majesté = penghinaan majestas.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "manque de respect = kurang hormat; prétexte = dalih; exterminer = memusnahkan.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "gazette de la cour = warta istana; prince du sang = pangeran darah; persécutions = penganiayaan.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "vague = kabur; dégénere = merosot; composition des lois = penyusunan undang-undang.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "mauvaise application = penerapan buruk; sacrilege = penodaan suci.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "abus = penyalahgunaan; favoris = orang kesayangan; ministres = menteri; barbares = orang barbar.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "rapporteur = pelapor perkara; servitude = perhambaan; puissance = kekuasaan.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "faux-monnoyeurs = pemalsu uang; confondre = mencampuradukkan.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "continuation = kelanjutan.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "crimes indirects = kejahatan tidak langsung; ordonnances = ketetapan.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "juré = bersumpah; esclave = budak; maximes = kaedah.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "statues = patung; modifications = perubahan; attentat = serangan; jurisconsulte = ahli hukum.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "continuation = kelanjutan.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "haute-trahison = pengkhianatan tinggi; prédiroient = meramalkan; médecins = dokter.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "pensées = pikiran.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "songea = bermimpi; attenté = melakukan serangan; actions extérieures = perbuatan lahiriah.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "paroles indiscrettes = kata-kata tidak bijaksana.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "interprétation = penafsiran; indiscrétion = ketidaksopanan; malice = kejahatan niat.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "corps de délit = tubuh kejahatan; ton = nada; silence = keheningan; équivoque = bermakna ganda.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "manifeste = manifesto; czarine = tsarina; paroles indécentes = kata-kata tidak pantas.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "flétrir = mencemarkan; punition correctionnelle = hukuman perbaikan.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "fausse accusation = tuduhan palsu; révolte = pemberontakan; signe = tanda.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "préfet du prétoire = prefek praetorium; légéreté = keringanan; folie = kegilaan; pardonner = memaafkan.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "écrits = tulisan.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "permanent = tetap; matiere = bahan.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "annales = annal/catatan tahunan; illustres = termasyhur.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "écrits satiriques = tulisan satir; abattement = kejatuhan; malignité = kejahatan niat; mécontens = orang tidak puas.",
+      "term": "Blok 70"
+    },
+    {
+      "definition": "ouvrages satiriques = karya satir; petits souverains = penguasa kecil; trait = serangan.",
+      "term": "Blok 71"
+    },
+    {
+      "definition": "pudeur = kesopanan/rasa malu; violation = pelanggaran.",
+      "term": "Blok 72"
+    },
+    {
+      "definition": "regles de pudeur = aturan kesopanan; rétablissement de l’ordre = pemulihan ketertiban.",
+      "term": "Blok 73"
+    },
+    {
+      "definition": "orientaux = orang Timur; éléphans = gajah; supplice = hukuman siksaan.",
+      "term": "Blok 74"
+    },
+    {
+      "definition": "nubiles = cukup umur menikah; bourreau = algojo; coutumes = kebiasaan.",
+      "term": "Blok 75"
+    },
+    {
+      "definition": "magistrature Japonoise = magistratur Jepang; frémir = bergidik.",
+      "term": "Blok 76"
+    },
+    {
+      "definition": "affranchissement = pemerdekaan; esclave = budak; maître = tuan.",
+      "term": "Blok 77"
+    },
+    {
+      "definition": "déposer = memberi keterangan; indicateurs = pemberi petunjuk; témoins = saksi.",
+      "term": "Blok 78"
+    },
+    {
+      "definition": "conspiration = persekongkolan; patrie = tanah air.",
+      "term": "Blok 79"
+    },
+    {
+      "definition": "compilation = kompilasi.",
+      "term": "Blok 80"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-17",
+  "id_number": 17,
+  "intro": "Unit 17 memuat Buku XII Bab I–XV: kebebasan warga sebagai keamanan atau pendapat tentang keamanan, mutu undang-undang pidana, saksi, perbandingan hukuman menurut hakikat kejahatan, tuduhan sihir dan bidah, kejahatan melawan hakikat, penghinaan majestas yang kabur, pikiran, kata, tulisan, kesopanan hukuman, dan budak sebagai pemberi petunjuk. Bagian agama, seksualitas, dan perbudakan disajikan apa adanya sebagai analisis hukum abad ke-18 dengan pagar kritis: bukan fatwa, bukan ajakan menghukum, dan bukan pembenaran perbudakan masa kini. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)",
+  "lessons_for_youth": [
+    "Menilai keamanan warga dari kejelasan aturan dan kepastian pembuktian.",
+    "Menolak hukuman berdasarkan satu keterangan yang belum teruji.",
+    "Menyesuaikan sanksi dengan hakikat dan berat perbuatan.",
+    "Tidak memakai agama sebagai dalih pembalasan tak berhingga.",
+    "Menguji rumusan pelanggaran: kabur atau dapat dibuktikan?",
+    "Membedakan pendapat, ucapan, tulisan, dan perbuatan pidana.",
+    "Menjaga martabat manusia dalam proses dan hukuman."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)",
+  "number": 17,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-17",
+  "paragraphs": [
+    {
+      "english": "LIVRE XII. Des Lois qui forment la liberté politique dans son rapport avec le citoyen.",
+      "french": "LIVRE XII. Des Lois qui forment la liberté politique dans son rapport avec le citoyen.",
+      "id": "EDL-17.01",
+      "indonesian": "BUKU XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE PREMIER. — Idée de ce Livre.",
+      "french": "CHAPITRE PREMIER. — Idée de ce Livre.",
+      "id": "EDL-17.02",
+      "indonesian": "BAB I. — Gagasan buku ini.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Ce n’est pas assez d’avoir traité de la liberté politique dans son rapport avec la constitution; il faut la faire voir dans le rapport qu’elle a avec le citoyen.",
+      "french": "Ce n’est pas assez d’avoir traité de la liberté politique dans son rapport avec la constitution; il faut la faire voir dans le rapport qu’elle a avec le citoyen.",
+      "id": "EDL-17.03",
+      "indonesian": "Tidak cukup membahas kebebasan politik dalam kaitannya dengan konstitusi; kebebasan itu harus diperlihatkan dalam kaitannya dengan warga.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "J’ai dit que dans le premier cas elle est formée par une certaine distribution des trois pouvoirs: mais, dans le second, il faut la considérer sous une autre idée. Elle consiste dans la sureté, ou dans l’opinion que l’on a de sa sureté.",
+      "french": "J’ai dit que dans le premier cas elle est formée par une certaine distribution des trois pouvoirs: mais, dans le second, il faut la considérer sous une autre idée. Elle consiste dans la sureté, ou dans l’opinion que l’on a de sa sureté.",
+      "id": "EDL-17.04",
+      "indonesian": "Telah kukatakan bahwa dalam kasus pertama kebebasan dibentuk oleh pembagian tertentu ketiga kekuasaan: tetapi, dalam kasus kedua, ia harus dipandang menurut gagasan lain. Ia terdiri atas keamanan, atau atas pendapat yang dimiliki seseorang tentang keamanannya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Il pourra arriver que la constitution sera libre, & que le citoyen ne le sera point. Le citoyen pourra être libre, & la constitution ne l’être pas. Dans ces cas, la constitution sera libre de droit, & non de fait; le citoyen sera libre de fait, & non pas de droit.",
+      "french": "Il pourra arriver que la constitution sera libre, & que le citoyen ne le sera point. Le citoyen pourra être libre, & la constitution ne l’être pas. Dans ces cas, la constitution sera libre de droit, & non de fait; le citoyen sera libre de fait, & non pas de droit.",
+      "id": "EDL-17.05",
+      "indonesian": "Dapat terjadi konstitusi bebas, sedangkan warga tidak bebas. Warga dapat bebas, sedangkan konstitusi tidak bebas. Dalam kasus-kasus ini, konstitusi akan bebas menurut hak, bukan menurut kenyataan; warga akan bebas menurut kenyataan, bukan menurut hak.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Il n’y a que la disposition des lois, & même des lois fondamentales, qui forme la liberté dans son rapport avec la constitution. Mais, dans le rapport avec le citoyen, des mœurs, des manieres, des exemples reçus peuvent la faire naître; & de certaines lois civiles la favoriser; comme nous allons voir dans ce livre-ci.",
+      "french": "Il n’y a que la disposition des lois, & même des lois fondamentales, qui forme la liberté dans son rapport avec la constitution. Mais, dans le rapport avec le citoyen, des mœurs, des manieres, des exemples reçus peuvent la faire naître; & de certaines lois civiles la favoriser; comme nous allons voir dans ce livre-ci.",
+      "id": "EDL-17.06",
+      "indonesian": "Hanya susunan undang-undang, bahkan undang-undang dasar, yang membentuk kebebasan dalam kaitannya dengan konstitusi. Tetapi, dalam kaitan dengan warga, adat, tingkah laku, dan teladan yang diterima dapat melahirkannya; dan undang-undang perdata tertentu dapat menguntungkannya; sebagaimana akan kita lihat dalam buku ini.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "De plus, dans la plupart des états, la liberté étant plus gênée, choquée ou abattue, que leur constitution ne le demande; il est bon de parler des lois particulieres, qui dans chaque constitution, peuvent aider ou choquer le principe de la liberté dont chacun d’eux peut être susceptible.",
+      "french": "De plus, dans la plupart des états, la liberté étant plus gênée, choquée ou abattue, que leur constitution ne le demande; il est bon de parler des lois particulieres, qui dans chaque constitution, peuvent aider ou choquer le principe de la liberté dont chacun d’eux peut être susceptible.",
+      "id": "EDL-17.07",
+      "indonesian": "Selain itu, karena dalam kebanyakan negara kebebasan lebih terhalang, tersinggung, atau tertindas daripada yang dituntut konstitusinya; baiklah membicarakan undang-undang khusus yang, dalam setiap konstitusi, dapat membantu atau menyinggung prinsip kebebasan yang dapat diterima masing-masing negara.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE II. — De la liberté du citoyen.",
+      "french": "CHAPITRE II. — De la liberté du citoyen.",
+      "id": "EDL-17.08",
+      "indonesian": "BAB II. — Tentang kebebasan warga.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "La liberté philosophique consiste dans l’exercice de sa volonté, ou du moins (s’il faut parler dans tous les systêmes) dans l’opinion où l’on est que l’on exerce sa volonté. La liberté politique consiste dans la sureté, ou du moins dans l’opinion que l’on a de sa sureté.",
+      "french": "La liberté philosophique consiste dans l’exercice de sa volonté, ou du moins (s’il faut parler dans tous les systêmes) dans l’opinion où l’on est que l’on exerce sa volonté. La liberté politique consiste dans la sureté, ou du moins dans l’opinion que l’on a de sa sureté.",
+      "id": "EDL-17.09",
+      "indonesian": "Kebebasan filosofis terdiri atas pelaksanaan kehendak seseorang, atau setidaknya (jika harus berbicara dalam semua sistem) atas pendapat bahwa seseorang melaksanakan kehendaknya. Kebebasan politik terdiri atas keamanan, atau setidaknya atas pendapat yang dimiliki seseorang tentang keamanannya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Cette sureté n’est jamais plus attaquée que dans les accusations publiques ou privées. C’est donc de la bonté des lois criminelles, que dépend principalement la liberté du citoyen.",
+      "french": "Cette sureté n’est jamais plus attaquée que dans les accusations publiques ou privées. C’est donc de la bonté des lois criminelles, que dépend principalement la liberté du citoyen.",
+      "id": "EDL-17.10",
+      "indonesian": "Keamanan ini tidak pernah lebih diserang daripada dalam tuduhan publik atau pribadi. Karena itu terutama dari kebaikan undang-undang pidana bergantung kebebasan warga.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les lois criminelles n’ont pas été perfectionnées tout d’un coup. Dans les lieux mêmes où l’on a le plus cherché la liberté, on ne l’a pas toujours trouvée. Aristote nous dit qu’à Cumes, les parens de l’accusateur pouvoient être témoins. Sous les rois de Rome, la loi étoit si imparfaite, que Servius Tullius prononça la sentence contre les enfans d’Ancus Martius accusé d’avoir assassiné le roi son beau-pere. Sous les premiers rois de France, Clotaire fit une loi, pour qu’un accusé ne pût être condamné sans être oui; ce qui prouve une pratique contraire dans quelque cas particulier, ou chez quelque peuple barbare. Ce fut Charondas qui introduisit les jugemens contre les faux témoignages. Quand l’innocence des citoyens n’est pas assurée, la liberté ne l’est pas non plus. Notes: Politique, liv. II. Tarquinius Priscus. Voyez Denys d’Halicarnasse, liv. IV. De l’an 560. Aristote, Politiq. liv. II. ch. XII. Il donna ses lois à Thurium, dans la quatre-vingt-quatrieme olympiade.",
+      "french": "Les lois criminelles n’ont pas été perfectionnées tout d’un coup. Dans les lieux mêmes où l’on a le plus cherché la liberté, on ne l’a pas toujours trouvée. Aristote nous dit qu’à Cumes, les parens de l’accusateur pouvoient être témoins. Sous les rois de Rome, la loi étoit si imparfaite, que Servius Tullius prononça la sentence contre les enfans d’Ancus Martius accusé d’avoir assassiné le roi son beau-pere. Sous les premiers rois de France, Clotaire fit une loi, pour qu’un accusé ne pût être condamné sans être oui; ce qui prouve une pratique contraire dans quelque cas particulier, ou chez quelque peuple barbare. Ce fut Charondas qui introduisit les jugemens contre les faux témoignages. Quand l’innocence des citoyens n’est pas assurée, la liberté ne l’est pas non plus. Notes: Politique, liv. II. Tarquinius Priscus. Voyez Denys d’Halicarnasse, liv. IV. De l’an 560. Aristote, Politiq. liv. II. ch. XII. Il donna ses lois à Thurium, dans la quatre-vingt-quatrieme olympiade.",
+      "id": "EDL-17.11",
+      "indonesian": "Undang-undang pidana tidak disempurnakan sekaligus. Bahkan di tempat-tempat kebebasan paling dicari, kebebasan tidak selalu ditemukan. Aristoteles mengatakan kepada kita bahwa di Cumae, kerabat penuduh dapat menjadi saksi. Di bawah raja-raja Roma, undang-undang begitu tidak sempurna sehingga Servius Tullius menjatuhkan hukuman terhadap anak-anak Ancus Martius yang dituduh membunuh raja, mertuanya. Di bawah raja-raja pertama Prancis, Clotaire membuat undang-undang agar tertuduh tidak dapat dihukum tanpa didengar; hal itu membuktikan praktik berlawanan dalam kasus khusus tertentu, atau pada bangsa barbar tertentu. Charondas-lah yang memperkenalkan pengadilan terhadap kesaksian palsu. Ketika ketidakbersalahan warga tidak terjamin, kebebasan juga tidak terjamin. Catatan: Politik, buku II. Tarquinius Priscus. Lihat Dionysios dari Halikarnassos, buku IV. Dari tahun 560. Aristoteles, Politik, buku II, bab XII. Ia memberi undang-undangnya kepada Thurii, pada Olimpiade kedelapan puluh empat.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les connoissances que l’on a acquises dans quelque pays, & que l’on acquerra dans d’autres, sur les regles les plus sures que l’on puisse tenir dans les jugemens criminels, intéressent le genre humain plus qu’aucune chose qu’il y ait au monde.",
+      "french": "Les connoissances que l’on a acquises dans quelque pays, & que l’on acquerra dans d’autres, sur les regles les plus sures que l’on puisse tenir dans les jugemens criminels, intéressent le genre humain plus qu’aucune chose qu’il y ait au monde.",
+      "id": "EDL-17.12",
+      "indonesian": "Pengetahuan yang telah diperoleh di negeri tertentu, dan yang akan diperoleh di negeri lain, tentang aturan paling pasti yang dapat dipegang dalam pengadilan pidana, menyangkut umat manusia lebih daripada hal apa pun di dunia.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Ce n’est que sur la pratique de ces connoissances, que la liberté peut être fondée; & dans un état qui auroit là-dessus les meilleures lois possibles, un homme à qui on feroit son procès, & qui devroit être pendu le lendemain, seroit plus libre qu’un bacha ne l’est en Turquie.",
+      "french": "Ce n’est que sur la pratique de ces connoissances, que la liberté peut être fondée; & dans un état qui auroit là-dessus les meilleures lois possibles, un homme à qui on feroit son procès, & qui devroit être pendu le lendemain, seroit plus libre qu’un bacha ne l’est en Turquie.",
+      "id": "EDL-17.13",
+      "indonesian": "Hanya atas praktik pengetahuan inilah kebebasan dapat didirikan; dan dalam negara yang dalam hal ini mempunyai undang-undang terbaik yang mungkin, seseorang yang diadili dan harus digantung keesokan harinya akan lebih bebas daripada seorang pasya di Turki.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE III. — Continuation du même sujet.",
+      "french": "CHAPITRE III. — Continuation du même sujet.",
+      "id": "EDL-17.14",
+      "indonesian": "BAB III. — Kelanjutan pokok yang sama.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les lois qui font périr un homme sur la déposition d’un seul témoin, sont fatales à la liberté. La raison en exige deux; parce qu’un témoin qui affirme, & un accusé qui nie, font un partage; & il faut un tiers pour le vider.",
+      "french": "Les lois qui font périr un homme sur la déposition d’un seul témoin, sont fatales à la liberté. La raison en exige deux; parce qu’un témoin qui affirme, & un accusé qui nie, font un partage; & il faut un tiers pour le vider.",
+      "id": "EDL-17.15",
+      "indonesian": "Undang-undang yang membuat seseorang mati berdasarkan keterangan satu saksi saja mencelakakan kebebasan. Akal menuntut dua saksi; karena saksi yang menegaskan dan tertuduh yang menyangkal membuat kedudukan seimbang; dan diperlukan pihak ketiga untuk memutuskannya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les Grecs & les Romains exigeoient une voix de plus pour condamner. Nos lois Françoises en demandent deux. Les Grecs prétendoient que leur usage avoit été établi par les dieux; mais c’est le nôtre. Notes: Voyez Aristide, orat. in Minervam. Denys d’Halicarnasse, sur le jugement de Coriolan, liv. VII. Minerva calculus.",
+      "french": "Les Grecs & les Romains exigeoient une voix de plus pour condamner. Nos lois Françoises en demandent deux. Les Grecs prétendoient que leur usage avoit été établi par les dieux; mais c’est le nôtre. Notes: Voyez Aristide, orat. in Minervam. Denys d’Halicarnasse, sur le jugement de Coriolan, liv. VII. Minerva calculus.",
+      "id": "EDL-17.16",
+      "indonesian": "Orang Yunani dan Romawi menuntut satu suara lebih untuk menghukum. Undang-undang Prancis kita menuntut dua suara lebih. Orang Yunani berpendapat kebiasaan mereka telah ditetapkan para dewa; tetapi kebiasaan kitalah yang demikian. Catatan: Lihat Aristides, orat. in Minervam. Dionysios dari Halikarnassos, tentang pengadilan Coriolanus, buku VII. Minerva calculus.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE IV. — Que la liberté est favorisée par la nature des peines, & leur proportion.",
+      "french": "CHAPITRE IV. — Que la liberté est favorisée par la nature des peines, & leur proportion.",
+      "id": "EDL-17.17",
+      "indonesian": "BAB IV. — Bahwa kebebasan diuntungkan oleh hakikat hukuman dan perbandingannya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "C’est le triomphe de la liberté, lorsque les lois criminelles tirent chaque peine de la nature particuliere du crime. Tout l’arbitraire cesse; la peine ne descend point du caprice du législateur, mais de la nature de la chose; & ce n’est point l’homme qui fait violence à l’homme.",
+      "french": "C’est le triomphe de la liberté, lorsque les lois criminelles tirent chaque peine de la nature particuliere du crime. Tout l’arbitraire cesse; la peine ne descend point du caprice du législateur, mais de la nature de la chose; & ce n’est point l’homme qui fait violence à l’homme.",
+      "id": "EDL-17.18",
+      "indonesian": "Itulah kemenangan kebebasan, ketika undang-undang pidana mengambil setiap hukuman dari hakikat khusus kejahatan. Segala kesewenang-wenangan berhenti; hukuman tidak turun dari kehendak sesaat pembuat undang-undang, melainkan dari hakikat hal itu; dan bukan manusia yang melakukan kekerasan terhadap manusia.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Il y a quatre sortes de crimes. Ceux de la premiere espece choquent la religion; ceux de la seconde, les mœurs; ceux de la troisieme, la tranquillité; ceux de la quatrieme, la sureté des citoyens. Les peines, que l’on inflige, doivent dériver de la nature de chacune de ces especes.",
+      "french": "Il y a quatre sortes de crimes. Ceux de la premiere espece choquent la religion; ceux de la seconde, les mœurs; ceux de la troisieme, la tranquillité; ceux de la quatrieme, la sureté des citoyens. Les peines, que l’on inflige, doivent dériver de la nature de chacune de ces especes.",
+      "id": "EDL-17.19",
+      "indonesian": "Ada empat jenis kejahatan. Jenis pertama menyinggung agama; jenis kedua, adat; jenis ketiga, ketenteraman; jenis keempat, keamanan warga. Hukuman yang dijatuhkan harus berasal dari hakikat masing-masing jenis ini.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Je ne mets dans la classe des crimes qui intéressent la religion, que ceux qui l’attaquent directement, comme sont tous les sacrileges simples. Car les crimes qui en troublent l’exercice, sont de la nature de ceux qui choquent la tranquillité des citoyens ou leur sureté, & doivent être renvoyés à ces classes.",
+      "french": "Je ne mets dans la classe des crimes qui intéressent la religion, que ceux qui l’attaquent directement, comme sont tous les sacrileges simples. Car les crimes qui en troublent l’exercice, sont de la nature de ceux qui choquent la tranquillité des citoyens ou leur sureté, & doivent être renvoyés à ces classes.",
+      "id": "EDL-17.20",
+      "indonesian": "Aku hanya memasukkan ke dalam golongan kejahatan yang menyangkut agama kejahatan yang menyerangnya secara langsung, seperti semua penodaan suci sederhana. Sebab kejahatan yang mengganggu pelaksanaannya termasuk hakikat kejahatan yang menyinggung ketenteraman warga atau keamanan mereka, dan harus dikembalikan ke golongan-golongan itu.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Pour que la peine des sacrileges simples soit tirée de la nature de la chose, elle doit consister dans la privation de tous les avantages que donne la religion; l’expulsion hors des temples; la privation de la société des fidelles, pour un temps ou pour toujours; la fuite de leur présence, les exécrations, les détestations, les conjurations. Note: Saint Louis fit des lois si outrées contre ceux qui juroient, que le pape se crut obligé de l’en avertir. Ce prince modéra son zele, & adoucit ses lois. Voyez ces ordonnances.",
+      "french": "Pour que la peine des sacrileges simples soit tirée de la nature de la chose, elle doit consister dans la privation de tous les avantages que donne la religion; l’expulsion hors des temples; la privation de la société des fidelles, pour un temps ou pour toujours; la fuite de leur présence, les exécrations, les détestations, les conjurations. Note: Saint Louis fit des lois si outrées contre ceux qui juroient, que le pape se crut obligé de l’en avertir. Ce prince modéra son zele, & adoucit ses lois. Voyez ces ordonnances.",
+      "id": "EDL-17.21",
+      "indonesian": "Agar hukuman penodaan suci sederhana diambil dari hakikat hal itu, hukuman harus terdiri atas pencabutan semua keuntungan yang diberikan agama; pengusiran dari kuil; pencabutan persekutuan orang beriman, untuk sementara atau selamanya; pelarian dari kehadiran mereka, kutukan, kejijikan, dan sumpah pengusiran. Catatan: Santo Louis membuat undang-undang begitu berlebihan terhadap orang yang bersumpah serapah sehingga paus merasa wajib memperingatkannya. Pangeran ini melunakkan semangatnya dan meringankan undang-undangnya. Lihat ketetapan-ketetapan itu.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Dans les choses qui troublent la tranquillité & la sureté de l’état, les actions cachées sont du ressort de la justice humaine. Mais, dans celles qui blessent la divinité, là où il n’y a point d’action publique, il n’y a point de matiere de crime: tout s’y passe entre l’homme & Dieu, qui fait la mesure & le temps de ses vengeances. Que si, confondant les choses, le magistrat recherche aussi le sacrilege caché, il porte une inquisition sur un genre d’action où elle n’est point nécessaire: il détruit la liberté des citoyens, en armant contr’eux le zele des consciences timides, & celui des consciences hardies.",
+      "french": "Dans les choses qui troublent la tranquillité & la sureté de l’état, les actions cachées sont du ressort de la justice humaine. Mais, dans celles qui blessent la divinité, là où il n’y a point d’action publique, il n’y a point de matiere de crime: tout s’y passe entre l’homme & Dieu, qui fait la mesure & le temps de ses vengeances. Que si, confondant les choses, le magistrat recherche aussi le sacrilege caché, il porte une inquisition sur un genre d’action où elle n’est point nécessaire: il détruit la liberté des citoyens, en armant contr’eux le zele des consciences timides, & celui des consciences hardies.",
+      "id": "EDL-17.22",
+      "indonesian": "Dalam hal-hal yang mengganggu ketenteraman dan keamanan negara, perbuatan tersembunyi termasuk wewenang keadilan manusia. Tetapi, dalam hal-hal yang melukai ketuhanan, di tempat tidak ada perbuatan publik, tidak ada bahan kejahatan: semuanya berlangsung antara manusia dan Allah, yang menetapkan ukuran dan waktu pembalasan-Nya. Jika, dengan mencampuradukkan hal-hal, magistrat juga menyelidiki penodaan suci tersembunyi, ia membawa inkuisisi ke dalam jenis perbuatan yang tidak memerlukannya: ia menghancurkan kebebasan warga, dengan mempersenjatai melawan mereka semangat hati nurani yang penakut dan semangat hati nurani yang berani.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Le mal est venu de cette idée, qu’il faut venger la divinité. Mais il faut faire honorer la divinité, & ne la venger jamais. En effet, si l’on se conduisoit par cette derniere idée, quelle seroit la fin des supplices? Si les lois des hommes ont à venger un être infini, elles se régleront sur son infinité, & non pas sur les foiblesses, sur les ignorances, sur les caprices de la nature humaine.",
+      "french": "Le mal est venu de cette idée, qu’il faut venger la divinité. Mais il faut faire honorer la divinité, & ne la venger jamais. En effet, si l’on se conduisoit par cette derniere idée, quelle seroit la fin des supplices? Si les lois des hommes ont à venger un être infini, elles se régleront sur son infinité, & non pas sur les foiblesses, sur les ignorances, sur les caprices de la nature humaine.",
+      "id": "EDL-17.23",
+      "indonesian": "Keburukan berasal dari gagasan ini, bahwa ketuhanan harus dibalas. Tetapi ketuhanan harus dibuat dihormati, dan tidak pernah dibalas. Memang, jika orang bertindak menurut gagasan terakhir ini, apa akhir hukuman siksaan? Jika undang-undang manusia harus membalas wujud tak berhingga, undang-undang itu akan mengatur diri menurut ketakberhinggaan-Nya, bukan menurut kelemahan, kebodohan, dan kehendak sesaat hakikat manusia.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Un historien de Provence rapporte un fait qui nous peint très-bien ce que peut produire sur des esprits foibles cette idée de venger la divinité. Un Juif, accusé d’avoir blasphémé contre la sainte Vierge, fut condamné à être écorché. Des chevaliers masqués, le couteau à la main, monterent sur l’échafaud, & en chasserent l’exécuteur, pour venger eux-mêmes l’honneur de la sainte Vierge… Je ne veux point prévenir les réflexions du lecteur. Note: Le pere Bougerel.",
+      "french": "Un historien de Provence rapporte un fait qui nous peint très-bien ce que peut produire sur des esprits foibles cette idée de venger la divinité. Un Juif, accusé d’avoir blasphémé contre la sainte Vierge, fut condamné à être écorché. Des chevaliers masqués, le couteau à la main, monterent sur l’échafaud, & en chasserent l’exécuteur, pour venger eux-mêmes l’honneur de la sainte Vierge… Je ne veux point prévenir les réflexions du lecteur. Note: Le pere Bougerel.",
+      "id": "EDL-17.24",
+      "indonesian": "Seorang sejarawan Provence melaporkan peristiwa yang menggambarkan dengan sangat baik kepada kita apa yang dapat dihasilkan gagasan membalas ketuhanan ini pada jiwa yang lemah. Seorang Yahudi, yang dituduh menghujat Perawan suci, dihukum dikuliti. Ksatria bertopeng, dengan pisau di tangan, naik ke panggung hukuman dan mengusir algojo dari sana, untuk membalas sendiri kehormatan Perawan suci… Aku tidak ingin mendahului renungan pembaca. Catatan: Pastor Bougerel.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "La seconde classe, est des crimes qui sont contre les mœurs. Telles sont la violation de la continence publique ou particuliere: c’est-à-dire, de la police sur la maniere dont on doit jouir des plaisirs attachés à l’usage des sens & à l’union des corps. Les peines de ces crimes doivent encore être tirées de la nature de la chose: la privation des avantages que la société a attachés à la pureté des mœurs, les amendes, la honte, la contrainte de se cacher, l’infamie publique, l’expulsion hors de la ville & de la société; enfin toutes les peines qui sont de la juridiction correctionnelle suffisent pour réprimer la témérité des deux sexes. En effet, ces choses sont moins fondées sur la méchanceté, que sur l’oubli ou le mépris de soi-même.",
+      "french": "La seconde classe, est des crimes qui sont contre les mœurs. Telles sont la violation de la continence publique ou particuliere: c’est-à-dire, de la police sur la maniere dont on doit jouir des plaisirs attachés à l’usage des sens & à l’union des corps. Les peines de ces crimes doivent encore être tirées de la nature de la chose: la privation des avantages que la société a attachés à la pureté des mœurs, les amendes, la honte, la contrainte de se cacher, l’infamie publique, l’expulsion hors de la ville & de la société; enfin toutes les peines qui sont de la juridiction correctionnelle suffisent pour réprimer la témérité des deux sexes. En effet, ces choses sont moins fondées sur la méchanceté, que sur l’oubli ou le mépris de soi-même.",
+      "id": "EDL-17.25",
+      "indonesian": "Golongan kedua adalah kejahatan yang melawan adat. Demikianlah pelanggaran kesucian publik atau perseorangan: yaitu, ketertiban tentang cara orang harus menikmati kenikmatan yang melekat pada penggunaan indra dan persatuan tubuh. Hukuman kejahatan ini juga harus diambil dari hakikat hal itu: pencabutan keuntungan yang dilekatkan masyarakat pada kemurnian adat, denda, rasa malu, paksaan bersembunyi, kehinaan publik, pengusiran dari kota dan masyarakat; akhirnya semua hukuman yang termasuk yurisdiksi perbaikan cukup untuk menekan keberanian sembrono kedua jenis kelamin. Memang, hal-hal ini kurang didasarkan pada kejahatan daripada pada kelupaan atau penghinaan terhadap diri sendiri.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Il n’est ici question que des crimes qui intéressent uniquement les mœurs, non de ceux qui choquent aussi la sureté publique, tels que l’enlevement & le viol, qui sont de la quatrieme espèce.",
+      "french": "Il n’est ici question que des crimes qui intéressent uniquement les mœurs, non de ceux qui choquent aussi la sureté publique, tels que l’enlevement & le viol, qui sont de la quatrieme espèce.",
+      "id": "EDL-17.26",
+      "indonesian": "Di sini hanya dibicarakan kejahatan yang semata-mata menyangkut adat, bukan kejahatan yang juga menyinggung keamanan publik, seperti penculikan dan pemerkosaan, yang termasuk jenis keempat.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les crimes de la troisieme classe, sont ceux qui choquent la tranquillité des citoyens: Et les peines en doivent être tirées de la nature de la chose, & se rapporter à cette tranquillité, comme la privation, l’exil, les corrections, & autres peines qui ramenent les esprits inquiets, & les font rentrer dans l’ordre établi.",
+      "french": "Les crimes de la troisieme classe, sont ceux qui choquent la tranquillité des citoyens: Et les peines en doivent être tirées de la nature de la chose, & se rapporter à cette tranquillité, comme la privation, l’exil, les corrections, & autres peines qui ramenent les esprits inquiets, & les font rentrer dans l’ordre établi.",
+      "id": "EDL-17.27",
+      "indonesian": "Kejahatan golongan ketiga adalah kejahatan yang menyinggung ketenteraman warga: dan hukumannya harus diambil dari hakikat hal itu dan berkaitan dengan ketenteraman ini, seperti pencabutan, pengasingan, perbaikan, dan hukuman lain yang mengembalikan jiwa yang gelisah dan membuatnya masuk kembali ke dalam ketertiban yang telah ditetapkan.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Je restreins les crimes contre la tranquillité, aux choses qui contiennent une simple lésion de police: car celles qui, troublant la tranquillité, attaquent en même temps la sureté, doivent être mises dans la quatrieme classe.",
+      "french": "Je restreins les crimes contre la tranquillité, aux choses qui contiennent une simple lésion de police: car celles qui, troublant la tranquillité, attaquent en même temps la sureté, doivent être mises dans la quatrieme classe.",
+      "id": "EDL-17.28",
+      "indonesian": "Aku membatasi kejahatan terhadap ketenteraman pada hal-hal yang mengandung pelanggaran ketertiban sederhana: sebab hal-hal yang, sambil mengganggu ketenteraman, pada saat yang sama menyerang keamanan, harus dimasukkan ke dalam golongan keempat.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les peines de ces derniers crimes, sont ce qu’on appelle des supplices. C’est une espece de talion, qui fait que la société refuse la sureté à un citoyen qui en a privé, ou qui a voulu en priver un autre. Cette peine est tirée de la nature de la chose, puisée dans la raison, & dans les sources du bien & du mal. Un citoyen mérite la mort, lorsqu’il a violé la sureté au point qu’il a ôté la vie, ou qu’il a entrepris de l’ôter. Cette peine de mort est comme le remede de la société malade. Lorsqu’on viole la sureté à l’égard des biens, il peut y avoir des raisons pour que la peine soit capitale: mais il vaudroit peut-être mieux, & il seroit plus de la nature, que la peine des crimes contre la sureté des biens, fût punie par la perte des biens; & cela devroit être ainsi, si les fortunes étoient communes ou égales. Mais, comme ce sont ceux qui n’ont point de biens qui attaquent plus volontiers celui des autres, il a fallu que la peine corporelle suppléât à la pécuniaire.",
+      "french": "Les peines de ces derniers crimes, sont ce qu’on appelle des supplices. C’est une espece de talion, qui fait que la société refuse la sureté à un citoyen qui en a privé, ou qui a voulu en priver un autre. Cette peine est tirée de la nature de la chose, puisée dans la raison, & dans les sources du bien & du mal. Un citoyen mérite la mort, lorsqu’il a violé la sureté au point qu’il a ôté la vie, ou qu’il a entrepris de l’ôter. Cette peine de mort est comme le remede de la société malade. Lorsqu’on viole la sureté à l’égard des biens, il peut y avoir des raisons pour que la peine soit capitale: mais il vaudroit peut-être mieux, & il seroit plus de la nature, que la peine des crimes contre la sureté des biens, fût punie par la perte des biens; & cela devroit être ainsi, si les fortunes étoient communes ou égales. Mais, comme ce sont ceux qui n’ont point de biens qui attaquent plus volontiers celui des autres, il a fallu que la peine corporelle suppléât à la pécuniaire.",
+      "id": "EDL-17.29",
+      "indonesian": "Hukuman kejahatan terakhir ini adalah apa yang disebut hukuman siksaan. Itu adalah semacam talion, yang membuat masyarakat menolak keamanan bagi warga yang telah mencabutnya, atau ingin mencabutnya, dari orang lain. Hukuman ini diambil dari hakikat hal itu, digali dari akal dan dari sumber kebaikan dan keburukan. Seorang warga layak mati ketika ia melanggar keamanan sampai menghilangkan nyawa, atau berusaha menghilangkannya. Hukuman mati ini seperti obat masyarakat yang sakit. Ketika keamanan berkenaan dengan harta dilanggar, dapat ada alasan agar hukumannya hukuman mati: tetapi mungkin lebih baik, dan lebih sesuai hakikat, hukuman kejahatan terhadap keamanan harta dihukum dengan kehilangan harta; dan demikianlah seharusnya, jika kekayaan bersifat bersama atau setara. Tetapi, karena orang yang tidak mempunyai harta-lah yang lebih suka menyerang harta orang lain, hukuman badan harus menggantikan hukuman uang.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Tout ce que je dis est puisé dans la nature; & est très-favorable à la liberté du citoyen.",
+      "french": "Tout ce que je dis est puisé dans la nature; & est très-favorable à la liberté du citoyen.",
+      "id": "EDL-17.30",
+      "indonesian": "Semua yang kukatakan digali dari hakikat; dan sangat menguntungkan kebebasan warga.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE V. — De certaines accusations qui ont particuliérement besoin de modération & de prudence.",
+      "french": "CHAPITRE V. — De certaines accusations qui ont particuliérement besoin de modération & de prudence.",
+      "id": "EDL-17.31",
+      "indonesian": "BAB V. — Tentang tuduhan tertentu yang terutama membutuhkan kesederhanaan dan kehati-hatian.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Maxime importante: il faut être très-circonspect dans la poursuite de la magie & de l’hérésie. L’accusation de ces deux crimes peut extrêmement choquer la liberté, & être la source d’une infinité de tyrannies, si le législateur ne sait la borner. Car, comme elle ne porte pas directement sur les actions d’un citoyen, mais plutôt sur l’idée que l’on s’est faite de son caractere, elle devient dangereuse à proportion de l’ignorance du peuple; & pour lors un citoyen est toujours en danger, parce que la meilleure conduite du monde, la morale la plus pure, la pratique de tous les devoirs, ne sont pas des garants contre les soupçons de ces crimes.",
+      "french": "Maxime importante: il faut être très-circonspect dans la poursuite de la magie & de l’hérésie. L’accusation de ces deux crimes peut extrêmement choquer la liberté, & être la source d’une infinité de tyrannies, si le législateur ne sait la borner. Car, comme elle ne porte pas directement sur les actions d’un citoyen, mais plutôt sur l’idée que l’on s’est faite de son caractere, elle devient dangereuse à proportion de l’ignorance du peuple; & pour lors un citoyen est toujours en danger, parce que la meilleure conduite du monde, la morale la plus pure, la pratique de tous les devoirs, ne sont pas des garants contre les soupçons de ces crimes.",
+      "id": "EDL-17.32",
+      "indonesian": "Kaedah penting: orang harus sangat berhati-hati dalam penuntutan sihir dan bidah. Tuduhan kedua kejahatan ini dapat sangat menyinggung kebebasan dan menjadi sumber tirani tak berhingga, jika pembuat undang-undang tidak tahu membatasinya. Sebab, karena tuduhan itu tidak langsung menyangkut perbuatan warga, melainkan gagasan yang dibuat orang tentang wataknya, tuduhan itu menjadi berbahaya sebanding dengan kebodohan rakyat; dan pada saat itu warga selalu dalam bahaya, karena tingkah laku terbaik di dunia, moral paling murni, dan pelaksanaan semua kewajiban bukanlah jaminan melawan kecurigaan kejahatan ini.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Sous Manuel Comnene, le protestator fut accusé d’avoir conspiré contre l’empereur, & de s’être servi pour cela de certains secrets qui rendent les hommes invisibles. Il est dit dans la vie de cet empereur que l’on surprit Aaron lisant un livre de Salomon, dont la lecture faisoit paraître des légions de démons. Or en supposant dans la magie une puissance qui arme l’enfer, & en partant de-là, on regarde celui que l’on appelle un magicien, comme l’homme du monde le plus propre à troubler & à renverser la société, & l’on est porté à le punir sans mesure. Notes: Nicetas, vie de Manuel Comnene, liv. IV. Ibid.",
+      "french": "Sous Manuel Comnene, le protestator fut accusé d’avoir conspiré contre l’empereur, & de s’être servi pour cela de certains secrets qui rendent les hommes invisibles. Il est dit dans la vie de cet empereur que l’on surprit Aaron lisant un livre de Salomon, dont la lecture faisoit paraître des légions de démons. Or en supposant dans la magie une puissance qui arme l’enfer, & en partant de-là, on regarde celui que l’on appelle un magicien, comme l’homme du monde le plus propre à troubler & à renverser la société, & l’on est porté à le punir sans mesure. Notes: Nicetas, vie de Manuel Comnene, liv. IV. Ibid.",
+      "id": "EDL-17.33",
+      "indonesian": "Di bawah Manuel Komnenos, sang protestator dituduh bersekongkol melawan kaisar dan untuk itu menggunakan rahasia tertentu yang membuat manusia tak terlihat. Dalam riwayat kaisar ini dikatakan Aaron tertangkap membaca kitab Salomo, yang pembacaannya membuat legiun setan muncul. Namun, dengan mengandaikan dalam sihir kekuasaan yang mempersenjatai neraka, dan berangkat dari situ, orang memandang orang yang disebut penyihir sebagai manusia di dunia yang paling mampu mengganggu dan menggulingkan masyarakat, dan orang terdorong menghukumnya tanpa ukuran. Catatan: Niketas, riwayat Manuel Komnenos, buku IV. Ibid.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "L’indignation croît, lorsque l’on met dans la magie le pouvoir de détruire la religion. L’histoire de Constantinople nous apprend, que sur une révélation qu’avoit eue un évêque, qu’un miracle avoit cessé à cause de la magie d’un particulier, lui & son fils furent condamnés à mort. De combien de choses prodigieuses ce crime ne dépendoit-il pas? Qu’il ne soit pas rare qu’il y ait des révélations; que l’évêque en ait eu une; qu’elle fût véritable; qu’il y eût un miracle; que ce miracle eût cessé; qu’il y eût de la magie; que la magie pût renverser la religion; que ce particulier fût magicien; qu’il eût fait enfin cet acte de magie. Note: Histoire de l’empereur Maurice, par Théophylacte, chap. XI.",
+      "french": "L’indignation croît, lorsque l’on met dans la magie le pouvoir de détruire la religion. L’histoire de Constantinople nous apprend, que sur une révélation qu’avoit eue un évêque, qu’un miracle avoit cessé à cause de la magie d’un particulier, lui & son fils furent condamnés à mort. De combien de choses prodigieuses ce crime ne dépendoit-il pas? Qu’il ne soit pas rare qu’il y ait des révélations; que l’évêque en ait eu une; qu’elle fût véritable; qu’il y eût un miracle; que ce miracle eût cessé; qu’il y eût de la magie; que la magie pût renverser la religion; que ce particulier fût magicien; qu’il eût fait enfin cet acte de magie. Note: Histoire de l’empereur Maurice, par Théophylacte, chap. XI.",
+      "id": "EDL-17.34",
+      "indonesian": "Kemarahan bertambah ketika orang meletakkan dalam sihir kekuasaan menghancurkan agama. Sejarah Konstantinopel mengajarkan kepada kita bahwa, berdasarkan wahyu yang diterima seorang uskup bahwa mukjizat telah berhenti karena sihir seorang pribadi, orang itu dan anaknya dihukum mati. Pada berapa banyak hal ajaib kejahatan ini bergantung? Bahwa wahyu tidak jarang terjadi; bahwa uskup menerima satu wahyu; bahwa wahyu itu benar; bahwa ada mukjizat; bahwa mukjizat itu telah berhenti; bahwa ada sihir; bahwa sihir dapat menggulingkan agama; bahwa pribadi itu penyihir; bahwa akhirnya ia melakukan perbuatan sihir ini. Catatan: Sejarah Kaisar Maurikios, oleh Theophylaktos, bab XI.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "L’empereur Théodore Lascaris attribuoit la maladie à la magie. Ceux qui en étoient accusés n’avoient d’autre ressource que de manier un fer chaud sans se brûler. Il auroit été bon chez les Grecs d’être magicien, pour se justifier de la magie. Tel étoit l’excès de leur idiotisme, qu’au crime du monde le plus incertain, ils joignoient les preuves les plus incertaines.",
+      "french": "L’empereur Théodore Lascaris attribuoit la maladie à la magie. Ceux qui en étoient accusés n’avoient d’autre ressource que de manier un fer chaud sans se brûler. Il auroit été bon chez les Grecs d’être magicien, pour se justifier de la magie. Tel étoit l’excès de leur idiotisme, qu’au crime du monde le plus incertain, ils joignoient les preuves les plus incertaines.",
+      "id": "EDL-17.35",
+      "indonesian": "Kaisar Theodoros Laskaris mengaitkan penyakit dengan sihir. Orang yang dituduh melakukannya tidak mempunyai jalan lain selain memegang besi panas tanpa terbakar. Di kalangan orang Yunani, menjadi penyihir akan berguna untuk membenarkan diri dari sihir. Begitu berlebihan kebodohan mereka sehingga pada kejahatan paling tidak pasti di dunia mereka menambahkan bukti paling tidak pasti.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Sous le regne de Philippe-le-Long, les Juifs furent chassés de France, accusés d’avoir empoisonné les fontaines par le moyen des lépreux. Cette absurde accusation doit bien faire douter de toutes celles qui sont fondées sur la haine publique.",
+      "french": "Sous le regne de Philippe-le-Long, les Juifs furent chassés de France, accusés d’avoir empoisonné les fontaines par le moyen des lépreux. Cette absurde accusation doit bien faire douter de toutes celles qui sont fondées sur la haine publique.",
+      "id": "EDL-17.36",
+      "indonesian": "Di bawah pemerintahan Philippe yang Panjang, orang Yahudi diusir dari Prancis, dituduh meracuni mata air melalui orang kusta. Tuduhan absurd ini harus membuat orang meragukan semua tuduhan yang didasarkan pada kebencian publik.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Je n’ai point dit ici qu’il ne falloit point punir l’hérésie; je dis qu’il faut être très-circonspect à la punir.",
+      "french": "Je n’ai point dit ici qu’il ne falloit point punir l’hérésie; je dis qu’il faut être très-circonspect à la punir.",
+      "id": "EDL-17.37",
+      "indonesian": "Aku tidak mengatakan di sini bahwa bidah tidak boleh dihukum; aku mengatakan orang harus sangat berhati-hati menghukumnya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VI. — Du crime contre nature.",
+      "french": "CHAPITRE VI. — Du crime contre nature.",
+      "id": "EDL-17.38",
+      "indonesian": "BAB VI. — Tentang kejahatan melawan hakikat.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "À Dieu ne plaise que je veuille diminuer l’horreur que l’on a pour un crime que la religion, la morale & la politique condamnent tour à tour. Il faudroit le proscrire, quand il ne feroit que donner à un sexe les foiblesses de l’autre; & préparer à une vieillesse infame, par une jeunesse honteuse. Ce que j’en dirai lui laissera toutes les flétrissures, & ne portera que contre la tyrannie qui peut abuser de l’horreur même que l’on en doit avoir.",
+      "french": "À Dieu ne plaise que je veuille diminuer l’horreur que l’on a pour un crime que la religion, la morale & la politique condamnent tour à tour. Il faudroit le proscrire, quand il ne feroit que donner à un sexe les foiblesses de l’autre; & préparer à une vieillesse infame, par une jeunesse honteuse. Ce que j’en dirai lui laissera toutes les flétrissures, & ne portera que contre la tyrannie qui peut abuser de l’horreur même que l’on en doit avoir.",
+      "id": "EDL-17.39",
+      "indonesian": "Semoga Allah tidak menghendaki aku ingin mengurangi kengerian orang terhadap kejahatan yang dikutuk agama, moral, dan politik bergantian. Kejahatan itu harus dilarang, andaipun ia hanya memberi satu jenis kelamin kelemahan jenis kelamin lain; dan menyiapkan masa tua yang hina melalui masa muda yang memalukan. Apa yang akan kukatakan tentangnya akan membiarkan semua cap buruk padanya, dan hanya akan melawan tirani yang dapat menyalahgunakan kengerian itu sendiri yang harus dimiliki orang terhadapnya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Comme la nature de ce crime est d’être caché, il est souvent arrivé que des législateurs l’ont puni sur la déposition d’un enfant. C’étoit ouvrir une porte bien large à la calomnie. « Justinien, dit Procope, publia une loi contre ce crime; il fit rechercher ceux qui en étoient coupables, non-seulement depuis la loi, mais avant. La déposition d’un témoin, quelquefois d’un enfant, quelquefois d’un esclave, suffisoit; sur-tout contre les riches, & contre ceux qui étoient de la faction des verds ». Note: Histoire secrete.",
+      "french": "Comme la nature de ce crime est d’être caché, il est souvent arrivé que des législateurs l’ont puni sur la déposition d’un enfant. C’étoit ouvrir une porte bien large à la calomnie. « Justinien, dit Procope, publia une loi contre ce crime; il fit rechercher ceux qui en étoient coupables, non-seulement depuis la loi, mais avant. La déposition d’un témoin, quelquefois d’un enfant, quelquefois d’un esclave, suffisoit; sur-tout contre les riches, & contre ceux qui étoient de la faction des verds ». Note: Histoire secrete.",
+      "id": "EDL-17.40",
+      "indonesian": "Karena hakikat kejahatan ini adalah tersembunyi, sering terjadi pembuat undang-undang menghukumnya berdasarkan keterangan anak. Itu membuka pintu yang sangat lebar bagi fitnah. «Yustinianus, kata Prokopios, mengumumkan undang-undang melawan kejahatan ini; ia membuat orang yang bersalah dicari, bukan hanya sejak undang-undang itu, tetapi sebelumnya. Keterangan seorang saksi, kadang anak, kadang budak, cukup; terutama melawan orang kaya dan melawan mereka yang termasuk faksi hijau.» Catatan: Sejarah Rahasia.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Il est singulier que parmi nous trois crimes, la magie, l’hérésie & le crime contre nature; dont on pourroit prouver du premier qu’il n’existe pas; du second, qu’il est susceptible d’une infinité de distinctions, interprétations, limitations; du troisieme, qu’il est très-souvent obscur, aient été tous trois punis de la peine du feu.",
+      "french": "Il est singulier que parmi nous trois crimes, la magie, l’hérésie & le crime contre nature; dont on pourroit prouver du premier qu’il n’existe pas; du second, qu’il est susceptible d’une infinité de distinctions, interprétations, limitations; du troisieme, qu’il est très-souvent obscur, aient été tous trois punis de la peine du feu.",
+      "id": "EDL-17.41",
+      "indonesian": "Aneh bahwa di kalangan kita tiga kejahatan, sihir, bidah, dan kejahatan melawan hakikat — yang pertama dapat dibuktikan tidak ada; yang kedua dapat menerima pembedaan, penafsiran, dan pembatasan tak berhingga; yang ketiga sangat sering kabur — ketiganya telah dihukum dengan hukuman api.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Je dirai bien que le crime contre nature ne fera jamais dans une société de grands progrès, si le peuple ne s’y trouve porté d’ailleurs par quelque coutume, comme chez les Grecs, où les jeunes gens faisoient tous leurs exercices nuds; comme chez nous, où l’éducation domestique est hors d’usage; comme chez les Asiatiques, où des particuliers ont un grand nombre de femmes qu’ils méprisent, tandis que les autres n’en peuvent avoir. Que l’on ne prépare point ce crime, qu’on le proscrive par une police exacte, comme toutes les violations des mœurs; & l’on verra soudain la nature, ou défendre ses droits, ou les reprendre.",
+      "french": "Je dirai bien que le crime contre nature ne fera jamais dans une société de grands progrès, si le peuple ne s’y trouve porté d’ailleurs par quelque coutume, comme chez les Grecs, où les jeunes gens faisoient tous leurs exercices nuds; comme chez nous, où l’éducation domestique est hors d’usage; comme chez les Asiatiques, où des particuliers ont un grand nombre de femmes qu’ils méprisent, tandis que les autres n’en peuvent avoir. Que l’on ne prépare point ce crime, qu’on le proscrive par une police exacte, comme toutes les violations des mœurs; & l’on verra soudain la nature, ou défendre ses droits, ou les reprendre.",
+      "id": "EDL-17.42",
+      "indonesian": "Aku akan mengatakan bahwa kejahatan melawan hakikat tidak akan pernah membuat kemajuan besar dalam masyarakat jika rakyat tidak terdorong kepadanya oleh kebiasaan tertentu, seperti di kalangan orang Yunani, tempat pemuda melakukan semua latihan mereka telanjang; seperti di kalangan kita, tempat pendidikan rumah tangga tidak lagi dipakai; seperti di kalangan orang Asia, tempat pribadi tertentu mempunyai banyak perempuan yang mereka remehkan, sedangkan orang lain tidak dapat memilikinya. Jangan menyiapkan kejahatan ini, laranglah ia melalui ketertiban yang cermat, seperti semua pelanggaran adat; dan orang akan segera melihat hakikat membela haknya atau mengambilnya kembali.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Douce, aimable, charmante, elle a répandu les plaisirs d’une main libérale; & en nous comblant de délices, elle nous prépare, par des enfans qui nous font, pour ainsi dire, renaître, à des satisfactions plus grandes que ces délices mêmes.",
+      "french": "Douce, aimable, charmante, elle a répandu les plaisirs d’une main libérale; & en nous comblant de délices, elle nous prépare, par des enfans qui nous font, pour ainsi dire, renaître, à des satisfactions plus grandes que ces délices mêmes.",
+      "id": "EDL-17.43",
+      "indonesian": "Lembut, menyenangkan, mempesona, hakikat telah menyebarkan kenikmatan dengan tangan murah hati; dan dengan melimpahi kita kesenangan, ia menyiapkan kita, melalui anak-anak yang membuat kita, dapat dikatakan, lahir kembali, untuk kepuasan yang lebih besar daripada kesenangan itu sendiri.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VII. — Du crime de lese-majesté.",
+      "french": "CHAPITRE VII. — Du crime de lese-majesté.",
+      "id": "EDL-17.44",
+      "indonesian": "BAB VII. — Tentang kejahatan penghinaan majestas.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les lois de la Chine décident, que quiconque manque de respect à l’empereur, doit être puni de mort. Comme elles ne définissent pas ce que c’est que ce manquement de respect, tout peut fournir un prétexte pour ôter la vie à qui l’on veut, & exterminer la famille que l’on veut.",
+      "french": "Les lois de la Chine décident, que quiconque manque de respect à l’empereur, doit être puni de mort. Comme elles ne définissent pas ce que c’est que ce manquement de respect, tout peut fournir un prétexte pour ôter la vie à qui l’on veut, & exterminer la famille que l’on veut.",
+      "id": "EDL-17.45",
+      "indonesian": "Undang-undang Cina memutuskan bahwa siapa pun yang kurang hormat kepada kaisar harus dihukum mati. Karena undang-undang itu tidak menentukan apa kekurangan hormat itu, segala sesuatu dapat memberi dalih untuk menghilangkan nyawa siapa pun yang dikehendaki dan memusnahkan keluarga mana pun yang dikehendaki.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Deux personnes chargées de faire la gazette de la cour, ayant mis dans quelque fait des circonstances qui ne se trouverent pas vraies; on dit que, mentir dans une gazette de la cour, c’étoit manquer de respect à la cour; & on les fit mourir. Un prince du sang ayant mis quelque note par mégarde sur un mémorial signé du pinceau rouge par l’empereur, on décida qu’il avoit manqué de respect à l’empereur; ce qui causa, contre cette famille, une des terribles persécutions dont l’histoire ait jamais parlé. Notes: Le P. du Halde, tome I. p. 43. Lettres du P. Parennin, dans les lettres édif.",
+      "french": "Deux personnes chargées de faire la gazette de la cour, ayant mis dans quelque fait des circonstances qui ne se trouverent pas vraies; on dit que, mentir dans une gazette de la cour, c’étoit manquer de respect à la cour; & on les fit mourir. Un prince du sang ayant mis quelque note par mégarde sur un mémorial signé du pinceau rouge par l’empereur, on décida qu’il avoit manqué de respect à l’empereur; ce qui causa, contre cette famille, une des terribles persécutions dont l’histoire ait jamais parlé. Notes: Le P. du Halde, tome I. p. 43. Lettres du P. Parennin, dans les lettres édif.",
+      "id": "EDL-17.46",
+      "indonesian": "Dua orang yang bertugas membuat warta istana, karena memasukkan ke dalam peristiwa tertentu keadaan yang ternyata tidak benar; dikatakan bahwa berbohong dalam warta istana adalah kurang hormat kepada istana; dan mereka dibuat mati. Seorang pangeran darah, karena tanpa sengaja meletakkan catatan tertentu pada memorial yang ditandatangani kaisar dengan kuas merah, diputuskan telah kurang hormat kepada kaisar; hal itu menimbulkan, terhadap keluarga ini, salah satu penganiayaan mengerikan yang pernah dibicarakan sejarah. Catatan: Pastor du Halde, jilid I, hlm. 43. Surat Pastor Parennin, dalam Lettres édifiantes.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "C’est assez que le crime de lese-majesté soit vague, pour que le gouvernement dégénere en despotisme. Je m’étendrai davantage là-dessus dans le livre de la composition des lois.",
+      "french": "C’est assez que le crime de lese-majesté soit vague, pour que le gouvernement dégénere en despotisme. Je m’étendrai davantage là-dessus dans le livre de la composition des lois.",
+      "id": "EDL-17.47",
+      "indonesian": "Cukuplah kejahatan penghinaan majestas bersifat kabur agar pemerintahan merosot menjadi despotisme. Aku akan memperpanjang pembicaraan tentang hal itu dalam buku tentang penyusunan undang-undang.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VIII. — De la mauvaise application du nom de crime de sacrilege & de lese-majesté.",
+      "french": "CHAPITRE VIII. — De la mauvaise application du nom de crime de sacrilege & de lese-majesté.",
+      "id": "EDL-17.48",
+      "indonesian": "BAB VIII. — Tentang penerapan buruk nama kejahatan penodaan suci dan penghinaan majestas.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "C’est encore un violent abus, de donner le nom de crime de lese-majesté à une action qui ne l’est pas. Une loi des empereurs poursuivoit comme sacrileges ceux qui mettoient en question le jugement du prince, & doutoient du mérite de ceux qu’il avoit choisis pour quelque emploi. Ce furent bien le cabinet & les favoris qui établirent ce crime. Une autre loi avoit déclaré que ceux qui attentent contre les ministres & les officiers du prince sont criminels de lese-majesté, comme s’ils attentoient contre le prince même. Nous devons cette loi à deux princes dont la foiblesse est célebre dans l’histoire, deux princes qui furent menés par leurs ministres, comme les troupeaux sont conduits par les pasteurs; deux princes esclaves dans le palais, enfans dans le conseil, étrangers aux armées; qui ne conservent l’empire que parce qu’ils le donnerent tous les jours. Quelques-uns de ces favoris conspirerent contre leurs empereurs. Ils firent plus: ils conspirerent contre l’empire, ils y appellerent les barbares: & quand on voulut les arrêter, l’état étoit si foible, qu’il fallut violer leur loi, & s’exposer au crime de lese-majesté pour les punir. Notes: Gratien, Valentinien & Théodose. C’est le troisieme au code de crimin. sacril. Sacrilegii instar est dubitare an is dignus sit quem elegerit imperator, ibid. Cette loi a servi de modele à celle de Roger, dans les constitutions de Naples, tit. 4. La loi cinquieme, au code ad leg. Jul. maj. Arcadius & Honorius.",
+      "french": "C’est encore un violent abus, de donner le nom de crime de lese-majesté à une action qui ne l’est pas. Une loi des empereurs poursuivoit comme sacrileges ceux qui mettoient en question le jugement du prince, & doutoient du mérite de ceux qu’il avoit choisis pour quelque emploi. Ce furent bien le cabinet & les favoris qui établirent ce crime. Une autre loi avoit déclaré que ceux qui attentent contre les ministres & les officiers du prince sont criminels de lese-majesté, comme s’ils attentoient contre le prince même. Nous devons cette loi à deux princes dont la foiblesse est célebre dans l’histoire, deux princes qui furent menés par leurs ministres, comme les troupeaux sont conduits par les pasteurs; deux princes esclaves dans le palais, enfans dans le conseil, étrangers aux armées; qui ne conservent l’empire que parce qu’ils le donnerent tous les jours. Quelques-uns de ces favoris conspirerent contre leurs empereurs. Ils firent plus: ils conspirerent contre l’empire, ils y appellerent les barbares: & quand on voulut les arrêter, l’état étoit si foible, qu’il fallut violer leur loi, & s’exposer au crime de lese-majesté pour les punir. Notes: Gratien, Valentinien & Théodose. C’est le troisieme au code de crimin. sacril. Sacrilegii instar est dubitare an is dignus sit quem elegerit imperator, ibid. Cette loi a servi de modele à celle de Roger, dans les constitutions de Naples, tit. 4. La loi cinquieme, au code ad leg. Jul. maj. Arcadius & Honorius.",
+      "id": "EDL-17.49",
+      "indonesian": "Masih merupakan penyalahgunaan keras memberi nama kejahatan penghinaan majestas kepada perbuatan yang bukan kejahatan itu. Undang-undang para kaisar menuntut sebagai penoda suci orang yang mempertanyakan keputusan pangeran dan meragukan kelayakan orang yang dipilihnya untuk jabatan tertentu. Kabinet dan orang kesayanganlah yang menetapkan kejahatan ini. Undang-undang lain telah menyatakan bahwa orang yang menyerang menteri dan pejabat pangeran adalah penjahat penghinaan majestas, seolah-olah mereka menyerang pangeran itu sendiri. Kita berutang undang-undang ini kepada dua pangeran yang kelemahannya terkenal dalam sejarah, dua pangeran yang dipimpin menteri mereka sebagaimana kawanan ternak dipimpin gembala; dua pangeran yang budak di istana, anak-anak dalam dewan, orang asing bagi pasukan; yang hanya mempertahankan kekaisaran karena mereka memberikannya setiap hari. Beberapa orang kesayangan ini bersekongkol melawan kaisar mereka. Mereka berbuat lebih: mereka bersekongkol melawan kekaisaran, mereka memanggil orang barbar ke sana: dan ketika orang ingin menangkap mereka, negara begitu lemah sehingga undang-undang mereka harus dilanggar dan orang harus membuka diri terhadap kejahatan penghinaan majestas untuk menghukum mereka. Catatan: Gratianus, Valentinianus, dan Theodosius. Ini yang ketiga dalam kodeks de crimin. sacril. Sacrilegii instar est dubitare an is dignus sit quem elegerit imperator, ibid. Undang-undang ini menjadi model bagi undang-undang Roger, dalam konstitusi Napoli, judul 4. Undang-undang kelima, dalam kodeks ad leg. Jul. maj. Arkadios dan Honorius.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "C’est pourtant sur cette loi que se fondoit le rapporteur de M. de Cinq-Mars lorsque, voulant prouver qu’il étoit coupable du crime de lese-majesté pour avoir voulu chasser le cardinal de Richelieu des affaires, il dit: « Le crime qui touche la personne des ministres des princes, est réputé, par les constitutions des empereurs, de pareil poids que celui qui touche leur personne. Un ministre sert bien son prince & son état; on l’ôte à tous les deux; c’est comme si l’on privoit le premier d’un bras, & le second d’une partie de sa puissance ». Quand la servitude elle-même viendroit sur la terre, elle ne parleroit pas autrement. Notes: Mémoires de Montrésor, tom. I. Nam ipsi pars corporis nostri sunt. Même loi au code ad. Leg. Jul. maj.",
+      "french": "C’est pourtant sur cette loi que se fondoit le rapporteur de M. de Cinq-Mars lorsque, voulant prouver qu’il étoit coupable du crime de lese-majesté pour avoir voulu chasser le cardinal de Richelieu des affaires, il dit: « Le crime qui touche la personne des ministres des princes, est réputé, par les constitutions des empereurs, de pareil poids que celui qui touche leur personne. Un ministre sert bien son prince & son état; on l’ôte à tous les deux; c’est comme si l’on privoit le premier d’un bras, & le second d’une partie de sa puissance ». Quand la servitude elle-même viendroit sur la terre, elle ne parleroit pas autrement. Notes: Mémoires de Montrésor, tom. I. Nam ipsi pars corporis nostri sunt. Même loi au code ad. Leg. Jul. maj.",
+      "id": "EDL-17.50",
+      "indonesian": "Namun atas undang-undang inilah pelapor perkara Tuan de Cinq-Mars mendasarkan diri ketika, ingin membuktikan ia bersalah atas kejahatan penghinaan majestas karena ingin mengusir Kardinal Richelieu dari urusan pemerintahan, ia berkata: «Kejahatan yang menyentuh pribadi menteri pangeran dianggap, oleh konstitusi para kaisar, sama beratnya dengan kejahatan yang menyentuh pribadi pangeran. Seorang menteri melayani pangeran dan negaranya dengan baik; ia dicabut dari keduanya; itu seperti mencabut lengan dari yang pertama dan sebagian kekuasaan dari yang kedua.» Andaipun perhambaan itu sendiri datang ke bumi, ia tidak akan berbicara lain. Catatan: Mémoires de Montrésor, jilid I. Nam ipsi pars corporis nostri sunt. Undang-undang yang sama dalam kodeks ad Leg. Jul. maj.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Une autre loi de Valentinien, Théodose & Arcadius, déclare les faux-monnoyeurs coupables du crime de lese-majesté. Mais, n’étoit-ce pas confondre les idées des choses? Porter sur un autre crime le nom de lese-majesté, n’est-ce pas diminuer l’horreur du crime de lese-majesté? Note: C’est la neuvieme au code Théod. de falsâ monetâ.",
+      "french": "Une autre loi de Valentinien, Théodose & Arcadius, déclare les faux-monnoyeurs coupables du crime de lese-majesté. Mais, n’étoit-ce pas confondre les idées des choses? Porter sur un autre crime le nom de lese-majesté, n’est-ce pas diminuer l’horreur du crime de lese-majesté? Note: C’est la neuvieme au code Théod. de falsâ monetâ.",
+      "id": "EDL-17.51",
+      "indonesian": "Undang-undang lain Valentinianus, Theodosius, dan Arkadios menyatakan pemalsu uang bersalah atas kejahatan penghinaan majestas. Tetapi, bukankah itu mencampuradukkan gagasan hal-hal? Meletakkan nama penghinaan majestas pada kejahatan lain, bukankah itu mengurangi kengerian kejahatan penghinaan majestas? Catatan: Ini yang kesembilan dalam Kodeks Theodosius, de falsâ monetâ.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE IX. — Continuation du même sujet.",
+      "french": "CHAPITRE IX. — Continuation du même sujet.",
+      "id": "EDL-17.52",
+      "indonesian": "BAB IX. — Kelanjutan pokok yang sama.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Paulin ayant mandé à l’empereur Alexandre, « qu’il se préparoit à poursuivre comme criminel de lese-majesté un juge qui avoit prononcé contre ses ordonnances; l’empereur lui répondit, que dans un siecle comme le sien, les crimes de lese-majesté indirects n’avoient point de lieu. Note: Etiam ex aliis causis majestatis crimina cessant meo sæculo. Leg. I. cod. ad. leg. Jul. maj.",
+      "french": "Paulin ayant mandé à l’empereur Alexandre, « qu’il se préparoit à poursuivre comme criminel de lese-majesté un juge qui avoit prononcé contre ses ordonnances; l’empereur lui répondit, que dans un siecle comme le sien, les crimes de lese-majesté indirects n’avoient point de lieu. Note: Etiam ex aliis causis majestatis crimina cessant meo sæculo. Leg. I. cod. ad. leg. Jul. maj.",
+      "id": "EDL-17.53",
+      "indonesian": "Ketika Paulinus memberitahu Kaisar Aleksander «bahwa ia bersiap menuntut sebagai penjahat penghinaan majestas seorang hakim yang telah memutuskan melawan ketetapannya; kaisar menjawab kepadanya bahwa dalam zaman seperti zamannya, kejahatan penghinaan majestas tidak langsung tidak mempunyai tempat. Catatan: Etiam ex aliis causis majestatis crimina cessant meo sæculo. Undang-undang I, kodeks ad leg. Jul. maj.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Faustinien ayant écrit au même empereur, qu’ayant juré, par la vie du prince, qu’il ne pardonneroit jamais à son esclave, il se voyoit obligé de perpétuer sa colere, pour ne pas se rendre coupable du crime de lese-majesté: « Vous avez pris de vaines terreurs, lui répondit l’empereur; & vous ne connoissez pas mes maximes ». Note: Alienam sectæ meæ solicitudinem concepisti. Leg. 2 cod. ad. Leg. Jul. maj.",
+      "french": "Faustinien ayant écrit au même empereur, qu’ayant juré, par la vie du prince, qu’il ne pardonneroit jamais à son esclave, il se voyoit obligé de perpétuer sa colere, pour ne pas se rendre coupable du crime de lese-majesté: « Vous avez pris de vaines terreurs, lui répondit l’empereur; & vous ne connoissez pas mes maximes ». Note: Alienam sectæ meæ solicitudinem concepisti. Leg. 2 cod. ad. Leg. Jul. maj.",
+      "id": "EDL-17.54",
+      "indonesian": "Ketika Faustinianus menulis kepada kaisar yang sama bahwa, karena telah bersumpah demi nyawa pangeran bahwa ia tidak akan pernah memaafkan budaknya, ia merasa wajib melanggengkan kemarahannya agar tidak menjadi bersalah atas kejahatan penghinaan majestas: «Engkau telah mengambil ketakutan sia-sia, jawab kaisar kepadanya; dan engkau tidak mengenal kaedah-kaedahku.» Catatan: Alienam sectæ meæ solicitudinem concepisti. Undang-undang 2, kodeks ad Leg. Jul. maj.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Un sénatus-consulte ordonna que celui qui avoit fondu des statues de l’empereur, qui auroient été réprouvées, ne seroit point coupable de lese-majesté. Les empereurs Sévere & Antonin écrivirent à Pontius que celui qui vendroit des statues de l’empereur non consacrées, ne tomberoit point dans le crime de lese-majesté. Les mêmes empereurs écrivirent à Julius Cassianus, que celui qui jetteroit, par hazard, une pierre contre une statue de l’empereur, ne devoit point être poursuivi comme criminel de lese-majesté. La loi Julie demandoit ces sortes de modifications: car elle avoit rendu coupables de lese-majesté, non seulement ceux qui fondoient les statues des empereurs, mais ceux qui commettoient quelque action semblable; ce qui rendoit ce crime arbitraire. Quand on eut établi bien des crimes de lese-majesté, il fallut nécessairement distinguer ces crimes. Aussi le Jurisconsulte Ulpien, après avoir dit que l’accusation du crime de lese-majesté ne s’éteignoit point par la mort du coupable, ajoute-t-il, que cela ne regarde pas tous les crimes de lese-majesté établis par la loi Julie; mais seulement celui qui contient un attentat contre l’empire, ou contre la vie de l’empereur. Notes: Voyez la loi 4. §. 1. ss. ad leg. Jul. maj. Voyez la loi 5. §. 1. ss. ad leg. Jul. maj. Ibid. aliudve quid simile admiserint. Leg. 6. ss. ad leg. Jul. maj. Dans la loi derniere, au ss. ad leg. Jul. de adulteriis.",
+      "french": "Un sénatus-consulte ordonna que celui qui avoit fondu des statues de l’empereur, qui auroient été réprouvées, ne seroit point coupable de lese-majesté. Les empereurs Sévere & Antonin écrivirent à Pontius que celui qui vendroit des statues de l’empereur non consacrées, ne tomberoit point dans le crime de lese-majesté. Les mêmes empereurs écrivirent à Julius Cassianus, que celui qui jetteroit, par hazard, une pierre contre une statue de l’empereur, ne devoit point être poursuivi comme criminel de lese-majesté. La loi Julie demandoit ces sortes de modifications: car elle avoit rendu coupables de lese-majesté, non seulement ceux qui fondoient les statues des empereurs, mais ceux qui commettoient quelque action semblable; ce qui rendoit ce crime arbitraire. Quand on eut établi bien des crimes de lese-majesté, il fallut nécessairement distinguer ces crimes. Aussi le Jurisconsulte Ulpien, après avoir dit que l’accusation du crime de lese-majesté ne s’éteignoit point par la mort du coupable, ajoute-t-il, que cela ne regarde pas tous les crimes de lese-majesté établis par la loi Julie; mais seulement celui qui contient un attentat contre l’empire, ou contre la vie de l’empereur. Notes: Voyez la loi 4. §. 1. ss. ad leg. Jul. maj. Voyez la loi 5. §. 1. ss. ad leg. Jul. maj. Ibid. aliudve quid simile admiserint. Leg. 6. ss. ad leg. Jul. maj. Dans la loi derniere, au ss. ad leg. Jul. de adulteriis.",
+      "id": "EDL-17.55",
+      "indonesian": "Suatu senatus consultum memerintahkan bahwa orang yang melebur patung kaisar yang telah ditolak tidak bersalah atas penghinaan majestas. Kaisar Severus dan Antoninus menulis kepada Pontius bahwa orang yang menjual patung kaisar yang belum disucikan tidak jatuh ke dalam kejahatan penghinaan majestas. Kaisar yang sama menulis kepada Julius Cassianus bahwa orang yang, karena kebetulan, melempar batu ke patung kaisar tidak boleh dituntut sebagai penjahat penghinaan majestas. Undang-undang Julia menuntut perubahan semacam ini: sebab ia telah membuat bersalah atas penghinaan majestas bukan hanya orang yang melebur patung kaisar, tetapi juga orang yang melakukan perbuatan serupa; hal itu membuat kejahatan ini sewenang-wenang. Ketika banyak kejahatan penghinaan majestas telah ditetapkan, kejahatan-kejahatan ini dengan sendirinya harus dibedakan. Karena itu ahli hukum Ulpianus, sesudah mengatakan tuduhan kejahatan penghinaan majestas tidak padam oleh kematian orang bersalah, menambahkan bahwa hal itu tidak menyangkut semua kejahatan penghinaan majestas yang ditetapkan undang-undang Julia; melainkan hanya kejahatan yang mengandung serangan terhadap kekaisaran atau terhadap nyawa kaisar. Catatan: Lihat undang-undang 4, § 1, ss ad leg. Jul. maj. Lihat undang-undang 5, § 1, ss ad leg. Jul. maj. Ibid. aliudve quid simile admiserint. Undang-undang 6, ss ad leg. Jul. maj. Dalam undang-undang terakhir, pada ss ad leg. Jul. de adulteriis.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE X. — Continuation du même sujet.",
+      "french": "CHAPITRE X. — Continuation du même sujet.",
+      "id": "EDL-17.56",
+      "indonesian": "BAB X. — Kelanjutan pokok yang sama.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Une loi d’Angleterre passée sous Henri VIII, déclaroit coupables de haute-trahison tous ceux qui prédiroient la mort du roi. Cette loi étoit bien vague. Le despotisme est si terrible, qu’il se tourne même contre ceux qui l’exercent. Dans la derniere maladie de ce roi, les médecins n’oserent jamais dire qu’il fût en danger; & ils agirent, sans doute, en conséquence. Note: Voyez l’histoire de la réformation par M. Burnet.",
+      "french": "Une loi d’Angleterre passée sous Henri VIII, déclaroit coupables de haute-trahison tous ceux qui prédiroient la mort du roi. Cette loi étoit bien vague. Le despotisme est si terrible, qu’il se tourne même contre ceux qui l’exercent. Dans la derniere maladie de ce roi, les médecins n’oserent jamais dire qu’il fût en danger; & ils agirent, sans doute, en conséquence. Note: Voyez l’histoire de la réformation par M. Burnet.",
+      "id": "EDL-17.57",
+      "indonesian": "Undang-undang Inggris yang disahkan di bawah Henry VIII menyatakan bersalah atas pengkhianatan tinggi semua orang yang meramalkan kematian raja. Undang-undang ini sangat kabur. Despotisme begitu mengerikan sehingga ia berbalik bahkan melawan orang yang menjalankannya. Dalam penyakit terakhir raja ini, para dokter tidak pernah berani mengatakan ia dalam bahaya; dan mereka bertindak, tanpa ragu, sesuai akibatnya. Catatan: Lihat sejarah Reformasi oleh Tuan Burnet.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XI. — Des pensées.",
+      "french": "CHAPITRE XI. — Des pensées.",
+      "id": "EDL-17.58",
+      "indonesian": "BAB XI. — Tentang pikiran.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Un Marsias songea qu’il coupoit la gorge à Denys. Celui-ci le fit mourir, disant qu’il n’y auroit pas songé la nuit, s’il n’y eût pensé le jour. C’étoit une grande tyrannie: car, quand même il y auroit pensé, il n’avoit pas attenté. Les lois ne se chargent de punir que les actions extérieures. Notes: Plutarque, vie de Denys. Il faut que la pensée soit jointe à quelque sorte d’action.",
+      "french": "Un Marsias songea qu’il coupoit la gorge à Denys. Celui-ci le fit mourir, disant qu’il n’y auroit pas songé la nuit, s’il n’y eût pensé le jour. C’étoit une grande tyrannie: car, quand même il y auroit pensé, il n’avoit pas attenté. Les lois ne se chargent de punir que les actions extérieures. Notes: Plutarque, vie de Denys. Il faut que la pensée soit jointe à quelque sorte d’action.",
+      "id": "EDL-17.59",
+      "indonesian": "Seorang Marsyas bermimpi memotong leher Dionysios. Dionysios membuatnya mati, dengan mengatakan ia tidak akan memimpikannya pada malam hari jika ia tidak memikirkannya pada siang hari. Itu tirani besar: sebab, andaipun ia memikirkannya, ia tidak melakukan serangan. Undang-undang hanya bertugas menghukum perbuatan lahiriah. Catatan: Plutarkhos, riwayat Dionysios. Pikiran harus digabungkan dengan perbuatan jenis tertentu.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XII. — Des paroles indiscrettes.",
+      "french": "CHAPITRE XII. — Des paroles indiscrettes.",
+      "id": "EDL-17.60",
+      "indonesian": "BAB XII. — Tentang kata-kata yang tidak bijaksana.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Rien ne rend encore le crime de lese-majesté plus arbitraire, que quand des paroles indiscrettes en deviennent la matiere. Les discours sont si sujets à interprétation, il y a tant de différence entre l’indiscrétion & la malice, & il y en a si peu dans les expressions qu’elles emploient, que la loi ne peut guere soumettre les paroles à une peine capitale, à moins qu’elle ne déclare expressément celle qu’elle y soumet. Note: si non tale sit delictum, in quod vel scriptura legis descendit, vel ad exemplum legis vindicandum est, dit Modestinus dans la loi 7. §. 3. in fine, ss. ad leg. Jul. maj.",
+      "french": "Rien ne rend encore le crime de lese-majesté plus arbitraire, que quand des paroles indiscrettes en deviennent la matiere. Les discours sont si sujets à interprétation, il y a tant de différence entre l’indiscrétion & la malice, & il y en a si peu dans les expressions qu’elles emploient, que la loi ne peut guere soumettre les paroles à une peine capitale, à moins qu’elle ne déclare expressément celle qu’elle y soumet. Note: si non tale sit delictum, in quod vel scriptura legis descendit, vel ad exemplum legis vindicandum est, dit Modestinus dans la loi 7. §. 3. in fine, ss. ad leg. Jul. maj.",
+      "id": "EDL-17.61",
+      "indonesian": "Tidak ada yang membuat kejahatan penghinaan majestas lebih sewenang-wenang daripada ketika kata-kata tidak bijaksana menjadi bahannya. Ucapan begitu tunduk pada penafsiran, ada begitu banyak perbedaan antara ketidaksopanan dan kejahatan niat, dan begitu sedikit perbedaan dalam ungkapan yang dipakainya, sehingga undang-undang hampir tidak dapat menundukkan kata-kata pada hukuman mati, kecuali undang-undang menyatakan dengan tegas kata-kata mana yang ditundukkannya. Catatan: si non tale sit delictum, in quod vel scriptura legis descendit, vel ad exemplum legis vindicandum est, kata Modestinus dalam undang-undang 7, § 3, in fine, ss ad leg. Jul. maj.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les paroles ne forment point un corps de délit; elles ne restent que dans l’idée. La plupart du temps elles ne signifient point par elles-mêmes, mais par le ton dont on les dit. Souvent, en redisant les mêmes paroles, on ne rend pas le même sens: ce sens dépend de la liaison qu’elles ont avec d’autres choses. Quelquefois le silence exprime plus que tous les discours. Il n’y a rien de si équivoque que tout cela. Comment donc en faire un crime de lese-majesté? Partout où cette loi est établie, non-seulement la liberté n’est plus, mais son ombre même.",
+      "french": "Les paroles ne forment point un corps de délit; elles ne restent que dans l’idée. La plupart du temps elles ne signifient point par elles-mêmes, mais par le ton dont on les dit. Souvent, en redisant les mêmes paroles, on ne rend pas le même sens: ce sens dépend de la liaison qu’elles ont avec d’autres choses. Quelquefois le silence exprime plus que tous les discours. Il n’y a rien de si équivoque que tout cela. Comment donc en faire un crime de lese-majesté? Partout où cette loi est établie, non-seulement la liberté n’est plus, mais son ombre même.",
+      "id": "EDL-17.62",
+      "indonesian": "Kata-kata tidak membentuk tubuh kejahatan; kata-kata hanya tinggal dalam gagasan. Kebanyakan waktu kata-kata tidak berarti oleh dirinya sendiri, melainkan oleh nada orang mengatakannya. Sering kali, dengan mengulang kata-kata yang sama, orang tidak menyampaikan makna yang sama: makna ini bergantung pada kaitan kata-kata itu dengan hal lain. Kadang keheningan mengungkapkan lebih daripada semua ucapan. Tidak ada yang begitu bermakna ganda seperti semua itu. Bagaimana karena itu menjadikannya kejahatan penghinaan majestas? Di mana pun undang-undang ini ditetapkan, bukan hanya kebebasan tidak ada lagi, melainkan bahkan bayangannya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Dans le manifeste de la feue czarine donné contre la famille d’Olgourouki, un de ces princes est condamné à mort, pour avoir proféré des paroles indécentes qui avoient du rapport à sa personne; un autre, pour avoir malignement interprété ses sages dispositions pour l’empire, & offensé sa personne sacrée par des paroles peu respectueuses. Note: En 1740.",
+      "french": "Dans le manifeste de la feue czarine donné contre la famille d’Olgourouki, un de ces princes est condamné à mort, pour avoir proféré des paroles indécentes qui avoient du rapport à sa personne; un autre, pour avoir malignement interprété ses sages dispositions pour l’empire, & offensé sa personne sacrée par des paroles peu respectueuses. Note: En 1740.",
+      "id": "EDL-17.63",
+      "indonesian": "Dalam manifesto mendiang tsarina yang dikeluarkan melawan keluarga Dolgoruky, salah seorang pangeran ini dihukum mati karena mengucapkan kata-kata tidak pantas yang berkaitan dengan pribadinya; pangeran lain, karena dengan jahat menafsirkan ketetapan bijaksananya untuk kekaisaran dan menyinggung pribadi sucinya dengan kata-kata kurang hormat. Catatan: Pada tahun 1740.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Je ne prétends point diminuer l’indignation que l’on doit avoir contre ceux qui veulent flétrir la gloire de leur prince: mais je dirai bien que si l’on veut modérer le despotisme, une simple punition correctionnelle conviendra mieux dans ces occasions, qu’une accusation de lese-majesté, toujours terrible à l’innocence même. Note: Nec lubricum linguæ ad pænam facilè trahendim est. Modestin, dans la loi 7. §. 3. ss. ad leg. Jul. maj.",
+      "french": "Je ne prétends point diminuer l’indignation que l’on doit avoir contre ceux qui veulent flétrir la gloire de leur prince: mais je dirai bien que si l’on veut modérer le despotisme, une simple punition correctionnelle conviendra mieux dans ces occasions, qu’une accusation de lese-majesté, toujours terrible à l’innocence même. Note: Nec lubricum linguæ ad pænam facilè trahendim est. Modestin, dans la loi 7. §. 3. ss. ad leg. Jul. maj.",
+      "id": "EDL-17.64",
+      "indonesian": "Aku tidak bermaksud mengurangi kemarahan yang harus dimiliki orang terhadap mereka yang ingin mencemarkan kemuliaan pangeran mereka: tetapi aku akan mengatakan bahwa jika orang ingin melunakkan despotisme, hukuman perbaikan sederhana akan lebih cocok dalam kesempatan ini daripada tuduhan penghinaan majestas, yang selalu mengerikan bahkan bagi ketidakbersalahan. Catatan: Nec lubricum linguæ ad pænam facilè trahendim est. Modestinus, dalam undang-undang 7, § 3, ss ad leg. Jul. maj.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les actions ne sont pas de tous les jours; bien des gens peuvent les remarquer: une fausse accusation sur des faits peut être aisément éclaircie. Les paroles qui sont jointes à une action, prennent la nature de cette action. Ainsi un homme qui va dans la place publique exhorter les sujets à la révolte, devient coupable de lese-majesté, parce que les paroles sont jointes à l’action, & y participent. Ce ne sont point les paroles que l’on punit; mais une action commise, dans laquelle on emploie les paroles. Elles ne deviennent des crimes, que lorsqu’elles préparent, qu’elles accompagnent, ou qu’elles suivent une action criminelle. On renverse tout, si l’on fait des paroles un crime capital, au lieu de les regarder comme le signe d’un crime capital.",
+      "french": "Les actions ne sont pas de tous les jours; bien des gens peuvent les remarquer: une fausse accusation sur des faits peut être aisément éclaircie. Les paroles qui sont jointes à une action, prennent la nature de cette action. Ainsi un homme qui va dans la place publique exhorter les sujets à la révolte, devient coupable de lese-majesté, parce que les paroles sont jointes à l’action, & y participent. Ce ne sont point les paroles que l’on punit; mais une action commise, dans laquelle on emploie les paroles. Elles ne deviennent des crimes, que lorsqu’elles préparent, qu’elles accompagnent, ou qu’elles suivent une action criminelle. On renverse tout, si l’on fait des paroles un crime capital, au lieu de les regarder comme le signe d’un crime capital.",
+      "id": "EDL-17.65",
+      "indonesian": "Perbuatan tidak terjadi setiap hari; banyak orang dapat memperhatikannya: tuduhan palsu tentang fakta dapat dengan mudah diterangkan. Kata-kata yang digabungkan dengan perbuatan mengambil hakikat perbuatan itu. Demikianlah seseorang yang pergi ke lapangan publik mengajak rakyat memberontak menjadi bersalah atas penghinaan majestas, karena kata-kata digabungkan dengan perbuatan dan ikut serta di dalamnya. Bukan kata-kata yang dihukum; melainkan perbuatan yang dilakukan, yang di dalamnya kata-kata dipakai. Kata-kata hanya menjadi kejahatan ketika kata-kata itu menyiapkan, menyertai, atau mengikuti perbuatan pidana. Orang membalikkan segalanya jika menjadikan kata-kata kejahatan yang dihukum mati, alih-alih memandangnya sebagai tanda kejahatan yang dihukum mati.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les empereurs Théodose, Arcadius & Honorius, écrivirent à Ruffin, préfet du prétoire; « Si quelqu’un parle mal de notre personne ou de notre gouvernement, nous ne voulons point le punir: s’il a parlé par légéreté, il faut le mépriser; si c’est par folie, il faut le plaindre; si c’est une injure, il faut lui pardonner. Ainsi laissant les choses dans leur entier, vous nous en donnerez connoissance; afin que nous jugions des paroles par les personnes, & que nous pesions bien si nous devons les soumettre au jugement ou les négliger ». Note: Si id ex levitate processerit, contemnendim est; si ex enfantâ, miseratione dignissimum; si ab injuriâ, remissendum. Leg. Unicâ, cod. si quis imperat. maled.",
+      "french": "Les empereurs Théodose, Arcadius & Honorius, écrivirent à Ruffin, préfet du prétoire; « Si quelqu’un parle mal de notre personne ou de notre gouvernement, nous ne voulons point le punir: s’il a parlé par légéreté, il faut le mépriser; si c’est par folie, il faut le plaindre; si c’est une injure, il faut lui pardonner. Ainsi laissant les choses dans leur entier, vous nous en donnerez connoissance; afin que nous jugions des paroles par les personnes, & que nous pesions bien si nous devons les soumettre au jugement ou les négliger ». Note: Si id ex levitate processerit, contemnendim est; si ex enfantâ, miseratione dignissimum; si ab injuriâ, remissendum. Leg. Unicâ, cod. si quis imperat. maled.",
+      "id": "EDL-17.66",
+      "indonesian": "Kaisar Theodosius, Arkadios, dan Honorius menulis kepada Rufinus, prefek praetorium: «Jika seseorang berbicara buruk tentang pribadi kami atau pemerintahan kami, kami tidak ingin menghukumnya: jika ia berbicara karena keringanan, ia harus diremehkan; jika karena kegilaan, ia harus dikasihani; jika itu penghinaan, ia harus dimaafkan. Demikianlah, dengan membiarkan hal-hal utuh, engkau akan memberitahukannya kepada kami; agar kami menilai kata-kata menurut orangnya, dan menimbang dengan baik apakah kami harus menundukkannya pada pengadilan atau mengabaikannya.» Catatan: Si id ex levitate processerit, contemnendim est; si ex enfantâ, miseratione dignissimum; si ab injuriâ, remissendum. Undang-undang tunggal, kodeks si quis imperat. maled.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Des écrits.",
+      "french": "CHAPITRE XIII. — Des écrits.",
+      "id": "EDL-17.67",
+      "indonesian": "BAB XIII. — Tentang tulisan.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les écrits contiennent quelque chose de plus permanent que les paroles; mais lorsqu’ils ne préparent pas au crime de lese-majesté, ils ne sont point une matiere du crime de lese-majesté.",
+      "french": "Les écrits contiennent quelque chose de plus permanent que les paroles; mais lorsqu’ils ne préparent pas au crime de lese-majesté, ils ne sont point une matiere du crime de lese-majesté.",
+      "id": "EDL-17.68",
+      "indonesian": "Tulisan mengandung sesuatu yang lebih tetap daripada kata-kata; tetapi ketika tulisan tidak menyiapkan kejahatan penghinaan majestas, tulisan bukanlah bahan kejahatan penghinaan majestas.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Auguste & Tibere y attacherent pourtant la peine de ce crime; Auguste, à l’occasion de certains écrits faits contre des hommes & des femmes illustres; Tibere, à cause de ceux qu’il crut faits contre lui. Rien ne fut plus fatal à la liberté Romaine. Cremutius Cordus fut accusé, parce que dans ses annales il avoit appelé Cassius le dernier des Romains. Notes: Tacite, Annales, liv. I. Cela continua sous les regnes suivans. Voyez la loi unique au code de famosis libellis. Tacite, Annales, liv. IV.",
+      "french": "Auguste & Tibere y attacherent pourtant la peine de ce crime; Auguste, à l’occasion de certains écrits faits contre des hommes & des femmes illustres; Tibere, à cause de ceux qu’il crut faits contre lui. Rien ne fut plus fatal à la liberté Romaine. Cremutius Cordus fut accusé, parce que dans ses annales il avoit appelé Cassius le dernier des Romains. Notes: Tacite, Annales, liv. I. Cela continua sous les regnes suivans. Voyez la loi unique au code de famosis libellis. Tacite, Annales, liv. IV.",
+      "id": "EDL-17.69",
+      "indonesian": "Namun Augustus dan Tiberius melekatkan hukuman kejahatan ini padanya; Augustus, pada kesempatan tulisan tertentu yang dibuat melawan laki-laki dan perempuan termasyhur; Tiberius, karena tulisan yang dipercayainya dibuat melawan dirinya. Tidak ada yang lebih mencelakakan kebebasan Romawi. Cremutius Cordus dituduh karena dalam annalnya ia menyebut Cassius orang Romawi terakhir. Catatan: Tacitus, Annales, buku I. Hal itu berlanjut di bawah pemerintahan berikutnya. Lihat undang-undang tunggal dalam kodeks de famosis libellis. Tacitus, Annales, buku IV.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les écrits satiriques ne sont guere connus dans les états despotiques, où l’abattement d’un côté, & l’ignorance de l’autre, ne donnent ni le talent ni la volonté d’en faire. Dans la démocratie, on ne les empêche pas, par la raison même qui, dans le gouvernement d’un seul, les fait défendre. Comme ils sont ordinairement composés contre des gens puissans, ils flattent dans la démocratie la malignité du peuple qui gouverne. Dans la monarchie, on les défend; mais on en fait plutôt un sujet de police, que de crime. Ils peuvent amuser la malignité générale, consoler les mécontens, diminuer l’envie contre les places, donner au peuple la patience de souffrir, & le faire rire de ses souffrances.",
+      "french": "Les écrits satiriques ne sont guere connus dans les états despotiques, où l’abattement d’un côté, & l’ignorance de l’autre, ne donnent ni le talent ni la volonté d’en faire. Dans la démocratie, on ne les empêche pas, par la raison même qui, dans le gouvernement d’un seul, les fait défendre. Comme ils sont ordinairement composés contre des gens puissans, ils flattent dans la démocratie la malignité du peuple qui gouverne. Dans la monarchie, on les défend; mais on en fait plutôt un sujet de police, que de crime. Ils peuvent amuser la malignité générale, consoler les mécontens, diminuer l’envie contre les places, donner au peuple la patience de souffrir, & le faire rire de ses souffrances.",
+      "id": "EDL-17.70",
+      "indonesian": "Tulisan satir hampir tidak dikenal dalam negara despotik, tempat kejatuhan di satu sisi dan kebodohan di sisi lain tidak memberi bakat maupun kehendak membuatnya. Dalam demokrasi, orang tidak mencegahnya, karena alasan yang sama yang, dalam pemerintahan seorang diri, membuat orang melarangnya. Karena tulisan itu biasanya disusun melawan orang berkuasa, tulisan itu dalam demokrasi menyanjung kejahatan niat rakyat yang memerintah. Dalam monarki, orang melarangnya; tetapi orang menjadikannya pokok ketertiban lebih daripada kejahatan. Tulisan itu dapat menghibur kejahatan niat umum, menghibur orang yang tidak puas, mengurangi kecemburuan terhadap jabatan, memberi rakyat kesabaran menderita, dan membuatnya tertawa atas penderitaannya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "L’aristocratie est le gouvernement qui proscrit le plus les ouvrages satiriques. Les magistrats y sont de petits souverains, qui ne sont pas assez grands pour mépriser les injures. Si dans la monarchie, quelque trait va contre le monarque, il est si haut que le trait n’arrive point jusqu’à lui. Un seigneur aristocratique en est percé de part en part. Aussi les décemvirs, qui formoient une aristocratie, punirent-ils de mort les écrits satiriques. Note: La loi des douze tables.",
+      "french": "L’aristocratie est le gouvernement qui proscrit le plus les ouvrages satiriques. Les magistrats y sont de petits souverains, qui ne sont pas assez grands pour mépriser les injures. Si dans la monarchie, quelque trait va contre le monarque, il est si haut que le trait n’arrive point jusqu’à lui. Un seigneur aristocratique en est percé de part en part. Aussi les décemvirs, qui formoient une aristocratie, punirent-ils de mort les écrits satiriques. Note: La loi des douze tables.",
+      "id": "EDL-17.71",
+      "indonesian": "Aristokrasi adalah pemerintahan yang paling melarang karya satir. Magistrat di sana adalah penguasa kecil, yang tidak cukup besar untuk meremehkan penghinaan. Jika dalam monarki serangan tertentu melawan raja, raja begitu tinggi sehingga serangan itu tidak sampai kepadanya. Tuan aristokratis tertembus serangan itu dari ujung ke ujung. Karena itu para decemvir, yang membentuk aristokrasi, menghukum mati tulisan satir. Catatan: Undang-undang Dua Belas Tabel.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XIV. — Violation de la pudeur dans la punition des crimes.",
+      "french": "CHAPITRE XIV. — Violation de la pudeur dans la punition des crimes.",
+      "id": "EDL-17.72",
+      "indonesian": "BAB XIV. — Pelanggaran kesopanan dalam hukuman kejahatan.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Il y a des regles de pudeur observées chez presque toutes les nations du monde: il seroit absurde de les violer dans la punition des crimes, qui doit toujours avoir pour objet le rétablissement de l’ordre.",
+      "french": "Il y a des regles de pudeur observées chez presque toutes les nations du monde: il seroit absurde de les violer dans la punition des crimes, qui doit toujours avoir pour objet le rétablissement de l’ordre.",
+      "id": "EDL-17.73",
+      "indonesian": "Ada aturan kesopanan yang dipatuhi hampir semua bangsa di dunia: absurd melanggarnya dalam hukuman kejahatan, yang selalu harus mempunyai sasaran pemulihan ketertiban.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Les orientaux, qui ont exposé des femmes à des éléphans dressés pour un abominable genre de supplice, ont-ils voulu faire violer la loi par la loi?",
+      "french": "Les orientaux, qui ont exposé des femmes à des éléphans dressés pour un abominable genre de supplice, ont-ils voulu faire violer la loi par la loi?",
+      "id": "EDL-17.74",
+      "indonesian": "Orang Timur, yang telah menyerahkan perempuan kepada gajah yang dilatih untuk jenis hukuman siksaan yang menjijikkan, apakah mereka ingin membuat undang-undang dilanggar oleh undang-undang?",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Un ancien usage des Romains défendoit de faire mourir les filles qui n’étoient pas nubiles. Tibere trouva l’expédient de les faire violer par le bourreau, avant de les envoyer au supplice: tyran subtil & cruel! il détruisoit les mœurs pour conserver les coutumes. Note: Suetonius, in Tiberio.",
+      "french": "Un ancien usage des Romains défendoit de faire mourir les filles qui n’étoient pas nubiles. Tibere trouva l’expédient de les faire violer par le bourreau, avant de les envoyer au supplice: tyran subtil & cruel! il détruisoit les mœurs pour conserver les coutumes. Note: Suetonius, in Tiberio.",
+      "id": "EDL-17.75",
+      "indonesian": "Kebiasaan kuno orang Romawi melarang membuat mati gadis yang belum cukup umur menikah. Tiberius menemukan jalan keluar membuat mereka diperkosa algojo, sebelum mengirim mereka ke hukuman siksaan: tiran yang halus dan kejam! Ia menghancurkan adat untuk mempertahankan kebiasaan. Catatan: Suetonius, in Tiberio.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Lorsque la magistrature Japonoise a fait exposer dans les places publiques les femmes nues, & les a obligées de marcher à la maniere des bêtes, elle a fait frémir la pudeur: mais, lorsqu’elle a voulu contraindre une mere… lorsqu’elle a voulu contraindre un fils… je ne puis achever; elle a fait frémir la nature même. Notes: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, tom. V. part. II. Ibid. p. 496.",
+      "french": "Lorsque la magistrature Japonoise a fait exposer dans les places publiques les femmes nues, & les a obligées de marcher à la maniere des bêtes, elle a fait frémir la pudeur: mais, lorsqu’elle a voulu contraindre une mere… lorsqu’elle a voulu contraindre un fils… je ne puis achever; elle a fait frémir la nature même. Notes: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, tom. V. part. II. Ibid. p. 496.",
+      "id": "EDL-17.76",
+      "indonesian": "Ketika magistratur Jepang telah membuat perempuan telanjang dipamerkan di lapangan publik dan memaksa mereka berjalan seperti binatang, ia membuat kesopanan bergidik: tetapi, ketika ia ingin memaksa seorang ibu… ketika ia ingin memaksa seorang anak laki-laki… aku tidak dapat menyelesaikannya; ia membuat hakikat itu sendiri bergidik. Catatan: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, jilid V, bagian II. Ibid., hlm. 496.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XV. — De l’affranchissement de l’esclave, pour accuser le maître.",
+      "french": "CHAPITRE XV. — De l’affranchissement de l’esclave, pour accuser le maître.",
+      "id": "EDL-17.77",
+      "indonesian": "BAB XV. — Tentang pemerdekaan budak untuk menuduh tuannya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Auguste établit que les esclaves de ceux qui auroient conspiré contre lui, seroient vendus au public, afin qu’ils pussent déposer contre leur maître. On ne doit rien négliger de ce qui mene à la découverte d’un grand crime. Ainsi, dans un état où il y a des esclaves, il est naturel qu’ils puissent être indicateurs: mais ils ne sauroient être témoins. Note: Dion, dans Xiphilin.",
+      "french": "Auguste établit que les esclaves de ceux qui auroient conspiré contre lui, seroient vendus au public, afin qu’ils pussent déposer contre leur maître. On ne doit rien négliger de ce qui mene à la découverte d’un grand crime. Ainsi, dans un état où il y a des esclaves, il est naturel qu’ils puissent être indicateurs: mais ils ne sauroient être témoins. Note: Dion, dans Xiphilin.",
+      "id": "EDL-17.78",
+      "indonesian": "Augustus menetapkan budak orang yang bersekongkol melawannya akan dijual kepada publik, agar mereka dapat memberi keterangan melawan tuan mereka. Tidak ada yang boleh diabaikan dari hal yang mengantar kepada penemuan kejahatan besar. Demikianlah, dalam negara tempat ada budak, wajar mereka dapat menjadi pemberi petunjuk: tetapi mereka tidak dapat menjadi saksi. Catatan: Dion, dalam Xiphilinus.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Vindex indiqua la conspiration faite en faveur de Tarquin: mais il ne fut pas témoin contre les enfans de Brutus. Il étoit juste de donner la liberté à celui qui avoit rendu un si grand service à sa patrie: mais on ne la lui donna pas, afin qu’il rendît ce service à sa patrie.",
+      "french": "Vindex indiqua la conspiration faite en faveur de Tarquin: mais il ne fut pas témoin contre les enfans de Brutus. Il étoit juste de donner la liberté à celui qui avoit rendu un si grand service à sa patrie: mais on ne la lui donna pas, afin qu’il rendît ce service à sa patrie.",
+      "id": "EDL-17.79",
+      "indonesian": "Vindex menunjukkan persekongkolan yang dibuat untuk kepentingan Tarquin: tetapi ia bukan saksi melawan anak-anak Brutus. Adil memberi kebebasan kepada orang yang telah memberikan jasa begitu besar kepada tanah airnya: tetapi kebebasan tidak diberikan kepadanya agar ia memberikan jasa ini kepada tanah airnya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    },
+    {
+      "english": "Aussi l’empereur Tacite ordonna-t-il que les esclaves ne seroient pas témoins contre leur maître, dans le crime même de lese-majesté; loi qui n’a pas été mise dans la compilation de Justinien. Note: Flavius Vopiscus, dans sa vie.",
+      "french": "Aussi l’empereur Tacite ordonna-t-il que les esclaves ne seroient pas témoins contre leur maître, dans le crime même de lese-majesté; loi qui n’a pas été mise dans la compilation de Justinien. Note: Flavius Vopiscus, dans sa vie.",
+      "id": "EDL-17.80",
+      "indonesian": "Karena itu Kaisar Tacitus memerintahkan budak tidak menjadi saksi melawan tuan mereka, bahkan dalam kejahatan penghinaan majestas; undang-undang yang tidak dimasukkan ke dalam kompilasi Yustinianus. Catatan: Flavius Vopiscus, dalam riwayatnya.",
+      "section": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-17.01",
+    "last_paragraph_id": "EDL-17.80",
+    "sections": [
+      "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)"
+    ]
+  },
+  "reflection_questions": [
+    "Apakah Anda merasa aman oleh aturan yang jelas, atau hanya oleh kebaikan orang yang berkuasa?",
+    "Mengapa tuduhan yang kabur lebih berbahaya bagi kebebasan daripada tuduhan yang berat tetapi tertentu?",
+    "Di mana batas antara kata yang menyinggung dan kata yang bergabung dengan perbuatan pidana?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-17",
+  "sort_order": 17,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Buku XII Bab I–XV",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Buku XII Bab I–XV",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Buku XII menggeser kebebasan dari susunan konstitusi ke pengalaman warga: keamanan, atau pendapat bahwa dirinya aman. Karena keamanan paling diserang dalam tuduhan publik dan pribadi, mutu undang-undang pidana menjadi penentu utama; orang yang akan digantung esok hari dalam negara berundang-undang terbaik masih lebih bebas daripada pasya di Turki. Montesquieu menuntut dua saksi, hukuman yang diambil dari hakikat kejahatan, dan pembedaan agama, adat, ketenteraman, serta keamanan. Penodaan suci sederhana tidak boleh dikejar inkuisisi tersembunyi, karena ketuhanan harus dihormati, bukan dibalas dengan hukuman tak berhingga. Tuduhan sihir, bidah, dan kejahatan melawan hakikat berbahaya karena kabur, tersembunyi, dan mudah menjadi alat fitnah, tetapi semuanya pernah dihukum api. Poros kedua unit ini adalah penghinaan majestas: bila rumusnya kabur, pemerintahan merosot menjadi despotisme; nama itu tidak boleh diperluas kepada menteri, pemalsu uang, pikiran, kata tidak bijaksana, atau tulisan yang tidak menyiapkan kejahatan. Kata hanya pidana bila bergabung dengan perbuatan, tulisan satir berbeda menurut rezim, hukuman tidak boleh melanggar kesopanan, dan budak dapat menjadi pemberi petunjuk tetapi bukan saksi melawan tuannya. Pembaca juga perlu membedakan keamanan dari ketiadaan hukuman: Montesquieu tidak menghapus pidana, melainkan menuntut rumusan jelas, bukti cukup, hukuman sebanding, dan ruang bagi ketidakbersalahan, sebab negara yang menghukum tanpa aturan pasti menjadikan setiap warga calon tertuduh, sedangkan negara yang tidak menghukum perbuatan nyata meninggalkan keamanan warga lain tanpa perlindungan yang layak dan adil.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "Elle consiste dans la sureté, ou dans l’opinion que l’on a de sa sureté",
+        "explanation": "Definisi ini membuat kebebasan terasa dari sisi warga. Konstitusi dapat bebas menurut hak sedangkan warga tidak bebas menurut kenyataan, dan sebaliknya. Pendapat tentang keamanan bukan ilusi semata: bila warga merasa tuduhan dapat datang tanpa aturan pasti, kebebasan politik sudah rusak sebelum hukuman dijatuhkan."
+      },
+      {
+        "arabic_phrase": "Quand l’innocence des citoyens n’est pas assurée, la liberté ne l’est pas non plus",
+        "explanation": "Kalimat ini merangkum Bab II. Contoh Cumae, Roma raja-raja, Clotaire, dan Charondas menunjukkan hukum pidana disempurnakan perlahan. Jaminan ketidakbersalahan bukan kemurahan hati penguasa, melainkan fondasi kebebasan; tanpa aturan saksi dan pembuktian yang pasti, keamanan warga bergantung pada kehendak penuduh."
+      },
+      {
+        "arabic_phrase": "il faut faire honorer la divinité, & ne la venger jamais",
+        "explanation": "Montesquieu membedakan penghormatan kepada ketuhanan dari pembalasan atas nama ketuhanan. Jika undang-undang manusia membalas wujud tak berhingga, hukuman akan diatur ketakberhinggaan, bukan kelemahan manusia. Karena itu penodaan suci tersembunyi tanpa perbuatan publik bukan bahan kejahatan, dan magistrat yang mengejarnya menghancurkan kebebasan dengan mempersenjatai hati nurani."
+      },
+      {
+        "arabic_phrase": "C’est assez que le crime de lese-majesté soit vague, pour que le gouvernement dégénere en despotisme",
+        "explanation": "Kekaburan rumusan adalah mekanisme despotisme. Contoh Cina memperlihatkan kurang hormat yang tidak ditentukan dapat menjadi dalih membunuh siapa pun. Bab VIII–X memperluas peringatan: memberi nama penghinaan majestas kepada perbuatan yang bukan kejahatan itu mengaburkan gagasan dan mengurangi kengerian kejahatan sejatinya."
+      },
+      {
+        "arabic_phrase": "Les lois ne se chargent de punir que les actions extérieures",
+        "explanation": "Marsyas dihukum karena mimpi memotong leher Dionysios, padahal pikiran yang bergabung dengan perbuatanlah yang dapat dipidana. Prinsip ini membatasi negara pada perbuatan lahiriah. Bab XII–XIII meneruskannya: kata dan tulisan menjadi pidana hanya bila menyiapkan, menyertai, atau mengikuti perbuatan pidana, bukan karena makna gandanya ditafsirkan penguasa."
+      },
+      {
+        "arabic_phrase": "Partout où cette loi est établie, non-seulement la liberté n’est plus, mais son ombre même",
+        "explanation": "Hukuman mati untuk kata tidak bijaksana menghapus bahkan bayangan kebebasan karena ucapan bergantung nada, kaitan, dan keheningan. Montesquieu tidak membela penghinaan kepada pangeran; ia mengusulkan hukuman perbaikan sederhana agar despotisme dilunakkan dan ketidakbersalahan tidak selalu terancam tuduhan penghinaan majestas."
+      }
+    ],
+    "benefits": [
+      "Memahami kebebasan warga sebagai keamanan dan rasa aman yang berdasar aturan.",
+      "Menuntut pembuktian dan saksi yang cukup sebelum hukuman berat.",
+      "Mengambil hukuman dari hakikat kejahatan, bukan kehendak pembuat undang-undang.",
+      "Membedakan penghormatan agama dari pembalasan atas nama agama.",
+      "Waspada pada tuduhan kabur yang mudah menjadi alat fitnah dan tirani.",
+      "Membedakan pikiran, kata, tulisan, dan perbuatan dalam hukum pidana.",
+      "Menjaga kesopanan dan kemanusiaan bahkan dalam hukuman."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini berguna menilai berita tuduhan, perundungan daring, dan aturan sekolah atau kampus: apakah rumusan pelanggaran jelas, bukti cukup, sanksi sebanding, dan ada ruang membela diri? Kata yang menyinggung dapat ditangani tanpa menjadikannya kejahatan terbesar, sedangkan ajakan yang bergabung dengan perbuatan kekerasan berbeda dari sekadar pendapat. Keamanan yang adil melindungi tertuduh dan masyarakat sekaligus."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah membaca Montesquieu membela sihir, bidah, atau kejahatan melawan hakikat; ia sendiri menyatakan tidak mengurangi kengerian dan tidak mengatakan bidah tidak boleh dihukum, melainkan menuntut kehati-hatian karena tuduhannya kabur. Kekeliruan kedua ialah menjadikan bab agama sebagai fatwa atau ajakan menghukum masa kini; teks adalah analisis hukum abad ke-18. Kekeliruan ketiga ialah menganggap gambaran budak sebagai persetujuan perbudakan; Montesquieu membatasi kesaksian budak dalam susunan yang ada, dan pembaca kini harus membacanya kritis sebagai sejarah, bukan pembenaran.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XII (edisi Garnier, Londres, 1777, tome 1), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), Buku XII tentang kebebasan warga"
+    ]
+  },
+  "title_id": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)",
+  "title_original": "De l'esprit des lois — Livre XII. Des lois qui forment la liberté politique dans son rapport avec le citoyen (Chapitres I–XV)",
+  "toc_label": "Unit 17 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab I–XV)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XII Bab I–XV diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 1, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan batas babnya dengan daftar isi tome 1 Wikisource: 80 blok judul bab dan paragraf, 4886 kata Prancis terkirim = kata sumber Buku XII Bab I–XV termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan dan aparat halaman/kepala halaman dibuang; ejaan abad ke-18 dipertahankan (espece, étoit, avoit, maniere, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (3922 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Kolasi visual penuh terhadap faksimile Garnier 1777, varian cetakan pertama 1748, ketepatan rujukan klasik dan laporan perjalanan, serta penilaian ahli atas generalisasi iklim/agama/perbudakan adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: Elle consiste dans la sureté, ou dans l’opinion que l’on a de sa sureté: Substring persis Bab I; definisi kebebasan warga. [terverifikasi]; il faut faire honorer la divinité, & ne la venger jamais: Substring persis Bab IV; pagar agama dan hukuman. [terverifikasi]; Les lois ne se chargent de punir que les actions extérieures: Substring persis Bab XI; pikiran dan perbuatan. [terverifikasi]; Kutipan Aristoteles, Prokopios, Tacitus, Suetonius, dan sumber Cina/Jepang dalam Bab II–XV: Dinisbatkan sebagaimana catatan Montesquieu sendiri; ketepatan rujukan dan laporan perjalanan cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}

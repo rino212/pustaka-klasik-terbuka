@@ -1,0 +1,954 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV): 76 blok Prancis/Indonesia sejajar 1:1 (EDL-20.01–EDL-20.76); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-20-done",
+  "glossary": [
+    {
+      "definition": "nature du climat = hakikat iklim.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "idée générale = gagasan umum.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "caractere de l’esprit = watak akal; passions du cœur = nafsu hati.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "différens = berbeda.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "fibres = serat; ressort = daya pegas; air chaud = udara panas.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "vigueur = kekuatan; timides = penakut; courageux = berani; peuples du nord = bangsa utara.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "sucs = cairan; chyle = kilus; vivacité = kelincahan.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "nerfs = saraf; tissu de la peau = jaringan kulit; sensation = sensasi.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "langue de mouton = lidah domba; microscope = mikroskop; organe du goût = organ pengecap.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "geler = membekukan; dégelée = mencair; gaine = sarung.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "observation = pengamatan; houpes nerveuses = jambul saraf.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "sensibilité = kepekaan; pays tempérés = negeri sedang; latitude = lintang.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "douleur = rasa sakit; déchirement = robeknya; écorcher = menguliti.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "délicatesse d’organes = kehalusan organ; union des deux sexes = persatuan kedua jenis kelamin.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "physique de l’amour = segi fisik cinta; accessoires = pelengkap.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "sérail = harem; chasse = perburuan; sincérité = ketulusan; inconstans = tidak tetap.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "chaleur excessive = panas berlebihan; abattement = kejatuhan; paresse = kemalasan.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "contradiction = pertentangan; peuples du midi = bangsa selatan.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "pénitences barbares = pertobatan barbar; nonchalance = kelalaian.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "imagination vive = imajinasi hidup; périls = bahaya.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "législateur sage = pembuat undang-undang bijaksana; bon sens = akal sehat.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "immutabilité = ketakberubahan; orient = Timur.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "impressions = kesan; contention = ketegangan; étrangler = mencekik.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "mauvais législateurs = pembuat undang-undang buruk; vices du climat = keburukan iklim.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "repos = istirahat; néant = ketiadaan; inaction = ketiadaan tindakan.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "métaphysique = metafisika; doctrine = ajaran; passif = pasif.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "sensés = masuk akal; causes physiques = sebab fisik; causes morales = sebab moral.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "culture des terres = penggarapan tanah.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "esprit de propriété = jiwa kepemilikan; paresse naturelle = kemalasan wajar.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "monachisme = kehidupan membiara.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "derviches = darwis; moines = rahib; spéculation = perenungan.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "oisifs = menganggur; vie spéculative = kehidupan perenungan; superflu = kelebihan.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "bonne coutume = kebiasaan baik.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "cérémonie = upacara; labourage = pembajakan; solennel = khidmat.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "laboureur = petani; mandarin = mandarin.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "faste = kemegahan; agriculture = pertanian.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "industrie = kerajinan/industri; encourager = mendorong.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "orgueilleuses = sombong; point d’honneur = titik kehormatan; prix = hadiah.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "sobriété = kesederhanaan.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "partie aqueuse = bagian berair; transpiration = keringat; liqueurs fortes = minuman keras; globules = butir.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "liqueurs spiritueuses = minuman beralkohol; humeurs = cairan tubuh.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "loi de Mahomet = undang-undang Muhammad (istilah Montesquieu); vin = anggur.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "ivrognerie = kemabukan; équateur = khatulistiwa; pôle = kutub.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "excès = kelebihan; ivre = mabuk; vice de nation = keburukan bangsa.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "relâchement = kendurnya; suc nourricier = cairan bergizi.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "manieres de vivre = cara hidup; se communiquent = berhubungan.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "maladies du climat = penyakit iklim.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "lepre = kusta; remedes = obat; prévoyance = kewaspadaan.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "croisades = Perang Salib; masse du peuple = massa rakyat.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "lépreux = orang kusta; effets civils = akibat sipil.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "conquêtes = penaklukan; milices = milisi.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "réglement = peraturan; suspendu = ditangguhkan.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "nouveau monde = dunia baru; soif de l’or = kehausan emas; levains = ragi/bibit penyakit.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "raisons pieuses = alasan saleh; mariage = perkawinan.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "santé = kesehatan; lois Mosaïques = undang-undang Musa.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "peste = wabah; ravages = kerusakan; pays infecté = negeri terinfeksi.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "pestiférés = orang berwabah; destin rigide = takdir kaku; spectateur = penonton.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "se tuent eux-mêmes = membunuh dirinya sendiri.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "sans sujet = tanpa sebab; scorbut = skorbut; loi naturelle = hukum alam.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "filtration = penyaringan; suc nerveux = cairan saraf; poids de la vie = beban kehidupan.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "homicide de soi-même = pembunuhan diri sendiri; démence = kegilaan.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "effets = akibat.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "maladie du climat = penyakit iklim; dégoût = kejijikan; chagrins = kesedihan.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "impatience = ketidaksabaran.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "courage = keberanian.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "légéreté = keringanan; opiniâtreté = kekerasan kepala.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "tyrannie = tirani; déconcerter = menggagalkan.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "sommeil = tidur; repos = istirahat.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "lime sourde = kikir tumpul; négociations = perundingan; traités = perjanjian.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "autres effets = akibat lain.",
+      "term": "Blok 70"
+    },
+    {
+      "definition": "anciens Germains = orang Jerman kuno; blessures = luka; Wisigoths = orang Wisigoth; ingénue = merdeka.",
+      "term": "Blok 71"
+    },
+    {
+      "definition": "vengeance particuliere = pembalasan perseorangan; adultere = zina; Maures = orang Moor.",
+      "term": "Blok 72"
+    },
+    {
+      "definition": "confiance = kepercayaan.",
+      "term": "Blok 73"
+    },
+    {
+      "definition": "atroce = kejam; menaces = ancaman; inquisition de la police = inkuisisi kepolisian.",
+      "term": "Blok 74"
+    },
+    {
+      "definition": "doux = lembut; compatissant = berbelas kasih; orphelins = anak yatim; succession = pewarisan.",
+      "term": "Blok 75"
+    },
+    {
+      "definition": "liberté à leurs esclaves = kebebasan kepada budak; candeur des mœurs = ketulusan adat; douceur des lois = kelembutan undang-undang.",
+      "term": "Blok 76"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-20",
+  "id_number": 20,
+  "intro": "Unit 20 memuat Buku XIV utuh Bab I–XV: undang-undang berkaitan dengan iklim, serat tubuh dan kepekaan, pertentangan watak bangsa selatan, ketakberubahan Timur, pembuat undang-undang baik dan buruk, penggarapan tanah, kehidupan membiara, kebiasaan Cina, kerajinan, kesederhanaan dan larangan anggur, penyakit iklim, bunuh diri, iklim Inggris, adat Jerman dan Wisigoth, serta kepercayaan undang-undang kepada rakyat. Pagar kritis wajib: fisiologi serat, generalisasi bangsa, agama, seksualitas, dan perbudakan adalah pandangan abad ke-18 yang banyak telah usang dan tidak boleh dibaca sebagai vonis atas bangsa, agama, atau pembenaran perbudakan masa kini. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)",
+  "lessons_for_youth": [
+    "Memisahkan konteks nyata dari stereotip iklim dan bangsa.",
+    "Melawan kecenderungan merusak dengan pendidikan dan undang-undang baik.",
+    "Mendorong kerja dan kerajinan melalui teladan serta hadiah.",
+    "Membaca penjelasan agama dalam teks sejarah secara kritis dan hormat.",
+    "Menyiapkan peraturan kesehatan untuk penyakit menular.",
+    "Menjaga kewaspadaan warga terhadap tirani yang mulai perlahan.",
+    "Menolak perbudakan dan perendahan bangsa atas nama hakikat."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)",
+  "number": 20,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-20",
+  "paragraphs": [
+    {
+      "english": "LIVRE XIV. Des Lois, dans le rapport qu’elles ont avec la nature du climat.",
+      "french": "LIVRE XIV. Des Lois, dans le rapport qu’elles ont avec la nature du climat.",
+      "id": "EDL-20.01",
+      "indonesian": "BUKU XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE PREMIER. — Idée générale.",
+      "french": "CHAPITRE PREMIER. — Idée générale.",
+      "id": "EDL-20.02",
+      "indonesian": "BAB I. — Gagasan umum.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "S’il est vrai que le caractere de l’esprit & les passions du cœur soient extrêmement différentes dans les divers climats, les lois doivent être relatives & à la différence de ces passions & à la différence de ces caracteres.",
+      "french": "S’il est vrai que le caractere de l’esprit & les passions du cœur soient extrêmement différentes dans les divers climats, les lois doivent être relatives & à la différence de ces passions & à la différence de ces caracteres.",
+      "id": "EDL-20.03",
+      "indonesian": "Jika benar watak akal dan nafsu hati sangat berbeda dalam berbagai iklim, undang-undang harus berkaitan dengan perbedaan nafsu ini dan perbedaan watak ini.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE II. — Combien les hommes sont différens dans les divers climats.",
+      "french": "CHAPITRE II. — Combien les hommes sont différens dans les divers climats.",
+      "id": "EDL-20.04",
+      "indonesian": "BAB II. — Betapa berbedanya manusia dalam berbagai iklim.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "L’air froid resserre les extrémités des fibres extérieures de notre corps; cela augmente leur ressort, & favorise le retour du sang des extrémités vers le cœur. Il diminue la longueur de ces mêmes fibres; il augmente donc encore par-là leur force. L’air chaud au contraire relâche les extrémités des fibres, & les alonge; il diminue donc leur force & leur ressort. Notes: Cela paroît même à la vue: dans le froid on paroît plus maigre. On sait qu’il raccourcit le fer.",
+      "french": "L’air froid resserre les extrémités des fibres extérieures de notre corps; cela augmente leur ressort, & favorise le retour du sang des extrémités vers le cœur. Il diminue la longueur de ces mêmes fibres; il augmente donc encore par-là leur force. L’air chaud au contraire relâche les extrémités des fibres, & les alonge; il diminue donc leur force & leur ressort. Notes: Cela paroît même à la vue: dans le froid on paroît plus maigre. On sait qu’il raccourcit le fer.",
+      "id": "EDL-20.05",
+      "indonesian": "Udara dingin mengerutkan ujung serat luar tubuh kita; hal itu menambah daya pegasnya dan menguntungkan kembalinya darah dari ujung ke jantung. Udara dingin mengurangi panjang serat yang sama; karena itu ia menambah lagi kekuatannya. Sebaliknya udara panas mengendurkan ujung serat dan memanjangkannya; karena itu ia mengurangi kekuatan dan daya pegasnya. Catatan: Hal itu bahkan tampak pada penglihatan: dalam dingin orang tampak lebih kurus. Orang tahu dingin memendekkan besi.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "On a donc plus de vigueur dans les climats froids. L’action du cœur & la réaction des extrémités des fibres s’y font mieux, les liqueurs sont mieux en équilibre, le sang est plus déterminé vers le cœur, & réciproquement le cœur a plus de puissance. Cette force plus grande doit produire bien des effets: par exemple, plus de confiance en soi-même, c’est-à-dire plus de courage; plus de connoissance de sa supériorité, c’est-à-dire, moins de désir de la vengeance; plus d’opinion de sa sureté, c’est-à-dire, plus de franchise, moins de soupçons, de politique & de ruses. Enfin, cela doit faire des caracteres bien différens. Mettez un homme dans un lieu chaud & enfermé; il souffrira, par les raisons que je viens de dire, une défaillance de cœur très-grande. Si dans cette circonstance on va lui proposer une action hardie, je crois qu’on l’y trouvera très-peu disposé; sa foiblesse présente mettra un découragement dans son ame; il craindra tout, parce qu’il sentira qu’il ne peut rien. Les peuples des pays chauds sont timides, comme les vieillards le sont; ceux des pays froids sont courageux, comme le sont les jeunes gens. Si nous faisons attention aux dernieres guerres, qui sont celles que nous avons le plus sous nos yeux, & dans lesquelles nous pouvons mieux voir de certains effets légers, imperceptibles de loin, nous sentirons bien que les peuples du nord transportés dans les pays du midi, n’y ont pas fait d’aussi belles actions que leurs compatriotes, qui, combattant dans leur propre climat, y jouissoient de tout leur courage. Notes: Celles pour la succession d’Espagne. En Espagne, par exemple.",
+      "french": "On a donc plus de vigueur dans les climats froids. L’action du cœur & la réaction des extrémités des fibres s’y font mieux, les liqueurs sont mieux en équilibre, le sang est plus déterminé vers le cœur, & réciproquement le cœur a plus de puissance. Cette force plus grande doit produire bien des effets: par exemple, plus de confiance en soi-même, c’est-à-dire plus de courage; plus de connoissance de sa supériorité, c’est-à-dire, moins de désir de la vengeance; plus d’opinion de sa sureté, c’est-à-dire, plus de franchise, moins de soupçons, de politique & de ruses. Enfin, cela doit faire des caracteres bien différens. Mettez un homme dans un lieu chaud & enfermé; il souffrira, par les raisons que je viens de dire, une défaillance de cœur très-grande. Si dans cette circonstance on va lui proposer une action hardie, je crois qu’on l’y trouvera très-peu disposé; sa foiblesse présente mettra un découragement dans son ame; il craindra tout, parce qu’il sentira qu’il ne peut rien. Les peuples des pays chauds sont timides, comme les vieillards le sont; ceux des pays froids sont courageux, comme le sont les jeunes gens. Si nous faisons attention aux dernieres guerres, qui sont celles que nous avons le plus sous nos yeux, & dans lesquelles nous pouvons mieux voir de certains effets légers, imperceptibles de loin, nous sentirons bien que les peuples du nord transportés dans les pays du midi, n’y ont pas fait d’aussi belles actions que leurs compatriotes, qui, combattant dans leur propre climat, y jouissoient de tout leur courage. Notes: Celles pour la succession d’Espagne. En Espagne, par exemple.",
+      "id": "EDL-20.06",
+      "indonesian": "Karena itu orang mempunyai lebih banyak kekuatan dalam iklim dingin. Tindakan jantung dan reaksi ujung serat di sana terjadi lebih baik, cairan lebih seimbang, darah lebih terarah ke jantung, dan sebaliknya jantung mempunyai lebih banyak kekuasaan. Kekuatan yang lebih besar ini harus menghasilkan banyak akibat: misalnya, lebih banyak kepercayaan diri, yaitu lebih banyak keberanian; lebih banyak pengetahuan tentang keunggulan diri, yaitu kurang keinginan membalas; lebih banyak pendapat tentang keamanan diri, yaitu lebih banyak keterusterangan, kurang kecurigaan, politik, dan tipu muslihat. Akhirnya, hal itu harus membuat watak yang sangat berbeda. Letakkan seseorang di tempat panas dan tertutup; ia akan menderita, karena alasan yang baru kukatakan, kelemahan jantung yang sangat besar. Jika dalam keadaan ini orang mengusulkan kepadanya perbuatan berani, aku percaya ia akan ditemukan sangat kurang siap; kelemahannya saat itu akan meletakkan keputusasaan dalam jiwanya; ia akan takut segalanya, karena ia akan merasa tidak dapat melakukan apa pun. Bangsa negeri panas penakut, seperti orang tua; bangsa negeri dingin berani, seperti pemuda. Jika kita memperhatikan perang terakhir, yaitu perang yang paling berada di depan mata kita dan tempat kita dapat melihat lebih baik akibat ringan tertentu yang tidak terasa dari jauh, kita akan merasakan bangsa utara yang dipindahkan ke negeri selatan tidak melakukan perbuatan seindah rekan senegeri mereka, yang, berperang dalam iklim mereka sendiri, menikmati seluruh keberanian mereka. Catatan: Perang untuk suksesi Spanyol. Di Spanyol, misalnya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La force des fibres des peuples du nord, fait que les sucs les plus grossiers sont tirés des alimens. Il en résulte deux choses: l’une que les parties du chyle, ou de la lymphe, sont plus propres, par leur grande surface, à être appliquées sur les fibres & à les nourrir: l’autre, qu’elles sont moins propres, par leur grossiéreté à donner une certaine subtilité au suc nerveux. Ces peuples auront donc de grands corps, & peu de vivacité.",
+      "french": "La force des fibres des peuples du nord, fait que les sucs les plus grossiers sont tirés des alimens. Il en résulte deux choses: l’une que les parties du chyle, ou de la lymphe, sont plus propres, par leur grande surface, à être appliquées sur les fibres & à les nourrir: l’autre, qu’elles sont moins propres, par leur grossiéreté à donner une certaine subtilité au suc nerveux. Ces peuples auront donc de grands corps, & peu de vivacité.",
+      "id": "EDL-20.07",
+      "indonesian": "Kekuatan serat bangsa utara membuat cairan paling kasar ditarik dari makanan. Dari situ lahir dua hal: yang satu, bagian kilus atau limfa lebih tepat, karena permukaannya besar, dilekatkan pada serat dan memberi makan serat; yang lain, bagian itu kurang tepat, karena kekasarannya, memberi kehalusan tertentu kepada cairan saraf. Karena itu bangsa ini akan mempunyai tubuh besar dan sedikit kelincahan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Les nerfs qui aboutissent de tous côtés au tissu de notre peau, sont chacun un faisceau de nerfs: ordinairement ce n’est pas tout le nerf qui est remué, c’en est une partie infiniment petite. Dans les pays chauds, où le tissu de la peau est relâché, les bouts des nerfs sont épanouis, & exposés à la plus petite action des objets les plus foibles. Dans les pays froids, le tissu de la peau est resserré, & les mamelons comprimés; les petites houpes sont en quelque façon paralytiques; la sensation ne passe guere au cerveau, que lorsqu’elle est extrêmement forte, & qu’elle est de tout le nerf ensemble. Mais c’est d’un nombre infini de petites sensations que dépendent l’imagination, le goût, la sensibilité, la vivacité.",
+      "french": "Les nerfs qui aboutissent de tous côtés au tissu de notre peau, sont chacun un faisceau de nerfs: ordinairement ce n’est pas tout le nerf qui est remué, c’en est une partie infiniment petite. Dans les pays chauds, où le tissu de la peau est relâché, les bouts des nerfs sont épanouis, & exposés à la plus petite action des objets les plus foibles. Dans les pays froids, le tissu de la peau est resserré, & les mamelons comprimés; les petites houpes sont en quelque façon paralytiques; la sensation ne passe guere au cerveau, que lorsqu’elle est extrêmement forte, & qu’elle est de tout le nerf ensemble. Mais c’est d’un nombre infini de petites sensations que dépendent l’imagination, le goût, la sensibilité, la vivacité.",
+      "id": "EDL-20.08",
+      "indonesian": "Saraf yang berakhir dari semua sisi pada jaringan kulit kita masing-masing adalah berkas saraf: biasanya bukan seluruh saraf yang digerakkan, melainkan bagian yang sangat kecil. Di negeri panas, tempat jaringan kulit kendur, ujung saraf mekar dan terbuka terhadap tindakan terkecil benda paling lemah. Di negeri dingin, jaringan kulit mengerut dan puting tertekan; jambul kecil dalam suatu cara lumpuh; sensasi hampir tidak sampai ke otak kecuali ketika sangat kuat dan berasal dari seluruh saraf bersama. Tetapi dari jumlah sensasi kecil tak berhingga bergantung imajinasi, selera, kepekaan, dan kelincahan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "J’ai observé le tissu extérieur d’une langue de mouton, dans l’endroit où elle paroît à la simple vue couverte de mamelons. J’ai vu avec un microscope, sur ces mamelons, de petits poils ou une espece de duvet; entre les mamelons, étoient des pyramides, qui formoient par le bout comme de petits pinceaux. Il y a grande apparence que ces pyramides sont le principal organe du goût.",
+      "french": "J’ai observé le tissu extérieur d’une langue de mouton, dans l’endroit où elle paroît à la simple vue couverte de mamelons. J’ai vu avec un microscope, sur ces mamelons, de petits poils ou une espece de duvet; entre les mamelons, étoient des pyramides, qui formoient par le bout comme de petits pinceaux. Il y a grande apparence que ces pyramides sont le principal organe du goût.",
+      "id": "EDL-20.09",
+      "indonesian": "Aku telah mengamati jaringan luar lidah domba, di tempat lidah itu tampak pada penglihatan sederhana tertutup puting. Aku melihat dengan mikroskop, pada puting ini, rambut kecil atau semacam bulu halus; di antara puting terdapat piramida, yang membentuk di ujungnya seperti kuas kecil. Sangat mungkin piramida ini adalah organ utama pengecap.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "J’ai fait geler la moitié de cette langue; & j’ai trouvé, à la simple vue, les mamelons considérablement diminués; quelques rangs même de mamelons s’étoient enfoncés dans leur gaine: j’en ai examiné le tissu avec le microscope, je n’ai plus vu de pyramides. À mesure que la langue s’est dégelée, les mamelons à la simple vue ont paru se relever; & au microscope, les petites houpes ont commencé à reparoître.",
+      "french": "J’ai fait geler la moitié de cette langue; & j’ai trouvé, à la simple vue, les mamelons considérablement diminués; quelques rangs même de mamelons s’étoient enfoncés dans leur gaine: j’en ai examiné le tissu avec le microscope, je n’ai plus vu de pyramides. À mesure que la langue s’est dégelée, les mamelons à la simple vue ont paru se relever; & au microscope, les petites houpes ont commencé à reparoître.",
+      "id": "EDL-20.10",
+      "indonesian": "Aku membekukan separuh lidah ini; dan aku menemukan, pada penglihatan sederhana, puting sangat berkurang; bahkan beberapa baris puting telah tenggelam ke dalam sarungnya: aku memeriksa jaringannya dengan mikroskop, aku tidak lagi melihat piramida. Sejauh lidah mencair, puting pada penglihatan sederhana tampak bangkit kembali; dan pada mikroskop, jambul kecil mulai muncul kembali.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Cette observation confirme ce que j’ai dit, que, dans les pays froids, les houpes nerveuses sont moins épanouies: elles s’enfoncent dans leurs gaines, où elles sont à couvert de l’action des objets extérieurs. Les sensations sont donc moins vives.",
+      "french": "Cette observation confirme ce que j’ai dit, que, dans les pays froids, les houpes nerveuses sont moins épanouies: elles s’enfoncent dans leurs gaines, où elles sont à couvert de l’action des objets extérieurs. Les sensations sont donc moins vives.",
+      "id": "EDL-20.11",
+      "indonesian": "Pengamatan ini mengukuhkan apa yang telah kukatakan, bahwa, di negeri dingin, jambul saraf kurang mekar: jambul itu tenggelam ke dalam sarungnya, tempat ia terlindung dari tindakan benda luar. Karena itu sensasi kurang hidup.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans les pays froids, on aura peu de sensibilité pour les plaisirs; elle sera plus grande dans les pays tempérés; dans les pays chauds, elle sera extrême. Comme on distingue les climats par les degrés de latitude, on pourroit les distinguer, pour ainsi dire, par les degrés de sensibilité. J’ai vu les opéras d’Angleterre & d’Italie; ce sont les mêmes pièces & les mêmes acteurs: mais la même musique produit des effets si differens sur les deux nations, l’une est si calme, & l’autre si transportée, que cela paroît inconcevable.",
+      "french": "Dans les pays froids, on aura peu de sensibilité pour les plaisirs; elle sera plus grande dans les pays tempérés; dans les pays chauds, elle sera extrême. Comme on distingue les climats par les degrés de latitude, on pourroit les distinguer, pour ainsi dire, par les degrés de sensibilité. J’ai vu les opéras d’Angleterre & d’Italie; ce sont les mêmes pièces & les mêmes acteurs: mais la même musique produit des effets si differens sur les deux nations, l’une est si calme, & l’autre si transportée, que cela paroît inconcevable.",
+      "id": "EDL-20.12",
+      "indonesian": "Di negeri dingin, orang akan mempunyai sedikit kepekaan terhadap kenikmatan; kepekaan itu akan lebih besar di negeri sedang; di negeri panas, kepekaan itu akan ekstrem. Sebagaimana iklim dibedakan menurut derajat lintang, iklim dapat dibedakan, dapat dikatakan, menurut derajat kepekaan. Aku telah melihat opera Inggris dan Italia; karya dan aktornya sama: tetapi musik yang sama menghasilkan akibat begitu berbeda pada kedua bangsa, yang satu begitu tenang dan yang lain begitu terbawa, sehingga hal itu tampak tak terpahami.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Il en sera de même de la douleur: elle est excitée en nous par le déchirement de quelque fibre de notre corps. L’auteur de la nature a établi que cette douleur seroit plus forte, à mesure que le dérangement seroit plus grand: or il est évident que les grands corps & les fibres grossieres des peuples du nord sont moins capables de dérangement, que les fibres délicates des peuples des pays chauds; l’ame y est donc moins sensible à la douleur. Il faut écorcher un Moscovite, pour lui donner du sentiment.",
+      "french": "Il en sera de même de la douleur: elle est excitée en nous par le déchirement de quelque fibre de notre corps. L’auteur de la nature a établi que cette douleur seroit plus forte, à mesure que le dérangement seroit plus grand: or il est évident que les grands corps & les fibres grossieres des peuples du nord sont moins capables de dérangement, que les fibres délicates des peuples des pays chauds; l’ame y est donc moins sensible à la douleur. Il faut écorcher un Moscovite, pour lui donner du sentiment.",
+      "id": "EDL-20.13",
+      "indonesian": "Demikian pula rasa sakit: rasa sakit dibangkitkan dalam kita oleh robeknya serat tertentu tubuh kita. Pencipta hakikat telah menetapkan rasa sakit ini akan lebih kuat sejauh gangguannya lebih besar: namun jelas tubuh besar dan serat kasar bangsa utara kurang mampu mengalami gangguan daripada serat halus bangsa negeri panas; karena itu jiwa di sana kurang peka terhadap rasa sakit. Orang Moskow harus dikuliti untuk memberinya perasaan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Avec cette délicatesse d’organes que l’on a dans les pays chauds, l’ame est souverainement émue par tout ce qui a du rapport à l’union des deux sexes; tout conduit à cet objet.",
+      "french": "Avec cette délicatesse d’organes que l’on a dans les pays chauds, l’ame est souverainement émue par tout ce qui a du rapport à l’union des deux sexes; tout conduit à cet objet.",
+      "id": "EDL-20.14",
+      "indonesian": "Dengan kehalusan organ yang dimiliki orang di negeri panas, jiwa sangat terharu oleh segala yang berkaitan dengan persatuan kedua jenis kelamin; segalanya mengantar kepada sasaran ini.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans les climats du nord, à peine le physique de l’amour a-t-il la force de se rendre bien sensible; dans les climats tempérés, l’amour accompagne de mille accessoires, se rend agréable par des choses, qui d’abord semblent être lui-même, & ne sont pas encore lui; dans les climats plus chauds, on aime l’amour pour lui-même, il est la cause unique du bonheur, il est la vie.",
+      "french": "Dans les climats du nord, à peine le physique de l’amour a-t-il la force de se rendre bien sensible; dans les climats tempérés, l’amour accompagne de mille accessoires, se rend agréable par des choses, qui d’abord semblent être lui-même, & ne sont pas encore lui; dans les climats plus chauds, on aime l’amour pour lui-même, il est la cause unique du bonheur, il est la vie.",
+      "id": "EDL-20.15",
+      "indonesian": "Dalam iklim utara, segi fisik cinta hampir tidak mempunyai kekuatan membuat dirinya sangat terasa; dalam iklim sedang, cinta, disertai seribu pelengkap, menjadi menyenangkan melalui hal-hal yang mula-mula tampak dirinya sendiri dan belum dirinya; dalam iklim lebih panas, orang mencintai cinta untuk dirinya sendiri, cinta adalah sebab tunggal kebahagiaan, cinta adalah kehidupan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans les pays du midi, une machine délicate, foible, mais sensible, se livre à un amour qui, dans un sérail, naît & se calme sans cesse; ou bien à un amour, qui laissant les femmes dans une plus grande indépendance, est exposé à mille troubles. Dans les pays du nord, une machine saine & bien constituée, mais lourde, trouve ses plaisirs dans tout ce qui peut remettre les esprits en mouvement, la chasse, les voyages, la guerre, le vin. Vous trouverez dans les climats du nord des peuples qui ont peu de vices, assez de vertus, beaucoup de sincérité & de franchise. Approchez des pays du midi, vous croirez vous éloigner de la morale même; des passions plus vives multiplieront les crimes; chacun cherchera à prendre sur les autres tous les avantages qui peuvent favoriser ces mêmes passions. Dans les pays tempérés, vous verrez des peuples inconstans dans leurs manieres, dans leurs vices mêmes, & dans leurs vertus: le climat n’y a pas une qualité assez déterminée pour les fixer eux-mêmes.",
+      "french": "Dans les pays du midi, une machine délicate, foible, mais sensible, se livre à un amour qui, dans un sérail, naît & se calme sans cesse; ou bien à un amour, qui laissant les femmes dans une plus grande indépendance, est exposé à mille troubles. Dans les pays du nord, une machine saine & bien constituée, mais lourde, trouve ses plaisirs dans tout ce qui peut remettre les esprits en mouvement, la chasse, les voyages, la guerre, le vin. Vous trouverez dans les climats du nord des peuples qui ont peu de vices, assez de vertus, beaucoup de sincérité & de franchise. Approchez des pays du midi, vous croirez vous éloigner de la morale même; des passions plus vives multiplieront les crimes; chacun cherchera à prendre sur les autres tous les avantages qui peuvent favoriser ces mêmes passions. Dans les pays tempérés, vous verrez des peuples inconstans dans leurs manieres, dans leurs vices mêmes, & dans leurs vertus: le climat n’y a pas une qualité assez déterminée pour les fixer eux-mêmes.",
+      "id": "EDL-20.16",
+      "indonesian": "Di negeri selatan, mesin halus, lemah, tetapi peka menyerahkan diri kepada cinta yang, dalam harem, lahir dan reda tanpa henti; atau kepada cinta yang, dengan membiarkan perempuan dalam kemerdekaan lebih besar, terbuka terhadap seribu gangguan. Di negeri utara, mesin sehat dan tersusun baik, tetapi berat, menemukan kenikmatannya dalam segala yang dapat menggerakkan kembali jiwa, perburuan, perjalanan, perang, anggur. Anda akan menemukan dalam iklim utara bangsa yang mempunyai sedikit keburukan, cukup kebajikan, banyak ketulusan dan keterusterangan. Dekatilah negeri selatan, Anda akan percaya menjauhi moral itu sendiri; nafsu yang lebih hidup akan memperbanyak kejahatan; setiap orang akan berusaha mengambil atas orang lain semua keuntungan yang dapat menguntungkan nafsu yang sama ini. Di negeri sedang, Anda akan melihat bangsa yang tidak tetap dalam tingkah lakunya, bahkan dalam keburukannya dan kebajikannya: iklim di sana tidak mempunyai kualitas cukup tertentu untuk menetapkan mereka sendiri.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La chaleur du climat peut être si excessive, que le corps y sera absolument sans force. Pour lors, l’abattement passera à l’esprit même; aucune curiosité, aucune noble entreprise, aucun sentiment généreux; les inclinations y seront toutes passives; la paresse y sera le bonheur; la plupart des châtimens y seront moins difficiles à soutenir, que l’action de l’ame; & la servitude moins insupportable, que la force d’esprit qui est nécessaire pour se conduire soi-même.",
+      "french": "La chaleur du climat peut être si excessive, que le corps y sera absolument sans force. Pour lors, l’abattement passera à l’esprit même; aucune curiosité, aucune noble entreprise, aucun sentiment généreux; les inclinations y seront toutes passives; la paresse y sera le bonheur; la plupart des châtimens y seront moins difficiles à soutenir, que l’action de l’ame; & la servitude moins insupportable, que la force d’esprit qui est nécessaire pour se conduire soi-même.",
+      "id": "EDL-20.17",
+      "indonesian": "Panas iklim dapat begitu berlebihan sehingga tubuh di sana mutlak tanpa kekuatan. Pada saat itu, kejatuhan akan berpindah ke akal itu sendiri; tidak ada rasa ingin tahu, tidak ada usaha luhur, tidak ada perasaan murah hati; kecenderungan di sana semuanya pasif; kemalasan di sana akan menjadi kebahagiaan; kebanyakan hukuman di sana akan kurang sulit ditanggung daripada tindakan jiwa; dan perhambaan kurang tak tertahankan daripada kekuatan akal yang perlu untuk memimpin diri sendiri.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE III. — Contradiction dans les caracteres de certains peuples du midi.",
+      "french": "CHAPITRE III. — Contradiction dans les caracteres de certains peuples du midi.",
+      "id": "EDL-20.18",
+      "indonesian": "BAB III. — Pertentangan dalam watak bangsa selatan tertentu.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Les Indiens sont naturellement sans courage, les enfans mêmes des Européens nés aux Indes, perdent celui de leur climat. Mais comment accorder cela avec leurs actions atroces, leurs coutumes, leurs pénitences barbares? Les hommes s’y soumettent à des maux incroyables; les femmes s’y brûlent elles-mêmes: voilà bien de la force pour tant de foiblesse. Notes: « Cent soldats d’Europe, dit Tavernier, n’auroient pas grand’peine à battre mille soldats Indiens ». Les Persans même qui s’établissent aux Indes, prennent, à la troisieme génération, la nonchalance & la lâcheté Indienne, Voyez Bernier, sur le Mogol, tom. I. p. 282.",
+      "french": "Les Indiens sont naturellement sans courage, les enfans mêmes des Européens nés aux Indes, perdent celui de leur climat. Mais comment accorder cela avec leurs actions atroces, leurs coutumes, leurs pénitences barbares? Les hommes s’y soumettent à des maux incroyables; les femmes s’y brûlent elles-mêmes: voilà bien de la force pour tant de foiblesse. Notes: « Cent soldats d’Europe, dit Tavernier, n’auroient pas grand’peine à battre mille soldats Indiens ». Les Persans même qui s’établissent aux Indes, prennent, à la troisieme génération, la nonchalance & la lâcheté Indienne, Voyez Bernier, sur le Mogol, tom. I. p. 282.",
+      "id": "EDL-20.19",
+      "indonesian": "Orang India secara wajar tanpa keberanian, bahkan anak orang Eropa yang lahir di India kehilangan keberanian iklim mereka. Tetapi bagaimana mendamaikan hal itu dengan perbuatan kejam mereka, kebiasaan mereka, pertobatan barbar mereka? Laki-laki di sana menundukkan diri pada keburukan tak terpercaya; perempuan di sana membakar diri mereka sendiri: itulah banyak kekuatan untuk begitu banyak kelemahan. Catatan: «Seratus prajurit Eropa, kata Tavernier, tidak akan banyak kesulitan mengalahkan seribu prajurit India.» Bahkan orang Persia yang menetap di India mengambil, pada generasi ketiga, kelalaian dan kepengecutan India, lihat Bernier, tentang Mogul, jilid I, hlm. 282.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La nature, qui a donné à ces peuples une foiblesse qui les rend timides, leur a donné aussi une imagination si vive, que tout les frappe à l’excès. Cette même délicatesse d’organes qui leur fait craindre la mort, sert aussi à leur faire redouter mille choses plus que la mort. C’est la même sensibilité qui leur fait fuir tous les périls, & les leur fait tous braver.",
+      "french": "La nature, qui a donné à ces peuples une foiblesse qui les rend timides, leur a donné aussi une imagination si vive, que tout les frappe à l’excès. Cette même délicatesse d’organes qui leur fait craindre la mort, sert aussi à leur faire redouter mille choses plus que la mort. C’est la même sensibilité qui leur fait fuir tous les périls, & les leur fait tous braver.",
+      "id": "EDL-20.20",
+      "indonesian": "Hakikat, yang telah memberi bangsa ini kelemahan yang menjadikan mereka penakut, juga memberi mereka imajinasi begitu hidup sehingga segalanya memukul mereka secara berlebihan. Kehalusan organ yang sama yang membuat mereka takut mati juga berfungsi membuat mereka gentar terhadap seribu hal lebih daripada kematian. Kepekaan yang sama inilah yang membuat mereka lari dari semua bahaya dan membuat mereka menantang semuanya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Comme une bonne éducation est plus nécessaire aux enfans qu’à ceux dont l’esprit est dans sa maturité; de même les peuples de ces climats ont plus besoin d’un législateur sage, que les peuples du nôtre. Plus on est aisément & fortement frappé, plus il importe de l’être d’une maniere convenable, de ne recevoir pas des préjugés, & d’être conduit par la raison. Du temps des Romains, les peuples du nord de l’Europe vivoient sans art, sans éducation, presque sans lois: & cependant, par le seul bon sens attaché aux fibres grossieres de ces climats, ils se maintinrent avec une sagesse admirable contre la puissance Romaine, jusqu’au moment où ils sortirent de leurs forêts pour la détruire.",
+      "french": "Comme une bonne éducation est plus nécessaire aux enfans qu’à ceux dont l’esprit est dans sa maturité; de même les peuples de ces climats ont plus besoin d’un législateur sage, que les peuples du nôtre. Plus on est aisément & fortement frappé, plus il importe de l’être d’une maniere convenable, de ne recevoir pas des préjugés, & d’être conduit par la raison. Du temps des Romains, les peuples du nord de l’Europe vivoient sans art, sans éducation, presque sans lois: & cependant, par le seul bon sens attaché aux fibres grossieres de ces climats, ils se maintinrent avec une sagesse admirable contre la puissance Romaine, jusqu’au moment où ils sortirent de leurs forêts pour la détruire.",
+      "id": "EDL-20.21",
+      "indonesian": "Sebagaimana pendidikan baik lebih perlu bagi anak daripada bagi orang yang akalnya dalam kematangan; demikian pula bangsa iklim ini lebih membutuhkan pembuat undang-undang bijaksana daripada bangsa iklim kita. Semakin mudah dan kuat orang terpukul, semakin penting terpukul dengan cara yang tepat, tidak menerima prasangka, dan dipimpin akal. Pada zaman orang Romawi, bangsa utara Eropa hidup tanpa kesenian, tanpa pendidikan, hampir tanpa undang-undang: namun, hanya melalui akal sehat yang melekat pada serat kasar iklim ini, mereka mempertahankan diri dengan kebijaksanaan mengagumkan melawan kekuasaan Romawi, sampai saat mereka keluar dari hutan mereka untuk menghancurkannya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE IV. — Cause de l’immutabilité de la religion, des mœurs, des manieres, des lois, dans les pays d’orient.",
+      "french": "CHAPITRE IV. — Cause de l’immutabilité de la religion, des mœurs, des manieres, des lois, dans les pays d’orient.",
+      "id": "EDL-20.22",
+      "indonesian": "BAB IV. — Sebab ketakberubahan agama, adat, tingkah laku, dan undang-undang di negeri Timur.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Si avec cette foiblesse d’organes qui fait recevoir aux peuples d’orient les impressions du monde les plus fortes, vous joignez une certaine paresse dans l’esprit naturellement liée avec celle du corps, qui fasse que cet esprit ne soit capable d’aucune action, d’aucun effort, d’aucune contention; vous comprendrez que l’ame qui a une fois reçu des impressions ne peut plus en changer. C’est ce qui fait que les lois, les mœurs & les manieres, même celles qui paroissent indifférentes, comme la façon de se vêtir, sont aujourd’hui en orient comme elles étoient il y a mille ans. Note: On voit, par un fragment de Nicolas de Damas, recueilli par Constantin Porphyrogenete, que la coutume étoit ancienne en orient, d’envoyer étrangler un gouverneur qui déplaisoit; elle étoit du temps des Medes.",
+      "french": "Si avec cette foiblesse d’organes qui fait recevoir aux peuples d’orient les impressions du monde les plus fortes, vous joignez une certaine paresse dans l’esprit naturellement liée avec celle du corps, qui fasse que cet esprit ne soit capable d’aucune action, d’aucun effort, d’aucune contention; vous comprendrez que l’ame qui a une fois reçu des impressions ne peut plus en changer. C’est ce qui fait que les lois, les mœurs & les manieres, même celles qui paroissent indifférentes, comme la façon de se vêtir, sont aujourd’hui en orient comme elles étoient il y a mille ans. Note: On voit, par un fragment de Nicolas de Damas, recueilli par Constantin Porphyrogenete, que la coutume étoit ancienne en orient, d’envoyer étrangler un gouverneur qui déplaisoit; elle étoit du temps des Medes.",
+      "id": "EDL-20.23",
+      "indonesian": "Jika bersama kelemahan organ yang membuat bangsa Timur menerima kesan paling kuat di dunia Anda gabungkan kemalasan tertentu dalam akal yang secara wajar terkait dengan kemalasan tubuh, yang membuat akal ini tidak mampu melakukan tindakan, usaha, atau ketegangan apa pun; Anda akan memahami jiwa yang sekali menerima kesan tidak lagi dapat berubah. Itulah yang membuat undang-undang, adat, dan tingkah laku, bahkan yang tampak tidak penting seperti cara berpakaian, dewasa ini di Timur sama seperti seribu tahun lalu. Catatan: Terlihat, dari fragmen Nikolaos dari Damaskus yang dikumpulkan Konstantinos Porphyrogennetos, kebiasaan kuno di Timur mengirim orang untuk mencekik gubernur yang tidak menyenangkan; kebiasaan itu berasal dari zaman orang Media.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE V. — Que les mauvais législateurs sont ceux qui ont favorisé les vices du climat, & les bons sont ceux qui s’y sont opposés.",
+      "french": "CHAPITRE V. — Que les mauvais législateurs sont ceux qui ont favorisé les vices du climat, & les bons sont ceux qui s’y sont opposés.",
+      "id": "EDL-20.24",
+      "indonesian": "BAB V. — Bahwa pembuat undang-undang buruk adalah mereka yang menguntungkan keburukan iklim, dan yang baik adalah mereka yang menentangnya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Les Indiens croient que le repos & le néant sont le fondement de toutes choses, & la fin où elles aboutissent. Ils regardent donc l’entiere inaction comme l’état le plus parfait & l’objet de leurs désirs. Ils donnent au souverain être le surnom d’immobile. Les Siamois croient que la félicité suprême consiste à n’être point obligé d’animer une machine & de faire agir un corps. Notes: Panamanack. Voyez Kircher. La Loubere, relation de Siam, p. 446.",
+      "french": "Les Indiens croient que le repos & le néant sont le fondement de toutes choses, & la fin où elles aboutissent. Ils regardent donc l’entiere inaction comme l’état le plus parfait & l’objet de leurs désirs. Ils donnent au souverain être le surnom d’immobile. Les Siamois croient que la félicité suprême consiste à n’être point obligé d’animer une machine & de faire agir un corps. Notes: Panamanack. Voyez Kircher. La Loubere, relation de Siam, p. 446.",
+      "id": "EDL-20.25",
+      "indonesian": "Orang India percaya istirahat dan ketiadaan adalah dasar semua hal dan akhir tempat semuanya bermuara. Karena itu mereka memandang ketiadaan tindakan sepenuhnya sebagai keadaan paling sempurna dan sasaran keinginan mereka. Mereka memberi wujud tertinggi julukan tak bergerak. Orang Siam percaya kebahagiaan tertinggi terdiri atas tidak wajib menghidupkan mesin dan membuat tubuh bertindak. Catatan: Panamanack. Lihat Kircher. La Loubère, Laporan Siam, hlm. 446.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans ces pays, où la chaleur excessive énerve & accable, le repos est si délicieux, & le mouvement si pénible, que ce systême de métaphysique paroît naturel; & Foë, législateur des Indes, a suivi ce qu’il sentoit, lorsqu’il a mis les hommes dans un état extrêmement passif: mais la doctrine, née de la paresse du climat, la favorisant à son tour, a causé mille maux. Note: Foë veut réduire le cœur au pur vide. « Nous avons des yeux & des oreilles; mais la perfection est de ne voir ni entendre: une bouche, des mains etc. la perfection est que ces membres soient dans l’inaction. » Ceci est tiré du dialogue d’un Philosophe Chinois, rapporté par le P. du Halde, tom. III.",
+      "french": "Dans ces pays, où la chaleur excessive énerve & accable, le repos est si délicieux, & le mouvement si pénible, que ce systême de métaphysique paroît naturel; & Foë, législateur des Indes, a suivi ce qu’il sentoit, lorsqu’il a mis les hommes dans un état extrêmement passif: mais la doctrine, née de la paresse du climat, la favorisant à son tour, a causé mille maux. Note: Foë veut réduire le cœur au pur vide. « Nous avons des yeux & des oreilles; mais la perfection est de ne voir ni entendre: une bouche, des mains etc. la perfection est que ces membres soient dans l’inaction. » Ceci est tiré du dialogue d’un Philosophe Chinois, rapporté par le P. du Halde, tom. III.",
+      "id": "EDL-20.26",
+      "indonesian": "Di negeri ini, tempat panas berlebihan melemahkan dan membebani, istirahat begitu nikmat dan gerakan begitu menyakitkan sehingga sistem metafisika ini tampak wajar; dan Fo, pembuat undang-undang India, mengikuti apa yang dirasakannya ketika ia meletakkan manusia dalam keadaan sangat pasif: tetapi ajaran, yang lahir dari kemalasan iklim, dengan menguntungkannya pada gilirannya, telah menimbulkan seribu keburukan. Catatan: Fo ingin mengembalikan hati kepada kekosongan murni. «Kita mempunyai mata dan telinga; tetapi kesempurnaan adalah tidak melihat maupun mendengar: mulut, tangan, dan sebagainya, kesempurnaan adalah anggota ini berada dalam ketiadaan tindakan.» Ini diambil dari dialog filsuf Cina, yang dilaporkan Pastor du Halde, jilid III.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Les législateurs de la Chine furent plus sensés, lorsque considérant les hommes, non pas dans l’état paisible où ils seront quelque jour, mais dans l’action propre à leur faire remplir les devoirs de la vie, ils firent leur religion, leur philosophie & leurs lois toutes pratiques. Plus les causes physiques portent les hommes au repos, plus les causes morales les en doivent éloigner.",
+      "french": "Les législateurs de la Chine furent plus sensés, lorsque considérant les hommes, non pas dans l’état paisible où ils seront quelque jour, mais dans l’action propre à leur faire remplir les devoirs de la vie, ils firent leur religion, leur philosophie & leurs lois toutes pratiques. Plus les causes physiques portent les hommes au repos, plus les causes morales les en doivent éloigner.",
+      "id": "EDL-20.27",
+      "indonesian": "Pembuat undang-undang Cina lebih masuk akal, ketika memandang manusia bukan dalam keadaan damai tempat mereka akan berada suatu hari, melainkan dalam tindakan yang tepat membuat mereka memenuhi kewajiban hidup, mereka membuat agama, filsafat, dan undang-undang mereka semuanya praktis. Semakin sebab fisik membawa manusia kepada istirahat, semakin sebab moral harus menjauhkannya dari istirahat.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VI. — De la culture des terres dans les climats chauds.",
+      "french": "CHAPITRE VI. — De la culture des terres dans les climats chauds.",
+      "id": "EDL-20.28",
+      "indonesian": "BAB VI. — Tentang penggarapan tanah dalam iklim panas.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La culture des terres est le plus grand travail des hommes. Plus le climat les porte à fuir ce travail, plus la religion & les lois doivent y exciter. Ainsi les lois des Indes, qui donnent les terres aux princes, & ôtent aux particuliers l’esprit de propriété, augmentent les mauvais effets du climat, c’est-à-dire, la paresse naturelle.",
+      "french": "La culture des terres est le plus grand travail des hommes. Plus le climat les porte à fuir ce travail, plus la religion & les lois doivent y exciter. Ainsi les lois des Indes, qui donnent les terres aux princes, & ôtent aux particuliers l’esprit de propriété, augmentent les mauvais effets du climat, c’est-à-dire, la paresse naturelle.",
+      "id": "EDL-20.29",
+      "indonesian": "Penggarapan tanah adalah pekerjaan terbesar manusia. Semakin iklim membawa mereka lari dari pekerjaan ini, semakin agama dan undang-undang harus mendorongnya. Demikianlah undang-undang India, yang memberi tanah kepada pangeran dan mencabut jiwa kepemilikan dari pribadi, menambah akibat buruk iklim, yaitu kemalasan wajar.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VII. — Du monachisme.",
+      "french": "CHAPITRE VII. — Du monachisme.",
+      "id": "EDL-20.30",
+      "indonesian": "BAB VII. — Tentang kehidupan membiara.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Le monachisme y fait les mêmes maux; il est né dans les pays chauds d’Orient, où l’on est moins porté à l’action qu’à la spéculation. En Asie le nombre des derviches ou moines semble augmenter avec la chaleur du climat; les Indes, où elle est excessive, en sont remplies: on trouve en Europe cette même différence.",
+      "french": "Le monachisme y fait les mêmes maux; il est né dans les pays chauds d’Orient, où l’on est moins porté à l’action qu’à la spéculation. En Asie le nombre des derviches ou moines semble augmenter avec la chaleur du climat; les Indes, où elle est excessive, en sont remplies: on trouve en Europe cette même différence.",
+      "id": "EDL-20.31",
+      "indonesian": "Kehidupan membiara di sana melakukan keburukan yang sama; ia lahir di negeri panas Timur, tempat orang kurang terdorong kepada tindakan daripada perenungan. Di Asia jumlah darwis atau rahib tampaknya bertambah bersama panas iklim; India, tempat panas berlebihan, dipenuhi mereka: di Eropa ditemukan perbedaan yang sama ini.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Pour vaincre la paresse du climat, il faudroit que les lois cherchassent à ôter tous les moyens de vivre sans travail: mais, dans le midi de l’Europe, elles font tout le contraire; elles donnent à ceux qui veulent être oisifs des places propres à la vie spéculative, & y attachent des richesses immenses. Ces gens, qui vivent dans une abondance qui leur est à charge, donnent avec raison leur superflu au bas peuple: il a perdu la propriété des biens; ils l’en dédommagent par l’oisiveté dont ils le font jouir; & il parvient à aimer sa misère même.",
+      "french": "Pour vaincre la paresse du climat, il faudroit que les lois cherchassent à ôter tous les moyens de vivre sans travail: mais, dans le midi de l’Europe, elles font tout le contraire; elles donnent à ceux qui veulent être oisifs des places propres à la vie spéculative, & y attachent des richesses immenses. Ces gens, qui vivent dans une abondance qui leur est à charge, donnent avec raison leur superflu au bas peuple: il a perdu la propriété des biens; ils l’en dédommagent par l’oisiveté dont ils le font jouir; & il parvient à aimer sa misère même.",
+      "id": "EDL-20.32",
+      "indonesian": "Untuk mengalahkan kemalasan iklim, undang-undang harus berusaha mencabut semua cara hidup tanpa bekerja: tetapi, di selatan Eropa, undang-undang melakukan sebaliknya; undang-undang memberi orang yang ingin menganggur tempat yang tepat untuk kehidupan perenungan dan melekatkan kekayaan sangat besar padanya. Orang-orang ini, yang hidup dalam kelimpahan yang membebani mereka, dengan alasan memberi kelebihan mereka kepada rakyat bawah: rakyat telah kehilangan kepemilikan harta; mereka menggantinya dengan kemalasan yang mereka buat dinikmatinya; dan rakyat sampai mencintai kemiskinannya sendiri.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VIII. — Bonne coutume de la Chine.",
+      "french": "CHAPITRE VIII. — Bonne coutume de la Chine.",
+      "id": "EDL-20.33",
+      "indonesian": "BAB VIII. — Kebiasaan baik Cina.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Les relations de la Chine nous parlent de la cérémonie d’ouvrir les terres, que l’empereur fait tous les ans. On a voulu exciter les peuples au labourage par cet acte public & solennel. Notes: Le P. du Halde, histoire de la Chine, tom. II. pag. 72. Plusieurs rois des Indes, font de même. Relation du royaume de Siam par la Loubere, p. 69. Venty, troisieme empereur de la troisieme dynastie, cultiva la terre de ses propres mains, & fit travailler à la soie, dans son palais, l’impératrice & ses femmes. Histoire de la Chine.",
+      "french": "Les relations de la Chine nous parlent de la cérémonie d’ouvrir les terres, que l’empereur fait tous les ans. On a voulu exciter les peuples au labourage par cet acte public & solennel. Notes: Le P. du Halde, histoire de la Chine, tom. II. pag. 72. Plusieurs rois des Indes, font de même. Relation du royaume de Siam par la Loubere, p. 69. Venty, troisieme empereur de la troisieme dynastie, cultiva la terre de ses propres mains, & fit travailler à la soie, dans son palais, l’impératrice & ses femmes. Histoire de la Chine.",
+      "id": "EDL-20.34",
+      "indonesian": "Laporan Cina berbicara kepada kita tentang upacara membuka tanah, yang dilakukan kaisar setiap tahun. Orang ingin mendorong rakyat kepada pembajakan melalui tindakan publik dan khidmat ini. Catatan: Pastor du Halde, Sejarah Cina, jilid II, hlm. 72. Beberapa raja India melakukan hal yang sama. Laporan Kerajaan Siam oleh La Loubère, hlm. 69. Venty, kaisar ketiga dinasti ketiga, menggarap tanah dengan tangannya sendiri dan membuat permaisuri dan istri-istrinya bekerja sutra di istananya. Sejarah Cina.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "De plus, l’Empereur est informé chaque année du laboureur qui s’est le plus distingué dans sa profession; il le fait mandarin du huitieme ordre.",
+      "french": "De plus, l’Empereur est informé chaque année du laboureur qui s’est le plus distingué dans sa profession; il le fait mandarin du huitieme ordre.",
+      "id": "EDL-20.35",
+      "indonesian": "Selain itu, Kaisar diberitahu setiap tahun tentang petani yang paling menonjol dalam profesinya; ia menjadikannya mandarin tingkat kedelapan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Chez les anciens Perses, le huitieme jour du mois nommé Chorremruz, les rois quittoient leur faste pour manger avec les laboureurs. Ces institutions sont admirables pour encourager l’agriculture. Note: M. Hyde, religion des Perses.",
+      "french": "Chez les anciens Perses, le huitieme jour du mois nommé Chorremruz, les rois quittoient leur faste pour manger avec les laboureurs. Ces institutions sont admirables pour encourager l’agriculture. Note: M. Hyde, religion des Perses.",
+      "id": "EDL-20.36",
+      "indonesian": "Di kalangan orang Persia kuno, pada hari kedelapan bulan bernama Chorremruz, raja meninggalkan kemegahannya untuk makan bersama petani. Lembaga ini mengagumkan untuk mendorong pertanian. Catatan: Tuan Hyde, Agama Orang Persia.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE IX. — Moyens d’encourager l’industrie.",
+      "french": "CHAPITRE IX. — Moyens d’encourager l’industrie.",
+      "id": "EDL-20.37",
+      "indonesian": "BAB IX. — Cara mendorong kerajinan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Je ferai voir au livre XIX, que les nations paresseuses sont ordinairement orgueilleuses. On pourroit tourner l’effet contre la cause, & détruire la paresse par l’orgueil. Dans le midi de l’Europe, où les peuples sont si frappés par le point d’honneur, il seroit bon de donner des prix aux laboureurs qui auroient le mieux cultivé leurs champs, ou aux ouvriers qui auroient porté plus loin leur industrie. Cette pratique réussira même par tout pays. Elle a servi de nos jours, en Irlande, à l’établissement d’une des plus importantes manufactures de toile qui soit en Europe.",
+      "french": "Je ferai voir au livre XIX, que les nations paresseuses sont ordinairement orgueilleuses. On pourroit tourner l’effet contre la cause, & détruire la paresse par l’orgueil. Dans le midi de l’Europe, où les peuples sont si frappés par le point d’honneur, il seroit bon de donner des prix aux laboureurs qui auroient le mieux cultivé leurs champs, ou aux ouvriers qui auroient porté plus loin leur industrie. Cette pratique réussira même par tout pays. Elle a servi de nos jours, en Irlande, à l’établissement d’une des plus importantes manufactures de toile qui soit en Europe.",
+      "id": "EDL-20.38",
+      "indonesian": "Aku akan memperlihatkan pada Buku XIX bahwa bangsa malas biasanya sombong. Orang dapat membalikkan akibat melawan sebab dan menghancurkan kemalasan melalui kesombongan. Di selatan Eropa, tempat rakyat begitu terpukul oleh titik kehormatan, baik memberi hadiah kepada petani yang paling baik menggarap ladangnya, atau kepada pekerja yang membawa kerajinannya lebih jauh. Praktik ini bahkan akan berhasil di semua negeri. Praktik itu telah berguna pada zaman kita, di Irlandia, untuk pendirian salah satu manufaktur kain terpenting di Eropa.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE X. — Des lois qui ont rapport à la sobriété des peuples.",
+      "french": "CHAPITRE X. — Des lois qui ont rapport à la sobriété des peuples.",
+      "id": "EDL-20.39",
+      "indonesian": "BAB X. — Tentang undang-undang yang berkaitan dengan kesederhanaan bangsa.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans les pays chauds, la partie aqueuse du sang se dissipe beaucoup par la transpiration; il y faut donc subsistuer un liquide pareil. L’eau y est d’un usage admirable, les liqueurs fortes y coaguleroient les globules du sang qui restent après la dissipation de la partie aqueuse. Notes: M. Bernier faisant un voyage de Lahor à Cachemir, écrivoit: « Mon corps est un crible; à peine ai-je avalé une pinte d’eau, que je la vois sortir comme une rosée de tous mes membres jusqu’au bout des doigts; j’en bois dix pintes par jour, & cela ne me fait point de mal ». Voyage de Bernier, tom. II. p. 261. Il y a dans le sang des globules rouges, des parties fibreuses, des globules blancs, & de l’eau dans laquelle nage tout cela.",
+      "french": "Dans les pays chauds, la partie aqueuse du sang se dissipe beaucoup par la transpiration; il y faut donc subsistuer un liquide pareil. L’eau y est d’un usage admirable, les liqueurs fortes y coaguleroient les globules du sang qui restent après la dissipation de la partie aqueuse. Notes: M. Bernier faisant un voyage de Lahor à Cachemir, écrivoit: « Mon corps est un crible; à peine ai-je avalé une pinte d’eau, que je la vois sortir comme une rosée de tous mes membres jusqu’au bout des doigts; j’en bois dix pintes par jour, & cela ne me fait point de mal ». Voyage de Bernier, tom. II. p. 261. Il y a dans le sang des globules rouges, des parties fibreuses, des globules blancs, & de l’eau dans laquelle nage tout cela.",
+      "id": "EDL-20.40",
+      "indonesian": "Di negeri panas, bagian berair darah banyak hilang melalui keringat; karena itu cairan serupa harus digantikan di sana. Air di sana berguna mengagumkan, minuman keras di sana akan menggumpalkan butir darah yang tersisa sesudah hilangnya bagian berair. Catatan: Tuan Bernier, yang melakukan perjalanan dari Lahore ke Kashmir, menulis: «Tubuhku adalah saringan; baru saja aku menelan satu pint air, aku melihatnya keluar seperti embun dari semua anggotaku sampai ujung jari; aku minum sepuluh pint sehari, dan itu tidak menyakitiku.» Perjalanan Bernier, jilid II, hlm. 261. Dalam darah ada butir merah, bagian berserat, butir putih, dan air tempat semuanya berenang.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans les pays froids, la partie aqueuse du sang s’exhale peu par la transpiration; elle reste en grande abondance. On y peut donc user de liqueurs spiritueuses, sans que le sang se coagule. On y est plein d’humeurs; les liqueurs fortes, qui donnent du mouvement au sang, y peuvent être convenables.",
+      "french": "Dans les pays froids, la partie aqueuse du sang s’exhale peu par la transpiration; elle reste en grande abondance. On y peut donc user de liqueurs spiritueuses, sans que le sang se coagule. On y est plein d’humeurs; les liqueurs fortes, qui donnent du mouvement au sang, y peuvent être convenables.",
+      "id": "EDL-20.41",
+      "indonesian": "Di negeri dingin, bagian berair darah sedikit menguap melalui keringat; bagian itu tersisa dalam kelimpahan besar. Karena itu orang dapat memakai minuman beralkohol di sana tanpa darah menggumpal. Orang di sana penuh cairan tubuh; minuman keras, yang memberi gerakan kepada darah, dapat cocok di sana.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La loi de Mahomet, qui défend de boire du vin, est donc une loi du climat d’Arabie: aussi, avant Mahomet, l’eau étoit-elle la boisson commune des Arabes. La loi qui defendoit aux Carthaginois de boire du vin, étoit aussi une loi du climat; effectivement le climat de ses deux pays est à peu près le même. Note: Platon, liv. II. des lois: Aristote, du soin des affaires domestiques: Eusebe, prép. évang. liv. XII. ch. xvii.",
+      "french": "La loi de Mahomet, qui défend de boire du vin, est donc une loi du climat d’Arabie: aussi, avant Mahomet, l’eau étoit-elle la boisson commune des Arabes. La loi qui defendoit aux Carthaginois de boire du vin, étoit aussi une loi du climat; effectivement le climat de ses deux pays est à peu près le même. Note: Platon, liv. II. des lois: Aristote, du soin des affaires domestiques: Eusebe, prép. évang. liv. XII. ch. xvii.",
+      "id": "EDL-20.42",
+      "indonesian": "Undang-undang Muhammad, yang melarang minum anggur, karena itu adalah undang-undang iklim Arabia: karena itu pula, sebelum Muhammad, air adalah minuman umum orang Arab. Undang-undang yang melarang orang Kartago minum anggur juga undang-undang iklim; memang iklim kedua negeri ini kurang lebih sama. Catatan: Plato, buku II Undang-Undang; Aristoteles, tentang pengurusan urusan rumah tangga; Eusebios, Persiapan Injil, buku XII, bab XVII.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Une pareille loi ne seroit pas bonne dans les pays froids, où le climat semble forcer à une certaine ivrognerie de nature, bien différente de celle de la personne. L’ivrognerie se trouve établie par toute la terre, dans la proportion de la froideur & de l’humidité du climat. Passez de l’équateur jusqu’à notre pôle, vous y verrez l’ivrognerie augmenter avec les degrés de latitude. Passez du même équateur au pôle opposé, vous y trouverez l’ivrognerie aller vers le midi, comme de ce côté-ci elle avoit été vers le nord. Note: Cela se voit dans les Hottentots & les peuples de la pointe du Chily, qui sont plus près du sud.",
+      "french": "Une pareille loi ne seroit pas bonne dans les pays froids, où le climat semble forcer à une certaine ivrognerie de nature, bien différente de celle de la personne. L’ivrognerie se trouve établie par toute la terre, dans la proportion de la froideur & de l’humidité du climat. Passez de l’équateur jusqu’à notre pôle, vous y verrez l’ivrognerie augmenter avec les degrés de latitude. Passez du même équateur au pôle opposé, vous y trouverez l’ivrognerie aller vers le midi, comme de ce côté-ci elle avoit été vers le nord. Note: Cela se voit dans les Hottentots & les peuples de la pointe du Chily, qui sont plus près du sud.",
+      "id": "EDL-20.43",
+      "indonesian": "Undang-undang semacam itu tidak akan baik di negeri dingin, tempat iklim tampaknya memaksa kemabukan hakikat tertentu, yang sangat berbeda dari kemabukan orang. Kemabukan ditemukan mapan di seluruh bumi, sebanding dengan kedinginan dan kelembapan iklim. Pergilah dari khatulistiwa sampai kutub kita, Anda akan melihat kemabukan bertambah bersama derajat lintang. Pergilah dari khatulistiwa yang sama ke kutub berlawanan, Anda akan menemukan kemabukan pergi ke selatan, sebagaimana di sisi ini kemabukan pergi ke utara. Catatan: Hal itu terlihat pada orang Hottentot dan bangsa ujung Chili, yang lebih dekat selatan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Il est naturel que, là où le vin est contraire au climat, & par conséquent à la santé, l’excès en soit plus sévérement puni, que dans les pays où l’ivrognerie a peu de mauvais effets pour la personne; où elle en a peu pour la société; où elle ne rend point les hommes furieux, mais seulement stupides. Ainsi les lois qui ont puni un homme ivre, & pour la faute qu’il faisoit & pour l’ivresse, n’étoient appliquables qu’à l’ivrognerie de la personne, & non à l’ivrognerie de la nation. Un Allemand boit par coutume, un Espagnol par choix. Note: Comme fit Pittacus, selon Aristote, politiq. liv. II. ch. iii. Il vivoit dans un climat ou l’ivrognerie n’est pas un vice de nation.",
+      "french": "Il est naturel que, là où le vin est contraire au climat, & par conséquent à la santé, l’excès en soit plus sévérement puni, que dans les pays où l’ivrognerie a peu de mauvais effets pour la personne; où elle en a peu pour la société; où elle ne rend point les hommes furieux, mais seulement stupides. Ainsi les lois qui ont puni un homme ivre, & pour la faute qu’il faisoit & pour l’ivresse, n’étoient appliquables qu’à l’ivrognerie de la personne, & non à l’ivrognerie de la nation. Un Allemand boit par coutume, un Espagnol par choix. Note: Comme fit Pittacus, selon Aristote, politiq. liv. II. ch. iii. Il vivoit dans un climat ou l’ivrognerie n’est pas un vice de nation.",
+      "id": "EDL-20.44",
+      "indonesian": "Wajar, di tempat anggur berlawanan dengan iklim dan karena itu dengan kesehatan, kelebihannya dihukum lebih keras daripada di negeri tempat kemabukan mempunyai sedikit akibat buruk bagi orang; tempat kemabukan mempunyai sedikit akibat bagi masyarakat; tempat kemabukan tidak menjadikan manusia mengamuk, melainkan hanya bodoh. Demikianlah undang-undang yang menghukum orang mabuk, baik untuk kesalahan yang dilakukannya maupun untuk kemabukannya, hanya dapat diterapkan pada kemabukan orang, bukan kemabukan bangsa. Orang Jerman minum karena kebiasaan, orang Spanyol karena pilihan. Catatan: Seperti dilakukan Pittakos, menurut Aristoteles, Politik, buku II, bab III. Ia hidup dalam iklim tempat kemabukan bukan keburukan bangsa.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans les pays chauds, le relâchement des fibres produit une grande transpiration des liquides: mais les parties solides se dissipent moins. Les fibres, qui n’ont qu’une action très-foible & peu de ressort, ne s’usent guere; il faut peu de suc nourricier pour les réparer: on mange donc très-peu.",
+      "french": "Dans les pays chauds, le relâchement des fibres produit une grande transpiration des liquides: mais les parties solides se dissipent moins. Les fibres, qui n’ont qu’une action très-foible & peu de ressort, ne s’usent guere; il faut peu de suc nourricier pour les réparer: on mange donc très-peu.",
+      "id": "EDL-20.45",
+      "indonesian": "Di negeri panas, kendurnya serat menghasilkan keringat cairan yang besar: tetapi bagian padat kurang hilang. Serat, yang hanya mempunyai tindakan sangat lemah dan sedikit daya pegas, hampir tidak aus; diperlukan sedikit cairan bergizi untuk memperbaikinya: karena itu orang makan sangat sedikit.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Ce sont les différens besoins, dans les différens climats, qui ont formé les différentes manieres de vivre; & ces différentes manieres de vivre ont formé les diverses sortes de lois. Que dans une nation les hommes se communiquent beaucoup, il faut de certaines lois; il en faut d’autres, chez un peuple où l’on ne se communique point.",
+      "french": "Ce sont les différens besoins, dans les différens climats, qui ont formé les différentes manieres de vivre; & ces différentes manieres de vivre ont formé les diverses sortes de lois. Que dans une nation les hommes se communiquent beaucoup, il faut de certaines lois; il en faut d’autres, chez un peuple où l’on ne se communique point.",
+      "id": "EDL-20.46",
+      "indonesian": "Kebutuhan berbeda dalam iklim berbeda-lah yang membentuk cara hidup berbeda; dan cara hidup berbeda ini membentuk berbagai jenis undang-undang. Jika dalam bangsa manusia banyak berhubungan, diperlukan undang-undang tertentu; diperlukan undang-undang lain pada bangsa tempat orang tidak berhubungan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XI. — Des lois qui ont du rapport aux maladies du climat.",
+      "french": "CHAPITRE XI. — Des lois qui ont du rapport aux maladies du climat.",
+      "id": "EDL-20.47",
+      "indonesian": "BAB XI. — Tentang undang-undang yang berkaitan dengan penyakit iklim.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Hérodote nous dit que les lois des Juifs sur la lepre ont été tirées de la pratique des Égyptiens. En effet, les mêmes maladies demandoient les mêmes remedes. Ces lois furent inconnues aux Grecs & aux premiers Romains aussi bien que le mal. Le climat de l’Égypte & de la Palestine les rendit nécessaires; & la facilité qu’a cette maladie à se rendre populaire, nous doit bien faire sentir la sagesse & la prévoyance de ces lois. Note: Liv. II.",
+      "french": "Hérodote nous dit que les lois des Juifs sur la lepre ont été tirées de la pratique des Égyptiens. En effet, les mêmes maladies demandoient les mêmes remedes. Ces lois furent inconnues aux Grecs & aux premiers Romains aussi bien que le mal. Le climat de l’Égypte & de la Palestine les rendit nécessaires; & la facilité qu’a cette maladie à se rendre populaire, nous doit bien faire sentir la sagesse & la prévoyance de ces lois. Note: Liv. II.",
+      "id": "EDL-20.48",
+      "indonesian": "Herodotos mengatakan kepada kita undang-undang orang Yahudi tentang kusta diambil dari praktik orang Mesir. Memang, penyakit yang sama menuntut obat yang sama. Undang-undang ini tidak dikenal orang Yunani dan orang Romawi pertama, sama seperti penyakitnya. Iklim Mesir dan Palestina menjadikannya perlu; dan kemudahan penyakit ini menjadi umum harus membuat kita merasakan kebijaksanaan dan kewaspadaan undang-undang ini. Catatan: Buku II.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Nous en avons nous-mêmes éprouvé les effets. Les croisades nous avoient apporté la lepre; les réglemens sages que l’on fit l’empêcherent de gagner la masse du peuple.",
+      "french": "Nous en avons nous-mêmes éprouvé les effets. Les croisades nous avoient apporté la lepre; les réglemens sages que l’on fit l’empêcherent de gagner la masse du peuple.",
+      "id": "EDL-20.49",
+      "indonesian": "Kita sendiri telah mengalami akibatnya. Perang Salib telah membawa kusta kepada kita; peraturan bijaksana yang dibuat mencegahnya mencapai massa rakyat.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "On voit par la loi des Lombards, que cette maladie étoit répandue en Italie avant les croisades, & mérita l’attention des législateurs. Rotharis ordonna qu’un lépreux, chassé de sa maison & relégué dans un endroit particulier, ne pourroit disposer de ses biens; parce que, dès le moment qu’il avoit été tiré de sa maison, il étoit censé mort. Pour empêcher toute communication avec les lépreux, on les rendoit incapables des effets civils. Note: Liv. II. tit 1. §. 3. & tit. 18. §. 1.",
+      "french": "On voit par la loi des Lombards, que cette maladie étoit répandue en Italie avant les croisades, & mérita l’attention des législateurs. Rotharis ordonna qu’un lépreux, chassé de sa maison & relégué dans un endroit particulier, ne pourroit disposer de ses biens; parce que, dès le moment qu’il avoit été tiré de sa maison, il étoit censé mort. Pour empêcher toute communication avec les lépreux, on les rendoit incapables des effets civils. Note: Liv. II. tit 1. §. 3. & tit. 18. §. 1.",
+      "id": "EDL-20.50",
+      "indonesian": "Terlihat dari undang-undang orang Lombard penyakit ini tersebar di Italia sebelum Perang Salib dan layak mendapat perhatian pembuat undang-undang. Rothari memerintahkan orang kusta, yang diusir dari rumahnya dan dibuang ke tempat khusus, tidak dapat mengatur hartanya; karena, sejak saat ia diambil dari rumahnya, ia dianggap mati. Untuk mencegah semua hubungan dengan orang kusta, orang menjadikan mereka tidak mampu melakukan akibat sipil. Catatan: Buku II, judul 1, § 3, dan judul 18, § 1.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Je pense que cette maladie fut apportée en Italie par les conquêtes des empereurs Grecs, dans les armées desquels il pouvoit y avoir des milices de la Palestine ou de l’Égypte. Quoi qu’il en soit, les progrès en furent arrêtés jusqu’au temps des croisades.",
+      "french": "Je pense que cette maladie fut apportée en Italie par les conquêtes des empereurs Grecs, dans les armées desquels il pouvoit y avoir des milices de la Palestine ou de l’Égypte. Quoi qu’il en soit, les progrès en furent arrêtés jusqu’au temps des croisades.",
+      "id": "EDL-20.51",
+      "indonesian": "Aku berpikir penyakit ini dibawa ke Italia oleh penaklukan kaisar Yunani, yang pasukannya mungkin mempunyai milisi Palestina atau Mesir. Apa pun halnya, kemajuannya dihentikan sampai zaman Perang Salib.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "On dit que les soldats de Pompée revenant de Syrie, rapporterent une maladie à peu près pareille à la lepre. Aucun réglement, fait pour lors, n’est venu jusqu’à nous: mais il y a apparence qu’il y en eut, puisque ce mal fut suspendu jusqu’au temps des Lombards.",
+      "french": "On dit que les soldats de Pompée revenant de Syrie, rapporterent une maladie à peu près pareille à la lepre. Aucun réglement, fait pour lors, n’est venu jusqu’à nous: mais il y a apparence qu’il y en eut, puisque ce mal fut suspendu jusqu’au temps des Lombards.",
+      "id": "EDL-20.52",
+      "indonesian": "Dikatakan prajurit Pompeius yang kembali dari Suriah membawa penyakit kurang lebih serupa kusta. Tidak ada peraturan, yang dibuat saat itu, sampai kepada kita: tetapi tampaknya ada peraturan, karena penyakit ini ditangguhkan sampai zaman orang Lombard.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Il y a deux siecles, qu’une maladie inconnue à nos peres passa du nouveau monde dans celui-ci, & vint attaquer la nature humaine jusques dans la source de la vie & des plaisirs. On vit la plupart des plus grandes familles du midi de l’Europe périr par un mal qui devint trop commun pour être honteux, & ne fut plus que funeste. Ce fut la soif de l’or qui perpétua cette maladie: on alla sans cesse en Amérique, & on en rapporta toujours de nouveaux levains.",
+      "french": "Il y a deux siecles, qu’une maladie inconnue à nos peres passa du nouveau monde dans celui-ci, & vint attaquer la nature humaine jusques dans la source de la vie & des plaisirs. On vit la plupart des plus grandes familles du midi de l’Europe périr par un mal qui devint trop commun pour être honteux, & ne fut plus que funeste. Ce fut la soif de l’or qui perpétua cette maladie: on alla sans cesse en Amérique, & on en rapporta toujours de nouveaux levains.",
+      "id": "EDL-20.53",
+      "indonesian": "Dua abad lalu, penyakit yang tidak dikenal ayah kita berpindah dari dunia baru ke dunia ini dan menyerang hakikat manusia sampai sumber kehidupan dan kenikmatan. Terlihat kebanyakan keluarga terbesar selatan Eropa binasa oleh penyakit yang menjadi terlalu umum untuk memalukan dan tidak lagi kecuali mencelakakan. Kehausan emaslah yang melanggengkan penyakit ini: orang terus-menerus pergi ke Amerika dan selalu membawa kembali ragi baru darinya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Des raisons pieuses voulurent demander qu’on laissât cette punition sur le crime: mais cette calamité étoit entrée dans le sein du mariage, & avoit déjà corrompu l’enfance même.",
+      "french": "Des raisons pieuses voulurent demander qu’on laissât cette punition sur le crime: mais cette calamité étoit entrée dans le sein du mariage, & avoit déjà corrompu l’enfance même.",
+      "id": "EDL-20.54",
+      "indonesian": "Alasan saleh ingin meminta hukuman ini dibiarkan atas kejahatan: tetapi bencana ini telah masuk ke dalam pangkuan perkawinan dan telah merusak masa kanak-kanak itu sendiri.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Comme il est de la sagesse des législateurs de veiller à la santé des citoyens, il eût été très-censé d’arrêter cette communication par des lois faites sur le plan des lois Mosaïques.",
+      "french": "Comme il est de la sagesse des législateurs de veiller à la santé des citoyens, il eût été très-censé d’arrêter cette communication par des lois faites sur le plan des lois Mosaïques.",
+      "id": "EDL-20.55",
+      "indonesian": "Karena kebijaksanaan pembuat undang-undang ialah menjaga kesehatan warga, sangat masuk akal menghentikan hubungan ini melalui undang-undang yang dibuat menurut rancangan undang-undang Musa.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La peste est un mal dont les ravages sont encore plus promps & plus rapides. Son siege principal est en Égypte, d’où elle se répand par tout l’univers. On a fait dans la plupart des états de l’Europe de très-bons réglemens pour l’empêcher d’y pénétrer; & on a imaginé de nos jours un moyen admirable de l’arrêter: on forme une ligne de troupes autour du pays infecté, qui empêche toute communication.",
+      "french": "La peste est un mal dont les ravages sont encore plus promps & plus rapides. Son siege principal est en Égypte, d’où elle se répand par tout l’univers. On a fait dans la plupart des états de l’Europe de très-bons réglemens pour l’empêcher d’y pénétrer; & on a imaginé de nos jours un moyen admirable de l’arrêter: on forme une ligne de troupes autour du pays infecté, qui empêche toute communication.",
+      "id": "EDL-20.56",
+      "indonesian": "Wabah adalah penyakit yang kerusakannya bahkan lebih segera dan lebih cepat. Pusat utamanya di Mesir, dari sana ia menyebar ke seluruh alam. Dalam kebanyakan negara Eropa orang telah membuat peraturan sangat baik untuk mencegahnya masuk; dan pada zaman kita orang membayangkan cara mengagumkan menghentikannya: orang membentuk garis pasukan di sekeliling negeri terinfeksi, yang mencegah semua hubungan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Les Turcs qui n’ont à cet égard aucune police, voient les Chrétiens, dans la même ville, échapper au danger, & eux seuls périr; ils achetent les habits des pestiférés, s’en vêtissent, & vont leur train. La doctrine d’un destin rigide qui regle tout, fait du magistrat un spectateur tranquille: il pense que Dieu a déjà tout fait, & que lui n’a rien à faire. Note: Ricaut, de l’empire Ottoman, p. 284.",
+      "french": "Les Turcs qui n’ont à cet égard aucune police, voient les Chrétiens, dans la même ville, échapper au danger, & eux seuls périr; ils achetent les habits des pestiférés, s’en vêtissent, & vont leur train. La doctrine d’un destin rigide qui regle tout, fait du magistrat un spectateur tranquille: il pense que Dieu a déjà tout fait, & que lui n’a rien à faire. Note: Ricaut, de l’empire Ottoman, p. 284.",
+      "id": "EDL-20.57",
+      "indonesian": "Orang Turki, yang dalam hal ini tidak mempunyai ketertiban, melihat orang Kristen, di kota yang sama, lolos dari bahaya dan mereka sendiri binasa; mereka membeli pakaian orang berwabah, memakainya, dan berjalan menurut kebiasaan mereka. Ajaran takdir kaku yang mengatur segalanya menjadikan magistrat penonton tenang: ia berpikir Allah telah melakukan segalanya dan ia tidak mempunyai apa pun untuk dilakukan. Catatan: Ricaut, tentang Kekaisaran Utsmani, hlm. 284.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XII. — Des Lois contre ceux qui se tuent eux-mêmes.",
+      "french": "CHAPITRE XII. — Des Lois contre ceux qui se tuent eux-mêmes.",
+      "id": "EDL-20.58",
+      "indonesian": "BAB XII. — Tentang undang-undang melawan orang yang membunuh dirinya sendiri.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Nous ne voyons point dans les histoires, que les Romains se fissent mourir sans sujet: mais les Anglois se tuent sans qu’on puisse imaginer aucune raison qui les y détermine; ils se tuent dans le sein même du bonheur. Cette action chez les Romains étoit l’effet de l’éducation; elle tenoit à leurs manieres de penser & à leurs coutumes: chez les Anglois, elle est l’effet d’une maladie; elle tient à l’état physique de la machine, & est indépendante de toute autre cause. Notes: L’action de ceux qui se tuent eux-mêmes, est contraire à la loi naturelle, & à la religion révélée. Elle pourroit bien être compliquée avec le scorbut; qui, sur-tout dans quelques pays, rend un homme bizarre & insupportable à lui-même. Voyage de Francis Pyrard, part. II. chap. XXI.",
+      "french": "Nous ne voyons point dans les histoires, que les Romains se fissent mourir sans sujet: mais les Anglois se tuent sans qu’on puisse imaginer aucune raison qui les y détermine; ils se tuent dans le sein même du bonheur. Cette action chez les Romains étoit l’effet de l’éducation; elle tenoit à leurs manieres de penser & à leurs coutumes: chez les Anglois, elle est l’effet d’une maladie; elle tient à l’état physique de la machine, & est indépendante de toute autre cause. Notes: L’action de ceux qui se tuent eux-mêmes, est contraire à la loi naturelle, & à la religion révélée. Elle pourroit bien être compliquée avec le scorbut; qui, sur-tout dans quelques pays, rend un homme bizarre & insupportable à lui-même. Voyage de Francis Pyrard, part. II. chap. XXI.",
+      "id": "EDL-20.59",
+      "indonesian": "Kita tidak melihat dalam sejarah orang Romawi membuat diri mati tanpa sebab: tetapi orang Inggris membunuh diri tanpa orang dapat membayangkan alasan apa pun yang menentukannya; mereka membunuh diri bahkan dalam pangkuan kebahagiaan. Perbuatan ini pada orang Romawi adalah akibat pendidikan; perbuatan itu terkait cara berpikir dan kebiasaan mereka: pada orang Inggris, perbuatan itu akibat penyakit; perbuatan itu terkait keadaan fisik mesin dan terlepas dari sebab lain. Catatan: Perbuatan orang yang membunuh dirinya sendiri berlawanan dengan hukum alam dan agama wahyu. Penyakit itu mungkin bercampur dengan skorbut; yang, terutama di beberapa negeri, menjadikan seseorang aneh dan tak tertahankan bagi dirinya sendiri. Perjalanan Francis Pyrard, bagian II, bab XXI.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Il y a apparence que c’est un défaut de filtration du suc nerveux; la machine dont les forces motrices se trouvent à tout moment sans action, est lasse d’elle-même; l’ame ne sent point de douleur, mais une certaine difficulté de l’existence. La douleur est un mal local, qui nous porte au désir de voir cesser cette douleur; le poids de la vie est un mal qui n’a point de lieu particulier, & qui nous porte au désir de voir finir cette vie.",
+      "french": "Il y a apparence que c’est un défaut de filtration du suc nerveux; la machine dont les forces motrices se trouvent à tout moment sans action, est lasse d’elle-même; l’ame ne sent point de douleur, mais une certaine difficulté de l’existence. La douleur est un mal local, qui nous porte au désir de voir cesser cette douleur; le poids de la vie est un mal qui n’a point de lieu particulier, & qui nous porte au désir de voir finir cette vie.",
+      "id": "EDL-20.60",
+      "indonesian": "Tampaknya itu cacat penyaringan cairan saraf; mesin yang kekuatan penggeraknya setiap saat tanpa tindakan lelah terhadap dirinya sendiri; jiwa tidak merasakan rasa sakit, melainkan kesulitan keberadaan tertentu. Rasa sakit adalah keburukan setempat, yang membawa kita kepada keinginan melihat rasa sakit ini berhenti; beban kehidupan adalah keburukan yang tidak mempunyai tempat khusus dan membawa kita kepada keinginan melihat kehidupan ini berakhir.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Il est clair que les lois civiles de quelques pays, ont eu des raisons pour flétrir l’homicide de soi-même: mais en Angleterre, on ne peut pas plus le punir, qu’on ne punit les effets de la démence.",
+      "french": "Il est clair que les lois civiles de quelques pays, ont eu des raisons pour flétrir l’homicide de soi-même: mais en Angleterre, on ne peut pas plus le punir, qu’on ne punit les effets de la démence.",
+      "id": "EDL-20.61",
+      "indonesian": "Jelas undang-undang sipil beberapa negeri mempunyai alasan mencap buruk pembunuhan diri sendiri: tetapi di Inggris, orang tidak dapat menghukumnya lebih daripada orang menghukum akibat kegilaan.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Effets qui résultent du climat d’Angleterre.",
+      "french": "CHAPITRE XIII. — Effets qui résultent du climat d’Angleterre.",
+      "id": "EDL-20.62",
+      "indonesian": "BAB XIII. — Akibat yang lahir dari iklim Inggris.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Dans une nation à qui une maladie du climat affecte tellement l’ame, qu’elle pourroit porter le dégoût de toutes choses jusqu’à celui de la vie; on voit bien que le gouvernement qui conviendroit le mieux à des gens à qui tout seroit insupportable, seroit celui où ils ne pourroient pas se prendre à un seul de ce qui causeroit leurs chagrins; & où les lois gouvernant plutôt que les hommes, il faudroit, pour changer l’état, les renverser elles-mêmes.",
+      "french": "Dans une nation à qui une maladie du climat affecte tellement l’ame, qu’elle pourroit porter le dégoût de toutes choses jusqu’à celui de la vie; on voit bien que le gouvernement qui conviendroit le mieux à des gens à qui tout seroit insupportable, seroit celui où ils ne pourroient pas se prendre à un seul de ce qui causeroit leurs chagrins; & où les lois gouvernant plutôt que les hommes, il faudroit, pour changer l’état, les renverser elles-mêmes.",
+      "id": "EDL-20.63",
+      "indonesian": "Dalam bangsa yang penyakit iklimnya begitu mempengaruhi jiwa sehingga dapat membawa kejijikan terhadap segalanya sampai kejijikan terhadap kehidupan; terlihat pemerintahan yang paling cocok bagi orang yang segalanya tak tertahankan baginya adalah pemerintahan tempat mereka tidak dapat menyalahkan satu orang atas apa yang menimbulkan kesedihan mereka; dan tempat undang-undang memerintah lebih daripada manusia, untuk mengubah negara orang harus menggulingkan undang-undang itu sendiri.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Que si la même nation avoit encore reçu du climat un certain caractere d’impatience, qui ne lui permit pas de souffrir long-temps les mêmes choses, on voit bien que le gouvernement dont nous venons de parler, seroit encore le plus convenable.",
+      "french": "Que si la même nation avoit encore reçu du climat un certain caractere d’impatience, qui ne lui permit pas de souffrir long-temps les mêmes choses, on voit bien que le gouvernement dont nous venons de parler, seroit encore le plus convenable.",
+      "id": "EDL-20.64",
+      "indonesian": "Jika bangsa yang sama juga menerima dari iklim watak ketidaksabaran tertentu, yang tidak mengizinkannya menanggung hal yang sama lama-lama, terlihat pemerintahan yang baru kami bicarakan juga paling cocok.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Ce caractere d’impatience n’est pas grand par lui-même: mais il peut le devenir beaucoup, quand il est joint avec le courage.",
+      "french": "Ce caractere d’impatience n’est pas grand par lui-même: mais il peut le devenir beaucoup, quand il est joint avec le courage.",
+      "id": "EDL-20.65",
+      "indonesian": "Watak ketidaksabaran ini tidak besar pada dirinya sendiri: tetapi ia dapat menjadi sangat besar ketika digabungkan dengan keberanian.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Il est différent de la légéreté, qui fait que l’on entreprend sans sujet, & que l’on abandonne de même; il approche plus de l’opiniâtreté, parce qu’il vient d’un sentiment des maux, si vif, qu’il ne s’affoiblit pas même par l’habitude de les souffrir.",
+      "french": "Il est différent de la légéreté, qui fait que l’on entreprend sans sujet, & que l’on abandonne de même; il approche plus de l’opiniâtreté, parce qu’il vient d’un sentiment des maux, si vif, qu’il ne s’affoiblit pas même par l’habitude de les souffrir.",
+      "id": "EDL-20.66",
+      "indonesian": "Watak itu berbeda dari keringanan, yang membuat orang berusaha tanpa sebab dan meninggalkan dengan cara yang sama; watak itu lebih mendekati kekerasan kepala, karena berasal dari perasaan keburukan yang begitu hidup sehingga tidak melemah bahkan oleh kebiasaan menanggungnya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Ce caractere dans une nation libre, seroit très-propre à déconcerter les projets de la tyrannie, qui est toujours lente & foible dans ses commencemens, comme elle est prompte & vive dans sa fin; qui ne montre d’abord qu’une main pour secourir, & opprime ensuite une infinité de bras. Note: Je prends ici ce mot pour le dessein de renverser le pouvoir établi, & sur-tout la democratie. C’est la signification que lui donnoient les Grecs & les Romains.",
+      "french": "Ce caractere dans une nation libre, seroit très-propre à déconcerter les projets de la tyrannie, qui est toujours lente & foible dans ses commencemens, comme elle est prompte & vive dans sa fin; qui ne montre d’abord qu’une main pour secourir, & opprime ensuite une infinité de bras. Note: Je prends ici ce mot pour le dessein de renverser le pouvoir établi, & sur-tout la democratie. C’est la signification que lui donnoient les Grecs & les Romains.",
+      "id": "EDL-20.67",
+      "indonesian": "Watak ini dalam bangsa bebas akan sangat tepat menggagalkan proyek tirani, yang selalu lambat dan lemah pada awalnya, sebagaimana ia segera dan hidup pada akhirnya; yang mula-mula hanya menunjukkan satu tangan untuk menolong dan kemudian menindas dengan lengan tak berhingga. Catatan: Aku mengambil kata ini di sini untuk maksud menggulingkan kekuasaan yang telah mapan, dan terutama demokrasi. Itulah makna yang diberikan orang Yunani dan Romawi kepadanya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La servitude commence toujours par le sommeil. Mais un peuple qui n’a de repos dans aucune situation, qui se tâte sans cesse, & trouve tous les endroits douloureux, ne pourroit guere s’endormir.",
+      "french": "La servitude commence toujours par le sommeil. Mais un peuple qui n’a de repos dans aucune situation, qui se tâte sans cesse, & trouve tous les endroits douloureux, ne pourroit guere s’endormir.",
+      "id": "EDL-20.68",
+      "indonesian": "Perhambaan selalu mulai dengan tidur. Tetapi rakyat yang tidak mempunyai istirahat dalam keadaan apa pun, yang terus-menerus meraba dirinya dan menemukan semua tempat menyakitkan, hampir tidak dapat tertidur.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "La politique est une lime sourde, qui use & qui parvient lentement à sa fin. Or, les hommes dont nous venons de parler, ne pourroient soutenir les lenteurs, les détails, le sang-froid des négociations; ils y réussiroient souvent moins que toute autre nation; & ils perdroient, par leurs traités, ce qu’ils auroient obtenu par leurs armes.",
+      "french": "La politique est une lime sourde, qui use & qui parvient lentement à sa fin. Or, les hommes dont nous venons de parler, ne pourroient soutenir les lenteurs, les détails, le sang-froid des négociations; ils y réussiroient souvent moins que toute autre nation; & ils perdroient, par leurs traités, ce qu’ils auroient obtenu par leurs armes.",
+      "id": "EDL-20.69",
+      "indonesian": "Politik adalah kikir tumpul, yang mengikis dan perlahan sampai kepada akhirnya. Namun manusia yang baru kami bicarakan tidak dapat menanggung kelambatan, perincian, dan ketenangan perundingan; mereka sering akan kurang berhasil di sana daripada bangsa lain; dan mereka akan kehilangan, melalui perjanjian mereka, apa yang telah diperoleh melalui senjata mereka.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XIV. — Autres effets du climat.",
+      "french": "CHAPITRE XIV. — Autres effets du climat.",
+      "id": "EDL-20.70",
+      "indonesian": "BAB XIV. — Akibat lain iklim.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Nos peres, les anciens Germains, habitoient un climat où les passions étoient très-calmes. Leurs lois ne trouvoient dans les choses que ce qu’elles voyoient, & n’imaginoient rien de plus. Et comme elles jugeoient des insultes faites aux hommes par la grandeur des blessures, elles ne mettoient pas plus de raffinement dans les offenses faites aux femmes. La loi des Allemands est là-dessus fort singuliere. Si l’on découvre une femme à la tête, on payera une amende de six sols, autant si c’est à la jambe jusqu’au genou; le double depuis le genou. Il semble que la loi mesuroit la grandeur des outrages faits à la personne des femmes, comme on mesure une figure de géométrie; elle ne punissoit point le crime de l’imagination, elle punissoit celui des yeux. Mais lorsqu’une nation Germanique se fut transportée en Espagne, le climat trouva bien d’autres lois. La loi des Wisigoths défendit aux médecins de saigner une femme ingénue, qu’en présence de son pere ou de sa mere, de son frere, de son fils ou de son oncle. L’imagination des peuples s’alluma, celle des législateurs s’échauffa de même; la loi soupçonna tout, pour un peuple qui pouvoit tout soupçonner. Note: Chap. LVIII. §. 1 & 2.",
+      "french": "Nos peres, les anciens Germains, habitoient un climat où les passions étoient très-calmes. Leurs lois ne trouvoient dans les choses que ce qu’elles voyoient, & n’imaginoient rien de plus. Et comme elles jugeoient des insultes faites aux hommes par la grandeur des blessures, elles ne mettoient pas plus de raffinement dans les offenses faites aux femmes. La loi des Allemands est là-dessus fort singuliere. Si l’on découvre une femme à la tête, on payera une amende de six sols, autant si c’est à la jambe jusqu’au genou; le double depuis le genou. Il semble que la loi mesuroit la grandeur des outrages faits à la personne des femmes, comme on mesure une figure de géométrie; elle ne punissoit point le crime de l’imagination, elle punissoit celui des yeux. Mais lorsqu’une nation Germanique se fut transportée en Espagne, le climat trouva bien d’autres lois. La loi des Wisigoths défendit aux médecins de saigner une femme ingénue, qu’en présence de son pere ou de sa mere, de son frere, de son fils ou de son oncle. L’imagination des peuples s’alluma, celle des législateurs s’échauffa de même; la loi soupçonna tout, pour un peuple qui pouvoit tout soupçonner. Note: Chap. LVIII. §. 1 & 2.",
+      "id": "EDL-20.71",
+      "indonesian": "Ayah kita, orang Jerman kuno, tinggal dalam iklim tempat nafsu sangat tenang. Undang-undang mereka hanya menemukan dalam hal-hal apa yang dilihatnya dan tidak membayangkan apa pun lebih. Dan karena undang-undang itu menilai penghinaan yang dilakukan kepada laki-laki menurut besarnya luka, undang-undang itu tidak meletakkan lebih banyak kehalusan dalam pelanggaran yang dilakukan kepada perempuan. Undang-undang orang Jerman tentang hal itu sangat aneh. Jika orang menyingkap perempuan sampai kepala, orang akan membayar denda enam sol, sama banyaknya jika sampai kaki hingga lutut; dua kali lipat dari lutut ke atas. Tampaknya undang-undang mengukur besarnya penghinaan yang dilakukan kepada pribadi perempuan sebagaimana orang mengukur bangun geometri; undang-undang itu tidak menghukum kejahatan imajinasi, ia menghukum kejahatan mata. Tetapi ketika bangsa Jermanik berpindah ke Spanyol, iklim menemukan undang-undang yang sangat lain. Undang-undang orang Wisigoth melarang dokter mengeluarkan darah perempuan merdeka kecuali di hadapan ayah atau ibunya, saudaranya, anaknya, atau pamannya. Imajinasi bangsa menyala, imajinasi pembuat undang-undang memanas demikian pula; undang-undang mencurigai segalanya, untuk bangsa yang dapat mencurigai segalanya. Catatan: Bab LVIII, § 1 dan 2.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Ces lois eurent donc une extrême attention sur les deux sexes. Mais il semble que, dans les punitions qu’elles firent, elles songerent plus à flatter la vengeance particuliere, qu’à exercer la vengeance publique. Ainsi dans la plupart des cas, elles réduisoient les deux coupables dans la servitude des parens ou du mari offensé. Une femme ingénue, qui s’étoit livrée à un homme marié, étoit remise dans la puissance de sa femme, pour en disposer à sa volonté. Elles obligeoient les esclaves de lier & de présenter au mari sa femme qu’ils surprenoient en adultere: elles permettoient à ses enfans de l’accuser, & de mettre à la question ses esclaves pour la convaincre. Aussi furent-elles plus propres à rafiner à l’excès un certain point d’honneur, qu’à former une bonne police. Et il ne faut pas être étonné si le comte Julien crut qu’un outrage de cette espece demandoit la perte de sa patrie & de son roi. On ne doit pas être surpris si les Maures, avec une telle conformité de mœurs, trouverent tant de facilité à s’établir en Espagne, à s’y maintenir, & à retarder la chute de leur empire. Notes: Loi des Wisigoths, liv. III. tit. 4. §. 9. Ibid. liv. III, tit. 4. §. 6. Ibid. liv. III. tit. 4. §. 13.",
+      "french": "Ces lois eurent donc une extrême attention sur les deux sexes. Mais il semble que, dans les punitions qu’elles firent, elles songerent plus à flatter la vengeance particuliere, qu’à exercer la vengeance publique. Ainsi dans la plupart des cas, elles réduisoient les deux coupables dans la servitude des parens ou du mari offensé. Une femme ingénue, qui s’étoit livrée à un homme marié, étoit remise dans la puissance de sa femme, pour en disposer à sa volonté. Elles obligeoient les esclaves de lier & de présenter au mari sa femme qu’ils surprenoient en adultere: elles permettoient à ses enfans de l’accuser, & de mettre à la question ses esclaves pour la convaincre. Aussi furent-elles plus propres à rafiner à l’excès un certain point d’honneur, qu’à former une bonne police. Et il ne faut pas être étonné si le comte Julien crut qu’un outrage de cette espece demandoit la perte de sa patrie & de son roi. On ne doit pas être surpris si les Maures, avec une telle conformité de mœurs, trouverent tant de facilité à s’établir en Espagne, à s’y maintenir, & à retarder la chute de leur empire. Notes: Loi des Wisigoths, liv. III. tit. 4. §. 9. Ibid. liv. III, tit. 4. §. 6. Ibid. liv. III. tit. 4. §. 13.",
+      "id": "EDL-20.72",
+      "indonesian": "Karena itu undang-undang ini mempunyai perhatian ekstrem terhadap kedua jenis kelamin. Tetapi tampaknya, dalam hukuman yang dilakukannya, undang-undang itu lebih memikirkan menyanjung pembalasan perseorangan daripada menjalankan pembalasan publik. Demikianlah dalam kebanyakan kasus, undang-undang itu menjadikan kedua orang bersalah berada dalam perhambaan kerabat atau suami yang tersinggung. Perempuan merdeka yang menyerahkan diri kepada laki-laki beristri diserahkan ke dalam kekuasaan istrinya, untuk diatur menurut kehendaknya. Undang-undang itu mewajibkan budak mengikat dan menghadirkan kepada suami istrinya yang mereka tangkap berzina: undang-undang itu mengizinkan anak-anaknya menuduhnya dan menyiksa budaknya untuk membuktikan kesalahannya. Karena itu undang-undang itu lebih tepat menghaluskan secara berlebihan titik kehormatan tertentu daripada membentuk ketertiban yang baik. Dan orang tidak perlu takjub jika Pangeran Julianus percaya penghinaan jenis ini menuntut hilangnya tanah air dan rajanya. Orang tidak perlu terkejut jika orang Moor, dengan kesesuaian adat semacam itu, menemukan begitu banyak kemudahan menetap di Spanyol, mempertahankan diri di sana, dan menunda jatuhnya kekaisaran mereka. Catatan: Undang-undang orang Wisigoth, buku III, judul 4, § 9. Ibid., buku III, judul 4, § 6. Ibid., buku III, judul 4, § 13.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XV. — De la différente confiance que les lois ont dans le peuple selon les climats.",
+      "french": "CHAPITRE XV. — De la différente confiance que les lois ont dans le peuple selon les climats.",
+      "id": "EDL-20.73",
+      "indonesian": "BAB XV. — Tentang kepercayaan berbeda yang dimiliki undang-undang kepada rakyat menurut iklim.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Le peuple Japonois a un caractere si atroce, que ses législateurs & ses magistrats n’ont pu avoir aucune confiance en lui. Ils ne lui ont mis devant les yeux que des juges, des menaces & des châtimens: ils l’ont soumis, pour chaque démarche, à l’inquisition de la police. Ces lois qui, sur cinq chefs de famille, en établissent un comme magistrat sur les quatre autres; ces lois qui, pour un seul crime, punissent toute une famille ou tout un quartier; ces lois, qui ne trouvent point d’innocens là où il peut y avoir un coupable, sont faites pour que tous les hommes se méfient les uns des autres, pour que chacun recherche la conduite de chacun, & qu’il en soit l’inspecteur, le témoin & le juge.",
+      "french": "Le peuple Japonois a un caractere si atroce, que ses législateurs & ses magistrats n’ont pu avoir aucune confiance en lui. Ils ne lui ont mis devant les yeux que des juges, des menaces & des châtimens: ils l’ont soumis, pour chaque démarche, à l’inquisition de la police. Ces lois qui, sur cinq chefs de famille, en établissent un comme magistrat sur les quatre autres; ces lois qui, pour un seul crime, punissent toute une famille ou tout un quartier; ces lois, qui ne trouvent point d’innocens là où il peut y avoir un coupable, sont faites pour que tous les hommes se méfient les uns des autres, pour que chacun recherche la conduite de chacun, & qu’il en soit l’inspecteur, le témoin & le juge.",
+      "id": "EDL-20.74",
+      "indonesian": "Bangsa Jepang mempunyai watak begitu kejam sehingga pembuat undang-undang dan magistratnya tidak dapat mempunyai kepercayaan apa pun kepadanya. Mereka hanya meletakkan di depan matanya hakim, ancaman, dan hukuman: mereka menundukkannya, untuk setiap langkah, pada inkuisisi kepolisian. Undang-undang ini, yang atas lima kepala keluarga menetapkan satu sebagai magistrat atas empat lainnya; undang-undang ini, yang untuk satu kejahatan menghukum seluruh keluarga atau seluruh lingkungan; undang-undang ini, yang tidak menemukan orang tak bersalah di tempat mungkin ada orang bersalah, dibuat agar semua manusia saling tidak percaya, agar setiap orang menyelidiki tingkah laku setiap orang dan menjadi pengawas, saksi, dan hakimnya.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Le peuple des Indes au contraire est doux, tendre, compatissant. Aussi ses législateurs ont-ils eu une grande confiance en lui. Ils ont établi peu de peines, & elles sont peu séveres; elles ne sont pas même rigoureusement exécutées. Ils ont donné les neveux aux oncles, les orphelins aux tuteurs, comme on les donne ailleurs à leurs peres: ils ont réglé la succession par le mérite reconnu du successeur. Il semble qu’ils ont pensé que chaque citoyen devoit se reposer sur le bon naturel des autres. Notes: Voyez Bernier, tome II. p. 140. Voyez dans le quatorzieme recueil des lettres édifiantes, p. 403. les principales lois ou coutumes des peuples d’Inde de la presqu’île deçà le Gange.",
+      "french": "Le peuple des Indes au contraire est doux, tendre, compatissant. Aussi ses législateurs ont-ils eu une grande confiance en lui. Ils ont établi peu de peines, & elles sont peu séveres; elles ne sont pas même rigoureusement exécutées. Ils ont donné les neveux aux oncles, les orphelins aux tuteurs, comme on les donne ailleurs à leurs peres: ils ont réglé la succession par le mérite reconnu du successeur. Il semble qu’ils ont pensé que chaque citoyen devoit se reposer sur le bon naturel des autres. Notes: Voyez Bernier, tome II. p. 140. Voyez dans le quatorzieme recueil des lettres édifiantes, p. 403. les principales lois ou coutumes des peuples d’Inde de la presqu’île deçà le Gange.",
+      "id": "EDL-20.75",
+      "indonesian": "Sebaliknya bangsa India lembut, halus, dan berbelas kasih. Karena itu pembuat undang-undangnya mempunyai kepercayaan besar kepadanya. Mereka menetapkan sedikit hukuman, dan hukuman itu kurang keras; hukuman itu bahkan tidak dijalankan dengan ketat. Mereka memberi keponakan kepada paman, anak yatim kepada wali, sebagaimana orang memberikannya di tempat lain kepada ayah mereka: mereka mengatur pewarisan menurut jasa pewaris yang diakui. Tampaknya mereka berpikir setiap warga harus bersandar pada watak baik orang lain. Catatan: Lihat Bernier, jilid II, hlm. 140. Lihat dalam kumpulan keempat belas Lettres édifiantes, hlm. 403, undang-undang atau kebiasaan utama bangsa India semenanjung di sisi sini Sungai Gangga.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    },
+    {
+      "english": "Ils donnent aisément la liberté à leurs esclaves; ils les marient; ils les traitent comme leurs enfans: heureux climat qui fait naître la candeur des mœurs & produit la douceur des lois! Notes: Lettres édifiantes, neuvieme recueil, p. 378. J’avois pensé que la douceur de l’esclavage aux Indes avoit fait dire à Diodore, qu’il n’y avoit dans ce pays ni maître ni esclave: mais Diodore a attribué à toute l’Inde, ce qui, selon Strabon, liv. XV. n’étoit propre qu’à une nation particuliere.",
+      "french": "Ils donnent aisément la liberté à leurs esclaves; ils les marient; ils les traitent comme leurs enfans: heureux climat qui fait naître la candeur des mœurs & produit la douceur des lois! Notes: Lettres édifiantes, neuvieme recueil, p. 378. J’avois pensé que la douceur de l’esclavage aux Indes avoit fait dire à Diodore, qu’il n’y avoit dans ce pays ni maître ni esclave: mais Diodore a attribué à toute l’Inde, ce qui, selon Strabon, liv. XV. n’étoit propre qu’à une nation particuliere.",
+      "id": "EDL-20.76",
+      "indonesian": "Mereka dengan mudah memberi kebebasan kepada budak mereka; mereka menikahkannya; mereka memperlakukannya seperti anak mereka: iklim bahagia yang melahirkan ketulusan adat dan menghasilkan kelembutan undang-undang! Catatan: Lettres édifiantes, kumpulan kesembilan, hlm. 378. Aku telah berpikir kelembutan perbudakan di India membuat Diodoros mengatakan tidak ada tuan maupun budak di negeri ini: tetapi Diodoros mengaitkan kepada seluruh India apa yang, menurut Strabon, buku XV, hanya khas bagi bangsa tertentu.",
+      "section": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-20.01",
+    "last_paragraph_id": "EDL-20.76",
+    "sections": [
+      "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)"
+    ]
+  },
+  "reflection_questions": [
+    "Bagian mana Buku XIV yang masih berguna sebagai pertanyaan konteks, dan bagian mana yang telah usang sebagai ilmu?",
+    "Bagaimana undang-undang yang baik melawan kecenderungan merusak tanpa menstereotipkan rakyatnya?",
+    "Mengapa kelembutan perlakuan tidak pernah membenarkan perbudakan?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-20",
+  "sort_order": 20,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2 (Montesquieu Esprit des Lois 1777 Garnier 2.djvu), Buku XIV utuh Bab I–XV",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_2"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2 (Montesquieu Esprit des Lois 1777 Garnier 2.djvu), Buku XIV utuh Bab I–XV",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_2",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Buku XIV mengajukan tesis bahwa undang-undang harus berkaitan dengan perbedaan watak dan nafsu yang dibentuk iklim. Montesquieu membangunnya dari fisiologi serat: udara dingin mengerutkan serat dan menambah keberanian, udara panas mengendurkannya dan menambah kepekaan, kenikmatan, rasa sakit, serta cinta. Pengamatan lidah domba di bawah mikroskop dipakai mengukuhkan jambul saraf yang mekar di panas dan tenggelam di dingin. Dari situ ia melompat ke generalisasi besar tentang bangsa utara yang tulus, bangsa selatan yang bernafsu, India yang lemah tetapi kejam, Timur yang tak berubah, dan Inggris yang tidak sabar. Namun buku ini juga mengandung koreksi pentingnya: pembuat undang-undang buruk menguntungkan keburukan iklim, yang baik menentangnya; semakin sebab fisik membawa manusia kepada istirahat, semakin sebab moral harus menjauhkannya. Karena itu tanah harus didorong digarap, kehidupan membiara dikritik, upacara Cina dan hadiah kerajinan dipuji, larangan anggur dibaca sebagai undang-undang iklim Arabia, penyakit menuntut peraturan kesehatan, dan bunuh diri Inggris dibaca sebagai penyakit, bukan sekadar kejahatan. Pembaca kini harus memisahkan pertanyaan abadi tentang konteks dan undang-undang dari fisiologi serta stereotip bangsa yang telah usang. Pembaca juga perlu menahan diri dari dua ekstrem: menolak seluruh Buku XIV karena stereotipnya, atau menerimanya sebagai ilmu bangsa dan iklim; jalan yang adil ialah mengambil pertanyaan tentang konteks, pendidikan, kesehatan, dan undang-undang yang melawan kecenderungan merusak, sambil menguji setiap klaim tubuh, bangsa, agama, dan perbudakan dengan bukti masa kini serta martabat manusia yang setara.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "les lois doivent être relatives & à la différence de ces passions & à la différence de ces caracteres",
+        "explanation": "Tesis pembuka Buku XIV memperluas gagasan kaitan undang-undang: hukum tidak bekerja di ruang kosong, melainkan pada manusia dengan watak dan nafsu tertentu. Kekuatan tesis ini adalah perhatian pada konteks; kelemahannya, Montesquieu mengikat konteks itu terlalu erat pada iklim dan tubuh, sehingga generalisasi bangsa mudah menjadi stereotip."
+      },
+      {
+        "arabic_phrase": "les mauvais législateurs sont ceux qui ont favorisé les vices du climat",
+        "explanation": "Judul Bab V adalah pagar internal terhadap determinisme iklim. Fo dikritik karena mengukuhkan kepasifan, sedangkan pembuat undang-undang Cina dipuji karena membuat agama, filsafat, dan undang-undang praktis. Iklim memberi kecenderungan, tetapi undang-undang yang baik melawan kecenderungan yang merusak, bukan memanjakannya."
+      },
+      {
+        "arabic_phrase": "Plus les causes physiques portent les hommes au repos, plus les causes morales les en doivent éloigner",
+        "explanation": "Kalimat ini merumuskan tugas moral pembuat undang-undang. Sebab fisik tidak dibiarkan menentukan akhir; pendidikan, agama, hadiah, dan undang-undang harus menggerakkan manusia memenuhi kewajiban hidup. Di sinilah Montesquieu paling tidak deterministik dan paling berguna dibaca masa kini, tanpa menerima fisiologinya."
+      },
+      {
+        "arabic_phrase": "La loi de Mahomet, qui défend de boire du vin, est donc une loi du climat d’Arabie",
+        "explanation": "Montesquieu membaca larangan anggur sebagai undang-undang yang cocok dengan iklim panas Arabia dan kebiasaan air orang Arab sebelum Muhammad, sejajar larangan Kartago. Ini penjelasan sosiologis abad ke-18, bukan fatwa dan bukan penilaian teologis; pembaca Muslim dan bukan Muslim harus membedakannya dari makna agama larangan itu sendiri."
+      },
+      {
+        "arabic_phrase": "La servitude commence toujours par le sommeil",
+        "explanation": "Iklim Inggris yang menimbulkan kejijikan dan ketidaksabaran, menurut Montesquieu, cocok dengan pemerintahan undang-undang dan bangsa bebas yang menggagalkan tirani yang lambat pada awalnya. Rakyat yang gelisah dan menemukan semua tempat menyakitkan sulit tertidur. Gambaran ini pujian sekaligus stereotip; nilai abadinya adalah kewaspadaan warga menjaga kebebasan."
+      },
+      {
+        "arabic_phrase": "heureux climat qui fait naître la candeur des mœurs & produit la douceur des lois",
+        "explanation": "Penutup Buku XIV membandingkan Jepang yang diawasi inkuisisi kepolisian dengan India yang dipercaya, hukumannya sedikit, dan budaknya mudah dimerdekakan serta diperlakukan seperti anak. Montesquieu memuji kelembutan undang-undang, tetapi generalisasi bangsa dan gambaran perbudakan yang lembut harus dibaca kritis: perbudakan tetap penindasan, bukan kebahagiaan iklim."
+      }
+    ],
+    "benefits": [
+      "Membedakan pertanyaan konteks undang-undang dari fisiologi iklim yang usang.",
+      "Melihat pembuat undang-undang baik sebagai penentang kecenderungan merusak.",
+      "Menggunakan sebab moral, pendidikan, dan hadiah untuk mendorong kerja.",
+      "Membaca larangan agama dalam teks sebagai penjelasan historis, bukan fatwa.",
+      "Menghubungkan kesehatan publik dan penyakit dengan peraturan yang bijaksana.",
+      "Menjaga kewaspadaan warga agar perhambaan tidak mulai dalam tidur.",
+      "Menolak stereotip bangsa dan pembenaran perbudakan atas nama iklim."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, Buku XIV berguna sebagai latihan membaca klaim besar secara kritis: pisahkan pengamatan, lompatan generalisasi, dan nasihat praktisnya. Dalam kehidupan sehari-hari, lingkungan memang mempengaruhi kebiasaan, tetapi tidak menentukan martabat atau kemampuan bangsa mana pun. Undang-undang dan kebiasaan baik justru dirancang membantu manusia melawan kecenderungan yang merusak, dengan bukti masa kini, bukan stereotip."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah menerima fisiologi serat, lidah domba, dan watak bangsa sebagai ilmu masa kini; itu pandangan abad ke-18 yang banyak usang. Kekeliruan kedua ialah menjadikan iklim dalih merendahkan bangsa selatan, Timur, India, Jepang, atau membenarkan perbudakan yang disebut lembut; teks harus dibaca dengan pagar kritis dan martabat manusia tidak ditentukan iklim. Kekeliruan ketiga ialah membaca bab anggur, kehidupan membiara, dan agama sebagai fatwa atau vonis teologis; Montesquieu memberi penjelasan sosiologis historis yang dapat diperdebatkan ahli.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XIV (edisi Garnier, Londres, 1777, tome 2), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), Buku XIV tentang undang-undang dan iklim"
+    ]
+  },
+  "title_id": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)",
+  "title_original": "De l'esprit des lois — Livre XIV. Des Lois, dans le rapport qu’elles ont avec la nature du climat (Chapitres I–XV)",
+  "toc_label": "Unit 20 — Buku XIV. Tentang undang-undang dalam kaitannya dengan hakikat iklim (Bab I–XV)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XIV utuh Bab I–XV diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 2, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan batas babnya dengan daftar isi tome 2 Wikisource: 76 blok judul bab dan paragraf, 5104 kata Prancis terkirim = kata sumber Buku XIV utuh Bab I–XV termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan dan aparat halaman/kepala halaman dibuang; ejaan abad ke-18 dipertahankan (espece, étoit, avoit, maniere, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (4090 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Kolasi visual penuh terhadap faksimile Garnier 1777, varian cetakan pertama 1748, ketepatan rujukan klasik dan laporan perjalanan, serta penilaian ahli atas generalisasi iklim/agama/perbudakan adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: les lois doivent être relatives & à la différence de ces passions & à la différence de ces caracteres: Substring persis Bab I; tesis Buku XIV. [terverifikasi]; Plus les causes physiques portent les hommes au repos, plus les causes morales les en doivent éloigner: Substring persis Bab V; koreksi terhadap determinisme iklim. [terverifikasi]; La servitude commence toujours par le sommeil: Substring persis Bab XIII; iklim Inggris dan kewaspadaan. [terverifikasi]; Kutipan Tavernier, Bernier, Kircher, La Loubère, du Halde, Hyde, Herodotos, dan Ricaut dalam Bab III–XV: Dinisbatkan sebagaimana catatan Montesquieu sendiri; ketepatan laporan perjalanan, fisiologi, dan generalisasi bangsa cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}

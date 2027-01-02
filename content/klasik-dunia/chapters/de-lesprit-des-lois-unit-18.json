@@ -1,0 +1,778 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX): 60 blok Prancis/Indonesia sejajar 1:1 (EDL-18.01–EDL-18.60); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-18-done",
+  "glossary": [
+    {
+      "definition": "calomnie = fitnah.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "calomniateurs = pemfitnah; récompenser = memberi ganjaran.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "révélation = pengungkapan; conspirations = persekongkolan.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "lapideras = merajam; loi civile = undang-undang sipil.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "sous peine de la vie = dengan ancaman nyawa; restreindre = membatasi.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "sévérité = kekerasan; premier chef = tingkat pertama.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "non-révélation = tidak mengungkapkan; raison humaine = akal manusia.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "coffre = peti; intrigue de galanterie = hubungan asmara.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "dangereux = berbahaya; trop punir = menghukum berlebihan.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "vengeances = pembalasan; récompenses = ganjaran.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "confiscations = penyitaan; domination = penguasaan; train ordinaire = jalan biasa.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "bornes = batas; exil = pengasingan; ébranlées = terguncang.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "aspiré à la tyrannie = bercita-cita menjadi tiran; proscrits = orang yang diproskripsi.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "dépravées = rusak; triumvirs = triumvir; proscriptions = proskripsi; sophismes = sofisme.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "inondée de sang = dibanjiri darah; se réjouir = bersukacita.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "suspend = menangguhkan; usage de la liberté = penggunaan kebebasan.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "bills d’atteindre = bill attainder; privileges = privilegia; voile = selubung; ostracisme = ostrakisme.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "favorables = menguntungkan.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "accusations publiques = tuduhan publik; amende = denda; infamie = kehinaan.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "se retirer = menarik diri.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "cruauté = kekejaman; débiteurs = pengutang.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "supériorité = keunggulan; prêtant = meminjamkan; servitude = perhambaan.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "dettes civiles = utang perdata; obligé par corps = terikat badannya.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "créancier = kreditur; Mont sacré = Gunung Suci; usurier = rentenir; liberté civile = kebebasan sipil.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "destin = nasib; attentat = serangan; Janicule = Janiculum.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "usures = riba.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "attaquent = menyerang.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "commissaires = komisaris; inutile = tidak berguna.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "probité = kejujuran; intérêt de l’état = kepentingan negara.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "pair = peer; chambre des pairs = majelis peer.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "espions = mata-mata.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "espionnage = pemata-mataan; asile = tempat perlindungan; candeur = ketulusan; calamités publiques = bencana publik.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "lettres anonymes = surat anonim.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "fleches = panah; javelot = lembing; bien public = kebaikan publik; salut du Prince = keselamatan Pangeran.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "maniere de gouverner = cara memerintah.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "autorité royale = kewibawaan raja; ressort = pegas; exemple = teladan.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "étendue = luas; limites = batas; administration = administrasi.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "félicité = kebahagiaan; douceur = kelembutan; encourage = memberi semangat; menacent = mengancam.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "accessible = dapat dijangkau.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "requête = permohonan; déni de justice = penolakan keadilan.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "mœurs du monarque = adat raja.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "ames libres = jiwa bebas; mérite personnel = jasa pribadi; courtisans = abdi istana; graces = anugerah.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "égards = penghargaan; sujets = rakyat.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "raillerie = ejekan; familiarité = keakraban; mortellement = sampai mematikan.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "insulte = penghinaan; pardonner = memaafkan.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "humilient = merendahkan; déshonorent = menghinakan.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "préjugé = prasangka; affront = penghinaan; bonté paternelle = kebaikan kebapakan.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "honneur = kehormatan; fidélité = kesetiaan.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "malheurs = kemalangan; eunuque = kasim; défauts secrets = cacat rahasia.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "lois civiles = undang-undang sipil; gouvernement despotique = pemerintahan despotik.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "circonstances = keadaan; préjugé = prasangka.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "pere du peuple = ayah rakyat; prédicateur = pengkhotbah.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "Livre sacré = Kitab suci; code religieux = kitab undang-undang agama; code civil = kitab undang-undang sipil.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "cas douteux = kasus meragukan; cadis = qadi; mollachs = mullah.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "continuation = kelanjutan.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "fureur despotique = kemarahan despotik; disgrace = kehinaan/kejatuhan; supplians = pemohon.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "coutume = kebiasaan; rentre en grace = masuk kembali ke dalam anugerah.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "clémence = kemurahan hati; château de l’oubli = benteng kelupaan.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "grace = anugerah; supplier = memohon.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "esclaves fugitifs = budak buronan; redevables = orang berutang; exacteurs = pemeras.",
+      "term": "Blok 60"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-18",
+  "id_number": 18,
+  "intro": "Unit 18 memuat Buku XII Bab XVI–XXX: fitnah dan pengungkapan persekongkolan, bahaya menghukum penghinaan majestas berlebihan di republik, penangguhan kebebasan, undang-undang yang menguntungkan warga, kekejaman terhadap pengutang, komisaris, mata-mata, surat anonim, cara memerintah monarki, adat raja, penghargaan kepada rakyat, dan sedikit kebebasan dalam pemerintahan despotik. Gambaran agama, perbudakan, dan bangsa Timur disajikan apa adanya sebagai analisis abad ke-18, bukan vonis atas agama atau bangsa mana pun dan bukan pembenaran perbudakan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)",
+  "lessons_for_youth": [
+    "Memulihkan aturan umum sesudah krisis, bukan melanggengkan pembalasan.",
+    "Mengawasi pengecualian hukum agar tidak menjadi kebiasaan.",
+    "Memberi akibat bagi tuduhan palsu dan penuduh tidak adil.",
+    "Melindungi tubuh dan martabat pengutang dari kekejaman kreditur.",
+    "Membangun kepercayaan tanpa mata-mata dan surat anonim.",
+    "Menjaga kehormatan orang yang dipimpin.",
+    "Mencari batas tetap bagi kekuasaan yang sewenang-wenang."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)",
+  "number": 18,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-18",
+  "paragraphs": [
+    {
+      "english": "CHAPITRE XVI. — Calomnie dans le crime de lese-majesté.",
+      "french": "CHAPITRE XVI. — Calomnie dans le crime de lese-majesté.",
+      "id": "EDL-18.01",
+      "indonesian": "BAB XVI. — Fitnah dalam kejahatan penghinaan majestas.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il faut rendre justice aux Césars; ils n’imaginent pas les premiers les tristes lois qu’ils firent. C’est Sylla qui leur apprit qu’il ne falloit point punir les calomniateurs. Bientôt on alla jusqu’à les récompenser. Notes: Sylla fit une loi de majesté, dont il est parlé dans les oraisons de Cicéron, pro Cluentio, art. 3; in Pisonem, art. 21; deuxieme contre Verrès, art. 5; épîtres familieres, liv. III. lett. II. César & Auguste les insérerent dans les lois Julies; d’autres y ajouterent. Et quò quis distinctior accusator, eò magis honores ossequebatur, ac veluti sacrosanctus erat. Tacite.",
+      "french": "Il faut rendre justice aux Césars; ils n’imaginent pas les premiers les tristes lois qu’ils firent. C’est Sylla qui leur apprit qu’il ne falloit point punir les calomniateurs. Bientôt on alla jusqu’à les récompenser. Notes: Sylla fit une loi de majesté, dont il est parlé dans les oraisons de Cicéron, pro Cluentio, art. 3; in Pisonem, art. 21; deuxieme contre Verrès, art. 5; épîtres familieres, liv. III. lett. II. César & Auguste les insérerent dans les lois Julies; d’autres y ajouterent. Et quò quis distinctior accusator, eò magis honores ossequebatur, ac veluti sacrosanctus erat. Tacite.",
+      "id": "EDL-18.02",
+      "indonesian": "Keadilan harus diberikan kepada para Caesar; bukan mereka yang pertama membayangkan undang-undang menyedihkan yang mereka buat. Sullalah yang mengajarkan kepada mereka bahwa pemfitnah tidak boleh dihukum. Segera orang sampai memberi mereka ganjaran. Catatan: Sulla membuat undang-undang majestas, yang dibicarakan dalam pidato Cicero, pro Cluentio, pasal 3; in Pisonem, pasal 21; pidato kedua melawan Verres, pasal 5; surat akrab, buku III, surat II. Caesar dan Augustus memasukkannya ke dalam undang-undang Julia; orang lain menambahkan. Et quò quis distinctior accusator, eò magis honores ossequebatur, ac veluti sacrosanctus erat. Tacitus.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XVII. — De la révélation des conspirations.",
+      "french": "CHAPITRE XVII. — De la révélation des conspirations.",
+      "id": "EDL-18.03",
+      "indonesian": "BAB XVII. — Tentang pengungkapan persekongkolan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "« Quand ton frere, ou ton fils, ou ta fille, ou ta femme bien-aimée, ou ton ami qui est comme ton ame, te diront en secret, Allons à d’autres dieux; tu les lapideras: d’abord ta main sera sur lui, ensuite celle de tout le peuple ». Cette loi du Deutéronome ne peut être une loi civile chez la plupart des peuples que nous connoissons, parce qu’elle y ouvriroit la porte à tous les crimes. Note: Chap. XIII. Vers. 6, 7, 8 & 9.",
+      "french": "« Quand ton frere, ou ton fils, ou ta fille, ou ta femme bien-aimée, ou ton ami qui est comme ton ame, te diront en secret, Allons à d’autres dieux; tu les lapideras: d’abord ta main sera sur lui, ensuite celle de tout le peuple ». Cette loi du Deutéronome ne peut être une loi civile chez la plupart des peuples que nous connoissons, parce qu’elle y ouvriroit la porte à tous les crimes. Note: Chap. XIII. Vers. 6, 7, 8 & 9.",
+      "id": "EDL-18.04",
+      "indonesian": "«Ketika saudaramu, atau anak laki-lakimu, atau anak perempuanmu, atau istrimu tercinta, atau sahabatmu yang seperti jiwamu, mengatakan kepadamu diam-diam, Marilah kita pergi kepada dewa lain; engkau harus merajam mereka: mula-mula tanganmu akan berada padanya, kemudian tangan seluruh rakyat.» Undang-undang Ulangan ini tidak dapat menjadi undang-undang sipil pada kebanyakan bangsa yang kita kenal, karena undang-undang itu akan membuka pintu bagi semua kejahatan di sana. Catatan: Bab XIII, ayat 6, 7, 8, dan 9.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "La loi qui ordonne dans plusieurs états, sous peine de la vie, de révéler les conspirations auxquelles même on n’a pas trempé, n’est guere moins dure. Lorsqu’on la porte dans le gouvernement monarchique, il est très-convenable de la restreindre.",
+      "french": "La loi qui ordonne dans plusieurs états, sous peine de la vie, de révéler les conspirations auxquelles même on n’a pas trempé, n’est guere moins dure. Lorsqu’on la porte dans le gouvernement monarchique, il est très-convenable de la restreindre.",
+      "id": "EDL-18.05",
+      "indonesian": "Undang-undang yang memerintahkan dalam beberapa negara, dengan ancaman nyawa, mengungkapkan persekongkolan yang bahkan tidak diikuti seseorang, hampir tidak kurang keras. Ketika undang-undang itu dibawa ke dalam pemerintahan monarkis, sangat tepat membatasinya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Elle n’y doit être appliquée, dans toute sa sévérité, qu’au crime de lese-majesté au premier chef. Dans ces états, il est très-important de ne point confondre les différens chefs de ce crime.",
+      "french": "Elle n’y doit être appliquée, dans toute sa sévérité, qu’au crime de lese-majesté au premier chef. Dans ces états, il est très-important de ne point confondre les différens chefs de ce crime.",
+      "id": "EDL-18.06",
+      "indonesian": "Undang-undang itu di sana hanya boleh diterapkan, dalam seluruh kekerasannya, pada kejahatan penghinaan majestas tingkat pertama. Dalam negara-negara ini, sangat penting tidak mencampuradukkan berbagai tingkat kejahatan ini.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Au Japon, où les lois renversent toutes les idées de la raison humaine, le crime de non-révélation s’applique aux cas les plus ordinaires.",
+      "french": "Au Japon, où les lois renversent toutes les idées de la raison humaine, le crime de non-révélation s’applique aux cas les plus ordinaires.",
+      "id": "EDL-18.07",
+      "indonesian": "Di Jepang, tempat undang-undang membalikkan semua gagasan akal manusia, kejahatan tidak mengungkapkan diterapkan pada kasus paling biasa.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Une relation nous parle de deux demoiselles qui furent enfermées jusqu’à la mort dans un coffre hérissé de pointes; l’une, pour avoir eu quelqu’intrigue de galanterie; l’autre, pour ne pas l’avoir révélée. Note: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, p. 423, liv. V, part. 2.",
+      "french": "Une relation nous parle de deux demoiselles qui furent enfermées jusqu’à la mort dans un coffre hérissé de pointes; l’une, pour avoir eu quelqu’intrigue de galanterie; l’autre, pour ne pas l’avoir révélée. Note: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, p. 423, liv. V, part. 2.",
+      "id": "EDL-18.08",
+      "indonesian": "Suatu laporan berbicara kepada kita tentang dua gadis yang dikurung sampai mati dalam peti yang dipenuhi paku tajam; yang satu, karena mempunyai hubungan asmara tertentu; yang lain, karena tidak mengungkapkannya. Catatan: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, hlm. 423, buku V, bagian 2.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XVIII. — Combien il est dangereux, dans les républiques, de trop punir le crime de lese-majesté.",
+      "french": "CHAPITRE XVIII. — Combien il est dangereux, dans les républiques, de trop punir le crime de lese-majesté.",
+      "id": "EDL-18.09",
+      "indonesian": "BAB XVIII. — Betapa berbahayanya, dalam republik, menghukum kejahatan penghinaan majestas secara berlebihan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Quand une république est parvenue à détruire ceux qui vouloient la renverser, il faut se hâter de mettre fin aux vengeances, aux peines, & aux récompenses mêmes.",
+      "french": "Quand une république est parvenue à détruire ceux qui vouloient la renverser, il faut se hâter de mettre fin aux vengeances, aux peines, & aux récompenses mêmes.",
+      "id": "EDL-18.10",
+      "indonesian": "Ketika republik berhasil menghancurkan orang yang ingin menggulingkannya, orang harus segera mengakhiri pembalasan, hukuman, dan bahkan ganjaran.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "On ne peut faire de grandes punitions, & par conséquent de grands changemens, sans mettre dans les mains de quelques citoyens un grand pouvoir. Il vaut donc mieux dans ce cas pardonner beaucoup, que punir beaucoup; exiler peu, qu’exiler beaucoup; laisser les biens, que multiplier les confiscations. Sous prétexte de la vengeance de la république, on établiroit la tyrannie des vengeurs. Il n’est pas question de détruire celui qui domine, mais la domination. Il faut rentrer le plutôt que l’on peut dans ce train ordinaire du gouvernement, où les lois protegent tout, & ne s’arment contre personne.",
+      "french": "On ne peut faire de grandes punitions, & par conséquent de grands changemens, sans mettre dans les mains de quelques citoyens un grand pouvoir. Il vaut donc mieux dans ce cas pardonner beaucoup, que punir beaucoup; exiler peu, qu’exiler beaucoup; laisser les biens, que multiplier les confiscations. Sous prétexte de la vengeance de la république, on établiroit la tyrannie des vengeurs. Il n’est pas question de détruire celui qui domine, mais la domination. Il faut rentrer le plutôt que l’on peut dans ce train ordinaire du gouvernement, où les lois protegent tout, & ne s’arment contre personne.",
+      "id": "EDL-18.11",
+      "indonesian": "Orang tidak dapat melakukan hukuman besar, dan karena itu perubahan besar, tanpa meletakkan kekuasaan besar di tangan beberapa warga. Karena itu dalam kasus ini lebih baik banyak memaafkan daripada banyak menghukum; sedikit mengasingkan daripada banyak mengasingkan; membiarkan harta daripada memperbanyak penyitaan. Dengan dalih pembalasan republik, orang akan mendirikan tirani para pembalas. Persoalannya bukan menghancurkan orang yang berkuasa, melainkan penguasaan itu. Orang harus sesegera mungkin masuk kembali ke dalam jalan biasa pemerintahan, tempat undang-undang melindungi segalanya dan tidak mempersenjatai diri melawan siapa pun.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Les Grecs ne mirent point de bornes aux vengeances qu’ils prirent des tyrans ou de ceux qu’ils soupçonnerent de l’être. Ils firent mourir les enfans, quelquefois cinq des plus proches parens. Ils chasserent une infinité de familles. Leurs républiques en furent ébranlées; l’exil ou le retour des exilés furent toujours des époques qui marquerent le changement de la constitution. Notes: Denys d’Halicarnasse, antiquités Romaines, liv. VIII. Tyranno occiso, quinque ejus proximos cognasione magistratus necato. Cicéron, de inventione, lib. II.",
+      "french": "Les Grecs ne mirent point de bornes aux vengeances qu’ils prirent des tyrans ou de ceux qu’ils soupçonnerent de l’être. Ils firent mourir les enfans, quelquefois cinq des plus proches parens. Ils chasserent une infinité de familles. Leurs républiques en furent ébranlées; l’exil ou le retour des exilés furent toujours des époques qui marquerent le changement de la constitution. Notes: Denys d’Halicarnasse, antiquités Romaines, liv. VIII. Tyranno occiso, quinque ejus proximos cognasione magistratus necato. Cicéron, de inventione, lib. II.",
+      "id": "EDL-18.12",
+      "indonesian": "Orang Yunani tidak memberi batas pada pembalasan yang mereka ambil dari tiran atau orang yang mereka curigai sebagai tiran. Mereka membuat anak-anak mati, kadang lima kerabat terdekat. Mereka mengusir keluarga tak berhingga. Republik mereka terguncang karenanya; pengasingan atau kembalinya orang buangan selalu menjadi zaman yang menandai perubahan konstitusi. Catatan: Dionysios dari Halikarnassos, Purbakala Romawi, buku VIII. Tyranno occiso, quinque ejus proximos cognasione magistratus necato. Cicero, de inventione, buku II.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Les Romains furent plus sages. Lorsque Cassius fut condamné pour avoir aspiré à la tyrannie, on mit en question si l’on feroit mourir ses enfans: ils ne furent condamnés à aucune peine. « Ceux qui ont voulu, dit Denys d’Halicarnasse, changer cette loi à la fin de la guerre des Marses & de la guerre civile, & exclure des charges les enfans des proscrits par Sylla, sont bien criminels ». Note: Liv. VIII. page 547.",
+      "french": "Les Romains furent plus sages. Lorsque Cassius fut condamné pour avoir aspiré à la tyrannie, on mit en question si l’on feroit mourir ses enfans: ils ne furent condamnés à aucune peine. « Ceux qui ont voulu, dit Denys d’Halicarnasse, changer cette loi à la fin de la guerre des Marses & de la guerre civile, & exclure des charges les enfans des proscrits par Sylla, sont bien criminels ». Note: Liv. VIII. page 547.",
+      "id": "EDL-18.13",
+      "indonesian": "Orang Romawi lebih bijaksana. Ketika Cassius dihukum karena bercita-cita menjadi tiran, dipertanyakan apakah anak-anaknya akan dibuat mati: mereka tidak dihukum hukuman apa pun. «Orang yang ingin, kata Dionysios dari Halikarnassos, mengubah undang-undang ini pada akhir Perang Marsia dan perang sipil, dan menyingkirkan anak-anak orang yang diproskripsi Sulla dari jabatan, sungguh penjahat.» Catatan: Buku VIII, hlm. 547.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "On voit dans les guerres de Marius & de Sylla, jusqu’à quel point les ames, chez les Romains, s’étoient peu à peu dépravées. Des choses si funestes firent croire qu’on ne les reverroit plus. Mais sous les triumvirs, on voulut être plus cruel, & le paroître moins: on est désolé de voir les sophismes qu’employa la cruauté. On trouve dans Appien la formule des proscriptions. Vous diriez qu’on n’y a d’autre objet que le bien de la république, tant on y parle de sang froid, tant on y montre d’avantages, tant les moyens que l’on prend sont préférables à d’autres, tant les riches sont en sureté, tant le bas peuple sera tranquille, tant on craint de mettre en danger la vie des citoyens, tant on veut appaiser les soldats, tant enfin on sera heureux. Notes: Des guerres civiles, liv. IV. Quod felix faustamque fit.",
+      "french": "On voit dans les guerres de Marius & de Sylla, jusqu’à quel point les ames, chez les Romains, s’étoient peu à peu dépravées. Des choses si funestes firent croire qu’on ne les reverroit plus. Mais sous les triumvirs, on voulut être plus cruel, & le paroître moins: on est désolé de voir les sophismes qu’employa la cruauté. On trouve dans Appien la formule des proscriptions. Vous diriez qu’on n’y a d’autre objet que le bien de la république, tant on y parle de sang froid, tant on y montre d’avantages, tant les moyens que l’on prend sont préférables à d’autres, tant les riches sont en sureté, tant le bas peuple sera tranquille, tant on craint de mettre en danger la vie des citoyens, tant on veut appaiser les soldats, tant enfin on sera heureux. Notes: Des guerres civiles, liv. IV. Quod felix faustamque fit.",
+      "id": "EDL-18.14",
+      "indonesian": "Dalam perang Marius dan Sulla terlihat sampai sejauh mana jiwa orang Romawi sedikit demi sedikit telah rusak. Hal-hal yang begitu mencelakakan membuat orang percaya hal itu tidak akan terlihat lagi. Tetapi di bawah triumvir, orang ingin lebih kejam dan tampak kurang kejam: orang sedih melihat sofisme yang dipakai kekejaman. Dalam Appianus ditemukan rumusan proskripsi. Anda akan mengatakan di sana tidak ada sasaran lain selain kebaikan republik, begitu orang berbicara dengan darah dingin, begitu orang menunjukkan keuntungan, begitu cara yang diambil lebih disukai daripada cara lain, begitu orang kaya aman, begitu rakyat bawah akan tenteram, begitu orang takut membahayakan nyawa warga, begitu orang ingin menenangkan prajurit, begitu akhirnya orang akan bahagia. Catatan: Tentang Perang Sipil, buku IV. Quod felix faustamque fit.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Rome étoit inondée de sang, quand Lepidus triompha de l’Espagne; & par une absurdité sans exemple, sous peine d’être proscrit, il ordonna de se réjouir. Note: Sacris & epulis dent hunc diem: qui secius faxit icter proscriptos esto.",
+      "french": "Rome étoit inondée de sang, quand Lepidus triompha de l’Espagne; & par une absurdité sans exemple, sous peine d’être proscrit, il ordonna de se réjouir. Note: Sacris & epulis dent hunc diem: qui secius faxit icter proscriptos esto.",
+      "id": "EDL-18.15",
+      "indonesian": "Roma dibanjiri darah ketika Lepidus merayakan triumphus atas Spanyol; dan dengan absurditas tanpa contoh, dengan ancaman diproskripsi, ia memerintahkan orang bersukacita. Catatan: Sacris & epulis dent hunc diem: qui secius faxit icter proscriptos esto.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XIX. — Comment on suspend l’usage de la liberté dans la république.",
+      "french": "CHAPITRE XIX. — Comment on suspend l’usage de la liberté dans la république.",
+      "id": "EDL-18.16",
+      "indonesian": "BAB XIX. — Bagaimana penggunaan kebebasan ditangguhkan dalam republik.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il y a, dans les états où l’on fait le plus de cas de la liberté, des lois qui la violent contre un seul, pour la garder à tous. Tels sont, en Angleterre, les bills appellés d’atteindre. Ils se rapportent à ces lois d’Athenes, qui statuoient contre un particulier, pourvu qu’elle fussent faites par le suffrage de six mille citoyens. Ils se Rapportent à ces lois qu’on faisoit à Rome contre des citoyens particuliers, & qu’on appelloit privileges. Elles ne se faisoient que dans les grands états du peuple. Mais de quelque maniere que le peuple les donne, Cicéron veut qu’on les abolisse, parce que la force de la loi ne consiste qu’en ce qu’elle statue sur tout le monde. J’avoue pourtant que l’usage des peuples les plus libres qui ayent jamais été sur la terre, me fait croire qu’il y a des cas où il faut mettre pour un moment un voile sur la liberté, comme l’on cache les statues des dieux. Notes: Il ne suffit pas, dans les tribunaux du royaume, qu’il y ait une preuve telle que les juges soient convaincus: il faut encore que cette preuve soit formelle, c’est-à-dire, légale; & la loi demande qu’il y ait deux témoins contre l’accusé; une autre preuve ne suffiroit pas. Or si un homme présumé coupable de ce qu’on appelle haut crime, avoit trouvé le moyen d’écarter les témoins, de sorte qu’il fût impossible de le faire condamner par la loi, on pourroit porter contre lui un bill particulier d’atteindre; c’est-à-dire, faire une loi singuliere sur sa personne. On y procede comme pour tous les autres bills: il faut qu’il passe dans deux chambres, & que le roi y donne son consentement; sans quoi il n’y a point de bill, c’est-à-dire, de jugement. L’accusé peut faire parler ses avocats contre le bill; & on peut parler dans la chambre pour le bill. Legem de singulari aliquo ne rogato, nisi sex millibus ità visum. Ex Andocide de mysteriis: c’est l’ostracisme. De privis hominibus latæ. Cicéron, de leg. liv. III. Scitum est jussum in omnes. Cicéron, ibid.",
+      "french": "Il y a, dans les états où l’on fait le plus de cas de la liberté, des lois qui la violent contre un seul, pour la garder à tous. Tels sont, en Angleterre, les bills appellés d’atteindre. Ils se rapportent à ces lois d’Athenes, qui statuoient contre un particulier, pourvu qu’elle fussent faites par le suffrage de six mille citoyens. Ils se Rapportent à ces lois qu’on faisoit à Rome contre des citoyens particuliers, & qu’on appelloit privileges. Elles ne se faisoient que dans les grands états du peuple. Mais de quelque maniere que le peuple les donne, Cicéron veut qu’on les abolisse, parce que la force de la loi ne consiste qu’en ce qu’elle statue sur tout le monde. J’avoue pourtant que l’usage des peuples les plus libres qui ayent jamais été sur la terre, me fait croire qu’il y a des cas où il faut mettre pour un moment un voile sur la liberté, comme l’on cache les statues des dieux. Notes: Il ne suffit pas, dans les tribunaux du royaume, qu’il y ait une preuve telle que les juges soient convaincus: il faut encore que cette preuve soit formelle, c’est-à-dire, légale; & la loi demande qu’il y ait deux témoins contre l’accusé; une autre preuve ne suffiroit pas. Or si un homme présumé coupable de ce qu’on appelle haut crime, avoit trouvé le moyen d’écarter les témoins, de sorte qu’il fût impossible de le faire condamner par la loi, on pourroit porter contre lui un bill particulier d’atteindre; c’est-à-dire, faire une loi singuliere sur sa personne. On y procede comme pour tous les autres bills: il faut qu’il passe dans deux chambres, & que le roi y donne son consentement; sans quoi il n’y a point de bill, c’est-à-dire, de jugement. L’accusé peut faire parler ses avocats contre le bill; & on peut parler dans la chambre pour le bill. Legem de singulari aliquo ne rogato, nisi sex millibus ità visum. Ex Andocide de mysteriis: c’est l’ostracisme. De privis hominibus latæ. Cicéron, de leg. liv. III. Scitum est jussum in omnes. Cicéron, ibid.",
+      "id": "EDL-18.17",
+      "indonesian": "Dalam negara tempat kebebasan paling dihargai, ada undang-undang yang melanggarnya terhadap satu orang untuk menjaganya bagi semua. Demikianlah, di Inggris, bill yang disebut attainder. Bill itu berkaitan dengan undang-undang Athena yang menetapkan melawan pribadi tertentu, asalkan undang-undang itu dibuat melalui suara enam ribu warga. Bill itu berkaitan dengan undang-undang yang dibuat di Roma melawan warga perseorangan dan disebut privilegia. Undang-undang itu hanya dibuat dalam sidang besar rakyat. Tetapi dengan cara apa pun rakyat memberikannya, Cicero menghendaki undang-undang itu dihapus, karena kekuatan undang-undang hanya terdiri atas ketetapannya atas semua orang. Namun aku mengakui kebiasaan bangsa paling bebas yang pernah ada di bumi membuatku percaya ada kasus ketika selubung harus diletakkan sesaat atas kebebasan, sebagaimana orang menyembunyikan patung dewa. Catatan: Di pengadilan kerajaan, tidak cukup ada bukti yang meyakinkan hakim: bukti itu juga harus formal, yaitu legal; dan undang-undang menuntut ada dua saksi melawan tertuduh; bukti lain tidak cukup. Namun jika seseorang yang diduga bersalah atas apa yang disebut kejahatan tinggi menemukan cara menyingkirkan saksi, sehingga mustahil membuatnya dihukum menurut undang-undang, orang dapat mengajukan bill attainder khusus melawannya; yaitu, membuat undang-undang tersendiri tentang pribadinya. Prosedurnya seperti semua bill lain: bill harus lolos di dua majelis dan raja memberi persetujuannya; tanpa itu tidak ada bill, yaitu tidak ada pengadilan. Tertuduh dapat membuat pengacaranya berbicara melawan bill; dan orang dapat berbicara di majelis untuk bill itu. Legem de singulari aliquo ne rogato, nisi sex millibus ità visum. Dari Andokides, de mysteriis: itu ostrakisme. De privis hominibus latæ. Cicero, de leg., buku III. Scitum est jussum in omnes. Cicero, ibid.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XX. — Des lois favorables à la liberté du citoyen dans la république.",
+      "french": "CHAPITRE XX. — Des lois favorables à la liberté du citoyen dans la république.",
+      "id": "EDL-18.18",
+      "indonesian": "BAB XX. — Tentang undang-undang yang menguntungkan kebebasan warga dalam republik.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il arrive souvent dans les états populaires, que les accusations sont publiques, & qu’il est permis à tout homme d’accuser qui il veut. Cela a fait établir des lois propres à défendre l’innocence des citoyens. A Athenes, l’accusateur qui n’avoit point pour lui la cinquieme partie des suffrages, payoit une amende de mille dragmes. Eschines, qui avoit accusé Ctésiphon, y fut condamné. À Rome, l’unjuste accusateur étoit noté d’infamie, on lui imprimoit la lettre K sur le front. On donnoit des gardes à l’accusateur, pour qu’il fût hors d’état de corrompre les juges ou les témoins. Notes: Voyez Philostrate, liv. I. vie des sophistes, vie d’Eschines. Voyez aussi Plutarque & Phocius. Par la loi Remnia. Plutarque, au traité, comment on pourroit recevoir de l’utilité de ses ennemis.",
+      "french": "Il arrive souvent dans les états populaires, que les accusations sont publiques, & qu’il est permis à tout homme d’accuser qui il veut. Cela a fait établir des lois propres à défendre l’innocence des citoyens. A Athenes, l’accusateur qui n’avoit point pour lui la cinquieme partie des suffrages, payoit une amende de mille dragmes. Eschines, qui avoit accusé Ctésiphon, y fut condamné. À Rome, l’unjuste accusateur étoit noté d’infamie, on lui imprimoit la lettre K sur le front. On donnoit des gardes à l’accusateur, pour qu’il fût hors d’état de corrompre les juges ou les témoins. Notes: Voyez Philostrate, liv. I. vie des sophistes, vie d’Eschines. Voyez aussi Plutarque & Phocius. Par la loi Remnia. Plutarque, au traité, comment on pourroit recevoir de l’utilité de ses ennemis.",
+      "id": "EDL-18.19",
+      "indonesian": "Sering terjadi dalam negara kerakyatan tuduhan bersifat publik dan setiap orang diizinkan menuduh siapa yang dikehendakinya. Hal itu membuat undang-undang yang tepat untuk membela ketidakbersalahan warga ditetapkan. Di Athena, penuduh yang tidak memperoleh seperlima suara membayar denda seribu drakhma. Aiskhines, yang menuduh Ktesiphon, dihukum di sana. Di Roma, penuduh yang tidak adil dicap kehinaan, huruf K dicapkan pada dahinya. Pengawal diberikan kepada penuduh agar ia tidak dapat menyuap hakim atau saksi. Catatan: Lihat Philostratos, buku I, riwayat para sofis, riwayat Aiskhines. Lihat juga Plutarkhos dan Photios. Melalui undang-undang Remnia. Plutarkhos, dalam risalah bagaimana orang dapat menerima manfaat dari musuhnya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "J’ai déjà parlé de cette loi Athénienne & Romaine, qui permettoit à l’accusé de se retirer avant le jugement.",
+      "french": "J’ai déjà parlé de cette loi Athénienne & Romaine, qui permettoit à l’accusé de se retirer avant le jugement.",
+      "id": "EDL-18.20",
+      "indonesian": "Aku telah membicarakan undang-undang Athena dan Romawi ini, yang mengizinkan tertuduh menarik diri sebelum pengadilan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXI. — De la cruauté des lois envers les débiteurs dans la république.",
+      "french": "CHAPITRE XXI. — De la cruauté des lois envers les débiteurs dans la république.",
+      "id": "EDL-18.21",
+      "indonesian": "BAB XXI. — Tentang kekejaman undang-undang terhadap pengutang dalam republik.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Un citoyen s’est déjà donné une assez grande supériorité sur un citoyen, en lui prêtant un argent que celui-ci n’a emprunté que pour s’en défaire, & que par conséquent il n’a plus. Que sera-ce, dans une république, si les lois augmentent cette servitude encore davantage?",
+      "french": "Un citoyen s’est déjà donné une assez grande supériorité sur un citoyen, en lui prêtant un argent que celui-ci n’a emprunté que pour s’en défaire, & que par conséquent il n’a plus. Que sera-ce, dans une république, si les lois augmentent cette servitude encore davantage?",
+      "id": "EDL-18.22",
+      "indonesian": "Seorang warga sudah memberi dirinya keunggulan yang cukup besar atas warga lain, dengan meminjamkan kepadanya uang yang hanya dipinjam warga itu untuk membelanjakannya, dan karena itu tidak lagi dimilikinya. Apa jadinya, dalam republik, jika undang-undang menambah perhambaan ini lebih jauh lagi?",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "À Athenes & à Rome, il fut d’abord permis de vendre les débiteurs qui n’étoient pas en état de payer. Solon corrigea cet usage à Athenes: il ordonna que personne ne seroit obligé par corps pour dettes civiles. Mais les décemvirs ne réformerent pas de même l’usage de Rome; & quoiqu’ils eussent devant les yeux le règlement de Solon, ils ne voulurent pas le suivre. Ce n’est pas le seul endroit de la loi des douze tables où l’on voit le dessein des décemvirs de choquer l’esprit de la démocratie. Notes: Plusieurs vendoient leurs enfans pour payer leurs dettes. Plutarque, vie de Solon. Ibid. Il paroît, par l’histoire, que cet usage étoit établi chez les Romains avant la loi des douze tables. Tite-Live, premiere décade, liv. II.",
+      "french": "À Athenes & à Rome, il fut d’abord permis de vendre les débiteurs qui n’étoient pas en état de payer. Solon corrigea cet usage à Athenes: il ordonna que personne ne seroit obligé par corps pour dettes civiles. Mais les décemvirs ne réformerent pas de même l’usage de Rome; & quoiqu’ils eussent devant les yeux le règlement de Solon, ils ne voulurent pas le suivre. Ce n’est pas le seul endroit de la loi des douze tables où l’on voit le dessein des décemvirs de choquer l’esprit de la démocratie. Notes: Plusieurs vendoient leurs enfans pour payer leurs dettes. Plutarque, vie de Solon. Ibid. Il paroît, par l’histoire, que cet usage étoit établi chez les Romains avant la loi des douze tables. Tite-Live, premiere décade, liv. II.",
+      "id": "EDL-18.23",
+      "indonesian": "Di Athena dan Roma, mula-mula diizinkan menjual pengutang yang tidak mampu membayar. Solon memperbaiki kebiasaan ini di Athena: ia memerintahkan tidak seorang pun terikat badannya karena utang perdata. Tetapi para decemvir tidak memperbaiki kebiasaan Roma dengan cara yang sama; dan meskipun peraturan Solon berada di depan mata mereka, mereka tidak ingin mengikutinya. Ini bukan satu-satunya tempat undang-undang Dua Belas Tabel tempat terlihat maksud para decemvir menyinggung jiwa demokrasi. Catatan: Banyak orang menjual anak mereka untuk membayar utang. Plutarkhos, riwayat Solon. Ibid. Tampak, dari sejarah, kebiasaan ini telah mapan di kalangan orang Romawi sebelum undang-undang Dua Belas Tabel. Livius, dekade pertama, buku II.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Ces lois cruelles contre les débiteurs mirent bien des fois en danger la république Romaine. Un homme couvert de plaies s’échappa de la maison de son créancier, & parut dans la place. Le peuple s’émut à ce spectacle. D’autres citoyens, que leurs créanciers n’osoient plus retenir, sortirent de leurs cachots. On leur fit des promesses; on y manqua: le peuple se retira sur le Mont sacré. Il n’obtint pas l’abrogation de ces lois, mais un magistrat pour le défendre. On sortoit de l’anarchie, on pensa tomber dans la tyrannie. Manlius, pour se rendre populaire, alloit retirer des mains des créanciers les citoyens qu’ils avoient réduits en esclavage. On prévint les desseins de Manlius; mais le mal restoit toujours. Des lois particulieres donnerent aux débiteurs des facilités de payer: & l’an de Rome 428, les consuls porterent une loi qui ôta aux créanciers le droit de tenir les débiteurs en servitude dans leurs maisons. Un usurier nommé Papirius avoit voulu corrompre la pudicité d’un jeune homme nommé Publius, qu’il tenoit dans les fers. Le crime de Sextus donna à Rome la liberté politique; celui de Papirius y donna la liberté civile. Notes: Denys d’Halicarnasse, antiquités Romaines, liv. VI. Plutarque, vie de Furius Camillus. Voyez ci-dessous le ch. XXIV. Du liv. XXII. Cent vingt ans après la loi des douze tables. Eo anno plebi Romanæ, velut aliad initium libertatis, factum est quid necti desierunt. Tite Live, liv. VIII. Bona debitoris, non corpus obnoxium esset. Ibid.",
+      "french": "Ces lois cruelles contre les débiteurs mirent bien des fois en danger la république Romaine. Un homme couvert de plaies s’échappa de la maison de son créancier, & parut dans la place. Le peuple s’émut à ce spectacle. D’autres citoyens, que leurs créanciers n’osoient plus retenir, sortirent de leurs cachots. On leur fit des promesses; on y manqua: le peuple se retira sur le Mont sacré. Il n’obtint pas l’abrogation de ces lois, mais un magistrat pour le défendre. On sortoit de l’anarchie, on pensa tomber dans la tyrannie. Manlius, pour se rendre populaire, alloit retirer des mains des créanciers les citoyens qu’ils avoient réduits en esclavage. On prévint les desseins de Manlius; mais le mal restoit toujours. Des lois particulieres donnerent aux débiteurs des facilités de payer: & l’an de Rome 428, les consuls porterent une loi qui ôta aux créanciers le droit de tenir les débiteurs en servitude dans leurs maisons. Un usurier nommé Papirius avoit voulu corrompre la pudicité d’un jeune homme nommé Publius, qu’il tenoit dans les fers. Le crime de Sextus donna à Rome la liberté politique; celui de Papirius y donna la liberté civile. Notes: Denys d’Halicarnasse, antiquités Romaines, liv. VI. Plutarque, vie de Furius Camillus. Voyez ci-dessous le ch. XXIV. Du liv. XXII. Cent vingt ans après la loi des douze tables. Eo anno plebi Romanæ, velut aliad initium libertatis, factum est quid necti desierunt. Tite Live, liv. VIII. Bona debitoris, non corpus obnoxium esset. Ibid.",
+      "id": "EDL-18.24",
+      "indonesian": "Undang-undang kejam terhadap pengutang ini berkali-kali membahayakan republik Romawi. Seorang laki-laki tertutup luka melarikan diri dari rumah krediturnya dan muncul di lapangan. Rakyat terharu oleh pemandangan ini. Warga lain, yang tidak lagi berani ditahan kreditur mereka, keluar dari penjara bawah tanah mereka. Janji dibuat kepada mereka; janji itu dilanggar: rakyat menarik diri ke Gunung Suci. Rakyat tidak memperoleh pencabutan undang-undang ini, melainkan magistrat untuk membelanya. Orang keluar dari anarki, orang hampir jatuh ke dalam tirani. Manlius, untuk membuat dirinya populer, akan mengambil dari tangan kreditur warga yang telah mereka jadikan budak. Maksud Manlius dicegah; tetapi keburukan tetap ada. Undang-undang khusus memberi pengutang kemudahan membayar: dan pada tahun 428 Roma, para konsul mengajukan undang-undang yang mencabut hak kreditur menahan pengutang dalam perhambaan di rumah mereka. Seorang rentenir bernama Papirius ingin merusak kesucian pemuda bernama Publius, yang ditahannya dalam belenggu. Kejahatan Sextus memberi Roma kebebasan politik; kejahatan Papirius memberi Roma kebebasan sipil. Catatan: Dionysios dari Halikarnassos, Purbakala Romawi, buku VI. Plutarkhos, riwayat Furius Camillus. Lihat di bawah Bab XXIV Buku XXII. Seratus dua puluh tahun sesudah undang-undang Dua Belas Tabel. Eo anno plebi Romanæ, velut aliad initium libertatis, factum est quid necti desierunt. Livius, buku VIII. Bona debitoris, non corpus obnoxium esset. Ibid.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Ce fut le destin de cette ville, que des crimes nouveaux y confirmerent la liberté que des crimes anciens lui avoient procurée. L’attentat d’Appius sur Virginie, remit le peuple dans cette horreur contre les tyrans, que lui avoit donné le malheur de Lucrece. Trente-sept ans après le crime de l’infame Papirius, un crime pareil fit que le peuple se retira sur le Janicule, & que la loi fait pour la sureté des débiteurs reprit une nouvelle force. Notes: L’an de Rome 465. Celui de Plautius, qui attenta contre la pudicité de Véturius; Valere Maxime, liv. VI. Art. IX. On ne doit point confondre ces deux événements; ce ne sont ni les mêmes personnes, ni les mêmes temps. Voyez un fragment de Denys d’Halicarnasse, dans l’extrait des vertus & des vices; l’épitome de Tite-Live, liv. XI; & Freinshemius, liv. XI.",
+      "french": "Ce fut le destin de cette ville, que des crimes nouveaux y confirmerent la liberté que des crimes anciens lui avoient procurée. L’attentat d’Appius sur Virginie, remit le peuple dans cette horreur contre les tyrans, que lui avoit donné le malheur de Lucrece. Trente-sept ans après le crime de l’infame Papirius, un crime pareil fit que le peuple se retira sur le Janicule, & que la loi fait pour la sureté des débiteurs reprit une nouvelle force. Notes: L’an de Rome 465. Celui de Plautius, qui attenta contre la pudicité de Véturius; Valere Maxime, liv. VI. Art. IX. On ne doit point confondre ces deux événements; ce ne sont ni les mêmes personnes, ni les mêmes temps. Voyez un fragment de Denys d’Halicarnasse, dans l’extrait des vertus & des vices; l’épitome de Tite-Live, liv. XI; & Freinshemius, liv. XI.",
+      "id": "EDL-18.25",
+      "indonesian": "Itulah nasib kota ini, kejahatan baru di sana mengukuhkan kebebasan yang telah diberikan kejahatan lama kepadanya. Serangan Appius terhadap Virginia mengembalikan rakyat ke dalam kengerian terhadap tiran yang telah diberikan kemalangan Lucretia kepadanya. Tiga puluh tujuh tahun sesudah kejahatan Papirius yang hina, kejahatan serupa membuat rakyat menarik diri ke Janiculum, dan undang-undang yang dibuat untuk keamanan pengutang memperoleh kekuatan baru. Catatan: Tahun 465 Roma. Kejahatan Plautius, yang menyerang kesucian Veturius; Valerius Maximus, buku VI, pasal IX. Kedua peristiwa ini tidak boleh dicampuradukkan; orangnya bukan orang yang sama, zamannya pun bukan zaman yang sama. Lihat fragmen Dionysios dari Halikarnassos, dalam kutipan tentang kebajikan dan keburukan; epitome Livius, buku XI; dan Freinsheim, buku XI.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Depuis ce temps, les créanciers furent plutôt poursuivis par les débiteurs pour avoir violé les lois faites contre les usures, que ceux-ci ne le furent pour ne les avoir pas payées.",
+      "french": "Depuis ce temps, les créanciers furent plutôt poursuivis par les débiteurs pour avoir violé les lois faites contre les usures, que ceux-ci ne le furent pour ne les avoir pas payées.",
+      "id": "EDL-18.26",
+      "indonesian": "Sejak zaman itu, kreditur lebih dituntut pengutang karena melanggar undang-undang yang dibuat melawan riba daripada pengutang dituntut karena tidak membayar kreditur.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXII. — Des choses qui attaquent la liberté dans la monarchie.",
+      "french": "CHAPITRE XXII. — Des choses qui attaquent la liberté dans la monarchie.",
+      "id": "EDL-18.27",
+      "indonesian": "BAB XXII. — Tentang hal-hal yang menyerang kebebasan dalam monarki.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "La chose du monde la plus inutile au prince, a souvent affoibli la liberté dans les monarchies; les commissaires nommés quelquefois pour juger un particulier.",
+      "french": "La chose du monde la plus inutile au prince, a souvent affoibli la liberté dans les monarchies; les commissaires nommés quelquefois pour juger un particulier.",
+      "id": "EDL-18.28",
+      "indonesian": "Hal paling tidak berguna di dunia bagi pangeran sering melemahkan kebebasan dalam monarki; komisaris yang kadang ditunjuk untuk mengadili pribadi tertentu.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Le prince tire si peu d’utilité des commissaires, qu’il ne vaut pas la peine qu’il change l’ordre des choses pour cela. Il est moralement sûr qu’il a plus d’esprit de probité & de justice que ses commissaires, qui se croient toujours assez justifiés par ses ordres, par un obscur intérêt de l’état, par le choix qu’on a fait d’eux, & par leurs craintes mêmes.",
+      "french": "Le prince tire si peu d’utilité des commissaires, qu’il ne vaut pas la peine qu’il change l’ordre des choses pour cela. Il est moralement sûr qu’il a plus d’esprit de probité & de justice que ses commissaires, qui se croient toujours assez justifiés par ses ordres, par un obscur intérêt de l’état, par le choix qu’on a fait d’eux, & par leurs craintes mêmes.",
+      "id": "EDL-18.29",
+      "indonesian": "Pangeran memperoleh begitu sedikit manfaat dari komisaris sehingga tidak layak ia mengubah ketertiban hal-hal untuk itu. Secara moral pasti ia mempunyai lebih banyak jiwa kejujuran dan keadilan daripada komisarisnya, yang selalu merasa cukup dibenarkan oleh perintahnya, oleh kepentingan negara yang kabur, oleh pilihan yang dibuat atas mereka, dan oleh ketakutan mereka sendiri.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Sous Henri VIII, lorsqu’on faisoit le procès à un pair, on le faisoit juger par des commissaires tirés de la chambre des pairs: avec cette méthode, on fit mourir tous les pairs qu’on voulut.",
+      "french": "Sous Henri VIII, lorsqu’on faisoit le procès à un pair, on le faisoit juger par des commissaires tirés de la chambre des pairs: avec cette méthode, on fit mourir tous les pairs qu’on voulut.",
+      "id": "EDL-18.30",
+      "indonesian": "Di bawah Henry VIII, ketika seorang peer diadili, ia dibuat diadili komisaris yang diambil dari majelis peer: dengan cara ini, orang membuat mati semua peer yang dikehendaki.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXIII. — Des espions dans la monarchie.",
+      "french": "CHAPITRE XXIII. — Des espions dans la monarchie.",
+      "id": "EDL-18.31",
+      "indonesian": "BAB XXIII. — Tentang mata-mata dalam monarki.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Faut-il des espions dans la monarchie? Ce n’est pas la pratique ordinaire des bons princes. Quand un homme est fidele aux lois, il a satisfait à ce qu’il doit au prince. Il faut au moins qu’il ait sa maison pour asile, & le reste de sa conduite en sureté. L’espionnage seroit peut-être tolérable, s’il pouvoit être exercé par d’honnêtes gens; mais l’infamie nécessaire de la personne peut faire juger de l’infamie de la chose. Un prince doit agir avec ses sujets avec candeur, avec franchise, avec confiance. Celui qui a tant d’inquiétudes, de soupçons & de craintes, est un acteur qui est embarrassé à jouer son rôle. Quand il voit qu’en général les lois sont dans leur force, & qu’elles sont respectées, il peut se juger en sureté. L’allure générale lui répond de celle de tous les particuliers. Qu’il n’ait aucune crainte, il ne sauroit croire combien on est porté à l’aimer. Eh! pourquoi ne l’aimeroit-on pas? Il est la source de presque tout le bien qui se fait; & quasi toutes les punitions sont sur le compte des lois. Il ne se montre jamais au peuple qu’avec un visage serein: sa gloire même se communique à nous, & sa puissance nous soutient. Une preuve qu’on l’aime, c’est que l’on a de la confiance en lui; & que lorsqu’un ministre refuse, on s’imagine toujours que le prince auroit accordé. Même dans les calamités publiques, on n’accuse point sa personne; on se plaint de ce qu’il ignore, ou de ce qu’il est obsédé par des gens corrompus: Si le prince savoit! dit le peuple. Ces paroles sont une espece d’invocation, & une preuve de la confiance qu’on a en lui.",
+      "french": "Faut-il des espions dans la monarchie? Ce n’est pas la pratique ordinaire des bons princes. Quand un homme est fidele aux lois, il a satisfait à ce qu’il doit au prince. Il faut au moins qu’il ait sa maison pour asile, & le reste de sa conduite en sureté. L’espionnage seroit peut-être tolérable, s’il pouvoit être exercé par d’honnêtes gens; mais l’infamie nécessaire de la personne peut faire juger de l’infamie de la chose. Un prince doit agir avec ses sujets avec candeur, avec franchise, avec confiance. Celui qui a tant d’inquiétudes, de soupçons & de craintes, est un acteur qui est embarrassé à jouer son rôle. Quand il voit qu’en général les lois sont dans leur force, & qu’elles sont respectées, il peut se juger en sureté. L’allure générale lui répond de celle de tous les particuliers. Qu’il n’ait aucune crainte, il ne sauroit croire combien on est porté à l’aimer. Eh! pourquoi ne l’aimeroit-on pas? Il est la source de presque tout le bien qui se fait; & quasi toutes les punitions sont sur le compte des lois. Il ne se montre jamais au peuple qu’avec un visage serein: sa gloire même se communique à nous, & sa puissance nous soutient. Une preuve qu’on l’aime, c’est que l’on a de la confiance en lui; & que lorsqu’un ministre refuse, on s’imagine toujours que le prince auroit accordé. Même dans les calamités publiques, on n’accuse point sa personne; on se plaint de ce qu’il ignore, ou de ce qu’il est obsédé par des gens corrompus: Si le prince savoit! dit le peuple. Ces paroles sont une espece d’invocation, & une preuve de la confiance qu’on a en lui.",
+      "id": "EDL-18.32",
+      "indonesian": "Perlukah mata-mata dalam monarki? Itu bukan praktik biasa pangeran yang baik. Ketika seseorang setia kepada undang-undang, ia telah memenuhi apa yang diutangnya kepada pangeran. Setidaknya rumahnya harus menjadi tempat perlindungan baginya, dan sisa tingkah lakunya aman. Pemata-mataan mungkin dapat ditoleransi jika dapat dijalankan orang jujur; tetapi kehinaan yang perlu dari orangnya dapat membuat orang menilai kehinaan hal itu. Pangeran harus bertindak terhadap rakyatnya dengan ketulusan, keterusterangan, dan kepercayaan. Orang yang mempunyai begitu banyak kegelisahan, kecurigaan, dan ketakutan adalah aktor yang canggung memainkan perannya. Ketika ia melihat pada umumnya undang-undang berada dalam kekuatannya dan dihormati, ia dapat menilai dirinya aman. Jalan umum menjawab kepadanya tentang jalan semua pribadi. Janganlah ia mempunyai ketakutan, ia tidak akan percaya betapa orang terdorong mencintainya. Eh! Mengapa orang tidak akan mencintainya? Ia adalah sumber hampir semua kebaikan yang dilakukan; dan hampir semua hukuman berada atas tanggungan undang-undang. Ia tidak pernah menunjukkan diri kepada rakyat kecuali dengan wajah tenang: kemuliaannya sendiri disampaikan kepada kita, dan kekuasaannya menopang kita. Bukti orang mencintainya ialah orang mempunyai kepercayaan kepadanya; dan ketika menteri menolak, orang selalu membayangkan pangeran akan mengabulkan. Bahkan dalam bencana publik, orang tidak menuduh pribadinya; orang mengeluh ia tidak tahu, atau ia dikerumuni orang korup: Seandainya pangeran tahu! kata rakyat. Kata-kata ini adalah semacam seruan dan bukti kepercayaan orang kepadanya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXIV. — Des lettres anonymes.",
+      "french": "CHAPITRE XXIV. — Des lettres anonymes.",
+      "id": "EDL-18.33",
+      "indonesian": "BAB XXIV. — Tentang surat anonim.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Les Tartares sont obligés de mettre leur nom sur leurs fleches, afin que l’on connoisse la main dont elles partent. Philippe de Macédoine ayant été blessé au siege d’une ville, on trouva sur le javelot, Aster a porté ce coup mortel à Philippe. Si ceux qui accusent un homme, le faisoient en vue du bien public, ils ne l’accuseroient pas devant le prince, qui peut être aisément prévenu, mais devant les magistrats, qui ont des regles qui ne sont formidables qu’aux calomniateurs. Que s’ils ne veulent pas laisser les lois entr’eux & l’accusé, c’est une preuve qu’ils ont sujet de les craindre; & la moindre peine qu’on puisse leur infliger, c’est de ne les point croire. On ne peut y faire d’attention que dans les cas qui ne sauroient souffrir les lenteurs de la justice ordinaire, & où il s’agit du salut du Prince. Pour lors on peut croire que celui qui accuse, a fait un effort qui a délié sa langue, & l’a fait parler. Mais dans les autres cas, il faut dire avec l’empereur Constance: « Nous ne saurions soupçonner celui à qui il a manqué un accusateur, lorsqu’il ne lui manquoit pas un ennemi ». Notes: Plutarque, Œuvres morales, collation de quelques histoires Romaines & Grecques, tom. II, page 487. Leg. VI, cod. Theod. de famos. libellis.",
+      "french": "Les Tartares sont obligés de mettre leur nom sur leurs fleches, afin que l’on connoisse la main dont elles partent. Philippe de Macédoine ayant été blessé au siege d’une ville, on trouva sur le javelot, Aster a porté ce coup mortel à Philippe. Si ceux qui accusent un homme, le faisoient en vue du bien public, ils ne l’accuseroient pas devant le prince, qui peut être aisément prévenu, mais devant les magistrats, qui ont des regles qui ne sont formidables qu’aux calomniateurs. Que s’ils ne veulent pas laisser les lois entr’eux & l’accusé, c’est une preuve qu’ils ont sujet de les craindre; & la moindre peine qu’on puisse leur infliger, c’est de ne les point croire. On ne peut y faire d’attention que dans les cas qui ne sauroient souffrir les lenteurs de la justice ordinaire, & où il s’agit du salut du Prince. Pour lors on peut croire que celui qui accuse, a fait un effort qui a délié sa langue, & l’a fait parler. Mais dans les autres cas, il faut dire avec l’empereur Constance: « Nous ne saurions soupçonner celui à qui il a manqué un accusateur, lorsqu’il ne lui manquoit pas un ennemi ». Notes: Plutarque, Œuvres morales, collation de quelques histoires Romaines & Grecques, tom. II, page 487. Leg. VI, cod. Theod. de famos. libellis.",
+      "id": "EDL-18.34",
+      "indonesian": "Orang Tatar wajib meletakkan nama mereka pada panah mereka, agar tangan asal panah itu dikenal. Ketika Philippos dari Makedonia terluka dalam pengepungan kota, pada lembing ditemukan tulisan, Aster telah memberikan pukulan mematikan ini kepada Philippos. Jika orang yang menuduh seseorang melakukannya demi kebaikan publik, mereka tidak akan menuduhnya di hadapan pangeran, yang dapat dengan mudah dipengaruhi, melainkan di hadapan magistrat, yang mempunyai aturan yang hanya menakutkan bagi pemfitnah. Jika mereka tidak ingin membiarkan undang-undang berada di antara mereka dan tertuduh, itu bukti mereka mempunyai alasan takut kepada undang-undang; dan hukuman terkecil yang dapat dijatuhkan kepada mereka ialah tidak mempercayai mereka. Orang hanya dapat memperhatikannya dalam kasus yang tidak dapat menanggung kelambatan keadilan biasa dan ketika keselamatan Pangeran menjadi persoalan. Pada saat itu orang dapat percaya penuduh telah melakukan usaha yang melepaskan lidahnya dan membuatnya berbicara. Tetapi dalam kasus lain, orang harus berkata bersama Kaisar Konstantius: «Kami tidak dapat mencurigai orang yang kekurangan penuduh, ketika ia tidak kekurangan musuh.» Catatan: Plutarkhos, Karya Moral, perbandingan beberapa sejarah Romawi dan Yunani, jilid II, hlm. 487. Undang-undang VI, Kodeks Theodosius, de famos. libellis.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXV. — De la maniere de gouverner dans la monarchie.",
+      "french": "CHAPITRE XXV. — De la maniere de gouverner dans la monarchie.",
+      "id": "EDL-18.35",
+      "indonesian": "BAB XXV. — Tentang cara memerintah dalam monarki.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "L’autorité royale est un grand ressort, qui doit se mouvoir aisément & sans bruit. Les Chinois vantent un de leurs empereurs, qui gouverna, disent-ils, comme le ciel, c’est-à-dire, par son exemple.",
+      "french": "L’autorité royale est un grand ressort, qui doit se mouvoir aisément & sans bruit. Les Chinois vantent un de leurs empereurs, qui gouverna, disent-ils, comme le ciel, c’est-à-dire, par son exemple.",
+      "id": "EDL-18.36",
+      "indonesian": "Kewibawaan raja adalah pegas besar, yang harus bergerak dengan mudah dan tanpa bunyi. Orang Cina memuji salah seorang kaisar mereka, yang memerintah, kata mereka, seperti langit, yaitu melalui teladannya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il y a des cas où la puissance doit agir dans toute son étendue; il y en a où elle doit agir par ses limites. Le sublime de l’administration, est de bien connoître quelle est la partie du pouvoir, grande ou petite, que l’on doit employer dans les diverses circonstances.",
+      "french": "Il y a des cas où la puissance doit agir dans toute son étendue; il y en a où elle doit agir par ses limites. Le sublime de l’administration, est de bien connoître quelle est la partie du pouvoir, grande ou petite, que l’on doit employer dans les diverses circonstances.",
+      "id": "EDL-18.37",
+      "indonesian": "Ada kasus kekuasaan harus bertindak dalam seluruh luasnya; ada kasus kekuasaan harus bertindak melalui batasnya. Keagungan administrasi ialah mengenal dengan baik bagian kekuasaan mana, besar atau kecil, yang harus dipakai dalam berbagai keadaan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Dans nos monarchies, toute la félicité consiste dans l’opinion que le peuple a de la douceur du gouvernement. Un ministre mal-habile veut toujours vous avertir que vous êtes esclaves. Mais si cela étoit, il devroit chercher à le faire ignorer. Il ne sait vous dire ou vous écrire, si ce n’est que le prince est fâché; qu’il est surpris; qu’il mettra ordre. Il y a une certaine facilité dans le commandement: il faut que le prince encourage, & que ce soient les lois qui menacent. Note: Nerva, dit Tacite, augmenta la facilité de l’empire.",
+      "french": "Dans nos monarchies, toute la félicité consiste dans l’opinion que le peuple a de la douceur du gouvernement. Un ministre mal-habile veut toujours vous avertir que vous êtes esclaves. Mais si cela étoit, il devroit chercher à le faire ignorer. Il ne sait vous dire ou vous écrire, si ce n’est que le prince est fâché; qu’il est surpris; qu’il mettra ordre. Il y a une certaine facilité dans le commandement: il faut que le prince encourage, & que ce soient les lois qui menacent. Note: Nerva, dit Tacite, augmenta la facilité de l’empire.",
+      "id": "EDL-18.38",
+      "indonesian": "Dalam monarki kita, seluruh kebahagiaan terdiri atas pendapat rakyat tentang kelembutan pemerintahan. Menteri yang tidak cakap selalu ingin memperingatkan Anda bahwa Anda budak. Tetapi jika demikian, ia harus berusaha membuat hal itu tidak diketahui. Ia tidak tahu mengatakan atau menulis kepada Anda kecuali pangeran marah; ia terkejut; ia akan menertibkan. Ada kemudahan tertentu dalam perintah: pangeran harus memberi semangat, dan undang-undanglah yang mengancam. Catatan: Nerva, kata Tacitus, menambah kemudahan kekaisaran.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXVI. — Que, dans la monarchie, le prince doit être accessible.",
+      "french": "CHAPITRE XXVI. — Que, dans la monarchie, le prince doit être accessible.",
+      "id": "EDL-18.39",
+      "indonesian": "BAB XXVI. — Bahwa, dalam monarki, pangeran harus dapat dijangkau.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Cela se sentira beaucoup mieux par les contrastes. « Le czar Pierre premier, dit le sieur Perry, a fait une nouvelle ordonnance, qui défend de lui présenter de requête, qu’après en avoir présenté deux à ses officiers. On peut, en cas de déni de justice, lui présenter la troisieme: mais celui qui a tort doit perdre la vie. Personne depuis n’a adressé de requête au czar ». Note: État de la Grande-Russie, p. 173, édition de Paris, 1717.",
+      "french": "Cela se sentira beaucoup mieux par les contrastes. « Le czar Pierre premier, dit le sieur Perry, a fait une nouvelle ordonnance, qui défend de lui présenter de requête, qu’après en avoir présenté deux à ses officiers. On peut, en cas de déni de justice, lui présenter la troisieme: mais celui qui a tort doit perdre la vie. Personne depuis n’a adressé de requête au czar ». Note: État de la Grande-Russie, p. 173, édition de Paris, 1717.",
+      "id": "EDL-18.40",
+      "indonesian": "Hal itu akan dirasakan jauh lebih baik melalui pertentangan. «Tsar Pyotr Pertama, kata Tuan Perry, telah membuat ketetapan baru yang melarang mengajukan permohonan kepadanya kecuali sesudah mengajukan dua permohonan kepada pejabatnya. Orang dapat, dalam kasus penolakan keadilan, mengajukan permohonan ketiga kepadanya: tetapi orang yang salah harus kehilangan nyawa. Sejak itu tidak seorang pun mengajukan permohonan kepada tsar.» Catatan: Keadaan Rusia Besar, hlm. 173, edisi Paris, 1717.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXVII. — Des mœurs du monarque.",
+      "french": "CHAPITRE XXVII. — Des mœurs du monarque.",
+      "id": "EDL-18.41",
+      "indonesian": "BAB XXVII. — Tentang adat raja.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Les mœurs du prince contribuent autant à la liberté que les lois; il peut, comme elles, faire des hommes des bêtes, & des bêtes faire des hommes. S’il aime les ames libres, il aura des sujets; s’il aime les ames basses, il aura des esclaves. Veut-il savoir le grand art de régner? qu’il approche de lui l’honneur & la vertu, qu’il appelle le mérite personnel. Il peut même jeter quelquefois les yeux sur les talens. Qu’il ne craigne point ces rivaux qu’on appelle les hommes de mérite; il est leur égal, dès qu’il les aime. Qu’il gagne le cœur, mais qu’il ne captive point l’esprit. Qu’il se rende populaire. Il doit être flatté de l’amour du moindre de ses sujets; ce sont toujours des hommes. Le peuple demande si peu d’égards, qu’il est juste de les lui accorder: l’infinie distance qui est entre le souverain & lui, empêche bien qu’il ne le gêne. Qu’exorable à la priere, il soit ferme contre les demandes; & qu’il sache que son peuple jouit de ses refus, & ses courtisans de ses graces.",
+      "french": "Les mœurs du prince contribuent autant à la liberté que les lois; il peut, comme elles, faire des hommes des bêtes, & des bêtes faire des hommes. S’il aime les ames libres, il aura des sujets; s’il aime les ames basses, il aura des esclaves. Veut-il savoir le grand art de régner? qu’il approche de lui l’honneur & la vertu, qu’il appelle le mérite personnel. Il peut même jeter quelquefois les yeux sur les talens. Qu’il ne craigne point ces rivaux qu’on appelle les hommes de mérite; il est leur égal, dès qu’il les aime. Qu’il gagne le cœur, mais qu’il ne captive point l’esprit. Qu’il se rende populaire. Il doit être flatté de l’amour du moindre de ses sujets; ce sont toujours des hommes. Le peuple demande si peu d’égards, qu’il est juste de les lui accorder: l’infinie distance qui est entre le souverain & lui, empêche bien qu’il ne le gêne. Qu’exorable à la priere, il soit ferme contre les demandes; & qu’il sache que son peuple jouit de ses refus, & ses courtisans de ses graces.",
+      "id": "EDL-18.42",
+      "indonesian": "Adat pangeran menyumbang sama banyaknya kepada kebebasan seperti undang-undang; ia dapat, seperti undang-undang, menjadikan manusia binatang dan menjadikan binatang manusia. Jika ia mencintai jiwa bebas, ia akan mempunyai rakyat; jika ia mencintai jiwa rendah, ia akan mempunyai budak. Apakah ia ingin tahu seni besar memerintah? Dekatkanlah kepadanya kehormatan dan kebajikan, panggillah jasa pribadi. Ia bahkan kadang dapat mengarahkan mata kepada bakat. Janganlah ia takut saingan yang disebut orang berjasa; ia setara dengan mereka begitu ia mencintai mereka. Menangkanlah hati, tetapi jangan menawan akal. Jadikanlah dirinya populer. Ia harus tersanjung oleh cinta rakyatnya yang paling kecil; mereka selalu manusia. Rakyat meminta begitu sedikit penghargaan sehingga adil memberikannya kepadanya: jarak tak berhingga antara penguasa tertinggi dan rakyat mencegah rakyat mengganggunya. Semoga ia dapat dilunakkan permohonan, teguh melawan tuntutan; dan semoga ia tahu rakyatnya menikmati penolakannya, dan abdi istananya menikmati anugerahnya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXVIII. — Des égards que les monarques doivent à leurs sujets.",
+      "french": "CHAPITRE XXVIII. — Des égards que les monarques doivent à leurs sujets.",
+      "id": "EDL-18.43",
+      "indonesian": "BAB XXVIII. — Tentang penghargaan yang harus diberikan raja kepada rakyatnya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il faut qu’ils soient extrêmement retenus sur la raillerie. Elle flatte lorsqu’elle est modérée, parce qu’elle donne les moyens d’entrer dans la familiarité; mais une raillerie piquante leur est bien moins permise qu’au dernier de leurs sujets, parce qu’ils sont les seuls qui blessent toujours mortellement.",
+      "french": "Il faut qu’ils soient extrêmement retenus sur la raillerie. Elle flatte lorsqu’elle est modérée, parce qu’elle donne les moyens d’entrer dans la familiarité; mais une raillerie piquante leur est bien moins permise qu’au dernier de leurs sujets, parce qu’ils sont les seuls qui blessent toujours mortellement.",
+      "id": "EDL-18.44",
+      "indonesian": "Mereka harus sangat menahan diri dalam ejekan. Ejekan menyanjung ketika sederhana, karena memberi cara masuk ke dalam keakraban; tetapi ejekan tajam jauh kurang diizinkan bagi mereka daripada bagi rakyat mereka yang terakhir, karena merekalah satu-satunya yang selalu melukai sampai mematikan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Encore moins doivent-ils faire à un de leurs sujets une insulte marquée: ils sont établis pour pardonner, pour punir, jamais pour insulter.",
+      "french": "Encore moins doivent-ils faire à un de leurs sujets une insulte marquée: ils sont établis pour pardonner, pour punir, jamais pour insulter.",
+      "id": "EDL-18.45",
+      "indonesian": "Lebih-lebih lagi mereka tidak boleh melakukan penghinaan nyata kepada salah seorang rakyat mereka: mereka ditetapkan untuk memaafkan, untuk menghukum, tidak pernah untuk menghina.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Lorsqu’ils insultent leurs sujets, ils les traitent bien plus cruellement que ne traite les siens le Turc ou le Moscovite. Quand ces derniers insultent, ils humilient & ne déshonorent point; mais pour eux, ils humilient & déshonorent.",
+      "french": "Lorsqu’ils insultent leurs sujets, ils les traitent bien plus cruellement que ne traite les siens le Turc ou le Moscovite. Quand ces derniers insultent, ils humilient & ne déshonorent point; mais pour eux, ils humilient & déshonorent.",
+      "id": "EDL-18.46",
+      "indonesian": "Ketika mereka menghina rakyat mereka, mereka memperlakukan rakyat jauh lebih kejam daripada orang Turki atau Moskow memperlakukan rakyatnya. Ketika yang terakhir menghina, mereka merendahkan dan tidak menghinakan; tetapi mereka merendahkan dan menghinakan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Tel est le préjugé des Asiatiques, qu’ils regardent un affront fait par le prince, comme l’effet d’une bonté paternelle; & telle est notre maniere de penser, que nous joignons au cruel sentiment de l’affront, le désespoir de ne pouvoir nous en laver jamais.",
+      "french": "Tel est le préjugé des Asiatiques, qu’ils regardent un affront fait par le prince, comme l’effet d’une bonté paternelle; & telle est notre maniere de penser, que nous joignons au cruel sentiment de l’affront, le désespoir de ne pouvoir nous en laver jamais.",
+      "id": "EDL-18.47",
+      "indonesian": "Begitulah prasangka orang Asia, mereka memandang penghinaan yang dilakukan pangeran sebagai akibat kebaikan kebapakan; dan begitulah cara berpikir kita, kita menggabungkan dengan perasaan kejam penghinaan itu keputusasaan tidak pernah dapat membersihkan diri darinya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Ils doivent être charmés d’avoir des sujets à qui l’honneur est plus cher que la vie, & n’est pas moins un motif de fidélité que de courage.",
+      "french": "Ils doivent être charmés d’avoir des sujets à qui l’honneur est plus cher que la vie, & n’est pas moins un motif de fidélité que de courage.",
+      "id": "EDL-18.48",
+      "indonesian": "Mereka harus senang mempunyai rakyat yang kehormatannya lebih berharga daripada nyawa, dan tidak kurang menjadi motif kesetiaan daripada keberanian.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "On peut se souvenir des malheurs arrivés aux princes pour avoir insulté leurs sujets; des vengeances de Chéréas, de l’eunuque Narsès, & du comte Julien; enfin de la duchesse de Montpensier, qui outrée contre Henri III, qui avoit révélé quelqu’un de ses défauts secrets, le troubla pendant toute sa vie.",
+      "french": "On peut se souvenir des malheurs arrivés aux princes pour avoir insulté leurs sujets; des vengeances de Chéréas, de l’eunuque Narsès, & du comte Julien; enfin de la duchesse de Montpensier, qui outrée contre Henri III, qui avoit révélé quelqu’un de ses défauts secrets, le troubla pendant toute sa vie.",
+      "id": "EDL-18.49",
+      "indonesian": "Orang dapat mengingat kemalangan yang menimpa pangeran karena menghina rakyat mereka; pembalasan Chaerea, kasim Narses, dan Pangeran Julianus; akhirnya Adipati Perempuan Montpensier, yang sangat marah kepada Henri III yang telah mengungkapkan salah satu cacat rahasianya, mengganggunya selama seluruh hidupnya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXIX. — Des lois civiles propres à mettre un peu de liberté dans le gouvernement despotique.",
+      "french": "CHAPITRE XXIX. — Des lois civiles propres à mettre un peu de liberté dans le gouvernement despotique.",
+      "id": "EDL-18.50",
+      "indonesian": "BAB XXIX. — Tentang undang-undang sipil yang tepat untuk meletakkan sedikit kebebasan dalam pemerintahan despotik.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Quoique le gouvernement despotique, dans sa nature, soit partout le même; cependant des circonstances, une opinion de religion, un préjugé, des exemples reçus, un tour d’esprit, des manieres, des mœurs, peuvent y mettre des différences considérables.",
+      "french": "Quoique le gouvernement despotique, dans sa nature, soit partout le même; cependant des circonstances, une opinion de religion, un préjugé, des exemples reçus, un tour d’esprit, des manieres, des mœurs, peuvent y mettre des différences considérables.",
+      "id": "EDL-18.51",
+      "indonesian": "Meskipun pemerintahan despotik, dalam hakikatnya, di mana-mana sama; namun keadaan, pendapat agama, prasangka, teladan yang diterima, corak akal, tingkah laku, dan adat dapat meletakkan perbedaan besar di dalamnya.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il est bon que de certaines idées s’y soient établies. Ainsi, à la Chine, le prince est regardé comme le pere du peuple; & dans les commencemens de l’empire des Arabes, le prince en étoit le prédicateur. Note: Les Caliphes.",
+      "french": "Il est bon que de certaines idées s’y soient établies. Ainsi, à la Chine, le prince est regardé comme le pere du peuple; & dans les commencemens de l’empire des Arabes, le prince en étoit le prédicateur. Note: Les Caliphes.",
+      "id": "EDL-18.52",
+      "indonesian": "Baik gagasan tertentu telah mapan di sana. Demikianlah, di Cina, pangeran dipandang sebagai ayah rakyat; dan pada awal kekaisaran Arab, pangeran adalah pengkhotbahnya. Catatan: Para khalifah.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il convient qu’il y ait quelque Livre sacré qui serve de regle, comme l’alcoran chez les Arabes, les livres de Zoroastre chez les Perses, le védam chez les Indiens, les livres classiques chez les Chinois. Le code religieux supplée au code civil, & fixe l’arbitraire.",
+      "french": "Il convient qu’il y ait quelque Livre sacré qui serve de regle, comme l’alcoran chez les Arabes, les livres de Zoroastre chez les Perses, le védam chez les Indiens, les livres classiques chez les Chinois. Le code religieux supplée au code civil, & fixe l’arbitraire.",
+      "id": "EDL-18.53",
+      "indonesian": "Tepat ada Kitab suci tertentu yang menjadi aturan, seperti Al-Qur’an di kalangan orang Arab, kitab Zoroaster di kalangan orang Persia, Weda di kalangan orang India, kitab klasik di kalangan orang Cina. Kitab undang-undang agama menggantikan kitab undang-undang sipil dan menetapkan batas kesewenang-wenangan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il n’est pas mal que, dans les cas douteux, les juges consultent les ministres de la religion. Aussi en Turquie les cadis interrogent-ils les mollachs. Que si le cas mérite la mort, il peut être convenable que le juge particulier, s’il y en a, prenne l’avis du gouverneur, afin que le pouvoir civil & l’ecclésiastique soient encore tempérés par l’autorité politique. Note: Histoire des Tattars, troisieme partie, p. 277, dans les remarques.",
+      "french": "Il n’est pas mal que, dans les cas douteux, les juges consultent les ministres de la religion. Aussi en Turquie les cadis interrogent-ils les mollachs. Que si le cas mérite la mort, il peut être convenable que le juge particulier, s’il y en a, prenne l’avis du gouverneur, afin que le pouvoir civil & l’ecclésiastique soient encore tempérés par l’autorité politique. Note: Histoire des Tattars, troisieme partie, p. 277, dans les remarques.",
+      "id": "EDL-18.54",
+      "indonesian": "Tidak buruk, dalam kasus meragukan, hakim meminta nasihat pelayan agama. Karena itu di Turki qadi menanyai mullah. Jika kasus itu layak dihukum mati, mungkin tepat hakim khusus, jika ada, mengambil pendapat gubernur, agar kekuasaan sipil dan gerejawi masih ditempa kewibawaan politik. Catatan: Sejarah Orang Tatar, bagian ketiga, hlm. 277, dalam catatan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "CHAPITRE XXX. — Continuation du même sujet.",
+      "french": "CHAPITRE XXX. — Continuation du même sujet.",
+      "id": "EDL-18.55",
+      "indonesian": "BAB XXX. — Kelanjutan pokok yang sama.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "C’est la fureur despotique qui a établi que la disgrace du pere entraîneroit celle des enfans & des femmes. Ils sont déjà malheureux, sans être criminels: & d’ailleurs il faut que le prince laisse entre l’accusé & lui des supplians pour adoucir son courroux, ou pour éclairer la justice.",
+      "french": "C’est la fureur despotique qui a établi que la disgrace du pere entraîneroit celle des enfans & des femmes. Ils sont déjà malheureux, sans être criminels: & d’ailleurs il faut que le prince laisse entre l’accusé & lui des supplians pour adoucir son courroux, ou pour éclairer la justice.",
+      "id": "EDL-18.56",
+      "indonesian": "Kemarahan despotiklah yang menetapkan kehinaan ayah akan menyeret kehinaan anak dan istri. Mereka sudah malang, tanpa menjadi penjahat: dan selain itu pangeran harus membiarkan antara tertuduh dan dirinya pemohon untuk melunakkan kemarahannya atau menerangi keadilan.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "C’est une bonne coutume des Maldives, que lorsqu’un seigneur est disgracié, il va tous les jours faire sa cour au roi, jusqu’à ce qu’il rentre en grace; sa présence désarme le courroux du prince. Note: Voyez François Pirard.",
+      "french": "C’est une bonne coutume des Maldives, que lorsqu’un seigneur est disgracié, il va tous les jours faire sa cour au roi, jusqu’à ce qu’il rentre en grace; sa présence désarme le courroux du prince. Note: Voyez François Pirard.",
+      "id": "EDL-18.57",
+      "indonesian": "Kebiasaan baik orang Maladewa ialah, ketika seorang tuan jatuh dari anugerah, ia setiap hari pergi menghadap raja sampai ia masuk kembali ke dalam anugerah; kehadirannya melucuti kemarahan pangeran. Catatan: Lihat François Pirard.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Il y a des états despotiques où l’on pense, que de parler à un prince pour un disgracié, c’est manquer au respect qui lui est dû. Ces princes semblent faire tous leurs efforts pour se priver de la vertu de clémence. Note: Comme aujourd’hui en Perse, au rapport de M. Chardin: cet usage est bien ancien. « On mit Cavade, dit Procope, dans le château de l’oubli; il y a une loi qui défend de parler de ceux qui y sont enfermés, & même de prononcer leur nom ».",
+      "french": "Il y a des états despotiques où l’on pense, que de parler à un prince pour un disgracié, c’est manquer au respect qui lui est dû. Ces princes semblent faire tous leurs efforts pour se priver de la vertu de clémence. Note: Comme aujourd’hui en Perse, au rapport de M. Chardin: cet usage est bien ancien. « On mit Cavade, dit Procope, dans le château de l’oubli; il y a une loi qui défend de parler de ceux qui y sont enfermés, & même de prononcer leur nom ».",
+      "id": "EDL-18.58",
+      "indonesian": "Ada negara despotik tempat orang berpikir berbicara kepada pangeran untuk orang yang jatuh dari anugerah adalah kurang hormat yang wajib diberikan kepadanya. Pangeran-pangeran ini tampaknya melakukan semua usaha untuk mencabut kebajikan kemurahan hati dari diri mereka. Catatan: Seperti dewasa ini di Persia, menurut laporan Tuan Chardin: kebiasaan ini sangat kuno. «Kavadh dimasukkan, kata Prokopios, ke dalam benteng kelupaan; ada undang-undang yang melarang membicarakan orang yang dikurung di sana, bahkan menyebut nama mereka.»",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "Arcadius & Honorius, dans la loi dont j’ai tant parlé, déclarent qu’ils ne feront point de grace à ceux qui oseront les supplier pour les coupables. Cette loi étoit bien mauvaise, puisqu’elle est mauvaise dans le despotisme même. Notes: La loi V. au code ad leg. Jul. maj. Au chapitre VIII de ce Livre. Fridéric copia cette loi dans les constitutions de Naples, liv. I.",
+      "french": "Arcadius & Honorius, dans la loi dont j’ai tant parlé, déclarent qu’ils ne feront point de grace à ceux qui oseront les supplier pour les coupables. Cette loi étoit bien mauvaise, puisqu’elle est mauvaise dans le despotisme même. Notes: La loi V. au code ad leg. Jul. maj. Au chapitre VIII de ce Livre. Fridéric copia cette loi dans les constitutions de Naples, liv. I.",
+      "id": "EDL-18.59",
+      "indonesian": "Arkadios dan Honorius, dalam undang-undang yang begitu banyak kubicarakan, menyatakan mereka tidak akan memberi anugerah kepada orang yang berani memohon kepada mereka untuk orang bersalah. Undang-undang ini sangat buruk, karena ia buruk bahkan dalam despotisme itu sendiri. Catatan: Undang-undang V, dalam kodeks ad leg. Jul. maj. Pada Bab VIII buku ini. Friedrich menyalin undang-undang ini dalam konstitusi Napoli, buku I.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    },
+    {
+      "english": "La coutume de Perse, qui permet à qui veut de sortir du royaume, est très-bonne: Et quoique l’usage contraire ait tiré son origine du despotisme, où l’on a regardé les sujets comme des esclaves, & ceux qui sortent comme des esclaves fugitifs; cependant la pratique de Perse est très-bonne pour le despotisme, où la crainte de la fuite ou de la retraite des redevables, arrête ou modere les persécutions des bachas & des exacteurs. Note: Dans les monarchies, il y a ordinairement une loi qui défend à ceux qui ont des emplois publics de sortir du royaume sans la permission du prince. Cette loi doit être encore établie dans les républiques. Mais dans celles qui ont des institutions singulieres, la défense doit être générale, pour qu’on n’y rapporte pas les mœurs étrangeres.",
+      "french": "La coutume de Perse, qui permet à qui veut de sortir du royaume, est très-bonne: Et quoique l’usage contraire ait tiré son origine du despotisme, où l’on a regardé les sujets comme des esclaves, & ceux qui sortent comme des esclaves fugitifs; cependant la pratique de Perse est très-bonne pour le despotisme, où la crainte de la fuite ou de la retraite des redevables, arrête ou modere les persécutions des bachas & des exacteurs. Note: Dans les monarchies, il y a ordinairement une loi qui défend à ceux qui ont des emplois publics de sortir du royaume sans la permission du prince. Cette loi doit être encore établie dans les républiques. Mais dans celles qui ont des institutions singulieres, la défense doit être générale, pour qu’on n’y rapporte pas les mœurs étrangeres.",
+      "id": "EDL-18.60",
+      "indonesian": "Kebiasaan Persia, yang mengizinkan siapa pun yang ingin keluar dari kerajaan, sangat baik: dan meskipun kebiasaan berlawanan berasal dari despotisme, tempat rakyat dipandang sebagai budak dan orang yang keluar sebagai budak buronan; namun praktik Persia sangat baik untuk despotisme, tempat ketakutan akan pelarian atau penarikan diri orang yang berutang menghentikan atau melunakkan penganiayaan pasya dan pemeras. Catatan: Dalam monarki, biasanya ada undang-undang yang melarang orang yang mempunyai jabatan publik keluar dari kerajaan tanpa izin pangeran. Undang-undang ini juga harus ditetapkan dalam republik. Tetapi dalam republik yang mempunyai lembaga khas, larangan harus umum, agar adat asing tidak dibawa masuk ke sana.",
+      "section": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-18.01",
+    "last_paragraph_id": "EDL-18.60",
+    "sections": [
+      "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)"
+    ]
+  },
+  "reflection_questions": [
+    "Sesudah konflik besar, apa bedanya menghancurkan penguasaan dan membalas orang yang berkuasa?",
+    "Kapan pengecualian terhadap satu orang dapat dibenarkan, dan siapa yang mengawasinya?",
+    "Apakah pemimpin yang Anda kenal mendorong melalui kepercayaan atau mengancam melalui ketakutan?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-18",
+  "sort_order": 18,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Buku XII Bab XVI–XXX",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Buku XII Bab XVI–XXX",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Bab XVI–XXX menutup Buku XII dengan cara kebebasan warga dilindungi atau dirusak sesudah krisis dan dalam keseharian rezim. Fitnah yang tidak dihukum lalu diganjari, kewajiban mengungkapkan persekongkolan, dan pembalasan republik terhadap tiran semuanya dapat melahirkan tirani baru; karena itu Montesquieu menuntut banyak memaafkan, sedikit mengasingkan, dan segera kembali ke jalan biasa tempat undang-undang melindungi semua. Bill attainder Inggris dan ostrakisme Athena menunjukkan bahkan bangsa paling bebas kadang menyelubungi kebebasan sesaat, tetapi Cicero mengingatkan undang-undang harus menetapkan atas semua. Republik melindungi ketidakbersalahan dengan mendenda penuduh yang gagal, mencap penuduh tidak adil, dan mengizinkan tertuduh menarik diri, sedangkan kekejaman terhadap pengutang berulang kali mengguncang Roma sampai kebebasan sipil lahir. Dalam monarki, komisaris khusus, mata-mata, dan surat anonim merusak kepercayaan; pangeran harus bertindak tulus, mendorong, membiarkan undang-undang mengancam, dapat dijangkau, menjaga adat, dan tidak menghina rakyat yang kehormatannya lebih berharga daripada nyawa. Bahkan despotisme dapat dilunakkan kitab suci, nasihat pelayan agama, pemohon bagi tertuduh, kemurahan hati, dan kebebasan keluar negeri, tanpa menjadikannya bebas. Pembaca juga perlu melihat benang merah unit ini pada kepercayaan: fitnah yang diganjari, surat anonim, mata-mata, dan komisaris khusus semuanya mengganti aturan umum dengan kecurigaan, sedangkan pemulihan sesudah krisis, perlindungan pengutang, pemimpin yang dapat dijangkau, dan batas tetap bagi despotisme mengembalikan warga kepada kepastian bahwa kekuasaan mempunyai aturan dan dapat dimintai pertanggungjawaban secara terbuka.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "Il n’est pas question de détruire celui qui domine, mais la domination",
+        "explanation": "Sesudah republik menghancurkan calon tiran, sasaran harus penguasaan itu sendiri, bukan pembalasan tanpa akhir. Hukuman dan perubahan besar meletakkan kekuasaan besar di tangan sedikit warga; dengan dalih pembalasan republik, orang dapat mendirikan tirani para pembalas. Kembali cepat ke pemerintahan biasa adalah syarat kebebasan pulih."
+      },
+      {
+        "arabic_phrase": "il faut mettre pour un moment un voile sur la liberté",
+        "explanation": "Bill attainder, ostrakisme, dan privilegia Romawi adalah undang-undang melawan pribadi tertentu. Montesquieu mengakui kasus luar biasa dari praktik bangsa paling bebas, tetapi mengutip Cicero bahwa kekuatan undang-undang terletak pada ketetapan atas semua. Selubung sesaat karena itu pengecualian berbahaya, bukan cara memerintah biasa."
+      },
+      {
+        "arabic_phrase": "Le crime de Sextus donna à Rome la liberté politique; celui de Papirius y donna la liberté civile",
+        "explanation": "Kekejaman terhadap pengutang menghubungkan utang dengan kebebasan. Solon melarang pengikatan badan di Athena, decemvir mempertahankan kebiasaan Roma, rakyat menarik diri ke Gunung Suci, dan undang-undang tahun 428 mencabut hak kreditur menahan pengutang di rumah. Kebebasan sipil lahir ketika tubuh warga tidak lagi menjadi jaminan utang."
+      },
+      {
+        "arabic_phrase": "Un prince doit agir avec ses sujets avec candeur, avec franchise, avec confiance",
+        "explanation": "Bab mata-mata menolak pemerintahan curiga. Warga yang setia kepada undang-undang telah memenuhi kewajibannya kepada pangeran; rumahnya harus menjadi perlindungan. Pangeran yang gelisah dan curiga seperti aktor canggung, sedangkan kepercayaan rakyat terlihat bahkan dalam seruan seandainya pangeran tahu ketika bencana terjadi."
+      },
+      {
+        "arabic_phrase": "il faut que le prince encourage, & que ce soient les lois qui menacent",
+        "explanation": "Kewibawaan raja adalah pegas besar yang harus bergerak mudah tanpa bunyi. Menteri tidak cakap selalu mengingatkan rakyat bahwa mereka budak; pangeran sebaliknya memberi semangat dan membiarkan undang-undang mengancam. Kebahagiaan monarki terletak pada pendapat rakyat tentang kelembutan pemerintahan, bukan pameran ketakutan."
+      },
+      {
+        "arabic_phrase": "Le code religieux supplée au code civil, & fixe l’arbitraire",
+        "explanation": "Dalam despotisme, kitab suci seperti Al-Qur’an, kitab Zoroaster, Weda, dan kitab klasik Cina dapat menggantikan kitab sipil dan memberi batas kesewenang-wenangan. Ini bukan pujian despotisme, melainkan pengamatan bahwa aturan tetap, nasihat agama, dan pemohon dapat melunakkan kekuasaan yang pada hakikatnya tetap sewenang-wenang."
+      }
+    ],
+    "benefits": [
+      "Mengakhiri pembalasan sesudah krisis agar tidak lahir tirani baru.",
+      "Menilai pengecualian hukum terhadap pribadi tertentu dengan sangat hati-hati.",
+      "Melindungi ketidakbersalahan dari penuduh yang gagal dan fitnah.",
+      "Melihat utang dan tubuh pengutang sebagai soal kebebasan sipil.",
+      "Menolak komisaris khusus, mata-mata, dan surat anonim sebagai cara memerintah.",
+      "Menuntut pemimpin dapat dijangkau, menjaga adat, dan tidak menghina rakyat.",
+      "Mengenali batas tetap yang dapat melunakkan kekuasaan sewenang-wenang."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini melatih menilai kepemimpinan dari kepercayaan yang dibangunnya: apakah pemimpin memakai pengawas rahasia dan laporan anonim, atau aturan jelas dan pintu yang dapat dijangkau? Dalam organisasi, sesudah konflik, pilih pemulihan dan aturan umum daripada pembalasan dan pengecualian untuk orang tertentu. Kehormatan anggota juga harus dijaga; ejekan pemimpin melukai lebih dalam karena kuasa di belakangnya."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah membaca selubung kebebasan sebagai izin menangguhkan hak sesuka hati; Montesquieu menyebutnya kasus sesaat dan mengutip keberatan Cicero. Kekeliruan kedua ialah menganggap gambaran Turki, Persia, Cina, atau kitab suci sebagai vonis agama dan bangsa; itu contoh abad ke-18 tentang batas kesewenang-wenangan. Kekeliruan ketiga ialah menyangka pelunakan despotisme sama dengan kebebasan; Montesquieu hanya berbicara sedikit kebebasan dalam pemerintahan yang hakikatnya tetap despotik, dan perbudakan yang disebutnya dibaca kritis sebagai sejarah.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XII (edisi Garnier, Londres, 1777, tome 1), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), Buku XII tentang kebebasan warga"
+    ]
+  },
+  "title_id": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)",
+  "title_original": "De l'esprit des lois — Livre XII. Des lois qui forment la liberté politique dans son rapport avec le citoyen (Chapitres XVI–XXX)",
+  "toc_label": "Unit 18 — Buku XII. Tentang undang-undang yang membentuk kebebasan politik dalam kaitannya dengan warga (Bab XVI–XXX)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XII Bab XVI–XXX diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 1, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan batas babnya dengan daftar isi tome 1 Wikisource: 60 blok judul bab dan paragraf, 3873 kata Prancis terkirim = kata sumber Buku XII Bab XVI–XXX termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan dan aparat halaman/kepala halaman dibuang; ejaan abad ke-18 dipertahankan (espece, étoit, avoit, maniere, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (3104 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Kolasi visual penuh terhadap faksimile Garnier 1777, varian cetakan pertama 1748, ketepatan rujukan klasik dan laporan perjalanan, serta penilaian ahli atas generalisasi iklim/agama/perbudakan adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: Il n’est pas question de détruire celui qui domine, mais la domination: Substring persis Bab XVIII; pembalasan republik. [terverifikasi]; Le crime de Sextus donna à Rome la liberté politique; celui de Papirius y donna la liberté civile: Substring persis Bab XXI; pengutang dan kebebasan sipil. [terverifikasi]; il faut que le prince encourage, & que ce soient les lois qui menacent: Substring persis Bab XXV; cara memerintah monarki. [terverifikasi]; Kutipan Cicero, Dionysios, Plutarkhos, Tacitus, Chardin, dan Prokopios dalam Bab XVIII–XXX: Dinisbatkan sebagaimana catatan Montesquieu sendiri; ketepatan rujukan dan laporan perjalanan cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}
