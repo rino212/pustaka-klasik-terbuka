@@ -1,0 +1,888 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV): 70 blok Prancis/Indonesia sejajar 1:1 (EDL-40.01–EDL-40.70); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-40-done",
+  "glossary": [
+    {
+      "definition": "mariages entre parens = perkawinan antar kerabat; lois de la nature/civiles = hukum alam/undang-undang sipil.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "prohibition = larangan; délicate = halus; principes = prinsip.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "respect sans bornes = hormat tanpa batas; état naturel = keadaan alami.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "faculté = kemampuan; vues de la nature = pandangan alam.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "répugne = menjijikkan; obstacles = rintangan; Tartares = orang Tartar.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "pudeur = kesopanan; tendresse = kelembutan; séduction = rayuan.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "barriere insurmontable = penghalang tak terlampaui; éducation = pendidikan; familiarité = keakraban.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "inceste = inses; maisons pures = rumah suci; union des deux sexes = persatuan kedua jenis kelamin.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "cousins germains = sepupu kandung; temps saints = masa suci; luxe = kemewahan.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "communication = komunikasi; Formose/Maldives = Formosa/Maladewa; incestueux = inses.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "êtres intelligens = wujud cerdas; égaremens = kesesatan; Assyriens/Perses/Égyptiens = orang Asyur/Persia/Mesir.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "conservation de la pudeur = pemeliharaan kesopanan; loi naturelle/civile = hukum alami/undang-undang sipil.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "beau-fils/belle-mere = anak tiri laki-laki/ibu tiri; image/réalité = gambaran/kenyataan.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "usage = kebiasaan; contraire à la nature = bertentangan dengan alam.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "lois locales = undang-undang setempat; circonstances = keadaan.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "beau-frere/belle-sœur = ipar laki-laki/perempuan; pudicité = kesucian; mœurs/manieres = tata krama/cara.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "défense invariable = larangan tidak berubah; accidentelles = kebetulan.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "Moïse = Musa; nations = bangsa.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "oncle/neveux = paman/keponakan; humanité = kemanusiaan; marâtre = ibu tiri.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "droit politique/civil = hukum politik/sipil.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "indépendance naturelle = kemerdekaan alami; communauté des biens = persekutuan harta.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "liberté/propriété = kebebasan/kepemilikan; empire de la cité = kekuasaan kota; bien public/particulier = kebaikan publik/pribadi.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "lois agraires = undang-undang agraria; funestes = merugikan.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "maxime = kaidah; palladium de la propriété = pelindung kepemilikan.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "fonds = tanah; yeux de mere = mata ibu; cité = kota.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "édifice public = bangunan publik; indemnise = memberi ganti rugi; aliéner = mengalihkan.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "équité = kewajaran; modération = kesederhanaan; jurisprudence = yurisprudensi.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "grands chemins = jalan besar; propriétaires = pemilik; prud’hommes = orang bijak.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "regles = aturan; droit civil/politique = hukum sipil/politik.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "fond des questions = dasar persoalan; propriété/liberté de la cité = kepemilikan/kebebasan kota.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "domaine = wilayah negara; aliénable = dapat dialihkan; disposition des biens = penentuan harta.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "aliénation = pengalihan; sujet/souverain = rakyat/penguasa.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "ordre de succession = tatanan pewarisan; arbitraire = sewenang-wenang.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "famille régnante = keluarga yang memerintah; conservation de l’état = pemeliharaan negara.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "absurde = absurd; applicables = dapat diterapkan; abominables = menjijikkan.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "renoncer = melepaskan; restitutions = pemulihan.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "ridicule = menggelikan; royaumes/nations = kerajaan/bangsa; gouttiere = talang air.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "continuation = kelanjutan.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "ostracisme = ostrakisme; gouvernement populaire = pemerintahan rakyat; exil = pengasingan.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "Aristote = Aristoteles; humain/populaire = manusiawi/populer; accusé = terdakwa.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "jugement du peuple = pengadilan rakyat; gloire = kemuliaan; mérite = jasa.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "contredire = bertentangan; même ordre = tatanan sama.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "prêter sa femme = meminjamkan istri; Caton/Hortensius = Cato/Hortensius.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "débauches = kemesuman; institution Lacédémonienne = lembaga Lakedaimon; mœurs = tata krama.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "lois civiles/domestiques = undang-undang sipil/rumah tangga.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "Wisigoths = orang Visigoth; esclaves = budak; vengeance = pembalasan.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "sérails d’orient = seraglio Timur; clôture = penutupan; négligence = kelalaian.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "insensé = gila; inquisition = inkuisisi; maison = rumah.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "loi particuliere domestique = undang-undang rumah tangga khusus.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "droit des gens = hukum bangsa-bangsa.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "liberté = kebebasan; forcé = dipaksa; lois civiles = undang-undang sipil.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "princes = pangeran; force = kekuatan; traités = perjanjian; violence = kekerasan.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "lois politiques = undang-undang politik; droit des gens = hukum bangsa-bangsa.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "tribunaux criminels/civils = pengadilan pidana/sipil; souverain = penguasa.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "ambassadeurs = duta besar; parole du prince = perkataan pangeran; être représentatif = wujud perwakilan.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "malheureux sort = nasib malang; Ynca Athualpa = Inka Atahualpa.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "Espagnols = orang Spanyol; stupidité = kebodohan; sujets = rakyat.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "loi politique = undang-undang politik; détruit/conserve l’état = menghancurkan/memelihara negara.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "corps politique = badan politik; salut du peuple = keselamatan rakyat; suprême loi = undang-undang tertinggi.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "accessoire = tambahan; revenus publics = pendapatan publik; monnoie = mata uang; effusion de sang = pertumpahan darah.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "héritier = ahli waris; Russie/Portugal = Rusia/Portugal; droit du sang = hak darah.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "exclure/renoncer = mengecualikan/melepaskan; indépendance = kemerdekaan; contractans = pihak yang berkontrak.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "réglemens de police = peraturan ketertiban.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "criminels = penjahat; puissance/autorité = kekuasaan/otoritas; société = masyarakat.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "police = ketertiban; formalités = formalitas; violations = pelanggaran.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "armes à feu = senjata api; crime capital = kejahatan hukuman mati; Venise = Venesia.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "empaler = menyula; boulanger = tukang roti; fraude = penipuan; sultan = sultan.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "dispositions générales = ketentuan umum; regles particulieres = aturan khusus.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "obligations civiles = kewajiban sipil; matelots/navire = pelaut/kapal; citoyens du navire = warga kapal.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "Rhodiens = orang Rhodes; tempête = badai; vaisseau/charge = kapal/muatan.",
+      "term": "Blok 70"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-40",
+  "id_number": 40,
+  "intro": "Unit 40 memuat Buku XXVI paruh kedua (Bab XIV–XXV): perkawinan antar kerabat antara hukum alam dan sipil, kepemilikan melawan kebaikan publik, wilayah negara dan pewarisan monarki, ostrakisme, undang-undang yang tampak bertentangan, hukum rumah tangga, perjanjian pangeran dan duta besar menurut hukum bangsa-bangsa, nasib Inka Atahualpa, keselamatan rakyat, peraturan ketertiban, serta kewajiban pelaut dan hukum Rhodes. Contoh inses, perbudakan, zina, dan kekerasan kolonial adalah praktik historis yang disajikan apa adanya untuk dikritik, bukan ajakan; penilaian atas agama dan bangsa dibaca adil sebagai pandangan abad ke-18. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)",
+  "lessons_for_youth": [
+    "Membedakan larangan tetap dari larangan setempat.",
+    "Menuntut ganti rugi atas pengambilalihan demi publik.",
+    "Memutuskan urusan negara menurut hukum politik.",
+    "Menjaga perkataan duta besar tetap bebas.",
+    "Mengadili bangsa lain menurut hukum bangsa-bangsa, bukan penjajah.",
+    "Membatasi keselamatan rakyat pada konteksnya.",
+    "Memberi sanksi proporsional menurut kodrat pelanggaran."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)",
+  "number": 40,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-40",
+  "paragraphs": [
+    {
+      "english": "CHAPITRE XIV. — Dans quels cas, dans les mariages entre parens, il faut se régler par les lois de la nature; dans quel cas on doit se régler par les lois civiles.",
+      "french": "CHAPITRE XIV. — Dans quels cas, dans les mariages entre parens, il faut se régler par les lois de la nature; dans quel cas on doit se régler par les lois civiles.",
+      "id": "EDL-40.01",
+      "indonesian": "BAB XIV. — Dalam keadaan apa, dalam perkawinan antar kerabat, orang harus mengatur diri menurut hukum alam, dan dalam keadaan apa harus mengatur diri menurut undang-undang sipil.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "En fait de prohibition de mariage entre parens, c’est une chose très-délicate de bien poser le point auquel les lois de la nature s’arrêtent, & où les lois civiles commencent. Pour cela, il faut établir des principes.",
+      "french": "En fait de prohibition de mariage entre parens, c’est une chose très-délicate de bien poser le point auquel les lois de la nature s’arrêtent, & où les lois civiles commencent. Pour cela, il faut établir des principes.",
+      "id": "EDL-40.02",
+      "indonesian": "Dalam hal larangan perkawinan antar kerabat, sangat halus menentukan dengan baik titik hukum alam berhenti dan undang-undang sipil mulai. Untuk itu, prinsip harus ditegakkan.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Le mariage du fils avec la mere confond l’état des choses: le fils doit un respect sans bornes à sa mère, la femme doit un respect sans bornes à son mari; le mariage d’une mere avec son fils renverseroit dans l’un & dans l’autre leur état naturel.",
+      "french": "Le mariage du fils avec la mere confond l’état des choses: le fils doit un respect sans bornes à sa mère, la femme doit un respect sans bornes à son mari; le mariage d’une mere avec son fils renverseroit dans l’un & dans l’autre leur état naturel.",
+      "id": "EDL-40.03",
+      "indonesian": "Perkawinan anak laki-laki dengan ibu mengacaukan keadaan hal-hal; anak berutang hormat tanpa batas kepada ibunya, istri berutang hormat tanpa batas kepada suaminya; perkawinan ibu dengan anaknya akan merobohkan dalam keduanya keadaan alami mereka.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il y a plus: la nature a avancé dans les femmes le temps où elles peuvent avoir des enfans; elle l’a reculé dans les hommes; & par la même raison, la femme cesse plutôt d’avoir cette faculté, & l’homme plus tard. Si le mariage entre la mere & le fils étoit permis, il arriveroit presque toujours que, lorsque le mari seroit capable d’entrer dans les vues de la nature, la femme n’y seroit plus.",
+      "french": "Il y a plus: la nature a avancé dans les femmes le temps où elles peuvent avoir des enfans; elle l’a reculé dans les hommes; & par la même raison, la femme cesse plutôt d’avoir cette faculté, & l’homme plus tard. Si le mariage entre la mere & le fils étoit permis, il arriveroit presque toujours que, lorsque le mari seroit capable d’entrer dans les vues de la nature, la femme n’y seroit plus.",
+      "id": "EDL-40.04",
+      "indonesian": "Lebih lagi, alam telah memajukan pada perempuan waktu mereka dapat mempunyai anak dan memundurkannya pada laki-laki; dengan alasan sama, perempuan lebih cepat berhenti mempunyai kemampuan itu dan laki-laki lebih lambat. Jika perkawinan ibu dan anak diizinkan, hampir selalu akan terjadi, ketika suami mampu masuk pandangan alam, istri tidak lagi mampu.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Le mariage entre le pere & la fille répugne à la nature, comme le précédent; mais il répugne moins, parce qu’il n’a pas ces deux obstacles. Aussi les Tartares, qui peuvent épouser leurs filles, n’épousent-ils jamais leurs meres, comme nous le voyons dans les relations. Notes: Cette loi est bien ancienne parmi eux. Attila, dit Priscus dans son ambassade, s’arrêta dans un certain lieu pour épouser Esca, sa fille; chose permise, dit-il, par les lois des Scythes, page 22. Hist. des Tattars, part. 3, page 256.",
+      "french": "Le mariage entre le pere & la fille répugne à la nature, comme le précédent; mais il répugne moins, parce qu’il n’a pas ces deux obstacles. Aussi les Tartares, qui peuvent épouser leurs filles, n’épousent-ils jamais leurs meres, comme nous le voyons dans les relations. Notes: Cette loi est bien ancienne parmi eux. Attila, dit Priscus dans son ambassade, s’arrêta dans un certain lieu pour épouser Esca, sa fille; chose permise, dit-il, par les lois des Scythes, page 22. Hist. des Tattars, part. 3, page 256.",
+      "id": "EDL-40.05",
+      "indonesian": "Perkawinan ayah dan putri menjijikkan alam seperti perkawinan sebelumnya, tetapi kurang menjijikkan karena tidak mempunyai dua rintangan itu. Karena itu orang Tartar, yang dapat menikahi putri mereka, tidak pernah menikahi ibu mereka, sebagaimana kita lihat dalam laporan. Catatan: Undang-undang ini sangat kuno di kalangan mereka. Attila, kata Priscus dalam kedutaannya, berhenti di tempat tertentu untuk menikahi Esca, putrinya; hal yang diizinkan, katanya, undang-undang orang Skithia, hlm. 22. Hist. des Tattars, bagian 3, hlm. 256.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il a toujours été naturel aux peres de veiller sur la pudeur de leurs enfans. Chargés du soin de les établir, ils ont dû leur conserver & le corps le plus parfait, & l’ame la moins corrompue, tout ce qui peut mieux inspirer des désirs, & tout ce qui est le plus propre à donner de la tendresse. Des peres, toujours occupés à conserver les mœurs de leurs enfans, ont dû avoir un éloignement naturel pour tout ce qui pourroit les corrompre. Le mariage n’est point une corruption, dira-t-on: mais avant le mariage, il faut parler, il faut se faire aimer, il faut séduire; c’est cette séduction qui a dû faire horreur.",
+      "french": "Il a toujours été naturel aux peres de veiller sur la pudeur de leurs enfans. Chargés du soin de les établir, ils ont dû leur conserver & le corps le plus parfait, & l’ame la moins corrompue, tout ce qui peut mieux inspirer des désirs, & tout ce qui est le plus propre à donner de la tendresse. Des peres, toujours occupés à conserver les mœurs de leurs enfans, ont dû avoir un éloignement naturel pour tout ce qui pourroit les corrompre. Le mariage n’est point une corruption, dira-t-on: mais avant le mariage, il faut parler, il faut se faire aimer, il faut séduire; c’est cette séduction qui a dû faire horreur.",
+      "id": "EDL-40.06",
+      "indonesian": "Selalu alami bagi ayah menjaga kesopanan anak-anaknya. Dibebani perawatan menegakkan mereka, ayah harus memelihara bagi mereka tubuh paling sempurna dan jiwa paling tidak rusak, segala yang dapat lebih mengilhami keinginan dan paling cocok memberi kelembutan. Ayah, yang selalu sibuk menjaga tata krama anak-anaknya, harus mempunyai kejauhan alami dari segala yang dapat merusak mereka. Perkawinan bukan kerusakan, kata orang, tetapi sebelum perkawinan orang harus berbicara, membuat diri dicintai, dan merayu; rayuan inilah yang harus menimbulkan kengerian.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il a donc fallu une barriere insurmontable entre ceux qui devoient donner l’éducation, & ceux qui devoient la recevoir; & éviter toute sorte de corruption, même pour cause légitime. Pourquoi les peres privent-ils si soigneusement ceux qui doivent épouser leurs filles, de leur compagnie & de leur familiarité?",
+      "french": "Il a donc fallu une barriere insurmontable entre ceux qui devoient donner l’éducation, & ceux qui devoient la recevoir; & éviter toute sorte de corruption, même pour cause légitime. Pourquoi les peres privent-ils si soigneusement ceux qui doivent épouser leurs filles, de leur compagnie & de leur familiarité?",
+      "id": "EDL-40.07",
+      "indonesian": "Karena itu harus ada penghalang tak terlampaui antara mereka yang harus memberi pendidikan dan mereka yang harus menerimanya, serta menghindari segala macam kerusakan, bahkan karena sebab sah. Mengapa ayah begitu cermat menghilangkan dari mereka yang akan menikahi putrinya pergaulan dan keakraban mereka?",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "L’horreur pour l’inceste du frere avec la sœur a dû partir de la même source. Il suffit que les peres & les meres ayent voulu conserver les mœurs de leurs enfans & leurs maisons pures, pour avoir inspiré à leurs enfans de l’horreur pour tout ce qui pouvoit les porter à l’union des deux sexes.",
+      "french": "L’horreur pour l’inceste du frere avec la sœur a dû partir de la même source. Il suffit que les peres & les meres ayent voulu conserver les mœurs de leurs enfans & leurs maisons pures, pour avoir inspiré à leurs enfans de l’horreur pour tout ce qui pouvoit les porter à l’union des deux sexes.",
+      "id": "EDL-40.08",
+      "indonesian": "Kengerian terhadap inses saudara laki-laki dengan saudara perempuan harus berasal dari sumber sama. Cukuplah ayah dan ibu ingin menjaga tata krama anak-anaknya dan rumah mereka suci untuk mengilhami anak-anaknya kengerian terhadap segala yang dapat membawa mereka kepada persatuan kedua jenis kelamin.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "La prohibition du mariage entre cousins germains a la même origine. Dans les premiers temps, c’est-à-dire dans les temps saints, dans les âges où le luxe n’étoit point connu, tous les enfans restoient dans la maison, & s’y établissoient: c’est qu’il ne falloit qu’une maison très-petite pour une grande famille. Les enfans des deux freres, ou les cousins germains, étoient regardés & se regardoient entr’eux comme freres. L’éloignement qui étoit entre les freres & les sœurs pour le mariage étoit donc aussi entre les cousins germains. Notes: Cela fut ainsi chez les premiers Romains. En effet, chez les Romains, ils avoient le même nom; les cousins germains étoient nommés freres. Ils le furent à Rome dans les premiers temps, jusqu’à ce que le peuple fît une loi pour les permettre; il vouloit favoriser un homme extrêmement populaire, & qui s’étoit marié avec sa cousine germaine. Plutarque, au traité des demandes des choses Romaines.",
+      "french": "La prohibition du mariage entre cousins germains a la même origine. Dans les premiers temps, c’est-à-dire dans les temps saints, dans les âges où le luxe n’étoit point connu, tous les enfans restoient dans la maison, & s’y établissoient: c’est qu’il ne falloit qu’une maison très-petite pour une grande famille. Les enfans des deux freres, ou les cousins germains, étoient regardés & se regardoient entr’eux comme freres. L’éloignement qui étoit entre les freres & les sœurs pour le mariage étoit donc aussi entre les cousins germains. Notes: Cela fut ainsi chez les premiers Romains. En effet, chez les Romains, ils avoient le même nom; les cousins germains étoient nommés freres. Ils le furent à Rome dans les premiers temps, jusqu’à ce que le peuple fît une loi pour les permettre; il vouloit favoriser un homme extrêmement populaire, & qui s’étoit marié avec sa cousine germaine. Plutarque, au traité des demandes des choses Romaines.",
+      "id": "EDL-40.09",
+      "indonesian": "Larangan perkawinan sepupu kandung mempunyai asal sama. Pada masa pertama, yakni masa suci, zaman kemewahan belum dikenal, semua anak tinggal di rumah dan menegakkan diri di sana, karena hanya diperlukan rumah sangat kecil untuk keluarga besar. Anak dua saudara laki-laki, atau sepupu kandung, dipandang dan memandang satu sama lain sebagai saudara. Kejauhan saudara laki-laki dan perempuan untuk perkawinan karena itu juga ada di antara sepupu kandung. Catatan: Demikianlah di kalangan orang Romawi pertama. Memang, di kalangan orang Romawi mereka mempunyai nama sama; sepupu kandung disebut saudara. Mereka demikian di Roma pada masa pertama sampai rakyat membuat undang-undang mengizinkannya; rakyat ingin mendukung orang sangat populer yang telah menikahi sepupu kandungnya. Plutarkhos, dalam risalah pertanyaan hal-hal Romawi.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Ces causes sont si fortes & si naturelles, qu’elles ont agi presque par toute la terre, indépendamment d’aucune communication. Ce ne sont point les Romains qui ont appris aux habitans de Formose, que le mariage avec leurs parens au quatrieme degré étoit incestueux; ce ne sont point les Romains qui l’ont dit aux Arabes; ils ne l’ont point enseigné aux Maldives. Notes: Recueil des voyages des Indes, tome V, part. I. relation de l’état de l’île de Formose. L’alcoran, chap. des femmes. Voyez François Pyrard.",
+      "french": "Ces causes sont si fortes & si naturelles, qu’elles ont agi presque par toute la terre, indépendamment d’aucune communication. Ce ne sont point les Romains qui ont appris aux habitans de Formose, que le mariage avec leurs parens au quatrieme degré étoit incestueux; ce ne sont point les Romains qui l’ont dit aux Arabes; ils ne l’ont point enseigné aux Maldives. Notes: Recueil des voyages des Indes, tome V, part. I. relation de l’état de l’île de Formose. L’alcoran, chap. des femmes. Voyez François Pyrard.",
+      "id": "EDL-40.10",
+      "indonesian": "Sebab-sebab ini begitu kuat dan alami sehingga bekerja hampir di seluruh bumi, bebas dari komunikasi apa pun. Bukan orang Romawi yang mengajarkan penduduk Formosa perkawinan dengan kerabat tingkat keempat adalah inses; bukan orang Romawi yang mengatakannya kepada orang Arab; mereka tidak mengajarkannya kepada orang Maladewa. Catatan: Recueil des voyages des Indes, jilid V, bagian I, laporan keadaan Pulau Formosa. Al-Qur’an, bab perempuan. Lihat François Pyrard.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Que si quelques peuples n’ont point rejeté les mariages entre les peres & les enfans, les sœurs & les freres, on a vu, dans le livre premier, que les êtres intelligens ne suivent pas toujours leurs lois. Qui le diroit! des idées religieuses ont souvent fait tomber les hommes dans ces égaremens. Si les Assyriens, si les Perses ont épousé leurs meres, les premiers l’ont fait par un respect religieux pour Sémiramis; & les seconds, parce que la religion de Zoroastre donnoit la préférence à ces mariages. Si les Égyptiens ont épousé leurs sœurs, ce fut encore un délire de la religion Égyptienne, qui consacra ces mariages en l’honneur d’Isis. Comme l’esprit de la religion est de nous porter à faire avec effort des choses grandes & difficiles, il ne faut pas juger qu’une chose soit naturelle, parce qu’une religion fausse l’a consacrée. Note: Ils étoient regardés comme plus honorables. Voyez Philon, de specialibus legibus quæ pertinent ad præcepta decalogi, Paris, 1640. p. 778.",
+      "french": "Que si quelques peuples n’ont point rejeté les mariages entre les peres & les enfans, les sœurs & les freres, on a vu, dans le livre premier, que les êtres intelligens ne suivent pas toujours leurs lois. Qui le diroit! des idées religieuses ont souvent fait tomber les hommes dans ces égaremens. Si les Assyriens, si les Perses ont épousé leurs meres, les premiers l’ont fait par un respect religieux pour Sémiramis; & les seconds, parce que la religion de Zoroastre donnoit la préférence à ces mariages. Si les Égyptiens ont épousé leurs sœurs, ce fut encore un délire de la religion Égyptienne, qui consacra ces mariages en l’honneur d’Isis. Comme l’esprit de la religion est de nous porter à faire avec effort des choses grandes & difficiles, il ne faut pas juger qu’une chose soit naturelle, parce qu’une religion fausse l’a consacrée. Note: Ils étoient regardés comme plus honorables. Voyez Philon, de specialibus legibus quæ pertinent ad præcepta decalogi, Paris, 1640. p. 778.",
+      "id": "EDL-40.11",
+      "indonesian": "Jika beberapa bangsa tidak menolak perkawinan ayah dan anak, saudara perempuan dan laki-laki, telah terlihat dalam buku pertama wujud cerdas tidak selalu mengikuti undang-undangnya. Siapa akan mengatakannya! Gagasan keagamaan sering membuat manusia jatuh dalam kesesatan ini. Jika orang Asyur dan Persia menikahi ibu mereka, yang pertama melakukannya karena hormat keagamaan kepada Semiramis, yang kedua karena agama Zoroaster memberi keutamaan perkawinan ini. Jika orang Mesir menikahi saudara perempuan mereka, itu juga kegilaan agama Mesir yang menguduskan perkawinan ini untuk menghormati Isis. Karena semangat agama ialah membawa kita melakukan dengan usaha hal besar dan sulit, orang tidak boleh menilai sesuatu alami karena agama salah telah menguduskannya. Catatan: Perkawinan itu dipandang lebih terhormat. Lihat Philo, de specialibus legibus quae pertinent ad praecepta decalogi, Paris, 1640, hlm. 778.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Le principe que les mariages entre les peres & les enfans, les freres & les sœurs, sont défendus pour la conservation de la pudeur naturelle dans la maison, servira à nous faire découvrir quels sont les mariages défendus par la loi naturelle, & ceux qui ne peuvent l’être que par la loi civile.",
+      "french": "Le principe que les mariages entre les peres & les enfans, les freres & les sœurs, sont défendus pour la conservation de la pudeur naturelle dans la maison, servira à nous faire découvrir quels sont les mariages défendus par la loi naturelle, & ceux qui ne peuvent l’être que par la loi civile.",
+      "id": "EDL-40.12",
+      "indonesian": "Prinsip perkawinan ayah dan anak, saudara laki-laki dan perempuan, dilarang demi pemeliharaan kesopanan alami di rumah akan membantu kita menemukan perkawinan mana dilarang hukum alami dan mana hanya dapat dilarang undang-undang sipil.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Comme les enfans habitent, ou sont censés habiter dans la maison de leur pere, & par conséquent le beau-fils avec la belle-mere, le beau-pere avec la belle-fille ou avec la fille de la femme; le mariage entr’eux est défendu par la loi de la nature. Dans ce cas, l’image a le même effet que la réalité, parce qu’il a la même cause: la loi civile ne peut ni ne doit permettre ces mariages.",
+      "french": "Comme les enfans habitent, ou sont censés habiter dans la maison de leur pere, & par conséquent le beau-fils avec la belle-mere, le beau-pere avec la belle-fille ou avec la fille de la femme; le mariage entr’eux est défendu par la loi de la nature. Dans ce cas, l’image a le même effet que la réalité, parce qu’il a la même cause: la loi civile ne peut ni ne doit permettre ces mariages.",
+      "id": "EDL-40.13",
+      "indonesian": "Karena anak tinggal atau dianggap tinggal di rumah ayahnya, dan karena itu anak tiri laki-laki dengan ibu tiri, ayah tiri dengan anak tiri perempuan atau putri istri, perkawinan di antara mereka dilarang hukum alam. Dalam keadaan ini, gambaran mempunyai akibat sama seperti kenyataan karena mempunyai sebab sama; undang-undang sipil tidak dapat dan tidak boleh mengizinkan perkawinan ini.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il y a des peuples chez lesquels, comme j’ai dit, les cousins germains sont regardés comme freres, parce qu’ils habitent ordinairement dans la même maison; il y en a où on ne connoît guere cet usage. Chez ces peuples, le mariage entre cousins germains doit être regardé comme contraire à la nature; chez les autres, non.",
+      "french": "Il y a des peuples chez lesquels, comme j’ai dit, les cousins germains sont regardés comme freres, parce qu’ils habitent ordinairement dans la même maison; il y en a où on ne connoît guere cet usage. Chez ces peuples, le mariage entre cousins germains doit être regardé comme contraire à la nature; chez les autres, non.",
+      "id": "EDL-40.14",
+      "indonesian": "Ada bangsa yang di kalangan mereka, sebagaimana saya katakan, sepupu kandung dipandang saudara karena biasanya tinggal di rumah sama; ada bangsa yang hampir tidak mengenal kebiasaan ini. Di kalangan bangsa pertama, perkawinan sepupu kandung harus dipandang bertentangan dengan alam; di kalangan yang lain, tidak.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Mais les lois de la nature ne peuvent être des lois locales. Ainsi quand ces mariages sont défendus ou permis, ils sont, selon les circonstances, permis ou défendus par une loi civile.",
+      "french": "Mais les lois de la nature ne peuvent être des lois locales. Ainsi quand ces mariages sont défendus ou permis, ils sont, selon les circonstances, permis ou défendus par une loi civile.",
+      "id": "EDL-40.15",
+      "indonesian": "Tetapi hukum alam tidak dapat menjadi undang-undang setempat. Demikianlah apabila perkawinan ini dilarang atau diizinkan, perkawinan itu, menurut keadaan, diizinkan atau dilarang undang-undang sipil.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il n’est point d’un usage nécessaire que le beau-frere & la belle-sœur habitent dans la même maison. Le mariage n’est donc pas défendu entr’eux pour conserver la pudicité dans la maison; & la loi qui le défend ou le permet, n’est point la loi de la nature, mais une loi civile, qui se regle sur les circonstances, & dépend des usages de chaque pays: ce sont des cas, où les lois dépendent des mœurs & des manieres.",
+      "french": "Il n’est point d’un usage nécessaire que le beau-frere & la belle-sœur habitent dans la même maison. Le mariage n’est donc pas défendu entr’eux pour conserver la pudicité dans la maison; & la loi qui le défend ou le permet, n’est point la loi de la nature, mais une loi civile, qui se regle sur les circonstances, & dépend des usages de chaque pays: ce sont des cas, où les lois dépendent des mœurs & des manieres.",
+      "id": "EDL-40.16",
+      "indonesian": "Bukan kebiasaan perlu ipar laki-laki dan ipar perempuan tinggal di rumah sama. Perkawinan karena itu tidak dilarang di antara mereka demi menjaga kesucian di rumah, dan undang-undang yang melarang atau mengizinkannya bukan hukum alam melainkan undang-undang sipil yang mengatur diri menurut keadaan dan bergantung kebiasaan setiap negeri; itu keadaan undang-undang bergantung tata krama dan cara.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Les lois civiles défendent les mariages, lorsque, par les usages reçus dans un certain pays, ils se trouvent être dans les mêmes circonstances que ceux qui sont défendus par les lois de la nature; & elles le permettent lorsque les mariages ne se trouvent point dans ce cas. La défense des lois de la nature est invariable, parce qu’elle dépend d’une chose invariable; le pere, la mere & les enfans habitant nécessairement dans la maison. Mais les défenses des lois civiles sont accidentelles, parce qu’elles dépendant d’une circonstance accidentelle; les cousins germains & autres habitant accidentellement dans la maison.",
+      "french": "Les lois civiles défendent les mariages, lorsque, par les usages reçus dans un certain pays, ils se trouvent être dans les mêmes circonstances que ceux qui sont défendus par les lois de la nature; & elles le permettent lorsque les mariages ne se trouvent point dans ce cas. La défense des lois de la nature est invariable, parce qu’elle dépend d’une chose invariable; le pere, la mere & les enfans habitant nécessairement dans la maison. Mais les défenses des lois civiles sont accidentelles, parce qu’elles dépendant d’une circonstance accidentelle; les cousins germains & autres habitant accidentellement dans la maison.",
+      "id": "EDL-40.17",
+      "indonesian": "Undang-undang sipil melarang perkawinan apabila, menurut kebiasaan yang diterima di negeri tertentu, perkawinan itu berada dalam keadaan sama seperti perkawinan yang dilarang hukum alam, dan mengizinkannya apabila perkawinan tidak berada dalam keadaan itu. Larangan hukum alam tidak berubah karena bergantung hal yang tidak berubah, yakni ayah, ibu, dan anak dengan sendirinya tinggal di rumah. Tetapi larangan undang-undang sipil bersifat kebetulan karena bergantung keadaan kebetulan, yakni sepupu kandung dan orang lain tinggal secara kebetulan di rumah.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Cela explique comment les lois de Moïse, celles des Égyptiens & de plusieurs autres peuples, permettent le mariage entre le beau-frere et la belle-sœur, pendant que ces mêmes mariages sont défendus chez d’autres nations. Note: Voyez la loi VIII, au code de incestis & inutilibus nuptiis.",
+      "french": "Cela explique comment les lois de Moïse, celles des Égyptiens & de plusieurs autres peuples, permettent le mariage entre le beau-frere et la belle-sœur, pendant que ces mêmes mariages sont défendus chez d’autres nations. Note: Voyez la loi VIII, au code de incestis & inutilibus nuptiis.",
+      "id": "EDL-40.18",
+      "indonesian": "Hal itu menjelaskan bagaimana undang-undang Musa, undang-undang orang Mesir, dan beberapa bangsa lain mengizinkan perkawinan ipar laki-laki dan ipar perempuan, sedangkan perkawinan sama dilarang di kalangan bangsa lain. Catatan: Lihat undang-undang VIII, dalam code de incestis & inutilibus nuptiis.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Aux Indes, on a une raison bien naturelle d’admettre ces sortes de mariages. L’oncle y est regardé comme pere, & il est obligé d’entretenir & d’établir ses neveux, comme si c’étoient ses propres enfans: ceci vient du caractere de ce peuple, qui est bon & plein d’humanité. Cette loi ou cet usage en a produit un autre: si un mari a perdu sa femme, il ne manque pas d’en épouser la sœur: & cela est très-naturel; car la nouvelle épouse devient la mere des enfans de sa sœur, & il n’y a point d’injuste marâtre. Note: Lettres édif. quatorzieme recueil, page 403.",
+      "french": "Aux Indes, on a une raison bien naturelle d’admettre ces sortes de mariages. L’oncle y est regardé comme pere, & il est obligé d’entretenir & d’établir ses neveux, comme si c’étoient ses propres enfans: ceci vient du caractere de ce peuple, qui est bon & plein d’humanité. Cette loi ou cet usage en a produit un autre: si un mari a perdu sa femme, il ne manque pas d’en épouser la sœur: & cela est très-naturel; car la nouvelle épouse devient la mere des enfans de sa sœur, & il n’y a point d’injuste marâtre. Note: Lettres édif. quatorzieme recueil, page 403.",
+      "id": "EDL-40.19",
+      "indonesian": "Di India, orang mempunyai alasan sangat alami menerima perkawinan semacam ini. Paman di sana dipandang ayah dan wajib memelihara serta menegakkan keponakannya seolah anaknya sendiri; hal ini berasal dari watak bangsa ini yang baik dan penuh kemanusiaan. Undang-undang atau kebiasaan ini telah menghasilkan kebiasaan lain: jika suami kehilangan istrinya, ia tidak gagal menikahi saudara perempuan istrinya, dan itu sangat alami, karena istri baru menjadi ibu anak-anak saudara perempuannya dan tidak ada ibu tiri tidak adil. Catatan: Lettres édifiantes, kumpulan keempat belas, hlm. 403.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XV. — Qu’il ne faut point régler par les principes du droit politique, les choses qui dépendent des principes du droit civil.",
+      "french": "CHAPITRE XV. — Qu’il ne faut point régler par les principes du droit politique, les choses qui dépendent des principes du droit civil.",
+      "id": "EDL-40.20",
+      "indonesian": "BAB XV. — Bahwa orang tidak boleh mengatur menurut prinsip hukum politik hal-hal yang bergantung pada prinsip hukum sipil.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Comme les hommes ont renoncé à leur indépendance naturelle, pour vivre sous des lois politiques, ils ont renoncé à la communauté naturelle des biens, pour vivre sous des lois civiles.",
+      "french": "Comme les hommes ont renoncé à leur indépendance naturelle, pour vivre sous des lois politiques, ils ont renoncé à la communauté naturelle des biens, pour vivre sous des lois civiles.",
+      "id": "EDL-40.21",
+      "indonesian": "Sebagaimana manusia telah melepaskan kemerdekaan alaminya untuk hidup di bawah undang-undang politik, mereka telah melepaskan persekutuan alami harta untuk hidup di bawah undang-undang sipil.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Ces premieres lois leur acquierent la liberté; les secondes, la propriété. Il ne faut pas décider par les lois de la liberté, qui, comme nous avons dit, n’est que l’empire de la cité, ce qui ne doit être décidé que par les lois qui concernent la propriété. C’est un paralogisme de dire que le bien particulier doit céder au bien public: cela n’a lieu que dans les cas où il s’agit de l’empire de la cité, c’est-à-dire, de la liberté du citoyen: cela n’a pas lieu dans ceux où il est question de la propriété des biens, parce que le bien public est toujours que chacun conserve invariablement la propriété que lui donnent les lois civiles.",
+      "french": "Ces premieres lois leur acquierent la liberté; les secondes, la propriété. Il ne faut pas décider par les lois de la liberté, qui, comme nous avons dit, n’est que l’empire de la cité, ce qui ne doit être décidé que par les lois qui concernent la propriété. C’est un paralogisme de dire que le bien particulier doit céder au bien public: cela n’a lieu que dans les cas où il s’agit de l’empire de la cité, c’est-à-dire, de la liberté du citoyen: cela n’a pas lieu dans ceux où il est question de la propriété des biens, parce que le bien public est toujours que chacun conserve invariablement la propriété que lui donnent les lois civiles.",
+      "id": "EDL-40.22",
+      "indonesian": "Undang-undang pertama memperolehkan kebebasan bagi mereka, yang kedua kepemilikan. Orang tidak boleh memutuskan menurut undang-undang kebebasan, yang sebagaimana kita katakan hanya kekuasaan kota, apa yang hanya harus diputuskan undang-undang yang menyangkut kepemilikan. Merupakan penalaran salah mengatakan kebaikan pribadi harus mengalah kepada kebaikan publik; hal itu hanya berlaku dalam keadaan menyangkut kekuasaan kota, yakni kebebasan warga; tidak berlaku dalam keadaan menyangkut kepemilikan harta, karena kebaikan publik selalu setiap orang memelihara tanpa berubah kepemilikan yang diberikan undang-undang sipil kepadanya.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Cicéron soutenoit que les lois agraires étoient funestes, parce que la cité n’étoit établie que pour que chacun conservât ses biens.",
+      "french": "Cicéron soutenoit que les lois agraires étoient funestes, parce que la cité n’étoit établie que pour que chacun conservât ses biens.",
+      "id": "EDL-40.23",
+      "indonesian": "Cicero berpendapat undang-undang agraria merugikan karena kota hanya ditegakkan agar setiap orang memelihara hartanya.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Posons donc pour maxime, que lorsqu’il s’agit du bien public, le bien public n’est jamais que l’on prive un particulier de son bien, ou même qu’on lui en retranche la moindre partie par une loi ou un règlement politique. Dans ce cas, il faut suivre à la rigueur la loi civile, qui est le palladium de la propriété.",
+      "french": "Posons donc pour maxime, que lorsqu’il s’agit du bien public, le bien public n’est jamais que l’on prive un particulier de son bien, ou même qu’on lui en retranche la moindre partie par une loi ou un règlement politique. Dans ce cas, il faut suivre à la rigueur la loi civile, qui est le palladium de la propriété.",
+      "id": "EDL-40.24",
+      "indonesian": "Marilah kita tetapkan kaidah bahwa apabila menyangkut kebaikan publik, kebaikan publik tidak pernah berarti orang menghilangkan harta pribadi seseorang atau bahkan mengurangi bagian terkecilnya dengan undang-undang atau peraturan politik. Dalam keadaan ini, orang harus mengikuti dengan ketat undang-undang sipil, yang merupakan pelindung kepemilikan.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Ainsi lorsque le public a besoin du fonds d’un particulier, il ne faut jamais agir par la rigueur de la loi politique: mais c’est là que doit triompher la loi civile, qui, avec des yeux de mere, regarde chaque particulier comme toute la cité même.",
+      "french": "Ainsi lorsque le public a besoin du fonds d’un particulier, il ne faut jamais agir par la rigueur de la loi politique: mais c’est là que doit triompher la loi civile, qui, avec des yeux de mere, regarde chaque particulier comme toute la cité même.",
+      "id": "EDL-40.25",
+      "indonesian": "Demikianlah apabila publik membutuhkan tanah pribadi seseorang, orang tidak boleh bertindak dengan kekerasan undang-undang politik; di situlah undang-undang sipil harus menang, yang dengan mata ibu memandang setiap pribadi sebagai seluruh kota sendiri.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Si le magistrat politique veut faire quelque édifice public, quelque nouveau chemin, il faut qu’il indemnise; le public est à cet égard, comme un particulier qui traite avec un particulier. C’est bien assez qu’il puisse contraindre un citoyen de lui vendre son héritage, & qu’il lui ôte ce grand privilege qu’il tient de la loi civile, de ne pouvoir être forcé d’aliéner son bien.",
+      "french": "Si le magistrat politique veut faire quelque édifice public, quelque nouveau chemin, il faut qu’il indemnise; le public est à cet égard, comme un particulier qui traite avec un particulier. C’est bien assez qu’il puisse contraindre un citoyen de lui vendre son héritage, & qu’il lui ôte ce grand privilege qu’il tient de la loi civile, de ne pouvoir être forcé d’aliéner son bien.",
+      "id": "EDL-40.26",
+      "indonesian": "Jika magistrat politik ingin membuat bangunan publik atau jalan baru, ia harus memberi ganti rugi; publik dalam hal ini seperti pribadi yang berurusan dengan pribadi. Cukuplah ia dapat memaksa warga menjual warisannya kepadanya dan menghilangkan darinya hak istimewa besar yang dimilikinya dari undang-undang sipil, yakni tidak dapat dipaksa mengalihkan hartanya.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Après que les peuples qui détruisirent les Romains eurent abusé de leurs conquêtes même, l’esprit de liberté les rappella à celui d’équité; les droits les plus barbares, ils les exercerent avec modération: & si l’on en doutoit, il n’y auroit qu’à lire l’admirable ouvrage de Beaumanoir, qui écrivoit sur la jurisprudence dans le douzieme siecle.",
+      "french": "Après que les peuples qui détruisirent les Romains eurent abusé de leurs conquêtes même, l’esprit de liberté les rappella à celui d’équité; les droits les plus barbares, ils les exercerent avec modération: & si l’on en doutoit, il n’y auroit qu’à lire l’admirable ouvrage de Beaumanoir, qui écrivoit sur la jurisprudence dans le douzieme siecle.",
+      "id": "EDL-40.27",
+      "indonesian": "Sesudah bangsa yang menghancurkan orang Romawi menyalahgunakan penaklukan mereka sendiri, semangat kebebasan memanggil mereka kembali kepada semangat kewajaran; hak paling barbar pun mereka jalankan dengan kesederhanaan, dan jika orang meragukannya, cukuplah membaca karya mengagumkan Beaumanoir, yang menulis tentang yurisprudensi pada abad kedua belas.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "On raccommodoit de son temps les grands chemins, comme l’on fait aujourd’hui. Il dit que, quand un grand chemin ne pouvoit être rétabli, on en faisoit un autre le plus près de l’ancien qu’il étoit possible; mais qu’on dédommageoit les propriétaires aux frais de ceux qui tiroient quelque avantage du chemin. On se déterminoit pour lors par la loi civile; on s’est déterminé de nos jours par la loi politique. Note: Le seigneur nommoit des prud’hommes pour faire la levée sur le paysan; les gentilshommes étoient contraints à la contribution par le comte, l’homme d’église par l’évêque. Beaumanoir, chap. xxii.",
+      "french": "On raccommodoit de son temps les grands chemins, comme l’on fait aujourd’hui. Il dit que, quand un grand chemin ne pouvoit être rétabli, on en faisoit un autre le plus près de l’ancien qu’il étoit possible; mais qu’on dédommageoit les propriétaires aux frais de ceux qui tiroient quelque avantage du chemin. On se déterminoit pour lors par la loi civile; on s’est déterminé de nos jours par la loi politique. Note: Le seigneur nommoit des prud’hommes pour faire la levée sur le paysan; les gentilshommes étoient contraints à la contribution par le comte, l’homme d’église par l’évêque. Beaumanoir, chap. xxii.",
+      "id": "EDL-40.28",
+      "indonesian": "Pada masanya orang memperbaiki jalan besar sebagaimana hari ini. Ia mengatakan apabila jalan besar tidak dapat dipulihkan, orang membuat jalan lain sedekat mungkin dengan jalan lama, tetapi memberi ganti rugi kepada pemilik atas biaya mereka yang memperoleh keuntungan dari jalan itu. Pada masa itu orang ditentukan undang-undang sipil; pada masa kita orang ditentukan undang-undang politik. Catatan: Tuan tanah menunjuk orang bijak untuk melakukan pungutan atas petani; bangsawan dipaksa menyumbang oleh comte, rohaniwan oleh uskup. Beaumanoir, bab xxii.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XVI. — Qu’il ne faut point décider par les regles du droit civil, quand il s’agit de décider par celles du droit politique.",
+      "french": "CHAPITRE XVI. — Qu’il ne faut point décider par les regles du droit civil, quand il s’agit de décider par celles du droit politique.",
+      "id": "EDL-40.29",
+      "indonesian": "BAB XVI. — Bahwa orang tidak boleh memutuskan menurut aturan hukum sipil apabila menyangkut memutuskan menurut aturan hukum politik.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "On verra le fond de toutes les questions, si l’on ne confond point les regles qui dérivent de la propriété de la cité, avec celles qui naissent de la liberté de la cité.",
+      "french": "On verra le fond de toutes les questions, si l’on ne confond point les regles qui dérivent de la propriété de la cité, avec celles qui naissent de la liberté de la cité.",
+      "id": "EDL-40.30",
+      "indonesian": "Orang akan melihat dasar semua persoalan jika tidak mencampurkan aturan yang berasal dari kepemilikan kota dengan aturan yang lahir dari kebebasan kota.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Le domaine d’un état est-il aliénable, ou ne l’est-il pas? Cette question doit être décidée par la loi politique, & non pas par la loi civile. Elle ne doit pas être décidée par la loi civile, parce qu’il est aussi nécessaire qu’il y ait un domaine pour faire subsister l’état, qu’il est nécessaire qu’il y ait dans l’état des lois civiles qui reglent la disposition des biens.",
+      "french": "Le domaine d’un état est-il aliénable, ou ne l’est-il pas? Cette question doit être décidée par la loi politique, & non pas par la loi civile. Elle ne doit pas être décidée par la loi civile, parce qu’il est aussi nécessaire qu’il y ait un domaine pour faire subsister l’état, qu’il est nécessaire qu’il y ait dans l’état des lois civiles qui reglent la disposition des biens.",
+      "id": "EDL-40.31",
+      "indonesian": "Dapatkah wilayah negara dialihkan atau tidak? Persoalan ini harus diputuskan undang-undang politik, bukan undang-undang sipil. Ia tidak boleh diputuskan undang-undang sipil, karena sama perlunya ada wilayah untuk membuat negara bertahan seperti perlunya ada dalam negara undang-undang sipil yang mengatur penentuan harta.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Si donc on aliene le domaine, l’état sera forcé de faire un nouveau fonds pour un autre domaine. Mais cet expédient renverse encore le gouvernement politique; parce que, par la nature de la chose, à chaque domaine qu’on établira, le sujet payera toujours plus, & le souverain retirera toujours moins; en un mot, le domaine est nécessaire, & l’aliénation ne l’est pas.",
+      "french": "Si donc on aliene le domaine, l’état sera forcé de faire un nouveau fonds pour un autre domaine. Mais cet expédient renverse encore le gouvernement politique; parce que, par la nature de la chose, à chaque domaine qu’on établira, le sujet payera toujours plus, & le souverain retirera toujours moins; en un mot, le domaine est nécessaire, & l’aliénation ne l’est pas.",
+      "id": "EDL-40.32",
+      "indonesian": "Jika karena itu orang mengalihkan wilayah, negara akan dipaksa membuat dana baru untuk wilayah lain. Tetapi jalan keluar ini juga merobohkan pemerintahan politik, karena menurut kodrat hal itu, pada setiap wilayah yang ditegakkan rakyat akan selalu membayar lebih banyak dan penguasa akan selalu menarik lebih sedikit; singkatnya, wilayah perlu dan pengalihan tidak perlu.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "L’ordre de succession est fondé dans les monarchies sur le bien de l’état, qui demande que cet ordre soit fixé, pour éviter les malheurs que j’ai dit devoir arriver dans le despotisme, où tout est incertain, parce que tout y est arbitraire.",
+      "french": "L’ordre de succession est fondé dans les monarchies sur le bien de l’état, qui demande que cet ordre soit fixé, pour éviter les malheurs que j’ai dit devoir arriver dans le despotisme, où tout est incertain, parce que tout y est arbitraire.",
+      "id": "EDL-40.33",
+      "indonesian": "Tatanan pewarisan dalam monarki didasarkan pada kebaikan negara, yang menuntut tatanan ini ditetapkan untuk menghindari kemalangan yang saya katakan harus terjadi dalam despotisme, tempat semuanya tidak pasti karena semuanya sewenang-wenang.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Ce n’est pas pour la famille régnante que l’ordre de succession est établi, mais parce qu’il est de l’intérêt de l’état qu’il y ait une famille régnante. La loi qui regle la succession des particuliers, est une loi civile, qui a pour objet l’intérêt des particuliers; celle qui regle la succession à la monarchie, est une loi politique, qui a pour objet le bien & la conservation de l’état.",
+      "french": "Ce n’est pas pour la famille régnante que l’ordre de succession est établi, mais parce qu’il est de l’intérêt de l’état qu’il y ait une famille régnante. La loi qui regle la succession des particuliers, est une loi civile, qui a pour objet l’intérêt des particuliers; celle qui regle la succession à la monarchie, est une loi politique, qui a pour objet le bien & la conservation de l’état.",
+      "id": "EDL-40.34",
+      "indonesian": "Bukan demi keluarga yang memerintah tatanan pewarisan ditegakkan, melainkan karena kepentingan negara ada keluarga yang memerintah. Undang-undang yang mengatur pewarisan pribadi adalah undang-undang sipil yang objeknya kepentingan pribadi; undang-undang yang mengatur pewarisan monarki adalah undang-undang politik yang objeknya kebaikan dan pemeliharaan negara.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il suit de là que, lorsque la loi politique a établi dans un état un ordre de succession, & que cet ordre vient à finir, il est absurde de réclamer la succession en vertu de la loi civile de quelque peuple que ce soit. Une société particuliere ne fait point de lois pour une autre société. Les lois civiles des Romains ne sont pas plus applicables que toutes autres lois civiles; ils ne les ont point employées eux-mêmes, lorsqu’ils ont jugé les rois: & les maximes par lesquelles ils ont jugé les rois, sont si abominables, qu’il ne faut point les faire revivre.",
+      "french": "Il suit de là que, lorsque la loi politique a établi dans un état un ordre de succession, & que cet ordre vient à finir, il est absurde de réclamer la succession en vertu de la loi civile de quelque peuple que ce soit. Une société particuliere ne fait point de lois pour une autre société. Les lois civiles des Romains ne sont pas plus applicables que toutes autres lois civiles; ils ne les ont point employées eux-mêmes, lorsqu’ils ont jugé les rois: & les maximes par lesquelles ils ont jugé les rois, sont si abominables, qu’il ne faut point les faire revivre.",
+      "id": "EDL-40.35",
+      "indonesian": "Dari situ menyusul, apabila undang-undang politik telah menegakkan dalam suatu negara tatanan pewarisan dan tatanan itu berakhir, absurd menuntut pewarisan berdasarkan undang-undang sipil bangsa mana pun. Masyarakat khusus tidak membuat undang-undang untuk masyarakat lain. Undang-undang sipil Romawi tidak lebih dapat diterapkan daripada undang-undang sipil lain mana pun; orang Romawi sendiri tidak memakainya ketika mengadili raja, dan kaidah yang dengannya mereka mengadili raja begitu menjijikkan sehingga orang tidak boleh menghidupkannya kembali.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il suit encore de là que, lorsque la loi politique a fait renoncer quelque famille à la succession, il est absurde de vouloir employer les restitutions tirées de la loi civile. Les restitutions sont dans la loi, & peuvent être bonnes contre ceux qui vivent dans la loi: mais elles ne sont pas bonnes pour ceux qui ont été établis pour la loi, & qui vivent pour la loi.",
+      "french": "Il suit encore de là que, lorsque la loi politique a fait renoncer quelque famille à la succession, il est absurde de vouloir employer les restitutions tirées de la loi civile. Les restitutions sont dans la loi, & peuvent être bonnes contre ceux qui vivent dans la loi: mais elles ne sont pas bonnes pour ceux qui ont été établis pour la loi, & qui vivent pour la loi.",
+      "id": "EDL-40.36",
+      "indonesian": "Dari situ juga menyusul, apabila undang-undang politik telah membuat keluarga tertentu melepaskan pewarisan, absurd ingin memakai pemulihan yang diambil dari undang-undang sipil. Pemulihan ada dalam undang-undang dan dapat baik melawan mereka yang hidup dalam undang-undang, tetapi tidak baik bagi mereka yang ditegakkan demi undang-undang dan hidup demi undang-undang.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il est ridicule de prétendre décider des droits des royaumes, des nations & de l’univers, par les mêmes maximes sur lesquelles on décide entre particuliers d’un droit pour une gouttiere, pour me servir de l’expression de Cicéron. Note: Liv. I. des Lois.",
+      "french": "Il est ridicule de prétendre décider des droits des royaumes, des nations & de l’univers, par les mêmes maximes sur lesquelles on décide entre particuliers d’un droit pour une gouttiere, pour me servir de l’expression de Cicéron. Note: Liv. I. des Lois.",
+      "id": "EDL-40.37",
+      "indonesian": "Menggelikan mengaku memutuskan hak kerajaan, bangsa, dan alam semesta menurut kaidah sama yang dengannya orang memutuskan di antara pribadi hak atas talang air, memakai ungkapan Cicero. Catatan: Buku I tentang Undang-Undang.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XVII. — Continuation du même sujet.",
+      "french": "CHAPITRE XVII. — Continuation du même sujet.",
+      "id": "EDL-40.38",
+      "indonesian": "BAB XVII. — Kelanjutan pokok yang sama.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "L’ostracisme doit être examiné par les regles de la loi politique, & non par les regles de la loi civile: & bien loin que cet usage puisse flétrir le gouvernement populaire, il est au contraire très-propre à en prouver la douceur: & nous aurions senti cela, si l’exil parmi nous étant toujours une peine, nous avions pu séparer l’idée de l’ostracisme d’avec celle de la punition.",
+      "french": "L’ostracisme doit être examiné par les regles de la loi politique, & non par les regles de la loi civile: & bien loin que cet usage puisse flétrir le gouvernement populaire, il est au contraire très-propre à en prouver la douceur: & nous aurions senti cela, si l’exil parmi nous étant toujours une peine, nous avions pu séparer l’idée de l’ostracisme d’avec celle de la punition.",
+      "id": "EDL-40.39",
+      "indonesian": "Ostrakisme harus ditelaah menurut aturan undang-undang politik, bukan aturan undang-undang sipil; jauh dari kebiasaan ini dapat mencela pemerintahan rakyat, ia sebaliknya sangat cocok membuktikan kelembutannya, dan kita akan merasakan hal itu jika pengasingan di kalangan kita, yang selalu hukuman, memungkinkan kita memisahkan gagasan ostrakisme dari gagasan hukuman.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Aristote nous dit, qu’il est convenu de tout le monde que cette pratique a quelque chose d’humain & de populaire. Si dans les temps & dans les lieux où l’on exerçoit ce jugement, on ne le trouvoit point odieux; est-ce à nous, qui voyons les choses de si loin, de penser autrement que les accusateurs, les juges & l’accusé même? Note: République, liv. III. chap. xiii.",
+      "french": "Aristote nous dit, qu’il est convenu de tout le monde que cette pratique a quelque chose d’humain & de populaire. Si dans les temps & dans les lieux où l’on exerçoit ce jugement, on ne le trouvoit point odieux; est-ce à nous, qui voyons les choses de si loin, de penser autrement que les accusateurs, les juges & l’accusé même? Note: République, liv. III. chap. xiii.",
+      "id": "EDL-40.40",
+      "indonesian": "Aristoteles mengatakan kepada kita semua orang sepakat praktik ini mempunyai sesuatu yang manusiawi dan populer. Jika pada masa dan tempat pengadilan ini dijalankan orang tidak menganggapnya dibenci, apakah pantas kita, yang melihat hal-hal dari begitu jauh, berpikir lain daripada penuduh, hakim, dan terdakwa sendiri? Catatan: Republik, buku III, bab xiii.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Et si l’on fait attention que ce jugement du peuple combloit de gloire celui contre qui il étoit rendu; que lorsqu’on en eut abusé à Athenes contre un homme sans mérite, on cessa dans ce moment de l’employer; l’on verra bien qu’on en a pris une fausse idée, & que c’étoit une loi admirable que celle qui prévenoit les mauvais effets que pouvoit produire la gloire d’un citoyen, en le comblant d’une nouvelle gloire. Notes: Hyperbolus. Voyez Plutarque, vie d’Aristide. Il se trouva opposé à l’esprit du législateur.",
+      "french": "Et si l’on fait attention que ce jugement du peuple combloit de gloire celui contre qui il étoit rendu; que lorsqu’on en eut abusé à Athenes contre un homme sans mérite, on cessa dans ce moment de l’employer; l’on verra bien qu’on en a pris une fausse idée, & que c’étoit une loi admirable que celle qui prévenoit les mauvais effets que pouvoit produire la gloire d’un citoyen, en le comblant d’une nouvelle gloire. Notes: Hyperbolus. Voyez Plutarque, vie d’Aristide. Il se trouva opposé à l’esprit du législateur.",
+      "id": "EDL-40.41",
+      "indonesian": "Dan jika orang memperhatikan pengadilan rakyat ini memenuhi kemuliaan orang yang dikenainya, dan apabila orang menyalahgunakannya di Athena melawan orang tanpa jasa, orang berhenti saat itu memakainya, orang akan melihat orang telah mengambil gagasan salah tentangnya dan undang-undang yang mencegah akibat buruk yang dapat dihasilkan kemuliaan warga dengan memenuhinya kemuliaan baru adalah undang-undang mengagumkan. Catatan: Hyperbolus. Lihat Plutarkhos, kehidupan Aristides. Ia ternyata bertentangan dengan semangat pembuat undang-undang.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XVIII. — Qu’il faut examiner si les lois qui paroissent se contredire, sont du même ordre.",
+      "french": "CHAPITRE XVIII. — Qu’il faut examiner si les lois qui paroissent se contredire, sont du même ordre.",
+      "id": "EDL-40.42",
+      "indonesian": "BAB XVIII. — Bahwa orang harus menelaah apakah undang-undang yang tampak bertentangan berada dalam tatanan sama.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "À Rome il fut permis au mari de prêter sa femme à un autre. Plutarque nous le dit formellement: on sait que Caton prêta sa femme à Hortensius, & Caton n’étoit point homme à violer les lois de son pays. Notes: Plutarque, dans sa comparaison de Lycurgue & de Numa. Plutarque, vie de Caton. Cela se passa de notre temps, dit Strabon, liv. XI.",
+      "french": "À Rome il fut permis au mari de prêter sa femme à un autre. Plutarque nous le dit formellement: on sait que Caton prêta sa femme à Hortensius, & Caton n’étoit point homme à violer les lois de son pays. Notes: Plutarque, dans sa comparaison de Lycurgue & de Numa. Plutarque, vie de Caton. Cela se passa de notre temps, dit Strabon, liv. XI.",
+      "id": "EDL-40.43",
+      "indonesian": "Di Roma suami diizinkan meminjamkan istrinya kepada orang lain. Plutarkhos mengatakannya dengan tegas kepada kita; diketahui Cato meminjamkan istrinya kepada Hortensius, dan Cato bukan orang yang melanggar undang-undang negerinya. Catatan: Plutarkhos, dalam perbandingan Lykurgos dan Numa. Plutarkhos, kehidupan Cato. Hal itu terjadi pada masa kita, kata Strabo, buku XI.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "D’un autre côté, un mari qui souffroit les débauches de sa femme, qui ne la mettoit pas en jugement ou qui la reprenoit après la condamnation, étoit puni. Ces lois paroissent se contredire, & ne se contredisent point. La loi qui permettoit à un Romain de prêter sa femme, est visiblement une institution Lacédémonienne, établie pour donner à la république des enfans d’une bonne espece, si j’ose me servir de ce terme: l’autre avoit pour objet de conserver les mœurs. La premiere étoit une loi politique, la seconde une loi civile. Note: Leg. XI, §, ult. ss. ad leg. Jul. de adult.",
+      "french": "D’un autre côté, un mari qui souffroit les débauches de sa femme, qui ne la mettoit pas en jugement ou qui la reprenoit après la condamnation, étoit puni. Ces lois paroissent se contredire, & ne se contredisent point. La loi qui permettoit à un Romain de prêter sa femme, est visiblement une institution Lacédémonienne, établie pour donner à la république des enfans d’une bonne espece, si j’ose me servir de ce terme: l’autre avoit pour objet de conserver les mœurs. La premiere étoit une loi politique, la seconde une loi civile. Note: Leg. XI, §, ult. ss. ad leg. Jul. de adult.",
+      "id": "EDL-40.44",
+      "indonesian": "Di pihak lain, suami yang membiarkan kemesuman istrinya, tidak membawanya ke pengadilan, atau mengambilnya kembali sesudah hukuman, dihukum. Undang-undang ini tampak bertentangan dan tidak bertentangan. Undang-undang yang mengizinkan orang Romawi meminjamkan istrinya jelas lembaga Lakedaimon yang ditegakkan untuk memberi republik anak jenis baik, jika saya berani memakai istilah itu; undang-undang lain bertujuan menjaga tata krama. Yang pertama undang-undang politik, yang kedua undang-undang sipil. Catatan: Leg. XI, § terakhir, ff. ad leg. Jul. de adulteriis.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XIX. — Qu’il ne faut pas décider par les lois civiles les choses qui doivent l’être par les lois domestiques.",
+      "french": "CHAPITRE XIX. — Qu’il ne faut pas décider par les lois civiles les choses qui doivent l’être par les lois domestiques.",
+      "id": "EDL-40.45",
+      "indonesian": "BAB XIX. — Bahwa orang tidak boleh memutuskan menurut undang-undang sipil hal-hal yang harus diputuskan undang-undang rumah tangga.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "La loi des Wisigoths vouloit que les esclaves fussent obligés de lier l’homme & la femme qu’ils surprenoient en adultere, & de les présenter au mari & au juge: loi terrible, qui mettoit entre les mains de ces personnes viles le soin de la vengeance publique, domestique & particuliere! Note: Lois des Wisigoths, liv. III. tit. 4. §. 6.",
+      "french": "La loi des Wisigoths vouloit que les esclaves fussent obligés de lier l’homme & la femme qu’ils surprenoient en adultere, & de les présenter au mari & au juge: loi terrible, qui mettoit entre les mains de ces personnes viles le soin de la vengeance publique, domestique & particuliere! Note: Lois des Wisigoths, liv. III. tit. 4. §. 6.",
+      "id": "EDL-40.46",
+      "indonesian": "Undang-undang orang Visigoth menghendaki budak wajib mengikat laki-laki dan perempuan yang mereka dapati berzina dan menyerahkannya kepada suami dan hakim; undang-undang mengerikan yang meletakkan di tangan orang hina ini perawatan pembalasan publik, rumah tangga, dan pribadi! Catatan: Undang-undang orang Visigoth, buku III, judul 4, § 6.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Cette loi ne seroit bonne que dans les sérails d’orient, où l’esclave, qui est chargé de la clôture, a prévariqué sitôt qu’on prévarique. Il arrête les criminels, moins pour les faire juger, que pour se faire juger par lui-même, & obtenir que l’on cherche dans les circonstances de l’action, si l’on peut perdre le soupçon de sa négligence.",
+      "french": "Cette loi ne seroit bonne que dans les sérails d’orient, où l’esclave, qui est chargé de la clôture, a prévariqué sitôt qu’on prévarique. Il arrête les criminels, moins pour les faire juger, que pour se faire juger par lui-même, & obtenir que l’on cherche dans les circonstances de l’action, si l’on peut perdre le soupçon de sa négligence.",
+      "id": "EDL-40.47",
+      "indonesian": "Undang-undang ini hanya baik di seraglio Timur, tempat budak yang dibebani penutupan telah berkhianat begitu orang berkhianat. Ia menangkap penjahat bukan untuk membuat mereka diadili melainkan untuk membuat dirinya diadili dan memperoleh orang mencari dalam keadaan perbuatan apakah kecurigaan kelalaiannya dapat hilang.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Mais dans les pays où les femmes ne sont point gardées, il est insensé que la loi civile les soumette, elles qui gouvernent la maison, à l’inquisition de leurs esclaves.",
+      "french": "Mais dans les pays où les femmes ne sont point gardées, il est insensé que la loi civile les soumette, elles qui gouvernent la maison, à l’inquisition de leurs esclaves.",
+      "id": "EDL-40.48",
+      "indonesian": "Tetapi di negeri perempuan tidak dijaga, gila undang-undang sipil menundukkan mereka, yang memerintah rumah, kepada inkuisisi budak mereka.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Cette inquisition pourroit être, tout au plus dans de certains cas, une loi particuliere domestique, & jamais une loi civile.",
+      "french": "Cette inquisition pourroit être, tout au plus dans de certains cas, une loi particuliere domestique, & jamais une loi civile.",
+      "id": "EDL-40.49",
+      "indonesian": "Inkuisisi ini dapat menjadi, paling-paling dalam keadaan tertentu, undang-undang rumah tangga khusus dan tidak pernah undang-undang sipil.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XX. — Qu’il ne faut pas décider par les principes des lois civiles, les choses qui appartiennent au droit des gens.",
+      "french": "CHAPITRE XX. — Qu’il ne faut pas décider par les principes des lois civiles, les choses qui appartiennent au droit des gens.",
+      "id": "EDL-40.50",
+      "indonesian": "BAB XX. — Bahwa orang tidak boleh memutuskan menurut prinsip undang-undang sipil hal-hal yang termasuk hukum bangsa-bangsa.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "La liberté consiste principalement à ne pouvoir être forcé à faire une chose que la loi n’ordonne pas; & on n’est dans cet état que parce qu’on est gouverné par des lois civiles: nous sommes donc libres, parce que nous vivons sous des lois civiles.",
+      "french": "La liberté consiste principalement à ne pouvoir être forcé à faire une chose que la loi n’ordonne pas; & on n’est dans cet état que parce qu’on est gouverné par des lois civiles: nous sommes donc libres, parce que nous vivons sous des lois civiles.",
+      "id": "EDL-40.51",
+      "indonesian": "Kebebasan terutama terletak pada tidak dapat dipaksa melakukan hal yang tidak diperintahkan undang-undang, dan orang hanya berada dalam keadaan ini karena diperintah undang-undang sipil; kita karena itu bebas karena hidup di bawah undang-undang sipil.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il suit de là que les princes qui ne vivent point entr’eux sous des lois civiles, ne sont point libres, ils sont gouvernés par la force; ils peuvent continuellement forcer ou être forcés. De-là il suit que les traités qu’ils ont faits par force, sont aussi obligatoires que ceux qu’ils auroient faits de bon gré. Quand nous, qui vivons sous des lois civiles, sommes contraints à faire quelque contrat que la loi n’exige pas, nous pouvons, à la faveur de la loi, revenir contre la violence; mais un prince, qui est toujours dans cet état dans lequel il force ou il est forcé, ne peut pas se plaindre d’un traité qu’on lui a fait par violence. C’est comme s’il se plaignoit de son état naturel: c’est comme s’il vouloit être prince à l’égard des autres princes, & que les autres princes fussent citoyens à son égard; c’est-à-dire, choquer la nature des choses.",
+      "french": "Il suit de là que les princes qui ne vivent point entr’eux sous des lois civiles, ne sont point libres, ils sont gouvernés par la force; ils peuvent continuellement forcer ou être forcés. De-là il suit que les traités qu’ils ont faits par force, sont aussi obligatoires que ceux qu’ils auroient faits de bon gré. Quand nous, qui vivons sous des lois civiles, sommes contraints à faire quelque contrat que la loi n’exige pas, nous pouvons, à la faveur de la loi, revenir contre la violence; mais un prince, qui est toujours dans cet état dans lequel il force ou il est forcé, ne peut pas se plaindre d’un traité qu’on lui a fait par violence. C’est comme s’il se plaignoit de son état naturel: c’est comme s’il vouloit être prince à l’égard des autres princes, & que les autres princes fussent citoyens à son égard; c’est-à-dire, choquer la nature des choses.",
+      "id": "EDL-40.52",
+      "indonesian": "Dari situ menyusul para pangeran yang tidak hidup satu sama lain di bawah undang-undang sipil tidak bebas, mereka diperintah kekuatan; mereka dapat terus-menerus memaksa atau dipaksa. Dari situ menyusul perjanjian yang mereka buat dengan kekuatan sama mengikatnya seperti perjanjian yang akan mereka buat dengan sukarela. Apabila kita, yang hidup di bawah undang-undang sipil, dipaksa membuat kontrak yang tidak dituntut undang-undang, kita dapat dengan bantuan undang-undang kembali melawan kekerasan; tetapi pangeran, yang selalu berada dalam keadaan ia memaksa atau dipaksa, tidak dapat mengeluh perjanjian yang dibuat orang kepadanya dengan kekerasan. Itu seperti ia mengeluh keadaan alaminya, seperti ia ingin menjadi pangeran terhadap pangeran lain dan pangeran lain menjadi warga terhadapnya, yakni menyinggung kodrat hal-hal.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XXI. — Qu’il ne faut pas décider par les lois politiques, les choses qui appartiennent au droit des gens.",
+      "french": "CHAPITRE XXI. — Qu’il ne faut pas décider par les lois politiques, les choses qui appartiennent au droit des gens.",
+      "id": "EDL-40.53",
+      "indonesian": "BAB XXI. — Bahwa orang tidak boleh memutuskan menurut undang-undang politik hal-hal yang termasuk hukum bangsa-bangsa.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Les lois politiques demandent que tout homme soit soumis aux tribunaux criminels & civils du pays où il est, & à l’animadversion du souverain.",
+      "french": "Les lois politiques demandent que tout homme soit soumis aux tribunaux criminels & civils du pays où il est, & à l’animadversion du souverain.",
+      "id": "EDL-40.54",
+      "indonesian": "Undang-undang politik menuntut setiap orang tunduk pada pengadilan pidana dan sipil negeri tempat ia berada dan pada teguran penguasa.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Le droit des gens a voulu que les princes s’envoyassent des ambassadeurs, & la raison tirée de la nature de la chose, n’a pas permis que ces ambassadeurs dépendissent du souverain chez qui ils sont envoyés, ni de ses tribunaux. Ils sont la parole du prince qui les envoie, & cette parole doit être libre: aucun obstacle ne doit les empêcher d’agir: ils peuvent souvent déplaire, parce qu’ils parlent pour un homme indépendant: on pourroit leur imputer des crimes, s’ils pouvoient être punis pour des crimes; on pourroit leur supposer des dettes, s’ils pouvoient être arrêtés pour des dettes: un prince qui a une fierté naturelle, parleroit par la bouche d’un homme qui auroit tout à craindre. Il faut donc suivre, à l’égard des ambassadeurs, les raisons tirées du droit des gens, & non pas celles qui dérivent du droit politique. Que s’ils abusent de leur être représentatif, on le fait cesser, en les renvoyant chez eux: on peut même les accuser devant leur maître, qui devient par-là leur juge ou leur complice.",
+      "french": "Le droit des gens a voulu que les princes s’envoyassent des ambassadeurs, & la raison tirée de la nature de la chose, n’a pas permis que ces ambassadeurs dépendissent du souverain chez qui ils sont envoyés, ni de ses tribunaux. Ils sont la parole du prince qui les envoie, & cette parole doit être libre: aucun obstacle ne doit les empêcher d’agir: ils peuvent souvent déplaire, parce qu’ils parlent pour un homme indépendant: on pourroit leur imputer des crimes, s’ils pouvoient être punis pour des crimes; on pourroit leur supposer des dettes, s’ils pouvoient être arrêtés pour des dettes: un prince qui a une fierté naturelle, parleroit par la bouche d’un homme qui auroit tout à craindre. Il faut donc suivre, à l’égard des ambassadeurs, les raisons tirées du droit des gens, & non pas celles qui dérivent du droit politique. Que s’ils abusent de leur être représentatif, on le fait cesser, en les renvoyant chez eux: on peut même les accuser devant leur maître, qui devient par-là leur juge ou leur complice.",
+      "id": "EDL-40.55",
+      "indonesian": "Hukum bangsa-bangsa menghendaki para pangeran saling mengirim duta besar, dan alasan yang diambil dari kodrat hal itu tidak mengizinkan duta besar ini bergantung pada penguasa tempat mereka diutus atau pengadilannya. Mereka adalah perkataan pangeran yang mengutus mereka, dan perkataan ini harus bebas; tidak ada rintangan boleh mencegah mereka bertindak; mereka sering dapat tidak menyenangkan karena berbicara demi orang merdeka; orang dapat menuduhkan kejahatan kepada mereka jika mereka dapat dihukum karena kejahatan, orang dapat mengandaikan utang kepada mereka jika mereka dapat ditangkap karena utang; pangeran yang mempunyai kebanggaan alami akan berbicara melalui mulut orang yang harus takut segalanya. Karena itu orang harus mengikuti, berkenaan duta besar, alasan yang diambil dari hukum bangsa-bangsa, bukan alasan yang berasal dari hukum politik. Jika mereka menyalahgunakan wujud perwakilan mereka, orang menghentikannya dengan mengembalikan mereka ke negeri mereka; orang bahkan dapat menuduh mereka di hadapan tuan mereka, yang dengan itu menjadi hakim atau kaki tangan mereka.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XXII. — Malheureux sort de l’Ynca Athualpa.",
+      "french": "CHAPITRE XXII. — Malheureux sort de l’Ynca Athualpa.",
+      "id": "EDL-40.56",
+      "indonesian": "BAB XXII. — Nasib malang Inka Atahualpa.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Les principes que nous venons d’établir, furent cruellement violés par les Espagnols. L’ynca Athualpa ne pouvoit être jugé que par les droits des gens; ils le jugerent par des lois politiques & civiles; ils l’accuserent d’avoir fait mourir quelques-uns de ses sujets, d’avoir eu plusieurs femmes, &c. Et le comble de la stupidité fut, qu’ils ne le condamnerent pas par les lois politiques & civiles de son pays, mais par les lois politiques & civiles du leur. Note: Voyez l’ynca Garcilasso de la Vega, page 108.",
+      "french": "Les principes que nous venons d’établir, furent cruellement violés par les Espagnols. L’ynca Athualpa ne pouvoit être jugé que par les droits des gens; ils le jugerent par des lois politiques & civiles; ils l’accuserent d’avoir fait mourir quelques-uns de ses sujets, d’avoir eu plusieurs femmes, &c. Et le comble de la stupidité fut, qu’ils ne le condamnerent pas par les lois politiques & civiles de son pays, mais par les lois politiques & civiles du leur. Note: Voyez l’ynca Garcilasso de la Vega, page 108.",
+      "id": "EDL-40.57",
+      "indonesian": "Prinsip yang baru kita tegakkan dilanggar dengan kejam orang Spanyol. Inka Atahualpa hanya dapat diadili menurut hukum bangsa-bangsa; mereka mengadilinya menurut undang-undang politik dan sipil; mereka menuduhnya telah membunuh beberapa rakyatnya, mempunyai beberapa istri, dan sebagainya. Dan puncak kebodohan ialah mereka tidak menghukumnya menurut undang-undang politik dan sipil negerinya, melainkan menurut undang-undang politik dan sipil negeri mereka. Catatan: Lihat Inka Garcilaso de la Vega, hlm. 108.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XXIII. — Que lorsque, par quelque circonstance, la loi politique détruit l’état, il faut décider par la loi politique qui le conserve, qui devient quelquefois un droit des gens.",
+      "french": "CHAPITRE XXIII. — Que lorsque, par quelque circonstance, la loi politique détruit l’état, il faut décider par la loi politique qui le conserve, qui devient quelquefois un droit des gens.",
+      "id": "EDL-40.58",
+      "indonesian": "BAB XXIII. — Bahwa apabila, karena keadaan tertentu, undang-undang politik menghancurkan negara, orang harus memutuskan menurut undang-undang politik yang memeliharanya, yang kadang-kadang menjadi hukum bangsa-bangsa.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Quand la loi politique, qui a établi dans l’état un certain ordre de succession, devient destructrice du corps politique pour lequel elle a été fait, il ne faut pas douter qu’une autre loi politique ne puisse changer cet ordre; & bien loin que cette même loi soit opposée à la premiere, elle y sera dans le fond entiérement conforme, puisqu’elles dépendront toutes deux de ce principe: Le salut du peuple est la suprême loi.",
+      "french": "Quand la loi politique, qui a établi dans l’état un certain ordre de succession, devient destructrice du corps politique pour lequel elle a été fait, il ne faut pas douter qu’une autre loi politique ne puisse changer cet ordre; & bien loin que cette même loi soit opposée à la premiere, elle y sera dans le fond entiérement conforme, puisqu’elles dépendront toutes deux de ce principe: Le salut du peuple est la suprême loi.",
+      "id": "EDL-40.59",
+      "indonesian": "Apabila undang-undang politik yang telah menegakkan dalam negara tatanan pewarisan tertentu menjadi perusak badan politik yang untuknya ia dibuat, orang tidak boleh meragukan undang-undang politik lain dapat mengubah tatanan ini; jauh dari undang-undang ini bertentangan dengan yang pertama, ia pada dasarnya akan sepenuhnya sesuai dengannya karena keduanya bergantung pada prinsip ini: keselamatan rakyat adalah undang-undang tertinggi.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "J’ai dit qu’un grand état devenu accessoire d’un autre s’affoiblissait, & même affoiblissoit le principal. On sait que l’état a intérêt d’avoir son chef chez lui, que les revenus publics soient bien administrés, que sa monnoie ne sorte point pour enrichir un autre pays. Il est important que celui qui doit gouverner ne soit point imbu de maximes étrangeres; elles conviennent moins que celles qui sont déjà établies: d’ailleurs les hommes tiennent prodigieusement à leurs lois & à leurs coutumes; elles font la félicité de chaque nation; il est rare qu’on les change sans de grandes secousses & une grande effusion de sang, comme les histoires de tous les pays le font voir. Note: Voyez ci-dessus, liv. V. chap. xiv; liv. VIII. chap. xvi, xvii, xviii, xix & xx; liv. IX. chap. iv, v, vi & vii; & liv. X. chap. ix & x.",
+      "french": "J’ai dit qu’un grand état devenu accessoire d’un autre s’affoiblissait, & même affoiblissoit le principal. On sait que l’état a intérêt d’avoir son chef chez lui, que les revenus publics soient bien administrés, que sa monnoie ne sorte point pour enrichir un autre pays. Il est important que celui qui doit gouverner ne soit point imbu de maximes étrangeres; elles conviennent moins que celles qui sont déjà établies: d’ailleurs les hommes tiennent prodigieusement à leurs lois & à leurs coutumes; elles font la félicité de chaque nation; il est rare qu’on les change sans de grandes secousses & une grande effusion de sang, comme les histoires de tous les pays le font voir. Note: Voyez ci-dessus, liv. V. chap. xiv; liv. VIII. chap. xvi, xvii, xviii, xix & xx; liv. IX. chap. iv, v, vi & vii; & liv. X. chap. ix & x.",
+      "id": "EDL-40.60",
+      "indonesian": "Saya telah mengatakan negara besar yang menjadi tambahan negara lain melemah dan bahkan melemahkan negara utama. Diketahui negara berkepentingan mempunyai pemimpinnya di negerinya, pendapatan publik dikelola baik, dan mata uangnya tidak keluar memperkaya negeri lain. Penting orang yang akan memerintah tidak dipenuhi kaidah asing; kaidah itu kurang cocok daripada kaidah yang sudah mapan; lagi pula manusia sangat berpegang pada undang-undang dan kebiasaan mereka; keduanya membuat kebahagiaan setiap bangsa; jarang orang mengubahnya tanpa guncangan besar dan pertumpahan darah besar, sebagaimana sejarah semua negeri memperlihatkannya. Catatan: Lihat di atas, buku V, bab xiv; buku VIII, bab xvi, xvii, xviii, xix, dan xx; buku IX, bab iv, v, vi, dan vii; dan buku X, bab ix dan x.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il suit de-là que si un grand état a pour héritier le possesseur d’un grand état, le premier peut fort bien l’exclure, parce qu’il est utile à tous les deux états que l’ordre de la succession soit changé. Ainsi la loi de Russie faite au commencement du regne d’Elisabeth, exclut-elle très-prudemment tout héritier qui posséderoit une autre monarchie: ainsi la loi de Portugal rejette-t-elle tout étranger qui seroit appellé à la couronne par le droit du sang.",
+      "french": "Il suit de-là que si un grand état a pour héritier le possesseur d’un grand état, le premier peut fort bien l’exclure, parce qu’il est utile à tous les deux états que l’ordre de la succession soit changé. Ainsi la loi de Russie faite au commencement du regne d’Elisabeth, exclut-elle très-prudemment tout héritier qui posséderoit une autre monarchie: ainsi la loi de Portugal rejette-t-elle tout étranger qui seroit appellé à la couronne par le droit du sang.",
+      "id": "EDL-40.61",
+      "indonesian": "Dari situ menyusul jika negara besar mempunyai ahli waris pemilik negara besar, negara pertama dapat dengan sangat baik mengecualikannya karena berguna bagi kedua negara tatanan pewarisan diubah. Demikianlah undang-undang Rusia yang dibuat pada awal pemerintahan Elizabeth dengan sangat bijaksana mengecualikan setiap ahli waris yang memiliki monarki lain; demikianlah undang-undang Portugal menolak setiap orang asing yang akan dipanggil kepada mahkota menurut hak darah.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Que si une nation peut exclure, elle a à plus forte raison le droit de faire renoncer. Si elle craint qu’un certain mariage n’ait des suites qui puissent lui faire perdre son indépendance ou la jeter dans un partage, elle pourra fort bien faire renoncer les contractans, & ceux qui naîtront d’eux, à tous les droits qu’ils auroient sur elle; & celui qui renonce, & ceux contre qui on renonce, pourront d’autant moins se plaindre, que l’état auroit pu faire une loi pour les exclure.",
+      "french": "Que si une nation peut exclure, elle a à plus forte raison le droit de faire renoncer. Si elle craint qu’un certain mariage n’ait des suites qui puissent lui faire perdre son indépendance ou la jeter dans un partage, elle pourra fort bien faire renoncer les contractans, & ceux qui naîtront d’eux, à tous les droits qu’ils auroient sur elle; & celui qui renonce, & ceux contre qui on renonce, pourront d’autant moins se plaindre, que l’état auroit pu faire une loi pour les exclure.",
+      "id": "EDL-40.62",
+      "indonesian": "Jika bangsa dapat mengecualikan, lebih lagi ia mempunyai hak membuat orang melepaskan. Jika ia takut perkawinan tertentu mempunyai akibat yang dapat membuatnya kehilangan kemerdekaan atau melemparkannya dalam pembagian, ia dapat dengan sangat baik membuat para pihak yang berkontrak dan mereka yang akan lahir dari mereka melepaskan semua hak yang akan mereka miliki atasnya; orang yang melepaskan dan mereka yang terhadapnya pelepasan dilakukan semakin kurang dapat mengeluh karena negara dapat membuat undang-undang mengecualikan mereka.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XXIV. — Que les réglemens de police sont d’un autre ordre que les autres lois civiles.",
+      "french": "CHAPITRE XXIV. — Que les réglemens de police sont d’un autre ordre que les autres lois civiles.",
+      "id": "EDL-40.63",
+      "indonesian": "BAB XXIV. — Bahwa peraturan ketertiban berada dalam tatanan lain daripada undang-undang sipil lain.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il y a des criminels que le magistrat punit, il y en a d’autres qu’il corrige; les premiers sont soumis à la puissance de la loi, les autres à son autorité; ceux-là sont retranchés de la société; on oblige ceux-ci de vivre selon les regles de la société.",
+      "french": "Il y a des criminels que le magistrat punit, il y en a d’autres qu’il corrige; les premiers sont soumis à la puissance de la loi, les autres à son autorité; ceux-là sont retranchés de la société; on oblige ceux-ci de vivre selon les regles de la société.",
+      "id": "EDL-40.64",
+      "indonesian": "Ada penjahat yang dihukum magistrat, ada penjahat lain yang diperbaikinya; yang pertama tunduk pada kekuasaan undang-undang, yang lain pada otoritasnya; yang pertama dipotong dari masyarakat, yang lain diwajibkan hidup menurut aturan masyarakat.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Dans l’exercice de la police, c’est plutôt le magistrat qui punit, que la loi; dans les jugemens des crimes, c’est plutôt la loi qui punit, que le magistrat. Les matieres de police sont des choses de chaque instant, & où il ne s’agit ordinairement que de peu: il ne faut donc guere de formalités. Les actions de la police sont promptes, & elle s’exerce sur des choses qui reviennent tous les jours: les grandes punitions n’y sont donc pas propres. Elle s’occupe perpétuellement de détails: les grands exemples ne sont donc pas faits pour elle. Elle a plutôt des réglemens que des lois. Les gens qui relevent d’elle sont sans cesse sous les yeux du magistrat; c’est donc la faute du magistrat, s’ils tombent dans des excès. Ainsi il ne faut pas confondre les grandes violations des lois avec la violation de la simple police: ces choses sont d’un ordre différent.",
+      "french": "Dans l’exercice de la police, c’est plutôt le magistrat qui punit, que la loi; dans les jugemens des crimes, c’est plutôt la loi qui punit, que le magistrat. Les matieres de police sont des choses de chaque instant, & où il ne s’agit ordinairement que de peu: il ne faut donc guere de formalités. Les actions de la police sont promptes, & elle s’exerce sur des choses qui reviennent tous les jours: les grandes punitions n’y sont donc pas propres. Elle s’occupe perpétuellement de détails: les grands exemples ne sont donc pas faits pour elle. Elle a plutôt des réglemens que des lois. Les gens qui relevent d’elle sont sans cesse sous les yeux du magistrat; c’est donc la faute du magistrat, s’ils tombent dans des excès. Ainsi il ne faut pas confondre les grandes violations des lois avec la violation de la simple police: ces choses sont d’un ordre différent.",
+      "id": "EDL-40.65",
+      "indonesian": "Dalam pelaksanaan ketertiban, lebih magistrat yang menghukum daripada undang-undang; dalam pengadilan kejahatan, lebih undang-undang yang menghukum daripada magistrat. Pokok ketertiban adalah hal setiap saat dan biasanya hanya menyangkut sedikit; karena itu hampir tidak diperlukan formalitas. Tindakan ketertiban cepat dan dijalankan atas hal-hal yang kembali setiap hari; hukuman besar karena itu tidak cocok di sana. Ketertiban terus-menerus sibuk dengan perincian; teladan besar karena itu tidak dibuat untuknya. Ia lebih mempunyai peraturan daripada undang-undang. Orang yang bergantung padanya terus-menerus di bawah mata magistrat; karena itu kesalahan magistrat jika mereka jatuh dalam kelebihan. Demikianlah orang tidak boleh mencampurkan pelanggaran besar undang-undang dengan pelanggaran ketertiban belaka; hal-hal ini berada dalam tatanan berbeda.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "De-là il suit qu’on ne s’est point conformé à la nature des choses de cette république d’Italie où le port des armes à feu est puni comme un crime capital, & où il n’est pas plus fatal d’en faire un mauvais usage que de les porter. Note: Venise.",
+      "french": "De-là il suit qu’on ne s’est point conformé à la nature des choses de cette république d’Italie où le port des armes à feu est puni comme un crime capital, & où il n’est pas plus fatal d’en faire un mauvais usage que de les porter. Note: Venise.",
+      "id": "EDL-40.66",
+      "indonesian": "Dari situ menyusul orang tidak menyesuaikan diri dengan kodrat hal-hal republik Italia ini tempat membawa senjata api dihukum sebagai kejahatan hukuman mati dan tidak lebih fatal menyalahgunakannya daripada membawanya. Catatan: Venesia.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Il suit encore que l’action tant louée de cet empereur, qui fit empaler un boulanger qu’il avoit surpris en fraude, est une action de sultan, qui ne sait être juste qu’en outrant la justice même.",
+      "french": "Il suit encore que l’action tant louée de cet empereur, qui fit empaler un boulanger qu’il avoit surpris en fraude, est une action de sultan, qui ne sait être juste qu’en outrant la justice même.",
+      "id": "EDL-40.67",
+      "indonesian": "Dari situ juga menyusul perbuatan yang begitu dipuji kaisar ini, yang membuat tukang roti yang didapatinya menipu disula, adalah perbuatan sultan yang hanya tahu adil dengan melebih-lebihkan keadilan sendiri.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "CHAPITRE XXV. — Qu’il ne faut pas suivre les dispositions générales du droit civil, lorsqu’il s’agit de choses qui doivent être soumises à des regles particulieres tirées de leur propre nature.",
+      "french": "CHAPITRE XXV. — Qu’il ne faut pas suivre les dispositions générales du droit civil, lorsqu’il s’agit de choses qui doivent être soumises à des regles particulieres tirées de leur propre nature.",
+      "id": "EDL-40.68",
+      "indonesian": "BAB XXV. — Bahwa orang tidak boleh mengikuti ketentuan umum hukum sipil apabila menyangkut hal-hal yang harus tunduk pada aturan khusus yang diambil dari kodratnya sendiri.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "Est-ce une bonne loi, que toutes les obligations civiles passées dans le cours d’un voyage entre les matelots dans un navire, soient nulles? François Pyrard nous dit que de son temps elle n’étoit point observée par les Portugais, mais qu’elle l’étoit par les François. Des gens qui ne sont ensemble que pour peu de temps, qui n’ont aucuns besoins, puisque le prince y pourvoit, qui ne peuvent avoir qu’un objet qui est celui de leur voyage, qui ne sont plus dans la société, mais citoyens du navire, ne doivent point contracter de ces obligations qui n’ont été introduites que pour soutenir les charges de la société civile. Note: Chapitre xiv, part. 12.",
+      "french": "Est-ce une bonne loi, que toutes les obligations civiles passées dans le cours d’un voyage entre les matelots dans un navire, soient nulles? François Pyrard nous dit que de son temps elle n’étoit point observée par les Portugais, mais qu’elle l’étoit par les François. Des gens qui ne sont ensemble que pour peu de temps, qui n’ont aucuns besoins, puisque le prince y pourvoit, qui ne peuvent avoir qu’un objet qui est celui de leur voyage, qui ne sont plus dans la société, mais citoyens du navire, ne doivent point contracter de ces obligations qui n’ont été introduites que pour soutenir les charges de la société civile. Note: Chapitre xiv, part. 12.",
+      "id": "EDL-40.69",
+      "indonesian": "Apakah undang-undang baik bahwa semua kewajiban sipil yang dibuat selama perjalanan di antara pelaut dalam kapal batal? François Pyrard mengatakan kepada kita pada masanya undang-undang itu tidak ditaati orang Portugis tetapi ditaati orang Prancis. Orang yang hanya bersama sebentar, tidak mempunyai kebutuhan karena pangeran menyediakannya, hanya dapat mempunyai satu tujuan yakni perjalanan mereka, tidak lagi berada dalam masyarakat melainkan warga kapal, tidak boleh mengadakan kewajiban yang hanya dimasukkan untuk menopang beban masyarakat sipil. Catatan: Bab xiv, bagian 12.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    },
+    {
+      "english": "C’est dans ce même esprit que la loi des Rhodiens, faite pour un temps, où l’on suivoit toujours les côtes, vouloit que ceux qui, pendant la tempête, restoient dans le vaisseau, eussent le navire & la charge; & que ceux qui l’avoient quitté, n’eussent rien.",
+      "french": "C’est dans ce même esprit que la loi des Rhodiens, faite pour un temps, où l’on suivoit toujours les côtes, vouloit que ceux qui, pendant la tempête, restoient dans le vaisseau, eussent le navire & la charge; & que ceux qui l’avoient quitté, n’eussent rien.",
+      "id": "EDL-40.70",
+      "indonesian": "Dalam semangat sama undang-undang orang Rhodes, yang dibuat untuk masa orang selalu mengikuti pantai, menghendaki mereka yang selama badai tinggal di kapal memperoleh kapal dan muatan, dan mereka yang meninggalkannya tidak memperoleh apa-apa.",
+      "section": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-40.01",
+    "last_paragraph_id": "EDL-40.70",
+    "sections": [
+      "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)"
+    ]
+  },
+  "reflection_questions": [
+    "Kapan kebaikan publik boleh mengambil milik pribadi, dan ganti rugi apa yang adil?",
+    "Mengapa duta besar tidak boleh diadili pengadilan tuan rumah menurut Montesquieu?",
+    "Sanksi apa di lingkungan Anda yang mencampurkan pelanggaran ketertiban kecil dengan kejahatan besar?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-40",
+  "sort_order": 40,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3 (Montesquieu Esprit des Lois 1777 Garnier 3.djvu), Livre XXVI",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3 (Montesquieu Esprit des Lois 1777 Garnier 3.djvu), Livre XXVI",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Paruh kedua Buku XXVI menerapkan metode tatanan pada persoalan paling sulit. Bab XIV mencari titik hukum alam berhenti dan hukum sipil mulai dalam perkawinan antar kerabat: ibu-anak dan ayah-putri serta saudara kandung dilarang demi kesopanan rumah tempat pendidikan diberikan, sepupu kandung dan ipar bergantung kebiasaan tinggal serumah, sehingga larangan alami tidak berubah sedangkan larangan sipil bersifat kebetulan; contoh Tartar, Asyur, Persia, Mesir, Musa, dan India menunjukkan agama dapat menguduskan yang tidak alami dan kebiasaan dapat membuat perkawinan ipar masuk akal. Bab XV–XVII membalik arah pencampuran: kebebasan politik tidak boleh merampas kepemilikan sipil atas nama kebaikan publik tanpa ganti rugi, sedangkan wilayah negara, pewarisan monarki, dan ostrakisme harus diputuskan hukum politik bukan sipil. Bab XVIII menunjukkan undang-undang meminjamkan istri dan menghukum suami yang membiarkan zina tidak bertentangan karena satu politik dan satu sipil. Bab XIX–XXII menempatkan hukum rumah tangga, perjanjian pangeran, duta besar, dan Atahualpa pada tatanannya: budak tidak boleh menjadi inkuisitor istri di negeri perempuan tidak dijaga, pangeran yang hidup dengan kekuatan terikat perjanjian paksa, duta besar adalah perkataan pangeran yang harus bebas, dan Spanyol kejam serta bodoh mengadili Atahualpa dengan undang-undang mereka sendiri. Bab XXIII memberi pengecualian keselamatan rakyat: undang-undang pewarisan yang menghancurkan negara boleh diubah undang-undang politik lain, termasuk mengecualikan ahli waris asing. Bab XXIV–XXV menutup dengan ketertiban dan aturan khusus: peraturan polisi cepat dan perincian, bukan hukuman besar; kewajiban pelaut dan hukum Rhodes dinilai menurut kodrat perjalanan laut. Keseluruhan paruh ini mengajarkan keadilan sebagai ketepatan tatanan, sambil menuntut kritik atas pandangan zamannya tentang perempuan, budak, dan bangsa lain.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "La défense des lois de la nature est invariable, parce qu’elle dépend d’une chose invariable",
+        "explanation": "Bab XIV membedakan larangan alami yang tetap — ayah, ibu, dan anak dengan sendirinya serumah — dari larangan sipil yang kebetulan karena sepupu atau ipar kadang serumah kadang tidak. Pembedaan ini mencegah dua kesalahan: menganggap setiap larangan perkawinan setempat sebagai hukum alam abadi, dan menganggap larangan inti keluarga hanya kebiasaan. Ukurannya adalah sebab kesopanan rumah, bukan sekadar nama hubungan."
+      },
+      {
+        "arabic_phrase": "le bien public n’est jamais que l’on prive un particulier de son bien",
+        "explanation": "Kaidah Bab XV adalah pagar kepemilikan terhadap dalih kebaikan publik. Negara boleh membutuhkan tanah untuk bangunan atau jalan, tetapi harus memberi ganti rugi dan bertindak seperti pribadi terhadap pribadi; undang-undang sipil adalah pelindung kepemilikan. Frasa ini tidak menolak kepentingan umum, melainkan menolak perampasan tanpa proses dan ganti rugi atas nama publik."
+      },
+      {
+        "arabic_phrase": "Il est ridicule de prétendre décider des droits des royaumes, des nations & de l’univers, par les mêmes maximes sur lesquelles on décide entre particuliers d’un droit pour une gouttiere",
+        "explanation": "Bab XVI mengejek pencampuran skala hukum: hak kerajaan dan bangsa tidak diputuskan kaidah sengketa talang air antar pribadi. Wilayah negara, pewarisan monarki, dan pemulihan sipil berada dalam hukum politik. Kutipan Cicero ini peringatan agar analogi hukum privat tidak dipakai membenarkan klaim kekuasaan publik, dan sebaliknya kekuasaan publik tidak menelan hak privat."
+      },
+      {
+        "arabic_phrase": "Ils sont la parole du prince qui les envoie, & cette parole doit être libre",
+        "explanation": "Bab XXI memberi alasan kekebalan duta besar menurut hukum bangsa-bangsa. Duta adalah perkataan pangeran pengutus; bila ia dapat dituduh kejahatan atau ditangkap karena utang oleh tuan rumah, perkataan itu tidak bebas. Penyalahgunaan perwakilan diatasi dengan mengusir atau menuduh di hadapan tuannya, bukan mengadili di pengadilan tuan rumah. Ini fondasi diplomasi yang masih hidup."
+      },
+      {
+        "arabic_phrase": "Le salut du peuple est la suprême loi",
+        "explanation": "Prinsip Bab XXIII adalah pengecualian yang terukur dalam metode tatanan. Undang-undang pewarisan yang dibuat untuk negara tetapi menghancurkan badan politik boleh diubah undang-undang politik lain, karena keduanya bergantung pada keselamatan rakyat. Frasa ini berbahaya bila dijadikan dalih penguasa melanggar semua hukum; konteksnya sempit, yakni tatanan pewarisan dan kemerdekaan negara dari ahli waris asing."
+      },
+      {
+        "arabic_phrase": "il ne faut pas confondre les grandes violations des lois avec la violation de la simple police",
+        "explanation": "Bab XXIV membedakan kejahatan besar dari pelanggaran ketertiban sehari-hari. Peraturan polisi cepat, perincian, dan diawasi magistrat, sehingga hukuman besar dan formalitas berat tidak cocok; membawa senjata api di Venesia dan menyula tukang roti penipu adalah kelebihan yang mencampurkan tatanan. Pelajarannya adalah proporsionalitas: sanksi harus sesuai kodrat pelanggaran."
+      }
+    ],
+    "benefits": [
+      "Membedakan larangan perkawinan alami yang tetap dari larangan sipil setempat.",
+      "Melindungi kepemilikan pribadi dari perampasan atas nama kebaikan publik tanpa ganti rugi.",
+      "Memutuskan wilayah negara dan pewarisan monarki menurut hukum politik.",
+      "Menilai undang-undang yang tampak bertentangan menurut tatanannya.",
+      "Menjaga kekebalan duta besar sebagai perkataan pangeran yang bebas.",
+      "Mengecam pengadilan kolonial Atahualpa yang memakai undang-undang penjajah.",
+      "Menuntut sanksi ketertiban yang proporsional, bukan hukuman besar."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, paruh ini latihan proporsi dan skala. Ketika sekolah atau negara mengambil barang, ruang, atau waktu demi kepentingan umum, tanyakan ganti rugi dan prosesnya menurut Bab XV. Ketika aturan kecil dilanggar, tanyakan apakah sanksi besar mencampurkan ketertiban dengan kejahatan menurut Bab XXIV. Ketika membaca berita diplomasi, ingat duta besar adalah perkataan pengutusnya yang harus bebas, dan ketika membaca sejarah kolonial, ingat Atahualpa: mengadili bangsa lain dengan undang-undang sendiri adalah kekejaman sekaligus kebodohan tatanan. Ketepatan tatanan adalah bentuk keadilan sehari-hari."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah menganggap semua larangan perkawinan antar kerabat hukum alam; Montesquieu membedakan inti serumah yang tetap dari sepupu dan ipar yang bergantung kebiasaan. Kekeliruan kedua ialah memakai kebaikan publik untuk merampas kepemilikan; Bab XV menuntut ganti rugi dan undang-undang sipil sebagai pelindung. Kekeliruan ketiga ialah memutuskan pewarisan monarki dan wilayah negara dengan hukum privat; itu hukum politik. Kekeliruan keempat ialah menganggap keselamatan rakyat izin melanggar semua hukum; konteksnya undang-undang pewarisan yang menghancurkan negara. Kekeliruan kelima ialah menerima contoh perempuan, budak, dan bangsa lain tanpa kritik zamannya, padahal metode tatanan menuntut pengujian keadilan bagi semua.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XXVI (edisi Garnier, Londres, 1777, tome 3), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), Pemberitahuan Pengarang dan Prakata"
+    ]
+  },
+  "title_id": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)",
+  "title_original": "De l'esprit des lois — Livre XXVI. Des Lois, dans le rapport qu’elles doivent avoir avec l’ordre des choses sur lesquelles elles statuent (Chapitre XIV–XXV)",
+  "toc_label": "Unit 40 — Buku XXVI. Tentang undang-undang dalam hubungan yang harus dimilikinya dengan tatanan hal-hal yang diputuskannya (Bab XIV–XXV)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XXVI Bab XIV–XXV, paruh kedua dari 25 bab Buku XXVI (tome 3, halaman djvu 217–272, tercetak hlm. 187–242 untuk seluruh Buku XXVI) diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 3, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan pada daftar isi tome 3 serta awal Buku XXIV, XXV, dan XXVI dengan halaman Wikisource: 70 blok (0 judul buku, 12 judul bab, 58 paragraf), 4479 kata Prancis terkirim = kata sumber rentang bab unit ini termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan dan aparat halaman/kepala halaman dibuang; ejaan abad ke-18 dipertahankan (ténebres, abymes, étoient, connoître, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (3369 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Penilaian Montesquieu atas agama dan bangsa lain disajikan apa adanya dan adil sebagai pandangan politik abad ke-18, bukan vonis teologi proyek atau fatwa. kolasi visual penuh faksimile Garnier 1777, varian cetakan pertama 1748, dan ketepatan contoh perkawinan antar kerabat serta Atahualpa adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: le bien public n’est jamais que l’on prive un particulier de son bien: Substring persis Bab XV; pagar kepemilikan. [terverifikasi]; Ils sont la parole du prince qui les envoie, & cette parole doit être libre: Substring persis Bab XXI; kekebalan duta besar. [terverifikasi]; Le salut du peuple est la suprême loi: Substring persis Bab XXIII; pengecualian pewarisan yang menghancurkan negara. [terverifikasi]; Kisah Atahualpa dan rujukan Garcilaso Bab XXII: Dinisbatkan catatan Montesquieu; ketepatan sejarahnya cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}

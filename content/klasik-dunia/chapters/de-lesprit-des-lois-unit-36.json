@@ -1,0 +1,767 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII): 59 blok Prancis/Indonesia sejajar 1:1 (EDL-36.01–EDL-36.59); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-36-done",
+  "glossary": [
+    {
+      "definition": "lois = undang-undang; religion établie = agama yang mapan; pratiques = praktik.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "religions en général = agama-agama secara umum.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "ténebres = kegelapan; abymes = jurang; religions fausses = agama yang salah; bien de la société = kebaikan masyarakat.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "état civil = keadaan sipil; racine = akar; ciel/terre = langit/bumi.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "théologien = teolog; écrivain politique = penulis politik; vérités plus sublimes = kebenaran yang lebih luhur.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "vraie religion = agama yang benar; équité = kewajaran; intérêts politiques = kepentingan politik; unir = menyatukan.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "religion Chrétienne = agama Kristen; s’aimer = saling mengasihi; lois politiques/civiles = undang-undang politik/sipil.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "paradoxe = paradoks; Bayle = Bayle.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "athée = ateis; idolâtre = penyembah berhala; sophisme = sofisme; motif réprimant = motif pengekang; frein = kekang.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "prince = pangeran; lion = singa; bêtes sauvages = binatang buas; liberté = kebebasan.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "question = persoalan; abuser = menyalahgunakan; moindre mal = kejahatan yang lebih kecil.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "athéisme = ateisme; idolâtrie = penyembahan berhala; autels = altar; vice = keburukan; Peur = Rasa Takut.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "gouvernement modéré = pemerintahan moderat; despotique = despotik; Mahométane = agama Muhammad (istilah Montesquieu).",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "despotisme = despotisme; douceur = kelembutan; Évangile = Injil; colere = kemarahan.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "pluralité des femmes = poligami; sujets = rakyat; se faire des lois = membuat undang-undang bagi diri.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "Mahométans = Muslim (istilah Montesquieu); timides = penakut; cruels = kejam; félicité = kebahagiaan.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "empire = kekaisaran; climat = iklim; Éthiopie = Etiopia; mœurs = tata krama.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "prince héritier = pangeran pewaris; obéissance = ketaatan; Mahométisme = Islam (istilah Montesquieu); Sennar = Sennar.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "massacres = pembantaian; droit politique = hukum politik; droit des gens = hukum bangsa-bangsa; Christianisme = Kekristenan.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "victoire = kemenangan; peuples vaincus = bangsa yang kalah; liberté = kebebasan; biens = harta benda.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "désunis = terpecah; empire Romain = Kekaisaran Romawi; pillage = penjarahan; confiscation = penyitaan.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "conséquences = akibat-akibat; caractere = watak.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "embrasser/rejeter = memeluk/menolak; adoucir les mœurs = melembutkan tata krama; vraie = benar.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "malheur = kemalangan; conquérant = penakluk; glaive = pedang; esprit destructeur = semangat perusak.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "rois pasteurs = raja gembala; songe = mimpi; prêtres = imam; se retira = mengundurkan diri.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "Catholique = Katolik; Protestante = Protestan; monarchie/république = monarki/republik.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "état = negara; plan du gouvernement = pola pemerintahan; police = ketertiban.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "partage = perpecahan; nord/midi = utara/selatan; embrasserent = memeluk.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "indépendance = kemerdekaan; chef visible = pemimpin yang tampak; climat = iklim.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "révolutions = revolusi; autorité ecclésiastique = otoritas gerejawi; prééminence = keunggulan; dignités = martabat.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "parfaite = sempurna; Calviniste/Luthérienne = Calvinis/Lutheran; Apôtres = para Rasul.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "autre paradoxe = paradoks yang lain.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "véritables Chrétiens = orang Kristen sejati; citoyens = warga; défense naturelle = pembelaan alami; patrie = tanah air; crainte servile = rasa takut menghamba.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "méconnu = tidak mengenal; préceptes/conseils = ajaran/nasihat; législateur = pembuat undang-undang.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "lois de perfection = undang-undang kesempurnaan.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "lois humaines = undang-undang manusia; esprit/cœur = akal/hati; préceptes/conseils = ajaran/nasihat.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "regles = aturan; parfait = sempurna; célibat = selibat; observation = ketaatan.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "accord = kesesuaian; morale = moral.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "malheur = kemalangan; morale = moral; garant = jaminan; probité = kejujuran.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "Pégu = Pegu; impudicité = ketidaksenonohan; prochain = sesama; compassion = belas kasihan.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "Esséens = orang Eseni.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "vœu = nazar; justice = keadilan; foi = kesetiaan; gain illicite = keuntungan haram.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "secte Stoïque = mazhab Stoa.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "sectes de philosophie = mazhab filsafat; Stoïciens = kaum Stoa; Zénon = Zeno; genre humain = umat manusia.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "outroit = melebih-lebihkan; grandeur = kebesaran; mépris = penghinaan.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "citoyens = warga; grands hommes = orang besar; empereurs = kaisar.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "vérités révélées = kebenaran wahyu; Antonins = para Antoninus; apostasie = kemurtadan.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "chose vaine = hal sia-sia; devoirs de la société = kewajiban masyarakat; providence = penyelenggaraan ilahi.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "destin = takdir; récompenses = ganjaran; philosophie = filsafat.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "contemplation = kontemplasi.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "se conserver = mempertahankan diri; vie contemplative = hidup kontemplatif; doctrine = ajaran.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "spéculatifs = spekulatif; prient = salat/berdoa; indifférence = ketidakpedulian; destin rigide = takdir kaku.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "détachement = pelepasan diri; propriété des terres = kepemilikan tanah; précaire = rapuh.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "Guebres = orang Guebre (Zoroaster); Perse = Persia; florissant = makmur.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "pénitences = penitensi.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "travail/oisiveté = kerja/kemalasan; frugalité = kesederhanaan; avarice = ketamakan.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "crimes inexpiables = kejahatan yang tidak dapat ditebus.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "pontifes = para pontif; Cicéron = Cicero; conversion = pertobatan; raillerie amere = ejekan pahit.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "païenne = pagan; passions = nafsu; repentir = penyesalan; médiateur = perantara; miséricorde = belas kasihan.",
+      "term": "Blok 59"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-36",
+  "id_number": 36,
+  "intro": "Unit 36 memuat Buku XXIV paruh pertama (Bab I–XIII): Montesquieu menyatakan diri penulis politik, bukan teolog, lalu menilai agama dari kebaikan sipilnya, membantah dua paradoks Bayle, mengaitkan agama Kristen dengan pemerintahan moderat dan Islam — dalam istilahnya agama Mahométane — dengan despotisme, membedakan Katolik/Protestan menurut monarki/republik dan iklim, memisahkan nasihat kesempurnaan dari undang-undang, serta memuji moral Pegu, orang Eseni, dan kaum Stoa sebelum membahas kontemplasi, penitensi, dan kejahatan yang tidak dapat ditebus. Penilaian kritisnya atas Islam, Kristen, dan agama lain adalah pandangan politik abad ke-18 yang disajikan apa adanya dan adil untuk ditelaah, bukan vonis teologi proyek, bukan fatwa, dan bukan ajakan kekerasan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)",
+  "lessons_for_youth": [
+    "Menilai agama dari buah sipilnya tanpa mengklaim vonis teologi.",
+    "Menimbang dua kejahatan secara adil sebelum menyimpulkan.",
+    "Menguji stereotip agama dengan sumber pemeluknya sendiri.",
+    "Membedakan nasihat hati nurani dari undang-undang negara.",
+    "Menghargai kebajikan lintas tradisi sebagai pembentuk warga.",
+    "Mengarahkan ibadah dan penitensi kepada kerja serta kesederhanaan.",
+    "Menjaga harapan penebusan tanpa rasa aman palsu."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)",
+  "number": 36,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-36",
+  "paragraphs": [
+    {
+      "english": "LIVRE XXIV. Des Lois, dans le rapport qu’elles ont avec la religion établie dans chaque pays, considérée dans ses pratiques & en elle-même.",
+      "french": "LIVRE XXIV. Des Lois, dans le rapport qu’elles ont avec la religion établie dans chaque pays, considérée dans ses pratiques & en elle-même.",
+      "id": "EDL-36.01",
+      "indonesian": "BUKU XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE PREMIER. — Des religions en général.",
+      "french": "CHAPITRE PREMIER. — Des religions en général.",
+      "id": "EDL-36.02",
+      "indonesian": "BAB I. — Tentang agama-agama secara umum.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Comme on peut juger parmi les ténebres celles qui sont les moins épaisses, & parmi les abymes ceux qui sont les moins profonds; ainsi l’on peut chercher entre les religions fausses celles qui sont les plus conformes au bien de la société; celles qui, quoiqu’elles n’ayent pas l’effet de mener les hommes aux félicités de l’autre vie, peuvent le plus contribuer à leur bonheur dans celle-ci.",
+      "french": "Comme on peut juger parmi les ténebres celles qui sont les moins épaisses, & parmi les abymes ceux qui sont les moins profonds; ainsi l’on peut chercher entre les religions fausses celles qui sont les plus conformes au bien de la société; celles qui, quoiqu’elles n’ayent pas l’effet de mener les hommes aux félicités de l’autre vie, peuvent le plus contribuer à leur bonheur dans celle-ci.",
+      "id": "EDL-36.03",
+      "indonesian": "Sebagaimana di antara kegelapan orang dapat menilai mana yang paling tidak pekat, dan di antara jurang mana yang paling tidak dalam, demikian pula di antara agama-agama yang salah orang dapat mencari yang paling sesuai dengan kebaikan masyarakat; yakni agama yang, sekalipun tidak berakibat membawa manusia kepada kebahagiaan hidup sesudah mati, paling dapat menyumbang kebahagiaan mereka dalam hidup ini.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Je n’examinerai donc les diverses religions du monde, que par rapport au bien que l’on en tire dans l’état civil; soit que je parle de celle qui a sa racine dans le ciel, ou bien de celles qui ont la leur sur la terre.",
+      "french": "Je n’examinerai donc les diverses religions du monde, que par rapport au bien que l’on en tire dans l’état civil; soit que je parle de celle qui a sa racine dans le ciel, ou bien de celles qui ont la leur sur la terre.",
+      "id": "EDL-36.04",
+      "indonesian": "Karena itu, saya hanya akan menelaah berbagai agama di dunia dari segi kebaikan yang diperoleh darinya dalam keadaan sipil, baik ketika saya berbicara tentang agama yang akarnya di langit maupun agama-agama yang akarnya di bumi.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Comme dans cet ouvrage je ne suis point théologien, mais écrivain politique, il pourroit y avoir des choses qui ne seroient entiérement vraies que dans une façon de penser humaine, n’ayant point été considérées dans le rapport avec des vérités plus sublimes.",
+      "french": "Comme dans cet ouvrage je ne suis point théologien, mais écrivain politique, il pourroit y avoir des choses qui ne seroient entiérement vraies que dans une façon de penser humaine, n’ayant point été considérées dans le rapport avec des vérités plus sublimes.",
+      "id": "EDL-36.05",
+      "indonesian": "Karena dalam karya ini saya bukanlah seorang teolog, melainkan penulis politik, mungkin ada hal-hal yang hanya sepenuhnya benar dalam cara berpikir manusiawi, sebab hal-hal itu tidak ditinjau dalam hubungannya dengan kebenaran-kebenaran yang lebih luhur.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "À l’égard de la vraie religion, il ne faudra que très-peu d’équité pour voir que je n’ai jamais prétendu faire céder ses intérêts aux intérêts politiques, mais les unir: or, pour les unir, il faut les connoître.",
+      "french": "À l’égard de la vraie religion, il ne faudra que très-peu d’équité pour voir que je n’ai jamais prétendu faire céder ses intérêts aux intérêts politiques, mais les unir: or, pour les unir, il faut les connoître.",
+      "id": "EDL-36.06",
+      "indonesian": "Mengenai agama yang benar, hanya diperlukan sedikit sekali kewajaran untuk melihat bahwa saya tidak pernah bermaksud membuat kepentingannya mengalah kepada kepentingan politik, melainkan menyatukan keduanya; dan untuk menyatukannya, keduanya harus dikenal.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "La religion Chrétienne, qui ordonne aux hommes de s’aimer, veut sans doute que chaque peuple ait les meilleures lois politiques & les meilleures lois civiles, parce qu’elles sont après elle le plus grand bien que les hommes puissent donner & recevoir.",
+      "french": "La religion Chrétienne, qui ordonne aux hommes de s’aimer, veut sans doute que chaque peuple ait les meilleures lois politiques & les meilleures lois civiles, parce qu’elles sont après elle le plus grand bien que les hommes puissent donner & recevoir.",
+      "id": "EDL-36.07",
+      "indonesian": "Agama Kristen, yang memerintahkan manusia untuk saling mengasihi, tentu menghendaki agar setiap bangsa memiliki undang-undang politik dan undang-undang sipil yang terbaik, karena sesudah agama itu sendiri, undang-undanglah kebaikan terbesar yang dapat diberikan dan diterima manusia.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE II. — Paradoxe de Bayle.",
+      "french": "CHAPITRE II. — Paradoxe de Bayle.",
+      "id": "EDL-36.08",
+      "indonesian": "BAB II. — Paradoks Bayle.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "M. Bayle a prétendu prouver qu’il valoit mieux être athée qu’idolâtre, c’est-à-dire, en d’autres termes, qu’il est moins dangereux de n’avoir point du tout de religion, que d’en avoir une mauvaise. « J’aimerois mieux, dit-il, que l’on dît de moi que je n’existe pas, que si l’on disoit que je suis un méchant homme ». Ce n’est qu’un sophisme, fondé sur ce qu’il n’est d’aucune utilité au genre humain que l’on croie qu’un certain homme existe, au lieu qu’il est très-utile que l’on croie que Dieu est. De l’idée qu’il n’est pas, suit l’idée de notre indépendance; ou, si nous ne pouvons pas avoir cette idée, celle de notre révolte. Dire que la religion n’est pas un motif réprimant, parce qu’elle ne réprime pas toujours, c’est dire que les lois civiles ne sont pas un motif réprimant non plus. C’est mal raisonner contre la religion, de rassembler dans un grand ouvrage une longue énumération des maux qu’elle a produits, si l’on ne fait de même celle des biens qu’elle a faits. Si je voulois raconter tous les maux qu’ont produit dans le monde les lois civiles, la monarchie, le gouvernement républicain, je dirois des choses effroyables. Quand il seroit inutile que les sujets eussent une religion, il ne le seroit pas que les princes en eussent, & qu’ils blanchissent d’écume le seul frein que ceux qui ne craignent pas les lois humaines puissent avoir. Note: Pensées sur la comete, &c.",
+      "french": "M. Bayle a prétendu prouver qu’il valoit mieux être athée qu’idolâtre, c’est-à-dire, en d’autres termes, qu’il est moins dangereux de n’avoir point du tout de religion, que d’en avoir une mauvaise. « J’aimerois mieux, dit-il, que l’on dît de moi que je n’existe pas, que si l’on disoit que je suis un méchant homme ». Ce n’est qu’un sophisme, fondé sur ce qu’il n’est d’aucune utilité au genre humain que l’on croie qu’un certain homme existe, au lieu qu’il est très-utile que l’on croie que Dieu est. De l’idée qu’il n’est pas, suit l’idée de notre indépendance; ou, si nous ne pouvons pas avoir cette idée, celle de notre révolte. Dire que la religion n’est pas un motif réprimant, parce qu’elle ne réprime pas toujours, c’est dire que les lois civiles ne sont pas un motif réprimant non plus. C’est mal raisonner contre la religion, de rassembler dans un grand ouvrage une longue énumération des maux qu’elle a produits, si l’on ne fait de même celle des biens qu’elle a faits. Si je voulois raconter tous les maux qu’ont produit dans le monde les lois civiles, la monarchie, le gouvernement républicain, je dirois des choses effroyables. Quand il seroit inutile que les sujets eussent une religion, il ne le seroit pas que les princes en eussent, & qu’ils blanchissent d’écume le seul frein que ceux qui ne craignent pas les lois humaines puissent avoir. Note: Pensées sur la comete, &c.",
+      "id": "EDL-36.09",
+      "indonesian": "Tuan Bayle mengaku membuktikan bahwa lebih baik menjadi ateis daripada penyembah berhala, yakni dengan kata lain, lebih tidak berbahaya tidak beragama sama sekali daripada beragama yang buruk. “Saya lebih suka,” katanya, “orang mengatakan tentang saya bahwa saya tidak ada, daripada orang mengatakan bahwa saya orang jahat.” Itu hanyalah sofisme, yang bertumpu pada anggapan bahwa tidak ada gunanya bagi umat manusia orang percaya bahwa seseorang tertentu ada, padahal sangat berguna orang percaya bahwa Tuhan ada. Dari gagasan bahwa Ia tidak ada, menyusul gagasan tentang kemerdekaan kita; atau, jika kita tidak dapat memiliki gagasan itu, gagasan tentang pemberontakan kita. Mengatakan agama bukan motif yang mengekang karena ia tidak selalu mengekang sama dengan mengatakan undang-undang sipil juga bukan motif yang mengekang. Bernalar buruk melawan agama ialah mengumpulkan dalam sebuah karya besar daftar panjang kejahatan yang dihasilkannya, tanpa melakukan hal yang sama atas kebaikan yang telah dilakukannya. Jika saya hendak menceritakan semua kejahatan yang telah dihasilkan di dunia oleh undang-undang sipil, monarki, dan pemerintahan republik, saya akan mengatakan hal-hal yang mengerikan. Kalaupun tidak berguna rakyat mempunyai agama, tidaklah tidak berguna para pangeran mempunyainya, dan mereka membuihkan satu-satunya kekang yang mungkin dimiliki orang yang tidak takut undang-undang manusia. Catatan: Pensées sur la comete, dan sebagainya.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Un prince qui aime la religion & qui la craint, est un lion qui cede à la main qui le flatte, ou à la voix qui l’appaise: celui qui craint la religion & qui la hait, est comme les bêtes sauvages qui mordent la chaîne qui les empêche de se jeter sur ceux qui passent: celui qui n’a point du tout de religion, est cet animal terrible, qui ne sent sa liberté que lorsqu’il déchire & qu’il dévore.",
+      "french": "Un prince qui aime la religion & qui la craint, est un lion qui cede à la main qui le flatte, ou à la voix qui l’appaise: celui qui craint la religion & qui la hait, est comme les bêtes sauvages qui mordent la chaîne qui les empêche de se jeter sur ceux qui passent: celui qui n’a point du tout de religion, est cet animal terrible, qui ne sent sa liberté que lorsqu’il déchire & qu’il dévore.",
+      "id": "EDL-36.10",
+      "indonesian": "Pangeran yang mencintai agama dan takut kepadanya adalah singa yang tunduk kepada tangan yang membelainya atau suara yang menenangkannya; orang yang takut kepada agama dan membencinya seperti binatang buas yang menggigit rantai yang mencegahnya menerkam orang yang lewat; orang yang tidak beragama sama sekali adalah binatang mengerikan itu, yang hanya merasakan kebebasannya ketika ia mencabik dan memangsa.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "La question n’est pas de savoir s’il vaudroit mieux qu’un certain homme ou qu’un certain peuple n’eût point de religion, que d’abuser de celle qu’il a; mais de savoir quel est le moindre mal, que l’on abuse quelquefois de la religion, ou qu’il n’y en ait point du tout parmi les hommes.",
+      "french": "La question n’est pas de savoir s’il vaudroit mieux qu’un certain homme ou qu’un certain peuple n’eût point de religion, que d’abuser de celle qu’il a; mais de savoir quel est le moindre mal, que l’on abuse quelquefois de la religion, ou qu’il n’y en ait point du tout parmi les hommes.",
+      "id": "EDL-36.11",
+      "indonesian": "Persoalannya bukanlah apakah lebih baik seseorang atau suatu bangsa tidak beragama daripada menyalahgunakan agama yang dimilikinya, melainkan mana yang merupakan kejahatan yang lebih kecil: agama kadang-kadang disalahgunakan, ataukah tidak ada agama sama sekali di antara manusia.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Pour diminuer l’horreur de l’athéisme, on charge trop l’idolâtrie. Il n’est pas vrai que, quand les anciens élevoient des autels à quelque vice, cela signifiât qu’ils aimassent ce vice: cela signifioit au contraire qu’ils le haïssoient. Quand les Lacédémoniens érigerent une chapelle à la Peur, cela ne signifioit pas que cette nation belliqueuse lui demandât de s’emparer dans les combats des cœurs des Lacédémoniens. Il y avoit des divinités à qui on demandoit de ne pas inspirer le crime, & d’autres à qui on demandoit de le détourner.",
+      "french": "Pour diminuer l’horreur de l’athéisme, on charge trop l’idolâtrie. Il n’est pas vrai que, quand les anciens élevoient des autels à quelque vice, cela signifiât qu’ils aimassent ce vice: cela signifioit au contraire qu’ils le haïssoient. Quand les Lacédémoniens érigerent une chapelle à la Peur, cela ne signifioit pas que cette nation belliqueuse lui demandât de s’emparer dans les combats des cœurs des Lacédémoniens. Il y avoit des divinités à qui on demandoit de ne pas inspirer le crime, & d’autres à qui on demandoit de le détourner.",
+      "id": "EDL-36.12",
+      "indonesian": "Untuk mengurangi kengerian terhadap ateisme, orang terlalu membebani penyembahan berhala. Tidak benar bahwa ketika orang kuno mendirikan altar bagi suatu keburukan, itu berarti mereka mencintai keburukan itu; sebaliknya, itu berarti mereka membencinya. Ketika orang Lakedaimon mendirikan kapel bagi Rasa Takut, itu tidak berarti bangsa yang gemar berperang itu memintanya menguasai hati orang Lakedaimon dalam pertempuran. Ada dewa-dewa yang diminta agar tidak mengilhami kejahatan, dan dewa-dewa lain yang diminta agar menjauhkannya.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE III. — Que le gouvernement modéré convient mieux à la religion Chrétienne, & le gouvernement despotique à la Mahométane.",
+      "french": "CHAPITRE III. — Que le gouvernement modéré convient mieux à la religion Chrétienne, & le gouvernement despotique à la Mahométane.",
+      "id": "EDL-36.13",
+      "indonesian": "BAB III. — Bahwa pemerintahan moderat lebih cocok bagi agama Kristen, dan pemerintahan despotik bagi agama Muhammad.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "La religion Chrétienne est éloignée du pur despotisme: c’est que la douceur étant si recommandée dans l’Évangile, elle s’oppose à la colere despotique avec laquelle le prince se feroit justice, & exerceroit ses cruautés.",
+      "french": "La religion Chrétienne est éloignée du pur despotisme: c’est que la douceur étant si recommandée dans l’Évangile, elle s’oppose à la colere despotique avec laquelle le prince se feroit justice, & exerceroit ses cruautés.",
+      "id": "EDL-36.14",
+      "indonesian": "Agama Kristen jauh dari despotisme murni, karena kelembutan yang begitu dianjurkan dalam Injil menentang kemarahan despotik yang dengannya pangeran akan menegakkan keadilan bagi dirinya sendiri dan menjalankan kekejamannya.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Cette religion défendant la pluralité des femmes, les princes y sont moins renfermés, moins séparés de leurs sujets, & par conséquent plus hommes; ils sont plus disposés à se faire des lois, & plus capables de sentir qu’ils ne peuvent pas tout.",
+      "french": "Cette religion défendant la pluralité des femmes, les princes y sont moins renfermés, moins séparés de leurs sujets, & par conséquent plus hommes; ils sont plus disposés à se faire des lois, & plus capables de sentir qu’ils ne peuvent pas tout.",
+      "id": "EDL-36.15",
+      "indonesian": "Karena agama ini melarang poligami, para pangeran di dalamnya kurang tertutup, kurang terpisah dari rakyat mereka, dan karena itu lebih manusiawi; mereka lebih bersedia membuat undang-undang bagi diri mereka dan lebih mampu merasakan bahwa mereka tidak dapat melakukan segala-galanya.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Pendant que les princes Mahométans donnent sans cesse la mort ou la reçoivent, la religion chez les Chrétiens rend les princes moins timides, & par conséquent moins cruels. Le prince compte sur ses sujets, & les sujets sur le prince. Chose admirable! la religion Chrétienne, qui ne semble avoir d’objet que la félicité de l’autre vie, fait encore notre bonheur dans celle-ci.",
+      "french": "Pendant que les princes Mahométans donnent sans cesse la mort ou la reçoivent, la religion chez les Chrétiens rend les princes moins timides, & par conséquent moins cruels. Le prince compte sur ses sujets, & les sujets sur le prince. Chose admirable! la religion Chrétienne, qui ne semble avoir d’objet que la félicité de l’autre vie, fait encore notre bonheur dans celle-ci.",
+      "id": "EDL-36.16",
+      "indonesian": "Sementara para pangeran Muslim terus-menerus membunuh atau dibunuh, agama di kalangan orang Kristen membuat para pangeran kurang penakut dan karena itu kurang kejam. Pangeran mengandalkan rakyatnya, dan rakyat mengandalkan pangeran. Sungguh mengagumkan! Agama Kristen, yang tampaknya hanya bertujuan kebahagiaan hidup sesudah mati, juga menghasilkan kebahagiaan kita dalam hidup ini.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "C’est la religion Chrétienne, qui, malgré la grandeur de l’empire & le vice du climat, a empêché le despotisme de s’établir en Éthiopie, & a porté au milieu de l’Afrique les mœurs de l’Europe & ses lois.",
+      "french": "C’est la religion Chrétienne, qui, malgré la grandeur de l’empire & le vice du climat, a empêché le despotisme de s’établir en Éthiopie, & a porté au milieu de l’Afrique les mœurs de l’Europe & ses lois.",
+      "id": "EDL-36.17",
+      "indonesian": "Agama Kristenlah yang, meskipun kekaisaran itu besar dan iklimnya buruk, telah mencegah despotisme tegak di Etiopia dan membawa tata krama serta undang-undang Eropa ke tengah Afrika.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Le prince héritier d’Éthiopie jouit d’une principauté, & donne aux autres sujets l’exemple de l’amour & de l’obéissance. Tout près de là, on voit le Mahométisme faire enfermer les enfans du roi de Sennar: à sa mort, le conseil les envoie égorger, en faveur de celui qui monte sur le trône. Note: Relation d’Éthiopie par le sieur Poncet, médecin, au quatrieme recueil des lettres édifiantes.",
+      "french": "Le prince héritier d’Éthiopie jouit d’une principauté, & donne aux autres sujets l’exemple de l’amour & de l’obéissance. Tout près de là, on voit le Mahométisme faire enfermer les enfans du roi de Sennar: à sa mort, le conseil les envoie égorger, en faveur de celui qui monte sur le trône. Note: Relation d’Éthiopie par le sieur Poncet, médecin, au quatrieme recueil des lettres édifiantes.",
+      "id": "EDL-36.18",
+      "indonesian": "Pangeran pewaris Etiopia menikmati suatu kepangeranan dan memberi teladan cinta serta ketaatan kepada rakyat lainnya. Tidak jauh dari sana, orang melihat Islam membuat anak-anak raja Sennar dikurung; ketika raja wafat, dewan mengirim mereka untuk disembelih demi orang yang naik takhta. Catatan: Relation d’Éthiopie oleh Tuan Poncet, dokter, dalam kumpulan keempat lettres édifiantes.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Que d’un côté l’on se mette devant les yeux les massacres continuels des rois & des chefs Grecs & Romains, & de l’autre la destruction des peuples & des villes par ces mêmes chefs; Thimur & Gengiskan, qui ont dévasté l’Asie; & nous verrons que nous devons au Christianisme, & dans le gouvernement un certain droit politique, & dans la guerre un certain droit des gens, que la nature humaine ne sauroit assez reconnoître.",
+      "french": "Que d’un côté l’on se mette devant les yeux les massacres continuels des rois & des chefs Grecs & Romains, & de l’autre la destruction des peuples & des villes par ces mêmes chefs; Thimur & Gengiskan, qui ont dévasté l’Asie; & nous verrons que nous devons au Christianisme, & dans le gouvernement un certain droit politique, & dans la guerre un certain droit des gens, que la nature humaine ne sauroit assez reconnoître.",
+      "id": "EDL-36.19",
+      "indonesian": "Bayangkanlah di satu pihak pembantaian terus-menerus atas raja-raja dan pemimpin Yunani serta Romawi, dan di pihak lain kehancuran bangsa-bangsa dan kota-kota oleh para pemimpin yang sama itu; Timur dan Jenghis Khan, yang telah memporakporandakan Asia; maka kita akan melihat bahwa kepada Kekristenan kita berutang, dalam pemerintahan suatu hukum politik tertentu dan dalam perang suatu hukum bangsa-bangsa tertentu, yang tidak akan pernah cukup diakui oleh kodrat manusia.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "C’est ce droit des gens qui fait que, parmi nous, la victoire laisse aux peuples vaincus ces grandes choses, la vie, la liberté, les lois, les biens, & toujours la religion, lorsqu’on ne s’aveugle pas soi-même.",
+      "french": "C’est ce droit des gens qui fait que, parmi nous, la victoire laisse aux peuples vaincus ces grandes choses, la vie, la liberté, les lois, les biens, & toujours la religion, lorsqu’on ne s’aveugle pas soi-même.",
+      "id": "EDL-36.20",
+      "indonesian": "Hukum bangsa-bangsa inilah yang membuat, di kalangan kita, kemenangan menyisakan bagi bangsa yang kalah hal-hal besar itu: nyawa, kebebasan, undang-undang, harta benda, dan selalu agama, apabila orang tidak membutakan dirinya sendiri.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "On peut dire que les peuples de l’Europe ne sont pas aujourd’hui plus désunis que ne l’étoient, dans l’empire Romain devenu despotique & militaire, les peuples & les armées, ou que ne l’étoient les armées entr’elles: d’un côté, les armées se faisoient la guerre; & de l’autre, on leur donnoit le pillage des villes, & le partage ou la confiscation des terres.",
+      "french": "On peut dire que les peuples de l’Europe ne sont pas aujourd’hui plus désunis que ne l’étoient, dans l’empire Romain devenu despotique & militaire, les peuples & les armées, ou que ne l’étoient les armées entr’elles: d’un côté, les armées se faisoient la guerre; & de l’autre, on leur donnoit le pillage des villes, & le partage ou la confiscation des terres.",
+      "id": "EDL-36.21",
+      "indonesian": "Dapat dikatakan bahwa bangsa-bangsa Eropa hari ini tidak lebih terpecah daripada bangsa-bangsa dan tentara-tentara dalam Kekaisaran Romawi yang telah menjadi despotik dan militer, atau daripada tentara-tentara itu satu terhadap yang lain: di satu pihak tentara-tentara berperang, dan di pihak lain kepada mereka diberikan penjarahan kota-kota serta pembagian atau penyitaan tanah.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE IV. — Conséquences du caractere de la religion Chrétienne, & de celui de la religion Mahométane.",
+      "french": "CHAPITRE IV. — Conséquences du caractere de la religion Chrétienne, & de celui de la religion Mahométane.",
+      "id": "EDL-36.22",
+      "indonesian": "BAB IV. — Akibat-akibat watak agama Kristen dan watak agama Muhammad.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Sur le caractere de la religion Chrétienne & celui de la Mahométane, on doit, sans autre examen, embrasser l’une & rejeter l’autre: car il nous est bien plus évident qu’une religion doit adoucir les mœurs des hommes, qu’il ne l’est qu’une religion soit vraie.",
+      "french": "Sur le caractere de la religion Chrétienne & celui de la Mahométane, on doit, sans autre examen, embrasser l’une & rejeter l’autre: car il nous est bien plus évident qu’une religion doit adoucir les mœurs des hommes, qu’il ne l’est qu’une religion soit vraie.",
+      "id": "EDL-36.23",
+      "indonesian": "Berdasarkan watak agama Kristen dan watak agama Muhammad, orang harus, tanpa pemeriksaan lain, memeluk yang satu dan menolak yang lain, karena jauh lebih jelas bagi kita bahwa suatu agama harus melembutkan tata krama manusia daripada jelas bahwa suatu agama itu benar.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "C’est un malheur pour la nature humaine, lorsque la religion est donnée par un conquérant. La religion Mahométane, qui ne parle que de glaive, agit encore sur les hommes avec cet esprit destructeur qui l’a fondée.",
+      "french": "C’est un malheur pour la nature humaine, lorsque la religion est donnée par un conquérant. La religion Mahométane, qui ne parle que de glaive, agit encore sur les hommes avec cet esprit destructeur qui l’a fondée.",
+      "id": "EDL-36.24",
+      "indonesian": "Merupakan kemalangan bagi kodrat manusia apabila agama diberikan oleh seorang penakluk. Agama Muhammad, yang hanya berbicara tentang pedang, masih bekerja atas manusia dengan semangat perusak yang telah mendirikannya.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "L’histoire de Sabbacon, un des rois pasteurs, est admirable. Le Dieu de Thebes lui apparut en songe, & lui ordonna de faire mourir tous les prêtres d’Égypte. Il jugea que les dieux n’avoient plus pour agréable qu’il régnât, puisqu’ils lui ordonnoient des choses si contraires à leur volonté ordinaire; & il se retira en Éthiopie. Note: Voyez Diodore, liv. II.",
+      "french": "L’histoire de Sabbacon, un des rois pasteurs, est admirable. Le Dieu de Thebes lui apparut en songe, & lui ordonna de faire mourir tous les prêtres d’Égypte. Il jugea que les dieux n’avoient plus pour agréable qu’il régnât, puisqu’ils lui ordonnoient des choses si contraires à leur volonté ordinaire; & il se retira en Éthiopie. Note: Voyez Diodore, liv. II.",
+      "id": "EDL-36.25",
+      "indonesian": "Kisah Sabbacon, salah seorang raja gembala, sungguh mengagumkan. Dewa Thebes menampakkan diri kepadanya dalam mimpi dan memerintahkannya membunuh semua imam Mesir. Ia menilai para dewa tidak lagi berkenan ia memerintah, karena mereka memerintahkannya melakukan hal-hal yang begitu bertentangan dengan kehendak mereka yang biasa, lalu ia mengundurkan diri ke Etiopia. Catatan: Lihat Diodorus, buku II.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE V. — Que la religion Catholique convient mieux à une monarchie, & que la Protestante s’accommode mieux d’une république.",
+      "french": "CHAPITRE V. — Que la religion Catholique convient mieux à une monarchie, & que la Protestante s’accommode mieux d’une république.",
+      "id": "EDL-36.26",
+      "indonesian": "BAB V. — Bahwa agama Katolik lebih cocok bagi monarki, dan agama Protestan lebih sesuai dengan republik.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Lorsqu’une religion naît & se forme dans un état, elle suit ordinairement le plan du gouvernement où elle est établie: car les hommes qui la reçoivent, & ceux qui la font recevoir, n’ont guere d’autres idées de police que celle de l’état dans lequel ils sont nés.",
+      "french": "Lorsqu’une religion naît & se forme dans un état, elle suit ordinairement le plan du gouvernement où elle est établie: car les hommes qui la reçoivent, & ceux qui la font recevoir, n’ont guere d’autres idées de police que celle de l’état dans lequel ils sont nés.",
+      "id": "EDL-36.27",
+      "indonesian": "Apabila suatu agama lahir dan terbentuk dalam suatu negara, ia biasanya mengikuti pola pemerintahan tempat ia ditegakkan, karena orang yang menerimanya dan orang yang membuatnya diterima hampir tidak mempunyai gagasan ketertiban selain gagasan negara tempat mereka dilahirkan.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Quand la religion Chrétienne souffrit, il y a deux siecles, ce malheureux partage qui la divisa en catholique & en protestante, les peuples du nord embrasserent la protestante, & ceux du midi garderent la catholique.",
+      "french": "Quand la religion Chrétienne souffrit, il y a deux siecles, ce malheureux partage qui la divisa en catholique & en protestante, les peuples du nord embrasserent la protestante, & ceux du midi garderent la catholique.",
+      "id": "EDL-36.28",
+      "indonesian": "Ketika agama Kristen, dua abad yang lalu, mengalami perpecahan malang yang membaginya menjadi Katolik dan Protestan, bangsa-bangsa utara memeluk yang Protestan dan bangsa-bangsa selatan mempertahankan yang Katolik.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "C’est que les peuples du nord ont & auront toujours un esprit d’indépendance & de liberté que n’ont pas les peuples du midi; & qu’une religion qui n’a point de chef visible, convient mieux à l’indépendance du climat, que celle qui en a un.",
+      "french": "C’est que les peuples du nord ont & auront toujours un esprit d’indépendance & de liberté que n’ont pas les peuples du midi; & qu’une religion qui n’a point de chef visible, convient mieux à l’indépendance du climat, que celle qui en a un.",
+      "id": "EDL-36.29",
+      "indonesian": "Sebab bangsa-bangsa utara mempunyai dan akan selalu mempunyai semangat kemerdekaan dan kebebasan yang tidak dimiliki bangsa-bangsa selatan, dan agama yang tidak mempunyai pemimpin yang tampak lebih cocok bagi kemerdekaan iklim itu daripada agama yang mempunyainya.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Dans les pays mêmes où la religion protestante s’établit, les révolutions se firent sur le plan de l’état politique. Luther ayant pour lui de grands princes, n’auroit guere pu leur faire goûter une autorité ecclésiastique qui n’auroit point eu de prééminence extérieure; & Calvin ayant pour lui des peuples qui vivoient dans des républiques, ou des bourgeois obscurcis dans des monarchies, pouvoit fort bien ne pas établir des prééminences & des dignités.",
+      "french": "Dans les pays mêmes où la religion protestante s’établit, les révolutions se firent sur le plan de l’état politique. Luther ayant pour lui de grands princes, n’auroit guere pu leur faire goûter une autorité ecclésiastique qui n’auroit point eu de prééminence extérieure; & Calvin ayant pour lui des peuples qui vivoient dans des républiques, ou des bourgeois obscurcis dans des monarchies, pouvoit fort bien ne pas établir des prééminences & des dignités.",
+      "id": "EDL-36.30",
+      "indonesian": "Di negeri-negeri tempat agama Protestan ditegakkan pun, revolusi-revolusi terjadi menurut pola negara politiknya. Luther, yang didukung para pangeran besar, hampir tidak dapat membuat mereka menyukai otoritas gerejawi yang tidak mempunyai keunggulan lahiriah; sedangkan Calvin, yang didukung bangsa-bangsa yang hidup dalam republik atau warga kota yang tersisih dalam monarki, dapat dengan mudah tidak menegakkan keunggulan dan martabat.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Chacune de ces deux religions pouvoit se croire la plus parfaite; la Calviniste se jugeant plus conforme à ce que Jesus-Christ avoit dit, & la Luthérienne à ce que les Apôtres avoient fait.",
+      "french": "Chacune de ces deux religions pouvoit se croire la plus parfaite; la Calviniste se jugeant plus conforme à ce que Jesus-Christ avoit dit, & la Luthérienne à ce que les Apôtres avoient fait.",
+      "id": "EDL-36.31",
+      "indonesian": "Masing-masing dari kedua agama ini dapat menganggap dirinya paling sempurna: yang Calvinis menilai dirinya lebih sesuai dengan apa yang dikatakan Yesus Kristus, dan yang Lutheran dengan apa yang dilakukan para Rasul.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE VI. — Autre paradoxe de Bayle.",
+      "french": "CHAPITRE VI. — Autre paradoxe de Bayle.",
+      "id": "EDL-36.32",
+      "indonesian": "BAB VI. — Paradoks Bayle yang lain.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "M. Bayle, après avoir insulté toutes les religions, flétrit la religion Chrétienne: il ose avancer que de véritables Chrétiens ne formeroient pas un état qui pût subsister. Pourquoi non? Ce seroient des citoyens infiniment éclairés sur leurs devoirs, & qui auroient un très-grand zele pour les remplir; ils sentiroient très-bien les droits de la défense naturelle; plus ils croiroient devoir à la religion, plus ils penseroient devoir à la patrie. Les principes du Christianisme bien gravés dans le cœur, seroient infiniment plus forts que ce faux honneur des monarchies, ces vertus humaines des républiques, & cette crainte servile des états despotiques.",
+      "french": "M. Bayle, après avoir insulté toutes les religions, flétrit la religion Chrétienne: il ose avancer que de véritables Chrétiens ne formeroient pas un état qui pût subsister. Pourquoi non? Ce seroient des citoyens infiniment éclairés sur leurs devoirs, & qui auroient un très-grand zele pour les remplir; ils sentiroient très-bien les droits de la défense naturelle; plus ils croiroient devoir à la religion, plus ils penseroient devoir à la patrie. Les principes du Christianisme bien gravés dans le cœur, seroient infiniment plus forts que ce faux honneur des monarchies, ces vertus humaines des républiques, & cette crainte servile des états despotiques.",
+      "id": "EDL-36.33",
+      "indonesian": "Tuan Bayle, sesudah menghina semua agama, mencela agama Kristen: ia berani mengemukakan bahwa orang Kristen sejati tidak akan membentuk negara yang dapat bertahan. Mengapa tidak? Mereka akan menjadi warga yang sangat tercerahkan tentang kewajiban mereka dan mempunyai semangat yang sangat besar untuk memenuhinya; mereka akan sangat merasakan hak pembelaan alami; semakin mereka merasa berutang kepada agama, semakin mereka berpikir berutang kepada tanah air. Prinsip-prinsip Kekristenan yang terukir baik di hati akan jauh lebih kuat daripada kehormatan palsu monarki, kebajikan manusiawi republik, dan rasa takut menghamba negara despotik.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Il est étonnant qu’on puisse imputer à ce grand homme d’avoir méconnu l’esprit de sa propre religion; qu’il n’ait pas su distinguer les ordres pour l’établissement du Christianisme d’avec le Christianisme même, ni les préceptes de l’évangile d’avec ses conseils. Lorsque le législateur, au lieu de donner des lois, a donné des conseils, c’est qu’il a vu que ses conseils, s’ils étoient ordonnés comme des lois, seroient contraires à l’esprit de ses lois.",
+      "french": "Il est étonnant qu’on puisse imputer à ce grand homme d’avoir méconnu l’esprit de sa propre religion; qu’il n’ait pas su distinguer les ordres pour l’établissement du Christianisme d’avec le Christianisme même, ni les préceptes de l’évangile d’avec ses conseils. Lorsque le législateur, au lieu de donner des lois, a donné des conseils, c’est qu’il a vu que ses conseils, s’ils étoient ordonnés comme des lois, seroient contraires à l’esprit de ses lois.",
+      "id": "EDL-36.34",
+      "indonesian": "Mengherankan bahwa orang dapat menuduh orang besar ini tidak mengenal semangat agamanya sendiri, tidak tahu membedakan perintah-perintah untuk menegakkan Kekristenan dari Kekristenan itu sendiri, maupun ajaran Injil dari nasihat-nasihatnya. Apabila pembuat undang-undang, alih-alih memberikan undang-undang, memberikan nasihat, itu karena ia melihat nasihat-nasihatnya, jika diperintahkan sebagai undang-undang, akan bertentangan dengan semangat undang-undangnya.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE VII. — Des lois de perfection dans la religion.",
+      "french": "CHAPITRE VII. — Des lois de perfection dans la religion.",
+      "id": "EDL-36.35",
+      "indonesian": "BAB VII. — Tentang undang-undang kesempurnaan dalam agama.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Les lois humaines faites pour parler à l’esprit, doivent donner des préceptes & point de conseils: la religion, faite pour parler au cœur, doit donner beaucoup de conseils, & peu de préceptes.",
+      "french": "Les lois humaines faites pour parler à l’esprit, doivent donner des préceptes & point de conseils: la religion, faite pour parler au cœur, doit donner beaucoup de conseils, & peu de préceptes.",
+      "id": "EDL-36.36",
+      "indonesian": "Undang-undang manusia, yang dibuat untuk berbicara kepada akal, harus memberikan ajaran dan bukan nasihat; agama, yang dibuat untuk berbicara kepada hati, harus memberikan banyak nasihat dan sedikit ajaran.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Quand, par exemple, elle donne des regles, non pas pour le bien, mais pour le meilleur; non pas pour ce qui est bon, mais pour ce qui est parfait; il est convenable que ce soient des conseils & non pas des lois: car la perfection ne regarde pas l’universalité des hommes ni des choses. De plus, si ce sont des lois, il en faudra une infinité d’autres pour faire observer les premieres. Le célibat fut un conseil du Christianisme: lorsqu’on en fit une loi pour un certain ordre de gens, il en fallut chaque jour de nouvelles pour réduire les hommes à l’observation de celle-ci. Le législateur se fatigua, il fatigua la société, pour faire exécuter aux hommes par précepte, ce que ceux qui aiment la perfection auroient exécuté comme conseil. Note: Voyez la bibliothèque des auteurs ecclésiastiques du sixieme siecle, tom. V. par M. Dupin.",
+      "french": "Quand, par exemple, elle donne des regles, non pas pour le bien, mais pour le meilleur; non pas pour ce qui est bon, mais pour ce qui est parfait; il est convenable que ce soient des conseils & non pas des lois: car la perfection ne regarde pas l’universalité des hommes ni des choses. De plus, si ce sont des lois, il en faudra une infinité d’autres pour faire observer les premieres. Le célibat fut un conseil du Christianisme: lorsqu’on en fit une loi pour un certain ordre de gens, il en fallut chaque jour de nouvelles pour réduire les hommes à l’observation de celle-ci. Le législateur se fatigua, il fatigua la société, pour faire exécuter aux hommes par précepte, ce que ceux qui aiment la perfection auroient exécuté comme conseil. Note: Voyez la bibliothèque des auteurs ecclésiastiques du sixieme siecle, tom. V. par M. Dupin.",
+      "id": "EDL-36.37",
+      "indonesian": "Apabila, misalnya, agama memberikan aturan bukan untuk yang baik melainkan untuk yang lebih baik, bukan untuk yang baik melainkan untuk yang sempurna, pantaslah aturan itu berupa nasihat dan bukan undang-undang, karena kesempurnaan tidak menyangkut seluruh manusia maupun seluruh hal. Lagi pula, jika aturan itu undang-undang, akan diperlukan undang-undang lain yang tak terhingga banyaknya untuk membuat yang pertama ditaati. Selibat adalah nasihat Kekristenan; ketika orang menjadikannya undang-undang bagi golongan tertentu, setiap hari diperlukan undang-undang baru untuk memaksa manusia menaatinya. Pembuat undang-undang melelahkan dirinya dan melelahkan masyarakat untuk membuat manusia melaksanakan dengan ajaran apa yang oleh pencinta kesempurnaan akan dilaksanakan sebagai nasihat. Catatan: Lihat bibliothèque des auteurs ecclésiastiques du sixieme siecle, jilid V, oleh Tuan Dupin.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE VIII. — De l’accord des lois de la morale avec celles de la religion.",
+      "french": "CHAPITRE VIII. — De l’accord des lois de la morale avec celles de la religion.",
+      "id": "EDL-36.38",
+      "indonesian": "BAB VIII. — Tentang kesesuaian undang-undang moral dengan undang-undang agama.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Dans un pays où l’on a le malheur d’avoir une religion que Dieu n’a pas donnée, il est toujours nécessaire qu’elle s’accorde avec la morale; parce que la religion, même fausse, est le meilleur garant que les hommes puissent avoir de la probité des hommes.",
+      "french": "Dans un pays où l’on a le malheur d’avoir une religion que Dieu n’a pas donnée, il est toujours nécessaire qu’elle s’accorde avec la morale; parce que la religion, même fausse, est le meilleur garant que les hommes puissent avoir de la probité des hommes.",
+      "id": "EDL-36.39",
+      "indonesian": "Di negeri yang malang mempunyai agama yang tidak diberikan Tuhan, selalu perlu agama itu sesuai dengan moral, karena agama, bahkan yang salah, adalah jaminan terbaik yang dapat dimiliki manusia atas kejujuran manusia.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Les points principaux de la religion de ceux de Pégu sont de ne point tuer, de ne point voler, d’éviter l’impudicité, de ne faire aucun déplaisir à son prochain, de lui faire au contraire tout le bien qu’on peut. Avec cela ils croient qu’on se sauvera dans quelque religion que ce soit; ce qui fait que ces peuples, quoique fiers & pauvres, ont de la douceur & de la compassion pour les malheureux. Note: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, tom. III. part. I. pag. 63.",
+      "french": "Les points principaux de la religion de ceux de Pégu sont de ne point tuer, de ne point voler, d’éviter l’impudicité, de ne faire aucun déplaisir à son prochain, de lui faire au contraire tout le bien qu’on peut. Avec cela ils croient qu’on se sauvera dans quelque religion que ce soit; ce qui fait que ces peuples, quoique fiers & pauvres, ont de la douceur & de la compassion pour les malheureux. Note: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, tom. III. part. I. pag. 63.",
+      "id": "EDL-36.40",
+      "indonesian": "Pokok-pokok utama agama orang Pegu ialah tidak membunuh, tidak mencuri, menghindari ketidaksenonohan, tidak menyusahkan sesama, sebaliknya berbuat segala kebaikan yang dapat dilakukan kepadanya. Dengan itu mereka percaya orang akan selamat dalam agama apa pun; hal itu membuat bangsa-bangsa ini, sekalipun bangga dan miskin, mempunyai kelembutan dan belas kasihan kepada orang yang malang. Catatan: Recueil des voyages qui ont servi à l’établissement de la compagnie des Indes, jilid III, bagian I, hlm. 63.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE IX. — Des Esséens.",
+      "french": "CHAPITRE IX. — Des Esséens.",
+      "id": "EDL-36.41",
+      "indonesian": "BAB IX. — Tentang orang Eseni.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Les Esséens faisoient vœu d’observer la justice envers les hommes, de ne faire de mal à personne, même pour obéir, de haïr les injustes, de garder la foi à tout le monde, de commander avec modestie, de prendre toujours le parti de la vérité, de fuir tout gain illicite. Note: Histoire des Juifs, par Prideaux.",
+      "french": "Les Esséens faisoient vœu d’observer la justice envers les hommes, de ne faire de mal à personne, même pour obéir, de haïr les injustes, de garder la foi à tout le monde, de commander avec modestie, de prendre toujours le parti de la vérité, de fuir tout gain illicite. Note: Histoire des Juifs, par Prideaux.",
+      "id": "EDL-36.42",
+      "indonesian": "Orang Eseni bernazar menjaga keadilan terhadap manusia, tidak berbuat jahat kepada siapa pun, bahkan demi ketaatan, membenci orang yang tidak adil, menjaga kesetiaan kepada semua orang, memerintah dengan kesederhanaan, selalu berpihak kepada kebenaran, dan menjauhi segala keuntungan yang haram. Catatan: Histoire des Juifs, oleh Prideaux.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE X. — De la secte Stoïque.",
+      "french": "CHAPITRE X. — De la secte Stoïque.",
+      "id": "EDL-36.43",
+      "indonesian": "BAB X. — Tentang mazhab Stoa.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Les diverses sectes de philosophie chez les anciens pouvoient être considérées comme des especes de religion. Il n’y en a jamais eu dont les principes fussent plus dignes de l’homme, & plus propres à former des gens de bien, que celle des Stoïciens; & si je pouvois un moment cesser de penser que je suis Chrétien, je ne pourrois m’empêcher de mettre la destruction de la secte de Zénon au nombre des malheurs du genre humain.",
+      "french": "Les diverses sectes de philosophie chez les anciens pouvoient être considérées comme des especes de religion. Il n’y en a jamais eu dont les principes fussent plus dignes de l’homme, & plus propres à former des gens de bien, que celle des Stoïciens; & si je pouvois un moment cesser de penser que je suis Chrétien, je ne pourrois m’empêcher de mettre la destruction de la secte de Zénon au nombre des malheurs du genre humain.",
+      "id": "EDL-36.44",
+      "indonesian": "Berbagai mazhab filsafat di kalangan orang kuno dapat dianggap sebagai semacam agama. Tidak pernah ada mazhab yang prinsip-prinsipnya lebih layak bagi manusia dan lebih mampu membentuk orang baik daripada mazhab Stoa; dan jika sesaat saya dapat berhenti berpikir bahwa saya orang Kristen, saya tidak dapat menahan diri untuk memasukkan kehancuran mazhab Zeno ke dalam bilangan kemalangan umat manusia.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Elle n’outroit que les choses dans lesquelles il y a de la grandeur, le mépris des plaisirs & de la douleur.",
+      "french": "Elle n’outroit que les choses dans lesquelles il y a de la grandeur, le mépris des plaisirs & de la douleur.",
+      "id": "EDL-36.45",
+      "indonesian": "Mazhab itu hanya melebih-lebihkan hal-hal yang mengandung kebesaran, yakni penghinaan terhadap kenikmatan dan rasa sakit.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Elle seule savoit faire les citoyens; elle seule faisoit les grands hommes; elle seule faisoit les grands empereurs.",
+      "french": "Elle seule savoit faire les citoyens; elle seule faisoit les grands hommes; elle seule faisoit les grands empereurs.",
+      "id": "EDL-36.46",
+      "indonesian": "Hanya mazhab itulah yang tahu membentuk warga; hanya ia yang membentuk orang-orang besar; hanya ia yang membentuk kaisar-kaisar besar.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Faites pour un moment abstraction des vérités révélées; cherchez dans toute la nature, & vous n’y trouverez pas de plus grand objet que les Antonins. Julien même, Julien, (un suffrage ainsi arraché ne me rendra point complice de son apostasie) non, il n’y a point eu après lui de prince plus digne de gouverner les hommes.",
+      "french": "Faites pour un moment abstraction des vérités révélées; cherchez dans toute la nature, & vous n’y trouverez pas de plus grand objet que les Antonins. Julien même, Julien, (un suffrage ainsi arraché ne me rendra point complice de son apostasie) non, il n’y a point eu après lui de prince plus digne de gouverner les hommes.",
+      "id": "EDL-36.47",
+      "indonesian": "Abaikanlah sesaat kebenaran-kebenaran yang diwahyukan; carilah di seluruh alam, dan Anda tidak akan menemukan objek yang lebih besar daripada para Antoninus. Bahkan Yulianus, Yulianus — suara yang direnggut demikian tidak akan membuat saya ikut serta dalam kemurtadannya — tidak, sesudah dia tidak ada pangeran yang lebih layak memerintah manusia.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Pendant que les Stoïciens regardoient comme une chose vaine les richesses, les grandeurs humaines, la douleur, les chagrins, les plaisirs, ils n’étoient occupés qu’à travailler au bonheur des hommes, à exercer les devoirs de la société: il sembloit qu’ils regardassent cet esprit sacré qu’ils croyoient être en eux-mêmes, comme une espece de providence favorable qui veilloit sur le genre humain.",
+      "french": "Pendant que les Stoïciens regardoient comme une chose vaine les richesses, les grandeurs humaines, la douleur, les chagrins, les plaisirs, ils n’étoient occupés qu’à travailler au bonheur des hommes, à exercer les devoirs de la société: il sembloit qu’ils regardassent cet esprit sacré qu’ils croyoient être en eux-mêmes, comme une espece de providence favorable qui veilloit sur le genre humain.",
+      "id": "EDL-36.48",
+      "indonesian": "Sementara kaum Stoa memandang kekayaan, kebesaran manusia, rasa sakit, kesedihan, dan kenikmatan sebagai hal yang sia-sia, mereka hanya sibuk bekerja demi kebahagiaan manusia dan menjalankan kewajiban masyarakat; tampaknya mereka memandang roh suci yang mereka yakini ada dalam diri mereka sebagai semacam penyelenggaraan ilahi yang berkenan dan menjaga umat manusia.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Nés pour la société, ils croyoient tous que leur destin étoit de travailler pour elle: d’autant moins à charge, que leurs récompenses étoient toutes dans eux-mêmes; qu’heureux par leur philosophie seule, il sembloit que le seul bonheur des autres pût augmenter le leur.",
+      "french": "Nés pour la société, ils croyoient tous que leur destin étoit de travailler pour elle: d’autant moins à charge, que leurs récompenses étoient toutes dans eux-mêmes; qu’heureux par leur philosophie seule, il sembloit que le seul bonheur des autres pût augmenter le leur.",
+      "id": "EDL-36.49",
+      "indonesian": "Lahir untuk masyarakat, mereka semua percaya takdir mereka ialah bekerja untuknya, dan hal itu semakin tidak memberatkan karena ganjaran mereka seluruhnya ada dalam diri mereka sendiri; bahagia hanya oleh filsafat mereka, tampaknya hanya kebahagiaan orang lain yang dapat menambah kebahagiaan mereka.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE XI. — De la contemplation.",
+      "french": "CHAPITRE XI. — De la contemplation.",
+      "id": "EDL-36.50",
+      "indonesian": "BAB XI. — Tentang kontemplasi.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Les hommes étant faits pour se conserver, pour se nourrir, pour se vêtir, & faire toutes les actions de la société, la religion ne doit pas leur donner une vie trop contemplative. Note: C’est l’inconvénient de la doctrine de Foë & de Laockium.",
+      "french": "Les hommes étant faits pour se conserver, pour se nourrir, pour se vêtir, & faire toutes les actions de la société, la religion ne doit pas leur donner une vie trop contemplative. Note: C’est l’inconvénient de la doctrine de Foë & de Laockium.",
+      "id": "EDL-36.51",
+      "indonesian": "Karena manusia dibuat untuk mempertahankan diri, memberi makan diri, berpakaian, dan melakukan segala tindakan masyarakat, agama tidak boleh memberi mereka hidup yang terlalu kontemplatif. Catatan: Itulah kelemahan ajaran Foë dan Laockium.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Les Mahométans deviennent spéculatifs par habitude; ils prient cinq fois le jour, & chaque fois il faut qu’ils fassent un acte par lequel ils jettent derriere leur dos tout ce qui appartient à ce monde: cela les forme à la spéculation. Ajoutez à cela cette indifférence pour toutes choses, que donne le dogme d’un destin rigide.",
+      "french": "Les Mahométans deviennent spéculatifs par habitude; ils prient cinq fois le jour, & chaque fois il faut qu’ils fassent un acte par lequel ils jettent derriere leur dos tout ce qui appartient à ce monde: cela les forme à la spéculation. Ajoutez à cela cette indifférence pour toutes choses, que donne le dogme d’un destin rigide.",
+      "id": "EDL-36.52",
+      "indonesian": "Orang Muslim menjadi spekulatif karena kebiasaan; mereka salat lima kali sehari, dan setiap kali mereka harus melakukan tindakan yang dengannya mereka melemparkan ke belakang punggung mereka segala yang termasuk dunia ini; hal itu membentuk mereka untuk berspekulasi. Tambahkanlah pada itu ketidakpedulian terhadap segala hal yang diberikan oleh dogma takdir yang kaku.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Si d’ailleurs d’autres causes concourent à leur inspirer le détachement, comme si la dureté du gouvernement, si les lois concernant la propriété des terres, donnent un esprit précaire; tout est perdu.",
+      "french": "Si d’ailleurs d’autres causes concourent à leur inspirer le détachement, comme si la dureté du gouvernement, si les lois concernant la propriété des terres, donnent un esprit précaire; tout est perdu.",
+      "id": "EDL-36.53",
+      "indonesian": "Jika selain itu sebab-sebab lain ikut mengilhami mereka untuk melepaskan diri, misalnya kekerasan pemerintahan atau undang-undang tentang kepemilikan tanah memberi semangat yang rapuh, semuanya hilang.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "La religion des Guebres rendit autrefois le royaume de Perse florissant; elle corrigea les mauvais effets du despotisme: la religion Mahométane détruit aujourd’hui ce même empire.",
+      "french": "La religion des Guebres rendit autrefois le royaume de Perse florissant; elle corrigea les mauvais effets du despotisme: la religion Mahométane détruit aujourd’hui ce même empire.",
+      "id": "EDL-36.54",
+      "indonesian": "Agama orang Guebre dahulu membuat Kerajaan Persia makmur; ia memperbaiki akibat-akibat buruk despotisme; agama Muhammad hari ini menghancurkan kekaisaran yang sama itu.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE XII. — Des pénitences.",
+      "french": "CHAPITRE XII. — Des pénitences.",
+      "id": "EDL-36.55",
+      "indonesian": "BAB XII. — Tentang penitensi.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Il est bon que les pénitences soient jointes avec l’idée de travail, non avec l’idée d’oisiveté; avec l’idée du bien, non avec l’idée de l’extraordinaire; avec l’idée de frugalité, non avec l’idée d’avarice.",
+      "french": "Il est bon que les pénitences soient jointes avec l’idée de travail, non avec l’idée d’oisiveté; avec l’idée du bien, non avec l’idée de l’extraordinaire; avec l’idée de frugalité, non avec l’idée d’avarice.",
+      "id": "EDL-36.56",
+      "indonesian": "Baiklah penitensi digabungkan dengan gagasan kerja, bukan gagasan kemalasan; dengan gagasan kebaikan, bukan gagasan yang luar biasa; dengan gagasan kesederhanaan, bukan gagasan ketamakan.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Des crimes inexpiables.",
+      "french": "CHAPITRE XIII. — Des crimes inexpiables.",
+      "id": "EDL-36.57",
+      "indonesian": "BAB XIII. — Tentang kejahatan yang tidak dapat ditebus.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "Il paroît, par un passage des livres des pontifes rapporté par Cicéron, qu’il y avoit chez les Romains des crimes inexpiables; & c’est là-dessus que Zozyme fonde le récit si propre à envenimer les motifs de la conversion de Constantin, & Julien cette raillerie amere qu’il fait de cette même conversion dans ses Césars. Notes: Liv. II. des lois. Sacrum commissum, quod neque expiari poterit, impiè commissum est; quod expiari poterit publici facet, dotes expiante.",
+      "french": "Il paroît, par un passage des livres des pontifes rapporté par Cicéron, qu’il y avoit chez les Romains des crimes inexpiables; & c’est là-dessus que Zozyme fonde le récit si propre à envenimer les motifs de la conversion de Constantin, & Julien cette raillerie amere qu’il fait de cette même conversion dans ses Césars. Notes: Liv. II. des lois. Sacrum commissum, quod neque expiari poterit, impiè commissum est; quod expiari poterit publici facet, dotes expiante.",
+      "id": "EDL-36.58",
+      "indonesian": "Tampak, dari suatu kutipan kitab-kitab para pontif yang dilaporkan Cicero, bahwa di kalangan orang Romawi ada kejahatan yang tidak dapat ditebus; dan di atas itulah Zosimus mendasarkan kisah yang begitu cocok untuk meracuni motif pertobatan Konstantinus, dan Yulianus ejekan pahit yang ia buat atas pertobatan yang sama dalam Césars-nya. Catatan: Buku II tentang undang-undang. Sacrum commissum, quod neque expiari poterit, impiè commissum est; quod expiari poterit publici facet, dotes expiante.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    },
+    {
+      "english": "La religion païenne qui ne défendoit que quelques crimes grossiers, qui arrêtoit la main & abandonnoit le cœur, pouvoit avoir des crimes inexpiables: Mais une religion qui enveloppe toutes les passions; qui n’est pas plus jalouse des actions que des désirs & des pensées; qui ne nous tient point attachés par quelques chaînes, mais par un nombre innombrable de fils; qui laisse derriere elle la justice humaine, & commence une autre justice; qui est faite pour mener sans cesse du repentir à l’amour, & de l’amour au repentir; qui met entre le juge & le criminel un grand médiateur, entre le juste & le médiateur un grand juge; une telle religion ne doit point avoir de crimes inexpiables. Mais quoiqu’elle donne des craintes & des espérance à tous, elle fait assez sentir que, s’il n’y a point de crime qui par sa nature soit inexpiable, toute une vie peut l’être; qu’il seroit très-dangereux de tourmenter sans cesse la miséricorde par de nouveaux crimes & de nouvelles expiations; qu’inquiets sur les anciennes dettes, jamais quittes envers le Seigneur, nous devons craindre d’en contracter de nouvelles, de combler la mesure, & d’aller jusqu’au terme où la bonté paternelle finit.",
+      "french": "La religion païenne qui ne défendoit que quelques crimes grossiers, qui arrêtoit la main & abandonnoit le cœur, pouvoit avoir des crimes inexpiables: Mais une religion qui enveloppe toutes les passions; qui n’est pas plus jalouse des actions que des désirs & des pensées; qui ne nous tient point attachés par quelques chaînes, mais par un nombre innombrable de fils; qui laisse derriere elle la justice humaine, & commence une autre justice; qui est faite pour mener sans cesse du repentir à l’amour, & de l’amour au repentir; qui met entre le juge & le criminel un grand médiateur, entre le juste & le médiateur un grand juge; une telle religion ne doit point avoir de crimes inexpiables. Mais quoiqu’elle donne des craintes & des espérance à tous, elle fait assez sentir que, s’il n’y a point de crime qui par sa nature soit inexpiable, toute une vie peut l’être; qu’il seroit très-dangereux de tourmenter sans cesse la miséricorde par de nouveaux crimes & de nouvelles expiations; qu’inquiets sur les anciennes dettes, jamais quittes envers le Seigneur, nous devons craindre d’en contracter de nouvelles, de combler la mesure, & d’aller jusqu’au terme où la bonté paternelle finit.",
+      "id": "EDL-36.59",
+      "indonesian": "Agama pagan, yang hanya melarang beberapa kejahatan kasar, yang menghentikan tangan dan membiarkan hati, dapat mempunyai kejahatan yang tidak dapat ditebus. Tetapi agama yang meliputi semua nafsu; yang tidak lebih cemburu terhadap perbuatan daripada terhadap keinginan dan pikiran; yang mengikat kita bukan dengan beberapa rantai melainkan dengan benang yang tak terhitung banyaknya; yang meninggalkan keadilan manusia di belakangnya dan memulai keadilan lain; yang dibuat untuk terus-menerus membawa dari penyesalan kepada cinta dan dari cinta kepada penyesalan; yang menempatkan antara hakim dan penjahat seorang perantara besar, antara orang benar dan perantara itu seorang hakim besar; agama semacam itu tidak boleh mempunyai kejahatan yang tidak dapat ditebus. Namun sekalipun ia memberi rasa takut dan harapan kepada semua orang, ia cukup membuat kita merasakan bahwa jika tidak ada kejahatan yang menurut kodratnya tidak dapat ditebus, seluruh hidup dapat menjadi demikian; bahwa sangat berbahaya terus-menerus menyiksa belas kasihan dengan kejahatan baru dan penebusan baru; bahwa gelisah atas utang lama, tidak pernah lunas terhadap Tuhan, kita harus takut membuat utang baru, memenuhi takaran, dan sampai pada batas tempat kebaikan kebapakan berakhir.",
+      "section": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-36.01",
+    "last_paragraph_id": "EDL-36.59",
+    "sections": [
+      "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)"
+    ]
+  },
+  "reflection_questions": [
+    "Di mana batas penilaian politik Montesquieu atas agama berhenti dan prasangka abad ke-18 mulai, terutama tentang Islam?",
+    "Apakah argumen kejahatan yang lebih kecil cukup membela agama dari kritik Bayle, atau hanya menuntut perbandingan yang adil?",
+    "Nasihat kesempurnaan apa dalam hidup Anda yang rusak bila dijadikan aturan paksa bagi semua orang?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-36",
+  "sort_order": 36,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3 (Montesquieu Esprit des Lois 1777 Garnier 3.djvu), Livre XXIV",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3 (Montesquieu Esprit des Lois 1777 Garnier 3.djvu), Livre XXIV",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Paruh pertama Buku XXIV meletakkan metode dan tesis paling tajam Montesquieu tentang agama. Metodenya dinyatakan di Bab I: ia bukan teolog melainkan penulis politik, sehingga agama dinilai dari kebaikan yang dihasilkan dalam keadaan sipil, bukan dari kebenaran wahyunya; agama yang benar pun, katanya, tidak dibuat mengalah kepada politik melainkan disatukan dengannya sesudah keduanya dikenal. Dengan kacamata itu ia membantah Bayle dua kali: ateisme tidak lebih aman daripada agama buruk karena agama mengekang pangeran maupun rakyat, dan orang Kristen sejati justru dapat membentuk negara yang kuat karena kewajiban kepada agama memperkuat kewajiban kepada tanah air. Namun penilaian sipil yang sama menghasilkan generalisasi yang harus dibaca kritis: agama Kristen dikaitkan dengan kelembutan Injil, monogami, dan pemerintahan moderat, sedangkan Islam digambarkan hanya berbicara tentang pedang dan cocok dengan despotisme, Katolik dengan monarki dan Protestan dengan republik menurut iklim utara-selatan. Pembaca perlu membedakan pengamatan sosiologis yang tajam — misalnya agama mengikuti pola pemerintahan tempat ia lahir, dan nasihat kesempurnaan yang dijadikan undang-undang melahirkan undang-undang baru tanpa akhir seperti pada selibat — dari stereotip abad ke-18 yang tidak adil terhadap Islam dan menyederhanakan Kekristenan maupun Protestanisme. Bab-bab penutup paruh ini memperluas horizon secara lebih adil: moral orang Pegu, nazar orang Eseni, dan kebajikan Stoa dipuji sebagai pembentuk warga, kontemplasi berlebihan dikritik karena manusia dibuat untuk bekerja dalam masyarakat, penitensi diarahkan kepada kerja dan kesederhanaan, dan agama yang meliputi hati nurani dinyatakan tidak mengenal kejahatan yang mutlak tidak dapat ditebus, sekalipun seluruh hidup dapat menjadi demikian. Jadi unit ini sekaligus undangan menilai agama dari buah sipilnya dan peringatan agar penilaian itu tidak berubah menjadi prasangka terhadap pemeluk agama mana pun.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "je ne suis point théologien, mais écrivain politique",
+        "explanation": "Frasa Bab I ini kunci seluruh Buku XXIV–XXV. Montesquieu membatasi klaimnya pada tatanan politik: yang diuji adalah akibat agama bagi undang-undang, tata krama, dan kebahagiaan dunia ini. Batasan itu jujur, tetapi juga licin, karena penilaian sipilnya kemudian terdengar seperti penilaian atas agama itu sendiri. Pembaca yang adil memegang batas ini: kesimpulan Montesquieu tentang Islam atau Kristen adalah kesimpulan politikus Pencerahan, bukan fatwa dan bukan teologi, dan harus diuji dengan sejarah serta suara pemeluknya sendiri."
+      },
+      {
+        "arabic_phrase": "quel est le moindre mal, que l’on abuse quelquefois de la religion, ou qu’il n’y en ait point du tout parmi les hommes",
+        "explanation": "Pertanyaan Bab II membalik paradoks Bayle. Montesquieu tidak menyangkal agama disalahgunakan; ia menuntut perbandingan yang adil antara kejahatan penyalahgunaan dan kejahatan ketiadaan kekang. Argumennya kuat melawan daftar kejahatan sepihak, tetapi lemah bila dipakai membenarkan penyalahgunaan apa pun: kejahatan yang lebih kecil tetap kejahatan. Syarah yang adil membaca frasa ini sebagai tuntutan menimbang dua sisi, bukan izin menoleransi penindasan atas nama agama."
+      },
+      {
+        "arabic_phrase": "la religion Chrétienne, qui ne semble avoir d’objet que la félicité de l’autre vie, fait encore notre bonheur dans celle-ci",
+        "explanation": "Kalimat terkenal Bab III ini merangkum kekaguman Montesquieu pada akibat duniawi Kekristenan: kelembutan, kepercayaan pangeran-rakyat, dan hukum bangsa-bangsa yang menyisakan nyawa serta agama bangsa kalah. Kekaguman itu perlu dibaca bersama sejarah kekerasan Kristen yang ia sendiri singgung di tempat lain, termasuk Inkuisisi pada Buku XXV. Frasa ini bukti metode sipilnya, bukan bukti keunggulan teologis yang diputuskan proyek ini."
+      },
+      {
+        "arabic_phrase": "La religion Mahométane, qui ne parle que de glaive",
+        "explanation": "Frasa Bab IV ini contoh paling jelas generalisasi tidak adil dalam unit ini. Montesquieu menyimpulkan watak Islam dari penaklukan dan mengabaikan ajaran, hukum, serta sejarah panjang masyarakat Muslim yang tidak despotik, padahal di Bab XVII buku yang sama ia mengutip aturan Al-Qur’an tentang memaafkan darah sebagai sarana pendamaian. Pembaca wajib menandai frasa ini sebagai prasangka abad ke-18 yang disajikan apa adanya untuk dikritik, bukan diterima sebagai gambaran Islam."
+      },
+      {
+        "arabic_phrase": "Les lois humaines faites pour parler à l’esprit, doivent donner des préceptes & point de conseils: la religion, faite pour parler au cœur, doit donner beaucoup de conseils, & peu de préceptes",
+        "explanation": "Bab VII memberi pembedaan yang masih berguna: undang-undang mengatur perbuatan lahiriah dengan ajaran yang dapat dipaksakan, agama membentuk hati dengan nasihat menuju kesempurnaan. Ketika nasihat dijadikan undang-undang bagi semua orang, seperti selibat, lahir kebutuhan undang-undang tambahan tanpa akhir. Pembedaan ini melindungi dua hal sekaligus: kebebasan hati nurani dari pemaksaan negara dan kesungguhan agama dari penurunan menjadi peraturan administratif."
+      },
+      {
+        "arabic_phrase": "une telle religion ne doit point avoir de crimes inexpiables",
+        "explanation": "Bab XIII menutup paruh pertama dengan gagasan belas kasihan yang terstruktur: agama yang menjangkau keinginan dan pikiran, bukan hanya tangan, tidak menutup pintu penebusan bagi kejahatan tertentu, sekalipun hidup yang terus-menerus menyiksa belas kasihan dapat menjadi tidak tertolong. Ini koreksi penting terhadap gambaran agama sebagai mesin hukuman; pada saat yang sama Montesquieu menolak rasa aman palsu, karena harapan dan rasa takut diberikan bersama-sama."
+      }
+    ],
+    "benefits": [
+      "Membedakan penilaian politik atas akibat sipil agama dari penilaian teologis atas kebenarannya.",
+      "Menimbang penyalahgunaan agama dan ketiadaan agama secara adil tanpa membenarkan penindasan.",
+      "Mengenali generalisasi Montesquieu tentang Islam dan Kristen sebagai pandangan abad ke-18 yang perlu dikritik.",
+      "Memahami kaitan agama dengan bentuk pemerintahan dan iklim tanpa menjadikannya hukum mutlak.",
+      "Membedakan nasihat kesempurnaan agama dari undang-undang yang dapat dipaksakan negara.",
+      "Menghargai teladan moral lintas tradisi: Pegu, Eseni, dan Stoa sebagai pembentuk warga.",
+      "Menjaga pintu penebusan dan belas kasihan sambil menolak rasa aman palsu dalam beragama."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini latihan membaca teks klasik yang memuji dan menyinggung sekaligus. Ambil satu klaim Montesquieu — misalnya agama mengikuti pola pemerintahan, atau nasihat yang dijadikan undang-undang melahirkan aturan tanpa akhir — lalu uji dengan contoh sekolah, organisasi, atau negara masa kini. Sebaliknya, tandai klaim tentang Islam yang hanya berbicara tentang pedang dan bandingkan dengan bukti dari sumber Muslim sendiri serta sejarah yang lebih luas; jangan menelan stereotip karena ditulis filsuf terkenal, dan jangan pula membuang seluruh buku karena satu prasangka. Latihan adilnya: tuliskan penilaian sipil yang dapat dipertahankan, bukti yang mendukungnya, dan keberatan terkuat dari pihak yang dinilai. Itulah cara membaca kritis yang menghormati semua agama."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah menganggap Montesquieu menilai kebenaran agama; ia sendiri menyatakan diri penulis politik dan membatasi diri pada kebaikan sipil, sekalipun bahasanya kadang melampaui batas itu. Kekeliruan kedua ialah menerima gambaran Islam sebagai agama pedang dan despotisme sebagai fakta; itu generalisasi abad ke-18 yang bertentangan dengan bukti sejarah dan bahkan dengan kutipan Montesquieu sendiri tentang pendamaian dalam Al-Qur’an pada paruh kedua buku ini. Kekeliruan ketiga ialah membaca pujian kepada Kekristenan, Katolik, atau Protestan sebagai vonis proyek ini; semuanya disajikan apa adanya untuk ditelaah adil. Kekeliruan keempat ialah menyamakan nasihat kesempurnaan dengan undang-undang negara; Bab VII justru memperingatkan pemaksaan nasihat melahirkan aturan tanpa akhir. Terakhir, kontemplasi dan penitensi tidak ditolak seluruhnya, melainkan diarahkan kembali kepada kerja, masyarakat, dan kesederhanaan.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XXIV (edisi Garnier, Londres, 1777, tome 3), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), Pemberitahuan Pengarang dan Prakata"
+    ]
+  },
+  "title_id": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)",
+  "title_original": "De l'esprit des lois — Livre XXIV. Des Lois, dans le rapport qu’elles ont avec la religion établie dans chaque pays, considérée dans ses pratiques & en elle-même (Chapitre premier–XIII)",
+  "toc_label": "Unit 36 — Buku XXIV. Tentang undang-undang dalam hubungannya dengan agama yang mapan di setiap negeri, ditinjau dalam praktik-praktiknya dan pada dirinya sendiri (Bab I–XIII)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XXIV Bab I–XIII, paruh pertama dari 26 bab Buku XXIV (tome 3, halaman djvu 153–190, tercetak hlm. 123–160 untuk seluruh Buku XXIV) diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 3, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan pada daftar isi tome 3 serta awal Buku XXIV, XXV, dan XXVI dengan halaman Wikisource: 59 blok (1 judul buku, 13 judul bab, 45 paragraf), 2905 kata Prancis terkirim = kata sumber rentang bab unit ini termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan dan aparat halaman/kepala halaman dibuang; ejaan abad ke-18 dipertahankan (ténebres, abymes, étoient, connoître, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (2397 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Penilaian Montesquieu atas agama dan bangsa lain disajikan apa adanya dan adil sebagai pandangan politik abad ke-18, bukan vonis teologi proyek atau fatwa. kolasi visual penuh faksimile Garnier 1777, varian cetakan pertama 1748, dan bacaan ragu divers/diverses, Mr/M. Bayle, serta qu’on/qu’ont produit adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: je ne suis point théologien, mais écrivain politique: Substring persis Bab I; batas metode Montesquieu. [terverifikasi]; La religion Mahométane, qui ne parle que de glaive: Substring persis Bab IV; generalisasi yang wajib dibaca kritis dan adil, bukan diterima. [terverifikasi]; une telle religion ne doit point avoir de crimes inexpiables: Substring persis Bab XIII; penutup paruh pertama. [terverifikasi]; Kutipan Bayle, Diodorus, Prideaux, dan laporan perjalanan dalam Bab II–XI: Dinisbatkan sebagaimana catatan Montesquieu; ketepatan rujukannya cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}

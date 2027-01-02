@@ -1,0 +1,1031 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX): 83 blok Prancis/Indonesia sejajar 1:1 (EDL-45.01–EDL-45.83); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-45-done",
+  "glossary": [
+    {
+      "definition": "lois = undang-undang; livre = buku.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; esprit = jiwa/semangat; chapitre = bab.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; modération = kesederhanaan/kemoderatan; esprit = jiwa/semangat.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "liberté = kebebasan; formalités = formalitas; justice = keadilan; lois = undang-undang.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "citoyens = warga negara; liberté = kebebasan; sureté = keamanan; roi = raja.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "lois = undang-undang; cour = istana/pengadilan; peine = hukuman; livre = buku.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; lois = undang-undang; roi = raja; chapitre = bab.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "république = republik; loi = undang-undang; roi = raja; état = negara.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "citoyens = warga negara; peuple = rakyat; monarchie = monarki; roi = raja.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; lois = undang-undang; chapitre = bab.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; lois = undang-undang; effet = akibat.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "droit des gens = hukum bangsa-bangsa; peuple = rakyat; lois = undang-undang; coutume = adat.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "lois = undang-undang; roi = raja; effet = akibat; chapitre = bab.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "loi = undang-undang; état = negara.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "peuple = rakyat; loi = undang-undang; raison = akal/alasan; nature = alam.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "lois = undang-undang; chapitre = bab.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "citoyens = warga negara; république = republik; législateur = pembuat undang-undang; loi = undang-undang.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "citoyens = warga negara; roi = raja; effet = akibat.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "lois = undang-undang; roi = raja; motif = motif; chapitre = bab.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "romains = orang Romawi; héritiers = ahli waris; hérédité = warisan; lois = undang-undang.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "romain = Romawi; lois = undang-undang; homicide = pembunuhan; motif = motif.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "romain = Romawi; lois = undang-undang; roi = raja; crime = kejahatan.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "romain = Romawi; loi = undang-undang; crimes = kejahatan.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "république = republik; loi = undang-undang; punition = penghukuman.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "testament = wasiat; pere = ayah; loi = undang-undang; coutume = adat.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "pere = ayah; loi = undang-undang; roi = raja; crime = kejahatan.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "lois = undang-undang; roi = raja; esprit = jiwa/semangat; chapitre = bab.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "romains = orang Romawi; juge = hakim.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "loi = undang-undang; juge = hakim.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "romain = Romawi; citoyen = warga negara; lois = undang-undang; principe = prinsip.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "lois = undang-undang; chapitre = bab.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "partie publique = penuntut publik; justice = keadilan; lois = undang-undang; témoins = saksi.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "lois = undang-undang; roi = raja; chapitre = bab.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "romains = orang Romawi; lois = undang-undang; roi = raja; crime = kejahatan.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "loi = undang-undang; roi = raja; vol = pencurian; peine = hukuman.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "romain = Romawi; lois = undang-undang; vol = pencurian; objet = sasaran.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "romains = orang Romawi; vol = pencurian.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "loi = undang-undang; vol = pencurian.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "citoyens = warga negara; loi = undang-undang; vol = pencurian.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "romains = orang Romawi; enfans = anak-anak; citoyens = warga negara; lois = undang-undang.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "romains = orang Romawi; lois = undang-undang; vol = pencurian; esclaves = budak.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "lois = undang-undang; vol = pencurian; usages = kebiasaan; guerre = perang.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "droit politique = hukum politik; lois civiles = undang-undang perdata; lois politiques = undang-undang politik; nation = bangsa.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "lois civiles = undang-undang perdata; romains = orang Romawi; peuple = rakyat; vol = pencurian.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "lois = undang-undang; circonstances = keadaan; chapitre = bab.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "droit des gens = hukum bangsa-bangsa; liberté = kebebasan; lois = undang-undang; esclaves = budak.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "romain = Romawi; cens = sensus; lois = undang-undang; roi = raja.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "loi = undang-undang; chapitre = bab.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "citoyens = warga negara; peuple = rakyat; liberté = kebebasan; sureté = keamanan.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "composition = komposisi/denda penebus; lois = undang-undang; chapitre = bab.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "lois = undang-undang; nation = bangsa.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "enfans = anak-anak; lois = undang-undang.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "lois = undang-undang; prince = pangeran.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "testament = wasiat; lois = undang-undang; roi = raja.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "loi = undang-undang; roi = raja; vol = pencurian; code = kodeks.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "loi = undang-undang; roi = raja; nation = bangsa.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "loi = undang-undang; juge = hakim; motif = motif.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "loi = undang-undang; coutume = adat; juge = hakim; roi = raja.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "lombards = orang Lombardia; lois = undang-undang; crime = kejahatan; raison = akal/alasan.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "loi = undang-undang; témoins = saksi; juge = hakim; cour = istana/pengadilan.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "pere = ayah; lois = undang-undang; raison = akal/alasan.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "loi = undang-undang; exceptions = pengecualian.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "loi = undang-undang; roi = raja; mariage = perkawinan; raison = akal/alasan.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "romain = Romawi; loi = undang-undang; raison = akal/alasan.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "juge = hakim; raison = akal/alasan.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "loi = undang-undang; église = gereja; cour = istana/pengadilan; roi = raja.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "cens = sensus; peuple = rakyat; lois = undang-undang; biens = harta.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "romain = Romawi; loi = undang-undang; juge = hakim; peine = hukuman.",
+      "term": "Blok 70"
+    },
+    {
+      "definition": "lois = undang-undang; juge = hakim; roi = raja; motif = motif.",
+      "term": "Blok 71"
+    },
+    {
+      "definition": "lois = undang-undang; effet = akibat.",
+      "term": "Blok 72"
+    },
+    {
+      "definition": "romains = orang Romawi; héritier = ahli waris; hérédité = warisan; testateur = pewasiat.",
+      "term": "Blok 73"
+    },
+    {
+      "definition": "héritiers = ahli waris; lois = undang-undang; religion = agama; roi = raja.",
+      "term": "Blok 74"
+    },
+    {
+      "definition": "lois = undang-undang.",
+      "term": "Blok 75"
+    },
+    {
+      "definition": "wisigoths = orang Wisigoth; lois = undang-undang; innocence = ketidakbersalahan; juifs = orang Yahudi.",
+      "term": "Blok 76"
+    },
+    {
+      "definition": "lois = undang-undang; chapitre = bab.",
+      "term": "Blok 77"
+    },
+    {
+      "definition": "romains = orang Romawi; pere = ayah; législateur = pembuat undang-undang; lois = undang-undang.",
+      "term": "Blok 78"
+    },
+    {
+      "definition": "romain = Romawi; femmes = perempuan; pere = ayah; lois = undang-undang.",
+      "term": "Blok 79"
+    },
+    {
+      "definition": "uniformité = keseragaman; chapitre = bab.",
+      "term": "Blok 80"
+    },
+    {
+      "definition": "citoyens = warga negara; peuple = rakyat; uniformité = keseragaman; lois = undang-undang.",
+      "term": "Blok 81"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; chapitre = bab.",
+      "term": "Blok 82"
+    },
+    {
+      "definition": "peuple = rakyat; république = republik; législateur = pembuat undang-undang; lois = undang-undang.",
+      "term": "Blok 83"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-45",
+  "id_number": 45,
+  "intro": "Unit ini memuat Buku XXIX utuh, Bab I–XIX, tentang jiwa moderasi pembuat undang-undang, undang-undang yang tampak sama atau bertentangan, cara membandingkannya, hal yang diamati dalam penyusunan undang-undang, cara buruk memberi undang-undang, gagasan keseragaman, dan para pembuat undang-undang. Pagar kritis: hukuman mati, penyiksaan, pembunuhan diri, pencurian, perbudakan, dan pengecualian perempuan adalah sejarah hukum dan filsafat hukum klasik yang disajikan apa adanya, bukan nasihat hukuman, kekerasan, atau bunuh diri masa kini. Draf ini belum ditinjau ahli independen.",
+  "kicker_label": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)",
+  "lessons_for_youth": [
+    "Jiwa pembuat undang-undang adalah moderasi; kebaikan politik berada antara dua batas.",
+    "Undang-undang paling kejam bukan undang-undang terbaik.",
+    "Nilai undang-undang menurut keadaan, sasaran, dan motifnya, bukan bunyinya saja.",
+    "Bandingkan sistem hukum secara utuh, bukan pasal terpisah.",
+    "Tulis undang-undang ringkas, sederhana, dan dengan kata yang membangkitkan gagasan sama.",
+    "Undang-undang tidak berguna dan yang dapat dielakkan melemahkan undang-undang perlu.",
+    "Apabila warga mengikuti undang-undang, tidak penting mereka mengikuti undang-undang yang sama."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)",
+  "number": 45,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-45",
+  "paragraphs": [
+    {
+      "english": "LIVRE XXIX. De la maniere de composer les Lois.",
+      "french": "LIVRE XXIX. De la maniere de composer les Lois.",
+      "id": "EDL-45.01",
+      "indonesian": "BUKU XXIX. Tentang cara menyusun undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE PREMIER. — De l’esprit du Législateur.",
+      "french": "CHAPITRE PREMIER. — De l’esprit du Législateur.",
+      "id": "EDL-45.02",
+      "indonesian": "BAB PERTAMA. — Tentang jiwa pembuat undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Je le dis, & il me semble que je n’ai fait cet ouvrage que pour le prouver: L’esprit de modération doit être celui du législateur; le bien politique, comme le bien moral, se trouve toujours entre deux limites. En voici un exemple.",
+      "french": "Je le dis, & il me semble que je n’ai fait cet ouvrage que pour le prouver: L’esprit de modération doit être celui du législateur; le bien politique, comme le bien moral, se trouve toujours entre deux limites. En voici un exemple.",
+      "id": "EDL-45.03",
+      "indonesian": "Saya mengatakannya, dan tampaknya saya hanya membuat karya ini untuk membuktikannya: Jiwa moderasi harus menjadi jiwa pembuat undang-undang; kebaikan politik, seperti kebaikan moral, selalu terdapat antara dua batas. Inilah contohnya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les formalités de la justice sont nécessaires à la liberté. Mais le nombre en pourroit être si grand, qu’il choqueroit le but des lois mêmes qui les auroient établies: les affaires n’auroient point de fin; la propriété des biens resteroit incertaine; on donneroit à l’une des parties le bien de l’autre sans examen, ou on les ruineroit toutes les deux à force d’examiner.",
+      "french": "Les formalités de la justice sont nécessaires à la liberté. Mais le nombre en pourroit être si grand, qu’il choqueroit le but des lois mêmes qui les auroient établies: les affaires n’auroient point de fin; la propriété des biens resteroit incertaine; on donneroit à l’une des parties le bien de l’autre sans examen, ou on les ruineroit toutes les deux à force d’examiner.",
+      "id": "EDL-45.04",
+      "indonesian": "Formalitas keadilan perlu bagi kebebasan. Tetapi jumlahnya dapat begitu besar sehingga menyinggung sasaran undang-undang itu sendiri yang telah menegakkannya: urusan tidak akan mempunyai akhir; kepemilikan harta akan tetap tidak pasti; orang akan memberi kepada salah satu pihak harta pihak lain tanpa pemeriksaan, atau menghancurkan keduanya karena terlalu memeriksa.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les citoyens perdroient leur liberté & leur sureté; les accusateurs n’auroient plus les moyens de convaincre, ni les accusés le moyen de se justifier.",
+      "french": "Les citoyens perdroient leur liberté & leur sureté; les accusateurs n’auroient plus les moyens de convaincre, ni les accusés le moyen de se justifier.",
+      "id": "EDL-45.05",
+      "indonesian": "Warga akan kehilangan kebebasan dan keamanannya; penuduh tidak lagi mempunyai sarana meyakinkan, maupun tertuduh sarana membenarkan diri.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE II. — Continuation du même sujet.",
+      "french": "CHAPITRE II. — Continuation du même sujet.",
+      "id": "EDL-45.06",
+      "indonesian": "BAB II. — Kelanjutan pokok yang sama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Cecilius, dans Aulugelle, discourant sur la loi des douze tables, qui permettoit au créancier de couper en morceaux le débiteur insolvable, la justifie par son atrocité même qui empêchoit qu’on n’empruntât au-delà de ses facultés. Les lois les plus cruelles seront donc les meilleures? Le bien sera l’excès? & tous les rapports des choses seront détruits? Note: Livre XX, chap. i. Cecilius dit qu’il n’a jamais vu ni lu que cette peine eût été infligée: mais il y a apparence qu’elle n’a jamais été établie. L’opinion de quelques jurisconsultes, que la loi des douze tables ne parloit que de la division du prix du débiteur vendu, est très-vraisemblable.",
+      "french": "Cecilius, dans Aulugelle, discourant sur la loi des douze tables, qui permettoit au créancier de couper en morceaux le débiteur insolvable, la justifie par son atrocité même qui empêchoit qu’on n’empruntât au-delà de ses facultés. Les lois les plus cruelles seront donc les meilleures? Le bien sera l’excès? & tous les rapports des choses seront détruits? Note: Livre XX, chap. i. Cecilius dit qu’il n’a jamais vu ni lu que cette peine eût été infligée: mais il y a apparence qu’elle n’a jamais été établie. L’opinion de quelques jurisconsultes, que la loi des douze tables ne parloit que de la division du prix du débiteur vendu, est très-vraisemblable.",
+      "id": "EDL-45.07",
+      "indonesian": "Cecilius, dalam Aulus Gellius, yang membicarakan undang-undang dua belas tabel, yang mengizinkan kreditor memotong-motong debitur yang tidak mampu membayar, membenarkannya oleh kekejamannya sendiri yang mencegah orang meminjam melampaui kemampuannya. Jadi undang-undang paling kejam akan menjadi yang terbaik? Kebaikan akan menjadi kelebihan? Dan semua hubungan perkara akan dihancurkan? Catatan: Buku XX bab i. Cecilius mengatakan ia tidak pernah melihat atau membaca hukuman ini telah dijatuhkan: tetapi tampaknya hukuman itu tidak pernah ditegakkan. Pendapat beberapa yuris bahwa undang-undang dua belas tabel hanya membicarakan pembagian harga debitur yang dijual sangat mungkin benar.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE III. — Que les lois qui paroissent s’éloigner des vues du Législateur, y sont souvent conformes.",
+      "french": "CHAPITRE III. — Que les lois qui paroissent s’éloigner des vues du Législateur, y sont souvent conformes.",
+      "id": "EDL-45.08",
+      "indonesian": "BAB III. — Bahwa undang-undang yang tampak menjauhi pandangan pembuat undang-undang sering sesuai dengannya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi de Solon, qui déclaroit infames tous ceux qui, dans une sédition, ne prendroient aucun parti, a paru bien extraordinaire: mais il faut faire attention aux circonstances dans lesquelles la Grece se trouvoit pour lors. Elle étoit partagée en de très-petits états: il étoit à craindre, que dans une république travaillée par des dissentions civiles, les gens les plus prudens ne se missent à couvert, & que par-là les choses ne fussent portées à l’extrémité.",
+      "french": "La loi de Solon, qui déclaroit infames tous ceux qui, dans une sédition, ne prendroient aucun parti, a paru bien extraordinaire: mais il faut faire attention aux circonstances dans lesquelles la Grece se trouvoit pour lors. Elle étoit partagée en de très-petits états: il étoit à craindre, que dans une république travaillée par des dissentions civiles, les gens les plus prudens ne se missent à couvert, & que par-là les choses ne fussent portées à l’extrémité.",
+      "id": "EDL-45.09",
+      "indonesian": "Undang-undang Solon, yang menyatakan tercela semua orang yang, dalam pemberontakan, tidak mengambil pihak mana pun, telah tampak sangat luar biasa: tetapi orang harus memperhatikan keadaan Yunani pada waktu itu. Yunani terbagi negara sangat kecil: ditakutkan bahwa dalam republik yang diganggu perselisihan perdata, orang paling bijaksana akan berlindung, dan dengan itu perkara akan dibawa ke ekstrem.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Dans les séditions qui arrivoient dans ces petits états, le gros de la cité entroit dans la querelle, ou la faisoit. Dans nos grandes monarchies, les partis sont formés par peu de gens, & le peuple voudroit vivre dans l’inaction. Dans ce cas, il est naturel de rappeller les séditieux au gros des citoyens, non pas le gros des citoyens aux séditieux: dans l’autre, il faut faire rentrer le petit nombre de gens sages & tranquilles parmi les séditieux: c’est ainsi que la fermentation d’une liqueur peut être arrêtée par une seule goutte d’une autre.",
+      "french": "Dans les séditions qui arrivoient dans ces petits états, le gros de la cité entroit dans la querelle, ou la faisoit. Dans nos grandes monarchies, les partis sont formés par peu de gens, & le peuple voudroit vivre dans l’inaction. Dans ce cas, il est naturel de rappeller les séditieux au gros des citoyens, non pas le gros des citoyens aux séditieux: dans l’autre, il faut faire rentrer le petit nombre de gens sages & tranquilles parmi les séditieux: c’est ainsi que la fermentation d’une liqueur peut être arrêtée par une seule goutte d’une autre.",
+      "id": "EDL-45.10",
+      "indonesian": "Dalam pemberontakan yang terjadi di negara kecil ini, bagian terbesar kota masuk pertengkaran, atau membuatnya. Di monarki besar kita, partai dibentuk sedikit orang, dan bangsa ingin hidup dalam ketidakaktifan. Dalam hal ini, wajar memanggil pemberontak kembali kepada bagian terbesar warga, bukan bagian terbesar warga kepada pemberontak: dalam hal lain, orang harus membuat jumlah kecil orang bijak dan tenang masuk kembali di antara pemberontak: demikianlah fermentasi cairan dapat dihentikan setetes cairan lain.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE IV. — Des lois qui choquent les vues du Législateur.",
+      "french": "CHAPITRE IV. — Des lois qui choquent les vues du Législateur.",
+      "id": "EDL-45.11",
+      "indonesian": "BAB IV. — Tentang undang-undang yang mengguncang pandangan pembuat undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il y a des lois que le législateur a si peu connues, qu’elles sont contraires au but même qu’il s’est proposé. Ceux qui ont établi chez les François, que, lorsqu’un des deux prétendans à un bénéfice, meurt, le bénéfice reste à celui qui survit, ont cherché sans doute à éteindre les affaires; mais il en résulte un effet contraire; on voit les ecclésiastiques s’attaquer & se battre comme des dogues anglois jusqu’à la mort.",
+      "french": "Il y a des lois que le législateur a si peu connues, qu’elles sont contraires au but même qu’il s’est proposé. Ceux qui ont établi chez les François, que, lorsqu’un des deux prétendans à un bénéfice, meurt, le bénéfice reste à celui qui survit, ont cherché sans doute à éteindre les affaires; mais il en résulte un effet contraire; on voit les ecclésiastiques s’attaquer & se battre comme des dogues anglois jusqu’à la mort.",
+      "id": "EDL-45.12",
+      "indonesian": "Ada undang-undang yang begitu sedikit dikenal pembuat undang-undang sehingga bertentangan dengan sasaran itu sendiri yang telah ditetapkannya. Mereka yang menegakkan di kalangan orang Prancis bahwa, apabila salah satu dari dua penuntut benefisium mati, benefisium tetap pada orang yang hidup, pasti berusaha memadamkan urusan; tetapi dihasilkan akibat berlawanan; terlihat rohaniwan saling menyerang dan bertarung seperti dogue Inggris sampai mati.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE V. — Continuation du même sujet.",
+      "french": "CHAPITRE V. — Continuation du même sujet.",
+      "id": "EDL-45.13",
+      "indonesian": "BAB V. — Kelanjutan pokok yang sama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi dont je vais parler se trouve dans ce serment, qui nous a été conservé par Eschines. « Je jure que je ne détruirai jamais une ville des Amphictions, & que je détournerai point ses eaux courantes: si quelque peuple ose faire quelque chose de pareil, je lui déclarerai la guerre, & je détruirai ses villes. » Le dernier article de cette loi, qui paroît confirmer le premier, lui est réellement contraire. Amphiction veut qu’on ne détruise jamais les villes Grecques, & sa loi ouvre la porte à la destruction de ces villes. Pour établir un bon droit des gens parmi les Grecs, il falloit les accoutumer à penser que c’étoit une chose atroce de détruire une ville Grecque; il ne devoit donc pas détruire même les destructeurs. La loi d’Amphiction étoit juste, mais elle n’étoit pas prudente; cela se prouve par l’abus même que l’on en fit. Philippe ne se fit-il pas donner le pouvoir de détruire les villes, sous prétexte qu’elles avoient violé les lois des Grecs? Amphiction auroit pu infliger d’autres peines: ordonner, par exemple, qu’un certain nombre de magistrats de la ville destructrice, ou de chefs de l’armée violatrice, seroient punis de mort; que le peuple destructeur cesseroit pour un temps de jouir des privileges des Grecs; qu’il payeroit une amende jusqu’au rétablissement de la ville. La loi devoit sur-tout porter sur la réparation du dommage. Note: De falsâ legatione.",
+      "french": "La loi dont je vais parler se trouve dans ce serment, qui nous a été conservé par Eschines. « Je jure que je ne détruirai jamais une ville des Amphictions, & que je détournerai point ses eaux courantes: si quelque peuple ose faire quelque chose de pareil, je lui déclarerai la guerre, & je détruirai ses villes. » Le dernier article de cette loi, qui paroît confirmer le premier, lui est réellement contraire. Amphiction veut qu’on ne détruise jamais les villes Grecques, & sa loi ouvre la porte à la destruction de ces villes. Pour établir un bon droit des gens parmi les Grecs, il falloit les accoutumer à penser que c’étoit une chose atroce de détruire une ville Grecque; il ne devoit donc pas détruire même les destructeurs. La loi d’Amphiction étoit juste, mais elle n’étoit pas prudente; cela se prouve par l’abus même que l’on en fit. Philippe ne se fit-il pas donner le pouvoir de détruire les villes, sous prétexte qu’elles avoient violé les lois des Grecs? Amphiction auroit pu infliger d’autres peines: ordonner, par exemple, qu’un certain nombre de magistrats de la ville destructrice, ou de chefs de l’armée violatrice, seroient punis de mort; que le peuple destructeur cesseroit pour un temps de jouir des privileges des Grecs; qu’il payeroit une amende jusqu’au rétablissement de la ville. La loi devoit sur-tout porter sur la réparation du dommage. Note: De falsâ legatione.",
+      "id": "EDL-45.14",
+      "indonesian": "Undang-undang yang akan saya bicarakan terdapat dalam sumpah ini, yang dipelihara bagi kita oleh Aiskhines. «Saya bersumpah tidak akan pernah menghancurkan kota Amfiktion, dan tidak akan mengalihkan air mengalirnya: jika bangsa mana pun berani melakukan hal seperti itu, saya akan menyatakan perang kepadanya, dan menghancurkan kotanya.» Pasal terakhir undang-undang ini, yang tampak mengonfirmasi pasal pertama, sesungguhnya bertentangan dengannya. Amfiktion ingin orang tidak pernah menghancurkan kota Yunani, dan undang-undangnya membuka pintu penghancuran kota ini. Untuk menegakkan hukum bangsa yang baik di kalangan orang Yunani, orang harus membiasakan mereka berpikir bahwa menghancurkan kota Yunani adalah hal keji; karena itu ia tidak harus menghancurkan bahkan penghancur. Undang-undang Amfiktion adil, tetapi tidak bijaksana; hal itu dibuktikan penyalahgunaan itu sendiri yang dilakukan orang terhadapnya. Bukankah Philippe membuat dirinya diberi kuasa menghancurkan kota, dengan dalih kota itu telah melanggar undang-undang orang Yunani? Amfiktion dapat menjatuhkan hukuman lain: memerintahkan, misalnya, sejumlah magistrat kota penghancur, atau kepala tentara pelanggar, dihukum mati; bangsa penghancur berhenti sementara menikmati hak istimewa orang Yunani; ia membayar denda sampai pemulihan kota. Undang-undang terutama harus menyangkut perbaikan kerugian. Catatan: De falsâ legatione.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE VI. — Que les lois qui paroissent les mêmes, n’ont pas toujours le même effet.",
+      "french": "CHAPITRE VI. — Que les lois qui paroissent les mêmes, n’ont pas toujours le même effet.",
+      "id": "EDL-45.15",
+      "indonesian": "BAB VI. — Bahwa undang-undang yang tampak sama tidak selalu berakibat sama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "César défendit de garder chez soi plus de soixante sesterces. Cette loi fut regardée à Rome comme très-propre à concilier les débiteurs avec les créanciers; parce qu’en obligeant les riches à prêter aux pauvres, elle mettoit ceux-ci en état de satisfaire les riches. Une même loi faite en France, du temps du systême, fut très-funeste: c’est que la circonstance dans laquelle on la fit, étoit affreuse. Après avoir ôté tous les moyens de placer son argent, on ôta même la ressource de le garder chez soi; ce qui étoit égal à un enlevement fait par violence. Note: Dion, liv. XLI.",
+      "french": "César défendit de garder chez soi plus de soixante sesterces. Cette loi fut regardée à Rome comme très-propre à concilier les débiteurs avec les créanciers; parce qu’en obligeant les riches à prêter aux pauvres, elle mettoit ceux-ci en état de satisfaire les riches. Une même loi faite en France, du temps du systême, fut très-funeste: c’est que la circonstance dans laquelle on la fit, étoit affreuse. Après avoir ôté tous les moyens de placer son argent, on ôta même la ressource de le garder chez soi; ce qui étoit égal à un enlevement fait par violence. Note: Dion, liv. XLI.",
+      "id": "EDL-45.16",
+      "indonesian": "Caesar melarang menyimpan di rumah lebih dari enam puluh sesterce. Undang-undang ini dipandang di Roma sangat cocok mendamaikan debitur dengan kreditor; karena dengan mewajibkan orang kaya meminjamkan kepada orang miskin, undang-undang itu menempatkan orang miskin dalam keadaan memuaskan orang kaya. Undang-undang sama yang dibuat di Prancis, pada masa sistem, sangat merugikan: karena keadaan tempat undang-undang itu dibuat mengerikan. Sesudah membuang semua sarana menempatkan uang, orang bahkan membuang sumber daya menyimpannya di rumah; yang sama dengan pengambilan dengan kekerasan. Catatan: Dion buku XLI.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "César fit la loi pour que l’argent circulât parmi le peuple; le ministre de France fit la sienne pour que l’argent fût mis dans une seule main. Le premier donna pour de l’argent des fonds de terre, ou des hypotheques sur des particuliers; le second proposa pour de l’argent des effets qui n’avoient point de valeur, & qui n’en pouvoient avoir par leur nature, par la raison que sa loi obligeoit de les prendre.",
+      "french": "César fit la loi pour que l’argent circulât parmi le peuple; le ministre de France fit la sienne pour que l’argent fût mis dans une seule main. Le premier donna pour de l’argent des fonds de terre, ou des hypotheques sur des particuliers; le second proposa pour de l’argent des effets qui n’avoient point de valeur, & qui n’en pouvoient avoir par leur nature, par la raison que sa loi obligeoit de les prendre.",
+      "id": "EDL-45.17",
+      "indonesian": "Caesar membuat undang-undang agar uang beredar di kalangan bangsa; menteri Prancis membuat undang-undangnya agar uang diletakkan di satu tangan. Yang pertama memberi untuk uang tanah, atau hipotek atas perseorangan; yang kedua mengusulkan untuk uang efek yang tidak mempunyai nilai, dan tidak dapat mempunyainya oleh sifatnya, karena undang-undangnya mewajibkan mengambilnya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE VII. — Continuation du même sujet. Nécessité de bien composer les lois.",
+      "french": "CHAPITRE VII. — Continuation du même sujet. Nécessité de bien composer les lois.",
+      "id": "EDL-45.18",
+      "indonesian": "BAB VII. — Kelanjutan pokok yang sama. Keperluan menyusun undang-undang dengan baik.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi de l’ostracisme fut établie à Athenes, à Argos & à Syracuse. À Syracuse, elle fit mille maux, parce qu’elle fut faite sans prudence. Les principaux citoyens se bannissoient les uns les autres, en se mettant une feuille de figuier à la main; de sorte que ceux qui avoient quelque mérite, quitterent les affaires. A Athenes, où le législateur avoit senti l’extension & les bornes qu’il devoit donner à sa loi, l’ostracisme fut une chose admirable: on n’y soumettoit jamais qu’une seule personne; il falloit un si grand nombre de suffrages, qu’il étoit difficile qu’on exilât quelqu’un dont l’absence ne fût pas nécessaire. Note: Aristote, république, liv. II, chap. iii. Plutarque, vie de Denys.",
+      "french": "La loi de l’ostracisme fut établie à Athenes, à Argos & à Syracuse. À Syracuse, elle fit mille maux, parce qu’elle fut faite sans prudence. Les principaux citoyens se bannissoient les uns les autres, en se mettant une feuille de figuier à la main; de sorte que ceux qui avoient quelque mérite, quitterent les affaires. A Athenes, où le législateur avoit senti l’extension & les bornes qu’il devoit donner à sa loi, l’ostracisme fut une chose admirable: on n’y soumettoit jamais qu’une seule personne; il falloit un si grand nombre de suffrages, qu’il étoit difficile qu’on exilât quelqu’un dont l’absence ne fût pas nécessaire. Note: Aristote, république, liv. II, chap. iii. Plutarque, vie de Denys.",
+      "id": "EDL-45.19",
+      "indonesian": "Undang-undang ostrakisme ditegakkan di Athena, Argos, dan Sirakusa. Di Sirakusa, undang-undang itu membuat seribu keburukan, karena dibuat tanpa kehati-hatian. Warga utama saling membuang, dengan meletakkan daun ara di tangan; sehingga mereka yang mempunyai jasa meninggalkan urusan. Di Athena, tempat pembuat undang-undang telah merasakan keluasan dan batas yang harus diberikannya kepada undang-undangnya, ostrakisme adalah hal mengagumkan: orang tidak pernah menundukkan lebih dari satu orang; diperlukan jumlah suara begitu besar sehingga sulit membuang seseorang yang ketidakhadirannya tidak perlu. Catatan: Aristoteles, Republik buku II bab iii. Plutarkhos, riwayat Dionysius.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "On ne pouvoit bannir que tous les cinq ans: en effet, dès que l’ostracisme ne devoit s’exercer que contre un grand personnage, qui donneroit de la crainte à ses concitoyens, ce ne devoit pas être une affaire de tous les jours.",
+      "french": "On ne pouvoit bannir que tous les cinq ans: en effet, dès que l’ostracisme ne devoit s’exercer que contre un grand personnage, qui donneroit de la crainte à ses concitoyens, ce ne devoit pas être une affaire de tous les jours.",
+      "id": "EDL-45.20",
+      "indonesian": "Orang hanya dapat membuang setiap lima tahun: memang, karena ostrakisme hanya harus dilaksanakan melawan tokoh besar, yang akan memberi ketakutan kepada sesama warganya, hal itu tidak harus menjadi urusan setiap hari.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE VIII. — Que les lois qui paroissent les mêmes, n’ont pas toujours eu le même motif.",
+      "french": "CHAPITRE VIII. — Que les lois qui paroissent les mêmes, n’ont pas toujours eu le même motif.",
+      "id": "EDL-45.21",
+      "indonesian": "BAB VIII. — Bahwa undang-undang yang tampak sama tidak selalu bermotif sama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "On reçoit en France la plupart des lois des Romains sur les substitutions; mais les substitutions y ont tout un autre motif que chez les Romains. Chez ceux-ci, l’hérédité étoit jointe à de certains sacrifices qui devoient être faits par l’héritier, & qui étoient réglés par le droit des pontifes: cela fit qu’ils tinrent à déshonneur de mourir sans héritier, qu’ils prirent pour héritiers leurs esclaves, & qu’ils inventerent les substitutions. La substitution vulgaire, qui fut la premiere inventée, & qui n’avoit lieu que dans le cas où l’héritier institué n’accepteroit pas l’hérédité, en est une grande preuve; elle n’avoit point pour objet de perpétuer l’héritage dans une famille du même nom, mais de trouver quelqu’un qui acceptât l’héritage. Note: Lorsque l’hérédité étoit trop chargée, on éludoit le droit des pontifes par de certaines ventes, d’où vint le mot sine sacris hæreditas.",
+      "french": "On reçoit en France la plupart des lois des Romains sur les substitutions; mais les substitutions y ont tout un autre motif que chez les Romains. Chez ceux-ci, l’hérédité étoit jointe à de certains sacrifices qui devoient être faits par l’héritier, & qui étoient réglés par le droit des pontifes: cela fit qu’ils tinrent à déshonneur de mourir sans héritier, qu’ils prirent pour héritiers leurs esclaves, & qu’ils inventerent les substitutions. La substitution vulgaire, qui fut la premiere inventée, & qui n’avoit lieu que dans le cas où l’héritier institué n’accepteroit pas l’hérédité, en est une grande preuve; elle n’avoit point pour objet de perpétuer l’héritage dans une famille du même nom, mais de trouver quelqu’un qui acceptât l’héritage. Note: Lorsque l’hérédité étoit trop chargée, on éludoit le droit des pontifes par de certaines ventes, d’où vint le mot sine sacris hæreditas.",
+      "id": "EDL-45.22",
+      "indonesian": "Orang menerima di Prancis sebagian besar undang-undang orang Romawi tentang substitusi; tetapi substitusi di sana mempunyai motif sama sekali lain daripada di kalangan orang Romawi. Di kalangan orang Romawi, pewarisan berkaitan dengan kurban tertentu yang harus dilakukan ahli waris, dan diatur hukum pontif; hal itu membuat mereka menganggap tercela mati tanpa ahli waris, mengambil budaknya sebagai ahli waris, dan menciptakan substitusi. Substitusi vulgar, yang pertama diciptakan, dan hanya berlaku dalam hal ahli waris yang ditunjuk tidak menerima pewarisan, adalah bukti besarnya; substitusi itu tidak bersasaran mengabadikan warisan dalam keluarga nama sama, melainkan menemukan seseorang yang menerima warisan. Catatan: Apabila pewarisan terlalu terbebani, orang mengelakkan hukum pontif dengan penjualan tertentu, dari sana datang kata sine sacris hæreditas.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE IX. — Que les lois Grecques & Romaines ont puni l’homicide de soi-même, sans avoir le même motif.",
+      "french": "CHAPITRE IX. — Que les lois Grecques & Romaines ont puni l’homicide de soi-même, sans avoir le même motif.",
+      "id": "EDL-45.23",
+      "indonesian": "BAB IX. — Bahwa undang-undang Yunani dan Romawi menghukum pembunuhan diri sendiri, tanpa motif sama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Un homme, dit Platon, qui a tué celui qui lui est étroitement lié, c’est-à-dire lui-même, non par ordre du magistrat, ni pour éviter l’ignominie, mais par foiblesse, sera puni. La loi Romaine punissoit cette action, lorsqu’elle n’avoit pas été faite par foiblesse d’ame, par ennui de la vie, par impuissance de souffrir la douleur, mais par le désespoir de quelque crime. La loi Romaine absolvoit dans le cas où la Grecque condamnoit, & condamnoit dans le cas où l’autre absolvoit. Note: Livre IX; des lois.",
+      "french": "Un homme, dit Platon, qui a tué celui qui lui est étroitement lié, c’est-à-dire lui-même, non par ordre du magistrat, ni pour éviter l’ignominie, mais par foiblesse, sera puni. La loi Romaine punissoit cette action, lorsqu’elle n’avoit pas été faite par foiblesse d’ame, par ennui de la vie, par impuissance de souffrir la douleur, mais par le désespoir de quelque crime. La loi Romaine absolvoit dans le cas où la Grecque condamnoit, & condamnoit dans le cas où l’autre absolvoit. Note: Livre IX; des lois.",
+      "id": "EDL-45.24",
+      "indonesian": "Orang, kata Plato, yang telah membunuh orang yang berkaitan erat dengannya, artinya dirinya sendiri, bukan atas perintah magistrat, maupun untuk menghindari kehinaan, melainkan karena kelemahan, akan dihukum. Undang-undang Romawi menghukum tindakan ini apabila tidak dilakukan karena kelemahan jiwa, kejenuhan hidup, ketidakmampuan menanggung nyeri, melainkan keputusasaan kejahatan tertentu. Undang-undang Romawi membebaskan dalam hal undang-undang Yunani menghukum, dan menghukum dalam hal undang-undang lain membebaskan. Catatan: Buku IX; tentang undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi de Platon étoit formée sur les institutions Lacédémoniennes, où les ordres du magistrat étoient totalement absolus, où l’ignominie étoit le plus grand des malheurs, & la foiblesse le plus grand des crimes. La loi Romaine abandonnoit toutes ces belles idées; elle n’étoit qu’une loi fiscale.",
+      "french": "La loi de Platon étoit formée sur les institutions Lacédémoniennes, où les ordres du magistrat étoient totalement absolus, où l’ignominie étoit le plus grand des malheurs, & la foiblesse le plus grand des crimes. La loi Romaine abandonnoit toutes ces belles idées; elle n’étoit qu’une loi fiscale.",
+      "id": "EDL-45.25",
+      "indonesian": "Undang-undang Plato dibentuk menurut lembaga Lakedaimon, tempat perintah magistrat sama sekali mutlak, kehinaan adalah kemalangan terbesar, dan kelemahan kejahatan terbesar. Undang-undang Romawi meninggalkan semua gagasan indah ini; ia hanya undang-undang fiskal.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Du temps de la république, il n’y avoit point de loi à Rome qui punît ceux qui se tuoient eux-mêmes: cette action, chez les historiens, est toujours prise en bonne part, & l’on n’y voit jamais de punition contre ceux qui l’ont faite.",
+      "french": "Du temps de la république, il n’y avoit point de loi à Rome qui punît ceux qui se tuoient eux-mêmes: cette action, chez les historiens, est toujours prise en bonne part, & l’on n’y voit jamais de punition contre ceux qui l’ont faite.",
+      "id": "EDL-45.26",
+      "indonesian": "Pada masa republik, tidak ada undang-undang di Roma yang menghukum mereka yang membunuh dirinya sendiri: tindakan ini, pada sejarawan, selalu diambil dalam arti baik, dan orang tidak pernah melihat hukuman melawan mereka yang telah melakukannya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Du temps des premiers empereurs, les grandes familles de Rome furent sans cesse exterminées par des jugemens. La coutume s’introduisit de prévenir la condamnation par une mort volontaire. On y trouvoit un grand avantage. On obtenoit l’honneur de la sépulture, & les testamens étoient exécutés; cela venoit de ce qu’il n’y avoit point de loi civile à Rome contre ceux qui se tuoient eux-mêmes. Mais lorsque les empereurs devinrent aussi avares qu’ils avoient été cruels, ils ne laisserent plus à ceux dont ils vouloient se défaire le moyen de conserver leurs biens, & ils déclarerent que ce seroit un crime de s’ôter la vie par les remords d’un autre crime. Note: Eorum qui de se statuebant, humabantur corpoea, manebant testamenta, pretium festinandi. Tacite.",
+      "french": "Du temps des premiers empereurs, les grandes familles de Rome furent sans cesse exterminées par des jugemens. La coutume s’introduisit de prévenir la condamnation par une mort volontaire. On y trouvoit un grand avantage. On obtenoit l’honneur de la sépulture, & les testamens étoient exécutés; cela venoit de ce qu’il n’y avoit point de loi civile à Rome contre ceux qui se tuoient eux-mêmes. Mais lorsque les empereurs devinrent aussi avares qu’ils avoient été cruels, ils ne laisserent plus à ceux dont ils vouloient se défaire le moyen de conserver leurs biens, & ils déclarerent que ce seroit un crime de s’ôter la vie par les remords d’un autre crime. Note: Eorum qui de se statuebant, humabantur corpoea, manebant testamenta, pretium festinandi. Tacite.",
+      "id": "EDL-45.27",
+      "indonesian": "Pada masa kaisar pertama, keluarga besar Roma terus-menerus dimusnahkan putusan. Kebiasaan diperkenalkan mencegah penghukuman dengan kematian sukarela. Orang menemukan keuntungan besar di sana. Orang memperoleh kehormatan pemakaman, dan wasiat dilaksanakan; hal itu datang karena tidak ada undang-undang perdata di Roma melawan mereka yang membunuh dirinya sendiri. Tetapi apabila kaisar menjadi sekikir kekejamannya, mereka tidak lagi meninggalkan kepada orang yang ingin disingkirkannya sarana memelihara hartanya, dan menyatakan bahwa mengambil nyawa sendiri karena penyesalan kejahatan lain akan menjadi kejahatan. Catatan: Eorum qui de se statuebant, humabantur corpoea, manebant testamenta, pretium festinandi. Tacitus.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Ce que je dis du motif des empereurs est si vrai, qu’ils consentirent que les biens de ceux qui se seroient tués eux-mêmes ne fussent pas confisqués, lorsque le crime pour lequel ils s’étoient tués n’assujettissoit point à la confiscation. Note: Rescrit de l’empereur Pie, dans la loi III, §. I & 2, ss. de bonis eorum qui ante sententiam mortem sibi consciverunt.",
+      "french": "Ce que je dis du motif des empereurs est si vrai, qu’ils consentirent que les biens de ceux qui se seroient tués eux-mêmes ne fussent pas confisqués, lorsque le crime pour lequel ils s’étoient tués n’assujettissoit point à la confiscation. Note: Rescrit de l’empereur Pie, dans la loi III, §. I & 2, ss. de bonis eorum qui ante sententiam mortem sibi consciverunt.",
+      "id": "EDL-45.28",
+      "indonesian": "Apa yang saya katakan tentang motif kaisar begitu benar sehingga mereka menyetujui harta mereka yang telah membunuh dirinya sendiri tidak disita apabila kejahatan yang karenanya mereka membunuh diri tidak menundukkan penyitaan. Catatan: Reskrip kaisar Pius, dalam undang-undang III § I dan 2, ss. de bonis eorum qui ante sententiam mortem sibi consciverunt.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE X. — Que les lois qui paroissent contraires, dérivent quelquefois du même esprit.",
+      "french": "CHAPITRE X. — Que les lois qui paroissent contraires, dérivent quelquefois du même esprit.",
+      "id": "EDL-45.29",
+      "indonesian": "BAB X. — Bahwa undang-undang yang tampak bertentangan kadang berasal dari jiwa sama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "On va aujourd’hui dans la maison d’un homme pour l’appeler en jugement; cela ne pouvoit se faire chez les Romains. Note: Leg. XVIII, ff. de in jus vocando.",
+      "french": "On va aujourd’hui dans la maison d’un homme pour l’appeler en jugement; cela ne pouvoit se faire chez les Romains. Note: Leg. XVIII, ff. de in jus vocando.",
+      "id": "EDL-45.30",
+      "indonesian": "Orang pergi hari ini ke rumah seseorang untuk memanggilnya ke pengadilan; hal itu tidak dapat dilakukan di kalangan orang Romawi. Catatan: Leg. XVIII, ff. de in jus vocando.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "L’appel en jugement étoit une action violente, & comme une espece de contrainte par corps; & on ne pouvoit pas plus aller dans la maison d’un homme pour l’appeller en jugement, qu’on ne peut aujourd’hui aller contraindre par corps dans sa maison un homme qui n’est condamné que pour des dettes civiles. Note: Voyez la loi des douze tables. Rapit in jus, Horace, satire 9. C’est pour cela qu’on ne pouvoit appeller en jugement ceux à qui on devoit un certain respect.",
+      "french": "L’appel en jugement étoit une action violente, & comme une espece de contrainte par corps; & on ne pouvoit pas plus aller dans la maison d’un homme pour l’appeller en jugement, qu’on ne peut aujourd’hui aller contraindre par corps dans sa maison un homme qui n’est condamné que pour des dettes civiles. Note: Voyez la loi des douze tables. Rapit in jus, Horace, satire 9. C’est pour cela qu’on ne pouvoit appeller en jugement ceux à qui on devoit un certain respect.",
+      "id": "EDL-45.31",
+      "indonesian": "Panggilan ke pengadilan adalah tindakan kekerasan, dan seperti sejenis paksaan badan; dan orang tidak lebih dapat pergi ke rumah seseorang untuk memanggilnya ke pengadilan daripada hari ini orang dapat pergi memaksa badan di rumahnya orang yang hanya dihukum karena utang perdata. Catatan: Lihat undang-undang dua belas tabel. Rapit in jus, Horatius, satire 9. Karena itulah orang tidak dapat memanggil ke pengadilan mereka yang kepadanya orang berutang hormat tertentu.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les lois Romaines & les nôtres admettent également ce principe, que chaque citoyen a sa maison pour asyle, & qu’il n’y doit recevoir aucune violence. Note: Voyez la loi XVIII, ff. de in jus vocando.",
+      "french": "Les lois Romaines & les nôtres admettent également ce principe, que chaque citoyen a sa maison pour asyle, & qu’il n’y doit recevoir aucune violence. Note: Voyez la loi XVIII, ff. de in jus vocando.",
+      "id": "EDL-45.32",
+      "indonesian": "Undang-undang Romawi dan undang-undang kita sama-sama menerima prinsip ini, bahwa setiap warga mempunyai rumahnya sebagai suaka, dan ia tidak harus menerima kekerasan apa pun di sana. Catatan: Lihat undang-undang XVIII, ff. de in jus vocando.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XI. — De quelle maniere deux lois diverses peuvent être comparées.",
+      "french": "CHAPITRE XI. — De quelle maniere deux lois diverses peuvent être comparées.",
+      "id": "EDL-45.33",
+      "indonesian": "BAB XI. — Cara dua undang-undang berbeda dapat dibandingkan.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "En France, la peine contre les faux témoins est capitale; en Angleterre, elle ne l’est point. Pour juger laquelle de ces deux lois est la meilleure, il faut ajouter: En France, la question contre les criminels est pratiquée, en Angleterre elle ne l’est point; & dire encore: En France, l’accusé ne produit point ses témoins, & il est très-rare qu’on y admette ce que l’on appelle les faits justificatifs: en Angleterre, l’on reçoit les témoignages de part & d’autre. Les trois lois Françoises forment un systême très-lié & très-suivi; les trois lois Angloises en forment un qui ne l’est pas moins. La loi d’Angleterre, qui ne connoît point la question contre les criminels, n’a que peu d’espérance de tirer de l’accusé la confession de son crime; elle appelle donc de tous côtés les témoignages étrangers, & elle n’ose les décourager par la crainte d’une peine capitale. La loi Françoise, qui a une ressource de plus, ne craint pas tant d’intimider les témoins; au contraire, la raison demande qu’elle les intimide: elle n’écoute que les témoins d’une part; ce sont ceux que produit la partie publique; & le destin de l’accusé dépend de leur seul témoignage. Mais en Angleterre on reçoit les témoins des deux parts; & l’affaire est, pour ainsi dire, discutée entr’eux; le faux témoignage y peut donc être moins dangereux; l’accusé y a une ressource contre le faux témoignage, au lieu que la loi Françoise n’en donne point. Ainsi, pour juger lesquelles de ces deux lois sont plus conformes à la raison, il ne faut pas comparer chacune de ces lois à chacune; il faut les prendre toutes ensemble, & les comparer toutes ensemble. Note: Par l’ancienne jurisprudence Françoise, les témoins étoient ouis des deux parts. Aussi voit-on, dans les établissemens de Saint Louis, liv. I, chap. vii, que la peine contre les faux témoins en justice étoit pécuniaire.",
+      "french": "En France, la peine contre les faux témoins est capitale; en Angleterre, elle ne l’est point. Pour juger laquelle de ces deux lois est la meilleure, il faut ajouter: En France, la question contre les criminels est pratiquée, en Angleterre elle ne l’est point; & dire encore: En France, l’accusé ne produit point ses témoins, & il est très-rare qu’on y admette ce que l’on appelle les faits justificatifs: en Angleterre, l’on reçoit les témoignages de part & d’autre. Les trois lois Françoises forment un systême très-lié & très-suivi; les trois lois Angloises en forment un qui ne l’est pas moins. La loi d’Angleterre, qui ne connoît point la question contre les criminels, n’a que peu d’espérance de tirer de l’accusé la confession de son crime; elle appelle donc de tous côtés les témoignages étrangers, & elle n’ose les décourager par la crainte d’une peine capitale. La loi Françoise, qui a une ressource de plus, ne craint pas tant d’intimider les témoins; au contraire, la raison demande qu’elle les intimide: elle n’écoute que les témoins d’une part; ce sont ceux que produit la partie publique; & le destin de l’accusé dépend de leur seul témoignage. Mais en Angleterre on reçoit les témoins des deux parts; & l’affaire est, pour ainsi dire, discutée entr’eux; le faux témoignage y peut donc être moins dangereux; l’accusé y a une ressource contre le faux témoignage, au lieu que la loi Françoise n’en donne point. Ainsi, pour juger lesquelles de ces deux lois sont plus conformes à la raison, il ne faut pas comparer chacune de ces lois à chacune; il faut les prendre toutes ensemble, & les comparer toutes ensemble. Note: Par l’ancienne jurisprudence Françoise, les témoins étoient ouis des deux parts. Aussi voit-on, dans les établissemens de Saint Louis, liv. I, chap. vii, que la peine contre les faux témoins en justice étoit pécuniaire.",
+      "id": "EDL-45.34",
+      "indonesian": "Di Prancis, hukuman melawan saksi palsu adalah hukuman mati; di Inggris, tidak. Untuk menilai undang-undang mana dari kedua undang-undang ini lebih baik, orang harus menambah: Di Prancis, penyiksaan melawan penjahat dipraktikkan, di Inggris tidak; dan mengatakan lagi: Di Prancis, tertuduh tidak mengajukan saksinya, dan sangat jarang orang menerima di sana apa yang disebut fakta pembenar: di Inggris, orang menerima kesaksian dari kedua pihak. Tiga undang-undang Prancis membentuk sistem sangat berkaitan dan sangat konsisten; tiga undang-undang Inggris membentuk sistem yang tidak kurang demikian. Undang-undang Inggris, yang tidak mengenal penyiksaan melawan penjahat, hanya mempunyai sedikit harapan menarik dari tertuduh pengakuan kejahatannya; karena itu ia memanggil dari segala pihak kesaksian asing, dan tidak berani membuat kesaksian itu putus asa oleh ketakutan hukuman mati. Undang-undang Prancis, yang mempunyai sumber daya lebih, tidak begitu takut mengintimidasi saksi; sebaliknya, akal menuntut ia mengintimidasi saksi: ia hanya mendengar saksi dari satu pihak; itulah saksi yang diajukan penuntut publik; dan nasib tertuduh bergantung pada kesaksian mereka saja. Tetapi di Inggris orang menerima saksi dari kedua pihak; dan urusan, dapat dikatakan, didiskusikan di antara mereka; karena itu kesaksian palsu di sana dapat kurang berbahaya; tertuduh di sana mempunyai sumber daya melawan kesaksian palsu, sedangkan undang-undang Prancis tidak memberinya. Demikianlah, untuk menilai undang-undang mana dari kedua undang-undang ini lebih sesuai akal, orang tidak harus membandingkan masing-masing undang-undang ini dengan masing-masing; orang harus mengambil semuanya bersama, dan membandingkan semuanya bersama. Catatan: Menurut yurisprudensi Prancis lama, saksi didengar dari kedua pihak. Karena itu terlihat, dalam ketetapan Santo Louis buku I bab vii, bahwa hukuman melawan saksi palsu dalam keadilan bersifat uang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XII. — Que les lois qui paroissent les mêmes, sont réellement quelquefois différentes.",
+      "french": "CHAPITRE XII. — Que les lois qui paroissent les mêmes, sont réellement quelquefois différentes.",
+      "id": "EDL-45.35",
+      "indonesian": "BAB XII. — Bahwa undang-undang yang tampak sama kadang sungguh berbeda.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les lois Grecques & Romaines punissoient le receleur du vol comme le voleur: la loi Françoise fait de même. Celles-là étoient raisonnables, celle-ci ne l’est pas. Chez les Grecs & chez les Romains, le voleur étant condamné à une peine pécuniaire, il falloit punir le receleur de la même peine: car tout homme qui contribue de quelque façon que ce soit à un dommage, doit le réparer. Mais parmi nous, la peine du vol étant capitale, on n’a pas su, sans outrer les choses, punir le receleur comme le voleur. Celui qui reçoit le vol peut en mille occasions le recevoir innocemment; celui qui vole est toujours coupable: l’un empêche la conviction d’un crime déjà commis, l’autre commet ce crime: tout est passif dans l’un, il y a une action dans l’autre: il faut que le voleur surmonte plus d’obstacles, & que son ame se roidisse plus long-temps contre les lois. Note: Leg. I, ff. de receptatoribus.",
+      "french": "Les lois Grecques & Romaines punissoient le receleur du vol comme le voleur: la loi Françoise fait de même. Celles-là étoient raisonnables, celle-ci ne l’est pas. Chez les Grecs & chez les Romains, le voleur étant condamné à une peine pécuniaire, il falloit punir le receleur de la même peine: car tout homme qui contribue de quelque façon que ce soit à un dommage, doit le réparer. Mais parmi nous, la peine du vol étant capitale, on n’a pas su, sans outrer les choses, punir le receleur comme le voleur. Celui qui reçoit le vol peut en mille occasions le recevoir innocemment; celui qui vole est toujours coupable: l’un empêche la conviction d’un crime déjà commis, l’autre commet ce crime: tout est passif dans l’un, il y a une action dans l’autre: il faut que le voleur surmonte plus d’obstacles, & que son ame se roidisse plus long-temps contre les lois. Note: Leg. I, ff. de receptatoribus.",
+      "id": "EDL-45.36",
+      "indonesian": "Undang-undang Yunani dan Romawi menghukum penadah pencurian seperti pencuri: undang-undang Prancis melakukan hal sama. Undang-undang pertama masuk akal, undang-undang terakhir tidak. Di kalangan orang Yunani dan Romawi, pencuri yang dihukum hukuman uang, orang harus menghukum penadah hukuman sama: karena setiap orang yang menyumbang dengan cara apa pun kerugian harus memperbaikinya. Tetapi di kalangan kita, hukuman pencurian adalah hukuman mati, orang tidak tahu, tanpa melebih-lebihkan perkara, menghukum penadah seperti pencuri. Orang yang menerima pencurian dapat dalam seribu kesempatan menerimanya tanpa bersalah; orang yang mencuri selalu bersalah: yang satu mencegah keyakinan kejahatan yang sudah dilakukan, yang lain melakukan kejahatan ini: semuanya pasif pada yang satu, ada tindakan pada yang lain: pencuri harus mengatasi lebih banyak rintangan, dan jiwanya mengeras lebih lama melawan undang-undang. Catatan: Leg. I, ff. de receptatoribus.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les Jurisconsultes ont été plus loin: ils ont regardé le receleur comme plus odieux que le voleur; car sans eux, disent-ils, le vol ne pourroit être caché long-temps. Cela encore une fois pouvoit être bon, quand la peine étoit pécuniaire; il s’agissoit d’un dommage, & le receleur étoit ordinairement plus en état de le réparer: mais la peine devenue capitale, il auroit fallu se régler sur d’autres principes. Note: Leg. I, ff. de receptatoribus.",
+      "french": "Les Jurisconsultes ont été plus loin: ils ont regardé le receleur comme plus odieux que le voleur; car sans eux, disent-ils, le vol ne pourroit être caché long-temps. Cela encore une fois pouvoit être bon, quand la peine étoit pécuniaire; il s’agissoit d’un dommage, & le receleur étoit ordinairement plus en état de le réparer: mais la peine devenue capitale, il auroit fallu se régler sur d’autres principes. Note: Leg. I, ff. de receptatoribus.",
+      "id": "EDL-45.37",
+      "indonesian": "Yuris telah pergi lebih jauh: mereka memandang penadah lebih menjijikkan daripada pencuri; karena tanpa mereka, kata mereka, pencurian tidak dapat disembunyikan lama. Hal itu sekali lagi dapat baik apabila hukuman bersifat uang; menyangkut kerugian, dan penadah biasanya lebih mampu memperbaikinya: tetapi hukuman yang menjadi hukuman mati, orang harus mengatur diri menurut prinsip lain. Catatan: Leg. I, ff. de receptatoribus.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Qu’il ne faut point séparer les lois de l’objet pour lequel elles sont faites. Des lois Romaines sur le vol.",
+      "french": "CHAPITRE XIII. — Qu’il ne faut point séparer les lois de l’objet pour lequel elles sont faites. Des lois Romaines sur le vol.",
+      "id": "EDL-45.38",
+      "indonesian": "BAB XIII. — Bahwa orang tidak boleh memisahkan undang-undang dari sasaran pembuatannya. Tentang undang-undang Romawi mengenai pencurian.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Lorsque le voleur étoit surpris avec la chose volée, avant qu’il l’eût portée dans le lieu où il avoit résolu de la cacher, cela étoit appellé chez les Romains un vol manifeste; quand le voleur n’étoit découvert qu’après, c’étoit un vol non manifeste.",
+      "french": "Lorsque le voleur étoit surpris avec la chose volée, avant qu’il l’eût portée dans le lieu où il avoit résolu de la cacher, cela étoit appellé chez les Romains un vol manifeste; quand le voleur n’étoit découvert qu’après, c’étoit un vol non manifeste.",
+      "id": "EDL-45.39",
+      "indonesian": "Apabila pencuri dikejutkan bersama barang curian, sebelum membawanya ke tempat yang telah diputuskan untuk menyembunyikannya, hal itu disebut di kalangan orang Romawi pencurian nyata; apabila pencuri hanya ditemukan sesudahnya, itu pencurian tidak nyata.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi des douze tables ordonnoit que le voleur manifeste fût battu de verges, & réduit en servitude, s’il étoit pubere; ou seulement battu de verges, s’il étoit impubere: elle ne condamnoit le voleur non manifeste qu’au payement du double de la chose volée.",
+      "french": "La loi des douze tables ordonnoit que le voleur manifeste fût battu de verges, & réduit en servitude, s’il étoit pubere; ou seulement battu de verges, s’il étoit impubere: elle ne condamnoit le voleur non manifeste qu’au payement du double de la chose volée.",
+      "id": "EDL-45.40",
+      "indonesian": "Undang-undang dua belas tabel memerintahkan pencuri nyata dipukul tongkat dan dikurangi menjadi perhambaan, jika ia akil balig; atau hanya dipukul tongkat, jika ia belum akil balig: undang-undang itu hanya menghukum pencuri tidak nyata pembayaran dua kali barang curian.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Lorsque la loi Porcia eut aboli l’usage de battre de verges les citoyens, & de les réduire en servitude, le voleur manifeste fut condamné au quadruple, & on continua à punir du double le voleur non manifeste. Note: Voyez ce que dit Favorinus sur Aulugelle, liv. XX, chap. i.",
+      "french": "Lorsque la loi Porcia eut aboli l’usage de battre de verges les citoyens, & de les réduire en servitude, le voleur manifeste fut condamné au quadruple, & on continua à punir du double le voleur non manifeste. Note: Voyez ce que dit Favorinus sur Aulugelle, liv. XX, chap. i.",
+      "id": "EDL-45.41",
+      "indonesian": "Apabila undang-undang Porcia menghapuskan penggunaan memukul warga dengan tongkat dan menguranginya menjadi perhambaan, pencuri nyata dihukum empat kali, dan orang terus menghukum dua kali pencuri tidak nyata. Catatan: Lihat apa yang dikatakan Favorinus tentang Aulus Gellius buku XX bab i.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il paroît bizarre que ces lois missent une telle différence dans la qualité de ces deux crimes, & dans la peine qu’elles infligeoient: en effet, que le voleur fût surpris avant, ou après avoir porté le vol dans le lieu de sa destination; c’étoit une circonstance qui ne changeoit point la nature du crime. Je ne saurois douter que toute la théorie des lois Romaines sur le vol ne fût tirée des institutions Lacédémoniennes. Lycurgue, dans la vue de donner à ses citoyens de l’adresse, de la ruse & de l’activité, voulut qu’on exerçât les enfans au larcin, & qu’on fouettât rudement ceux qui s’y laisseroient surprendre: cela établit chez les Grecs, & ensuite chez les Romains une grande différence entre le vol manifeste & le vol non manifeste. Note: Conférez ce que dit Plutarque, vie de Lycurgue, avec les lois du digeste, au titre de furtis; & les institutes, liv. IV, tit. I, §. I, 2 & 3.",
+      "french": "Il paroît bizarre que ces lois missent une telle différence dans la qualité de ces deux crimes, & dans la peine qu’elles infligeoient: en effet, que le voleur fût surpris avant, ou après avoir porté le vol dans le lieu de sa destination; c’étoit une circonstance qui ne changeoit point la nature du crime. Je ne saurois douter que toute la théorie des lois Romaines sur le vol ne fût tirée des institutions Lacédémoniennes. Lycurgue, dans la vue de donner à ses citoyens de l’adresse, de la ruse & de l’activité, voulut qu’on exerçât les enfans au larcin, & qu’on fouettât rudement ceux qui s’y laisseroient surprendre: cela établit chez les Grecs, & ensuite chez les Romains une grande différence entre le vol manifeste & le vol non manifeste. Note: Conférez ce que dit Plutarque, vie de Lycurgue, avec les lois du digeste, au titre de furtis; & les institutes, liv. IV, tit. I, §. I, 2 & 3.",
+      "id": "EDL-45.42",
+      "indonesian": "Tampak aneh undang-undang ini meletakkan perbedaan begitu besar dalam kualitas kedua kejahatan ini, dan hukuman yang dijatuhkannya: memang, pencuri dikejutkan sebelum atau sesudah membawa pencurian ke tempat tujuannya adalah keadaan yang tidak mengubah sifat kejahatan. Saya tidak dapat meragukan seluruh teori undang-undang Romawi tentang pencurian diambil dari lembaga Lakedaimon. Lykurgos, dengan pandangan memberi warganya ketangkasan, kelicikan, dan keaktifan, ingin anak dilatih mencuri, dan orang mencambuk keras mereka yang membiarkan dirinya dikejutkan: hal itu menegakkan di kalangan orang Yunani, dan kemudian orang Romawi, perbedaan besar antara pencurian nyata dan pencurian tidak nyata. Catatan: Bandingkan apa yang dikatakan Plutarkhos, riwayat Lykurgos, dengan undang-undang digesta, pada judul de furtis; dan institusi buku IV judul I § I, 2, dan 3.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Chez les Romains, l’esclave qui avoit volé, étoit précipité de la roche Tarpéienne. Là, il n’étoit point question des institutions Lacédémoniennes; les lois de Lycurgue sur le vol n’avoient point été faites pour les esclaves; c’étoit les suivre que de s’en écarter en ce point.",
+      "french": "Chez les Romains, l’esclave qui avoit volé, étoit précipité de la roche Tarpéienne. Là, il n’étoit point question des institutions Lacédémoniennes; les lois de Lycurgue sur le vol n’avoient point été faites pour les esclaves; c’étoit les suivre que de s’en écarter en ce point.",
+      "id": "EDL-45.43",
+      "indonesian": "Di kalangan orang Romawi, budak yang telah mencuri dilemparkan dari batu Tarpeia. Di sana, tidak dibicarakan lembaga Lakedaimon; undang-undang Lykurgos tentang pencurian tidak dibuat untuk budak; mengikutinya adalah menyimpang darinya dalam titik ini.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "À Rome, lorsqu’un impubere avoit été surpris dans le vol, le préteur le faisoit battre de verges à sa volonté, comme on faisoit à Lacédémone. Tout ceci venoit de plus loin. Les Lacédémoniens avoient tiré ces usages des Crétois; & Platon, qui veut prouver que les institutions des Crétois étoient faites pour la guerre, cite celle-ci: « La faculté de supporter la douleur dans les combats particuliers, & dans les larcins qui obligent de se cacher. Note: Des lois, liv. I.",
+      "french": "À Rome, lorsqu’un impubere avoit été surpris dans le vol, le préteur le faisoit battre de verges à sa volonté, comme on faisoit à Lacédémone. Tout ceci venoit de plus loin. Les Lacédémoniens avoient tiré ces usages des Crétois; & Platon, qui veut prouver que les institutions des Crétois étoient faites pour la guerre, cite celle-ci: « La faculté de supporter la douleur dans les combats particuliers, & dans les larcins qui obligent de se cacher. Note: Des lois, liv. I.",
+      "id": "EDL-45.44",
+      "indonesian": "Di Roma, apabila anak belum akil balig dikejutkan dalam pencurian, praetor membuatnya dipukul tongkat menurut kehendaknya, sebagaimana dilakukan di Lakedaimon. Semua ini datang dari lebih jauh. Orang Lakedaimon telah mengambil kebiasaan ini dari orang Kreta; dan Plato, yang ingin membuktikan lembaga orang Kreta dibuat untuk perang, mengutip lembaga ini: «Kemampuan menanggung nyeri dalam duel perseorangan, dan pencurian yang mewajibkan bersembunyi. Catatan: Tentang undang-undang, buku I.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Comme les lois civiles dépendent des lois politiques, parce que c’est toujours pour une société qu’elles sont faites, il seroit bon que, quand on veut porter une loi civile d’une nation chez une autre, on examinât auparavant si elles ont toutes les deux les mêmes institutions & le même droit politique.",
+      "french": "Comme les lois civiles dépendent des lois politiques, parce que c’est toujours pour une société qu’elles sont faites, il seroit bon que, quand on veut porter une loi civile d’une nation chez une autre, on examinât auparavant si elles ont toutes les deux les mêmes institutions & le même droit politique.",
+      "id": "EDL-45.45",
+      "indonesian": "Karena undang-undang perdata bergantung pada undang-undang politik, karena selalu untuk masyarakat undang-undang itu dibuat, baik apabila, ketika orang ingin membawa undang-undang perdata suatu bangsa ke bangsa lain, orang memeriksa sebelumnya apakah keduanya mempunyai lembaga sama dan hukum politik sama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Ainsi, lorsque les lois sur le vol passerent des Crétois aux Lacédémoniens, comme elles y passerent avec le gouvernement & la constitution même, ces lois furent aussi sensées chez un de ces peuples qu’elles l’étoient chez l’autre. Mais lorsque de Lacédémone elles furent portées à Rome, comme elles n’y trouverent pas la même constitution, elles y furent toujours étrangeres, & n’eurent aucune liaison avec les autres lois civiles des Romains.",
+      "french": "Ainsi, lorsque les lois sur le vol passerent des Crétois aux Lacédémoniens, comme elles y passerent avec le gouvernement & la constitution même, ces lois furent aussi sensées chez un de ces peuples qu’elles l’étoient chez l’autre. Mais lorsque de Lacédémone elles furent portées à Rome, comme elles n’y trouverent pas la même constitution, elles y furent toujours étrangeres, & n’eurent aucune liaison avec les autres lois civiles des Romains.",
+      "id": "EDL-45.46",
+      "indonesian": "Demikianlah, apabila undang-undang tentang pencurian berpindah dari orang Kreta kepada orang Lakedaimon, karena undang-undang itu berpindah bersama pemerintahan dan konstitusi itu sendiri, undang-undang ini sama masuk akalnya di kalangan salah satu bangsa ini seperti di kalangan bangsa lain. Tetapi apabila dari Lakedaimon undang-undang itu dibawa ke Roma, karena di sana tidak menemukan konstitusi sama, undang-undang itu selalu asing di sana, dan tidak mempunyai hubungan dengan undang-undang perdata orang Romawi lain.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XIV. — Qu’il ne faut point séparer les lois des circonstances dans lesquelles elles ont été faites.",
+      "french": "CHAPITRE XIV. — Qu’il ne faut point séparer les lois des circonstances dans lesquelles elles ont été faites.",
+      "id": "EDL-45.47",
+      "indonesian": "BAB XIV. — Bahwa orang tidak boleh memisahkan undang-undang dari keadaan pembuatannya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Une loi d’Athenes vouloit que, lorsque la ville étoit assiégée, on fît mourir tous les gens inutiles. C’étoit une abominable loi politique, qui étoit une suite d’un abominable droit des gens. Chez les Grecs, les habitans d’une ville prise perdoient la liberté civile, & étoient vendus comme esclaves. La prise d’une ville emportoit son entiere destruction; & c’est l’origine non-seulement de ces défenses opiniâtres & de ces actions dénaturées, mais encore de ces lois atroces que l’on fit quelquefois. Note: Inutilis ætas occidatur, Syrian in Hermog.",
+      "french": "Une loi d’Athenes vouloit que, lorsque la ville étoit assiégée, on fît mourir tous les gens inutiles. C’étoit une abominable loi politique, qui étoit une suite d’un abominable droit des gens. Chez les Grecs, les habitans d’une ville prise perdoient la liberté civile, & étoient vendus comme esclaves. La prise d’une ville emportoit son entiere destruction; & c’est l’origine non-seulement de ces défenses opiniâtres & de ces actions dénaturées, mais encore de ces lois atroces que l’on fit quelquefois. Note: Inutilis ætas occidatur, Syrian in Hermog.",
+      "id": "EDL-45.48",
+      "indonesian": "Undang-undang Athena ingin bahwa, apabila kota dikepung, orang membuat mati semua orang tidak berguna. Itu undang-undang politik menjijikkan, yang merupakan akibat hukum bangsa menjijikkan. Di kalangan orang Yunani, penduduk kota yang diambil kehilangan kebebasan perdata, dan dijual sebagai budak. Pengambilan kota membawa kehancuran utuhnya; dan itulah asal bukan hanya pertahanan keras kepala dan tindakan tidak wajar ini, melainkan juga undang-undang keji yang kadang dibuat orang. Catatan: Inutilis ætas occidatur, Syrian in Hermog.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les lois Romaines vouloient que les médecins pussent être punis pour leur négligence ou pour leur impéritie. Dans ces cas, elles condamnoient à la déportation le médecin d’une condition un peu relevée, & à la mort celui qui étoit d’une condition plus basse. Par nos lois, il en est autrement. Les lois de Rome n’avoient pas été faites dans les mêmes circonstances que les nôtres: à Rome, s’ingéroit de la médecine qui vouloit; mais parmi nous les médecins sont obligés de faire des études, & de prendre certains grades; ils sont donc censés connoître leur art. Note: La loi Cornelia, de sicariis; institut. liv. IV. tit. 3, de lege Aquiliâ, §. 7.",
+      "french": "Les lois Romaines vouloient que les médecins pussent être punis pour leur négligence ou pour leur impéritie. Dans ces cas, elles condamnoient à la déportation le médecin d’une condition un peu relevée, & à la mort celui qui étoit d’une condition plus basse. Par nos lois, il en est autrement. Les lois de Rome n’avoient pas été faites dans les mêmes circonstances que les nôtres: à Rome, s’ingéroit de la médecine qui vouloit; mais parmi nous les médecins sont obligés de faire des études, & de prendre certains grades; ils sont donc censés connoître leur art. Note: La loi Cornelia, de sicariis; institut. liv. IV. tit. 3, de lege Aquiliâ, §. 7.",
+      "id": "EDL-45.49",
+      "indonesian": "Undang-undang Romawi ingin dokter dapat dihukum karena kelalaian atau ketidakcakapannya. Dalam hal ini, undang-undang itu menghukum deportasi dokter keadaan agak tinggi, dan mati dokter keadaan lebih rendah. Menurut undang-undang kita, halnya lain. Undang-undang Roma tidak dibuat dalam keadaan sama seperti undang-undang kita: di Roma, siapa yang ingin mencampuri kedokteran; tetapi di kalangan kita dokter wajib melakukan studi dan mengambil gelar tertentu; karena itu mereka dianggap mengenal seninya. Catatan: Undang-undang Cornelia, de sicariis; institusi buku IV judul 3, de lege Aquilia § 7.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XV. — Qu’il est bon quelquefois qu’une loi se corrige elle-même.",
+      "french": "CHAPITRE XV. — Qu’il est bon quelquefois qu’une loi se corrige elle-même.",
+      "id": "EDL-45.50",
+      "indonesian": "BAB XV. — Bahwa kadang baik undang-undang mengoreksi dirinya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi des douze tables permettoit de tuer le voleur de nuit, aussi bien que le voleur de jour, qui, étant poursuivi, se mettoit en défense; mais elle vouloit que celui qui tuoit le voleur, criât & appellât les citoyens; & c’est une chose que les lois qui permettent de se faire justice soi-même, doivent toujours exiger. C’est le cri de l’innocence, qui, dans le moment de l’action, appelle des témoins, appelle des juges. Il faut que le peuple prenne connoissance de l’action, & qu’il en prenne connoissance dans le moment qu’elle a été faite; dans un temps où tout parle, l’air, le visage, les passions, le silence, & où chaque parole condamne ou justifie. Une loi qui peut devenir si contraire à la sureté & à la liberté des citoyens, doit être exécutée dans la présence des citoyens. Note: Voyez la loi IV, ss. ad legem Aquiliam. Ibid. Voyez le décret Tassillon, ajouté à la loi des Bavarois, de popularibus leg. art. 4.",
+      "french": "La loi des douze tables permettoit de tuer le voleur de nuit, aussi bien que le voleur de jour, qui, étant poursuivi, se mettoit en défense; mais elle vouloit que celui qui tuoit le voleur, criât & appellât les citoyens; & c’est une chose que les lois qui permettent de se faire justice soi-même, doivent toujours exiger. C’est le cri de l’innocence, qui, dans le moment de l’action, appelle des témoins, appelle des juges. Il faut que le peuple prenne connoissance de l’action, & qu’il en prenne connoissance dans le moment qu’elle a été faite; dans un temps où tout parle, l’air, le visage, les passions, le silence, & où chaque parole condamne ou justifie. Une loi qui peut devenir si contraire à la sureté & à la liberté des citoyens, doit être exécutée dans la présence des citoyens. Note: Voyez la loi IV, ss. ad legem Aquiliam. Ibid. Voyez le décret Tassillon, ajouté à la loi des Bavarois, de popularibus leg. art. 4.",
+      "id": "EDL-45.51",
+      "indonesian": "Undang-undang dua belas tabel mengizinkan membunuh pencuri malam, juga pencuri siang, yang, dikejar, menempatkan diri membela; tetapi undang-undang itu ingin orang yang membunuh pencuri berteriak dan memanggil warga; dan itulah hal yang harus selalu dituntut undang-undang yang mengizinkan orang memberi keadilan kepada dirinya sendiri. Itulah teriakan kepolosan, yang, pada saat tindakan, memanggil saksi, memanggil hakim. Bangsa harus mengetahui tindakan, dan mengetahuinya pada saat tindakan itu dilakukan; pada masa semuanya berbicara, udara, wajah, nafsu, diam, dan setiap kata menghukum atau membenarkan. Undang-undang yang dapat menjadi begitu bertentangan dengan keamanan dan kebebasan warga harus dilaksanakan di hadapan warga. Catatan: Lihat undang-undang IV, ss. ad legem Aquiliam. Ibid. Lihat dekret Tassillon, yang ditambahkan undang-undang orang Bayern, de popularibus leg. art. 4.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XVI. — Choses à observer dans la composition des lois.",
+      "french": "CHAPITRE XVI. — Choses à observer dans la composition des lois.",
+      "id": "EDL-45.52",
+      "indonesian": "BAB XVI. — Hal yang diamati dalam penyusunan undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Ceux qui ont un génie assez étendu pour pouvoir donner des lois à leur nation ou à une autre, doivent faire de certaines attentions sur la maniere de les former.",
+      "french": "Ceux qui ont un génie assez étendu pour pouvoir donner des lois à leur nation ou à une autre, doivent faire de certaines attentions sur la maniere de les former.",
+      "id": "EDL-45.53",
+      "indonesian": "Mereka yang mempunyai kejeniusan cukup luas untuk dapat memberi undang-undang kepada bangsanya atau bangsa lain harus membuat perhatian tertentu tentang cara membentuknya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Le style en doit être concis. Les lois des douze tables sont un modele de précision: les enfans les apprenoient par cœur. Les novelles de Justinien sont si diffuses, qu’il fallut les abréger. Note: Ut carmen necessarium. Cicéron, de legibus, liv. II. C’est l’ouvrage d’Irnerius.",
+      "french": "Le style en doit être concis. Les lois des douze tables sont un modele de précision: les enfans les apprenoient par cœur. Les novelles de Justinien sont si diffuses, qu’il fallut les abréger. Note: Ut carmen necessarium. Cicéron, de legibus, liv. II. C’est l’ouvrage d’Irnerius.",
+      "id": "EDL-45.54",
+      "indonesian": "Gayanya harus ringkas. Undang-undang dua belas tabel adalah model ketepatan: anak mempelajarinya di luar kepala. Novela Yustinianus begitu menyebar sehingga orang harus meringkasnya. Catatan: Ut carmen necessarium. Cicero, de legibus buku II. Itu karya Irnerius.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Le style des lois doit être simple; l’expression directe s’entend toujours mieux que l’expression réfléchie. Il n’y a point de majesté dans les lois du bas empire; on y fait parler les princes comme des rhéteurs. Quand le style des lois est enflé, on ne les regarde que comme un ouvrage d’ostentation.",
+      "french": "Le style des lois doit être simple; l’expression directe s’entend toujours mieux que l’expression réfléchie. Il n’y a point de majesté dans les lois du bas empire; on y fait parler les princes comme des rhéteurs. Quand le style des lois est enflé, on ne les regarde que comme un ouvrage d’ostentation.",
+      "id": "EDL-45.55",
+      "indonesian": "Gaya undang-undang harus sederhana; ungkapan langsung selalu lebih dipahami daripada ungkapan reflektif. Tidak ada keagungan dalam undang-undang kekaisaran rendah; di sana orang membuat pangeran berbicara seperti ahli retorika. Apabila gaya undang-undang membengkak, orang hanya memandangnya sebagai karya pamer.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il est essentiel que les paroles des lois réveillent chez tous les hommes les mêmes idées. Le cardinal de Richelieu convenoit que l’on pouvoit accuser un ministre devant le roi; mais il vouloit que l’on fût puni si les choses qu’on prouvoit n’étoient pas considérables: ce qui devoit empêcher tout le monde de dire quelque vérité que ce fût contre lui, puisqu’une chose considérable est entiérement relative, & que ce qui est considérable pour quelqu’un ne l’est pas pour un autre. Note: Testament politique.",
+      "french": "Il est essentiel que les paroles des lois réveillent chez tous les hommes les mêmes idées. Le cardinal de Richelieu convenoit que l’on pouvoit accuser un ministre devant le roi; mais il vouloit que l’on fût puni si les choses qu’on prouvoit n’étoient pas considérables: ce qui devoit empêcher tout le monde de dire quelque vérité que ce fût contre lui, puisqu’une chose considérable est entiérement relative, & que ce qui est considérable pour quelqu’un ne l’est pas pour un autre. Note: Testament politique.",
+      "id": "EDL-45.56",
+      "indonesian": "Penting kata undang-undang membangkitkan pada semua orang gagasan sama. Kardinal Richelieu menyetujui orang dapat menuduh menteri di hadapan raja; tetapi ia ingin orang dihukum jika hal yang dibuktikan tidak penting: yang harus mencegah semua orang mengatakan kebenaran apa pun melawan dia, karena hal penting sama sekali relatif, dan apa yang penting bagi seseorang tidak penting bagi orang lain. Catatan: Testament politique.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi d’Honorius punissoit de mort celui qui achetoit comme serf un affranchi, ou qui auroit voulu l’inquiéter. Il ne falloit point se servir d’une expression si vague: l’inquiétude que l’on cause à un homme dépend entiérement du degré de sa sensibilité. Note: Aut quâlibet manumissione donatum inquietare voluerit. Appendice au code Théodosien, dans le premier tome des œuvres du P. Sirmond, p. 737.",
+      "french": "La loi d’Honorius punissoit de mort celui qui achetoit comme serf un affranchi, ou qui auroit voulu l’inquiéter. Il ne falloit point se servir d’une expression si vague: l’inquiétude que l’on cause à un homme dépend entiérement du degré de sa sensibilité. Note: Aut quâlibet manumissione donatum inquietare voluerit. Appendice au code Théodosien, dans le premier tome des œuvres du P. Sirmond, p. 737.",
+      "id": "EDL-45.57",
+      "indonesian": "Undang-undang Honorius menghukum mati orang yang membeli sebagai hamba orang yang dibebaskan, atau ingin mengganggunya. Orang tidak harus menggunakan ungkapan begitu kabur: gangguan yang disebabkan kepada seseorang sama sekali bergantung derajat kepekaannya. Catatan: Aut quâlibet manumissione donatum inquietare voluerit. Lampiran kodeks Theodosius, dalam tome pertama karya Pastor Sirmond hlm. 737.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Lorsque la loi doit faire quelque vexation, il faut, autant qu’on le peut, éviter de la faire à prix d’argent. Mille causes changent la valeur de la monnoie; & avec la même dénomination, on n’a plus la même chose. On fait l’histoire de cet impertinent de Rome, qui donnoit des soufflets à tous ceux qu’il rencontroit, & leur faisoit présenter les vingt-cinq sous de la loi des douze tables. Note: Aulugelle liv. XX, chap. i.",
+      "french": "Lorsque la loi doit faire quelque vexation, il faut, autant qu’on le peut, éviter de la faire à prix d’argent. Mille causes changent la valeur de la monnoie; & avec la même dénomination, on n’a plus la même chose. On fait l’histoire de cet impertinent de Rome, qui donnoit des soufflets à tous ceux qu’il rencontroit, & leur faisoit présenter les vingt-cinq sous de la loi des douze tables. Note: Aulugelle liv. XX, chap. i.",
+      "id": "EDL-45.58",
+      "indonesian": "Apabila undang-undang harus membuat gangguan tertentu, orang harus, sejauh dapat, menghindari membuatnya dengan harga uang. Seribu sebab mengubah nilai uang; dan dengan nama sama, orang tidak lagi mempunyai hal sama. Orang membuat kisah orang kurang ajar Roma ini, yang memberi tamparan kepada semua orang yang ditemuinya, dan membuat mereka menunjukkan dua puluh lima sou undang-undang dua belas tabel. Catatan: Aulus Gellius buku XX bab i.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Lorsque, dans une loi, l’on a bien fixé les idées des choses, il ne faut point revenir à des expressions vagues. Dans l’ordonnance criminelle de Louis XIV, après qu’on a fait l’énumération exacte des cas royaux, on ajoute ces mots: « Et ceux dont de tous temps les juges royaux ont jugé; » ce qui fait rentrer dans l’arbitraire dont on venoit de sortir. Note: On trouve, dans le procès-verbal de cette ordonnance, les motifs que l’on eut pour cela.",
+      "french": "Lorsque, dans une loi, l’on a bien fixé les idées des choses, il ne faut point revenir à des expressions vagues. Dans l’ordonnance criminelle de Louis XIV, après qu’on a fait l’énumération exacte des cas royaux, on ajoute ces mots: « Et ceux dont de tous temps les juges royaux ont jugé; » ce qui fait rentrer dans l’arbitraire dont on venoit de sortir. Note: On trouve, dans le procès-verbal de cette ordonnance, les motifs que l’on eut pour cela.",
+      "id": "EDL-45.59",
+      "indonesian": "Apabila, dalam undang-undang, orang telah menetapkan dengan baik gagasan perkara, orang tidak boleh kembali kepada ungkapan kabur. Dalam ordonansi pidana Louis XIV, sesudah orang membuat enumerasi tepat hal kerajaan, orang menambah kata ini: «Dan hal yang sejak segala masa telah diadili hakim kerajaan;» yang membuat orang masuk kembali kesewenangan yang baru saja ditinggalkan. Catatan: Ditemukan, dalam berita acara ordonansi ini, motif yang dimiliki orang untuk itu.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Charles VII. dit qu’il apprend que des parties font appel, trois, quatre & six mois après le jugement, contre la coutume du royaume en pays coutumier: il ordonne qu’on appellera incontinent, à moins qu’il n’y ait fraude ou dol du procureur, ou qu’il n’y ait grande & évidente cause de relever l’appellant. La fin de cette loi détruit le commencement; & elle le détruisit si bien, que dans la suite on a appellé pendant trente ans. Note: Dans son ordonnance de Montel-lès-Tours, l’an 1453. On pouvoit punir le procureur, sans qu’il fût nécessaire de troubler l’ordre public. L’ordonnance de 1667 a fait des réglemens là-dessus.",
+      "french": "Charles VII. dit qu’il apprend que des parties font appel, trois, quatre & six mois après le jugement, contre la coutume du royaume en pays coutumier: il ordonne qu’on appellera incontinent, à moins qu’il n’y ait fraude ou dol du procureur, ou qu’il n’y ait grande & évidente cause de relever l’appellant. La fin de cette loi détruit le commencement; & elle le détruisit si bien, que dans la suite on a appellé pendant trente ans. Note: Dans son ordonnance de Montel-lès-Tours, l’an 1453. On pouvoit punir le procureur, sans qu’il fût nécessaire de troubler l’ordre public. L’ordonnance de 1667 a fait des réglemens là-dessus.",
+      "id": "EDL-45.60",
+      "indonesian": "Charles VII mengatakan ia belajar bahwa pihak memanggil, tiga, empat, dan enam bulan sesudah putusan, melawan adat kerajaan di negeri adat: ia memerintahkan orang akan memanggil segera, kecuali ada penipuan atau kecurangan jaksa, atau ada sebab besar dan nyata mengangkat pemanggil. Akhir undang-undang ini menghancurkan permulaannya; dan menghancurkannya begitu baik sehingga kemudian orang memanggil selama tiga puluh tahun. Catatan: Dalam ordonansinya dari Montel-lès-Tours tahun 1453. Orang dapat menghukum jaksa, tanpa perlu mengganggu tatanan publik. Ordonansi 1667 telah membuat peraturan tentang hal itu.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi des Lombards ne veut pas qu’une femme qui a pris un habit de religieuse, quoiqu’elle ne soit pas consacrée, puisse se marier: « car, dit-elle, si un époux qui a engagé à lui une femme seulement par un anneau, ne peut pas sans crime en épouser une autre, à plus forte raison l’épouse de Dieu ou de la sainte Vierge… ». Je dis que, dans les lois, il faut raisonner de la réalité à la réalité; & non pas de la réalité à la figure, ou de la figure à la réalité. Note: Liv. II. tit. 37.",
+      "french": "La loi des Lombards ne veut pas qu’une femme qui a pris un habit de religieuse, quoiqu’elle ne soit pas consacrée, puisse se marier: « car, dit-elle, si un époux qui a engagé à lui une femme seulement par un anneau, ne peut pas sans crime en épouser une autre, à plus forte raison l’épouse de Dieu ou de la sainte Vierge… ». Je dis que, dans les lois, il faut raisonner de la réalité à la réalité; & non pas de la réalité à la figure, ou de la figure à la réalité. Note: Liv. II. tit. 37.",
+      "id": "EDL-45.61",
+      "indonesian": "Undang-undang orang Lombardia tidak ingin perempuan yang telah mengambil pakaian biarawati, meskipun tidak dikuduskan, dapat menikah: «karena, katanya, jika suami yang telah mengikat perempuan kepadanya hanya dengan cincin tidak dapat tanpa kejahatan menikahi perempuan lain, lebih lagi istri Allah atau Perawan suci…». Saya katakan bahwa, dalam undang-undang, orang harus bernalar dari realitas kepada realitas; dan bukan dari realitas kepada kiasan, atau kiasan kepada realitas. Catatan: Buku II judul 37.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Une loi de Constantin veut que le témoignage seul de l’évêque suffise, sans ouir d’autres témoins. Ce prince prenoit un chemin bien court; il jugeoit des affaires par les personnes, & des personnes par les dignités. Note: Dans l’appendice du P. Sismond au code Théodosien, tome I.",
+      "french": "Une loi de Constantin veut que le témoignage seul de l’évêque suffise, sans ouir d’autres témoins. Ce prince prenoit un chemin bien court; il jugeoit des affaires par les personnes, & des personnes par les dignités. Note: Dans l’appendice du P. Sismond au code Théodosien, tome I.",
+      "id": "EDL-45.62",
+      "indonesian": "Undang-undang Konstantinus ingin kesaksian uskup saja cukup, tanpa mendengar saksi lain. Pangeran ini mengambil jalan sangat pendek; ia menilai urusan menurut orang, dan orang menurut martabat. Catatan: Dalam lampiran Pastor Sismond pada kodeks Theodosius tome I.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les lois ne doivent point être subtiles; elles sont faites pour des gens de médiocre entendement: elles ne sont point un art de logique, mais la raison simple d’un pere de famille.",
+      "french": "Les lois ne doivent point être subtiles; elles sont faites pour des gens de médiocre entendement: elles ne sont point un art de logique, mais la raison simple d’un pere de famille.",
+      "id": "EDL-45.63",
+      "indonesian": "Undang-undang tidak boleh halus; undang-undang dibuat untuk orang pemahaman sedang: undang-undang bukan seni logika, melainkan akal sederhana ayah keluarga.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Lorsque dans une loi les exceptions, limitations, modifications, ne sont point nécessaires, il vaut beaucoup mieux n’en point mettre; de pareils détails jettent dans de nouveaux détails.",
+      "french": "Lorsque dans une loi les exceptions, limitations, modifications, ne sont point nécessaires, il vaut beaucoup mieux n’en point mettre; de pareils détails jettent dans de nouveaux détails.",
+      "id": "EDL-45.64",
+      "indonesian": "Apabila dalam undang-undang pengecualian, pembatasan, modifikasi tidak perlu, jauh lebih baik tidak meletakkannya; rincian seperti itu melemparkan ke rincian baru.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il ne faut point faire de changement dans une loi, sans une raison suffisante. Justinien ordonna qu’un mari pourroit être répudié, sans que la femme perdît sa dot, si pendant deux ans il n’avoit pu consommer le mariage. Il changea sa loi, & donna trois ans au pauvre malheureux. Mais, dans un cas pareil, deux ans en valent trois, & trois n’en valent pas plus que deux. Note: Leg. I. cod. de repudiis. Voyez l’authentique sed hodiè, au code de repudiis.",
+      "french": "Il ne faut point faire de changement dans une loi, sans une raison suffisante. Justinien ordonna qu’un mari pourroit être répudié, sans que la femme perdît sa dot, si pendant deux ans il n’avoit pu consommer le mariage. Il changea sa loi, & donna trois ans au pauvre malheureux. Mais, dans un cas pareil, deux ans en valent trois, & trois n’en valent pas plus que deux. Note: Leg. I. cod. de repudiis. Voyez l’authentique sed hodiè, au code de repudiis.",
+      "id": "EDL-45.65",
+      "indonesian": "Orang tidak boleh membuat perubahan dalam undang-undang tanpa alasan cukup. Yustinianus memerintahkan suami dapat diceraikan, tanpa perempuan kehilangan maharnya, jika selama dua tahun ia tidak dapat menyempurnakan perkawinan. Ia mengubah undang-undangnya, dan memberi tiga tahun kepada orang malang yang miskin. Tetapi, dalam hal seperti itu, dua tahun sama dengan tiga, dan tiga tidak lebih bernilai daripada dua. Catatan: Leg. I. cod. de repudiis. Lihat authentique sed hodiè, pada kodeks de repudiis.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Lorsqu’on fait tant que de rendre raison d’une loi, il faut que cette raison soit digne d’elle. Une loi Romaine décide qu’un aveugle ne peut pas plaider, parce qu’il ne voit pas les ornemens de la magistrature. Il faut l’avoir fait exprès, pour donner une si mauvaise raison, quand il s’en présentoit tant de bonnes. Note: Leg. I, ff. de postulando.",
+      "french": "Lorsqu’on fait tant que de rendre raison d’une loi, il faut que cette raison soit digne d’elle. Une loi Romaine décide qu’un aveugle ne peut pas plaider, parce qu’il ne voit pas les ornemens de la magistrature. Il faut l’avoir fait exprès, pour donner une si mauvaise raison, quand il s’en présentoit tant de bonnes. Note: Leg. I, ff. de postulando.",
+      "id": "EDL-45.66",
+      "indonesian": "Apabila orang sampai memberi alasan undang-undang, alasan ini harus layak baginya. Undang-undang Romawi memutuskan orang buta tidak dapat bersidang, karena ia tidak melihat hiasan magistrat. Orang harus melakukannya dengan sengaja untuk memberi alasan begitu buruk, apabila begitu banyak alasan baik muncul. Catatan: Leg. I, ff. de postulando.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Le jurisconsulte Paul dit que l’enfant naît parfait au septieme mois, & que la raison des nombres de Pythagore semble le prouver. Il est singulier qu’on juge ces choses sur la raison des nombres de Pythagore. Note: Dans les sentences, liv. IV, tit. 9.",
+      "french": "Le jurisconsulte Paul dit que l’enfant naît parfait au septieme mois, & que la raison des nombres de Pythagore semble le prouver. Il est singulier qu’on juge ces choses sur la raison des nombres de Pythagore. Note: Dans les sentences, liv. IV, tit. 9.",
+      "id": "EDL-45.67",
+      "indonesian": "Yuris Paulus mengatakan anak lahir sempurna pada bulan ketujuh, dan alasan bilangan Pythagoras tampaknya membuktikannya. Aneh orang menilai hal ini menurut alasan bilangan Pythagoras. Catatan: Dalam kalimat, buku IV judul 9.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Quelques jurisconsultes François ont dit que, lorsque le roi acquéroit quelque pays, les églises y devenoient sujettes au droit de régale, parce que la couronne du roi est ronde. Je ne discuterai point ici les droits du roi, & si dans ce cas la raison de la loi civile ou ecclésiastique doit céder à la raison de la loi politique: mais je dirai que des droits si respectables doivent être défendus par des maximes graves. Qui a jamais vu fonder sur la figure d’un signe d’une dignité, les droits réels de cette dignité?",
+      "french": "Quelques jurisconsultes François ont dit que, lorsque le roi acquéroit quelque pays, les églises y devenoient sujettes au droit de régale, parce que la couronne du roi est ronde. Je ne discuterai point ici les droits du roi, & si dans ce cas la raison de la loi civile ou ecclésiastique doit céder à la raison de la loi politique: mais je dirai que des droits si respectables doivent être défendus par des maximes graves. Qui a jamais vu fonder sur la figure d’un signe d’une dignité, les droits réels de cette dignité?",
+      "id": "EDL-45.68",
+      "indonesian": "Beberapa yuris Prancis telah mengatakan bahwa, apabila raja memperoleh negeri tertentu, gereja di sana menjadi tunduk hukum regale, karena mahkota raja bulat. Saya tidak akan membahas di sini hak raja, dan apakah dalam hal ini alasan undang-undang perdata atau gerejawi harus menyerah kepada alasan undang-undang politik: tetapi saya akan mengatakan hak begitu terhormat harus dibela maksim serius. Siapa pernah melihat mendirikan atas bentuk tanda martabat hak nyata martabat ini?",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Davila dit que Charles IX fut déclaré majeur au Parlement de Rouen à quatorze ans commencés, parce que les lois veulent qu’on compte le temps du moment au moment, lorsqu’il s’agit de la restitution & de l’administration des biens du pupile: au lieu qu’elle regarde l’année commencée comme une année complette, lorsqu’il s’agit d’acquérir des honneurs. Je n’ai garde de censurer une disposition qui ne paroît pas avoir eu jusqu’ici d’inconvénient; je dirai seulement que la raison alléguée par le chancelier de l’Hôpital n’étoit pas la vraie: il s’en faut bien que le gouvernement des peuples ne soit qu’un honneur. Note: Della guerra civile di Francia, pag. 96.",
+      "french": "Davila dit que Charles IX fut déclaré majeur au Parlement de Rouen à quatorze ans commencés, parce que les lois veulent qu’on compte le temps du moment au moment, lorsqu’il s’agit de la restitution & de l’administration des biens du pupile: au lieu qu’elle regarde l’année commencée comme une année complette, lorsqu’il s’agit d’acquérir des honneurs. Je n’ai garde de censurer une disposition qui ne paroît pas avoir eu jusqu’ici d’inconvénient; je dirai seulement que la raison alléguée par le chancelier de l’Hôpital n’étoit pas la vraie: il s’en faut bien que le gouvernement des peuples ne soit qu’un honneur. Note: Della guerra civile di Francia, pag. 96.",
+      "id": "EDL-45.69",
+      "indonesian": "Davila mengatakan Charles IX dinyatakan dewasa di Parlemen Rouen pada umur empat belas tahun dimulai, karena undang-undang ingin orang menghitung waktu dari saat ke saat, apabila menyangkut restitusi dan administrasi harta anak di bawah umur: sedangkan undang-undang memandang tahun yang dimulai sebagai tahun lengkap, apabila menyangkut memperoleh kehormatan. Saya tidak akan mencela ketentuan yang tampaknya sampai sekarang tidak mempunyai kerugian; saya hanya akan mengatakan alasan yang diajukan kanselir l’Hôpital bukan alasan benar: jauh pemerintahan bangsa hanya kehormatan. Catatan: Della guerra civile di Francia hlm. 96.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "En fait de présomption, celle de la loi vaut mieux que celle de l’homme. La loi Françoise regarde comme frauduleux tous les actes faits par un marchand dans les dix jours qui ont précédé sa banqueroute: c’est la présomption de la loi. La loi Romaine infligeoit des peines au mari qui gardoit sa femme après l’adultere, à moins qu’il n’y fût déterminé par la crainte de l’événement d’un procès, ou par la négligence de sa propre honte; & c’est la présomption de l’homme. Il falloit que le juge présumât les motifs de la conduite du mari, & qu’il se déterminât sur une maniere de penser très-obscure. Lorsque le juge présume, les jugemens deviennent arbitraires; lorsque la loi présume, elle donne au juge une regle fixe. Note: Elle est du mois de novembre, 1702.",
+      "french": "En fait de présomption, celle de la loi vaut mieux que celle de l’homme. La loi Françoise regarde comme frauduleux tous les actes faits par un marchand dans les dix jours qui ont précédé sa banqueroute: c’est la présomption de la loi. La loi Romaine infligeoit des peines au mari qui gardoit sa femme après l’adultere, à moins qu’il n’y fût déterminé par la crainte de l’événement d’un procès, ou par la négligence de sa propre honte; & c’est la présomption de l’homme. Il falloit que le juge présumât les motifs de la conduite du mari, & qu’il se déterminât sur une maniere de penser très-obscure. Lorsque le juge présume, les jugemens deviennent arbitraires; lorsque la loi présume, elle donne au juge une regle fixe. Note: Elle est du mois de novembre, 1702.",
+      "id": "EDL-45.70",
+      "indonesian": "Dalam hal praduga, praduga undang-undang lebih baik daripada praduga manusia. Undang-undang Prancis memandang curang semua tindakan yang dilakukan pedagang dalam sepuluh hari sebelum kebangkrutannya: itulah praduga undang-undang. Undang-undang Romawi menjatuhkan hukuman kepada suami yang menyimpan istrinya sesudah perzinaan, kecuali ia ditentukan oleh ketakutan peristiwa perkara, atau kelalaian kehormatannya sendiri; dan itulah praduga manusia. Hakim harus menduga motif perilaku suami, dan menentukan diri menurut cara berpikir sangat gelap. Apabila hakim menduga, putusan menjadi sewenang-wenang; apabila undang-undang menduga, ia memberi hakim aturan tetap. Catatan: Undang-undang itu bulan November 1702.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi de Platon, comme j’ai dit, vouloit qu’on punît celui qui se tueroit, non pas pour éviter l’ignominie, mais par foiblesse. Cette loi étoit vicieuse, en ce que, dans le seul cas où l’on ne pouvoit pas tirer du criminel l’aveu du motif qui l’avoit fait agir, elle vouloit que le juge se déterminât sur ces motifs. Note: Liv. IX des Lois.",
+      "french": "La loi de Platon, comme j’ai dit, vouloit qu’on punît celui qui se tueroit, non pas pour éviter l’ignominie, mais par foiblesse. Cette loi étoit vicieuse, en ce que, dans le seul cas où l’on ne pouvoit pas tirer du criminel l’aveu du motif qui l’avoit fait agir, elle vouloit que le juge se déterminât sur ces motifs. Note: Liv. IX des Lois.",
+      "id": "EDL-45.71",
+      "indonesian": "Undang-undang Plato, sebagaimana saya katakan, ingin orang menghukum orang yang membunuh dirinya, bukan untuk menghindari kehinaan, melainkan karena kelemahan. Undang-undang ini cacat karena, dalam satu-satunya hal orang tidak dapat menarik dari penjahat pengakuan motif yang telah membuatnya bertindak, undang-undang itu ingin hakim menentukan diri menurut motif ini. Catatan: Buku IX Undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Comme les lois inutiles affoiblissent les lois nécessaires, celles qu’on peut éluder affoiblissent la législation. Une loi doit avoir son effet, & il ne faut pas permettre d’y déroger par une convention particuliere.",
+      "french": "Comme les lois inutiles affoiblissent les lois nécessaires, celles qu’on peut éluder affoiblissent la législation. Une loi doit avoir son effet, & il ne faut pas permettre d’y déroger par une convention particuliere.",
+      "id": "EDL-45.72",
+      "indonesian": "Sebagaimana undang-undang tidak berguna melemahkan undang-undang perlu, undang-undang yang dapat dielakkan melemahkan legislasi. Undang-undang harus mempunyai akibatnya, dan orang tidak boleh mengizinkan menyimpang darinya dengan perjanjian khusus.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "La loi Falcidie ordonnoit, chez les Romains, que l’héritier eût toujours la quatrieme partie de l’hérédité: une autre loi permit au testateur de défendre à l’héritier de retenir cette quatrieme partie: c’est se jouer des lois. La loi Falcidie devenoit inutile: car, si le testateur vouloit favoriser son héritier; celui-ci n’avoit pas besoin de la loi Falcidie; & s’il ne vouloit pas le favoriser, il lui défendoit de se servir de la loi Falcidie. Note: C’est l’authentique, sed cùm testator.",
+      "french": "La loi Falcidie ordonnoit, chez les Romains, que l’héritier eût toujours la quatrieme partie de l’hérédité: une autre loi permit au testateur de défendre à l’héritier de retenir cette quatrieme partie: c’est se jouer des lois. La loi Falcidie devenoit inutile: car, si le testateur vouloit favoriser son héritier; celui-ci n’avoit pas besoin de la loi Falcidie; & s’il ne vouloit pas le favoriser, il lui défendoit de se servir de la loi Falcidie. Note: C’est l’authentique, sed cùm testator.",
+      "id": "EDL-45.73",
+      "indonesian": "Undang-undang Falcidia memerintahkan, di kalangan orang Romawi, ahli waris selalu mempunyai seperempat pewarisan: undang-undang lain mengizinkan pewasiat melarang ahli waris menahan seperempat ini: itu mempermainkan undang-undang. Undang-undang Falcidia menjadi tidak berguna: karena, jika pewasiat ingin menguntungkan ahli warisnya, ahli waris tidak memerlukan undang-undang Falcidia; dan jika ia tidak ingin menguntungkannya, ia melarangnya menggunakan undang-undang Falcidia. Catatan: Itu authentique, sed cùm testator.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il faut prendre garde que les lois soient conçues de maniere qu’elles ne choquent point la nature des choses. Dans la proscription du prince d’Orange, Philippe II promet à celui qui le tuera de donner à lui ou à ses héritiers, vingt-cinq mille écus & la noblesse; & cela en parole de roi, & comme serviteur de Dieu. La noblesse promise pour une telle action! une telle action ordonnée en qualité de serviteur de Dieu! Tout cela renverse également les idées de l’honneur, celles de la morale, & celles de la religion.",
+      "french": "Il faut prendre garde que les lois soient conçues de maniere qu’elles ne choquent point la nature des choses. Dans la proscription du prince d’Orange, Philippe II promet à celui qui le tuera de donner à lui ou à ses héritiers, vingt-cinq mille écus & la noblesse; & cela en parole de roi, & comme serviteur de Dieu. La noblesse promise pour une telle action! une telle action ordonnée en qualité de serviteur de Dieu! Tout cela renverse également les idées de l’honneur, celles de la morale, & celles de la religion.",
+      "id": "EDL-45.74",
+      "indonesian": "Orang harus menjaga undang-undang dirancang dengan cara tidak menyinggung sifat perkara. Dalam prosripsi pangeran Oranye, Philippe II menjanjikan kepada orang yang akan membunuhnya memberi kepadanya atau ahli warisnya dua puluh lima ribu ecu dan kebangsawanan; dan itu dengan kata raja, dan sebagai hamba Allah. Kebangsawanan yang dijanjikan untuk tindakan seperti itu! Tindakan seperti itu diperintahkan dalam kualitas hamba Allah! Semua itu sama-sama membalik gagasan kehormatan, moral, dan agama.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il est rare qu’il faille défendre une chose qui n’est pas mauvaise, sous prétexte de quelque perfection qu’on imagine.",
+      "french": "Il est rare qu’il faille défendre une chose qui n’est pas mauvaise, sous prétexte de quelque perfection qu’on imagine.",
+      "id": "EDL-45.75",
+      "indonesian": "Jarang orang harus melarang hal yang tidak buruk, dengan dalih kesempurnaan tertentu yang dibayangkan orang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il faut dans les lois une certaine candeur. Faites pour punir la méchanceté des hommes, elles doivent avoir elles-mêmes la plus grande innocence. On peut voir dans la loi des Wisigoths cette requête ridicule, par laquelle on fit obliger les Juifs à manger toutes les choses apprêtées avec du cochon, pourvu qu’ils ne mangeassent point du cochon même. C’étoit une grande cruauté: on les soumettoit à une loi contraire à la leur; on ne leur laissoit garder de la leur que ce qui pouvoit être un signe pour les reconnoître. Note: Liv. XII, tit. 2. §. 16.",
+      "french": "Il faut dans les lois une certaine candeur. Faites pour punir la méchanceté des hommes, elles doivent avoir elles-mêmes la plus grande innocence. On peut voir dans la loi des Wisigoths cette requête ridicule, par laquelle on fit obliger les Juifs à manger toutes les choses apprêtées avec du cochon, pourvu qu’ils ne mangeassent point du cochon même. C’étoit une grande cruauté: on les soumettoit à une loi contraire à la leur; on ne leur laissoit garder de la leur que ce qui pouvoit être un signe pour les reconnoître. Note: Liv. XII, tit. 2. §. 16.",
+      "id": "EDL-45.76",
+      "indonesian": "Perlu dalam undang-undang ketulusan tertentu. Dibuat untuk menghukum kejahatan manusia, undang-undang itu sendiri harus mempunyai kepolosan terbesar. Orang dapat melihat dalam undang-undang orang Wisigoth permohonan menggelikan ini, yang dengannya orang membuat orang Yahudi wajib makan semua hal yang disiapkan dengan babi, asalkan mereka tidak makan babi itu sendiri. Itu kekejaman besar: orang menundukkan mereka undang-undang yang bertentangan dengan undang-undang mereka; orang hanya membiarkan mereka menjaga dari undang-undang mereka apa yang dapat menjadi tanda mengenal mereka. Catatan: Buku XII judul 2 § 16.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XVII. — Mauvaise maniere de donner des lois.",
+      "french": "CHAPITRE XVII. — Mauvaise maniere de donner des lois.",
+      "id": "EDL-45.77",
+      "indonesian": "BAB XVII. — Cara buruk memberi undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Les empereurs Romains manifestoient comme nos princes leurs volontés par des décrets & des édits: mais ce que nos princes ne font pas, ils permirent que les juges ou les particuliers, dans leurs différents, les interrogeassent par lettres; & leurs réponses étoient appellées des rescrits. Les décrétales des papes sont, à proprement parler, des rescrits. On sent que c’est une mauvaise sorte de législation. Ceux qui demandent ainsi des lois sont de mauvais guides pour le législateur; les faits sont toujours mal exposés. Trajan, dit Jules Capitolin, refusa souvent de donner de ces sortes de rescrits, afin qu’on n’étendît pas à tous les cas une décision & souvent une faveur particuliere. Macrin avoit résolu d’abolir tous ces rescrits; il ne pouvoit souffrir qu’on regardât comme des lois les réponses de Commode, de Caracalla, & de tous ces autres princes pleins d’impéritie. Justinien pensa autrement, & il en remplit sa compilation. Note: Voyez Jules Capitolin, in Macrino. Ibid.",
+      "french": "Les empereurs Romains manifestoient comme nos princes leurs volontés par des décrets & des édits: mais ce que nos princes ne font pas, ils permirent que les juges ou les particuliers, dans leurs différents, les interrogeassent par lettres; & leurs réponses étoient appellées des rescrits. Les décrétales des papes sont, à proprement parler, des rescrits. On sent que c’est une mauvaise sorte de législation. Ceux qui demandent ainsi des lois sont de mauvais guides pour le législateur; les faits sont toujours mal exposés. Trajan, dit Jules Capitolin, refusa souvent de donner de ces sortes de rescrits, afin qu’on n’étendît pas à tous les cas une décision & souvent une faveur particuliere. Macrin avoit résolu d’abolir tous ces rescrits; il ne pouvoit souffrir qu’on regardât comme des lois les réponses de Commode, de Caracalla, & de tous ces autres princes pleins d’impéritie. Justinien pensa autrement, & il en remplit sa compilation. Note: Voyez Jules Capitolin, in Macrino. Ibid.",
+      "id": "EDL-45.78",
+      "indonesian": "Kaisar Romawi menyatakan seperti pangeran kita kehendaknya dengan dekret dan edik: tetapi apa yang tidak dilakukan pangeran kita, mereka mengizinkan hakim atau perseorangan, dalam perselisihannya, menanyai mereka dengan surat; dan jawabannya disebut reskrip. Dekretale paus adalah, sebenarnya, reskrip. Orang merasakan itu jenis legislasi buruk. Mereka yang meminta undang-undang demikian adalah pemandu buruk bagi pembuat undang-undang; fakta selalu buruk diuraikan. Trajanus, kata Julius Capitolinus, sering menolak memberi reskrip jenis ini, agar orang tidak memperluas kepada semua hal keputusan dan sering keuntungan khusus. Macrinus telah memutuskan menghapuskan semua reskrip ini; ia tidak dapat menanggung orang memandang sebagai undang-undang jawaban Commodus, Caracalla, dan semua pangeran lain penuh ketidakcakapan ini. Yustinianus berpikir lain, dan mengisi kompilasinya dengan reskrip itu. Catatan: Lihat Julius Capitolinus, in Macrino. Ibid.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Je voudrois que ceux qui lisent les lois Romaines distinguassent bien ces sortes d’hypotheses d’avec les sénatus-consultes, les plébiscites, les constitutions générales des empereurs, & toutes les lois fondées sur la nature des choses, sur la fragilité des femmes, la foiblesse des mineurs, & l’utilité publique.",
+      "french": "Je voudrois que ceux qui lisent les lois Romaines distinguassent bien ces sortes d’hypotheses d’avec les sénatus-consultes, les plébiscites, les constitutions générales des empereurs, & toutes les lois fondées sur la nature des choses, sur la fragilité des femmes, la foiblesse des mineurs, & l’utilité publique.",
+      "id": "EDL-45.79",
+      "indonesian": "Saya ingin mereka yang membaca undang-undang Romawi membedakan dengan baik jenis hipotesis ini dari senatus-consultum, plebisit, konstitusi umum kaisar, dan semua undang-undang yang didirikan atas sifat perkara, kerapuhan perempuan, kelemahan anak di bawah umur, dan kemanfaatan publik.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XVIII. — Des idées d’uniformité.",
+      "french": "CHAPITRE XVIII. — Des idées d’uniformité.",
+      "id": "EDL-45.80",
+      "indonesian": "BAB XVIII. — Tentang gagasan keseragaman.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Il y a de certaines idées d’uniformité qui saisissent quelquefois les grands esprits (car elles ont touché Charlemagne), mais qui frappent infailliblement les petits. Ils y trouvent un genre de perfection qu’ils reconnoissent, parce qu’il est impossible de ne le pas découvrir: les mêmes poids dans la police, les mêmes mesures dans le commerce, les mêmes lois dans l’état, la même religion dans toutes ses parties. Mais cela est-il toujours à propos, sans exception? Le mal de changer est-il toujours moins grand que le mal de souffrir? Et la grandeur du génie ne consisteroit-elle pas mieux à savoir dans quel cas il faut l’uniformité, & dans quel cas il faut des différences? A la Chine, les Chinois sont gouvernés par le cérémonial Chinois, & les Tartares, par le cérémonial Tartare: c’est pourtant le peuple du monde qui a le plus la tranquillité pour objet. Lorsque les citoyens suivent les lois, qu’importe qu’ils suivent la même?",
+      "french": "Il y a de certaines idées d’uniformité qui saisissent quelquefois les grands esprits (car elles ont touché Charlemagne), mais qui frappent infailliblement les petits. Ils y trouvent un genre de perfection qu’ils reconnoissent, parce qu’il est impossible de ne le pas découvrir: les mêmes poids dans la police, les mêmes mesures dans le commerce, les mêmes lois dans l’état, la même religion dans toutes ses parties. Mais cela est-il toujours à propos, sans exception? Le mal de changer est-il toujours moins grand que le mal de souffrir? Et la grandeur du génie ne consisteroit-elle pas mieux à savoir dans quel cas il faut l’uniformité, & dans quel cas il faut des différences? A la Chine, les Chinois sont gouvernés par le cérémonial Chinois, & les Tartares, par le cérémonial Tartare: c’est pourtant le peuple du monde qui a le plus la tranquillité pour objet. Lorsque les citoyens suivent les lois, qu’importe qu’ils suivent la même?",
+      "id": "EDL-45.81",
+      "indonesian": "Ada gagasan keseragaman tertentu yang kadang merebut jiwa besar (karena gagasan itu telah menyentuh Charlemagne), tetapi pasti memukul jiwa kecil. Mereka menemukan di sana jenis kesempurnaan yang dikenalnya, karena tidak mungkin tidak menemukannya: timbangan sama dalam kepolisian, ukuran sama dalam perdagangan, undang-undang sama dalam negara, agama sama dalam semua bagiannya. Tetapi apakah hal itu selalu tepat, tanpa pengecualian? Apakah keburukan mengubah selalu lebih kecil daripada keburukan menanggung? Dan bukankah kebesaran kejeniusan lebih terdiri mengetahui dalam hal apa keseragaman diperlukan, dan dalam hal apa perbedaan diperlukan? Di Tiongkok, orang Tiongkok diperintah upacara Tiongkok, dan orang Tatar upacara Tatar: namun itulah bangsa dunia yang paling mempunyai ketenangan sebagai sasaran. Apabila warga mengikuti undang-undang, apa pentingnya mereka mengikuti undang-undang sama?",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "CHAPITRE XIX. — Des Législateurs.",
+      "french": "CHAPITRE XIX. — Des Législateurs.",
+      "id": "EDL-45.82",
+      "indonesian": "BAB XIX. — Tentang para pembuat undang-undang.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    },
+    {
+      "english": "Aristote vouloit satisfaire, tantôt sa jalousie contre Platon, tantôt sa passion pour Alexandre. Platon étoit indigné contre la tyrannie du peuple d’Athenes. Machiavel étoit plein de son idole, le duc de Valentinois. Thomas More, qui parloit plutôt de ce qu’il avoit lu que de ce qu’il avoit pensé, vouloit gouverner tous les états avec la simplicité d’une ville Grecque. Arrington ne voyoit que la république d’Angleterre, pendant qu’une foule d’écrivains trouvoient le désordre partout où ils ne voyoient point de couronne. Les lois rencontrent toujours les passions & les préjugés du législateur. Quelquefois elles passent au travers, & s’y teignent; quelquefois elles y restent, & s’y incorporent. Note: Dans son Utopie.",
+      "french": "Aristote vouloit satisfaire, tantôt sa jalousie contre Platon, tantôt sa passion pour Alexandre. Platon étoit indigné contre la tyrannie du peuple d’Athenes. Machiavel étoit plein de son idole, le duc de Valentinois. Thomas More, qui parloit plutôt de ce qu’il avoit lu que de ce qu’il avoit pensé, vouloit gouverner tous les états avec la simplicité d’une ville Grecque. Arrington ne voyoit que la république d’Angleterre, pendant qu’une foule d’écrivains trouvoient le désordre partout où ils ne voyoient point de couronne. Les lois rencontrent toujours les passions & les préjugés du législateur. Quelquefois elles passent au travers, & s’y teignent; quelquefois elles y restent, & s’y incorporent. Note: Dans son Utopie.",
+      "id": "EDL-45.83",
+      "indonesian": "Aristoteles ingin memuaskan, kadang kecemburuannya melawan Plato, kadang nafsunya untuk Aleksander. Plato marah melawan tirani bangsa Athena. Machiavelli penuh berhalanya, adipati Valentinois. Thomas More, yang lebih membicarakan apa yang telah dibacanya daripada apa yang telah dipikirkannya, ingin memerintah semua negara dengan kesederhanaan kota Yunani. Harrington hanya melihat republik Inggris, sedangkan kerumunan pengarang menemukan kekacauan di mana-mana tempat mereka tidak melihat mahkota. Undang-undang selalu bertemu nafsu dan prasangka pembuat undang-undang. Kadang undang-undang melewatinya, dan tercelup di sana; kadang undang-undang tinggal di sana, dan menyatu di sana. Catatan: Dalam Utopia-nya.",
+      "section": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-45.01",
+    "last_paragraph_id": "EDL-45.83",
+    "sections": [
+      "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)"
+    ]
+  },
+  "reflection_questions": [
+    "Mengapa formalitas keadilan yang melindungi kebebasan dapat berbalik merusak kebebasan?",
+    "Bagaimana undang-undang yang tampak sama dapat bermotif dan berakibat berbeda?",
+    "Kapan keseragaman undang-undang perlu, dan kapan perbedaan harus dibiarkan?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-45",
+  "sort_order": 45,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3, Livre XXIX",
+    "url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L29/C1"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3, Livre XXIX",
+  "source_url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L29/C1",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Buku XXIX adalah risalah Montesquieu tentang cara menyusun undang-undang, dan seluruhnya berputar pada satu jiwa: moderasi. Undang-undang yang tampak menjauhi pandangan pembuatnya sering sesuai dengannya apabila keadaan diperhitungkan, undang-undang yang sama dapat berakibat dan bermotif berbeda, dan undang-undang yang tampak bertentangan dapat berasal dari jiwa sama. Karena itu undang-undang tidak boleh dipisahkan dari sasaran dan keadaan pembuatannya, harus dibandingkan sebagai sistem, ditulis ringkas dan sederhana dengan kata yang membangkitkan gagasan sama, tanpa ungkapan kabur, pengecualian tidak perlu, atau alasan yang tidak layak. Buku ditutup peringatan terhadap reskrip, gagasan keseragaman, dan nafsu serta prasangka pembuat undang-undang sendiri. Pagar kritis: hukuman mati, penyiksaan, pembunuhan diri, pencurian, perbudakan, dan pengecualian perempuan di sini adalah bahan sejarah hukum dan filsafat hukum klasik yang disajikan apa adanya untuk dipahami, bukan nasihat hukuman, kekerasan, atau bunuh diri masa kini. Dengan buku ini Montesquieu berpindah dari sejarah undang-undang menuju seni membuatnya: contoh Solon, Caesar, ostrakisme Athena, substitusi Romawi, dan pencurian Lakedaimon semuanya dipakai untuk menunjukkan bahwa bunyi pasal tidak pernah cukup, karena akibatnya ditentukan keadaan, lembaga, dan jiwa yang menggerakkannya di tengah masyarakat tertentu.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "L’esprit de modération doit être celui du législateur",
+        "explanation": "Kalimat pembuka buku ini adalah tesis seluruh karya menurut pengakuan Montesquieu sendiri. Kebaikan politik berada antara dua batas, sehingga formalitas yang melindungi kebebasan pun menjadi merusak apabila jumlahnya berlebihan dan perkara tidak pernah berakhir."
+      },
+      {
+        "arabic_phrase": "Les lois les plus cruelles seront donc les meilleures?",
+        "explanation": "Pertanyaan retoris melawan Cecilius yang membenarkan undang-undang dua belas tabel tentang debitur oleh kekejamannya. Montesquieu menolak logika bahwa ketakutan ekstrem otomatis menghasilkan kebaikan; kelebihan menghancurkan hubungan perkara."
+      },
+      {
+        "arabic_phrase": "il faut les prendre toutes ensemble, & les comparer toutes ensemble",
+        "explanation": "Perbandingan hukuman saksi palsu di Prancis dan Inggris menunjukkan undang-undang adalah sistem: penyiksaan, saksi satu pihak, dan hukuman mati saling berkaitan, begitu pula ketiadaan penyiksaan, saksi dua pihak, dan hukuman lebih ringan. Menilai satu pasal terpisah menyesatkan."
+      },
+      {
+        "arabic_phrase": "chaque citoyen a sa maison pour asyle",
+        "explanation": "Undang-undang Romawi dan Prancis yang tampak berlawanan tentang panggilan ke pengadilan berasal dari prinsip sama: rumah warga adalah suaka dari kekerasan. Perbedaan bentuk menyembunyikan kesamaan jiwa apabila sasaran undang-undang dipahami."
+      },
+      {
+        "arabic_phrase": "les paroles des lois réveillent chez tous les hommes les mêmes idées",
+        "explanation": "Syarat bahasa undang-undang: kata harus membangkitkan gagasan sama pada semua orang. Ungkapan relatif seperti hal penting atau mengganggu membuka kesewenangan, karena maknanya berubah menurut orang yang menilainya."
+      },
+      {
+        "arabic_phrase": "Lorsque les citoyens suivent les lois, qu’importe qu’ils suivent la même?",
+        "explanation": "Penutup bab keseragaman membalik obsesi penyeragaman: sasaran undang-undang adalah ketaatan dan ketenangan, bukan kesamaan bentuk. Kejeniusan pembuat undang-undang terletak mengetahui kapan keseragaman perlu dan kapan perbedaan harus dibiarkan."
+      }
+    ],
+    "benefits": [
+      "Memberi prinsip moderasi sebagai jiwa pembuat undang-undang, menolak kelebihan formalitas maupun kekejaman hukuman yang menghancurkan hubungan perkara dan keamanan warga yang seharusnya dilindungi undang-undang itu sendiri.",
+      "Mengajarkan menilai undang-undang menurut keadaan, sasaran, dan motifnya, bukan bunyinya saja.",
+      "Menunjukkan undang-undang yang sama dapat berakibat berbeda dan undang-undang berbeda dapat berjiwa sama.",
+      "Melatih perbandingan sistem hukum secara utuh, bukan pasal demi pasal yang terpisah.",
+      "Memberi kaidah penulisan undang-undang: ringkas, sederhana, tepat, tanpa kata kabur dan pengecualian tidak perlu.",
+      "Memperingatkan reskrip dan keputusan khusus yang diperluas menjadi undang-undang umum.",
+      "Menutup dengan kerendahan hati pembuat undang-undang: nafsu dan prasangkanya sendiri dapat mencelup undang-undang, sehingga kritik terhadap diri sendiri adalah bagian dari seni membuat undang-undang yang baik dan adil bagi semua warga tanpa kecuali dan tanpa pengecualian yang sewenang-wenang."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, buku ini adalah latihan berpikir sebelum membuat aturan apa pun, di kelas, organisasi, atau negara: tanyakan sasaran aturan, keadaan orang yang terkena, akibat yang mungkin berlawanan dari niat, dan apakah kata-katanya dipahami sama oleh semua orang. Moderasi bukan kelemahan, melainkan ketepatan menempatkan aturan antara dua batas agar melindungi kebebasan tanpa menghancurkan kehidupan yang diaturnya. Latihan itu juga berarti berani mengoreksi aturan sendiri apabila akibatnya berlawanan dari niat, memberi alasan yang layak, dan menolak jalan pintas berupa keputusan khusus yang diperluas menjadi aturan umum bagi semua orang tanpa pemeriksaan yang memadai."
+    ],
+    "misconceptions": "Kekeliruan yang diluruskan: undang-undang kejam bukan undang-undang terbaik, keseragaman bukan kesempurnaan, dan undang-undang yang bunyinya sama belum tentu sama makna atau akibatnya. Juga keliru memindahkan undang-undang satu bangsa ke bangsa lain tanpa memeriksa lembaga dan hukum politiknya, seperti undang-undang pencurian Lakedaimon yang selalu asing di Roma. Kekeliruan lain ialah mengira kejelasan dapat diganti keagungan gaya atau kerumitan logika, padahal undang-undang dibuat untuk pemahaman sedang dan harus dipahami sama oleh orang yang wajib menaatinya dalam kehidupan sehari-hari yang nyata dan berubah.",
+    "references": [
+      " (1777)",
+      " (1748)"
+    ]
+  },
+  "title_id": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)",
+  "title_original": "De l'esprit des lois — Livre XXIX. De la maniere de composer les Lois (Chapitres I–XIX)",
+  "toc_label": "Unit 45 — Buku XXIX. Tentang cara menyusun undang-undang (Bab I–XIX)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Unit 45 memuat Livre XXIX utuh, Bab I–XIX, kata-per-kata terhadap transkripsi Wikisource Garnier 1777 tome 3; aparat halaman dan penanda catatan dibuang, catatan kaki pengarang dipertahankan di dalam blok jangkarnya, dan penanda akhir tome tidak dimuat sebagai isi. Teks Prancis diletakkan pada field warisan arabic_vocalized. Hukuman mati, penyiksaan, pembunuhan diri, pencurian, perbudakan, dan pengecualian perempuan disajikan sebagai sejarah hukum dan filsafat hukum klasik dengan pagar kritis, bukan nasihat hukuman, kekerasan, atau bunuh diri masa kini. Cek terbuka untuk Ren: kolasi visual penuh terhadap faksimile Garnier 1777, varian cetakan pertama 1748, ketepatan rujukan klasik, Latin, dan Prancis kuno, serta label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: U; n; i; t;  ; 4; 5;  ; m; e; m; u; a; t;  ; L; i; v; r; e;  ; X; X; I; X;  ; u; t; u; h; ,;  ; B; a; b;  ; I; –; X; I; X; ,;  ; k; a; t; a; -; p; e; r; -; k; a; t; a;  ; t; e; r; h; a; d; a; p;  ; t; r; a; n; s; k; r; i; p; s; i;  ; W; i; k; i; s; o; u; r; c; e;  ; G; a; r; n; i; e; r;  ; 1; 7; 7; 7;  ; t; o; m; e;  ; 3; ;;  ; a; p; a; r; a; t;  ; h; a; l; a; m; a; n;  ; d; a; n;  ; p; e; n; a; n; d; a;  ; c; a; t; a; t; a; n;  ; d; i; b; u; a; n; g; ,;  ; c; a; t; a; t; a; n;  ; k; a; k; i;  ; p; e; n; g; a; r; a; n; g;  ; d; i; p; e; r; t; a; h; a; n; k; a; n;  ; d; i;  ; d; a; l; a; m;  ; b; l; o; k;  ; j; a; n; g; k; a; r; n; y; a; ,;  ; d; a; n;  ; p; e; n; a; n; d; a;  ; a; k; h; i; r;  ; t; o; m; e;  ; t; i; d; a; k;  ; d; i; m; u; a; t;  ; s; e; b; a; g; a; i;  ; i; s; i; .;  ; T; e; k; s;  ; P; r; a; n; c; i; s;  ; d; i; l; e; t; a; k; k; a; n;  ; p; a; d; a;  ; f; i; e; l; d;  ; w; a; r; i; s; a; n;  ; a; r; a; b; i; c; _; v; o; c; a; l; i; z; e; d; .;  ; H; u; k; u; m; a; n;  ; m; a; t; i; ,;  ; p; e; n; y; i; k; s; a; a; n; ,;  ; p; e; m; b; u; n; u; h; a; n;  ; d; i; r; i; ,;  ; p; e; n; c; u; r; i; a; n; ,;  ; p; e; r; b; u; d; a; k; a; n; ,;  ; d; a; n;  ; p; e; n; g; e; c; u; a; l; i; a; n;  ; p; e; r; e; m; p; u; a; n;  ; d; i; s; a; j; i; k; a; n;  ; s; e; b; a; g; a; i;  ; s; e; j; a; r; a; h;  ; h; u; k; u; m;  ; d; a; n;  ; f; i; l; s; a; f; a; t;  ; h; u; k; u; m;  ; k; l; a; s; i; k;  ; d; e; n; g; a; n;  ; p; a; g; a; r;  ; k; r; i; t; i; s; ,;  ; b; u; k; a; n;  ; n; a; s; i; h; a; t;  ; h; u; k; u; m; a; n; ,;  ; k; e; k; e; r; a; s; a; n; ,;  ; a; t; a; u;  ; b; u; n; u; h;  ; d; i; r; i;  ; m; a; s; a;  ; k; i; n; i; .;  ; C; e; k;  ; t; e; r; b; u; k; a;  ; u; n; t; u; k;  ; R; e; n; :;  ; k; o; l; a; s; i;  ; v; i; s; u; a; l;  ; p; e; n; u; h;  ; t; e; r; h; a; d; a; p;  ; f; a; k; s; i; m; i; l; e;  ; G; a; r; n; i; e; r;  ; 1; 7; 7; 7; ,;  ; v; a; r; i; a; n;  ; c; e; t; a; k; a; n;  ; p; e; r; t; a; m; a;  ; 1; 7; 4; 8; ,;  ; k; e; t; e; p; a; t; a; n;  ; r; u; j; u; k; a; n;  ; k; l; a; s; i; k; ,;  ; L; a; t; i; n; ,;  ; d; a; n;  ; P; r; a; n; c; i; s;  ; k; u; n; o; ,;  ; s; e; r; t; a;  ; l; a; b; e; l;  ; d; r; a; f;  ; b; e; l; u; m;  ; d; i; t; i; n; j; a; u;  ; a; h; l; i;  ; i; n; d; e; p; e; n; d; e; n; ."
+  ]
+}
