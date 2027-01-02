@@ -1,0 +1,456 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90): 48 blok Jerman/Indonesia sejajar 1:1 (KAP-12.01–KAP-12.48); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-12-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-12",
+ "id_number": 12,
+ "number": 12,
+ "sort_order": 12,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, edisi yang disunting Friedrich Engels sesudah wafatnya Marx dan yang menjadi dasar teks Marx-Engels-Werke Band 23. Unit 12 memuat Bab 3 subbab 3 bagian C, Uang Dunia, sebagai penutup teks utama bab, lalu catatan kaki (50) sampai (90) yang mengikuti urutan sumber digital dan dikelompokkan di akhir bab. Dinyatakan terbuka bahwa unit ini berhenti di tengah rangkaian catatan kaki, pada catatan (90) tentang relik dan bank suci, dan catatan berikutnya ada pada unit sesudahnya; penanda catatan dalam teks utama bab-bab sebelumnya dan isi catatannya dengan demikian terpisah tempat. Pagar kritis: klaim, contoh, dan retorika Marx abad ke-19, termasuk istilah bangsa yang kini menyinggung serta contoh agama dan kolonialisme perdagangan logam, dibedakan dari riset modern, dibaca kritis, dan bukan ajakan politik masa kini. Terjemahan Indonesia dan syarah adalah tulisan baru, istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, dan Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+ "nav_label": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+ "toc_label": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+ "lessons_for_youth": [
+  "Di pasar dunia uang menanggalkan bentuk lokalnya dan kembali ke batangan logam mulia.",
+  "Cadangan devisa berfungsi untuk pembayaran dan pembelian ketika keseimbangan terganggu, bukan sekadar gengsi.",
+  "Pasar yang macet belum tentu kekurangan uang; periksa pasokan, ekspor, dan konsumsi.",
+  "Kupon jam kerja bukan uang selama produksi komoditas dan kerja pribadi masih berjalan.",
+  "Dua ukuran nilai hukum cenderung runtuh: satu logam mengusir yang lain dari sirkulasi."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90). Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendalam.",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-12",
+ "paragraphs": [
+  {
+   "id": "KAP-12.01",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "C) WELTGELD",
+   "indonesian": "C) UANG DUNIA"
+  },
+  {
+   "id": "KAP-12.02",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "Mit dem Austritt aus der innern Zirkulationssphäre streift das Geld die dort aufschießenden Lokalformen von Maßstab der Preise, Münze, Scheidemünze und Wertzeichen, wieder ab und fällt in die ursprüngliche Barrenform der edlen Metalle zurück. Im Welthandel entfalten die Waren ihren Wert universell. Ihre selbständige Wertgestalt tritt ihnen daher hier auch gegenüber als Weltgeld. Erst auf dem Weltmarkt funktioniert das Geld in vollem Umfang als die Ware, deren Naturalform zugleich unmittelbar gesellschaftliche Verwirklichungsform der menschlichen Arbeit in abstracto ist. Seine Daseinsweise wird seinem Begriff adäquat.",
+   "indonesian": "Dengan keluar dari lingkungan sirkulasi dalam, uang menanggalkan kembali bentuk-bentuk lokal yang tumbuh di sana, yakni standar harga, uang logam, uang pecahan, dan tanda nilai, dan jatuh kembali ke bentuk batangan asal logam mulia. Dalam perdagangan dunia, komoditas mengembangkan nilainya secara universal. Bentuk nilainya yang mandiri karena itu di sini juga berhadapan dengannya sebagai uang dunia. Baru di pasar dunia uang berfungsi dalam lingkup penuh sebagai komoditas yang bentuk alaminya sekaligus merupakan bentuk perwujudan sosial langsung kerja manusia in abstracto [dalam abstraksi]. Cara keberadaannya menjadi memadai bagi konsepnya."
+  },
+  {
+   "id": "KAP-12.03",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "In der innern Zirkulationssphäre kann nur eine Ware zum Wertmaß und daher als Geld dienen. Auf dem Weltmarkt herrscht doppeltes Wertmaß, Gold und Silber.(108)",
+   "indonesian": "Dalam lingkungan sirkulasi dalam, hanya satu komoditas yang dapat berfungsi sebagai ukuran nilai dan karena itu sebagai uang. Di pasar dunia berkuasa ukuran nilai ganda, emas dan perak.(108)"
+  },
+  {
+   "id": "KAP-12.04",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "Das Weltgeld funktioniert als allgemeines Zahlungsmittel, allgemeines Kaufmittel und absolut gesellschaftliche Materiatur des Reichtums überhaupt (universal wealth). Die Funktion als Zahlungsmittel, zur Ausgleichung internationaler Bilanzen, herrscht vor. Daher das Losungswort des Merkantilsystems - Handelsbilanz!(109) Zum internationalen Kaufmittel dienen Gold und Silber wesentlich, sooft das herkömmliche Gleichgewicht des Stoffwechsels zwischen verschiednen Nationen plötzlich gestört wird. Endlich als absolut gesellschaftliche Materiatur des Reichtums, wo es sich weder um Kauf noch Zahlung handelt, sondern um Übertragung des Reichtums von einem Land zum andren, und wo diese Übertragung in Warenform entweder durch die Konjunkturen des Warenmarkt oder den zu erfüllenden Zweck selbst ausgeschlossen wird.(110)",
+   "indonesian": "Uang dunia berfungsi sebagai alat pembayaran umum, alat beli umum, dan materialisasi sosial mutlak kekayaan pada umumnya (universal wealth). Fungsi sebagai alat pembayaran, untuk menyeimbangkan neraca internasional, berkuasa. Karena itu semboyan sistem merkantilis adalah: neraca perdagangan!(109) Emas dan perak terutama berfungsi sebagai alat beli internasional setiap kali keseimbangan lazim pertukaran bahan antara bangsa-bangsa yang berbeda tiba-tiba terganggu. Akhirnya sebagai materialisasi sosial mutlak kekayaan, di tempat yang dipersoalkan bukan pembelian maupun pembayaran, melainkan pemindahan kekayaan dari negeri yang satu ke negeri yang lain, dan di tempat pemindahan ini dalam bentuk komoditas dikecualikan entah oleh konjungtur pasar komoditas, entah oleh tujuan yang harus dipenuhi itu sendiri.(110)"
+  },
+  {
+   "id": "KAP-12.05",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "Wie für seine innere Zirkulation, braucht jedes Land für die Weltmarktszirkulation einen Reservefonds. Die Funktionen der Schätze ent- springen also teils aus der Funktion des Geldes als inneres Zirkulations- und Zahlungsmittel, teils aus seiner Funktion als Weltgeld.(110a) In der letzteren Rolle ist stets die wirkliche Geldware, leibhaftes Gold und Silber, erheischt, weswegen James Steuart Gold und Silber, im Unterschied von ihren nur lokalen Stellvertretern, ausdrücklich als money of the world charakterisiert.",
+   "indonesian": "Sebagaimana untuk sirkulasi dalamnya, setiap negeri memerlukan dana cadangan untuk sirkulasi pasar dunia. Fungsi harta karun dengan demikian sebagian lahir dari fungsi uang sebagai alat sirkulasi dan pembayaran dalam, sebagian dari fungsinya sebagai uang dunia.(110a) Dalam peran terakhir ini senantiasa dituntut komoditas uang yang nyata, emas dan perak badani, sebab itu James Steuart mencirikan emas dan perak, berbeda dari wakil lokalnya belaka, secara tegas sebagai money of the world [uang dunia]."
+  },
+  {
+   "id": "KAP-12.06",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "Die Bewegung des Gold- und Silberstroms ist eine doppelte. Einerseits wälzt er sich von seinen Quellen über den ganzen Weltmarkt, wo er von den verschiednen nationalen Zirkulationssphären in verschiednem Umfang abgefangen wird, um in ihre inneren Umlaufskanäle einzugehn, verschlissene Gold- und Silbermünzen zu ersetzen, das Material von Luxuswaren zu liefern und zu Schätzen zu erstarren.(111) Diese erste Bewegung ist vermittelt durch direkten Austausch der in Waren realisierten Nationalarbeiten mit der in edlen Metallen realisierten Arbeit der Gold und Silber produzierenden Länder. Andrerseits laufen Gold und Silber fortwährend hin und her zwischen den verschiednen nationalen Zirkulationssphären, eine Bewegung, die den unaufhörlichen Oszillationen des Wechselkurses folgt.(112)",
+   "indonesian": "Gerakan arus emas dan perak bersifat ganda. Di satu pihak, arus itu bergulir dari sumbernya ke seluruh pasar dunia, tempat ia ditangkap dalam ukuran berbeda oleh berbagai lingkungan sirkulasi nasional, untuk masuk ke saluran peredaran dalamnya, mengganti uang logam emas dan perak yang aus, menyediakan bahan barang mewah, dan membeku menjadi harta karun.(111) Gerakan pertama ini diperantarai pertukaran langsung kerja nasional yang direalisasikan dalam komoditas dengan kerja negeri penghasil emas dan perak yang direalisasikan dalam logam mulia. Di pihak lain, emas dan perak terus-menerus mengalir bolak-balik antara berbagai lingkungan sirkulasi nasional, suatu gerakan yang mengikuti osilasi kurs tukar yang tanpa henti.(112)"
+  },
+  {
+   "id": "KAP-12.07",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "Länder entwickelter bürgerlicher Produktion beschränken die in Bankreservoirs massenhaft konzentrierten Schätze auf das zu ihren spezifischen Funktionen erheischte Minimum.(113) Mit gewisser Ausnahme zeigt auffallendes Überfüllen der Schatzreservoirs über ihr Durchschnittsniveau Stockung der Warenzirkulation an oder unterbrochenen Fluß der Warenmetamorphose.(114)",
+   "indonesian": "Negeri-negeri dengan produksi borjuis yang berkembang membatasi harta karun yang terkonsentrasi secara massal dalam waduk bank pada minimum yang dituntut fungsi khususnya.(113) Dengan pengecualian tertentu, meluapnya waduk harta karun secara mencolok melampaui tingkat rata-ratanya menunjukkan kemacetan sirkulasi komoditas atau terputusnya aliran metamorfosis komoditas.(114)"
+  },
+  {
+   "id": "KAP-12.08",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(50) Die Frage, warum das Geld nicht unmittelbar die Arbeitszeit selbst repräsentiert, so daß z.B. eine Papiernote x Arbeitsstunden vorstellt, kommt ganz einfach auf die Frage heraus, warum auf Grundlage der Warenproduktion die Arbeitsprodukte sich als Waren darstellen müssen, denn die Darstellung der Ware schließt ihre Verdopplung in Ware und Geldware ein. Oder warum Privatarbeit nicht als unmittelbar gesellschaftliche Arbeit, als ihr Gegenteil, behandelt werden kann. Ich habe den seichten Utopismus eines \"Arbeitsgelds\" auf Grundlage der Warenproduktion anderswo ausführlich erörtert.(l.c.p. 61 sqq.) Hier sei noch bemerkt, daß z.B. das Owensche \"Arbeitsgeld\" ebensowenig \"Geld\" ist wie etwa eine Theatermarke. Owen setzt unmittelbar vergesellschaftete Arbeit voraus, eine der Warenproduktion diametral entgegengesetzte Produktionsform. Das Arbeitszertifikat konstatiert nur den individuellen Anteil des Produzenten an der Gemeinarbeit und seinen individuellen Anspruch auf den zur Konsumtion bestimmten Teil des Gemeinprodukts. Aber es fällt Owen nicht ein, die Warenproduktion vorauszusetzen und dennoch ihre notwendigen Bedingungen durch Geldpfuschereien umgehn zu wollen.",
+   "indonesian": "(50) Pertanyaan mengapa uang tidak langsung mewakili waktu kerja itu sendiri, sehingga misalnya selembar kertas mewakili x jam kerja, sama sekali sederhana bermuara pada pertanyaan mengapa atas dasar produksi komoditas produk kerja harus menampilkan diri sebagai komoditas, sebab penampilan komoditas mencakup penggandaannya menjadi komoditas dan komoditas uang. Atau mengapa kerja pribadi tidak dapat diperlakukan sebagai kerja sosial langsung, sebagai lawannya. Saya telah membahas di tempat lain utopisme dangkal \"uang kerja\" atas dasar produksi komoditas secara rinci (l.c. hlm. 61 dan seterusnya). Di sini masih perlu dicatat bahwa, misalnya, \"uang kerja\" Owen sama sedikitnya merupakan \"uang\" seperti, katakanlah, karcis teater. Owen mengandaikan kerja yang langsung dimasyarakatkan, bentuk produksi yang secara diametral berlawanan dengan produksi komoditas. Sertifikat kerja hanya menetapkan bagian individual produsen dalam kerja bersama dan tuntutan individualnya atas bagian produk bersama yang ditentukan untuk konsumsi. Akan tetapi, Owen tidak berpikir untuk mengandaikan produksi komoditas dan namun demikian hendak menghindari syarat-syarat perlunya melalui tukang-tukangan uang."
+  },
+  {
+   "id": "KAP-12.09",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(51) Der Wilde oder Halbwilde braucht die Zunge anders. Kapitän Parry bemerkt z.B. von den Bewohnern an der Westküste der Baffinsbay: \"In diesem Falle\" (beim Produktenaustausch)\" ... beleckten sie es\" (das ihnen Angebotene) \"zweimal mit der Zunge, wonach sie das Geschäft als zur Zufriedenheit abgeschlossen zu betrachten schienen.\" Ebenso beleckte bei den östlichen Eskimos der Eintauscher jedesmal den Artikel beim Empfang desselben. Wenn die Zunge so im Norden als Organ der Aneignung, ist es kein Wunder, daß der Bauch im Süden als Organ des akkumulierten Eigentums gilt und der Kaffer den Reichtum eines Mannes nach seinem Fettwanst schätzt. Die Kaffern sich grundgescheute Kerle, denn während der offizielle britische Gesundheitsbericht von 1864 den Mangel eines großen Teils der Arbeiterklasse an fettbildenden Substanzen beklagt, machte ein Dr. Harvey, der jedoch nicht die Blutzirkulation erfunden hat, in demselben Jahre sein Glück durch Puff-Rezepte, die der Bourgeoisie und Aristokratie Fettüberflusseslast abzutreiben versprachen.",
+   "indonesian": "(51) Orang liar atau setengah liar menggunakan lidahnya secara lain. Kapten Parry, misalnya, mencatat tentang penduduk di pantai barat Teluk Baffin: \"Dalam kasus ini\" (pada pertukaran produk) \"... mereka menjilatnya\" (yang ditawarkan kepada mereka) \"dua kali dengan lidah, sesudah itu mereka tampaknya menganggap urusan itu selesai dengan memuaskan.\" Demikian pula pada orang Eskimo timur, pihak yang menukar setiap kali menjilat barang itu ketika menerimanya. Apabila lidah demikian di Utara adalah organ pengambilalihan, tidak mengherankan bahwa perut di Selatan berlaku sebagai organ milik yang terakumulasi dan orang Kaffer menilai kekayaan seseorang menurut perut lemaknya. Orang Kaffer adalah orang-orang yang sungguh cerdik, sebab sedangkan laporan kesehatan resmi Inggris tahun 1864 mengeluhkan kekurangan zat pembentuk lemak pada sebagian besar kelas pekerja, seorang Dr. Harvey, yang namun demikian tidak menemukan sirkulasi darah, pada tahun yang sama memperoleh keberuntungannya melalui resep-resep iklan yang menjanjikan membuang beban kelebihan lemak dari borjuasi dan aristokrasi."
+  },
+  {
+   "id": "KAP-12.10",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(52) Siehe Karl Marx, \"Zur Kritik etc.\", \"Theorien von der Maßeinheit des Geldes\", p. 53 sqq.",
+   "indonesian": "(52) Lihat Karl Marx, \"Zur Kritik etc.\", \"Theorien von der Maßeinheit des Geldes\", hlm. 53 dan seterusnya."
+  },
+  {
+   "id": "KAP-12.11",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(53) Note zur 2. Ausg. \"Wo Gold und Silber gesetzlich als Geld, d.h. als Wertmaß nebeneinander bestehen, ist stets der vergebliche Versuch gemacht worden, sie als eine und dieselbe Materie zu behandeln. Unterstellt man, daß dieselbe Arbeitszeit sich unveränderlich in derselben Proportion von Silber und Gold vergegenständlichen muß, so unterstellt man in der Tat, daß Silber und Gold dieselbe Materie sind und daß eine bestimmte Masse des minder wertvollen Metalls, des Silbers, den unveränderlichen Bruchteil einer bestimmten Goldmasse bildet. Von der Regierung Edwards III. bis zur Zeit von Georg II. verläuft sich die Geschichte des englischen Geldwesens in eine fortlaufende Reihe von Störungen, hervorgehend aus der Kollision zwischen der gesetzlichen Festsetzung des Wertverhältnisses von Gold und Silber und ihren wirklichen Wertschwankungen. Bald war Gold zu hoch geschätzt, bald Silber. Das zu niedrig geschätzte Metall wurde der Zirkulation entzogen, umgeschmolzen und exportiert. Das Wertverhältnis beider Metalle wurde dann wieder gesetzlich verändert, aber der neue Nominalwert trat bald mit dem wirklichen Wertverhältnis in denselben Konflikt wie der alte. - In unserer eigenen Zeit hat der sehr schwache und vorübergehende Fall im Wert von Gold gegen Silber, infolge der indisch-chinesischen Silbernachfrage, dasselbe Phänomen auf der größten Stufenleiter in Frankreich erzeugt, Ausfuhr von Silber und seine Vertreibung aus der Zirkulation durch Gold. Während der Jahre 1855, 1856, 1857 betrug der Überschuß der Goldeinfuhr in Frankreich über die Goldausfuhr aus Frankreich 41.580.000 Pfd.St.., während der Überschuß der Silberausfuhr über die Silbereinfuhr 34.704.000 Pfd.St. betrug. In der Tat, in Ländern, wo beide Metalle gesetzliche Wertmaße sind, daher beide in Zahlung angenommen werden müssen, jeder aber beliebig in Silber oder Gold zahlen kann, trägt das im Wert steigende Metall ein Agio und mißt wie jede andere Ware seinen Preis in dem überschätzten Metall, während letzteres allein als Wertmaß dient. Alle geschichtliche Erfahrung in diesem Gebiet reduziert sich einfach darauf, daß, wo gesetzlich zwei Waren die Funktion des Wertmaßes versehen, faktisch immer nur eine als solches den Platz behauptet.\"(Karl Marx, l.c.p. 52, 53.)",
+   "indonesian": "(53) Catatan untuk edisi ke-2. \"Di tempat emas dan perak secara hukum berdampingan sebagai uang, yakni sebagai ukuran nilai, senantiasa dilakukan percobaan sia-sia untuk memperlakukannya sebagai satu bahan yang sama. Apabila diandaikan bahwa waktu kerja yang sama harus mengobjektifkan diri secara tak berubah dalam proporsi perak dan emas yang sama, maka sesungguhnya diandaikan bahwa perak dan emas adalah bahan yang sama dan bahwa massa tertentu logam yang kurang bernilai, perak, membentuk pecahan tak berubah dari massa emas tertentu. Dari pemerintahan Edward III sampai masa George II, sejarah sistem uang Inggris berjalan dalam rangkaian gangguan terus-menerus, yang lahir dari benturan antara penetapan hukum perbandingan nilai emas dan perak dan ayunan nilai nyatanya. Kadang emas dinilai terlalu tinggi, kadang perak. Logam yang dinilai terlalu rendah ditarik dari sirkulasi, dilebur kembali, dan diekspor. Perbandingan nilai kedua logam kemudian diubah kembali secara hukum, tetapi nilai nominal yang baru segera masuk ke konflik yang sama dengan perbandingan nilai nyata seperti yang lama. — Pada masa kita sendiri, jatuhnya nilai emas terhadap perak yang sangat lemah dan sementara, akibat permintaan perak India-Cina, menimbulkan fenomena yang sama pada skala terbesar di Prancis, yakni ekspor perak dan pengusirannya dari sirkulasi oleh emas. Selama tahun 1855, 1856, 1857, kelebihan impor emas ke Prancis atas ekspor emas dari Prancis berjumlah 41.580.000 Pfd.St., sedangkan kelebihan ekspor perak atas impor perak berjumlah 34.704.000 Pfd.St. Sesungguhnya, di negeri-negeri tempat kedua logam adalah ukuran nilai hukum, jadi keduanya harus diterima dalam pembayaran, tetapi setiap orang dapat membayar sesukanya dalam perak atau emas, logam yang nilainya naik memperoleh agio dan, seperti setiap komoditas lain, mengukur harganya dalam logam yang dinilai terlalu tinggi, sedangkan logam terakhir ini saja berfungsi sebagai ukuran nilai. Semua pengalaman sejarah dalam bidang ini sederhana saja bermuara pada hal bahwa, di tempat secara hukum dua komoditas menjalankan fungsi ukuran nilai, secara faktual selalu hanya satu yang mempertahankan tempat sebagai ukuran itu.\" (Karl Marx, l.c. hlm. 52, 53.)"
+  },
+  {
+   "id": "KAP-12.12",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(54) Note zur 2. Ausg. Die Sonderbarkeit, daß die Unze Gold in England als Einheit des Geldmaßstabs nicht in aliquote Teile abgeteilt ist, erklärt sich wie folgt: \"Unser Münzwesen war ursprünglich nur der Verwendung von Silber angepaßt - daher kann eine Unze Silber immer in eine bestimmte aliquote Anzahl von Geldstücken geteilt werden; da aber Gold erst in einer spätern Zeit in ein Münzwesen eingeführt wurde, das nur dem Silber angepaßt war, kann eine Unze Gold nicht in eine aliquote Anzahl von Münzen ausgeprägt werden.\"(Maclaren, \"History of the Currency\", London 1858, p. 16.)",
+   "indonesian": "(54) Catatan untuk edisi ke-2. Keanehan bahwa ons emas di Inggris sebagai satuan standar uang tidak dibagi menjadi bagian alikuot dijelaskan sebagai berikut: \"Sistem uang logam kami semula hanya disesuaikan dengan penggunaan perak — karena itu satu ons perak selalu dapat dibagi menjadi sejumlah tertentu keping uang alikuot; akan tetapi, karena emas baru pada masa kemudian dimasukkan ke dalam sistem uang logam yang hanya disesuaikan dengan perak, satu ons emas tidak dapat dicetak menjadi sejumlah uang logam alikuot.\" (Maclaren, \"History of the Currency\", London 1858, hlm. 16.)"
+  },
+  {
+   "id": "KAP-12.13",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(55) Note zur 2. Ausg. In englischen Schriften ist die Konfusion über Maß der Werte (measure of value) und Maßstab der Preise (standard of value) unsäglich. Die Funktionen und daher ihre Namen werden beständig verwechselt.",
+   "indonesian": "(55) Catatan untuk edisi ke-2. Dalam tulisan Inggris, kekacauan tentang ukuran nilai (measure of value) dan standar harga (standard of value) tidak terkatakan. Fungsi-fungsinya, dan karena itu namanya, terus-menerus dipertukarkan."
+  },
+  {
+   "id": "KAP-12.14",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(56) Sie ist übrigens auch nicht von allgemein historischer Gültigkeit.",
+   "indonesian": "(56) Fungsi itu, lagi pula, juga tidak berlaku secara historis umum."
+  },
+  {
+   "id": "KAP-12.15",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(57) Note zur 2. Ausg. So bezeichnet das englische Pfund weniger als ein Drittel seines ursprünglichen Gewichts, das schottische Pfund vor der Union nur noch 1/36, der französische Livre 1/74, der spanische Maravedi weniger als 1/1000, der portugiesische Rei eine noch viel kleinere Proportion.",
+   "indonesian": "(57) Catatan untuk edisi ke-2. Demikianlah pound Inggris menunjukkan kurang dari sepertiga berat asalnya, pound Skotlandia sebelum Persatuan hanya masih 1/36, livre Prancis 1/74, maravedi Spanyol kurang dari 1/1000, rei Portugis proporsi yang masih jauh lebih kecil."
+  },
+  {
+   "id": "KAP-12.16",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(58) Note zur 2. Ausg. \"Die Münzen, deren Namen heute nur noch ideell sind, sind bei allen Nationen die ältesten; sie alle waren einst real, und eben weil sie real waren, hat man mit ihnen gerechnet.\" (Galiani, \"Della Moneta\", l.c.p. 153.)",
+   "indonesian": "(58) Catatan untuk edisi ke-2. \"Uang logam yang namanya hari ini hanya masih ideal adalah yang tertua pada semua bangsa; semuanya dahulu nyata, dan justru karena nyata, orang menghitung dengannya.\" (Galiani, \"Della Moneta\", l.c. hlm. 153.)"
+  },
+  {
+   "id": "KAP-12.17",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(59) Note zur 2. Ausg. Herr David Urquhart bemerkt in seinen \"Familiar Words\" über das Ungeheuerliche (!), daß heutzutage ein Pfund (£ St.), die Einheit des englischen Geldmaßstabs, gleich ungefähr 1/4 Unze Gold ist: \"Das ist Fälschung eines Maßes und nicht Festsetzung eines Maßstabs.\" [p. 105.] Er findet in dieser \"falschen Benennung\" des Goldgewichts wie überall sonst die fälschende Hand der Zivilisation.",
+   "indonesian": "(59) Catatan untuk edisi ke-2. Tuan David Urquhart mencatat dalam \"Familiar Words\"-nya tentang hal yang mengerikan (!), bahwa dewasa ini satu pound (£ St.), satuan standar uang Inggris, sama dengan kira-kira 1/4 ons emas: \"Itu adalah pemalsuan suatu ukuran dan bukan penetapan suatu standar.\" [hlm. 105.] Ia menemukan dalam \"penamaan palsu\" berat emas ini, seperti di mana-mana, tangan pemalsu peradaban."
+  },
+  {
+   "id": "KAP-12.18",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(60) Note zur 2. Ausg. \"Als man den Anacharsis fragte, wozu die Hellenen das Geld brauchen, antwortet er: zum Rechnen.\"(Athen[aeus], \"Deipn.\", l. IV, 49, v. 2 [p. 120], ed. Schweighäuser, 1802.)",
+   "indonesian": "(60) Catatan untuk edisi ke-2. \"Ketika Anacharsis ditanya, untuk apa orang Hellen menggunakan uang, ia menjawab: untuk berhitung.\" (Athen[aeus], \"Deipn.\", l. IV, 49, v. 2 [hlm. 120], ed. Schweighäuser, 1802.)"
+  },
+  {
+   "id": "KAP-12.19",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(61) Note zur 2. Ausg. \"Weil das Gold als Maßstab der Preise in denselben Rechennamen erscheint wie die Warenpreise, also z.B. eine Unze Gold ebensowohl wie der Wert einer Tonne Eisen in 3 Pfd.St. 17 sh. 101/2 d. ausgedrückt wird, hat man diese seine Rechennamen seinen Münzpreis genannt. Die wunderliche Vorstellung entstand daher, als ob das Gold (resp. Silber) in seinem eignen Material geschätzt werde und im Unterschied von allen Waren von Staats wegen einen fixen Preis erhalte. Man versah die Fixierung von Rechennamen bestimmter Goldgewichte für Fixierung des Werts dieser Gewichte.\" (Karl Marx, l.c.p. 52.)",
+   "indonesian": "(61) Catatan untuk edisi ke-2. \"Karena emas sebagai standar harga tampil dalam nama hitung yang sama seperti harga komoditas, jadi misalnya satu ons emas sama seperti nilai satu ton besi dinyatakan dalam 3 Pfd.St. 17 sh. 10 1/2 d., nama hitungnya ini disebut harga uang logamnya. Timbullah bayangan aneh seolah-olah emas (atau perak) dinilai dalam bahannya sendiri dan, berbeda dari semua komoditas, memperoleh harga tetap dari negara. Orang keliru menganggap penetapan nama hitung bagi berat emas tertentu sebagai penetapan nilai berat itu.\" (Karl Marx, l.c. hlm. 52.)"
+  },
+  {
+   "id": "KAP-12.20",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(62) Vgl. \"Theorien von der Maßeinheit des Geldes\" in \"Zur Kritik der Pol. Oekon. etc.\", p. 53 sqq. Die Phantasien über Erhöhung oder Erniedrigung des \"Münzpreises\", die darin besteht, die gesetzlichen Geldnamen für gesetzlich fixierte Gewichtteile Gold oder Silber auf größere oder kleinere Gewichtteile von Staats wegen zu übertragen und demgemäß auch etwa 1/4 Unze Gold statt in 20 künftig in 40 sh. zu prägen - diese Phantasien, soweit sie nicht ungeschickte Finanzoperationen gegen Staats- und Privatgläubiger, sondern ökonomische \"Wunderkuren\" bezwecken, hat Petty so erschöpfend behandelt in \"Quantulumcunque concerning Money. To the Lord Marquis of Halifax, 1682\", daß schon seine unmittelbaren Nachfolger, Sir Dudley North und John Locke, von späteren gar nicht zu reden, ihn nur verflachen konnten. \"Wenn der Reichtum einer Nation\", sagt er u.a., \"durch eine Verordnung verzehnfacht werden könnte, wäre es eigenartig, daß unsere Regierungen nicht schon längst derartige Verordnungen erlassen haben.\" (l.c.p. 36.)",
+   "indonesian": "(62) Bandingkan \"Theorien von der Maßeinheit des Geldes\" dalam \"Zur Kritik der Pol. Oekon. etc.\", hlm. 53 dan seterusnya. Khayalan tentang menaikkan atau menurunkan \"harga uang logam\", yang terletak dalam memindahkan nama uang hukum untuk bagian berat emas atau perak yang ditetapkan secara hukum ke bagian berat yang lebih besar atau lebih kecil oleh negara dan sesuai dengan itu, misalnya, mencetak 1/4 ons emas bukan lagi dalam 20 melainkan kelak dalam 40 sh. — khayalan ini, sejauh ia bukan operasi keuangan canggung melawan kreditur negara dan pribadi, melainkan mengincar \"pengobatan ajaib\" ekonomi, telah dibahas Petty begitu tuntas dalam \"Quantulumcunque concerning Money. To the Lord Marquis of Halifax, 1682\", sehingga bahkan penerus langsungnya, Sir Dudley North dan John Locke, apalagi yang kemudian, hanya dapat mendangkalkan dia. \"Apabila kekayaan suatu bangsa\", katanya antara lain, \"dapat dilipatsepuluhkan melalui suatu peraturan, akan aneh apabila pemerintah kita tidak sejak lama mengeluarkan peraturan semacam itu.\" (l.c. hlm. 36.)"
+  },
+  {
+   "id": "KAP-12.21",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(63) \"Oder man muß schon zugeben, daß eine Million in Geld mehr wert ist als ein gleicher Wert in Waren\" (Le Trosne, l.c.p. 919), also \"daß ein Wert mehr wert ist als ein gleicher anderer.\"",
+   "indonesian": "(63) \"Atau orang harus mengakui bahwa satu juta dalam uang lebih bernilai daripada nilai yang sama dalam komoditas\" (Le Trosne, l.c. hlm. 919), jadi \"bahwa suatu nilai lebih bernilai daripada nilai lain yang sama.\""
+  },
+  {
+   "id": "KAP-12.22",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(64) Wenn Hieronymus in seiner Jugend viel mit dem materiellen Fleisch zu ringen hatte, wie sein Wüstenkampf mit schönen Frauenbildern zeigt, so im Alter mit dem geistigen Fleisch. \"Ich glaube mich\", sagt er z.B., \"im Geist vor dem Weltrichter.\" \"Wer bist du?\" fragte eine Stimme. \"Ich bin ein Christ.\" \"Du lügst\", donnerte der Weltrichter. \"Du bist nur ein Ciceronianer!\"",
+   "indonesian": "(64) Apabila Hieronimus pada masa mudanya banyak bergulat dengan daging material, sebagaimana ditunjukkan perjuangan gurunnya dengan gambar-gambar perempuan cantik, maka pada masa tuanya ia bergulat dengan daging spiritual. \"Aku percaya diriku\", katanya misalnya, \"dalam roh di hadapan Hakim Dunia.\" \"Siapa engkau?\" tanya suatu suara. \"Aku seorang Kristen.\" \"Engkau berdusta\", guntur Hakim Dunia. \"Engkau hanya seorang Ciceronian!\""
+  },
+  {
+   "id": "KAP-12.23",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(65) \"Aus dem ... Feuer aber wird Alles, sagte Heraklit, und Feuer aus Allem, gleich wie aus Gold Güter und aus Gütern Gold.\" (F. Lassalle,\" Die Philosophie Herakleitos des Dunkeln\", Berlin 1858, Bd. I, p. 222.) Lassalles Note zu dieser Stelle, p. 224, n. 3, erklärt das Geld unrichtig für bloßes Wertzeichen.",
+   "indonesian": "(65) \"Dari ... api akan menjadi Segala, kata Herakleitos, dan api dari Segala, sama seperti dari emas barang dan dari barang emas.\" (F. Lassalle, \"Die Philosophie Herakleitos des Dunkeln\", Berlin 1858, Bd. I, hlm. 222.) Catatan Lassalle pada tempat ini, hlm. 224, n. 3, menjelaskan uang secara tidak benar sebagai tanda nilai belaka."
+  },
+  {
+   "id": "KAP-12.24",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(66) \"Jeder Verkauf ist Kauf\" (Dr. Quesnay,\" Dialogues sur le Commerce et les Travaux des Artisans\", [in] \"Physiocrates\", éd. Daire, I. Partie, Paris 1846, p. 170), oder, wie Quesnay in seinen \"Maximes Générales\" sagt: \"Verkaufen ist kaufen.\"",
+   "indonesian": "(66) \"Setiap penjualan adalah pembelian\" (Dr. Quesnay, \"Dialogues sur le Commerce et les Travaux des Artisans\", [dalam] \"Physiocrates\", éd. Daire, I. Partie, Paris 1846, hlm. 170), atau, sebagaimana kata Quesnay dalam \"Maximes Générales\"-nya: \"Menjual adalah membeli.\""
+  },
+  {
+   "id": "KAP-12.25",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(67) \"Der Preis einer Ware kann nur mit dem Preis einer anderen Ware bezahlt werden.\" (Mercier de la Rivière, \"L'Ordre naturel et essentiel des sociétés politiques\", [in] \"Physiocrates\", éd. Daire, p. 554.)",
+   "indonesian": "(67) \"Harga suatu komoditas hanya dapat dibayar dengan harga komoditas lain.\" (Mercier de la Rivière, \"L'Ordre naturel et essentiel des sociétés politiques\", [dalam] \"Physiocrates\", éd. Daire, hlm. 554.)"
+  },
+  {
+   "id": "KAP-12.26",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(68) \"Um dieses Geld zu haben, muß man verkauft haben.\" (l.c.p. 543.)",
+   "indonesian": "(68) \"Untuk memiliki uang ini, orang harus telah menjual.\" (l.c. hlm. 543.)"
+  },
+  {
+   "id": "KAP-12.27",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(69) Ausnahme, wie vorher bemerkt, bildet der Gold- resp. Silberproduzent, der sein Produkt austauscht, ohne es vorher verkauft zu haben.",
+   "indonesian": "(69) Pengecualian, sebagaimana dicatat sebelumnya, dibentuk oleh produsen emas atau perak, yang menukar produknya tanpa sebelumnya menjualnya."
+  },
+  {
+   "id": "KAP-12.28",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(70) \"Wenn das Geld in unserer Hand die Dinge darstellt, die wir zu kaufen wünschen können, so stellt es auch die Dinge dar, die wir für dieses Geld verkauft haben.\" (Mercier de la Rivière, l.c.p. 586.)",
+   "indonesian": "(70) \"Apabila uang di tangan kita mewakili benda-benda yang dapat kita inginkan untuk dibeli, uang itu juga mewakili benda-benda yang telah kita jual untuk uang ini.\" (Mercier de la Rivière, l.c. hlm. 586.)"
+  },
+  {
+   "id": "KAP-12.29",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(71) \"Demnach gibt es vier Endpunkte und drei Vertragspartner, von denen einer zweimal eingreift.\" (Le Trosne, l.c.p. 909.)",
+   "indonesian": "(71) \"Dengan demikian ada empat titik ujung dan tiga pihak kontrak, yang salah satunya campur tangan dua kali.\" (Le Trosne, l.c. hlm. 909.)"
+  },
+  {
+   "id": "KAP-12.30",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(72) Note zur 2. Ausg. So handgreiflich dies Phänomen ist, wird es dennoch von politischen Ökonomen meist übersehen, namentlich vom Freihändler vulgaris.",
+   "indonesian": "(72) Catatan untuk edisi ke-2. Betapa pun nyata fenomena ini, ia namun kebanyakan diabaikan oleh para ekonom politik, terutama oleh penganut perdagangan bebas vulgaris [biasa]."
+  },
+  {
+   "id": "KAP-12.31",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(73) Vergleiche meine Bemerkungen über James Mill, \"Zur Kritik etc.\", p. 74-76. Zwei Punkte sind hier charakteristisch für die Methode der ökonomistischen Apologetik. Erstens die Identifizierung von Warenzirkulation und unmittelbarem Produktenaustausch durch einfache Abstraktion von ihren Unterschieden. Zweitens der Versuch, die Widersprüche des kapitalistischen Produktionsprozesses wegzuleugnen, indem man die Verhältnisse seiner Produktionsagenten in die einfachen Beziehungen auflöst, die aus der Warenzirkulation entspringen. Warenproduktion und Warenzirkulation sind aber Phänomene, die den verschiedensten Produktionsweisen angehören, wenn auch in verschiednem Umfang und Tragweite. Man weiß also noch nichts von der differentia specifica dieser Produktionsweisen und kann sie daher nicht beurteilen, wenn man nur die ihnen gemeinschaftlichen, abstrakten Kategorien der Warenzirkulation kennt. In keiner Wissenschaft außer der politischen Ökonomie herrscht so große Wichtigtuerei mit elementarischer Gemeinplätzlichkeit. Z.B. J. B. Say nimmt sich heraus, über die Krisen abzuurteilen, weil er weiß, daß die Ware Produkt ist.",
+   "indonesian": "(73) Bandingkan catatan saya tentang James Mill, \"Zur Kritik etc.\", hlm. 74-76. Dua titik di sini khas bagi metode apologetika ekonomistis. Pertama, pengidentikan sirkulasi komoditas dan pertukaran produk langsung melalui abstraksi sederhana dari perbedaan-perbedaannya. Kedua, percobaan menyangkal kontradiksi proses produksi kapitalis dengan melarutkan hubungan agen produksinya menjadi hubungan sederhana yang lahir dari sirkulasi komoditas. Akan tetapi, produksi komoditas dan sirkulasi komoditas adalah fenomena yang termasuk cara produksi yang paling berbeda, meskipun dalam ukuran dan jangkauan yang berbeda. Orang dengan demikian belum mengetahui apa-apa tentang differentia specifica [perbedaan khas] cara produksi ini dan karena itu tidak dapat menilainya, apabila orang hanya mengenal kategori abstrak sirkulasi komoditas yang sama bagi semuanya. Dalam tidak ada ilmu selain ekonomi politik berkuasa begitu besar kesombongan dengan keklisean elementer. Misalnya J. B. Say berani mengadili krisis karena ia tahu bahwa komoditas adalah produk."
+  },
+  {
+   "id": "KAP-12.32",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(74) Selbst wenn die Ware wieder und wieder verkauft wird, ein Phänomen, das hier noch nicht für uns existiert, fällt sie mit dem letzten definitiven Verkauf aus der Sphäre der Zirkulation in die der Konsumtion, um hier als Lebensmittel oder als Produktionsmittel zu dienen.",
+   "indonesian": "(74) Bahkan apabila komoditas dijual berulang kali, fenomena yang di sini belum ada bagi kita, dengan penjualan definitif terakhir ia jatuh dari lingkungan sirkulasi ke lingkungan konsumsi, untuk di sini berfungsi sebagai alat hidup atau alat produksi."
+  },
+  {
+   "id": "KAP-12.33",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(75) \"Es\" (das Geld) \"hat keine andere Bewegung als die, die ihm durch die Produkte verliehen wird.\" (Le Trosne, l.c.p. 885.)",
+   "indonesian": "(75) \"Ia\" (uang) \"tidak mempunyai gerakan lain selain yang diberikan kepadanya oleh produk.\" (Le Trosne, l.c. hlm. 885.)"
+  },
+  {
+   "id": "KAP-12.34",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(76) \"Die Produkte sind es, die es\" (das Geld) \"in Bewegung setzen und es zirkulieren machen ... Durch die Geschwindigkeit seiner\" (d.h. des Geldes) \"Bewegung wird seine Quantität ergänzt. Wenn notwendig, gleitet es nur von einer Hand in die andre, ohne sich einen Augenblick aufzuhalten.\" (Le Trosne, l.c.p. 915, 916.)",
+   "indonesian": "(76) \"Produk-produklah yang menggerakkannya\" (uang) \"dan membuatnya beredar ... Melalui kecepatan gerakannya\" (yakni uang) \"kuantitasnya dilengkapi. Apabila perlu, ia hanya meluncur dari tangan yang satu ke tangan yang lain, tanpa berhenti sesaat pun.\" (Le Trosne, l.c. hlm. 915, 916.)"
+  },
+  {
+   "id": "KAP-12.35",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(77) \"Weil Geld ... das allgemeine Maß für Kauf und Verkauf darstellt, ist jeder, der etwas zu verkaufen hat, aber keinen Käufer finden kann, sofort geneigt, zu denken, daß Mangel an Geld im Kingdom oder im Lande schuld sei, wenn seine Waren keinen Absatz finden; daher allenthalben das Geschrei über den Mangel an Geld, was jedoch ein großer Irrtum ist ... Was brauchen diese Leute, die nach Geld schreien? ... Der Pächter klagt ... er denkt, wenn mehr Geld im Lande wäre, könnte er einen Preis für seine Güter bekommen ... Also fehlt ihm anscheinend nicht Geld, sondern ein Preis für sein Korn und sein Vieh, das er verkaufen möchte, aber nicht kann ... Warum kann er keinen Preis erzielen? ... 1. Entweder es gibt zu viel Korn und Vieh im Land, so daß den meisten, die auf den Markt kommen, ebenso wie ihm das Verkaufen not tut, das Kaufen aber nur wenigen, oder 2. der gewöhnliche Absatz durch Ausfuhr stockt ... oder 3. der Konsum wird geringer, wenn z.B. die Leute infolge Armut nicht mehr soviel für ihren Haushalt ausgeben wie früher. Deshalb ist es nicht die Vermehrung von Geld schlechthin, die sich günstig auf die Güter des Pächters auswirken würde, sondern die Beseitigung einer dieser drei Ursachen, die wirklich den Markt niederhalten ... Kaufmann und Krämer brauchen in gleicher Weise Geld, d.h., weil die Märkte stocken, fehlt ihnen der Absatz der Güter, mit denen sie handeln ... Eine Nation gedeiht niemals besser, als wenn die Reichtümer schnell von Hand zu Hand gehen.\" (Sir Dudley North, \"Discourses upon Trade\", Lond. 1691, p. 11-15 passim.) Herrenschwands Schwindeleien kommen alle darauf hinaus, daß die aus der Natur der Ware entspringenden und daher in der Warenzirkulation erscheinenden Widersprüche durch Vermehrung der Zirkulationsmittel beseitigt werden können. Aus der Volksillusion, welche Stockungen des Produktions- und Zirkulationsprozesses einem Mangel an Zirkulationsmitteln zuschreibt, folgt übrigens umgekehrt, daß wirklicher Mangel an Zirkulationsmitteln, z.B. infolge offizieller Pfuschereien mit der \"regulation of currency\" nicht seinerseits Stockungen hervorrufen kann.",
+   "indonesian": "(77) \"Karena uang ... mewakili ukuran umum untuk pembelian dan penjualan, setiap orang yang mempunyai sesuatu untuk dijual, tetapi tidak dapat menemukan pembeli, segera cenderung berpikir bahwa kekurangan uang dalam Kingdom atau di negeri itu bersalah apabila komoditasnya tidak menemukan penjualan; karena itu di mana-mana jeritan tentang kekurangan uang, yang namun merupakan kekeliruan besar ... Apa yang dibutuhkan orang-orang yang menjerit menginginkan uang ini? ... Penyewa mengeluh ... ia berpikir, apabila lebih banyak uang ada di negeri itu, ia dapat memperoleh harga untuk barangnya ... Jadi tampaknya yang kurang baginya bukan uang, melainkan harga untuk gandum dan ternaknya, yang ingin ia jual, tetapi tidak dapat ... Mengapa ia tidak dapat mencapai harga? ... 1. Entah ada terlalu banyak gandum dan ternak di negeri itu, sehingga bagi kebanyakan yang datang ke pasar, sama seperti baginya, menjual mendesak, tetapi membeli hanya bagi sedikit orang, atau 2. penjualan biasa melalui ekspor macet ... atau 3. konsumsi menjadi lebih kecil, apabila misalnya orang akibat kemiskinan tidak lagi mengeluarkan begitu banyak untuk rumah tangganya seperti dahulu. Karena itu bukan pertambahan uang semata yang akan berpengaruh menguntungkan pada barang penyewa, melainkan penghapusan salah satu dari tiga sebab ini, yang sungguh menekan pasar ... Pedagang dan pemilik toko sama-sama membutuhkan uang, yakni karena pasar macet, mereka kekurangan penjualan barang yang mereka perdagangkan ... Suatu bangsa tidak pernah lebih makmur daripada ketika kekayaan cepat berpindah dari tangan ke tangan.\" (Sir Dudley North, \"Discourses upon Trade\", Lond. 1691, hlm. 11-15 passim.) Penipuan Herrenschwand semuanya bermuara pada hal bahwa kontradiksi yang lahir dari kodrat komoditas dan karena itu tampil dalam sirkulasi komoditas dapat dihapus melalui pertambahan alat sirkulasi. Dari ilusi rakyat, yang menyandarkan kemacetan proses produksi dan sirkulasi pada kekurangan alat sirkulasi, lagi pula sebaliknya mengikuti bahwa kekurangan nyata alat sirkulasi, misalnya akibat tukang-tukangan resmi dengan \"regulation of currency\" [pengaturan mata uang], pada gilirannya tidak dapat menimbulkan kemacetan."
+  },
+  {
+   "id": "KAP-12.36",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(78) \"Es gibt ein bestimmtes Maß und Verhältnis des Geldes, das erforderlich ist, um den Handel einer Nation in Gang zu halten; ein Mehr oder Weniger würde ihm Abbruch tun. Geradeso wie in einem kleinen Detailgeschäft eine bestimmte Menge von Farthings notwendig ist, um die Silbermünzen zu wechseln und solche Zahlungen zu leisten, die mit den kleinsten Silbermünzen nicht geleistet werden können ... Ebenso wie nun das zahlenmäßige Verhältnis der im Handel notwendigen Farthings von der Zahl der Käufer, der Häufigkeit ihrer Käufe und vor allem auch von dem Wert der kleinsten Silbermünze abhängig ist, so ist in ähnlicher Weise das Verhältnis des für unseren Handel notwendigen Geldes (Gold- und Silbermünzen) bestimmt durch die Häufigkeit der Tauschvorgänge und die Höhe der Zahlungen.\" (William Petty, \"A Treatise on Taxes and Contributions\", Lond. 1667, p. 17.) Die Humesche Theorie ward gegen J. Steuart u.a. verteidigt von A. Young in seiner \"Political Arithmetic\", Lond. 1774, wo ein eignes Kapitel: \"Prices depend on quantity of money\", p. 112 sqq. Ich bemerke \"Zur Kritik etc.\", p.149: \"Die Frage über die Quantität der zirkulierenden Münze beseitigt er (A. Smith) stillschweigend, indem er das Geld ganz falsch als bloße Ware behandelt.\" Dies gilt nur, soweit A. Smith ex officio das Geld behandelt. Gelegentlich jedoch, z.B. in der Kritik der früheren Systeme der Pol. Ökon., spricht er das Richtige aus: \"Die Menge des gemünzten Geldes wird in jedem Lande durch den Wert der Waren geregelt, deren Umlauf es zu vermitteln hat ... Der Wert der in einem Lande jährlich gekauften und verkauften Güter erfordert eine gewisse Menge Geld, um sie zu zirkulieren und an ihre eigentlichen Verbraucher zu verteilen, kann aber für mehr Geld keine Verwendung schaffen. Der Kanal der Zirkulation zieht notwendigerweise eine Summe an, die genügt, um ihn zu füllen, nimmt aber nie eine größere auf.\" (\"Wealth of Nations\", [vol. III,] l. IV, ch. I. [p. 87, 89.]) Ähnlich eröffnet A. Smith sein Werk ex officio mit einer Apotheose der Teilung der Arbeit. Hinterher, im letzten Buch über die Quellen des Staatseinkommens, reproduziert er gelegentlich A. Fergusons, seines Lehrers, Denunziation der Teilung der Arbeit.",
+   "indonesian": "(78) \"Ada ukuran dan perbandingan uang tertentu yang diperlukan untuk menjaga perdagangan suatu bangsa tetap berjalan; lebih atau kurang akan merugikannya. Sama seperti dalam usaha eceran kecil sejumlah farthing tertentu diperlukan untuk menukar uang logam perak dan melakukan pembayaran yang tidak dapat dilakukan dengan uang logam perak terkecil ... Sebagaimana sekarang perbandingan bilangan farthing yang diperlukan dalam perdagangan bergantung pada jumlah pembeli, keseringan pembelian mereka, dan terutama pada nilai uang logam perak terkecil, demikian pula dengan cara serupa perbandingan uang yang diperlukan untuk perdagangan kita (uang logam emas dan perak) ditentukan oleh keseringan proses pertukaran dan tinggi pembayaran.\" (William Petty, \"A Treatise on Taxes and Contributions\", Lond. 1667, hlm. 17.) Teori Hume dipertahankan melawan J. Steuart dan lain-lain oleh A. Young dalam \"Political Arithmetic\"-nya, Lond. 1774, tempat suatu bab tersendiri: \"Prices depend on quantity of money\", hlm. 112 dan seterusnya. Saya mencatat \"Zur Kritik etc.\", hlm. 149: \"Pertanyaan tentang kuantitas uang logam yang beredar ia (A. Smith) singkirkan diam-diam, dengan memperlakukan uang sama sekali keliru sebagai komoditas belaka.\" Ini hanya berlaku sejauh A. Smith ex officio [karena jabatannya] membahas uang. Secara kebetulan, akan tetapi, misalnya dalam kritik sistem ekonomi politik terdahulu, ia mengucapkan yang benar: \"Jumlah uang yang dicetak di setiap negeri diatur oleh nilai komoditas yang peredarannya harus ia perantarai ... Nilai barang yang setiap tahun dibeli dan dijual di suatu negeri menuntut sejumlah uang untuk mengedarkannya dan membagikannya kepada konsumen sebenarnya, tetapi tidak dapat menciptakan penggunaan untuk lebih banyak uang. Saluran sirkulasi dengan sendirinya menarik jumlah yang cukup untuk mengisinya, tetapi tidak pernah menerima jumlah yang lebih besar.\" (\"Wealth of Nations\", [vol. III,] l. IV, ch. I. [hlm. 87, 89.]) Dengan cara serupa A. Smith membuka karyanya ex officio dengan apoteosis pembagian kerja. Sesudahnya, dalam buku terakhir tentang sumber pendapatan negara, ia secara kebetulan mereproduksi pencelaan A. Ferguson, gurunya, terhadap pembagian kerja."
+  },
+  {
+   "id": "KAP-12.37",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(79) \"Die Preise der Dinge werden sicherlich in jedem Lande so steigen, wie die Menge an Gold und Silber unter den Leuten anwächst; folglich müssen auch, wenn in einem Lande Gold und Silber sich vermindern, die Preise aller Waren einer solchen Verminderung des Geldes entsprechend fallen.\" (Jacob Vanderlint, \"Money answers all Things\", Lond. 1734, p. 5.) Nähere Vergleichung zwischen Vanderlint und Humes \"Essays\" läßt mir nicht den geringsten Zweifel, daß Hume V.'s übrigens bedeutende Schrift kannte und benutzte. Die Ansicht, daß die Masse der Zirkulationsmittel die Preise bestimmt, auch bei Barbon und noch viel älteren Schriftstellern. \"Keine Ungelegenheit\", sagt Vanderlint, \"kann durch ungehinderten Handel entstehen, sondern nur sehr großer Nutzen, denn wenn die Bargeldmenge der Nation durch ihn verringert wird, was ja die Prohibitionsmaßnahmen verhindern sollen, so werden die Nationen, denen das Bargeld zufließt, sicher feststellen, daß alle Dinge in dem Maße im Preise steigen, wie die Bargeldmenge bei ihnen anwächst. Und ... unsere Manufakturprodukte und alle anderen Waren werden bald so billig, daß sich die Handelsbilanz wieder zu unseren Gunsten wendet, und infolgedessen das Geld zu uns zurückfließt.\" (l.c.p. 43, 44.)",
+   "indonesian": "(79) \"Harga benda-benda tentu di setiap negeri akan naik sebagaimana jumlah emas dan perak di antara orang bertambah; akibatnya juga, apabila di suatu negeri emas dan perak berkurang, harga semua komoditas harus jatuh sesuai pengurangan uang semacam itu.\" (Jacob Vanderlint, \"Money answers all Things\", Lond. 1734, hlm. 5.) Perbandingan lebih dekat antara Vanderlint dan \"Essays\" Hume tidak meninggalkan keraguan terkecil bagi saya bahwa Hume mengenal dan menggunakan tulisan Vanderlint yang lagi pula penting. Pandangan bahwa massa alat sirkulasi menentukan harga juga ada pada Barbon dan penulis yang masih jauh lebih tua. \"Tidak ada ketidaknyamanan\", kata Vanderlint, \"dapat timbul melalui perdagangan tanpa hambatan, melainkan hanya manfaat yang sangat besar, sebab apabila jumlah uang tunai bangsa dikurangi olehnya, yang memang hendak dicegah tindakan larangan, maka bangsa-bangsa yang kepadanya uang tunai mengalir tentu akan mendapati bahwa semua benda naik harganya sejauh jumlah uang tunai bertambah pada mereka. Dan ... produk manufaktur kita dan semua komoditas lain akan segera menjadi begitu murah sehingga neraca perdagangan kembali berbalik menguntungkan kita, dan akibatnya uang mengalir kembali kepada kita.\" (l.c. hlm. 43, 44.)"
+  },
+  {
+   "id": "KAP-12.38",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(80) Daß jede einzelne Warenart durch ihren Preis ein Element der Preissumme aller zirkulierenden Waren bildet, ist selbstverständlich. Wie aber untereinander inkommensurable Gebrauchswerte sich en masse mit der in einem Land befindlichen Gold- oder Silbermasse austauschen sollen, ist völlig unbegreiflich. Verschwindelt man die Warenwelt in eine einzige Gesamtware, wovon jede Ware nur einen aliquoten Teil bildet, so kommt das schöne Rechenexempel heraus: Gesamtware = x Ztr. Gold. Ware A = aliquoter Teil der Gesamtware = derselbe aliquote Teil von x Ztr. Gold. Dies ehrlich heraus bei Montesquieu: \"Wenn man die Masse des auf der Welt vorhandenen Goldes und Silbers mit der Summe der vorhandenen Waren vergleicht, so kann man gewiß jedes einzelne Erzeugnis bzw. Ware mit einer bestimmten Menge des Geldes vergleichen. Unterstellen wir einmal, daß es nur ein einziges Erzeugnis bzw. eine einzige Ware gibt oder daß nur eine gekauft wird und daß sie ebenso teilbar ist wie das Geld: ein gewisser Teil dieser Ware wird dann einem Teil der Geldmasse entsprechen; die Hälfte der Gesamtheit der Waren der Hälfte der gesamten Geldmasse usw. ... die Bestimmung der Warenpreise hängt im Grunde genommen stets vom Verhältnis der Gesamtmenge der Waren zur Gesamtmenge der Geldzeichen ab.\" (Montesquieu, l.c., t. III, p. 12,13.) Über die Weiterentwicklung dieser Theorie durch Ricardo, seinen Schüler James Mill, Lord Overstone usw. vgl. \"Zur Kritik etc.\", p. 140-146, und p. 150 sqq. Herr J. St. Mill versteht es, mit der ihm geläufigen eklektischen Logik, der Ansicht seines Vaters J. Mill und zugleich der entgegengesetzten zu sein. Vergleicht man den Text seines Kompendiums: \"Princ. of Pol. Econ.\", mit der Vorrede (erste Ausgabe), worin er sich selbst als Adam Smith der Gegenwart ankündet, so weiß man nicht, was mehr bewundern, die Naivetät des Mannes oder die des Publikums, das ihn auf Treu und Glauben in den Kauf nahm als Adam Smith, zu dem er sich etwa verhält wie General Williams Kars von Kars zum Herzog von Wellington. Die weder umfangreichen noch gehaltreichen Originalforschungen des Herrn J. St. Mill im Gebiet der Pol. Ök. findet man alle in Reih' und Glied aufmarschiert in seinem 1844 erschienenen Schriftchen: \"Some Unsettled Questions of Political Economy.\" Locke spricht direkt den Zusammenhang zwischen der Wertlosigkeit von Gold und Silber und der Bestimmung ihres Werts durch Quantität aus. \"Da die Menschen übereingekommen sind, Gold und Silber einen imaginären Wert zu verleihen ... ist der innere Wert, den man in diesen Metallen erblickt, nichts als ihre Quantität.\"(\"Some Considerations etc.\", 1691, [in] \"Works\", ed. 1777, vol. II, p. 15.)",
+   "indonesian": "(80) Bahwa setiap jenis komoditas individual melalui harganya membentuk unsur jumlah harga semua komoditas yang beredar adalah dengan sendirinya jelas. Akan tetapi, bagaimana nilai guna yang di antara mereka tidak dapat diperbandingkan secara en masse [secara massal] harus bertukar dengan massa emas atau perak yang terdapat di suatu negeri adalah sama sekali tidak dapat dipahami. Apabila dunia komoditas ditipu menjadi satu komoditas keseluruhan tunggal, yang setiap komoditas hanya membentuk bagian alikuotnya, maka muncullah contoh hitungan yang indah: komoditas keseluruhan = x kuintal emas. Komoditas A = bagian alikuot komoditas keseluruhan = bagian alikuot yang sama dari x kuintal emas. Ini jujur muncul pada Montesquieu: \"Apabila orang membandingkan massa emas dan perak yang ada di dunia dengan jumlah komoditas yang ada, orang tentu dapat membandingkan setiap produk atau komoditas individual dengan jumlah uang tertentu. Andaikan hanya ada satu produk atau satu komoditas tunggal atau hanya satu yang dibeli dan komoditas itu sama dapat dibaginya seperti uang: bagian tertentu komoditas ini kemudian akan sesuai dengan bagian massa uang; separuh keseluruhan komoditas dengan separuh keseluruhan massa uang, dan seterusnya ... penentuan harga komoditas pada dasarnya senantiasa bergantung pada perbandingan jumlah keseluruhan komoditas dengan jumlah keseluruhan tanda uang.\" (Montesquieu, l.c., t. III, hlm. 12, 13.) Tentang pengembangan lebih lanjut teori ini oleh Ricardo, muridnya James Mill, Lord Overstone, dan seterusnya, bandingkan \"Zur Kritik etc.\", hlm. 140-146, dan hlm. 150 dan seterusnya. Tuan J. St. Mill tahu, dengan logika eklektik yang biasa baginya, berpihak pada pandangan ayahnya J. Mill dan sekaligus pandangan lawannya. Apabila teks kompendiumnya, \"Princ. of Pol. Econ.\", dibandingkan dengan kata pengantar (edisi pertama), tempat ia mengumumkan dirinya sebagai Adam Smith masa kini, orang tidak tahu apa yang lebih harus dikagumi, kenaifan orang itu atau kenaifan publik, yang menerimanya dengan percaya begitu saja sebagai Adam Smith, yang terhadapnya ia kira-kira berhubungan seperti Jenderal Williams Kars dari Kars terhadap Adipati Wellington. Penelitian orisinal Tuan J. St. Mill dalam bidang ekonomi politik, yang tidak luas maupun berbobot, semuanya ditemukan berbaris dalam barisan dan deretan dalam tulisan kecilnya yang terbit tahun 1844: \"Some Unsettled Questions of Political Economy.\" Locke mengucapkan langsung hubungan antara ketakbernilaian emas dan perak dan penentuan nilainya oleh kuantitas. \"Karena manusia telah bersepakat memberi emas dan perak nilai imajiner ... nilai batin yang orang lihat dalam logam ini tidak lain adalah kuantitasnya.\" (\"Some Considerations etc.\", 1691, [dalam] \"Works\", ed. 1777, vol. II, hlm. 15.)"
+  },
+  {
+   "id": "KAP-12.39",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(81) Es liegt natürlich ganz jenseits meines Zwecks, Details wie Schlagschatz u. dgl. zu behandeln. Gegenüber dem romantischen Sykophanten Adam Müller jedoch, der \"die großartige Liberalität\" bewundert, womit die \"englische Regierung unentgeltlich münzt\", folgendes Urteil Sir Dudley Norths: \"Silber und Gold haben wie andere Waren ihre Ebbe und Flut. Wenn eine Ladung aus Spanien ankommt, ... wird sie in den Tower gebracht und ausgemünzt. Nicht lange danach entsteht Nachfrage nach Barren für die Ausfuhr. Wenn nun keine vorhanden sind, sondern zufällig alles gemünzt ist, was dann? Man wird es wieder einschmelzen; dies bedeutet keinen Verlust, da das Münzen den Eigentümer nichts kostet. Aber die Nation hat den Schaden, denn sie zahlt dafür, daß Stroh, mit dem man Esel füttert, vorher geflochten wird. Wenn der Kaufmann\" (North war selbst einer der größten Kaufleute zu Charles II. Zeit) \"einen Preis für das Münzen zu zahlen hätte, würde er nicht, ohne zu überlegen, sein Silber in den Tower schicken, und gemünztes Geld würde dann stets einen höheren Wert haben als ungemünztes Silber.\" (North, l.c.p. 18.)",
+   "indonesian": "(81) Tentu sama sekali di luar tujuan saya membahas rincian seperti Schlagschatz [laba pencetakan] dan sejenisnya. Terhadap penjilat romantik Adam Müller, akan tetapi, yang mengagumi \"kemurahan hati besar\" yang dengannya \"pemerintah Inggris mencetak tanpa bayaran\", berikut penilaian Sir Dudley North: \"Perak dan emas, seperti komoditas lain, mempunyai surut dan pasangnya. Apabila muatan dari Spanyol tiba, ... ia dibawa ke Tower dan dicetak. Tidak lama sesudahnya timbul permintaan batangan untuk ekspor. Apabila sekarang tidak ada batangan, melainkan kebetulan semuanya telah dicetak, lalu apa? Orang akan meleburkannya kembali; ini tidak berarti kerugian, karena pencetakan tidak memakan biaya apa pun bagi pemilik. Akan tetapi, bangsa menanggung kerugian, sebab ia membayar agar jerami, yang dengannya keledai diberi makan, sebelumnya dianyam. Apabila pedagang\" (North sendiri adalah salah seorang pedagang terbesar pada masa Charles II) \"harus membayar harga untuk pencetakan, ia tidak akan, tanpa berpikir, mengirim peraknya ke Tower, dan uang yang dicetak kemudian akan senantiasa mempunyai nilai lebih tinggi daripada perak yang tidak dicetak.\" (North, l.c. hlm. 18.)"
+  },
+  {
+   "id": "KAP-12.40",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(82) \"Wenn nie mehr Silbergeld vorhanden ist, als man für die kleineren Zahlungen benötigt, kann es nicht in für größere Zahlungen ausreichenden Mengen angesammelt werden ... Die Verwendung von Gold für große Zahlungen schließt notwendig auch seine Verwendung im Detailhandel ein: Wer Goldmünzen hat, benutzt sie auch bei kleineren Einkäufen und erhält mit der gekauften Ware den Rest in Silber zurück; dadurch wird der Überschuß an Silber, der sonst den Detailhändler belasten würde, diesem entzogen und in die allgemeine Zirkulation zurückgeführt. Wenn aber so viel Silber vorhanden ist, daß die kleinen Zahlungen unabhängig von Gold ausgeführt werden können, so wird der Detailhändler für kleine Käufe Silber erhalten, das sich dann notwendig bei ihm anhäufen wird.\" (David Buchanan, \"Inquiry into the Taxation and Commercial Policy of Great Britain\", Edinburgh 1844, p. 248, 249.)",
+   "indonesian": "(82) \"Apabila tidak pernah ada lebih banyak uang perak daripada yang dibutuhkan untuk pembayaran yang lebih kecil, uang itu tidak dapat terkumpul dalam jumlah yang cukup untuk pembayaran yang lebih besar ... Penggunaan emas untuk pembayaran besar dengan sendirinya mencakup juga penggunaannya dalam perdagangan eceran: siapa yang mempunyai uang logam emas menggunakannya juga pada pembelian yang lebih kecil dan menerima kembali sisa dalam perak bersama komoditas yang dibeli; dengan itu surplus perak, yang jika tidak akan membebani pedagang eceran, ditarik darinya dan dikembalikan ke sirkulasi umum. Akan tetapi, apabila begitu banyak perak ada sehingga pembayaran kecil dapat dilaksanakan terlepas dari emas, maka pedagang eceran untuk pembelian kecil akan menerima perak, yang kemudian dengan sendirinya akan menumpuk padanya.\" (David Buchanan, \"Inquiry into the Taxation and Commercial Policy of Great Britain\", Edinburgh 1844, hlm. 248, 249.)"
+  },
+  {
+   "id": "KAP-12.41",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(83) Der Finanzmandarin Wan-mao-in ließ sich beigehn, dem Sohn des Himmels ein Projekt zu unterbreiten, welches versteckt auf Verwandlung der chinesischen Reichsassignaten in konvertible Banknoten hinzielte. Im Bericht des Assignaten-Komitees vom April 1854 erhält er gehörig den Kopf gewaschen. Ob er auch die obligate Tracht Bambushiebe erhielt, wird nicht gemeldet. \"Das Komitee\", lautet es am Schluß des Berichts, \"hat sein Projekt aufmerksam erwogen und findet, daß alles in ihm auf den Vorteil der Kaufleute ausgeht und nichts für die Krone vorteilhaft ist.\" (\"Arbeiten der Kaiserlich Russischen Gesandtschaft zu Peking über China.\" Aus dem Russischen von Dr. K. Abel und F. A. Mecklenburg. Erster Band, Berlin 1858, p. 54.) Über die beständige Entmetallung der Goldmünzen durch ihren Umlauf sagt ein \"Governor\" der Bank of England als Zeuge vor dem \"House of Lord's Committee\" (über \"Bankacts\"): \"Jedes Jahr wird eine frische Klasse von Souverainen\" (dies nicht politisch, sondern der Sovereign ist Name des Pfd.St.)\" zu leicht. Die Klasse, welche das eine Jahr als vollwichtig passiert, verliert durch den Verschleiß hinreichend, um das nächste Jahr die Waagschale gegen sich zu drehn.\"(H. o. Lords' Committee 1848, n. 429.)",
+   "indonesian": "(83) Mandarin keuangan Wan-mao-in membiarkan dirinya mengajukan kepada Putra Langit suatu proyek yang secara tersembunyi mengincar perubahan assignat kekaisaran Cina menjadi uang kertas bank yang dapat dikonversi. Dalam laporan Komite Assignat bulan April 1854 ia dicuci kepalanya sebagaimana mestinya. Apakah ia juga menerima pukulan bambu wajib, tidak dilaporkan. \"Komite\", bunyi akhir laporan, \"telah mempertimbangkan proyeknya dengan saksama dan mendapati bahwa segala sesuatu di dalamnya mengarah pada keuntungan pedagang dan tidak ada yang menguntungkan mahkota.\" (\"Arbeiten der Kaiserlich Russischen Gesandtschaft zu Peking über China.\" Dari bahasa Rusia oleh Dr. K. Abel dan F. A. Mecklenburg. Jilid pertama, Berlin 1858, hlm. 54.) Tentang terus-menerusnya kehilangan logam uang logam emas melalui peredarannya, seorang \"Governor\" Bank of England berkata sebagai saksi di hadapan \"House of Lord's Committee\" (tentang \"Bankacts\"): \"Setiap tahun sekelas baru sovereign\" (ini bukan politis, melainkan Sovereign adalah nama Pfd.St.) \"menjadi terlalu ringan. Kelas yang satu tahun lolos sebagai berbobot penuh, melalui keausan kehilangan cukup untuk tahun berikutnya membalikkan timbangan melawan dirinya.\" (H. o. Lords' Committee 1848, n. 429.)"
+  },
+  {
+   "id": "KAP-12.42",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(84) Note zur 2. Ausgabe. Wie unklar selbst die besten Schriftsteller über Geldwesen die verschiednen Funktionen des Geldes auffassen, zeigt z.B. folgende Stelle aus Fullarton: \"Was unseren inländischen Austausch betrifft, können alle Geldfunktionen, die gewöhnlich von Gold- oder Silbermünzen erfüllt werden, ebenso wirksam durch eine Zirkulation von nicht einlösbaren Noten erfüllt werden, die keinen anderen Wert haben als diesen künstlichen und auf Übereinkunft beruhenden Wert, den sie durch Gesetz erhalten haben - eine Tatsache, die, denke ich, nicht geleugnet werden kann. Ein Wert dieser Art könnte all den Zwecken eines inneren Wertes dienstbar gemacht werden und sogar die Notwendigkeit eines Wertmaßstabs überflüssig machen, sofern nur die Quantität seiner Ausgaben in den gehörigen Schranken gehalten wird.\" (Fullarton, \"Regulation of Currendies\", 2. ed., London 1845, p. 21.) Also weil die Geldware durch bloße Wertzeichen in der Zirkulation ersetzt werden kann, ist sie als Maß der Werte und Maßstab der Preise überflüssig!",
+   "indonesian": "(84) Catatan untuk edisi ke-2. Betapa tidak jelasnya bahkan penulis terbaik tentang sistem uang memahami berbagai fungsi uang ditunjukkan, misalnya, tempat berikut dari Fullarton: \"Mengenai pertukaran dalam negeri kita, semua fungsi uang yang biasanya dipenuhi uang logam emas atau perak dapat dipenuhi sama efektifnya oleh sirkulasi uang kertas yang tidak dapat ditebus, yang tidak mempunyai nilai lain selain nilai buatan dan berdasarkan kesepakatan ini, yang mereka peroleh melalui undang-undang — suatu fakta yang, saya pikir, tidak dapat disangkal. Nilai semacam ini dapat dibuat melayani semua tujuan nilai batin dan bahkan membuat keharusan standar nilai menjadi berlebih, asalkan hanya kuantitas penerbitannya dijaga dalam batas yang semestinya.\" (Fullarton, \"Regulation of Currendies\", ed. ke-2, London 1845, hlm. 21.) Jadi karena komoditas uang dapat digantikan tanda nilai belaka dalam sirkulasi, komoditas itu berlebih sebagai ukuran nilai dan standar harga!"
+  },
+  {
+   "id": "KAP-12.43",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(85) Daraus, daß Gold und Silber als Münze oder in der ausschließlichen Funktion als Zirkulationsmittel zu Zeichen ihrer selbst werden, leitet Nicholas Barbon das Recht der Regierungen her, \"to raise money\", d.h., z.B. einem Quantum Silber, das Groschen hieß, den Namen eines größeren Silberquantums, wie Taler, zu geben und so den Gläubigern Groschen statt Taler zurückzuzahlen. \"Geld verbraucht sich und wird leichter durch vielfaches Auszählen ... Es ist die Benennung und der Kurs des Geldes, was die Leute im Handel beachten, und nicht die Menge des Silbers ... Es ist die Staatsautorität, die das Metall zum Gelde macht.\"(N. Barbon, l.c.p. 29, 30, 25.)",
+   "indonesian": "(85) Dari hal bahwa emas dan perak sebagai uang logam atau dalam fungsi eksklusif sebagai alat sirkulasi menjadi tanda dirinya, Nicholas Barbon menurunkan hak pemerintah \"to raise money\" [menaikan uang], yakni misalnya memberi kuantum perak yang bernama Groschen nama kuantum perak yang lebih besar, seperti Taler, dan dengan demikian membayar kembali kreditur dengan Groschen menggantikan Taler. \"Uang aus dan menjadi lebih ringan melalui penghitungan berulang ... Penamaan dan kurs uanglah yang diperhatikan orang dalam perdagangan, dan bukan jumlah perak ... Otoritas negaralah yang membuat logam menjadi uang.\" (N. Barbon, l.c. hlm. 29, 30, 25.)"
+  },
+  {
+   "id": "KAP-12.44",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(86) \"Reichtum an Geld ist nichts weiter als ... Reichtum an Erzeugnissen, die in Geld verwandelt worden sind.\" (Mercier de la Rivière, l.c.p. 573.) \"Ein Wert in Form von Erzeugnissen hat nur die Form gewechselt.\" (ib., p. 486.)",
+   "indonesian": "(86) \"Kekayaan dalam uang tidak lain adalah ... kekayaan dalam produk yang telah diubah menjadi uang.\" (Mercier de la Rivière, l.c. hlm. 573.) \"Suatu nilai dalam bentuk produk hanya berganti bentuk.\" (ib., hlm. 486.)"
+  },
+  {
+   "id": "KAP-12.45",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(87) \"Durch diese Maßnahme halten sie all ihre Güter und Fabrikate so niedrig im Preis.\" (Vanderlint, l.c.p. 95, 96.)",
+   "indonesian": "(87) \"Melalui tindakan ini mereka menahan semua barang dan pabrik mereka begitu rendah harganya.\" (Vanderlint, l.c. hlm. 95, 96.)"
+  },
+  {
+   "id": "KAP-12.46",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(88) \"Geld ist ein Pfand.\" (John Bellers, \"Essays about the Poor, Manufactures, Trade, Plantations, and Immorality\", Lond. 1699, p. 13.)",
+   "indonesian": "(88) \"Uang adalah suatu jaminan.\" (John Bellers, \"Essays about the Poor, Manufactures, Trade, Plantations, and Immorality\", Lond. 1699, hlm. 13.)"
+  },
+  {
+   "id": "KAP-12.47",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(89) Kauf im kategorischen Sinn unterstellt nämlich Gold oder Silber schon als verwandelte Gestalt der Ware oder als Produkt des Verkaufs.",
+   "indonesian": "(89) Pembelian dalam arti kategoris, yakni, mengandaikan emas atau perak sudah sebagai bentuk komoditas yang telah berubah atau sebagai produk penjualan."
+  },
+  {
+   "id": "KAP-12.48",
+   "section": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+   "english": "(90) Heinrich III., allerchristlichster König von Frankreich, raubt Klöstern usw. ihre Reliquien, um sie zu versilbern. Man weiß, welche Rolle der Raub der delphischen Tempelschätze durch die Phokäer in der griechischen Geschichte spielt. Dem Gott der Waren dienten bei den Alten bekanntlich die Tempel zum Wohnsitz. Sie waren \"heilige Banken\". Den Phöniziern, einem Handelsvolke par excellence, galt Geld als die entäußerte Gestalt aller Dinge. Es war daher in der Ordnung, daß die Jungfrauen, die sich an den Festen der Liebesgöttin den Fremden hingaben, das zum Lohn empfangene Geldstück der Göttin opferten.",
+   "indonesian": "(90) Heinrich III., raja Prancis yang paling Kristen, merampok biara dan sebagainya dari reliknya untuk mengubahnya menjadi perak. Orang tahu peran yang dimainkan perampokan harta karun kuil Delphi oleh orang Phokaia dalam sejarah Yunani. Bagi dewa komoditas, pada orang kuno, kuil diketahui berfungsi sebagai tempat tinggal. Kuil itu adalah \"bank suci\". Bagi orang Fenisia, bangsa pedagang par excellence [unggul], uang berlaku sebagai bentuk teralienasi semua benda. Karena itu sudah sewajarnya bahwa gadis-gadis yang pada perayaan dewi cinta menyerahkan diri kepada orang asing mengorbankan keping uang yang diterima sebagai upah kepada dewi."
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-12.01",
+  "last_paragraph_id": "KAP-12.48",
+  "sections": [
+   "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)"
+  ]
+ },
+ "reflection_questions": [
+  "Apa tiga fungsi uang dunia, dan fungsi mana yang berkuasa menurut teks?",
+  "Mengapa uang kerja Owen bukan uang, dan syarat produksi apa yang ia andaikan?",
+  "Bagaimana contoh penyewa Dudley North membedakan kekurangan uang dari kekurangan harga?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-12",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit 12 menutup Bab 3 dengan uang dunia, lalu memuat catatan kaki (50) sampai (90) mengikuti urutan sumber digital. Begitu uang keluar dari sirkulasi dalam, ia menanggalkan standar harga nasional, uang logam, uang pecahan, dan tanda nilai, lalu kembali ke bentuk batangan logam mulia. Di pasar dunia bentuk nilai mandiri tampil sebagai uang dunia: alat pembayaran umum untuk neraca internasional, alat beli umum ketika keseimbangan pertukaran terganggu, dan materialisasi mutlak kekayaan ketika kekayaan dipindahkan antarnegeri. Setiap negeri memerlukan dana cadangan dan arus emas-perak bergerak ganda. Catatan kaki membuka polemik uang kerja Owen, bimetalisme, nama uang yang menyusut, khayalan harga uang logam, kekurangan uang sebagai ilusi, dan teori kuantitas. Unit berhenti pada catatan (90).",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "streift das Geld die dort aufschießenden Lokalformen",
+    "heading": "Uang menanggalkan seragam nasionalnya",
+    "explanation": "Bentuk lokal uang, standar harga, uang logam, uang pecahan, dan tanda nilai, hanya hidup di dalam lingkungan sirkulasi nasional tempat kurs paksa dan pencetakan negara berlaku. Begitu uang keluar ke pasar dunia, seragam itu ditanggalkan dan uang kembali ke bentuk batangan logam mulia. Frasa ini penting karena membatasi pelajaran unit sebelumnya tentang kertas: tanda nilai dapat menggantikan emas hanya di dalam batas komunitas, sedangkan di pasar dunia dituntut komoditas uang nyata, emas dan perak badani. James Steuart karena itu menyebutnya money of the world, berbeda dari wakil lokalnya. Batas ini juga menunjukkan bahwa universalitas nilai komoditas dalam perdagangan dunia menuntut bentuk nilai mandiri yang sama universalnya."
+   },
+   {
+    "arabic_phrase": "Handelsbilanz!",
+    "heading": "Semboyan merkantilis dan fungsi pembayaran dunia",
+    "explanation": "Satu kata seru ini merangkum fungsi uang dunia yang berkuasa, yakni alat pembayaran umum untuk menyeimbangkan neraca internasional. Sistem merkantilis menjadikan neraca perdagangan semboyannya karena selisih yang tidak tertutup komoditas harus diselesaikan dalam logam mulia. Marx tidak berhenti di situ: uang dunia juga alat beli umum ketika keseimbangan pertukaran bahan antar bangsa tiba-tiba terganggu, dan materialisasi mutlak kekayaan ketika kekayaan dipindahkan antarnegeri tanpa pembelian maupun pembayaran, misalnya karena konjungtur atau tujuan pemindahan itu sendiri mengecualikan bentuk komoditas. Tiga fungsi ini membedakan uang dunia dari sekadar alat tukar lintas batas dan menjelaskan mengapa dana cadangan pasar dunia tetap diperlukan."
+   },
+   {
+    "arabic_phrase": "das Owensche \"Arbeitsgeld\" ebensowenig \"Geld\" ist wie etwa eine Theatermarke",
+    "heading": "Uang kerja Owen dan syarat produksi komoditas",
+    "explanation": "Catatan (50) menolak gagasan mengganti uang dengan kertas jam kerja sambil mempertahankan produksi komoditas. Pertanyaan mengapa uang tidak langsung mewakili waktu kerja bermuara pada pertanyaan mengapa produk kerja harus tampil sebagai komoditas, yang mencakup penggandaan komoditas dan komoditas uang, dan mengapa kerja pribadi tidak dapat diperlakukan sebagai kerja sosial langsung. Sertifikat kerja Owen bukan uang seperti karcis teater bukan uang, karena Owen mengandaikan kerja yang langsung dimasyarakatkan, bentuk produksi yang berlawanan secara diametral dengan produksi komoditas. Sertifikat itu hanya menetapkan bagian individual dalam kerja bersama dan tuntutan atas produk bersama. Kesalahan utopisme dangkal ialah mengandaikan produksi komoditas tetapi hendak menghindari syarat perlunya melalui tukang-tukangan uang."
+   },
+   {
+    "arabic_phrase": "wo gesetzlich zwei Waren die Funktion des Wertmaßes versehen, faktisch immer nur eine als solches den Platz behauptet",
+    "heading": "Bimetalisme yang selalu runtuh menjadi satu ukuran",
+    "explanation": "Catatan (53) memberi sejarah panjang kegagalan emas dan perak berdampingan sebagai ukuran nilai hukum. Mengandaikan waktu kerja yang sama selalu mengobjektifkan diri dalam proporsi emas-perak yang tak berubah sama dengan mengandaikan kedua logam adalah bahan yang sama. Sejarah Inggris dari Edward III sampai George II dan contoh Prancis 1855 sampai 1857 menunjukkan logam yang dinilai terlalu rendah ditarik dari sirkulasi, dilebur, dan diekspor, sedangkan logam yang naik nilainya memperoleh agio dan mengukur harganya dalam logam yang dinilai terlalu tinggi. Pengalaman sejarahnya diringkas tajam: di tempat dua komoditas secara hukum menjalankan fungsi ukuran nilai, secara faktual selalu hanya satu yang mempertahankan tempat itu. Di pasar dunia ukuran ganda tetap ada, tetapi bukan tanpa ketegangan."
+   },
+   {
+    "arabic_phrase": "daß Mangel an Geld im Kingdom oder im Lande schuld sei",
+    "heading": "Jeritan kekurangan uang sebagai ilusi rakyat",
+    "explanation": "Catatan (77) mengutip Dudley North untuk membongkar jeritan bahwa pasar macet karena kekurangan uang. Penyewa yang tidak dapat menjual gandum dan ternaknya sesungguhnya kekurangan harga, bukan uang, dan sebabnya dapat berupa kelebihan gandum dan ternak, macetnya penjualan ekspor, atau menurunnya konsumsi karena kemiskinan. Bukan pertambahan uang semata yang menolong, melainkan penghapusan sebab yang menekan pasar. Marx menambahkan pagar dua arah: ilusi rakyat yang menyandarkan kemacetan pada kekurangan alat sirkulasi tidak berarti kekurangan nyata alat sirkulasi, misalnya akibat tukang-tukangan resmi pengaturan mata uang, tidak dapat menimbulkan kemacetan. Pembedaan sebab dan gejala ini adalah pelajaran metode yang melampaui soal uang logam."
+   },
+   {
+    "arabic_phrase": "Gesamtware = x Ztr. Gold",
+    "heading": "Contoh hitungan indah teori kuantitas",
+    "explanation": "Catatan (80) menyerang teori yang membandingkan massa emas dan perak suatu negeri secara massal dengan jumlah semua komoditas. Nilai guna yang tidak dapat diperbandingkan tidak dapat bertukar en masse dengan massa logam, kecuali dunia komoditas ditipu menjadi satu komoditas keseluruhan yang setiap komoditas hanya bagian alikuotnya, sehingga lahir contoh hitungan indah komoditas keseluruhan sama dengan x kuintal emas. Montesquieu dirumuskan sebagai bentuk jujur teori itu, lalu Ricardo, James Mill, Lord Overstone, dan John Stuart Mill dinilai meneruskannya, sedangkan Locke menyatakan nilai batin emas dan perak tidak lain adalah kuantitasnya. Kritik ini menjaga urutan analisis Marx: harga komoditas individual dan jumlah harga mendahului kebutuhan massa uang, bukan sebaliknya."
+   }
+  ],
+  "benefits": [
+   "Membedakan bentuk lokal uang nasional dari uang dunia berbentuk batangan di pasar dunia.",
+   "Menyebut tiga fungsi uang dunia: pembayaran umum, pembelian umum, dan materialisasi mutlak kekayaan.",
+   "Memahami mengapa dana cadangan diperlukan untuk sirkulasi dalam maupun sirkulasi pasar dunia.",
+   "Membaca arus emas dan perak sebagai gerakan ganda dari sumber dan bolak-balik mengikuti kurs tukar.",
+   "Menolak uang kerja sebagai jalan pintas yang mempertahankan produksi komoditas sambil menghapus syaratnya.",
+   "Membedakan kemacetan pasar karena sebab nyata dari jeritan kekurangan uang yang keliru alamat.",
+   "Melihat catatan kaki sebagai dapur polemik tempat teori uang lawan diuji, bukan sekadar daftar rujukan."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini membantu membaca berita cadangan devisa, kurs, neraca perdagangan, dan seruan menambah uang beredar. Cadangan bukan tumpukan gengsi, melainkan dana untuk pembayaran dan pembelian ketika keseimbangan terganggu; waduk yang meluap justru dapat menandakan sirkulasi macet. Ketika harga atau penjualan macet, jangan langsung menyimpulkan uang kurang: periksa kelebihan pasokan, macetnya ekspor, dan turunnya daya konsumsi, sebagaimana contoh penyewa Dudley North. Gagasan kupon jam kerja atau poin pengganti uang juga perlu diuji syarat produksinya: apakah kerja sudah langsung dimasyarakatkan, atau produksi komoditas masih berjalan dengan hukumnya sendiri. Terakhir, bahasa lama dalam catatan, termasuk istilah bangsa dan agama, harus dibaca sebagai dokumen abad ke-19, bukan cermin yang boleh ditiru."
+  ],
+  "misconceptions": "Kesalahpahaman pertama ialah mengira uang dunia hanya uang nasional di luar negeri; bentuk lokal ditanggalkan dan batangan dituntut. Kedua, menyangka dua ukuran nilai hukum stabil berdampingan; satu logam mengusir yang lain. Ketiga, membaca catatan kaki sebagai hiasan, padahal polemik pokok ada di sana. Keempat, mengutip gambaran lidah, perut, istilah bangsa yang menyinggung, relik, dan gadis perayaan dewi sebagai fakta modern. Itu retorika Marx abad ke-19 dalam konteks kolonialisme dan agama, dibedakan dari riset modern dan bukan ajakan politik masa kini. Angka catatan adalah laporan sumber, bukan verifikasi baru.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini melalui MEW Band 23.",
+   "Karl Marx, Zur Kritik der politischen Ökonomie, Berlin: Franz Duncker, 1859 — dirujuk berulang dalam catatan kaki unit ini sebagai l.c.",
+   "Sir Dudley North, Discourses upon Trade, London, 1691 — dikutip Marx dalam catatan (77) dan (81).",
+   "Jacob Vanderlint, Money answers all Things, London, 1734 — dikutip Marx dalam catatan (79) tentang massa uang dan harga."
+  ]
+ },
+ "title_id": "Unit 12 — Bab 3, 3. Uang C. Uang Dunia; Catatan Kaki (50)–(90)",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 12",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 48 blok diambil verbatim dari berkas sumber unit proyek src-unit12.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah Bab 3 subbab 3 C Uang Dunia (blok 1–7) lalu catatan kaki (50)–(90) (blok 8–48) mengikuti urutan sumber digital dan dikelompokkan di akhir bab; unit berhenti di tengah rangkaian catatan kaki dan seam itu dinyatakan terbuka di intro. Ejaan lama, istilah historis yang kini menyinggung, dan pemenggalan sumber, misalnya ent- springen, dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam. Cek terbuka untuk Ren: kolasi visual cetakan edisi 1890, varian edisi 1867 dan catatan edisi ke-2, ketepatan angka dan halaman kutipan, serta keputusan penyajian istilah historis. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Produktionsmittel = alat produksi.",
+  "James Steuart, money of the world: Sumber memberi istilah Inggris dan nama Steuart tanpa judul karya pada blok ini.",
+  "Owen, uang kerja dan sertifikat kerja: Marx membedakan sertifikat kerja Owen dari uang; rujukan l.c. hlm. 61 dan seterusnya adalah karya Marx sendiri.",
+  "Kapten Parry tentang penduduk pantai barat Teluk Baffin: Istilah bangsa dan gambaran tubuh dalam blok ini adalah bahasa historis sumber dan dibaca kritis, bukan fakta antropologi modern.",
+  "Maclaren, History of the Currency, London 1858, hlm. 16: Dikutip untuk menjelaskan ons emas Inggris yang tidak dibagi alikuot.",
+  "Galiani, Della Moneta, hlm. 153; David Urquhart, Familiar Words, hlm. 105: Dua rujukan berurutan tentang nama uang ideal dan penamaan palsu berat emas.",
+  "Petty, Quantulumcunque concerning Money, 1682; Dudley North dan John Locke: Petty dikutip melawan khayalan menaikkan harga uang logam melalui peraturan.",
+  "Quesnay, Mercier de la Rivière, dan Le Trosne dalam Physiocrates edisi Daire, Paris 1846: Rangkaian kutipan fisiokrat tentang penjualan, pembelian, dan harga; halaman mengikuti sumber.",
+  "Sir Dudley North, Discourses upon Trade, London 1691, hlm. 11-15: Dikutip melawan ilusi kekurangan uang; penilaian Herrenschwand adalah penilaian Marx.",
+  "William Petty, A Treatise on Taxes and Contributions, London 1667, hlm. 17; Adam Smith, Wealth of Nations, buku IV bab I: Petty dan Smith dikutip tentang massa uang yang diatur nilai komoditas yang beredar.",
+  "Jacob Vanderlint, Money answers all Things, London 1734; Montesquieu; Ricardo; James Mill; John Stuart Mill; Locke: Rangkaian teori kuantitas uang; penilaian atas Mill dan Locke adalah penilaian Marx dalam catatan.",
+  "David Buchanan, Inquiry into the Taxation and Commercial Policy of Great Britain, Edinburgh 1844: Dikutip tentang uang perak untuk pembayaran kecil dan emas untuk pembayaran besar.",
+  "Fullarton, Regulation of Currendies, edisi ke-2, London 1845, hlm. 21: Ejaan Currendies dipertahankan dari sumber; Marx menilai Fullarton mencampur fungsi uang.",
+  "Nicholas Barbon; Mercier de la Rivière; Vanderlint; John Bellers, Essays, London 1699: Rangkaian rujukan tentang menaikan uang, kekayaan uang, harga rendah India, dan uang sebagai jaminan."
+ ]
+}

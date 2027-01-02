@@ -1,0 +1,668 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik: 84 blok Jerman/Indonesia sejajar 1:1 (KAP-27.01–KAP-27.84); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-27-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-27",
+ "id_number": 27,
+ "number": 27,
+ "sort_order": 27,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, edisi yang disunting Friedrich Engels sesudah wafatnya Marx dan yang menjadi dasar teks Marx-Engels-Werke Band 23. Unit 27 melanjutkan aparat catatan kaki Bab 8, Hari Kerja, dari catatan (118) sampai (199). Isinya meliputi statuta upah lama dan kemandirian pekerja, kerja anak abad ke-17 dan kritik Macaulay, pembela dan penuduh pekerja abad ke-18, rumah kerja ideal sebagai rumah teror, undang-undang dua belas jam Prancis, Belgia sebagai negara teladan borjuis, undang-undang pabrik Louis-Philippe yang tidak dilaksanakan, perjuangan undang-undang sepuluh jam, sistem pergantian dan penggeseran, tabel kematian paru-paru Dr. Greenhow, pemutihan dan pewarnaan, perluasan undang-undang pabrik 1864, kerja perempuan dan anak di Belgia, Owen di New Lanark, sampai tuntutan delapan jam pekerja Dunkirk dan kesimpulan inspektur pabrik tentang perlindungan hukum. Dinyatakan terbuka bahwa unit ini berhenti di tengah rangkaian catatan kaki Bab 8 pada seam pengerjaan proyek; catatan (200)-(201) membuka unit sesudahnya sebelum Bab 9, dan teks utama yang dirujuk catatan ini berada pada unit-unit sebelumnya. Tabel kematian dalam catatan (175) dipertahankan sebagai satu blok teks Jerman apa adanya, termasuk pemenggalan kata sumber, dan diterjemahkan sebagai tabel baris demi baris. Pagar kritis: klaim, kutipan, dan penilaian Marx abad ke-19 dibedakan dari riset modern dan bukan ajakan politik masa kini; perbudakan, kolonialisme, kerja anak, dan agama dibahas dalam konteks kritis sejarahnya, termasuk hipotesis Linguet dan Daumer yang oleh Marx sendiri dibiarkan menggantung. Terjemahan Indonesia dan syarah adalah tulisan baru untuk proyek, dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, dan Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+ "nav_label": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+ "toc_label": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+ "lessons_for_youth": [
+  "Undang-undang tanpa pelaksanaan dan definisi yang jelas tidak melindungi pekerja.",
+  "Periksa siapa yang dikecualikan dari definisi hukum, bukan hanya judul undang-undangnya.",
+  "Data kesehatan harus dibandingkan dengan kelompok pembanding yang dinyatakan terbuka.",
+  "Kebebasan formal perlu ditanya: bebas bagi siapa dan untuk melakukan apa kepada siapa.",
+  "Gagasan yang menjadi aturan tetap harus diaudit hasil nyatanya, bukan frasa resminya."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah men",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-27",
+ "paragraphs": [
+  {
+   "id": "KAP-27.01",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(118) J. Wade bemerkt mit Recht in bezug auf dies Statut: \"Aus dem Statut von 1496 geht hervor, daß die Nahrung als Äquivalent für 1/2 des Einkommens eines Handwerkers und 1/2 des Einkommens eines Agrikulturarbeiters galt, und dies zeigt eine größere Stufe von Unabhängigkeit unter den Arbeitern an, als jetzt vorherrscht, wo die Nahrung der Arbeiter in Agrikultur und Manufaktur ein viel höheres Verhältnis zu ihren Löhne bildet.\" (J. Wade, l.c.p. 24, 25 und 577.) Die Meinung, als sei diese Differenz etwa der Differenz im Preisverhältnis zwischen Nahrungsmitteln und Kleidungsstücken, jetzt und damals, geschuldet, widerlegt der oberflächlichste Blick auf \"Chronicon Preciosum etc.\" By Bishop Fleetwood, 1st edit., London 1707, 2nd edit., London 1745.",
+   "indonesian": "(118) J. Wade dengan tepat menyatakan berkenaan dengan statuta ini: \"Dari statuta tahun 1496 terlihat bahwa makanan berlaku sebagai ekuivalen untuk 1/2 penghasilan seorang pengrajin dan 1/2 penghasilan seorang pekerja pertanian, dan ini menunjukkan tingkat kemandirian yang lebih besar di kalangan pekerja daripada yang sekarang berlaku, ketika makanan pekerja di pertanian dan manufaktur membentuk perbandingan yang jauh lebih tinggi terhadap upah mereka.\" (J. Wade, l.c. hlm. 24, 25 dan 577.) Pendapat bahwa perbedaan ini mungkin disebabkan oleh perbedaan dalam perbandingan harga antara bahan makanan dan pakaian, sekarang dan dahulu, dibantah oleh pandangan paling dangkal sekalipun pada \"Chronicon Preciosum etc.\" oleh Bishop Fleetwood, edisi pertama, London 1707, edisi kedua, London 1745."
+  },
+  {
+   "id": "KAP-27.02",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(119) W. Petty, \"Political Anatomy of Ireland 1672\", edit. 1691, p. 10.",
+   "indonesian": "(119) W. Petty, \"Political Anatomy of Ireland 1672\", edisi 1691, hlm. 10."
+  },
+  {
+   "id": "KAP-27.03",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(120) \"A Discourse on the Necessity of Encouraging Mechanick Industy\", London 1690, p. 13. Macaulay, der die englische Geschichte im Whig- und Bourgeoisinteresse zurechtgefälscht hat, deklamiert, wie folgt: \"Die Praxis, Kinder vorzeitig an die Arbeit zu setzen, herrschte im 17. Jahrhundert in einem für den damaligen Zustand der Industrie fast unglaublichen Grad vor. Zu Norwich, dem Hauptsitz der Wollindustrie, wurde ein Kind von 6 Jahren für arbeitsfähig gehalten. Verschiedne Schriftsteller jener Zeit und darunter manche, die als außerordentliche wohlgesinnt betrachtet wurden, erwähnen mit \"Exultation\" (Entzücken) die Tatsache, daß in dieser Stadt allein Knaben und Mädchen einen Reichtum schaffen, der über ihren eignen Unterhalt hinaus 12.000 Pfd. St. in einem Jahr betrug. Je genauer wir die Geschichte der Vergangenheit untersuchen, desto mehr Grund finden wir, die Ansicht derer zu verwerfen, die unser Zeitalter für fruchtbar an neuen sozialen Übeln halten. Das, was neu ist, ist die Intelligenz, die die Übel entdeckt, und die Humanität, die sie heilt.\" (\"History of England\", v. I, p. 417.) Macaulay hätte weiter berichten können, daß \"außerordentlich wohlgesinnte\" amis du commerce im 17. Jahrhundert mit \"Exultation\" erzählen, wie in einem Armenhaus in Holland ein Kind von 4 Jahren beschäftigt wurde, und daß dies Beispiel der \"vertu mise en pratique\" in allen Schriften von Humanitären à la Macaulay Muster passiert bis zur Zeit A. Smiths. Es ist richtig, daß mit dem Aufkommen der Manufaktur, im Unterschied zum Handwerk, sich Spuren der Kinderexploitation zeigen, die von jeher bis zu einem gewissen Grad bei den Bauern existiert und um so entwickelter, je härter das Joch, das auf dem Landmann lastet. Die Tendenz des Kapitals ist unverkennbar, aber die Tatsachen selbst stehn noch so vereinzelt wie die Erscheinung zweiköpfiger Kinder. Sie wurden daher mit \"Exultation\", als besonders merkwürdig und bewundernswert, von ahnungsvollen \"amis du commerce\" für Mit- und Nachwelt aufgezeichnet und zur Nachahmung empfohlen. Derselbe schottische Sykophant und Schönredner Macaulay sagt: \"Man höre heute nur von Rückschritt und sehe nur Fortschritt.\" Was für Augen und namentlich was für Ohren!",
+   "indonesian": "(120) \"A Discourse on the Necessity of Encouraging Mechanick Industy\", London 1690, hlm. 13. Macaulay, yang telah memalsukan sejarah Inggris demi kepentingan Whig dan borjuis, berdeklamasi sebagai berikut: \"Praktik mempekerjakan anak-anak sebelum waktunya berkuasa pada abad ke-17 dalam tingkat yang hampir tak dapat dipercaya untuk keadaan industri ketika itu. Di Norwich, pusat utama industri wol, seorang anak berusia 6 tahun dianggap mampu bekerja. Berbagai penulis zaman itu dan di antaranya beberapa yang dianggap sangat baik hati menyebutkan dengan \"Exultation\" (kegembiraan) fakta bahwa di kota ini saja anak laki-laki dan perempuan menciptakan kekayaan yang melampaui penghidupan mereka sendiri sebesar 12.000 pon sterling dalam satu tahun. Semakin teliti kita menyelidiki sejarah masa lalu, semakin banyak alasan kita temukan untuk menolak pandangan mereka yang menganggap zaman kita subur dengan keburukan sosial yang baru. Yang baru adalah kecerdasan yang menemukan keburukan itu, dan kemanusiaan yang menyembuhkannya.\" (\"History of England\", jilid I, hlm. 417.) Macaulay dapat melaporkan lebih lanjut bahwa \"amis du commerce\" yang \"sangat baik hati\" pada abad ke-17 dengan \"Exultation\" menceritakan bagaimana di sebuah rumah miskin di Belanda seorang anak berusia 4 tahun dipekerjakan, dan bahwa contoh \"vertu mise en pratique\" (kebajikan yang dipraktikkan) ini dalam semua tulisan kaum humaniter à la Macaulay berlaku sebagai teladan sampai zaman A. Smith. Benar bahwa dengan munculnya manufaktur, berbeda dari kerajinan tangan, tampak jejak eksploitasi anak yang sejak dahulu sampai tingkat tertentu ada di kalangan petani dan semakin berkembang semakin keras kuk yang membebani petani. Kecenderungan kapital tidak dapat disangkal, tetapi fakta-faktanya sendiri masih berdiri begitu terpisah seperti penampakan anak berkepala dua. Karena itu fakta itu dicatat dengan \"Exultation\", sebagai sesuatu yang sangat menarik dan patut dikagumi, oleh \"amis du commerce\" yang penuh firasat untuk orang sezaman dan keturunan serta dianjurkan untuk ditiru. Sykophant dan pembicara manis Skotlandia yang sama, Macaulay, berkata: \"Orang sekarang hanya mendengar kemunduran dan hanya melihat kemajuan.\" Mata macam apa itu dan terutama telinga macam apa!"
+  },
+  {
+   "id": "KAP-27.04",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(121) Unter den Anklägern der Arbeiter ist der grimmigste der im Text erwähnte anonyme Verfasser von: \"An Essay on Trade and Commerce: containing Observations on Taxation etc.\", London 1770. Schon früher ins seiner Schrift \"Consideration on Taxes\", London 1765. Auch Polonius Arthur Young, der unsägliche statistische Schwätzer, folgt in derselben Linie. Unter den Verteidigern der Arbeiter stehn oben an: Jacob Vanderlint in \"Money answers all things\", London 1734, Rev. Nathaniel Forster, D. D. in \"An Enquiry into the Causes of the Present [High] Price of Provisions\", London 1767, Dr. Price, und namentlich auch Postlethwayt, sowohl in einem Supplement zu seinem \"Universal Dictionary of Trade and Commerce\" als in \"Great-Britain's Commercial Interest explained and improved\", 2nd edit., Lond. 1759. Die Tatsachen selbst findet man bei vielen andren gleichzeitigen Schriftstellern konstatiert, u.a. bei Josiah Tucker.",
+   "indonesian": "(121) Di antara para penuduh pekerja, yang paling bengis adalah pengarang anonim yang disebut dalam teks dari: \"An Essay on Trade and Commerce: containing Observations on Taxation etc.\", London 1770. Sudah lebih dahulu dalam tulisannya \"Consideration on Taxes\", London 1765. Juga Polonius Arthur Young, pengoceh statistik yang tak terkatakan itu, mengikuti garis yang sama. Di antara para pembela pekerja berdiri di depan: Jacob Vanderlint dalam \"Money answers all things\", London 1734, Pendeta Nathaniel Forster, D. D. dalam \"An Enquiry into the Causes of the Present [High] Price of Provisions\", London 1767, Dr. Price, dan terutama juga Postlethwayt, baik dalam suplemen untuk \"Universal Dictionary of Trade and Commerce\"-nya maupun dalam \"Great-Britain's Commercial Interest explained and improved\", edisi ke-2, Lond. 1759. Fakta-faktanya sendiri ditemukan dinyatakan pada banyak penulis sezaman lain, antara lain pada Josiah Tucker."
+  },
+  {
+   "id": "KAP-27.05",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(122) Postlethwayt, l.c., \"First Preliminary Discourse\", p. 14.",
+   "indonesian": "(122) Postlethwayt, l.c., \"First Preliminary Discourse\", hlm. 14."
+  },
+  {
+   "id": "KAP-27.06",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(123) \"An Essay etc.\" Er selbst erzählt p. 96, worin schon 1770 \"das Glück\" der englischen Agrikulturarbeiter bestand. \"Ihre Arbeitskräfte (their working powers) sind stets auf das äußerste angespannt (on the stretch); sie können nicht schlechter leben, als sie tun (they cannot live cheaper than they do), noch härter arbeiten (nor work harder).\"",
+   "indonesian": "(123) \"An Essay etc.\" Ia sendiri menceritakan hlm. 96, apa yang sudah pada 1770 merupakan \"kebahagiaan\" pekerja pertanian Inggris. \"Tenaga kerja mereka (their working powers) selalu ditegangkan sampai yang paling ekstrem (on the stretch); mereka tidak dapat hidup lebih murah daripada yang mereka lakukan (they cannot live cheaper than they do), dan tidak dapat bekerja lebih keras (nor work harder).\""
+  },
+  {
+   "id": "KAP-27.07",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(124) Der Protestantismus spielt schon durch seine Verwandlung fast aller traditionellen Feiertage in Werktage eine wichtige Rolle in der Genesis des Kapitals.",
+   "indonesian": "(124) Protestantisme sudah melalui pengubahannya atas hampir semua hari raya tradisional menjadi hari kerja memainkan peranan penting dalam genesis kapital."
+  },
+  {
+   "id": "KAP-27.08",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(125) \"An Essay etc.\", p. 41, 15, 96, 97, 55, 56, 57.",
+   "indonesian": "(125) \"An Essay etc.\", hlm. 41, 15, 96, 97, 55, 56, 57."
+  },
+  {
+   "id": "KAP-27.09",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(126) l.c.p. 69. Jacob Vanderlint erklärte schon 1734, das Geheimnis der Kapitalistenklage über die Faulenzerei des Arbeitervolks sei einfach, daß sie für denselben Lohn 6 statt 4 Arbeitstage beanspruchten.",
+   "indonesian": "(126) l.c. hlm. 69. Jacob Vanderlint sudah pada 1734 menyatakan bahwa rahasia keluhan kapitalis tentang kemalasan rakyat pekerja sederhana saja ialah bahwa mereka menuntut 6 alih-alih 4 hari kerja untuk upah yang sama."
+  },
+  {
+   "id": "KAP-27.10",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(127) \"An Essay etc.\", p.242, 243: \"Such ideal workhouse must be made a 'House of Terror', und nicht zu einem Asyl für die Armen, wo sie reichlich zu essen bekommen, warm und anständig gekleidet werden sollen und sie nur wenig arbeiten.\"",
+   "indonesian": "(127) \"An Essay etc.\", hlm. 242, 243: \"Such ideal workhouse must be made a 'House of Terror'\" (\"Rumah kerja ideal semacam itu harus dijadikan 'Rumah Teror'\"), dan bukan tempat perlindungan bagi orang miskin, tempat mereka harus mendapat makan berlimpah, berpakaian hangat dan pantas, dan hanya bekerja sedikit."
+  },
+  {
+   "id": "KAP-27.11",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(128) \"In this ideal workhouse the poor shall work 14 hours in a day, allowing proper time for meals, in such manner that there shall remain 12 hours of neat labour.\" (l.c.[p. 260.]) \"Die Franzosen\", sagt er, \"lachen über unsre enthusiastischen Ideen von Freiheit.\" (l.c. p.78.)",
+   "indonesian": "(128) \"In this ideal workhouse the poor shall work 14 hours in a day, allowing proper time for meals, in such manner that there shall remain 12 hours of neat labour.\" (\"Dalam rumah kerja ideal ini orang miskin harus bekerja 14 jam sehari, dengan mengizinkan waktu yang patut untuk makan, sedemikian rupa sehingga tersisa 12 jam kerja bersih.\") (l.c. [hlm. 260.]) \"Orang Prancis\", katanya, \"menertawakan gagasan kita yang antusias tentang kebebasan.\" (l.c. hlm. 78.)"
+  },
+  {
+   "id": "KAP-27.12",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(129) \"Sie widersetzten sich besonders deshalb einer Arbeit von mehr als den 12 Stunden täglich, weil das Gesetz, das diese Stundenzahl festsetzte, das einzige Gut ist, was ihnen von der Gesetzgebung der Republik übrigbleibt.\" (\"Rep. of Insp. of Fact. 31st Octob. 1855\", p.80.) Das französische Zwölfstundengesetz vom 5. September 1850, eine verbürgerlichte Ausgabe des Dekrets der provisorischen Regierung vom 2. März 1848, erstreckt sich auf alle Ateliers ohne Unterschied. Vor diesem Gesetz war der Arbeitstag in Frankreich unbeschränkt. Er währte in den Fabriken 14, 15 und mehr Stunden. Siehe \"Des classes ouvrières en France, pendant l'année 1848. Par M. Blanqui\". Herr Blanqui, der Ökonom, nicht der Revolutionär, war von Regierungs wegen mit der Enquete über die Arbeiterzustände betraut.",
+   "indonesian": "(129) \"Mereka terutama menentang kerja lebih daripada 12 jam setiap hari karena undang-undang yang menetapkan jumlah jam ini adalah satu-satunya kebaikan yang tersisa bagi mereka dari perundang-undangan Republik.\" (\"Rep. of Insp. of Fact. 31st Octob. 1855\", hlm. 80.) Undang-undang dua belas jam Prancis tanggal 5 September 1850, edisi yang diborjuiskan dari dekret pemerintah sementara tanggal 2 Maret 1848, meluas ke semua atelier tanpa perbedaan. Sebelum undang-undang ini hari kerja di Prancis tidak terbatas. Ia berlangsung di pabrik-pabrik 14, 15 jam dan lebih. Lihat \"Des classes ouvrières en France, pendant l'année 1848. Par M. Blanqui\". Tuan Blanqui, sang ekonom, bukan sang revolusioner, oleh pemerintah dibebani penyelidikan tentang keadaan pekerja."
+  },
+  {
+   "id": "KAP-27.13",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(130) Belgien bewährt sich auch mit Bezug auf die Regulation des Arbeitstags als bürgerlicher Musterstaat. Lord Howard de Walden, englischer Bevollmächtigter in Brüssel, berichtet dem Foreign Office d.d. 12. Mai 1862: \"Der Minister Rogier erklärte mir, daß weder ein allgemeines Gesetz noch Lokalregulationen die Kinderarbeit irgendwie beschränken; daß die Regierung sich während der letzten 3 Jahre in jeder Sitzung mit dem Gedanken trug, den Kammern ein Gesetz über den Gegenstand vorzulegen, daß sie aber stets ein unüberwindliches Hindernis fand an der eifersüchtigen Angst gegen irgendwelche Gesetzgebung im Widerspruch mit dem Prinzip vollkommner Freiheit der Arbeit\"!",
+   "indonesian": "(130) Belgia juga berkenaan dengan pengaturan hari kerja membuktikan diri sebagai negara teladan borjuis. Lord Howard de Walden, kuasa usaha Inggris di Brussel, melaporkan kepada Foreign Office tertanggal 12 Mei 1862: \"Menteri Rogier menyatakan kepada saya bahwa baik undang-undang umum maupun peraturan setempat sama sekali tidak membatasi kerja anak; bahwa pemerintah selama 3 tahun terakhir dalam setiap sidang bermaksud mengajukan undang-undang tentang pokok itu kepada majelis-majelis, tetapi selalu menemukan rintangan yang tak teratasi pada ketakutan cemburu terhadap perundang-undangan apa pun yang bertentangan dengan prinsip kebebasan kerja yang sempurna\"!"
+  },
+  {
+   "id": "KAP-27.14",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(131) \"Es ist sicher sehr bedauerlich, daß irgendeine Klasse von Personen 12 Stunden täglich sich abplacken muß. Rechnet man die Mahlzeiten zu und die Zeit, um zu und von der Werkstatt zu gehn, so beträgt dies in der Tat 14 von den 24 Tagesstunden ... Abgesehn von der Gesundheit, wird niemand, ich hoffe, anstehn zuzugeben, daß vom moralischen Gesichtspunkt eine so gänzliche Absorption der Zeit der arbeitenden Klassen, ohne Unterlaß, vom frühen Alter von 13 Jahren, und in den \"freien\" Industriezweigen selbst von viel frührem Alter an, außerordentlich schädlich und ein furchtbares Übel ist ... Im Interesse der öffentlichen Moral, für die Aufziehung einer tüchtigen Bevölkrung, und um der großen Masse des Volks einen vernünftigen Lebensgenuß zu verschaffen, muß darauf gedrungen werden, daß in allen Geschäftszweigen ein Teil jedes Arbeitstags reserviert werde für Erholung und Muße.\" (Leonard Horner in \"Reports of Insp. of Fact. 31st Dec. 1841\".)",
+   "indonesian": "(131) \"Pasti sangat disayangkan bahwa kelas orang mana pun harus membanting tulang 12 jam setiap hari. Apabila waktu makan dan waktu untuk pergi ke dan dari bengkel diperhitungkan, maka ini sesungguhnya berjumlah 14 dari 24 jam sehari ... Terlepas dari kesehatan, tidak seorang pun, saya harap, akan ragu mengakui bahwa dari sudut pandang moral penyerapan waktu kelas pekerja yang begitu menyeluruh, tanpa henti, sejak usia dini 13 tahun, dan dalam cabang industri yang \"bebas\" bahkan sejak usia yang jauh lebih dini, sangat merugikan dan merupakan keburukan yang mengerikan ... Demi kepentingan moral publik, untuk membesarkan penduduk yang cakap, dan untuk memberi massa besar rakyat kenikmatan hidup yang wajar, harus didesakkan bahwa dalam semua cabang usaha sebagian dari setiap hari kerja dicadangkan untuk pemulihan dan waktu luang.\" (Leonard Horner dalam \"Reports of Insp. of Fact. 31st Dec. 1841\".)"
+  },
+  {
+   "id": "KAP-27.15",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(132) Sieh \"Judgment of Mr. J. H. Otway, Belfast, Hilary Sessions, Couty Antrim 1860\".",
+   "indonesian": "(132) Lihat \"Judgment of Mr. J. H. Otway, Belfast, Hilary Sessions, Couty Antrim 1860\"."
+  },
+  {
+   "id": "KAP-27.16",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(133) Sehr charakteristisch ist es für das Regime Louis-Philippes, des roi bourgeois, daß das einzige unter ihm erlassenen Fabrikgesetz vom 22. März 1841 niemals durchgeführt worden ist. Und dies Gesetz betrifft nur Kinderarbeit. Es setzt 8 Stunden für Kinder zwischen 8 und 12, zwölf Stunden für Kinder zwischen 12 und 16 Jahren usw. fest, mit vielen Ausnahmen, welche die Nachtarbeit selbst für Achtjährige erlauben. Überwachung und Erzwingung des Gesetzes blieben in einem Lande, wo jede Maus polizeilich administriert wird, dem guten Willen der \"amis du commerce\" überlassen. Erst seit 1853 gibt es in einem einzigen Departement, dem Departement du Nord, einen bezahlten Regierungsinspektor. Nicht minder charakteristisch für die Entwicklung der französischen Gesellschaft überhaupt ist es, daß Louis-Philippes Gesetz bis zur Revolution von 1848 einzig dastand in der alles umspinnenden französischen Gesetzfabrik!",
+   "indonesian": "(133) Sangat khas bagi rezim Louis-Philippe, roi bourgeois (raja borjuis), bahwa satu-satunya undang-undang pabrik yang dikeluarkan di bawahnya, tanggal 22 Maret 1841, tidak pernah dilaksanakan. Dan undang-undang ini hanya menyangkut kerja anak. Ia menetapkan 8 jam untuk anak antara 8 dan 12 tahun, dua belas jam untuk anak antara 12 dan 16 tahun, dan sebagainya, dengan banyak pengecualian yang mengizinkan kerja malam bahkan untuk anak delapan tahun. Pengawasan dan penegakan undang-undang di negeri tempat setiap tikus diadministrasikan polisi diserahkan kepada niat baik \"amis du commerce\". Baru sejak 1853 ada di satu-satunya departemen, departemen du Nord, seorang inspektur pemerintah yang dibayar. Tidak kurang khas bagi perkembangan masyarakat Prancis pada umumnya ialah bahwa undang-undang Louis-Philippe sampai revolusi 1848 berdiri sendiri dalam pabrik undang-undang Prancis yang menjaring segalanya!"
+  },
+  {
+   "id": "KAP-27.17",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(134) \"Rep. of Insp. of Fact. 30th April 1860\", p. 50",
+   "indonesian": "(134) \"Rep. of Insp. of Fact. 30th April 1860\", hlm. 50"
+  },
+  {
+   "id": "KAP-27.18",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(135) \"Legislation is equally necessary for the prevention of death, in any form in which it can be prematurely inflicted, and certainly this must be viewed as a most cruel mode of inflicting it.\"",
+   "indonesian": "(135) \"Legislation is equally necessary for the prevention of death, in any form in which it can be prematurely inflicted, and certainly this must be viewed as a most cruel mode of inflicting it.\" (\"Perundang-undangan sama perlunya untuk pencegahan kematian, dalam bentuk apa pun kematian itu dapat ditimpakan sebelum waktunya, dan pasti ini harus dipandang sebagai cara yang paling kejam untuk menimpakannya.\")"
+  },
+  {
+   "id": "KAP-27.19",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(136) \"Rep. of Insp. of Fact. 31st October 1849\", p. 6.",
+   "indonesian": "(136) \"Rep. of Insp. of Fact. 31st October 1849\", hlm. 6."
+  },
+  {
+   "id": "KAP-27.20",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(137) \"Rep. of Insp. of Fact. 31st October 1848\", p. 98.",
+   "indonesian": "(137) \"Rep. of Insp. of Fact. 31st October 1848\", hlm. 98."
+  },
+  {
+   "id": "KAP-27.21",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(138) Übrigens braucht Leonard Horner den Ausdruck \"nefarious practices\" offiziell. (\"Reports of Insp. of Fact. 31st October 1859\", p. 7.)",
+   "indonesian": "(138) Selain itu Leonard Horner menggunakan ungkapan \"nefarious practices\" (praktik-praktik jahat) secara resmi. (\"Reports of Insp. of Fact. 31st October 1859\", hlm. 7.)"
+  },
+  {
+   "id": "KAP-27.22",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(139) \"Rep. etc. for 30th Sept. 1844\", p. 15.",
+   "indonesian": "(139) \"Rep. etc. for 30th Sept. 1844\", hlm. 15."
+  },
+  {
+   "id": "KAP-27.23",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(140) Der Akt erlaubt, Kinder 10 Stunden anzuwenden, wenn sie nicht Tag nach Tag, sondern nur einen Tag über den andren arbeiten. Im ganzen blieb diese Klausel wirkungslos.",
+   "indonesian": "(140) Akta itu mengizinkan menggunakan anak 10 jam apabila mereka tidak bekerja hari demi hari, melainkan hanya selang sehari. Pada keseluruhannya klausul ini tetap tidak berdaya."
+  },
+  {
+   "id": "KAP-27.24",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(141) \"Da eine Herabsetzung ihrer Arbeitszeit zur Einstellung einer großen Anzahl\" (von Kindern) \"führen würde, dachte man, daß die zusätzliche Zufuhr von Kindern im Alter von 8 und 9 Jahren die vermehrte Nachfrage decken würde.\" (l.c.p. 13.)",
+   "indonesian": "(141) \"Karena pengurangan waktu kerja mereka akan mengakibatkan dipekerjakannya sejumlah besar\" (anak) \"orang mengira bahwa pasokan tambahan anak berusia 8 dan 9 tahun akan menutupi permintaan yang meningkat.\" (l.c. hlm. 13.)"
+  },
+  {
+   "id": "KAP-27.25",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(142) \"Rep. of Insp. of Fact. 31st Oct. 1848\", p. 16.",
+   "indonesian": "(142) \"Rep. of Insp. of Fact. 31st Oct. 1848\", hlm. 16."
+  },
+  {
+   "id": "KAP-27.26",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(143) \"Ich fand, daß man Leuten, die 10 sh. wöchentlich erhalten hatten, 1 sh. abzog auf Rechnung der allgemeinen Lohnherabsetzung von 10% und weitre 1 sh. 6 d. für die Zeitverkürzung, zusammen 2 sh. 6 d., und trotz alledem hielt die Mehrzahl fest an der Zehnstundenbill.\" (l.c.)",
+   "indonesian": "(143) \"Saya menemukan bahwa dari orang-orang yang telah menerima 10 sh. seminggu, 1 sh. dipotong atas rekening pengurangan upah umum sebesar 10% dan 1 sh. 6 d. lagi untuk pemendekan waktu, bersama-sama 2 sh. 6 d., dan sekalipun demikian mayoritas tetap berpegang pada undang-undang sepuluh jam.\" (l.c.)"
+  },
+  {
+   "id": "KAP-27.27",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(144) \"Als ich die Petition unterzeichnete, erklärte ich zugleich, ich tue damit etwas Schlechtes. - Warum habt ihr sie denn unterzeichnet? - Weil man mich im Weigerungsfalle auf das Pflaster geworfen hätte. - Der Bittsteller fühlte sich in der Tat 'unterdrückt', aber nicht grade durch den Fabrikakt.\" (l.c.p. 102.)",
+   "indonesian": "(144) \"Ketika saya menandatangani petisi, saya sekaligus menyatakan saya dengan itu melakukan sesuatu yang buruk. — Mengapa kamu menandatanganinya? — Karena apabila menolak saya akan dilempar ke jalan. — Pemohon sesungguhnya merasa 'tertindas', tetapi tidak tepat oleh akta pabrik.\" (l.c. hlm. 102.)"
+  },
+  {
+   "id": "KAP-27.28",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(145) l.c.p. 17. In Herrn Horners Distrikt wurden so 10.270 erwachsne männliche Arbeiter in 181 Fabriken verhört. Man findet ihre Aussagen im Appendix des Fabrikreports für das Halbjahr endend Oktober 1848. Diese Zeugenverhöre bieten auch in andrer Beziehung schätzbares Material.",
+   "indonesian": "(145) l.c. hlm. 17. Di distrik Tuan Horner dengan demikian 10.270 pekerja laki-laki dewasa di 181 pabrik didengar keterangannya. Kesaksian mereka ditemukan dalam Lampiran laporan pabrik untuk setengah tahun yang berakhir Oktober 1848. Pemeriksaan saksi ini juga dalam hal lain menawarkan bahan yang berharga."
+  },
+  {
+   "id": "KAP-27.29",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(146) l.c. Siehe die von Leonard Horner selbst gesammelten Aussagen Nr. 69, 70, 71, 72, 92, 93 und die von Subinspektor A. gesammelten Nr. 51, 52, 58, 59, 62, 70 des \"Appendix\". Ein Fabrikant schenkte selbst klaren Wein ein. Siehe Nr. 14 nach Nr. 265 l.c.",
+   "indonesian": "(146) l.c. Lihat kesaksian yang dikumpulkan Leonard Horner sendiri No. 69, 70, 71, 72, 92, 93 dan yang dikumpulkan subinspektur A. No. 51, 52, 58, 59, 62, 70 dari \"Appendix\". Seorang pemilik pabrik sendiri menuangkan anggur jernih. Lihat No. 14 sesudah No. 265 l.c."
+  },
+  {
+   "id": "KAP-27.30",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(147) \"Reports etc. for 31st October 1848\", p. 133, 134.",
+   "indonesian": "(147) \"Reports etc. for 31st October 1848\", hlm. 133, 134."
+  },
+  {
+   "id": "KAP-27.31",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(148) \"Reports etc. for 30th April 1848\", p. 47.",
+   "indonesian": "(148) \"Reports etc. for 30th April 1848\", hlm. 47."
+  },
+  {
+   "id": "KAP-27.32",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(149) \"Reports etc. for 31st Oct. 1848\", p. 130.",
+   "indonesian": "(149) \"Reports etc. for 31st Oct. 1848\", hlm. 130."
+  },
+  {
+   "id": "KAP-27.33",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(150) \"Reports ect.\", l.c.p. 142.",
+   "indonesian": "(150) \"Reports ect.\", l.c. hlm. 142."
+  },
+  {
+   "id": "KAP-27.34",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(151) \"Reports etc. for 31st Oct. 1850\", p. 5, 6.",
+   "indonesian": "(151) \"Reports etc. for 31st Oct. 1850\", hlm. 5, 6."
+  },
+  {
+   "id": "KAP-27.35",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(152) Die Natur des Kapitals bleibt dieselbe, in seinen unentwickelten, wie in seinen entwickelten Formen. In dem Gesetzbuch, das der Einfluß der Sklavenhalter kurz vor Ausbruch des Amerikanischen Bürgerkriegs dem Territorium von New-Mexico aufherrschte, heißt es: der Arbeiter, soweit der Kapitalist seine Arbeitskraft gekauft hat, \"ist sein (des Kapitalisten) Geld\". (\"The labourer is his (the capitalist's) money.\") Dieselbe Anschauung war gangbar bei den römischen Patriziern. Das Geld, das sie dem plebejischen Schuldner vorgeschossen, hatte sich vermittelst seiner Lebensmittel in Fleisch und Blut des Schuldners verwandelt. Dies \"Fleisch und Blut\" war daher \"ihr Geld\". Daher das Shylocksche Gesetz der 10 Tafeln! Linguets Hypothese, daß die patrizischen Gläubiger von Zeit zu Zeit jenseits der Tiber Festschmäuse in gekochtem Schuldnerfleisch veranstalteten, bleibe ebenso dahingestellt wie Daumers Hypothese über das christliche Abendmahl.",
+   "indonesian": "(152) Sifat kapital tetap sama, dalam bentuknya yang belum berkembang maupun yang berkembang. Dalam kitab undang-undang yang oleh pengaruh para pemilik budak sesaat sebelum pecahnya Perang Saudara Amerika dipaksakan kepada teritori New-Mexico, dikatakan: pekerja, sejauh kapitalis telah membeli tenaga kerjanya, \"adalah uangnya (kapitalis)\". (\"The labourer is his (the capitalist's) money.\") Pandangan yang sama berlaku di kalangan patrisier Romawi. Uang yang mereka pinjamkan kepada debitur plebeian telah melalui bahan makanannya berubah menjadi daging dan darah debitur. \"Daging dan darah\" ini karena itu adalah \"uang mereka\". Karena itu hukum Shylock dari 10 Tabel! Hipotesis Linguet, bahwa para kreditor patrisier dari waktu ke waktu di seberang Tiber mengadakan perjamuan pesta dengan daging debitur yang dimasak, biarlah sama menggantungnya seperti hipotesis Daumer tentang perjamuan kudus Kristen."
+  },
+  {
+   "id": "KAP-27.36",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(153) \"Report etc. for 31st Oct. 1848\", p. 133.",
+   "indonesian": "(153) \"Report etc. for 31st Oct. 1848\", hlm. 133."
+  },
+  {
+   "id": "KAP-27.37",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(154) So unter andren Philanthrop Aschworth in einem quäkerhaft widrigen Brief an Leonard Horner. (\"Rep. Apr. 1849\", p. 4.)",
+   "indonesian": "(154) Demikian antara lain filantrop Aschworth dalam surat yang menjijikkan secara Quaker kepada Leonard Horner. (\"Rep. Apr. 1849\", hlm. 4.)"
+  },
+  {
+   "id": "KAP-27.38",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(155) \"Reports etc. for 31st Oct. 1848\", p. 138.",
+   "indonesian": "(155) \"Reports etc. for 31st Oct. 1848\", hlm. 138."
+  },
+  {
+   "id": "KAP-27.39",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(156) l.c. p. 140.",
+   "indonesian": "(156) l.c. hlm. 140."
+  },
+  {
+   "id": "KAP-27.40",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(157) Diese \"county magistrates\", die \"great unpaid\", wie W. Cobbett sie nennt, sind eine Art unbezahlter Friedensrichter, aus den Honoratioren der Grafschaften gebildet. Sie bilden in der Tat die Patrimonialgerichte der herrschenden Klassen.",
+   "indonesian": "(157) \"County magistrates\" ini, \"great unpaid\" (yang agung tak dibayar), sebagaimana W. Cobbett menyebut mereka, adalah semacam hakim perdamaian tak dibayar, dibentuk dari para tokoh terkemuka county. Mereka sesungguhnya membentuk pengadilan patrimonial kelas-kelas penguasa."
+  },
+  {
+   "id": "KAP-27.41",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(158) \"Reports etc. for 30th April 1849\", p. 21, 22. Vgl. ähnliche Beispiele, ibid., p. 4, 5.",
+   "indonesian": "(158) \"Reports etc. for 30th April 1849\", hlm. 21, 22. Bandingkan contoh serupa, ibid., hlm. 4, 5."
+  },
+  {
+   "id": "KAP-27.42",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(159) Durch 1 und 2 W[illia]m IV., c. 29, s. 10, bekannt als Sir John Hobhouse's Factory Act, wird verboten, daß irgendein Besitzer einer Baumwollspinnerei oder Weberei oder Vater, Sohn und Bruder eines solchen Besitzers in Fragen, die den Factory Act betreffen, als Friedensrichter funktionieren.",
+   "indonesian": "(159) Melalui 1 dan 2 W[illia]m IV., bab 29, § 10, dikenal sebagai Factory Act Sir John Hobhouse, dilarang bahwa pemilik pemintalan atau penenunan kapas mana pun atau ayah, putra, dan saudara pemilik semacam itu dalam soal yang menyangkut Factory Act berfungsi sebagai hakim perdamaian."
+  },
+  {
+   "id": "KAP-27.43",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(160) \"Reports etc. for 30th April 1849\" [p. 22].",
+   "indonesian": "(160) \"Reports etc. for 30th April 1849\" [hlm. 22]."
+  },
+  {
+   "id": "KAP-27.44",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(161) \"Reports etc. for 30th April 1849\", p. 5.",
+   "indonesian": "(161) \"Reports etc. for 30th April 1849\", hlm. 5."
+  },
+  {
+   "id": "KAP-27.45",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(162) \"Rep. etc. for 31st Oct. 1849\", p. 6.",
+   "indonesian": "(162) \"Rep. etc. for 31st Oct. 1849\", hlm. 6."
+  },
+  {
+   "id": "KAP-27.46",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(163) \"Rep. etc. for 30th April 1849\", p. 21.",
+   "indonesian": "(163) \"Rep. etc. for 30th April 1849\", hlm. 21."
+  },
+  {
+   "id": "KAP-27.47",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(164) \"Rep. etc. 31st Oct. 1848\", p. 95.",
+   "indonesian": "(164) \"Rep. etc. 31st Oct. 1848\", hlm. 95."
+  },
+  {
+   "id": "KAP-27.48",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(165) Siehe \"Reports etc. for 30th April 1849\", p.6, und die weitläufige Auseinandersetzung des \"shifting system\" durch die Fabrikinspektoren Howell und Saunders in \"Reports etc. for 31st Oct. 1848\". Siehe auch die Petition der Geistlichkeit von Ashton und Nachbarschaft, Frühling 1849, an die Königin, gegen das \"shift system\".",
+   "indonesian": "(165) Lihat \"Reports etc. for 30th April 1849\", hlm. 6, dan uraian panjang lebar tentang \"shifting system\" oleh inspektur pabrik Howell dan Saunders dalam \"Reports etc. for 31st Oct. 1848\". Lihat juga petisi para rohaniwan Ashton dan sekitarnya, musim semi 1849, kepada Ratu, melawan \"shift system\"."
+  },
+  {
+   "id": "KAP-27.49",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(166) Vgl. z.B. \"The Factory Question and the Ten Hours Bill\", von R. H. Greg, 1837.",
+   "indonesian": "(166) Bandingkan misalnya \"The Factory Question and the Ten Hours Bill\", oleh R. H. Greg, 1837."
+  },
+  {
+   "id": "KAP-27.50",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(167) F. Engels, \"Die englische Zehnstundenbill\" (in der von mir herausgegebenen \"Neuen Rh. Zeitung. Politisch-ökonomische Revue\", Aprilheft 1850, p.13). Derselbe \"hohe\" Gerichtshof entdeckte ebenfalls während des amerikanischen Bürgerkriegs eine Wortschraube, die das Gesetz gegen Ausrüstung von Piratenschiffen ins direkte Gegenteil verkehrt.",
+   "indonesian": "(167) F. Engels, \"Die englische Zehnstundenbill\" (dalam \"Neue Rh. Zeitung. Politisch-ökonomische Revue\" yang saya sunting, nomor April 1850, hlm. 13). \"Pengadilan tinggi\" yang sama itu juga selama Perang Saudara Amerika menemukan putaran kata yang membalik undang-undang melawan perlengkapan kapal bajak laut menjadi kebalikannya langsung."
+  },
+  {
+   "id": "KAP-27.51",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(168) \"Rep. etc. for 30th April 1850.\"",
+   "indonesian": "(168) \"Rep. etc. for 30th April 1850.\""
+  },
+  {
+   "id": "KAP-27.52",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(169) Im Winter kann die Periode zwischen 7 Uhr morgens und 7 Uhr abends an die Stellen treten.",
+   "indonesian": "(169) Pada musim dingin jangka antara pukul 7 pagi dan 7 malam dapat menggantikan tempatnya."
+  },
+  {
+   "id": "KAP-27.53",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(170) \"Das gegenwärtige Gesetz\" (von 1850) \"war ein Kompromiß, bei dem die Arbeiter auf den Segen des Zehnstundengesetzes für den Vorteil eines einheitlichen Arbeitsbeginns und Arbeitsschlusses jener verzichteten, deren Arbeitszeit der Begrenzung unterliegt.\" (\"Reports etc. for 30th April 1852\", p. 14.)",
+   "indonesian": "(170) \"Undang-undang sekarang\" (dari 1850) \"adalah kompromi yang di dalamnya pekerja melepaskan berkat undang-undang sepuluh jam demi keuntungan awal dan akhir kerja yang seragam bagi mereka yang waktu kerjanya tunduk pada pembatasan.\" (\"Reports etc. for 30th April 1852\", hlm. 14.)"
+  },
+  {
+   "id": "KAP-27.54",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(171) \"Reports etc. for 30th Sept. 1844\", p. 13.",
+   "indonesian": "(171) \"Reports etc. for 30th Sept. 1844\", hlm. 13."
+  },
+  {
+   "id": "KAP-27.55",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(172) l.c.",
+   "indonesian": "(172) l.c."
+  },
+  {
+   "id": "KAP-27.56",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(173) \"The delicate texture of the fabric in which they were employed requring a lightness of touch, only to be acquired by their early introduction to these factories.\" (\"Rep. etc. for 31st Oct. 1846\", p. 20.)",
+   "indonesian": "(173) \"The delicate texture of the fabric in which they were employed requring a lightness of touch, only to be acquired by their early introduction to these factories.\" (\"Tekstur halus kain yang mereka kerjakan menuntut keringanan sentuhan, yang hanya dapat diperoleh melalui pengenalan dini mereka ke pabrik-pabrik ini.\") (\"Rep. etc. for 31st Oct. 1846\", hlm. 20.)"
+  },
+  {
+   "id": "KAP-27.57",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(174) \"Reports etc. for 31st Oct. 1861\", p. 26.",
+   "indonesian": "(174) \"Reports etc. for 31st Oct. 1861\", hlm. 26."
+  },
+  {
+   "id": "KAP-27.58",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(175) l.c. p.27. Im allgemeinen hat sich die dem Fabrikgesetz unterworfene Arbeiterbevölkerung physisch sehr verbessert. Alle ärztlichen Zeugnisse stimmen darin überein und eigne persönliche Anschauung zu verschiednen Perioden hat mich davon überzeugt. Dennoch, und abgesehn von der ungeheuren Sterblichkeitsrate der Kinder in den ersten Lebensjahren, zeigen die offiziellen Berichte des Dr. Greenhow den ungünstigen Gesundheitszustand der Fabrikdistrikte, verglichen mit \"Agrikulturdistrikten von normaler Gesundheit\". Zum Beweis u.a. folgende Tabelle aus seinem Bericht von 1861:",
+   "indonesian": "(175) l.c. hlm. 27. Pada umumnya penduduk pekerja yang tunduk pada undang-undang pabrik telah sangat membaik secara fisik. Semua kesaksian medis sepakat tentang itu dan pengamatan pribadi saya sendiri pada berbagai masa telah meyakinkan saya tentangnya. Namun, dan terlepas dari angka kematian anak yang sangat besar dalam tahun-tahun pertama kehidupan, laporan resmi Dr. Greenhow menunjukkan keadaan kesehatan distrik pabrik yang tidak menguntungkan, dibandingkan dengan \"distrik pertanian dengan kesehatan normal\". Sebagai bukti antara lain tabel berikut dari laporannya tahun 1861:"
+  },
+  {
+   "id": "KAP-27.59",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "Prozentsatz der in der Manu- faktur be- schäftigten erwachsenen Männer\tSterblich- keitsrate von Lungen- affektion für je 100.000 Männer\tName des Distrikts\tSterblich- keitsrate von Lungen- affektion für je 100.000 Frauen- zimmer\tProzent- satz der in der Manu- faktur be- schäftigten erwachsenen Frauen- zimmer\tArt der weiblichen Beschäfti- gung 14,9\t598\tWigan\t644\t18,0\tBaumwolle 42,6\t708\tBlackburn\t734\t34,9\tditto 37,3\t547\tHalifax\t564\t20,4\tWorsted 41,9\t611\tBradford\t603\t30,0\tditto 31,0\t691\tMacclesfield\t804\t26,0\tSeide 14,9\t588\tLeek\t705\t17,2\tditto 36,6\t721\tStoke-upon-Trent\t665\t19,3\tErdenware 30,4\t726\tWoollstanton\t727\t13,9\tditto -\t305\tAcht gesunde Agri- kulturdistrikte\t340\t-",
+   "indonesian": "Persentase laki-laki dewasa yang dipekerjakan dalam manufaktur | Angka kematian karena penyakit paru-paru untuk setiap 100.000 laki-laki | Nama distrik | Angka kematian karena penyakit paru-paru untuk setiap 100.000 perempuan | Persentase perempuan dewasa yang dipekerjakan dalam manufaktur | Jenis pekerjaan perempuan — 14,9 | 598 | Wigan | 644 | 18,0 | Kapas — 42,6 | 708 | Blackburn | 734 | 34,9 | ditto — 37,3 | 547 | Halifax | 564 | 20,4 | Worsted — 41,9 | 611 | Bradford | 603 | 30,0 | ditto — 31,0 | 691 | Macclesfield | 804 | 26,0 | Sutra — 14,9 | 588 | Leek | 705 | 17,2 | ditto — 36,6 | 721 | Stoke-upon-Trent | 665 | 19,3 | Barang tanah liat — 30,4 | 726 | Woollstanton | 727 | 13,9 | ditto — - | 305 | Delapan distrik pertanian sehat | 340 | - |"
+  },
+  {
+   "id": "KAP-27.60",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(176) Man weiß, wie widerstrebend die englischen \"Freihändler\" dem Schutzzoll für Seidenmanufaktur entsagten. Statt des Schutzes gegen französische Einfuhr dient nun die Schutzlosigkeit englischer Fabrikkinder.",
+   "indonesian": "(176) Orang tahu betapa enggannya \"pedagang bebas\" Inggris melepaskan bea perlindungan untuk manufaktur sutra. Alih-alih perlindungan melawan impor Prancis, kini berlakulah ketiadaan perlindungan bagi anak pabrik Inggris."
+  },
+  {
+   "id": "KAP-27.61",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(177) \"Reports etc. for 30th April 1853\", p. 30.",
+   "indonesian": "(177) \"Reports etc. for 30th April 1853\", hlm. 30."
+  },
+  {
+   "id": "KAP-27.62",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(178) Während der Zenitjahre der englischen Baumwollindustrie, 1859 und 1860, versuchten einige Fabrikanten durch die Lockangel hoher Arbeitslöhne für Extrazeit, die erwachsnen männlichen Spinner usw. zur Verlängerung des Arbeitstags zu bestimmen. Die Hand-Mule Spinners und Self-Actor Minders machten dem Experiment ein Ende durch eine Denkschrift an ihre Anwender, worin es u.a. heißt: \"Grad herausgesprochen, unser Leben ist uns zur Last, und solange wir fast 2 Tage die Woche\" (20 Stunden) \"länger an die Fabrik gekettet sind als die andren Arbeiter, fühlen wir uns gleich Heloten im Lande und werfen uns selbst vor, ein System zu verewigen, das uns selbst und unsre Nachkommen physisch und moralisch beschädigt ... Daher geben wir hier mit respektvolle Notiz, daß wir von Neujahrstag an keine Minute mehr als 60 Stunden wöchentlich, von 6 Uhr bis 6 Uhr, mit Abzug der gesetzlichen Pausen von 11/2 Stunden, arbeiten werden.\" (\"Reports etc. for 30th April 1860\", p. 30.)",
+   "indonesian": "(178) Selama tahun-tahun puncak industri kapas Inggris, 1859 dan 1860, beberapa pemilik pabrik mencoba melalui umpan upah kerja tinggi untuk waktu ekstra membujuk para pemintal laki-laki dewasa dan sebagainya memperpanjang hari kerja. Para Hand-Mule Spinners dan Self-Actor Minders mengakhiri eksperimen itu melalui memorandum kepada pengguna mereka, yang di antaranya berbunyi: \"Terus terang dikatakan, hidup kami menjadi beban bagi kami, dan selama kami hampir 2 hari seminggu\" (20 jam) \"lebih lama dirantai ke pabrik daripada pekerja lain, kami merasa seperti helot di negeri ini dan mencela diri kami sendiri karena mengabadikan sistem yang merusak diri kami dan keturunan kami secara fisik dan moral ... Karena itu kami dengan ini memberi pemberitahuan hormat bahwa mulai Tahun Baru kami tidak akan bekerja semenit pun lebih daripada 60 jam seminggu, dari pukul 6 sampai 6, dengan pengurangan jeda menurut undang-undang sebesar 1 1/2 jam.\" (\"Reports etc. for 30th April 1860\", hlm. 30.)"
+  },
+  {
+   "id": "KAP-27.63",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(179) Über die Mittel, die die Fassung dieses Gesetzes für seinen Bruch gewährt, cf. den Parliamentary Return \"Factories Regulation Acts\" (9. August 1859) und darin Leonard Horners \"Suggestions for Amending the Factory Acts to enable the Inspectors to prevent illegal working, now become very prevalent\".",
+   "indonesian": "(179) Tentang sarana yang diberikan rumusan undang-undang ini untuk pelanggarannya, bandingkan Parliamentary Return \"Factories Regulation Acts\" (9 Agustus 1859) dan di dalamnya \"Suggestions for Amending the Factory Acts to enable the Inspectors to prevent illegal working, now become very prevalent\" karya Leonard Horner."
+  },
+  {
+   "id": "KAP-27.64",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(180) \"Kinder von 8 Jahren und darüber sind in der Tat von 6 Uhr morgens bis 9 Uhr abends während des letzten Halbjahrs\" (1857) \"in meinem Distrikt abgerackert worden.\" (\"Reports etc. for 31st Oct. 1857\", p. 39.)",
+   "indonesian": "(180) \"Anak-anak berusia 8 tahun dan lebih sesungguhnya dari pukul 6 pagi sampai 9 malam selama setengah tahun terakhir\" (1857) \"di distrik saya telah diperas tenaganya.\" (\"Reports etc. for 31st Oct. 1857\", hlm. 39.)"
+  },
+  {
+   "id": "KAP-27.65",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(181) \"Das Gesetz über Kattundruckereien ist zugestandenermaßen ein Fehlgriff sowohl in bezug auf seine Erziehungs- als auch seine Schutzmaßregeln.\" (\"Reports etc. for 31st Oct. 1862\", p. 52.)",
+   "indonesian": "(181) \"Undang-undang tentang pabrik cetak kain katun diakui merupakan kekeliruan baik berkenaan dengan tindakan pendidikan maupun perlindungannya.\" (\"Reports etc. for 31st Oct. 1862\", hlm. 52.)"
+  },
+  {
+   "id": "KAP-27.66",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(182) So z.B. E. Potter in Brief an \"Times\" vom 24. März 1863. Die \"Times\" erinnert ihn an die Fabrikantenrevolte gegen das Zehnstundengesetz.",
+   "indonesian": "(182) Demikian misalnya E. Potter dalam surat kepada \"Times\" tanggal 24 Maret 1863. \"Times\" mengingatkannya pada pemberontakan pemilik pabrik melawan undang-undang sepuluh jam."
+  },
+  {
+   "id": "KAP-27.67",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(183) So u.a. Herr W. Newmarch, Mitarbeiter an und Herausgeber von Tookes \"History of Prices\". Ist es wissenschaftlicher Fortschritt, der öffentlichen Meinung feige Konzessionen zu machen?",
+   "indonesian": "(183) Demikian antara lain Tuan W. Newmarch, kolaborator dan penyunting \"History of Prices\" karya Tooke. Apakah itu kemajuan ilmiah, membuat konsesi pengecut kepada opini publik?"
+  },
+  {
+   "id": "KAP-27.68",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(184) Der 1860 erlaßne Akt über Bleichereien und Färbereien bestimmt, daß der Arbeitstag am 1. August 1861 vorläufig auf 12, am 1. August 1862 definitiv auf 10 Stunden, d.h. 101/2 für Werkeltage und 71/2 für Samstage herabgesetzt werde. Als nun das böse Jahr 1862 anbrach, wiederholte sich die alte Farce. Die Herrn Fabrikanten petitionierten das Parlament, nur noch für ein einziges Jahr länger die zwölfstündige Beschäftigung von jungen Personen und Frauenzimmern zu dulden ... \"Beim gegenwärtigen Zustand des Geschäfts\" (zur Zeit der Baumwollnot) \"sei es ein großer Vorteil für die Arbeiter, wenn man ihnen erlaubt, 12 Stunden täglich zu arbeiten und so viel Arbeitslohn als möglich herauszuschlagen ... Es war bereits gelungen, eine Bill in diesem Sinn ins Unterhaus zu bringen. Sie fiel vor der Agitation der Arbeiter in den Bleichereien Schottlands.\" (\"Reports etc. for 31st Oct. 1862\", p. 14, 15.) So geschlagen von den Arbeitern selbst, in deren Namen es zu sprechen vorgab, entdeckte das Kapital nun, mit Hilfe juristischer Brillen, daß der Akt von 1860, gleich allen Parlamentsakten zum \"Schutz der Arbeit\", in sinnverwirrten Wortschraubungen abgefaßt, einen Vorwand gebe, die \"calenderers\" und \"finishers\" von seiner Wirkung auszuschließen. Die englische Jurisdiktion, stets getreuer Knecht des Kapitals, sanktionierte durch den Hof der \"Common Pleas\" die Rabulisterei. \"Es hat große Unzufriedenheit unter den Arbeitern erregt und ist sehr bedauerlich, daß die klare Absicht der Gesetzgebung auf Vorwand einer mangelhaften Wortdefinition vereitelt wird.\" (l.c. p. 18.)",
+   "indonesian": "(184) Akta tentang pemutihan dan pewarnaan yang dikeluarkan 1860 menetapkan bahwa hari kerja pada 1 Agustus 1861 untuk sementara diturunkan menjadi 12, pada 1 Agustus 1862 secara definitif menjadi 10 jam, yaitu 10 1/2 untuk hari kerja biasa dan 7 1/2 untuk Sabtu. Ketika tahun buruk 1862 tiba, lelucon lama terulang. Tuan-tuan pemilik pabrik mempetisi Parlemen agar hanya untuk satu tahun lagi mengizinkan pekerjaan dua belas jam orang muda dan perempuan ... \"Dalam keadaan usaha sekarang\" (pada masa kekurangan kapas) \"adalah keuntungan besar bagi pekerja apabila mereka diizinkan bekerja 12 jam setiap hari dan memeras upah kerja sebanyak mungkin ... Telah berhasil membawa rancangan undang-undang dalam pengertian ini ke Majelis Rendah. Ia jatuh di hadapan agitasi pekerja di pabrik pemutihan Skotlandia.\" (\"Reports etc. for 31st Oct. 1862\", hlm. 14, 15.) Demikian dikalahkan oleh pekerja sendiri, yang atas namanya ia berpura-pura berbicara, kapital kini menemukan, dengan bantuan kacamata yuridis, bahwa akta 1860, seperti semua akta Parlemen untuk \"perlindungan kerja\", disusun dalam putaran kata yang membingungkan makna, memberi dalih untuk mengecualikan \"calenderers\" dan \"finishers\" dari pengaruhnya. Yurisdiksi Inggris, yang selalu merupakan pelayan setia kapital, melalui pengadilan \"Common Pleas\" mengesahkan sofisme itu. \"Hal itu telah menimbulkan ketidakpuasan besar di kalangan pekerja dan sangat disayangkan bahwa maksud jelas perundang-undangan digagalkan dengan dalih definisi kata yang cacat.\" (l.c. hlm. 18.)"
+  },
+  {
+   "id": "KAP-27.69",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(185) Die \"Bleicher in offner Luft\" hatten sich dem Gesetz von 1860 über \"Bleicherei\" durch die Lüge entzogen, daß sie keine Weiber des Nachts verarbeiteten. Die Lüge wurde von den Fabrikinspektoren aufgedeckt, zugleich aber das Parlament durch Arbeiterpetitionen seiner wiesenduftigkühlen Vorstellungen von \"Bleicherei in offner Luft\" beraubt. In dieser Luftbleicherei werden Trockenzimmer von 90 bis 100 Grad Fahrenheit angewandt, worin hauptsächlich Mädchen arbeiten. \"Cooling\" (Abkühlung) ist der technische Ausdruck für gelegentliches Entrinnen aus dem Trockenzimmer in die freie Luft. \"Fünfzehn Mädchen in den Trockenzimmern. Hitze von 80 zu 90° für Leinwand, von 100° und mehr für Cambrics. Zwölf Mädchen bügeln und legen auf (die Cambrics etc.) in einem kleinen Zimmer von ungefähr 10 Fuß im Quadrat, in der Mitte ein enggeschloßner Ofen. Die Mädchen stehn rund um den Ofen herum, der eine schreckliche Glut ausstrahlt und die Cambrics rasch für die Büglerinnen trocknet. Die Stundenzahl für diese Hände ist unbeschränkt. Wenn geschäftig, arbeiten sie bis 9 oder 12 Uhr nachts viele Tage hintereinander.\" (\"Reports etc. for 31st Oct. 1862\", p. 56.) Ein Arzt erklärt: \"Für die Abkühlung sind keine besondren Stunden erlaubt, aber wenn die Temperatur zu unerträglich wird, oder die Hände der Arbeiterinnen sich von Schweiß beschmutzen, ist ihnen gestattet, ein paar Minuten fortzugehn ... Meine Erfahrung in der Behandlung der Krankheiten dieser Arbeiterinnen zwingt mich zu konstatieren, daß ihr Gesundheitszustand tief unter dem der Baumwollspinnerinnen steht\" (und das Kapital hatte sie in seinen Bittschriften an das Parlament in der Manier von Rubens übergesund gemalt!). \"Ihre auffallendsten Krankheiten sind Phthisis, Bronchitis, Uterinkrankheiten, Hysterie in der scheußlichsten Form und Rheumatismus. Alle diese entspringen, wie ich glaube, direkt oder indirekt, aus der überhitzten Luft ihrer Arbeitszimmer und dem Mangel genügender komfortabler Kleidung, um sie beim Nachhausegehen während der Wintermonate vor der kaltfeuchten Atmosphäre zu schützen.\" (l.c.p. 56, 57.) Die Fabrikinspektoren bemerken über das den jovialen \"Bleichern in offner Luft\" nachträglich abgetrotzte Gesetz von 1863: \"Dieser Akt hat nicht nur verfehlt, den Arbeitern den Schutz zu gewähren, den er zu gewähren scheint ... er ist so formuliert, daß der Schutz erst eintritt, sobald man Kinder und Frauenzimmer nach 8 Uhr abends an der Arbeit ertappt, und selbst dann ist die vorgeschriebene Beweismethode so verklausuliert, daß Bestrafung kaum erfolgen kann.\" (l.c.p. 52.) \"Als ein Akt mit humanen und auf Erziehung gerichteten Zwecken ist er ganz und gar verfehlt. Man wird es doch kaum human nennen, Weibern und Kindern zu erlauben, oder, was auf dasselbe hinauskommt, sie zu zwingen, 14 Stunden täglich, mit oder ohne Mahlzeiten, wie es sich treffen mag, und vielleicht noch längere Stunden zu arbeiten, ohne Schranke mit Bezug auf das Alter, ohne Unterschied des Geschlechts und ohne Rücksicht auf die gesellschaftlichen Gewohnheiten der Familien der Nachbarschaft, worin die Bleichwerke liegen.\" (\"Reports etc. for 30th April 1863\", p. 40.)",
+   "indonesian": "(185) Para \"pemutih di udara terbuka\" telah mengelakkan undang-undang 1860 tentang \"pemutihan\" melalui dusta bahwa mereka tidak mempekerjakan perempuan pada malam hari. Dusta itu dibongkar inspektur pabrik, tetapi sekaligus Parlemen melalui petisi pekerja dirampas gambaran harum sejuknya tentang \"pemutihan di udara terbuka\". Dalam pemutihan udara ini digunakan ruang pengering 90 sampai 100 derajat Fahrenheit, tempat terutama gadis-gadis bekerja. \"Cooling\" (pendinginan) adalah ungkapan teknis untuk pelarian sesekali dari ruang pengering ke udara bebas. \"Lima belas gadis di ruang pengering. Panas 80 sampai 90° untuk kain linen, 100° dan lebih untuk cambric. Dua belas gadis menyetrika dan melipat (cambric dan sebagainya) dalam kamar kecil kira-kira 10 kaki persegi, di tengahnya tungku yang tertutup rapat. Gadis-gadis berdiri mengelilingi tungku, yang memancarkan bara mengerikan dan mengeringkan cambric dengan cepat untuk para penyetrika. Jumlah jam untuk tangan-tangan ini tidak terbatas. Apabila sibuk, mereka bekerja sampai pukul 9 atau 12 malam banyak hari berturut-turut.\" (\"Reports etc. for 31st Oct. 1862\", hlm. 56.) Seorang dokter menyatakan: \"Untuk pendinginan tidak diizinkan jam khusus, tetapi apabila suhu menjadi terlalu tak tertahankan, atau tangan pekerja perempuan kotor oleh keringat, mereka diizinkan pergi beberapa menit ... Pengalaman saya dalam mengobati penyakit pekerja perempuan ini memaksa saya menyatakan bahwa keadaan kesehatan mereka jauh di bawah pemintal kapas perempuan\" (dan kapital dalam petisinya kepada Parlemen telah melukis mereka, dalam gaya Rubens, terlalu sehat!). \"Penyakit mereka yang paling mencolok adalah phthisis, bronkitis, penyakit uterus, histeria dalam bentuk paling mengerikan, dan rematik. Semua ini, menurut saya, bersumber langsung atau tidak langsung dari udara ruang kerja mereka yang terlalu panas dan kekurangan pakaian nyaman yang cukup untuk melindungi mereka ketika pulang selama bulan-bulan musim dingin dari atmosfer dingin lembap.\" (l.c. hlm. 56, 57.) Inspektur pabrik menyatakan tentang undang-undang 1863 yang kemudian dipaksakan kepada para \"pemutih di udara terbuka\" yang riang itu: \"Akta ini tidak hanya gagal memberi pekerja perlindungan yang tampaknya diberikannya ... ia dirumuskan sedemikian rupa sehingga perlindungan baru berlaku segera sesudah orang menangkap anak dan perempuan bekerja sesudah pukul 8 malam, dan bahkan kemudian metode pembuktian yang ditetapkan begitu diklausulkan sehingga hukuman hampir tidak dapat terjadi.\" (l.c. hlm. 52.) \"Sebagai akta dengan tujuan humaniter dan diarahkan pada pendidikan ia sama sekali gagal. Orang hampir tidak akan menyebut humaniter mengizinkan perempuan dan anak, atau, yang sama saja, memaksa mereka, bekerja 14 jam setiap hari, dengan atau tanpa makan, sebagaimana kebetulan, dan mungkin jam yang lebih lama, tanpa batas berkenaan dengan umur, tanpa perbedaan jenis kelamin, dan tanpa memperhatikan kebiasaan sosial keluarga lingkungan tempat pabrik pemutihan berada.\" (\"Reports etc. for 30th April 1863\", hlm. 40.)"
+  },
+  {
+   "id": "KAP-27.70",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(185a) Note zur 2. Ausg. Seit 1866, wo ich das im Text Befindliche schrieb, ist wieder eine Reaktion eingetreten.",
+   "indonesian": "(185a) Catatan untuk edisi ke-2. Sejak 1866, ketika saya menulis yang ada dalam teks, reaksi telah masuk lagi."
+  },
+  {
+   "id": "KAP-27.71",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(186) \"Das Verhalten jeder dieser Klassen\" (Kapitalisten und Arbeiter) \"war das Ergebnis der jeweiligen Situation, in die sie versetzt worden waren.\" (Reports etc. for 31st Oct. 1848\", p. 113.)",
+   "indonesian": "(186) \"Perilaku masing-masing kelas ini\" (kapitalis dan pekerja) \"adalah hasil situasi masing-masing yang ke dalamnya mereka ditempatkan.\" (Reports etc. for 31st Oct. 1848\", hlm. 113.)"
+  },
+  {
+   "id": "KAP-27.72",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(187) \"Die Verrichtungen, die unter die Einschränkung fielen, waren mit der Herstellung von Textilerzeugnissen mit Hilfe von Dampf- oder Wasserkraft verbunden. Zwei Bedingungen mußte eine Arbeitstätigkeit erfüllen, damit sie unter den Schutz der Fabrikinspektion fiel, nämlich die Anwendung von Dampf- oder Wasserkraft und die Verarbeitung bestimmter spezifizierter Faserstoffe.\" (\"Reports etc. for 31st October 1864\", p. 8.)",
+   "indonesian": "(187) \"Kegiatan yang jatuh di bawah pembatasan berhubungan dengan pembuatan hasil tekstil dengan bantuan tenaga uap atau air. Dua syarat harus dipenuhi suatu kegiatan kerja agar jatuh di bawah perlindungan inspeksi pabrik, yaitu penggunaan tenaga uap atau air dan pengolahan bahan serat tertentu yang dispesifikasi.\" (\"Reports etc. for 31st October 1864\", hlm. 8.)"
+  },
+  {
+   "id": "KAP-27.73",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(188) Über den Zustand dieser sogenannten häuslichen Industrie äußerst reichhaltiges Material in den letzten Berichten der \"Children's Employment Commission\".",
+   "indonesian": "(188) Tentang keadaan industri rumah tangga yang disebut demikian ini bahan yang sangat kaya dalam laporan-laporan terakhir \"Children's Employment Commission\"."
+  },
+  {
+   "id": "KAP-27.74",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(189) \"Die Gesetze der letzten Sitzungsperiode\" (1864) \" ... umfassen Beschäftigungszweige verschiedner Art, in denen sehr verschiedne Gewohnheiten herrschen, und die Verwendung mechanischer Kraft zum Antrieb der Maschinerie gehört nicht mehr, wie früher, zu den notwendigen Bedingungen, unter denen ein Betrieb im Sinne des Gesetzes als Fabrik galt.\" (\"Reports etc. for 31st Oct. 1864\", p. 8.)",
+   "indonesian": "(189) \"Undang-undang sidang terakhir\" (1864) \" ... mencakup cabang pekerjaan berbagai jenis, yang di dalamnya berkuasa kebiasaan yang sangat berbeda, dan penggunaan tenaga mekanis untuk menggerakkan mesin tidak lagi, seperti dahulu, termasuk syarat yang perlu yang di bawahnya suatu perusahaan dalam pengertian undang-undang berlaku sebagai pabrik.\" (\"Reports etc. for 31st Oct. 1864\", hlm. 8.)"
+  },
+  {
+   "id": "KAP-27.75",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(190) Belgien, das Paradies des kontinentalen Liberalismus, zeigt auch keine Spur dieser Bewegung. Selbst in seinen Kohlengruben und Metallminen werden Arbeiter beider Geschlechter und von jeder Altersstufe mit vollkommner \"Freiheit\" für jede Zeitdauer und Zeitperiode konsumiert. Auf je 1.000 darin beschäftigten Personen kommen 733 Männer, 88 Weiber, 135 Jungen und 44 Mädchen unter 16 Jahren; in den Hochöfen usw. kommen auf je 1.000: 668 Männer, 149 Weiber, 98 Jungen und 85 Mädchen unter 16 Jahren. Kommt nun noch hinzu niedriger Arbeitslohn für enorme Ausbeutung reifer und unreifer Arbeitskräfte, im Tagesdurchschnitt 2 sh. 8 d. für Männer, 1 sh. 8 d. für Weiber, 1 sh. 21/2 d. für Jungen. Dafür hat Belgien aber auch 1863, verglichen mit 1850, Quantum und Wert seiner Ausfuhr von Kohlen, Eisen usw. ziemlich verdoppelt.",
+   "indonesian": "(190) Belgia, surga liberalisme kontinental, juga tidak menunjukkan jejak gerakan ini. Bahkan di tambang batu bara dan logamnya pekerja kedua jenis kelamin dan dari setiap tingkat umur dikonsumsi dengan \"kebebasan\" sempurna untuk setiap jangka dan masa waktu. Pada setiap 1.000 orang yang dipekerjakan di dalamnya terdapat 733 laki-laki, 88 perempuan, 135 anak laki-laki, dan 44 anak perempuan di bawah 16 tahun; di tanur tinggi dan sebagainya pada setiap 1.000: 668 laki-laki, 149 perempuan, 98 anak laki-laki, dan 85 anak perempuan di bawah 16 tahun. Ditambah lagi upah kerja rendah untuk eksploitasi besar-besaran tenaga kerja matang dan belum matang, rata-rata sehari 2 sh. 8 d. untuk laki-laki, 1 sh. 8 d. untuk perempuan, 1 sh. 2 1/2 d. untuk anak laki-laki. Untuk itu Belgia pada 1863, dibandingkan dengan 1850, telah kira-kira melipatduakan kuantum dan nilai ekspor batu bara, besi, dan sebagainya."
+  },
+  {
+   "id": "KAP-27.76",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(191) Als Robert Owen kurz nach dem ersten Dezennium dieses Jahrhunderts die Notwendigkeit einer Beschränkung des Arbeitstags nicht nur theoretisch vertrat, sondern den Zehnstundentag wirklich in seine Fabrik zu New-Lanark einführte, ward das als kommunistische Utopie verlacht, ganz so wie seine \"Verbindung von produktiver Arbeit mit Erziehung der Kinder\", ganz wie die von ihm ins Leben gerufenen Kooperationsgeschäfte der Arbeiter. Heutzutage ist die erste Utopie Fabrikgesetz, die zweite figuriert als offizielle Phrase in allen \"Factory Acts\", und die dritte dient sogar schon zum Deckmantel reaktionärer Schwindeleien.",
+   "indonesian": "(191) Ketika Robert Owen sesaat sesudah dasawarsa pertama abad ini tidak hanya secara teoretis membela perlunya pembatasan hari kerja, melainkan sungguh memperkenalkan hari sepuluh jam ke pabriknya di New-Lanark, hal itu ditertawakan sebagai utopia komunis, persis seperti \"penggabungan kerja produktif dengan pendidikan anak\"-nya, persis seperti toko koperasi pekerja yang ia hidupkan. Dewasa ini utopia pertama adalah undang-undang pabrik, yang kedua tampil sebagai frasa resmi dalam semua \"Factory Acts\", dan yang ketiga bahkan sudah berfungsi sebagai kedok penipuan reaksioner."
+  },
+  {
+   "id": "KAP-27.77",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(192) Ure (franz. Übers.), \"Philosophie des Manufactures\", Paris 1836, t. II, p. 39, 40, 67, 77 etc.",
+   "indonesian": "(192) Ure (terjemahan Prancis), \"Philosophie des Manufactures\", Paris 1836, jilid II, hlm. 39, 40, 67, 77, dan sebagainya."
+  },
+  {
+   "id": "KAP-27.78",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(193) In dem Compte Rendu des \"Internationalen Statistischen Kongresses zu Paris, 1855\", heißt es u.a.: \"Das französische Gesetz, das die Dauer der täglichen Arbeit in Fabriken und Werkstätten auf 12 Stunden beschränkt, begrenzt diese Arbeit nicht innerhalb bestimmter fixer Stunden\" (Zeitperioden), \"indem nur für die Kinderarbeit die Periode zwischen 5 Uhr vormittags und 9 Uhr abends vorgeschrieben ist. Daher bedient sich ein Teil der Fabrikanten des Rechts, welches ihnen dies verhängnisvolle Schweigen gibt, um tagaus, tagein, vielleicht mit Ausnahme der Sonntage, ohne Unterbrechung arbeiten zu lassen. Sie wenden dazu zwei verschiedne Arbeiterreihen an, von denen keine mehr als 12 Stunden in der Werkstätte zubringt, aber das Werk des Etablissements dauert Tag und Nacht. Das Gesetz ist befriedigt, aber ist es die Humanität ebenfalls? Außer dem \"zerstörenden Einfluß der Nachtarbeit auf den menschlichen Organismus\", wird auch \"der fatale Einfluß der nächtlichen Assoziation beider Geschlechter in denselben trüb erleuchteten Werkstätten\" betont.",
+   "indonesian": "(193) Dalam Compte Rendu \"Kongres Statistik Internasional di Paris, 1855\", antara lain dikatakan: \"Undang-undang Prancis yang membatasi lamanya kerja harian di pabrik dan bengkel menjadi 12 jam, tidak membatasi kerja ini di dalam jam tetap tertentu\" (jangka waktu), \"karena hanya untuk kerja anak jangka antara pukul 5 pagi dan 9 malam ditetapkan. Karena itu sebagian pemilik pabrik memanfaatkan hak yang diberikan kebisuan fatal ini kepada mereka untuk membuat bekerja tanpa putus hari demi hari, mungkin kecuali hari Minggu. Mereka menggunakan dua regu pekerja berbeda untuk itu, yang tidak satu pun tinggal lebih daripada 12 jam di bengkel, tetapi pekerjaan perusahaan berlangsung siang dan malam. Undang-undang puas, tetapi apakah kemanusiaan juga?\" Selain \"pengaruh merusak kerja malam pada organisme manusia\", juga ditekankan \"pengaruh fatal pergaulan malam kedua jenis kelamin dalam bengkel yang sama yang diterangi suram\"."
+  },
+  {
+   "id": "KAP-27.79",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(194) \"Z.B. in meinem Distrikt, in denselben Fabrikbaulichkeiten, ist derselbe Fabrikant Bleicher und Färber unter dem 'Bleicherei- und Färberei-Akt', Drucker unter dem 'Printworks' Act' und finischer unter dem 'Fabrikakt' ... \" (\"Report of Mr. Baker in \"Reports etc. for 31st Oct. 1861\", p. 20.) Nach Aufzählung der verschiednen Bestimmungen dieser Akte und der daher folgenden Komplikation, sagt Herr Baker: \"Man sieht, wie schwer es sein muß die Vollziehung dieser 3 Parlamentsakte zu sichern, wenn der Fabrikeigner das Gesetz zu umgehn beliebt.\" [l.c.p. 21.] Was aber den Herrn Juristen dadurch gesichert ist, sind Prozesse.",
+   "indonesian": "(194) \"Misalnya di distrik saya, dalam bangunan pabrik yang sama, pemilik pabrik yang sama adalah pemutih dan pewarna di bawah 'Akta Pemutihan dan Pewarnaan', pencetak di bawah 'Printworks Act' dan finisher di bawah 'Akta Pabrik' ... \" (\"Report of Mr. Baker dalam \"Reports etc. for 31st Oct. 1861\", hlm. 20.) Sesudah menghitung berbagai ketentuan akta-akta ini dan komplikasi yang mengikutinya, Tuan Baker berkata: \"Orang melihat betapa sulitnya memastikan pelaksanaan 3 akta Parlemen ini apabila pemilik pabrik berkenan mengelakkan undang-undang.\" [l.c. hlm. 21.] Tetapi yang dengan itu dipastikan bagi tuan-tuan ahli hukum adalah perkara pengadilan."
+  },
+  {
+   "id": "KAP-27.80",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(195) So getrauen sich endlich die Fabrikinspektoren zu sagen: \"Diese Einwände\" (des Kapitals gegen legale Beschränkung der Arbeiterzeit) \"müssen unterliegen vor dem großen Grundsatz der Rechte der Arbeit ... es gibt einen Zeitpunkt, an dem des Unternehmers Recht auf die Arbeit seines Arbeiters aufhört und dieser selbst über seine Zeit verfügen kann, auch wenn er noch nicht erschöpft ist.\" (\"Reports etc. for 31st Oct. 1862\", p. 54.)",
+   "indonesian": "(195) Demikian inspektur pabrik akhirnya berani berkata: \"Keberatan-keberatan ini\" (kapital terhadap pembatasan legal waktu pekerja) \"harus tunduk di hadapan asas besar hak-hak kerja ... ada titik waktu ketika hak pengusaha atas kerja pekerjanya berhenti dan pekerja ini sendiri dapat mengatur waktunya, sekalipun ia belum kelelahan.\" (\"Reports etc. for 31st Oct. 1862\", hlm. 54.)"
+  },
+  {
+   "id": "KAP-27.81",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(196) \"Wir, die Arbeiter von Dunkirk, erklären, daß die unter dem jetzigen System erheischte Länge der Arbeitszeit zu groß ist und dem Arbeiter keine Zeit für Erholung und Entwicklung läßt, ihn vielmehr auf einen Zustand der Knechtschaft herabdrückt, der wenig besser als die Sklaverei ist (a condition of servitude but little better than slavery). Deshalb beschlossen, daß 8 Stunden für einen Arbeitstag genügen und legal als genügend anerkannt werden müssen; daß wir zu unsrem Beistand die Presse anrufen, den gewaltigen Hebel ... und alle, die diesen Beistand versagen, als Feinde der Arbeitsreform und Arbeiterrechte betrachten.\" (Beschlüsse der Arbeiter zu Dunkirk, Staat New York, 1866.)",
+   "indonesian": "(196) \"Kami, pekerja Dunkirk, menyatakan bahwa panjangnya waktu kerja yang dituntut di bawah sistem sekarang terlalu besar dan tidak memberi pekerja waktu untuk pemulihan dan perkembangan, melainkan menekannya ke keadaan perhambaan yang sedikit lebih baik daripada perbudakan (a condition of servitude but little better than slavery). Karena itu diputuskan bahwa 8 jam cukup untuk satu hari kerja dan harus diakui secara legal sebagai cukup; bahwa kami untuk bantuan kami menyerukan pers, tuas yang dahsyat ... dan memandang semua yang menolak bantuan ini sebagai musuh reformasi kerja dan hak-hak pekerja.\" (Keputusan pekerja di Dunkirk, Negara Bagian New York, 1866.)"
+  },
+  {
+   "id": "KAP-27.82",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(197) \"Reports et. for 31st Oct. 1848\", p. 112.",
+   "indonesian": "(197) \"Reports et. for 31st Oct. 1848\", hlm. 112."
+  },
+  {
+   "id": "KAP-27.83",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(198) \"Diese Machenschaften\" (die Manöver des Kapitals z.B. 1848-1850) \"haben überdies den unwiderlegbaren Beweis erbracht, wie falsch die so oft vorgebrachte Behauptung ist, die Arbeiter hätten keinen Schutz nötig, sondern müßten angesehen werden als frei verfügende Besitzer des einzigen Eigentums, das sie haben, der Arbeit ihrer Hände und des Schweißes ihrer Stirn.\" (\"Reports etc. for 30th April 1850\", p. 45.) \"Freie Arbeite, wenn sie überhaupt so genannt werden kann, bedarf zu ihrem Schutze selbst in einem freien Land des starken Armes des Gesetzes.\" (\"Reports etc. for 31st Oct. 1864\", p. 34.) \"Zur erlauben, was gleichbedeutend ist mit zwingen, ... 14 Stunden täglich mit oder ohne Mahlzeiten zu arbeiten usw.\" (\"Reports etc. for 30th April 1863\", p. 40.)",
+   "indonesian": "(198) \"Tipu muslihat ini\" (manuver kapital misalnya 1848-1850) \"selain itu telah memberikan bukti yang tak terbantahkan betapa kelirunya pernyataan yang begitu sering dikemukakan bahwa pekerja tidak memerlukan perlindungan, melainkan harus dipandang sebagai pemilik yang bebas mengatur satu-satunya milik yang mereka miliki, kerja tangan mereka dan keringat dahi mereka.\" (\"Reports etc. for 30th April 1850\", hlm. 45.) \"Kerja bebas, apabila ia sama sekali dapat disebut demikian, untuk perlindungannya bahkan di negeri bebas memerlukan lengan kuat undang-undang.\" (\"Reports etc. for 31st Oct. 1864\", hlm. 34.) \"Mengizinkan, yang sama artinya dengan memaksa, ... bekerja 14 jam setiap hari dengan atau tanpa makan dan sebagainya.\" (\"Reports etc. for 30th April 1863\", hlm. 40.)"
+  },
+  {
+   "id": "KAP-27.84",
+   "section": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+   "english": "(199) Friedrich Engels, \"Die englische Zehnstundenbill\", l.c.p. 5.",
+   "indonesian": "(199) Friedrich Engels, \"Die englische Zehnstundenbill\", l.c. hlm. 5."
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-27.01",
+  "last_paragraph_id": "KAP-27.84",
+  "sections": [
+   "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa undang-undang anak Louis-Philippe 1841 disebut khas sekalipun hampir tidak dilaksanakan?",
+  "Apa yang ditunjukkan tabel Greenhow dan pengakuan Marx tentang perbaikan fisik secara bersamaan?",
+  "Bagaimana sistem penggeseran dan pengecualian calenderers memperlihatkan perebutan definisi hukum?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-27",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit ini menelusuri sejarah panjang perebutan batas hari kerja melalui catatan kaki: statuta upah lama, seruan rumah kerja sebagai rumah teror, kegagalan undang-undang anak Louis-Philippe, kompromi undang-undang sepuluh jam, akal-akalan sistem penggeseran, sampai perluasan perlindungan ke pemutihan, pewarnaan, dan cabang yang tidak memakai tenaga uap. Tabel Greenhow memberi dimensi kesehatan publik, sedangkan Belgia dan Prancis menunjukkan bahwa kebebasan kerja formal dapat berarti ketiadaan perlindungan anak. Benang merahnya bukan kemajuan lurus kemanusiaan, melainkan perjuangan, pengelakan definisi hukum, dan tekanan pekerja serta inspektur. Marx membedakan perilaku kelas sebagai hasil situasi, tetapi penilaiannya atas Macaulay, pemilik pabrik, dan ahli hukum tetap polemis dan harus dibaca sebagai klaim abad ke-19 yang dibedakan dari riset modern.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "House of Terror",
+    "heading": "Rumah kerja ideal sebagai rumah teror",
+    "explanation": "Seruan agar rumah kerja ideal dijadikan rumah teror, bukan tempat perlindungan dengan makan berlimpah dan kerja sedikit, memperlihatkan disiplin kemiskinan abad ke-18 secara telanjang. Orang miskin harus bekerja 14 jam dengan 12 jam kerja bersih. Marx menempatkan kutipan ini di antara penuduh pekerja agar pembaca melihat bahwa tuntutan hari panjang bukan sekadar hitungan ekonomi, melainkan proyek moral untuk mematahkan kemandirian. Vanderlint sebaliknya membongkar keluhan kemalasan sebagai tuntutan enam hari untuk upah empat hari."
+   },
+   {
+    "arabic_phrase": "vertu mise en pratique",
+    "heading": "Macaulay dan anak empat tahun",
+    "explanation": "Kritik Macaulay menunjukkan cara sejarah liberal menenangkan masa kini: keburukan lama diakui, lalu dinyatakan yang baru hanyalah kecerdasan menemukan dan kemanusiaan menyembuhkannya. Marx membalas dengan anak empat tahun di rumah miskin Belanda yang dipuji sebagai kebajikan yang dipraktikkan. Ia juga berhati-hati: eksploitasi anak awal masih terpisah-pisah seperti anak berkepala dua, kecenderungan kapital jelas tetapi fakta belum massal. Kehati-hatian periodisasi ini penting agar syarah tidak menggeneralisasi semua abad menjadi sama."
+   },
+   {
+    "arabic_phrase": "vollkommner Freiheit der Arbeit",
+    "heading": "Belgia dan kebebasan kerja sempurna",
+    "explanation": "Belgia disebut negara teladan borjuis justru karena tidak ada undang-undang umum maupun peraturan setempat yang membatasi kerja anak, akibat ketakutan cemburu terhadap pelanggaran prinsip kebebasan kerja sempurna. Catatan (190) kemudian memberi angka tambang dan tanur tinggi serta upah rendah, sementara ekspor batu bara dan besi berlipat dua. Kontras itu menunjukkan kebebasan formal bagi kapital dapat berarti konsumsi tenaga kerja matang dan belum matang tanpa batas umur, jenis kelamin, atau lama waktu."
+   },
+   {
+    "arabic_phrase": "der Arbeiter, soweit der Kapitalist seine Arbeitskraft gekauft hat",
+    "heading": "Pekerja adalah uang kapitalis",
+    "explanation": "Kitab undang-undang New-Mexico yang dipaksakan pengaruh pemilik budak menyatakan pekerja, sejauh kapitalis membeli tenaga kerjanya, adalah uang kapitalis. Marx menghubungkannya dengan patrisier Romawi dan hukum Shylock, lalu membiarkan hipotesis Linguet dan Daumer menggantung. Syarah harus menandai batasnya: yang ditunjukkan adalah pandangan kepemilikan atas tenaga kerja yang dibeli, bukan bukti hipotesis pesta daging debitur atau perjamuan kudus. Agama dan perbudakan di sini konteks kritis, bukan bahan ejekan bebas."
+   },
+   {
+    "arabic_phrase": "Acht gesunde Agri- kulturdistrikte",
+    "heading": "Tabel Greenhow dan kematian paru-paru",
+    "explanation": "Tabel kematian penyakit paru-paru per 100.000 membandingkan distrik manufaktur seperti Blackburn, Macclesfield, dan Stoke-upon-Trent dengan delapan distrik pertanian sehat yang angkanya jauh lebih rendah. Marx mengakui penduduk pekerja di bawah undang-undang pabrik membaik secara fisik, tetapi menolak kesimpulan puas karena kesehatan distrik pabrik tetap buruk. Tabel dipertahankan verbatim termasuk pemenggalan sumber; terjemahannya menyusun ulang baris agar dapat dibaca, dan auditor perlu mengolasi angka terhadap laporan Greenhow 1861 sebelum terbit."
+   },
+   {
+    "arabic_phrase": "Freie Arbeite, wenn sie überhaupt so genannt werden kann",
+    "heading": "Kerja bebas memerlukan lengan undang-undang",
+    "explanation": "Kesimpulan inspektur pabrik bahwa kerja bebas, apabila dapat disebut demikian, bahkan di negeri bebas memerlukan lengan kuat undang-undang merangkum seluruh unit. Tuntutan delapan jam Dunkirk menyebut waktu kerja berlebihan menekan pekerja ke perhambaan sedikit lebih baik daripada perbudakan. Marx memakai suara inspektur dan pekerja sendiri, bukan hanya teorinya, untuk menunjukkan perlindungan bukan campur tangan asing terhadap kebebasan, melainkan syarat agar pekerja dapat mengatur waktunya sebelum kelelahan."
+   }
+  ],
+  "benefits": [
+   "Menunjukkan sejarah batas jam kerja sebagai perjuangan dan pengelakan hukum, bukan kemajuan otomatis.",
+   "Melatih membaca tabel kesehatan publik dan membandingkannya dengan distrik pertanian sehat.",
+   "Memperlihatkan kebebasan kerja formal dapat berarti ketiadaan perlindungan anak di Belgia.",
+   "Mengajarkan periodisasi hati-hati melalui kritik Marx atas Macaulay dan eksploitasi anak awal.",
+   "Memberi contoh definisi hukum yang dikelakkan lewat calenderers, finishers, dan pemutihan udara terbuka.",
+   "Menghubungkan tuntutan delapan jam Dunkirk dengan suara pekerja sendiri tahun 1866.",
+   "Menyiapkan pemahaman perluasan undang-undang pabrik 1864 ke cabang tanpa tenaga uap atau air."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini mengajarkan cara membaca aturan: undang-undang yang tidak dilaksanakan, seperti undang-undang anak Louis-Philippe 1841, tidak melindungi siapa pun; definisi yang sempit dapat mengecualikan calenderers dan finishers; dan jam resmi dapat dikelakkan lewat sistem penggeseran. Pertanyaan modernnya bukan meniru slogan abad ke-19, melainkan memeriksa penegakan, definisi pekerja, jeda, dan data kesehatan. Owen di New Lanark juga mengingatkan gagasan yang ditertawakan sebagai utopia dapat menjadi undang-undang, tetapi kemudian frasa resminya dapat menjadi kedok penipuan reaksioner, sehingga hasil nyata tetap harus diaudit."
+  ],
+  "misconceptions": "Kesalahpahaman pertama ialah mengira undang-undang sepuluh jam adalah kemenangan akhir; teks menunjukkan kompromi 1850, pengelakan, dan reaksi sesudah 1866. Kedua, mengira Belgia bebas berarti pekerja terlindungi; justru ketiadaan batas anak dipuji sebagai kebebasan. Ketiga, membaca tabel Greenhow sebagai bukti semua distrik sama buruknya; Marx mengakui perbaikan fisik di bawah undang-undang sambil menunjukkan kematian paru-paru tetap tinggi. Keempat, menganggap hipotesis Linguet dan Daumer sebagai fakta; Marx sendiri membiarkannya menggantung. Kelima, menyamakan tuntutan delapan jam dengan ajakan politik masa kini; unit ini menyajikan dokumen 1866 dalam konteks sejarahnya.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini, dibaca melalui teks Marx-Engels-Werke Band 23 pada sumber yang dinyatakan.",
+   "Leonard Horner dalam Reports of Inspectors of Factories, 31 Desember 1841 dan laporan-laporan 1848-1862 — suara inspektur pabrik yang dikutip berulang tentang jam kerja, penggeseran, dan perlindungan hukum.",
+   "Dr. Greenhow, laporan kesehatan distrik pabrik, 1861 — sumber tabel kematian penyakit paru-paru dalam catatan (175) yang perlu kolasi angka sebelum terbit."
+  ]
+ },
+ "title_id": "Unit 27 — Bab 8 Hari Kerja, Catatan Kaki (118)–(199): Statuta Upah, Undang-Undang Sepuluh Jam, dan Perluasan Perlindungan Pabrik",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 27",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 84 blok diambil verbatim dari berkas sumber unit proyek src-unit27.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah catatan kaki Bab 8 (118)-(199) termasuk tabel Greenhow catatan (175); berhenti tengah rangkaian catatan Bab 8. Catatan kaki mengikuti urutan sumber digital proyek dan dikelompokkan terpisah dari titik penandanya dalam teks utama, bukan ditempatkan pada titik penanda itu. Ejaan lama, salah ketik sumber, rumus, tabel, dan pemenggalan kata dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi. Cek terbuka auditor: kolasi visual penuh terhadap cetakan edisi ke-4 tahun 1890, varian edisi pertama 1867, ketepatan kutipan sekunder dan angka tabel/rumus, serta keputusan normalisasi ejaan.",
+  "J. Wade tentang statuta 1496; Bishop Fleetwood, Chronicon Preciosum, London 1707/1745: Perbandingan makanan dan penghasilan mengikuti kutipan Wade.",
+  "Macaulay, History of England, jilid I, hlm. 417: Penilaian pemalsuan sejarah adalah penilaian Marx; contoh anak 4 tahun dari Marx.",
+  "An Essay on Trade and Commerce, London 1770, hlm. 242-243 dan 260: House of Terror dan 14 jam kerja mengikuti kutipan anonim itu.",
+  "Lord Howard de Walden kepada Foreign Office, 12 Mei 1862, tentang Menteri Rogier: Ketiadaan batas kerja anak Belgia mengikuti laporan yang dikutip.",
+  "Leonard Horner, Reports of Inspectors of Factories, 31 Desember 1841: Tuntutan cadangan waktu pemulihan dan luang adalah suara Horner.",
+  "Kitab undang-undang teritori New-Mexico tentang pekerja sebagai uang kapitalis: Hipotesis Linguet dan Daumer dibiarkan menggantung oleh Marx.",
+  "Dr. Greenhow, laporan 1861, tabel kematian paru-paru: Angka dan pemenggalan kata mengikuti blok sumber; kolasi tabel cek terbuka.",
+  "Hand-Mule Spinners dan Self-Actor Minders, memorandum 1860: Penolakan lebih dari 60 jam seminggu adalah suara pekerja yang dikutip.",
+  "Keputusan pekerja Dunkirk, New York, 1866: Tuntutan 8 jam disajikan sebagai dokumen sejarah, bukan ajakan masa kini.",
+  "Reports of Inspectors of Factories, 30 April 1850 dan 31 Oktober 1864: Kesimpulan perlindungan hukum adalah suara inspektur pabrik."
+ ]
+}

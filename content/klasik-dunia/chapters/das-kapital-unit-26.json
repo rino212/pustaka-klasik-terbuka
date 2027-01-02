@@ -1,0 +1,542 @@
+{
+ "author_name": "Karl Marx",
+ "book_id": "das-kapital",
+ "book_slug": "das-kapital",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Das Kapital Jilid I (Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, pertama terbit 1867), diterjemahkan baru ke bahasa Indonesia langsung dari teks Jerman edisi keempat 1890 suntingan Friedrich Engels sebagaimana dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info) — bukan terjemahan-dari-terjemahan Inggris Moore/Aveling. Yang dimuat utuh ialah Jilid I saja: kata pengantar/penutup edisi pertama, kedua, Prancis, Inggris, ketiga, dan keempat, lalu Buku I Proses Produksi Kapital Bab 1–25 sampai penutup Bab 25 Teori Kolonisasi Modern, dalam 68 unit/3.274 blok sejajar Jerman–Indonesia dengan catatan kaki Marx/Engels dipertahankan (dikelompokkan mengikuti urutan sumber digital, sehingga aparat satu bab dapat terbelah antarunit). Das Kapital seluruhnya terdiri atas tiga jilid; Jilid II (1885) dan Jilid III (1894) yang disunting Engels sesudah Marx wafat BELUM dimuat, jadi buku ini dinyatakan belum tamat sebagai keseluruhan karya, walaupun Jilid I-nya selesai. Lima blok sumber digital terpotong di batas halaman dan dinyatakan terbuka di tempatnya (Unit 1 blok 37, Unit 2 blok 36, Unit 3 blok 6 dan 29, Unit 4 blok 20); kolasi cetakan fisik edisi keempat 1890 dan varian 1867 belum dilakukan, ejaan mengikuti modernisasi MEW. Pagar baca: kritik kapitalisme, perbudakan, kolonialisme, kerja anak, dan agama dalam buku ini adalah klaim serta bahan historis Marx/Engels abad ke-19 yang dibaca kritis dan dibedakan dari penelitian modern; bukan ajaran proyek, bukan seruan kekerasan atau ajakan politik masa kini, dan bukan vonis atas orang mana pun hari ini. Istilah rasial historis dalam kutipan sumber dipertahankan apa adanya sebagai dokumen zaman yang kini usang dan menyinggung. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; lisensi terjemahan menunggu keputusan proyek.",
+ "division_note": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik: 63 blok Jerman/Indonesia sejajar 1:1 (KAP-26.01–KAP-26.63); pembagian 68 unit pola pengerjaan proyek, bukan pembagian resmi pengarang. Jilid I saja; Jilid II–III belum dimuat.",
+ "done_key": "pkt-das-kapital-unit-26-done",
+ "glossary": [
+  {
+   "term": "komoditas (Ware)",
+   "definition": "Barang yang diproduksi untuk ditukar; bentuk elementer kekayaan masyarakat kapitalis menurut Marx."
+  },
+  {
+   "term": "nilai guna (Gebrauchswert)",
+   "definition": "Kegunaan suatu benda untuk memenuhi kebutuhan."
+  },
+  {
+   "term": "nilai tukar (Tauschwert)",
+   "definition": "Perbandingan kuantitatif tempat nilai guna dipertukarkan."
+  },
+  {
+   "term": "nilai lebih (Mehrwert)",
+   "definition": "Selisih nilai yang dihasilkan pekerja melebihi nilai tenaga kerjanya, diambil kapitalis."
+  },
+  {
+   "term": "tenaga kerja (Arbeitskraft)",
+   "definition": "Kemampuan bekerja yang dijual pekerja sebagai komoditas; dibedakan dari kerja itu sendiri."
+  },
+  {
+   "term": "alat produksi (Produktionsmittel)",
+   "definition": "Alat dan bahan kerja yang dipakai dalam proses produksi."
+  },
+  {
+   "term": "kapital (Kapital)",
+   "definition": "Nilai yang bergerak memperbesar dirinya melalui produksi dan peredaran; bukan sekadar uang atau mesin."
+  },
+  {
+   "term": "akumulasi asli (ursprüngliche Akkumulation)",
+   "definition": "Proses historis pemisahan produsen langsung dari alat produksinya yang mendahului akumulasi kapitalis."
+  }
+ ],
+ "id": "das-kapital-unit-26",
+ "id_number": 26,
+ "number": 26,
+ "sort_order": 26,
+ "intro": "Das Kapital Jilid I karya Karl Marx (1818–1883) dibaca di sini dari edisi ke-4 tahun 1890, edisi yang disunting Friedrich Engels sesudah wafatnya Marx dan yang menjadi dasar teks Marx-Engels-Werke Band 23. Unit 26 bukan teks utama baru, melainkan kelanjutan aparat catatan kaki Bab 8, Hari Kerja, mulai dari penggalan sajak tentang rubah munafik yang menutup catatan sebelumnya, lalu catatan (56) sampai (117). Isinya meliputi rujukan laporan inspektur pabrik, keserakahan pemilik pabrik, pemalsuan bahan makanan, kerja berlebihan pembuat roti, pekerja pertanian dan kereta api, penjahit perempuan, perdebatan pers tentang perbudakan Amerika, kerja anak dan perempuan di tambang, pabrik kaca, kertas, dan logam, pendidikan anak pekerja, kerja hari Minggu, anak yatim dan anak miskin sebagai magang, sampai statuta pekerja Amerika dan pengakuan Tory tentang undang-undang upah. Dinyatakan terbuka bahwa unit ini berhenti di tengah rangkaian catatan kaki Bab 8 pada seam pengerjaan proyek, bukan pada akhir bab; catatan (118) dan seterusnya ada pada unit sesudahnya, dan teks utama yang dirujuk catatan-catatan ini berada pada unit-unit sebelumnya. Catatan kaki mengikuti urutan sumber digital proyek dan dikelompokkan terpisah dari titik penandanya dalam teks utama. Pagar kritis: klaim, kutipan, dan penilaian Marx abad ke-19 dibedakan dari riset modern dan tidak disajikan sebagai ajakan politik masa kini; perbudakan, kolonialisme, kerja anak, dan agama dibahas dalam konteks kritis sejarahnya, termasuk bahasa zaman itu tentang perempuan dan anak yang dipertahankan dalam teks Jerman dan diterjemahkan apa adanya untuk diaudit. Terjemahan Indonesia dan syarah unit ini adalah tulisan baru untuk proyek, dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, dan Produktionsmittel = alat produksi. Hasil pengerjaan berlabel draf dan belum ditinjau ahli independen.",
+ "kicker_label": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+ "nav_label": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+ "toc_label": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+ "lessons_for_youth": [
+  "Periksa jam kerja sebenarnya, termasuk menit jeda yang dicuri, bukan hanya jam resmi di papan pengumuman.",
+  "Makanan murah yang dipalsukan bukan keberuntungan; mutu komoditas menyangkut kesehatan orang miskin.",
+  "Istirahat, cahaya, dan makan teratur adalah syarat tubuh dan belajar, bukan hadiah dari majikan.",
+  "Aturan perlindungan perlu penegakan, karena persaingan dapat menghukum pihak yang membatasi diri sukarela.",
+  "Baca kutipan sejarah kritis: bedakan data resmi, penilaian penulis, dan bahasa zamannya."
+ ],
+ "meta_description": "Das Kapital Jilid I Karl Marx — Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik. Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 dengan syarah mendala",
+ "mode_key": "pkt-das-kapital-mode",
+ "original_language": {
+  "code": "de",
+  "label": "Teks Jerman"
+ },
+ "page_slug": "das-kapital-unit-26",
+ "paragraphs": [
+  {
+   "id": "KAP-26.01",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "\"Ein Fuchs voller Scheinheiligkeit, der wie der Teufel lügt, doch fürchtet sich vor'm Eid, der wie ein Büßer ausschaut, doch seitwärts gier'ge Blicke wirft, doch nicht zu sünd'gen wagt, bevor er sein Gebet gesagt!",
+   "indonesian": "\"Seekor rubah penuh kemunafikan, yang berdusta seperti iblis, tetapi takut pada sumpah, yang tampak seperti orang bertobat, tetapi melirik ke samping dengan serakah, tetapi tidak berani berbuat dosa sebelum ia mengucapkan doanya!"
+  },
+  {
+   "id": "KAP-26.02",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(56) \"Rep. etc. 31st Oct. 1856\", p. 34.",
+   "indonesian": "(56) \"Rep. etc. 31st Oct. 1856\", hlm. 34."
+  },
+  {
+   "id": "KAP-26.03",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(57) l.c.p. 35.",
+   "indonesian": "(57) l.c. hlm. 35."
+  },
+  {
+   "id": "KAP-26.04",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(58) l.c.p. 48.",
+   "indonesian": "(58) l.c. hlm. 48."
+  },
+  {
+   "id": "KAP-26.05",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(59) l.c.",
+   "indonesian": "(59) l.c."
+  },
+  {
+   "id": "KAP-26.06",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(60) l.c.",
+   "indonesian": "(60) l.c."
+  },
+  {
+   "id": "KAP-26.07",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(61) l.c.p. 48.",
+   "indonesian": "(61) l.c. hlm. 48."
+  },
+  {
+   "id": "KAP-26.08",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(62) \"Moments are the elements of profit.\" (\"Rep. of the Insp. etc. 30th April 1860\", p. 56.)",
+   "indonesian": "(62) \"Moments are the elements of profit\" (\"Momen-momen adalah unsur-unsur keuntungan\"). (\"Rep. of the Insp. etc. 30th April 1860\", hlm. 56.)"
+  },
+  {
+   "id": "KAP-26.09",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(63) Der Ausdruck hat offizielles Bürgerrecht, wie in der Fabrik, so in den Fabrikberichten.",
+   "indonesian": "(63) Ungkapan itu mempunyai hak kewarganegaraan resmi, baik di dalam pabrik maupun di dalam laporan-laporan pabrik."
+  },
+  {
+   "id": "KAP-26.10",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(64) \"Die Habgier der Fabrikbesitzer, deren Grausamkeiten bei der Jagd nach Gewinn kaum von denjenigen übertroffen wurden, die die Spanier bei der Eroberung Amerikas, bei der Jagd nach dem Golde verübten.\" (John Wade, \"History of the Middle and Working Classes\", 3rd ed. Lond. 1835, p. 114.) Der theoretische Teil dieses Buchs, eine Art Grundriß der politischen Ökonomie, enthält für seine Zeit einiges Originelle, z.B. über Handelskrisen. Der historische Teil leidet an schamlosem Plagiarismus aus Sir M. Edens, \"The State of the Poor\", London 1797.",
+   "indonesian": "(64) \"Keserakahan para pemilik pabrik, yang kekejamannya dalam perburuan keuntungan hampir tidak dilampaui oleh kekejaman yang dilakukan orang Spanyol dalam penaklukan Amerika, dalam perburuan emas.\" (John Wade, \"History of the Middle and Working Classes\", edisi ke-3, Lond. 1835, hlm. 114.) Bagian teoretis buku ini, semacam garis besar ekonomi politik, mengandung beberapa hal yang orisinal untuk zamannya, misalnya tentang krisis perdagangan. Bagian historisnya menderita plagiarisme tanpa malu dari Sir M. Eden, \"The State of the Poor\", London 1797."
+  },
+  {
+   "id": "KAP-26.11",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(65) London \"Daily Teegraph\" vom 17. Januar 1860.",
+   "indonesian": "(65) London \"Daily Teegraph\" tanggal 17 Januari 1860."
+  },
+  {
+   "id": "KAP-26.12",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(66) Vgl. Engels, \"Lage etc.\", p. 249-251.",
+   "indonesian": "(66) Bandingkan Engels, \"Lage etc.\", hlm. 249-251."
+  },
+  {
+   "id": "KAP-26.13",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(67) \"Children's Employment Commission, First Report etc. 1863\", Appendix, p. 16, 19, 18.",
+   "indonesian": "(67) \"Children's Employment Commission, First Report etc. 1863\", Lampiran, hlm. 16, 19, 18."
+  },
+  {
+   "id": "KAP-26.14",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(68) \"Public Health, 3rd Report etc.\", p. 103, 105.",
+   "indonesian": "(68) \"Public Health, 3rd Report etc.\", hlm. 103, 105."
+  },
+  {
+   "id": "KAP-26.15",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(69) \"Children's Employm. Commission, 1863\", p. 24, 22 u. XI.",
+   "indonesian": "(69) \"Children's Employm. Commission, 1863\", hlm. 24, 22 dan XI."
+  },
+  {
+   "id": "KAP-26.16",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(70) l.c.p. XLVII.",
+   "indonesian": "(70) l.c. hlm. XLVII."
+  },
+  {
+   "id": "KAP-26.17",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(71) l.c.p. LIV.",
+   "indonesian": "(71) l.c. hlm. LIV."
+  },
+  {
+   "id": "KAP-26.18",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(72) Dies ist nicht in unsrem Sinn der Surplusarbeitszeit zu nehmen. Diese Herrn betrachten die 101/2stündige Arbeit als Normalarbeitstag, der also auch die normale Mehrarbeit einschließt. Dann beginnt \"die Überzeit\", die etwas besser bezahlt wird. Man wird bei einer spätren Gelegenheit sehn, daß die Verwendung der Arbeitskraft während des sogenannten Normaltages unter dem Werte bezahlt wird, so daß die \"Überzeit\" ein bloßer Kapitalistenpfiff ist, um mehr \"Mehrarbeit\" auszupressen, was es übrigens selbst dann bleibt, wenn die während des \"Normaltages\" verwandte Arbeitskraft wirklich voll bezahlt wird.",
+   "indonesian": "(72) Ini tidak boleh dipahami dalam pengertian kita tentang waktu kerja lebih. Tuan-tuan ini memandang kerja 10 1/2 jam sebagai hari kerja normal, yang dengan demikian juga mencakup kerja lebih yang normal. Sesudah itu barulah dimulai \"waktu lembur\", yang dibayar agak lebih baik. Pada kesempatan kemudian akan terlihat bahwa penggunaan tenaga kerja selama yang disebut hari normal itu dibayar di bawah nilainya, sehingga \"waktu lembur\" hanyalah akal-akalan kapitalis untuk memeras lebih banyak \"kerja lebih\", dan ia tetap demikian bahkan apabila tenaga kerja yang dipakai selama \"hari normal\" sungguh dibayar penuh."
+  },
+  {
+   "id": "KAP-26.19",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(73) l.c., Appendix, p. 123, 124, 125, 140 u. LXIV.",
+   "indonesian": "(73) l.c., Lampiran, hlm. 123, 124, 125, 140 dan LXIV."
+  },
+  {
+   "id": "KAP-26.20",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(74) Alaun, fein gerieben oder mit Salz gemischt, ist ein normaler Handelsartikel, der den bezeichnenden Namen \"baker's stuff\" führt.",
+   "indonesian": "(74) Tawas, digiling halus atau dicampur garam, adalah artikel perdagangan yang normal dan menyandang nama yang khas \"baker's stuff\" (bahan pembuat roti)."
+  },
+  {
+   "id": "KAP-26.21",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(75) Ruß ist bekanntlich eine sehr energische Form des Kohlenstoffs und bildet ein Düngmittel, das kapitalistische Schornsteinfeger an englische Pächter verkaufen. Es hatte nun 1862 der britische \"Juryman\" in einem Prozeß zu entscheiden, ob Ruß, welchem ohne Wissen des Käufers 90% Staub und Sand beigemischt sind, \"wirklicher\" Ruß im \"kommerziellen\" Sinn oder \"gefälschter\" Ruß im \"gesetzlichen\" Sinn sei. Die \"amis du commerce\" entschieden, es sei \"wirklicher\" kommerzieller Ruß, und wiesen den klagenden Pächter ab, der noch obendrein die Prozeßkosten zu zahlen hatte.",
+   "indonesian": "(75) Jelaga, seperti diketahui, adalah bentuk karbon yang sangat energik dan merupakan pupuk yang dijual para pembersih cerobong kapitalis kepada para penyewa tanah Inggris. Pada tahun 1862 juri Inggris dalam suatu perkara harus memutuskan apakah jelaga, yang tanpa sepengetahuan pembeli dicampuri 90% debu dan pasir, adalah jelaga \"sejati\" dalam pengertian \"komersial\" atau jelaga \"palsu\" dalam pengertian \"hukum\". Para \"amis du commerce\" (sahabat perdagangan) memutuskan bahwa itu adalah jelaga komersial yang \"sejati\", dan menolak gugatan penyewa tanah yang mengeluh, yang bahkan masih harus membayar biaya perkara."
+  },
+  {
+   "id": "KAP-26.22",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(76) Der französische Chemiker Chevallier, in einer Abhandlung über die \"sophistications\" der Waren, zählt unter 600 und einigen Artikeln, die er Revue passieren läßt, für viele derselben 10, 20, 30 verschiedne Methoden der Fälschung auf. Er fügt hinzu, er kenne nicht alle Methoden und erwähne nicht alle, die er kenne. Für den Zucker gibt er 6 Fälschungsarten, 9 für das Olivenöl, 10 für die Butter, 12 für das Salz, 19 für die Milch, 20 für das Brot, 23 für den Branntwein, 24 für Mehl, 28 für Schokolade, 30 für Wein, 32 für Kaffee etc. Selbst der liebe Herrgott entgeht diesem Schicksal nicht. Sieh Rouard de Card, \"De la falsification des substandes sacramentelles\", Paris 1856.",
+   "indonesian": "(76) Kimiawan Prancis Chevallier, dalam suatu risalah tentang \"sophistications\" (pemalsuan) komoditas, di antara 600-an artikel yang ditinjaunya menyebutkan untuk banyak di antaranya 10, 20, 30 metode pemalsuan yang berbeda. Ia menambahkan bahwa ia tidak mengetahui semua metode dan tidak menyebutkan semua yang diketahuinya. Untuk gula ia menyebutkan 6 jenis pemalsuan, 9 untuk minyak zaitun, 10 untuk mentega, 12 untuk garam, 19 untuk susu, 20 untuk roti, 23 untuk brendi, 24 untuk tepung, 28 untuk cokelat, 30 untuk anggur, 32 untuk kopi, dan sebagainya. Bahkan Tuhan yang terkasih pun tidak luput dari nasib ini. Lihat Rouard de Card, \"De la falsification des substandes sacramentelles\", Paris 1856."
+  },
+  {
+   "id": "KAP-26.23",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(77) \"Report etc. relating to the Grievances complained of by the Jorneymen Bakers etc.\", London 1862, und \"Second Report etc.\", London 1863.",
+   "indonesian": "(77) \"Report etc. relating to the Grievances complained of by the Jorneymen Bakers etc.\", London 1862, dan \"Second Report etc.\", London 1863."
+  },
+  {
+   "id": "KAP-26.24",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(78) l.c. \"First Report etc.\" p. VI/VII.",
+   "indonesian": "(78) l.c. \"First Report etc.\" hlm. VI/VII."
+  },
+  {
+   "id": "KAP-26.25",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(79) l.c. p. LXXI.",
+   "indonesian": "(79) l.c. hlm. LXXI."
+  },
+  {
+   "id": "KAP-26.26",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(80) George Read, \"The Hostory of Baking\", London 1848, p. 16.",
+   "indonesian": "(80) George Read, \"The Hostory of Baking\", London 1848, hlm. 16."
+  },
+  {
+   "id": "KAP-26.27",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(81) \"Report (First) etc. Evidence.\" Aussage des \"full priced baker\" Cheesman, p. 108.",
+   "indonesian": "(81) \"Report (First) etc. Evidence.\" Kesaksian \"full priced baker\" (pembuat roti harga penuh) Cheesman, hlm. 108."
+  },
+  {
+   "id": "KAP-26.28",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(82) George Read, l.c. Ende des 17. und anfangs des 18. Jahrhunderts wurden die in alle möglichen Gewerbe sich eindrängenden Factors (Agenten) noch offiziell als \"Public Nuisances\" denunziert. So erließ z.B. die Grand Jury bei der vierteljährigen Friedensrichtersitzung in der Grafschaft Somerset, ein \"presentment\" an das Unterhaus, worin es u.a. heißt: \"daß diese Agenten von Blackwell Hall ein öffentlicher Unfug sind und dem Tuchgewerbe Abbruch tun und als Schädlinge unterdrückt werden sollten\". (\"The Case of our English Wool etc.\", London 1685, p. 6,7.)",
+   "indonesian": "(82) George Read, l.c. Pada akhir abad ke-17 dan awal abad ke-18 para Factors (agen) yang menyusup ke segala macam usaha masih secara resmi didenunsiasikan sebagai \"Public Nuisances\" (pengganggu publik). Misalnya, Grand Jury pada sidang hakim perdamaian triwulanan di county Somerset mengajukan sebuah \"presentment\" kepada Majelis Rendah, yang di antaranya berbunyi: \"bahwa agen-agen dari Blackwell Hall ini adalah pengganggu publik dan merugikan usaha kain dan harus ditindas sebagai hama\". (\"The Case of our English Wool etc.\", London 1685, hlm. 6, 7.)"
+  },
+  {
+   "id": "KAP-26.29",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(83) \"First Report etc.\", p. VIII.",
+   "indonesian": "(83) \"First Report etc.\", hlm. VIII."
+  },
+  {
+   "id": "KAP-26.30",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(84) \"Report of Committee on the Baking Trade in Ireland for 1861.\"",
+   "indonesian": "(84) \"Report of Committee on the Baking Trade in Ireland for 1861.\""
+  },
+  {
+   "id": "KAP-26.31",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(85) l.c.",
+   "indonesian": "(85) l.c."
+  },
+  {
+   "id": "KAP-26.32",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(86) Öffentliches Meeting der Agrikulturarbeiter in Lasswade, bei Glasgow, vom 5. Jan. 1866. (Sieh \"Workman's Advocate\" vom 13. Jan. 1866.) Die Bildung, seit Ende 1865, einer Trade's Union unter den Agrikulturarbeitern, zunächst in Schottland, ist ein historisches Ereignis. In einem der unterdrücktesten Agrikulturdistrikte Englands, in Buckinghamshire, machten die Lohnarbeiter März 1867 einen großen Strike zur Erhöhung des Wochenlohns von 9-10 sh. auf 12 sh. - (Man sieht aus Vorstehendem, daß die Bewegung des englischen Ackerbauproletariats, seit Unterdrückung seiner gewaltsamen Demonstrationen nach 1830 und namentlich seit Einführung des neuen Armengesetzes ganz und gar gebrochen, in den sechziger Jahren wieder beginnt, bis sie endlich 1872 epochemachend wird. Ich komme hierauf im II. Band zurück, ebenso auf die seit 1867 erschienenen Blaubücher über die Lage des englischen Landarbeiters. Zusatz zur 3. Aufl.)",
+   "indonesian": "(86) Pertemuan publik pekerja pertanian di Lasswade, dekat Glasgow, tanggal 5 Januari 1866. (Lihat \"Workman's Advocate\" tanggal 13 Januari 1866.) Pembentukan, sejak akhir 1865, sebuah Trade's Union di kalangan pekerja pertanian, mula-mula di Skotlandia, adalah peristiwa historis. Di salah satu distrik pertanian Inggris yang paling tertindas, di Buckinghamshire, para pekerja upahan pada Maret 1867 melakukan pemogokan besar untuk menaikkan upah mingguan dari 9-10 sh. menjadi 12 sh. — (Dari uraian di atas terlihat bahwa gerakan proletariat pertanian Inggris, yang sejak penindasan demonstrasi kekerasannya sesudah 1830 dan terutama sejak pengenalan undang-undang kemiskinan yang baru sama sekali patah, pada tahun 1860-an mulai lagi, sampai akhirnya pada 1872 menjadi pembuka zaman. Saya akan kembali kepada hal ini dalam Jilid II, demikian pula kepada Buku-Buku Biru tentang keadaan pekerja tanah Inggris yang terbit sejak 1867. Tambahan untuk edisi ke-3.)"
+  },
+  {
+   "id": "KAP-26.33",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(87) \"Reynolds' Paper\", [21.] Jan. 1866. Woche für Woche bringt dasselbe Wochenblatt gleich darauf, unter den \"sensational headings\": \"Fearful and fatal accidents\", \"Appalling tragedies\" usw., eine ganze Liste neuer Eisenbahnkatastrophen. Darauf antwortet ein Arbeiter von der North Staffordlinie: \"Jedermann kennt die Folgen, wenn die Aufmerksamkeit von Lokomotivenführer und Heizer einen Augenblick erlahmt. Und wie ist es anders möglich bei maßloser Verlängerung der Arbeit, im rauhsten Wetter, ohne Pause und Erholung? Nehmt als ein Beispiel, wie es täglich vorkommt, folgenden Fall. Letzten Montag begann ein Heizer sehr früh morgens sein Tagewerk. Er endete es nach 14 Stunden 50 Minuten. Bevor er auch nur die Zeit hatte, seinen Tee zu nehmen, rief man ihn von neuem an die Arbeit. Er hatte also 29 Stunden 15 Minuten ununterbrochen durchzuschanzen. Der Rest seines Wochenwerks aufgemacht wie folgt: Mittwoch 15 Stunden 35 Minuten; Freitag 141/2 Stunden; Sonnabend 14 Stunden 10 Minuten; zusammen für die Woche 88 Stunden 30 Minuten. Und nun denkt euch sein Erstauen, als er nur Zahlung für 6 Arbeitstage erhielt. Der Mann war ein Neuling und fragte, was man unter einem Tagewerk verstehe. Antwort: 13 Stunden, also 78 Stunden per Woche. Aber wie mit der Zahlung für die überschüssigen 10 Stunden 30 Minuten? Nach langem Hader erhielt er eine Vergütung von 10 d.\" (noch nicht 10 Silbergroschen). (l.c., Nr. vom 4. Februar 1866.)",
+   "indonesian": "(87) \"Reynolds' Paper\", [21] Januari 1866. Minggu demi minggu surat kabar mingguan yang sama segera sesudahnya memuat, di bawah \"sensational headings\" (judul-judul sensasional): \"Fearful and fatal accidents\" (Kecelakaan mengerikan dan fatal), \"Appalling tragedies\" (Tragedi yang mengerikan), dan sebagainya, daftar lengkap bencana kereta api yang baru. Terhadap itu seorang pekerja dari jalur North Stafford menjawab: \"Setiap orang tahu akibatnya apabila perhatian masinis dan juru api melemah sesaat. Dan bagaimana mungkin lain halnya dengan perpanjangan kerja yang tanpa ukuran, dalam cuaca paling kasar, tanpa jeda dan pemulihan? Ambillah sebagai contoh, sebagaimana terjadi setiap hari, kasus berikut. Senin lalu seorang juru api memulai pekerjaan hariannya sangat pagi. Ia mengakhirinya sesudah 14 jam 50 menit. Sebelum ia bahkan sempat minum tehnya, ia dipanggil lagi bekerja. Jadi ia harus membanting tulang tanpa putus selama 29 jam 15 menit. Sisa pekerjaan minggunya tersusun sebagai berikut: Rabu 15 jam 35 menit; Jumat 14 1/2 jam; Sabtu 14 jam 10 menit; bersama-sama untuk seminggu 88 jam 30 menit. Dan sekarang bayangkan keheranannya ketika ia hanya menerima pembayaran untuk 6 hari kerja. Orang itu pendatang baru dan bertanya apa yang dimaksud dengan pekerjaan sehari. Jawabnya: 13 jam, jadi 78 jam per minggu. Tetapi bagaimana dengan pembayaran untuk kelebihan 10 jam 30 menit? Sesudah pertengkaran panjang ia menerima ganti rugi sebesar 10 d.\" (belum sampai 10 groschen perak). (l.c., nomor tanggal 4 Februari 1866.)"
+  },
+  {
+   "id": "KAP-26.34",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(88) Vgl. F. Engels, l.c.p. 253, 254.",
+   "indonesian": "(88) Bandingkan F. Engels, l.c. hlm. 253, 254."
+  },
+  {
+   "id": "KAP-26.35",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(89) Dr. Letheby, beim Board of Health funktionierender Arzt, erklärt damals: \"Das Minimum für die Erwachsnen sollte in einem Schlafzimmer 300 Kubikfuß und in einem Wohnzimmer 500 Kubikfuß Luft sein.\" Dr. Richardson, Oberarzt eines Londoner Hospitals: \"Näherinnen aller Art, Putzmacherinnen, Kleidermacherinnen und gewöhnliche Näherinnen leiden an dreifachem Elend - Überarbeit, Luftmangel und Mangel an Nahrung oder Mangel an Verdauung. Im ganzen paßt diese Art Arbeit unter allen Umständen besser für Weiber als für Männer. Aber es ist das Unheil des Geschäfts, daß es, namentlich in der Hauptstadt, von einigen 26 Kapitalisten monopolisiert wird, die durch Machtmittel, welche dem Kapital entspringen (that spring from capital), Ökonomie aus der Arbeit herauszwingen (force economy out of labour; er meint, Auslagen ökonomisieren durch Verschwendung der Arbeitskraft). Ihre Macht wird im Bereich dieser ganzen Klasse von Arbeiterinnen gefühlt. Kann eine Kleidermacherin einen kleinen Kreis von Kunden gewinnen, so zwingt die Konkurrenz sie, sich zu Hause totzuarbeiten, um ihn zu erhalten, und mit derselben Überarbeit muß sie notwendig ihre Gehilfinnen heimsuchen. Mißlingt ihr Geschäft oder kann sie sich nicht selbständig etablieren, so wendet sie sich an ein Etablissement, wo die Arbeit nicht geringer, aber die Zahlung sicher ist. So gestellt, wird sie eine reine Sklavin, hin und her geschleudert von jeder Flutung der Gesellschaft; bald zu Hause in einem keinen Zimmer verhungernd, oder nahe so; dann wieder von 24 Stunden 15, 16, ja 18 Stunden beschäftigt in kaum erträglicher Luft und mit einer Nahrung, die, selbst wenn gut, wegen Abwesenheit reiner Luft nicht verdaut werden kann. Von diesen Opfern lebt die Schwindsucht, welche nichts als eine Luftkrankheit ist.\" (Dr. Richardson, \"Work and Overwork\" in \"Social Science Revier\", 18. Juli 1863.)",
+   "indonesian": "(89) Dr. Letheby, dokter yang bertugas pada Board of Health, ketika itu menyatakan: \"Minimum untuk orang dewasa seharusnya 300 kaki kubik udara di kamar tidur dan 500 kaki kubik di ruang tinggal.\" Dr. Richardson, dokter kepala sebuah rumah sakit London: \"Penjahit perempuan dari segala jenis, pembuat hiasan pakaian, pembuat gaun, dan penjahit biasa menderita tiga macam kesengsaraan — kerja berlebihan, kekurangan udara, dan kekurangan makanan atau kekurangan pencernaan. Pada keseluruhannya jenis kerja ini dalam segala keadaan lebih cocok untuk perempuan daripada laki-laki. Tetapi malapetaka usaha ini ialah bahwa ia, terutama di ibu kota, dimonopoli oleh sekitar 26 kapitalis, yang melalui sarana kekuasaan yang bersumber dari kapital (that spring from capital) memaksakan penghematan dari kerja (force economy out of labour; maksudnya, menghemat pengeluaran dengan memboroskan tenaga kerja). Kekuasaan mereka terasa di seluruh wilayah kelas pekerja perempuan ini. Apabila seorang pembuat gaun dapat memperoleh lingkaran kecil pelanggan, persaingan memaksanya bekerja sampai mati di rumah untuk mempertahankannya, dan dengan kerja berlebihan yang sama ia dengan sendirinya harus menimpa para pembantu perempuannya. Apabila usahanya gagal atau ia tidak dapat mendirikan diri secara mandiri, ia pergi ke sebuah perusahaan, di mana kerjanya tidak lebih ringan, tetapi pembayarannya pasti. Dalam kedudukan demikian ia menjadi budak murni, dilempar ke sana kemari oleh setiap gelombang masyarakat; kadang kelaparan, atau hampir demikian, di rumah dalam kamar kecil; lalu lagi dari 24 jam ia bekerja 15, 16, bahkan 18 jam dalam udara yang hampir tak tertahankan dan dengan makanan yang, sekalipun baik, karena ketiadaan udara bersih tidak dapat dicerna. Dari korban-korban inilah penyakit paru-paru hidup, yang tidak lain adalah penyakit udara.\" (Dr. Richardson, \"Work and Overwork\" dalam \"Social Science Revier\", 18 Juli 1863.)"
+  },
+  {
+   "id": "KAP-26.36",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(90) \"Morning Star\", 23. Juni 1863. Die \"Times\" benutzte den Vorfall zur Verteidigung der amerikanischen Sklavenhalter gegen Bright usw. \"Sehr viele von uns\", sagt sie, \"meinen, daß, solange wir unsre eignen jungen Frauenzimmer zu Tode arbeiten mit der Geißel des Hungers statt dem Knall der Peitsche, wir kaum das Recht haben, Feuer und Schwert auf Familien zu hetzen, die als Sklavenhalter geboren waren und ihre Sklaven mindestens gut nähren und mäßig arbeiten lassen.\" (\"Times\", 2. Juli 1863.) In derselben Weise kanzelte der \"Standard\", ein Toryblatt, den Rev. Newman Hall ab: \"Er exkommuniziere die Sklavenhalter, bete aber mit den braven Leuten, die Kutscher und Omnibusführer von London usw. nur 16 Stunden täglich für einen Hundelohn arbeiten ließen.\" Endlich sprach das Orakel, Herr Thomas Carlyle, von dem ich schon 1850 drucken ließ: \"Zum Teufel ist der Genius, der Kultus ist geblieben.\" In einer kurzen Parabel reduziert er das einzig großartige Ereignis der Zeitgeschichte, den Amerikanischen Bürgerkrieg, darauf, daß der Peter vom Norden dem Paul vom Süden mit aller Gewalt den Hirnschädel einschlagen will, weil der Peter vom Norden seinen Arbeiter \"täglich\" und der Paul vom Süden ihn für \"Lebzeit mietet\". (\"Macmillan's Magazine\". Ilias Americana in nuce. Augustheft 1863.) So ist endlich die Schaumblase der Torysympathie für den städtischen - beileibe nicht den ländlichen! - Lohnarbeiter geplatzt. Der Kern heißt - Sklaverei!",
+   "indonesian": "(90) \"Morning Star\", 23 Juni 1863. \"Times\" memanfaatkan peristiwa itu untuk membela para pemilik budak Amerika melawan Bright dan sebagainya. \"Sangat banyak di antara kita\", katanya, \"berpendapat bahwa selama kita membuat gadis-gadis muda kita sendiri bekerja sampai mati dengan cambuk kelaparan alih-alih letupan cemeti, kita hampir tidak berhak menghasut api dan pedang terhadap keluarga-keluarga yang dilahirkan sebagai pemilik budak dan yang sekurang-kurangnya memberi makan budak mereka dengan baik dan membuat mereka bekerja sedang-sedang saja.\" (\"Times\", 2 Juli 1863.) Dengan cara yang sama \"Standard\", surat kabar Tory, mengkhotbahi Pendeta Newman Hall: \"Ia mengekskomunikasi para pemilik budak, tetapi berdoa bersama orang-orang baik yang membuat kusir dan kondektur omnibus London dan sebagainya bekerja hanya 16 jam sehari dengan upah anjing.\" Akhirnya orakel itu berbicara, Tuan Thomas Carlyle, tentang siapa sudah pada 1850 saya cetak: \"Genius telah pergi ke iblis, kultus tetap tinggal.\" Dalam sebuah perumpamaan pendek ia mereduksi satu-satunya peristiwa besar sejarah zaman itu, Perang Saudara Amerika, menjadi bahwa Peter dari Utara hendak menghancurkan tengkorak Paul dari Selatan dengan segala kekerasan, karena Peter dari Utara \"menyewa\" pekerjanya \"per hari\" dan Paul dari Selatan menyewanya \"seumur hidup\". (\"Macmillan's Magazine\". Ilias Americana in nuce. Nomor Agustus 1863.) Demikianlah akhirnya gelembung busa simpati Tory kepada pekerja upahan kota — jangan sampai kepada pekerja pedesaan! — meletus. Intinya bernama — perbudakan!"
+  },
+  {
+   "id": "KAP-26.37",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(91) Dr. Richardson, l.c.",
+   "indonesian": "(91) Dr. Richardson, l.c."
+  },
+  {
+   "id": "KAP-26.38",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(92) \"Children's Employment Commission. Third Report\", Lond. 1864, p. IV, V, VI.",
+   "indonesian": "(92) \"Children's Employment Commission. Third Report\", Lond. 1864, hlm. IV, V, VI."
+  },
+  {
+   "id": "KAP-26.39",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(93) \"In Staffordshire wie auch in Süd-Wales werden junge Mädchen und Frauen in Kohlengruben und auf Kokshalden beschäftigt, nicht nur bei Tag, sondern auch bei Nacht. In den dem Parlament erstatteten Berichten wurde dies oft erwähnt als eine Praxis, die mit großen und offenkundigen Übeln verbunden sei. Diese mit den Männern zusammenarbeitenden und sich von ihnen in der Kleidung kaum unterscheidenden, mit Schmutz und Rauch beschmierten Frauen sind der charakterlichen Entartung ausgesetzt, weil sie ihre Selbstachtung verlieren, was die fast unvermeidliche Folge ihrer unweiblichen Beschäftigung ist.\" (l.c. 194, p. XXVI. Vgl. \"Fourth Report\" (1865) 61, p. XIII.) Ebenso in Glasfabriken.",
+   "indonesian": "(93) \"Di Staffordshire maupun di Wales Selatan gadis-gadis muda dan perempuan dipekerjakan di tambang batu bara dan di tumpukan kokas, tidak hanya pada siang hari, tetapi juga pada malam hari. Dalam laporan-laporan yang disampaikan kepada Parlemen hal ini sering disebutkan sebagai praktik yang berhubungan dengan keburukan besar dan nyata. Perempuan-perempuan ini, yang bekerja bersama laki-laki dan dalam pakaian hampir tidak berbeda dari mereka, berlumuran kotoran dan asap, terbuka terhadap kemerosotan watak karena mereka kehilangan harga diri, yang merupakan akibat hampir tak terelakkan dari pekerjaan mereka yang tidak kewanitaan.\" (l.c. 194, hlm. XXVI. Bandingkan \"Fourth Report\" (1865) 61, hlm. XIII.) Demikian pula di pabrik kaca."
+  },
+  {
+   "id": "KAP-26.40",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(94) \"Es scheint natürlich\", bemerkte ein Stahlfabrikant, der Kinder zur Nachtarbeit verwendet, \"daß die Jungen, die nachts arbeiten, bei Tag nicht schlafen und keine ordentliche Ruhe finden können, sondern rastlos am nächsten Tag herumlaufen.\" (l.c., \"Fourth Rep.\", 63, p. XIII.) Über die Wichtigkeit des Sonnenlichts zur Erhaltung und Entwicklung des Körpers bemerkt ein Arzt u.a.: \"Licht wirkt auch direkt auf die Gewebe des Leibes, denen es Härte und Elastizität gibt. Die Muskeln von Tieren, denen man das normale Quantum Licht vorenthält, werden schwammig und unelastisch, die Nervenkraft verliert ihren Ton durch Mangel an Stimulierung, und die Ausarbeitung von allem, was im Wachstum begriffen ist, wird verkümmert ... Im Fall von Kindern ist beständiger Zutritt von reichlichem Tageslicht und der direkten Sonnenstrahlen während eines Teils des Tags durchaus wesentlich für die Gesundheit. Licht hilft die Speisen zu gutem plastischen Blut verarbeiten und härtet die Fiber, nachdem sie gebildet ist. Es wirkt ebenso als Reizmittel auf die Sehorgane und ruft hierdurch größere Tätigkeit in verschiednen Hirnfunktionen hervor.\" Herr W. Strange, Oberarzt des Worcester \"General Hospital\", aus dessen Schrift über \"Gesundheit\" (1864) diese Stelle entlehnt ist, schreibt in einem Brief an einen der Untersuchungskommissäre, Herrn White: \"Ich habe früher in Lancashire Gelegenheit gehabt, die Wirkungen der Nachtarbeit auf Fabrikkinder zu beobachten, und im Widerspruch zu der beliebten Versicherung einiger Arbeitgeber erkläre ich mit Entschiedenheit, daß die Gesundheit der Kinder bald davon litt.\" (\"Children's Employment Commission. Fourth Report\", 284, p. 55.) Daß solche Dinge überhaupt den Gegenstand ernsthafter Kontroversen bilden, zeigt am besten, wie die kapitalistische Produktion auf die \"Gehirnfunktionen\" der Kapitalisten und ihrer retainers wirkt.",
+   "indonesian": "(94) \"Tampaknya wajar\", kata seorang pemilik pabrik baja yang menggunakan anak-anak untuk kerja malam, \"bahwa anak laki-laki yang bekerja pada malam hari tidak dapat tidur pada siang hari dan tidak memperoleh istirahat yang layak, melainkan berkeliaran gelisah pada hari berikutnya.\" (l.c., \"Fourth Rep.\", 63, hlm. XIII.) Tentang pentingnya cahaya matahari bagi pemeliharaan dan perkembangan tubuh seorang dokter antara lain menyatakan: \"Cahaya juga bekerja langsung pada jaringan tubuh, yang diberinya kekerasan dan elastisitas. Otot hewan yang dirampas kuantum cahaya normalnya menjadi seperti spons dan tidak elastis, kekuatan saraf kehilangan nadanya karena kekurangan rangsangan, dan pengolahan segala yang sedang tumbuh menjadi kerdil ... Dalam kasus anak-anak, akses terus-menerus kepada cahaya siang yang melimpah dan sinar matahari langsung selama sebagian hari mutlak penting bagi kesehatan. Cahaya membantu mengolah makanan menjadi darah plastis yang baik dan mengeraskan serat sesudah ia terbentuk. Ia juga bekerja sebagai perangsang pada organ penglihatan dan dengan itu menimbulkan kegiatan yang lebih besar dalam berbagai fungsi otak.\" Tuan W. Strange, dokter kepala \"General Hospital\" Worcester, dari tulisannya tentang \"Kesehatan\" (1864) bagian ini dipinjam, menulis dalam surat kepada salah seorang komisaris penyelidikan, Tuan White: \"Dahulu di Lancashire saya berkesempatan mengamati pengaruh kerja malam pada anak-anak pabrik, dan bertentangan dengan jaminan populer beberapa majikan saya menyatakan dengan tegas bahwa kesehatan anak-anak segera menderita karenanya.\" (\"Children's Employment Commission. Fourth Report\", 284, hlm. 55.) Bahwa hal-hal semacam itu sama sekali menjadi pokok kontroversi serius menunjukkan paling baik bagaimana produksi kapitalis bekerja pada \"fungsi otak\" para kapitalis dan retainer mereka."
+  },
+  {
+   "id": "KAP-26.41",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(95) l.c. 57, p. XII.",
+   "indonesian": "(95) l.c. 57, hlm. XII."
+  },
+  {
+   "id": "KAP-26.42",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(96) l.c. (\"4th Rep.\", 1865), 58, p. XII.",
+   "indonesian": "(96) l.c. (\"4th Rep.\", 1865), 58, hlm. XII."
+  },
+  {
+   "id": "KAP-26.43",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(97) l.c.",
+   "indonesian": "(97) l.c."
+  },
+  {
+   "id": "KAP-26.44",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(98) l.c.p. XIII. Die Bildungsstufe dieser \"Arbeitskräfte\" muß natürlich so sein, wie sie in folgenden Dialogen mit einem der Untersuchungskommissäre erscheint! Jeremiah Haynes, 12 Jahre alt: \" ... Viermal vier ist acht, aber vier Vierer (4 fours) sind 16 ... Ein König ist ihm, der alles Geld und Gold hat. (A king is him that has all the money and gold.) Wir haben einen König, man sagt, er ist eine Königin, sie nennen sie Prinzessin Alexandra. Man sagt, sie heiratete der Königin Sohn. Eine Prinzessin ist ein Mann.\" Wm. Turner, zwölfjährig: \"Lebe nicht in England. Denke, es gibt solch ein Land, wußte nichts davon zuvor.\" John Morris, vierzehnjährig: \"Habe sagen hören, daß Gott die Welt gemacht und daß alles Volk ersoff, außer einem; habe gehört, daß der eine ein kleiner Vogel war.\" William Smith, fünfzehnjährig: \"Gott machte den Mann; der Mann machte das Weib.\" Edward Taylor, fünfzehnjährig: \"Weiß nichts von London.\" Henry Matthewman, siebzehnjährig: \"Geh' manchmal in die Kirche ... Ein Name, worüber sie predigen, war ein gewisser Jesus Christ, aber ich kann keine andren Namen nennen, und ich kann auch nichts über ihn sagen. Er wurde nicht gemordet, sondern starb wie andre Leute. Er war nicht so wie andre Leute in gewisser Art, weil er religiös war in gewisser Art, und andre ist es nicht. (He was not the same as other people in some ways, because he was religious in some ways, and others isn't.)\" (l.c. 74, p. XV.) \"Der Teufel ist eine gute Person. Ich weiß nicht, wo er lebt. Christus war ein schlechter Kerl.\" (\"The devil is a good person. I don't know where he lives. Christ was a wicked man.') \"Dies Mädchen (10 Jahre) buchstabiert God Dog und kannte den Namen der Königin nicht.\" (\"Ch. Empl. Comm. V. Rep.\", 1866, p. 55 n. 278.) Dasselbe System, das in den erwähnten Metallmanufakturen, herrscht in den Glas- und Papierfabriken. In den Papierfabriken, wo das Papier mit Maschinen gemacht wird, ist Nachtarbeit die Regel für alle Prozesse außer dem der Lumpensortierung. In einigen Fällen wird die Nachtarbeit, vermittelst Ablösungen, unaufhörlich die ganz Woche durch fortgesetzt, gewöhnlich von Sonntag nacht bis 12 Uhr nachts des folgenden Samstags. Die Mannschaft, die sich an der Tagesreihe befindet, arbeitet 5 Tage von 12 und einen von 18 Stunden, und die der Nachtreihe 5 Nächte von 12 Stunden und eine von 6 Stunden, in jeder Woche. In andren Fällen arbeitet jede Reihe 24 Stunden, die eine nach der andren, an Wechseltagen. Eine Reihe arbeitet 6 Stunden am Montag und 18 am Samstag, um 24 Stunden vollzumachen. In andren Fällen ist ein Zwischensystem eingeführt, worin alle an der Papiermacher-Maschinerie Angestellten jeden Tag in der Woche 15-16 Stunden arbeiten. Dies System, sagt Untersuchungskommissär Lord, scheint alle Übel der Zwölfstunden- und Vierundzwanzigstunden-Ablösung zu vereinigen. Kinder unter 13 Jahren, junge Personen unter 18 Jahren und Weiber arbeiten unter diesem Nachtsystem. Manchmal, in dem Zwölfstundensystem, mußten sie, wegen Ausbleibens der Ablöser, die doppelte Reihe von 24 Stunden arbeiten. Zeugenaussagen beweisen, daß Knaben und Mädchen sehr oft Überzeit arbeiten, die sich nicht selten zu 24, ja 36 Stunden ununterbrochner Arbeit ausdehnt. In dem \"kontinuierlichen und unveränderlichen\" Prozeß der Glasierräume findet man Mädchen von 12 Jahren, die den ganzen Monat durch täglich 14 Stunden arbeiten, \"ohne irgendeine regelmäßige Erholung oder Unterbrechung außer zwei, höchstens drei halbstündigen Ausfällen für Mahlzeiten\". In einigen Fabriken, wo man die reguläre Nachtarbeit ganz aufgegeben, wird entsetzlich viel Überzeit gearbeitet und \"dies häufig in den schmutzigsten, heißesten und monotonsten Prozessen\". (\"Children's Employment Commission. Report IV\", 1865, p. XXXVIII and XXXIX.)",
+   "indonesian": "(98) l.c. hlm. XIII. Tingkat pendidikan \"tenaga-tenaga kerja\" ini tentu harus seperti yang tampak dalam dialog-dialog berikut dengan salah seorang komisaris penyelidikan! Jeremiah Haynes, 12 tahun: \" ... Empat kali empat adalah delapan, tetapi empat buah empat (4 fours) adalah 16 ... Seorang raja adalah dia yang mempunyai semua uang dan emas. (A king is him that has all the money and gold.) Kami mempunyai seorang raja, katanya ia adalah seorang ratu, mereka menyebutnya Putri Alexandra. Katanya ia menikahi putra ratu. Seorang putri adalah seorang laki-laki.\" Wm. Turner, dua belas tahun: \"Tidak tinggal di Inggris. Kira ada negeri semacam itu, sebelumnya tidak tahu apa-apa tentangnya.\" John Morris, empat belas tahun: \"Pernah dengar bahwa Allah membuat dunia dan bahwa semua orang tenggelam, kecuali seorang; pernah dengar bahwa yang seorang itu adalah burung kecil.\" William Smith, lima belas tahun: \"Allah membuat laki-laki; laki-laki membuat perempuan.\" Edward Taylor, lima belas tahun: \"Tidak tahu apa-apa tentang London.\" Henry Matthewman, tujuh belas tahun: \"Kadang pergi ke gereja ... Sebuah nama yang mereka khotbahkan adalah seorang bernama Jesus Christ, tetapi saya tidak dapat menyebut nama lain, dan saya juga tidak dapat mengatakan apa-apa tentang dia. Ia tidak dibunuh, melainkan mati seperti orang lain. Ia tidak seperti orang lain dalam hal tertentu, karena ia religius dalam hal tertentu, dan orang lain tidak. (He was not the same as other people in some ways, because he was religious in some ways, and others isn't.)\" (l.c. 74, hlm. XV.) \"Iblis adalah orang baik. Saya tidak tahu di mana ia tinggal. Kristus adalah orang jahat.\" (\"The devil is a good person. I don't know where he lives. Christ was a wicked man.\") \"Gadis ini (10 tahun) mengeja God menjadi Dog dan tidak mengetahui nama ratu.\" (\"Ch. Empl. Comm. V. Rep.\", 1866, hlm. 55 no. 278.) Sistem yang sama yang berkuasa dalam manufaktur logam yang disebut itu berkuasa pula dalam pabrik kaca dan kertas. Dalam pabrik kertas, tempat kertas dibuat dengan mesin, kerja malam adalah aturan untuk semua proses kecuali penyortiran kain perca. Dalam beberapa kasus kerja malam, dengan pergantian regu, diteruskan tanpa henti sepanjang minggu, biasanya dari Minggu malam sampai pukul 12 malam Sabtu berikutnya. Regu yang berada pada giliran siang bekerja 5 hari masing-masing 12 jam dan satu hari 18 jam, dan regu giliran malam 5 malam masing-masing 12 jam dan satu malam 6 jam, dalam setiap minggu. Dalam kasus lain setiap regu bekerja 24 jam, yang satu sesudah yang lain, pada hari bergantian. Satu regu bekerja 6 jam pada Senin dan 18 jam pada Sabtu, untuk melengkapi 24 jam. Dalam kasus lain diperkenalkan sistem antara, yang di dalamnya semua yang dipekerjakan pada mesin pembuat kertas bekerja 15-16 jam setiap hari dalam seminggu. Sistem ini, kata Komisaris Penyelidik Lord, tampaknya menggabungkan semua keburukan pergantian dua belas jam dan dua puluh empat jam. Anak-anak di bawah 13 tahun, orang muda di bawah 18 tahun, dan perempuan bekerja di bawah sistem malam ini. Kadang-kadang, dalam sistem dua belas jam, karena regu pengganti tidak datang, mereka harus bekerja giliran ganda 24 jam. Kesaksian membuktikan bahwa anak laki-laki dan perempuan sangat sering bekerja lembur, yang tidak jarang memanjang menjadi kerja tanpa putus 24, bahkan 36 jam. Dalam proses \"terus-menerus dan tidak berubah\" di ruang kaca ditemukan gadis-gadis 12 tahun yang sepanjang bulan bekerja 14 jam setiap hari, \"tanpa pemulihan atau jeda teratur apa pun kecuali dua, paling banyak tiga, selingan setengah jam untuk makan\". Dalam beberapa pabrik, tempat kerja malam teratur sama sekali ditinggalkan, dikerjakan lembur yang sangat mengerikan dan \"ini sering dalam proses yang paling kotor, paling panas, dan paling monoton\". (\"Children's Employment Commission. Report IV\", 1865, hlm. XXXVIII dan XXXIX.)"
+  },
+  {
+   "id": "KAP-26.45",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(99) \"Fourth Report etc.\", 1865, 79, p. XVI.",
+   "indonesian": "(99) \"Fourth Report etc.\", 1865, 79, hlm. XVI."
+  },
+  {
+   "id": "KAP-26.46",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(100) l.c. 80, p. XVI, XVII.",
+   "indonesian": "(100) l.c. 80, hlm. XVI, XVII."
+  },
+  {
+   "id": "KAP-26.47",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(101) l.c. 82, p. XVII.",
+   "indonesian": "(101) l.c. 82, hlm. XVII."
+  },
+  {
+   "id": "KAP-26.48",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(102) \"In unsrer reflexionsreichen und räsonierenden Zeit muß es einer noch nicht weit gebracht haben, der nicht für alles, auch das Schlechteste und Verkehrteste, einen guten Grund anzugeben weiß. Alles, was in der Welt verdorben worden ist, das ist aus guten Gründen verdorben worden.\" (Hegel, l.c.p. 249.)",
+   "indonesian": "(102) \"Dalam zaman kita yang kaya refleksi dan suka beralasan, seseorang belum jauh kemajuannya apabila ia tidak dapat memberikan alasan yang baik untuk segala sesuatu, juga yang paling buruk dan paling menyimpang. Segala yang telah dirusak di dunia, dirusak atas alasan-alasan yang baik.\" (Hegel, l.c. hlm. 249.)"
+  },
+  {
+   "id": "KAP-26.49",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(103) \"Children's Employment Commission. Fourth Report\", 1865, 85, p. XVII. Auf ähnliches zartes Bedenken des Herrn Glasfabrikanten, daß \"regelmäßige Mahlzeiten\" der Kinder unmöglich sind, weil dadurch ein bestimmtes Quantum Hitze, das die Öfen ausstrahlen, \"reiner Verlust\" wäre oder \"verwüstet\" würde, antwortet Untersuchungskommissär White, durchaus nicht gleich Ure, Senior etc. und ihren schmalen deutschen Nachkläffern, wie Roscher etc., gerührt von der \"Enthaltsamkeit\", \"Entsagung\" und \"Sparsamkeit\" der Kapitalisten in Verausgabung ihres Geldes und ihrer Timur-Tamerlanschen \"Verschwendung\" von Menschenleben: \"Ein gewisses Quantum Hitze mag über das jetzige Maß hinaus verwüstet werden infolge von Sicherung regulärer Mahlzeiten, aber selbst in Geldwert ist es nichts, verglichen mit der Verwüstung von Lebenskraft (the waste of animal power), die jetzt dem Königreich daraus erwächst, daß in den Glashütten beschäftigte und im Wachstum begriffene Kinder nicht einmal die Muße finden, ihre Speisen bequem einzunehmen und zu verdauen.\" (l.c.p. XLV.) Und das im \"Fortschrittsjahr\" 1865! Abgesehn von der Kraftausgabe im Heben und Tragen, marschiert ein solches Kind in den Hütten, die Flaschen und Flintglas machen, während der kontinuierlichen Verrichtung seiner Arbeit, 15 bis 20 (englische) Meilen in 6 Stunden! Und die Arbeit dauert oft 14 bis 15 Stunden! In vielen dieser Glashütten herrscht, wie in den Spinnereien von Moskau, das System sechsstündiger Ablösungen. \"Während der Arbeitszeit der Woche sind sechs Stunden die äußerste ununterbrochene Rastperiode, und davon geht ab die Zeit, zur und von der Fabrik zu gehn, Waschen, Kleiden, Speisen, was alles Zeit kostet. So bleibt in der Tat nur die kürzeste Ruhezeit. Keine Zeit für Spiel und frische Luft, außer auf Kosten des Schlafs, so unentbehrlich für Kinder, die in solch heißer Atmosphäre solch anstrengendes Werk verrichten ... Selbst der kurze Schlaf ist dadurch unterbrochen, daß das Kind sich selbst wecken muß bei Nacht oder bei Tag vom Außenlärm geweckt wird. \"Herr White gibt Fälle, wo ein Junge 36 Stunden nacheinander arbeitete; andre, wo Knaben von 12 Jahren bis 2 Uhr nachts schanzen und dann in der Hütte schlafen bis 5 Uhr morgens (3 Stunden!), um das Tagwerk von neuem zu beginnen! \"Die Masse Arbeit\", sagen die Redakteure des allgemeinen Berichts, Tremenheere und Tufnell, \"die Knaben, Mädchen und Weiber im Lauf ihres täglichen oder nächtlichen Arbeitsbanns (spell of labour) verrichten, ist fabelhaft.\" (l.c.p. XLIII und XLIV.) Unterdes wankt vielleicht eines Abends späte das \"entsagungsvolle\" Glaskapital, portweinduslig, aus dem Klub nach Haus, idiotisch vor sich hersumend: \"Britons never, never shall be slaves!\"",
+   "indonesian": "(103) \"Children's Employment Commission. Fourth Report\", 1865, 85, hlm. XVII. Terhadap keberatan lembut serupa dari Tuan pemilik pabrik kaca, bahwa \"makan teratur\" anak-anak tidak mungkin karena dengan itu kuantum panas tertentu yang dipancarkan tungku akan menjadi \"kerugian murni\" atau \"diboroskan\", Komisaris Penyelidik White menjawab, sama sekali tidak seperti Ure, Senior, dan sebagainya serta penyalak kecil mereka dari Jerman seperti Roscher dan sebagainya, yang terharu oleh \"pantangan\", \"penyangkalan diri\", dan \"penghematan\" para kapitalis dalam mengeluarkan uang mereka dan \"pemborosan\" kehidupan manusia mereka ala Timur-Tamerlane: \"Kuantum panas tertentu mungkin diboroskan melampaui ukuran sekarang akibat jaminan makan teratur, tetapi bahkan dalam nilai uang itu tidak ada artinya dibandingkan dengan pemborosan kekuatan hidup (the waste of animal power) yang sekarang timbul bagi kerajaan karena anak-anak yang dipekerjakan di pabrik kaca dan sedang tumbuh bahkan tidak menemukan kelonggaran untuk menyantap dan mencerna makanan mereka dengan nyaman.\" (l.c. hlm. XLV.) Dan itu dalam \"tahun kemajuan\" 1865! Terlepas dari pengeluaran kekuatan dalam mengangkat dan memikul, anak semacam itu di pabrik yang membuat botol dan kaca flint, selama pelaksanaan kerjanya yang terus-menerus, berjalan 15 sampai 20 mil (Inggris) dalam 6 jam! Dan kerjanya sering berlangsung 14 sampai 15 jam! Di banyak pabrik kaca ini, seperti di pabrik pemintalan Moskow, berkuasa sistem pergantian enam jam. \"Selama waktu kerja seminggu, enam jam adalah masa istirahat tanpa putus yang paling lama, dan dari situ terkurangi waktu untuk pergi ke dan dari pabrik, mencuci, berpakaian, makan, yang semuanya memakan waktu. Jadi yang tersisa sesungguhnya hanyalah waktu istirahat yang paling pendek. Tidak ada waktu untuk bermain dan udara segar, kecuali atas biaya tidur, yang begitu tak tergantikan bagi anak-anak yang dalam atmosfer sepanas itu melakukan pekerjaan yang begitu berat ... Bahkan tidur yang pendek itu terputus karena anak harus membangunkan dirinya sendiri pada malam hari atau pada siang hari dibangunkan oleh kebisingan dari luar.\" Tuan White menyebutkan kasus-kasus ketika seorang anak laki-laki bekerja 36 jam berturut-turut; kasus lain, ketika anak laki-laki 12 tahun membanting tulang sampai pukul 2 malam dan kemudian tidur di pabrik sampai pukul 5 pagi (3 jam!), untuk memulai pekerjaan hariannya lagi! \"Massa kerja\", kata para penyunting laporan umum, Tremenheere dan Tufnell, \"yang dilakukan anak laki-laki, gadis-gadis, dan perempuan dalam perjalanan masa kerja harian atau malam mereka (spell of labour), adalah luar biasa.\" (l.c. hlm. XLIII dan XLIV.) Sementara itu pada suatu malam mungkin kapital kaca yang \"penuh penyangkalan diri\" itu berjalan terhuyung-huyung larut, mabuk anggur port, dari klub pulang ke rumah, dengan idiot bersenandung sendiri: \"Britons never, never shall be slaves!\" (Orang Inggris tidak akan pernah, tidak akan pernah menjadi budak!)"
+  },
+  {
+   "id": "KAP-26.50",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(104) In England z.B. wird immer noch hier und da auf dem Lande ein Arbeiter zu Gefängnisstrafe verurteilt wegen Entheiligung des Sabbats durch Arbeit auf dem Gärtchen vor seinem Hause. Derselbe Arbeiter wird wegen Kontraktbruches bestraft, bleibt er des Sonntags, sei es selbst aus religiösen Mucken, vom Metall-, Papier- oder Glaswerk weg. Das orthodoxe Parlament hat kein Ohr für Sabbatentheiligung, wenn sie im \"Verwertungsprozeß\" des Kapitals vorgeht. In einer Denkschrift (August 1863), worin die Londoner Taglöhner in Fisch- und Geflügelläden Abschaffung der Sonntagsarbeit verlangen, heißt es, ihre Arbeit daure während der ersten 6 Wochentage durchschnittlich 15 Stunden täglich und am Sonntag 8 bis 10 Stunden. Man entnimmt zugleich aus dieser Denkschrift, daß namentlich die kitzlige Gourmandise der aristokratischen Mucker von Exeter Hall diese \"Sonntagsarbeit\" ermutigt. Diese \"Heiligen\", so eifrig \"in cute curanda\", bewähren ihr Christentum durch die Ergebung, womit sie die Überarbeit, die Entbehrungen und den Hunger dritter Personen ertragen. Obsequium ventris istis (den Arbeitern) perniciosius est.",
+   "indonesian": "(104) Di Inggris misalnya di pedesaan masih di sana-sini seorang pekerja dijatuhi hukuman penjara karena menodai Sabat dengan bekerja di kebun kecil di depan rumahnya. Pekerja yang sama dihukum karena melanggar kontrak apabila ia pada hari Minggu, sekalipun karena keengganan religius, menjauhi pabrik logam, kertas, atau kaca. Parlemen ortodoks tidak mempunyai telinga untuk penodaan Sabat apabila itu terjadi dalam \"proses valorisasi\" kapital. Dalam sebuah memorandum (Agustus 1863), yang di dalamnya para pekerja harian London di toko ikan dan unggas menuntut penghapusan kerja hari Minggu, dikatakan bahwa kerja mereka selama 6 hari pertama seminggu rata-rata berlangsung 15 jam setiap hari dan pada hari Minggu 8 sampai 10 jam. Dari memorandum ini sekaligus dapat diambil bahwa terutama kegemaran makanan yang menggelitik dari para munafik aristokratis Exeter Hall mendorong \"kerja hari Minggu\" ini. Para \"orang suci\" ini, yang begitu bersemangat \"in cute curanda\" (merawat kulit mereka sendiri), membuktikan kekristenan mereka melalui ketabahan yang dengannya mereka menanggung kerja berlebihan, kekurangan, dan kelaparan orang ketiga. Obsequium ventris istis (bagi para pekerja) perniciosius est (Kepatuhan kepada perut lebih merusak bagi mereka)."
+  },
+  {
+   "id": "KAP-26.51",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(105) \"In unseren früheren Berichten haben wir die Feststellungen verschiedner erfahrener Fabrikanten wiedergegeben, die besagen, daß Überstunden ... sicher die Gefahr in sich bergen, die Arbeitskraft des Menschen vorzeitig zu erschöpfen.\" (l.c. 64, p. XIII.)",
+   "indonesian": "(105) \"Dalam laporan-laporan kami sebelumnya kami telah mengemukakan penetapan berbagai pemilik pabrik berpengalaman, yang mengatakan bahwa jam lembur ... pasti mengandung bahaya menghabiskan tenaga kerja manusia sebelum waktunya.\" (l.c. 64, hlm. XIII.)"
+  },
+  {
+   "id": "KAP-26.52",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(106) Cairnes, l.c.p. 110, 111.",
+   "indonesian": "(106) Cairnes, l.c. hlm. 110, 111."
+  },
+  {
+   "id": "KAP-26.53",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(107) John Ward, \"History of the Borough of Stoke-upon-Trent etc.\", London 1843, p. 42. (108) Ferrands Rede im \"House of Commons\" vom 27. April 1863.",
+   "indonesian": "(107) John Ward, \"History of the Borough of Stoke-upon-Trent etc.\", London 1843, hlm. 42. (108) Pidato Ferrand di \"House of Commons\" tanggal 27 April 1863."
+  },
+  {
+   "id": "KAP-26.54",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(109) \"That the manufacturers would absorb it and use it up. Those were the very words used by the cotton manufacturers.\" (l.c.)",
+   "indonesian": "(109) \"That the manufacturers would absorb it and use it up. Those were the very words used by the cotton manufacturers.\" (\"Bahwa para pemilik pabrik akan menyerapnya dan menghabiskannya. Itulah kata-kata persis yang digunakan para pemilik pabrik kapas.\") (l.c.)"
+  },
+  {
+   "id": "KAP-26.55",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(110) l.c. Villiers, trotz bestem Willen, war \"gesetzlich\" in der Lage, das Fabrikantenanliegen abschlagen zu müssen. Die Herren erreichten jedoch ihre Zwecke durch die Willfährigkeit der lokalen Armenverwaltungen. Herr A. Redgrave, Fabrikinspektor, versichert, daß diesmal das System, wonach die Waisen und Paupers Kinder \"gesetzlich\" als apprentices (Lehrlinge) gelten, \"nicht begleitet war von den alten Mißständen\" - (über diese \"Mißstände\" vgl. Engels, l.c.) -, obgleich allerdings in einem Fall \"Mißbrauch mit dem System getrieben worden ist, in bezug auf Mädchen und junge Weiber, die von den Agrikulturdistrikten Schottlands nach Lancashire und Cheshire gebracht wurden\". In diesem \"System\" schließt der Fabrikant einen Kontrakt mit den Behörden der Armenhäuser für bestimmte Perioden. Er nährt, kleidet und logiert die Kinder und gibt ihnen einen kleinen Zuschuß in Geld. Sonderbar klingt folgende Bemerkung des Herrn Redgrave, namentlich wenn man bedenkt, daß selbst unter den Prosperitätsjahren der englischen Baumwollindustrie das Jahr 1860 einzig dasteht und die Arbeitslöhne außerdem hoch standen, weil die außerordentliche Arbeitsnachfrage auf Entvölkerung in Irland stieß, auf beispiellose Auswanderung aus englischen und schottischen Agrikulturdistrikten nach Australien und Amerika, auf positive Abnahme der Bevölkrung in einigen englischen Agrikulturdistrikten infolge teils glücklich erzielten Bruchs der Lebenskraft, teils des früheren Abschöpfens der disponiblen Bevölkrung durch die Händler in Menschenfleisch. Und trotz alledem sagt Herr Redgrave: \"Diese Art Arbeit\" (der Armenhauskinder) \"wird jedoch nur gesucht, wenn keine andre gefunden werden kann, denn es ist teure Arbeit (high-priced labour). Der gewöhnliche Arbeitslohn für einen Jungen von 13 Jahren ist ungefähr 4 sh. wöchentlich; aber 50 oder 100 solcher Jungen logieren, kleiden, nähren, mit ärztlicher Hilfsleistung und passender Oberaufsicht versehn und ihnen obendrein eine kleine Zubuße in Geld geben, ist untubar für 4 sh. per Kopf wöchentlich.\" (\"Rep. of the Insp. of Factories for 30th April 1860\", p. 27.) Herr Redgrave vergißt zu sagen, wie der Arbeiter selbst dies alles seinen Jungen für ihre 4 sh. Arbeitslohn leisten kann, wenn es der Fabrikant nicht kann für 50 oder 100 Jungen, die gemeinsam logiert, beköstigt und beaufsichtigt werden. Zur Abwehr falscher Schlußfolgerungen aus dem Text muß ich hier noch bemerken, daß die englische Baumwollindustrie, seit ihrer Unterwefung unter den Factory Act von 1850 mit seiner Reglung der Arbeitszeit usw., als die englische Musterindustrie betrachtet werden muß. Der englische Baumwollarbeiter steht in jeder Hinsicht höher als sein kontinentaler Schicksalsgenosse. \"Der preußische Fabrikarbeiter arbeitet mindestens 10 Stunden mehr per Woche als sein englischer Rival, und wenn er an seinem eignen Webstuhl zu Hause beschäftigt wird, fällt selbst diese Schranke seiner zusätzlichen Arbeitsstunden weg.\" (\"Rep. of Insp. of Fact. 31st Oct. 1855\", p. 103.) Der obenerwähnte Fabrikinspektor Redgrave reiste nach der Industrieausstellung von 1851 auf dem Kontinent, speziell in Frankreich und Preußen, um die dortigen Fabrikzustände zu untersuchen. Er sagt von dem preußischen Fabrikarbeiter: \"Er erhält einen Lohn, ausreichend zur Verschaffung einfacher Kost und des wenigen Komforts, woran er gewöhnt und womit er zufrieden ist ... Er lebt schlechter und arbeitet härter als sein englischer Rivale.\" (\"Rep. of Insp. of Fact. 31st Oct. 1853\", p. 85.)",
+   "indonesian": "(110) l.c. Villiers, sekalipun dengan niat terbaik, secara \"hukum\" berada dalam kedudukan harus menolak permohonan pemilik pabrik. Namun tuan-tuan itu mencapai tujuan mereka melalui kesediaan pengurus kemiskinan setempat. Tuan A. Redgrave, inspektur pabrik, memastikan bahwa kali ini sistem yang menurutnya anak yatim dan anak miskin secara \"hukum\" berlaku sebagai apprentices (magang), \"tidak disertai keburukan-keburukan lama\" — (tentang \"keburukan\" ini bandingkan Engels, l.c.) —, sekalipun memang dalam satu kasus \"penyalahgunaan telah dilakukan terhadap sistem itu, berkenaan dengan gadis-gadis dan perempuan muda yang dibawa dari distrik pertanian Skotlandia ke Lancashire dan Cheshire\". Dalam \"sistem\" ini pemilik pabrik membuat kontrak dengan pihak berwenang rumah miskin untuk jangka waktu tertentu. Ia memberi makan, pakaian, dan tempat tinggal kepada anak-anak dan memberi mereka tambahan kecil dalam uang. Aneh kedengarannya pernyataan Tuan Redgrave berikut, terutama apabila diingat bahwa bahkan di antara tahun-tahun kemakmuran industri kapas Inggris tahun 1860 berdiri sendiri dan upah kerja selain itu tinggi, karena permintaan kerja yang luar biasa berhadapan dengan depopulasi di Irlandia, dengan emigrasi tanpa tanding dari distrik pertanian Inggris dan Skotlandia ke Australia dan Amerika, dengan penurunan positif penduduk di beberapa distrik pertanian Inggris akibat sebagian patahnya kekuatan hidup yang berhasil dicapai, sebagian penyedotan penduduk yang tersedia sebelumnya oleh para pedagang daging manusia. Dan sekalipun demikian Tuan Redgrave berkata: \"Jenis kerja ini\" (anak-anak rumah miskin) \"namun hanya dicari apabila tidak ada yang lain yang dapat ditemukan, karena itu adalah kerja mahal (high-priced labour). Upah kerja biasa untuk seorang anak laki-laki 13 tahun adalah kira-kira 4 sh. seminggu; tetapi menempatkan, memberi pakaian, memberi makan 50 atau 100 anak laki-laki semacam itu, menyediakan bantuan medis dan pengawasan yang patut bagi mereka dan di samping itu memberi mereka tambahan kecil dalam uang, tidak dapat dilakukan dengan 4 sh. per kepala seminggu.\" (\"Rep. of the Insp. of Factories for 30th April 1860\", hlm. 27.) Tuan Redgrave lupa mengatakan bagaimana pekerja itu sendiri dapat memberikan semua ini kepada anak laki-lakinya dengan upah kerja mereka sebesar 4 sh., apabila pemilik pabrik tidak dapat melakukannya untuk 50 atau 100 anak laki-laki yang ditempatkan, diberi makan, dan diawasi bersama-sama. Untuk menangkal kesimpulan keliru dari teks, di sini masih harus saya catat bahwa industri kapas Inggris, sejak penundukannya kepada Factory Act 1850 dengan pengaturan waktu kerjanya dan sebagainya, harus dipandang sebagai industri teladan Inggris. Pekerja kapas Inggris dalam segala hal berdiri lebih tinggi daripada rekan senasibnya di benua. \"Pekerja pabrik Prusia bekerja sekurang-kurangnya 10 jam lebih banyak per minggu daripada saingannya dari Inggris, dan apabila ia dipekerjakan pada alat tenunnya sendiri di rumah, bahkan batas jam kerja tambahannya ini pun lenyap.\" (\"Rep. of Insp. of Fact. 31st Oct. 1855\", hlm. 103.) Inspektur pabrik Redgrave yang disebut di atas sesudah Pameran Industri 1851 bepergian di benua, khususnya di Prancis dan Prusia, untuk menyelidiki keadaan pabrik di sana. Ia berkata tentang pekerja pabrik Prusia: \"Ia menerima upah yang cukup untuk memperoleh makanan sederhana dan sedikit kenyamanan yang telah biasa baginya dan yang dengannya ia puas ... Ia hidup lebih buruk dan bekerja lebih keras daripada saingannya dari Inggris.\" (\"Rep. of Insp. of Fact. 31st Oct. 1853\", hlm. 85.)"
+  },
+  {
+   "id": "KAP-26.56",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(111) \"Die Überarbeiteten sterben mit befremdlicher Raschheit; aber die Plätze derer, die untergehn, sind sofort wieder ausgefüllt, und ein häufiger Wechsel der Personen bringt keine Änderung auf der Bühne hervor.\" \"England and America\", London 1833, t. I, p. 55. (Verfasser E. G. Wakefield.)",
+   "indonesian": "(111) \"Mereka yang bekerja berlebihan mati dengan kecepatan yang mengherankan; tetapi tempat mereka yang binasa segera terisi lagi, dan pergantian orang yang sering tidak menimbulkan perubahan apa pun di panggung.\" \"England and America\", London 1833, jilid I, hlm. 55. (Pengarang E. G. Wakefield.)"
+  },
+  {
+   "id": "KAP-26.57",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(112) Siehe \"Public Health. Sixth Report of the Medical Officer of the Privy Council. 1863\". Veröffentlicht London 1864. Dieser Report handelt namentlich von den Agrikulturarbeitern. \"Man hat die Grafschaft Sutherland als eine sehr verbesserte Grafschaft dargestellt, aber eine neuerliche Untersuchung hat entdeckt, daß hier in Distrikten, einst so berühmt wegen schöner Männer und tapfrer Soldaten, die Einwohner degeneriert sind zu einer magren und verkümmerten Race. In den gesundesten Lagen, auf Hügelabhängen im Angesicht des Meeres, sind die Gesichter ihrer Kinder so dünn und blaß, wie sie nur in der faulen Atmosphäre einer Londoner Winkelgasse sein können.\" (Thornton, l.c.p. 74, 75.) Sie gleichen in der Tat den 30.000 \"gallant Highlanders\", die Glasgow in seinen wynds und closes mit Prostituierten und Dieben zusammenbettet.",
+   "indonesian": "(112) Lihat \"Public Health. Sixth Report of the Medical Officer of the Privy Council. 1863\". Diterbitkan London 1864. Laporan ini terutama membahas pekerja pertanian. \"County Sutherland telah digambarkan sebagai county yang sangat diperbaiki, tetapi penyelidikan baru-baru ini telah menemukan bahwa di sini di distrik-distrik yang dahulu begitu terkenal karena laki-laki yang tampan dan prajurit yang gagah, penduduknya telah merosot menjadi ras yang kurus dan kerdil. Di tempat-tempat tersehat, di lereng bukit berhadapan dengan laut, wajah anak-anak mereka begitu tipis dan pucat sebagaimana hanya dapat terjadi dalam atmosfer busuk gang sudut London.\" (Thornton, l.c. hlm. 74, 75.) Mereka sesungguhnya menyerupai 30.000 \"gallant Highlanders\" (orang dataran tinggi yang gagah) yang oleh Glasgow dalam wynds dan closes-nya (gang-gang sempitnya) dibaringkan bersama pelacur dan pencuri."
+  },
+  {
+   "id": "KAP-26.58",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(113) \"Obgleich die Gesundheit der Bevölkrung ein so wichtiges Element des nationalen Kapitals ist, fürchten wir, gestehn zu müssen, daß die Kapitalisten durchaus nicht bei der Hand sind, diesen Schatz zu erhalten und wert zu achten ... Die Rücksicht auf die Gesundheit der Arbeiter wurde den Fabrikanten aufgezwungen.\" (\"Times\", 5. Novbr. 1861.) \"Die Männer des West Riding wurden die Tuchmacher der Menschheit ... die Gesundheit des Arbeitervolks wurde geopfert, und in ein paar Generationen wäre die Race degeneriert, aber eine Reaktion trat ein. Die Stunden der Kinderarbeit wurden beschränkt usw.\" (\"Twenty-second annual report of the Registrar-General\", 1861.)",
+   "indonesian": "(113) \"Sekalipun kesehatan penduduk adalah unsur yang begitu penting dari kapital nasional, kami khawatir harus mengakui bahwa para kapitalis sama sekali tidak siap memelihara dan menghargai harta ini ... Perhatian terhadap kesehatan pekerja dipaksakan kepada para pemilik pabrik.\" (\"Times\", 5 Nov. 1861.) \"Orang-orang West Riding menjadi pembuat kain bagi umat manusia ... kesehatan rakyat pekerja dikorbankan, dan dalam beberapa generasi ras itu akan merosot, tetapi reaksi terjadi. Jam kerja anak dibatasi dan sebagainya.\" (\"Twenty-second annual report of the Registrar-General\", 1861.)"
+  },
+  {
+   "id": "KAP-26.59",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(114) Wir finden daher z.B., daß Anfang 1863 26 Firmen, welche ausgedehnte Töpfereien in Staffordshire besitzen, darunter auch J. Wedgwood und Söhne, in einer Dankschrift \"um gewaltsame Einmischung des Staats\" petitionieren. Die \"Konkurrenz mit andren Kapitalisten\" erlaube ihnen keine \"freiwillige\" Beschränkung der Arbeitszeit der Kinder usw. \"Sosehr wir daher die oben erwähnten Übel beklagen, würde es unmöglich sein, sie durch irgendeine Art Übereinkunft unter den Fabrikanten zu verhindern ... In Anbetracht aller dieser Punkte, sind wir zur Überzeugung gelangt, daß ein Zwangsgesetz nötig ist.\" (\"Children's Emp. Comm., Rep. 1\", 1863, p. 322.)",
+   "indonesian": "(114) Karena itu kita temukan misalnya bahwa pada awal 1863 26 firma yang memiliki pabrik tembikar luas di Staffordshire, di antaranya juga J. Wedgwood dan Putra-putranya, dalam sebuah petisi terima kasih memohon \"campur tangan paksa negara\". \"Persaingan dengan kapitalis lain\" tidak mengizinkan mereka melakukan pembatasan \"sukarela\" atas waktu kerja anak dan sebagainya. \"Sebesar apa pun kami mengeluhkan keburukan-keburukan yang disebut di atas, tidak mungkin mencegahnya melalui persetujuan apa pun di antara para pemilik pabrik ... Dengan mempertimbangkan semua hal ini, kami sampai pada keyakinan bahwa undang-undang paksaan diperlukan.\" (\"Children's Emp. Comm., Rep. 1\", 1863, hlm. 322.)"
+  },
+  {
+   "id": "KAP-26.60",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "Zusatz zu Note 114. Ein viel frappantres Beispiel bot die jüngste Vergangenheit. Die Höhe der Baumwollpreise, in einer Epoche fieberhaften Geschäfts, hatte die Besitzer von Baumwollwebereien in Blackburn veranlaßt, durch gemeinschaftliche Übereinkunft die Arbeitszeit in ihren Fabriken während eines bestimmten Termins abzukürzen. Dieser Termin lief ab ungefähr Ende November (1871). Unterdes benutzten die reichren Fabrikanten, welche Spinnerei mit Weberei verbinden, den durch jene Übereinkunft veranlaßten Ausfall der Produktion dazu, ihr eignes Geschäft auszudehnen und so auf Kosten der kleinen Meister große Profite zu machen. Letztre wandten sich nun in ihrer Not - an die Fabrikarbeiter, riefen sie auf, die Neustundenagitation ernsthaft zu betreiben, und versprachen Geldbeiträge zu diesem Behuf!",
+   "indonesian": "Tambahan untuk catatan 114. Contoh yang jauh lebih mencolok diberikan masa lalu terdekat. Tingginya harga kapas, dalam zaman usaha yang demam, telah mendorong para pemilik pabrik tenun kapas di Blackburn, melalui persetujuan bersama, memperpendek waktu kerja di pabrik mereka selama jangka waktu tertentu. Jangka waktu ini berakhir kira-kira akhir November (1871). Sementara itu para pemilik pabrik yang lebih kaya, yang menggabungkan pemintalan dengan penenunan, memanfaatkan kekurangan produksi yang ditimbulkan persetujuan itu untuk memperluas usaha mereka sendiri dan dengan demikian atas biaya para majikan kecil memperoleh keuntungan besar. Yang terakhir ini dalam kesesakan mereka berpaling — kepada para pekerja pabrik, menyerukan mereka menjalankan agitasi sembilan jam secara sungguh-sungguh, dan menjanjikan sumbangan uang untuk tujuan ini!"
+  },
+  {
+   "id": "KAP-26.61",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(115) Diese Arbeiterstatute, die man gleichzeitig auch in Frankreich, den Niederlanden usw. findet, wurden in England erst 1813 formell aufgehoben, nachdem sie längst von den Produktionsverhältnissen beseitigt waren.",
+   "indonesian": "(115) Statuta pekerja ini, yang pada waktu yang sama juga ditemukan di Prancis, Belanda, dan sebagainya, di Inggris baru secara formal dicabut pada 1813, sesudah lama disingkirkan oleh hubungan-hubungan produksi."
+  },
+  {
+   "id": "KAP-26.62",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(116) \"Kein Kind unter 12 Jahren darf in einem Fabrikbetrieb länger als 10 Stunden täglich beschäftigt werden.\" (\"General Statutes of Massachusetts\", ch. 60, § 3. Die Ordonnanzen wurden erlassen 1836 bis 1858.) \"Arbeit, die in einem Zeitraum von 10 Stunden täglich in allen Baumwoll-, Woll-, Seiden-, Papier-, Glas- und Flachsfabriken oder in eisen- und anderen metallverarbeitenden Betrieben ausgeführt wird, soll als Tagewerk im Sinne des Gesetzes angesehen werden. Es sei ferner gesetzlich festgelegt, daß künftig kein Minderjähriger, der in irgendeiner Fabrik beschäftigt wird, angehalten oder aufgefordert werden darf, mehr als 10 Stunden täglich oder 60 Stunden wöchentlich zu arbeiten; weiter, daß in Zukunft kein Minderjähriger unter 10 Jahren als Arbeiter in einer Fabrik innerhalb des Gebietes dieses Staates beschäftigt werden darf.\" (\"State of New Jersey. An act to limit the hours of labour etc.\", § 1 und 2. Gesetz vom 18. März 1851.) \"Kein Minderjähriger zwischen 12 und 15 Jahren darf in irgendeinem Fabrikbetrieb mehr als täglich 11 Stunden oder vor 5 Uhr morgens oder nach 71/2 Uhr abends beschäftigt werden.\" (\"Revised Statutes of the State of Rhode Island etc.\", ch. 139, § 23, 1st July 1857.)",
+   "indonesian": "(116) \"Tidak seorang anak pun di bawah 12 tahun boleh dipekerjakan dalam perusahaan pabrik lebih lama daripada 10 jam setiap hari.\" (\"General Statutes of Massachusetts\", bab 60, § 3. Ordonansi-ordonansi itu dikeluarkan 1836 sampai 1858.) \"Kerja yang dilakukan dalam jangka waktu 10 jam setiap hari di semua pabrik kapas, wol, sutra, kertas, kaca, dan rami atau dalam perusahaan pengolahan besi dan logam lain harus dipandang sebagai pekerjaan sehari dalam pengertian undang-undang. Ditetapkan lebih lanjut secara hukum bahwa kelak tidak seorang pun di bawah umur yang dipekerjakan di pabrik mana pun boleh ditahan atau diminta bekerja lebih daripada 10 jam setiap hari atau 60 jam seminggu; lebih lanjut, bahwa di masa depan tidak seorang pun di bawah umur di bawah 10 tahun boleh dipekerjakan sebagai pekerja di pabrik mana pun di dalam wilayah negara bagian ini.\" (\"State of New Jersey. An act to limit the hours of labour etc.\", § 1 dan 2. Undang-undang tanggal 18 Maret 1851.) \"Tidak seorang pun di bawah umur antara 12 dan 15 tahun boleh dipekerjakan dalam perusahaan pabrik mana pun lebih daripada 11 jam setiap hari atau sebelum pukul 5 pagi atau sesudah pukul 7 1/2 malam.\" (\"Revised Statutes of the State of Rhode Island etc.\", bab 139, § 23, 1 Juli 1857.)"
+  },
+  {
+   "id": "KAP-26.63",
+   "section": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+   "english": "(117) [J. B. Byles,] \"Sophisms of Free Trade\", 7th edit., Lond, 1850, p. 205. Derselbe Tory gibt übrigens zu: \"Parlamentsakte, die die Arbeitslöhne gegen die Arbeiter zugunsten der Arbeitsanwender regulierten, währten für die lange Periode von 164 Jahren. Die Bevölkrung wuchs. Diese Gesetze wurden nun überflüssig und lästig.\" (l.c.p. 206.)",
+   "indonesian": "(117) [J. B. Byles,] \"Sophisms of Free Trade\", edisi ke-7, Lond., 1850, hlm. 205. Tory yang sama itu selain itu mengakui: \"Akta-akta Parlemen yang mengatur upah kerja melawan pekerja demi keuntungan pengguna kerja berlangsung untuk jangka panjang 164 tahun. Penduduk bertumbuh. Undang-undang ini sekarang menjadi tidak perlu dan menyusahkan.\" (l.c. hlm. 206.)"
+  }
+ ],
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "KAP-26.01",
+  "last_paragraph_id": "KAP-26.63",
+  "sections": [
+   "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik"
+  ]
+ },
+ "reflection_questions": [
+  "Mengapa ungkapan momen adalah unsur keuntungan penting untuk memahami pencurian waktu dalam hari kerja?",
+  "Apa yang ditunjukkan petisi 26 firma Staffordshire tentang batas pembatasan sukarela oleh pemilik pabrik?",
+  "Bagaimana pembaca harus membedakan polemik Marx tentang perbudakan dari perbedaan historis perbudakan Amerika?"
+ ],
+ "rights_status": "Karl Marx wafat 1883 dan Friedrich Engels wafat 1895; teks Jerman Das Kapital Jilid I edisi keempat 1890 suntingan Engels bebas hak cipta di Indonesia. Teks dasar Marx-Engels-Werke Band 23 melalui transkripsi digital invariancetech.info; aparat editor modern (termasuk pengantar dan catatan penyusun edisi modern) tidak disalin, terjemahan Indonesia modern tidak disalin, terjemahan dan syarah tulisan baru proyek langsung dari Jerman. Kolasi cetakan fisik 1890 dan varian 1867 cek terbuka; lima blok sumber terpotong dinyatakan terbuka.",
+ "slug": "das-kapital-unit-26",
+ "source": {
+  "name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+  "url": ""
+ },
+ "source_name": "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, teks Jerman edisi keempat 1890 suntingan Friedrich Engels dalam Marx-Engels-Werke Band 23 (transkripsi digital invariancetech.info)",
+ "source_url": "",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "global_meaning": "Unit catatan kaki ini memperlihatkan fondasi dokumenter Bab 8: Marx tidak hanya berargumen secara teoretis tentang hari kerja, melainkan menumpuk laporan inspektur pabrik, komisi pekerjaan anak, surat kabar, kesaksian dokter, dan undang-undang negara bagian Amerika. Rangkaian (56)-(117) bergerak dari momen keuntungan dan keserakahan pemilik pabrik menuju pemalsuan roti dan bahan makanan, kerja berlebihan di rel, tambang, pabrik kaca dan kertas, sampai pengakuan bahwa pembatasan jam anak memerlukan undang-undang paksaan karena persaingan antar kapitalis menghalangi pembatasan sukarela. Pembaca harus membedakan tiga lapisan: data resmi yang dikutip, penilaian tajam Marx atas data itu, dan bahasa moral zaman Victoria tentang perempuan, anak, agama, dan perbudakan. Nilai unit ini terletak pada keterbukaan sumbernya, sehingga auditor dapat memeriksa setiap rujukan, bukan pada klaim bahwa semua gambaran abad ke-19 otomatis berlaku masa kini.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "Moments are the elements of profit",
+    "heading": "Momen sebagai unsur keuntungan",
+    "explanation": "Ungkapan resmi laporan pabrik ini merangkum logika perpanjangan hari kerja dalam Bab 8: menit yang dicuri dari jeda makan, awal, dan akhir kerja bukan sisa remeh, melainkan unsur keuntungan. Marx menekankan ungkapan itu memperoleh hak kewarganegaraan resmi di pabrik dan laporan, artinya praktik mencuri waktu diakui dalam bahasa administrasi sendiri. Syarah ini penting karena menunjukkan eksploitasi sering bekerja lewat potongan kecil yang tampak teknis, bukan hanya lewat jam kerja yang dinyatakan terbuka."
+   },
+   {
+    "arabic_phrase": "Die Habgier der Fabrikbesitzer",
+    "heading": "Keserakahan pemilik pabrik dan penaklukan Amerika",
+    "explanation": "Kutipan John Wade membandingkan kekejaman pemilik pabrik dalam perburuan keuntungan dengan kekejaman Spanyol dalam penaklukan Amerika dan perburuan emas. Perbandingan itu adalah retorika abad ke-19 yang dikutip Marx, bukan persamaan sejarah yang harus diterima tanpa kritik. Marx sekaligus menilai buku Wade: bagian teoretisnya orisinal untuk zamannya, bagian historisnya plagiat dari Eden. Jadi kutipan dipakai, tetapi otoritas sumbernya tidak diterima membabi buta; auditor perlu mencatat dua gerakan itu sekaligus."
+   },
+   {
+    "arabic_phrase": "baker's stuff",
+    "heading": "Tawas, jelaga, dan pemalsuan komoditas",
+    "explanation": "Catatan tentang tawas dalam roti, jelaga dicampur debu dan pasir, serta daftar Chevallier tentang pemalsuan gula sampai kopi memperluas kritik hari kerja menjadi kritik mutu komoditas. Pembeli miskin dirugikan dua kali: upahnya rendah dan bahan makanannya dipalsukan. Kasus jelaga menunjukkan hukum komersial dapat menyebut barang palsu sebagai sejati, sedangkan pekerja yang mengeluh menanggung biaya perkara. Di sini nilai guna komoditas dikorbankan demi nilai tukar, tema yang mengikat Bab 8 kembali ke analisis komoditas Bab 1."
+   },
+   {
+    "arabic_phrase": "29 Stunden 15 Minuten ununterbrochen",
+    "heading": "Juru api 88 jam 30 menit seminggu",
+    "explanation": "Kesaksian pekerja jalur North Stafford memberi angka konkret: 29 jam 15 menit tanpa putus, total 88 jam 30 menit seminggu, tetapi hanya dibayar 6 hari kerja menurut ukuran 13 jam sehari. Selisih 10 jam 30 menit akhirnya diganti 10 d. sesudah pertengkaran panjang. Contoh ini menunjukkan definisi hari kerja sendiri menjadi medan perebutan: yang dihitung bukan kelelahan tubuh, melainkan satuan pembayaran yang ditetapkan majikan. Bahaya kecelakaan kereta api dengan demikian bukan sekadar kelalaian individu, melainkan akibat perpanjangan kerja tanpa jeda."
+   },
+   {
+    "arabic_phrase": "Der Kern heißt - Sklaverei!",
+    "heading": "Simpati Tory dan inti perbudakan",
+    "explanation": "Catatan (90) membedah kemunafikan pers Tory yang membela pemilik budak Amerika sambil mengecam kerja berlebihan di London, atau sebaliknya mengkhotbahi pemilik budak sambil membiarkan kusir bekerja 16 jam. Marx menyimpulkan gelembung simpati kepada pekerja kota meletus dan intinya bernama perbudakan. Bagian ini harus dibaca kritis: perbandingan kerja upahan dan perbudakan adalah argumen polemis Marx dan surat kabar zamannya, bukan penghapusan perbedaan hukum dan kekerasan perbudakan rasial di Amerika, yang perlu dibedakan riset modern."
+   },
+   {
+    "arabic_phrase": "Britons never, never shall be slaves!",
+    "heading": "Anak pabrik kaca dan lagu kebebasan",
+    "explanation": "Gambaran anak berjalan 15 sampai 20 mil dalam 6 jam, bekerja 14-15 jam, tidur terputus, dan anak 12 tahun bekerja sampai pukul 2 malam lalu tidur 3 jam, ditutup ironi kapital kaca mabuk anggur port menyenandungkan orang Inggris tidak akan menjadi budak. Kontras lagu kebebasan dan tubuh anak yang diboroskan adalah inti syarah Marx: kebebasan formal dapat hidup berdampingan dengan paksaan ekonomi. Angka jarak, jam, dan kesaksian White serta Tremenheere-Tufnell membuat ironi itu berpijak pada laporan resmi, bukan sekadar ejekan."
+   }
+  ],
+  "benefits": [
+   "Melatih pembaca memeriksa klaim besar lewat catatan kaki, laporan resmi, dan angka jam kerja yang dapat diaudit.",
+   "Menunjukkan pemalsuan makanan sebagai kerugian ganda bagi pekerja miskin, bukan sekadar kecurangan dagang biasa.",
+   "Mengajarkan membedakan kutipan sumber, penilaian Marx, dan bahasa moral zaman Victoria dalam satu blok.",
+   "Memberi contoh konkret perebutan definisi hari kerja melalui kasus juru api 88 jam 30 menit.",
+   "Memperlihatkan mengapa pembatasan sukarela gagal ketika persaingan kapitalis menghukum yang membatasi diri.",
+   "Menghubungkan kerja anak, pendidikan yang runtuh, dan kesehatan paru-paru dalam bukti komisi penyelidikan.",
+   "Menyiapkan pembaca memahami undang-undang pabrik berikutnya sebagai hasil tekanan, bukan hadiah kemanusiaan semata."
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini berguna sebagai latihan literasi bukti: jangan berhenti pada slogan tentang kerja keras, periksa siapa mencatat jam, siapa membayar lembur, dan siapa menanggung risiko kecelakaan atau sakit. Kasus juru api, penjahit perempuan, dan anak pabrik kaca mengajarkan bahwa waktu istirahat, makan teratur, cahaya, dan pendidikan adalah kebutuhan tubuh, bukan kemewahan. Pada saat yang sama, jangan memindahkan gambaran 1860-an begitu saja ke tempat kerja masa kini; gunakan pertanyaan pemeriksanya — berapa jam sebenarnya, apakah jeda dibayar, apakah bahan dipalsukan, apakah aturan ditegakkan — lalu cari data modern yang dapat diverifikasi."
+  ],
+  "misconceptions": "Kesalahpahaman pertama ialah menganggap catatan kaki hanya hiasan; dalam Bab 8 catatan justru memuat bukti utama. Kedua, mengira Marx menyamakan begitu saja kerja upahan dengan perbudakan Amerika; teks menunjukkan polemik pers dan kesimpulan retorisnya, yang harus dibedakan dari perbedaan historis perbudakan. Ketiga, membaca bahasa tentang perempuan yang tidak kewanitaan atau anak yang merosot sebagai pandangan yang harus diterima; itu bahasa laporan dan zaman yang dikutip dalam konteks kritis. Keempat, mengira undang-undang pembatasan lahir dari kebaikan pemilik pabrik, padahal petisi Staffordshire sendiri menyatakan persaingan menghalangi pembatasan sukarela sehingga undang-undang paksaan diperlukan.",
+  "references": [
+   "Karl Marx, Das Kapital. Kritik der politischen Ökonomie. Erster Band, edisi ke-4, Hamburg: Otto Meissner, 1890 — edisi teks dasar unit ini, dibaca melalui teks Marx-Engels-Werke Band 23 pada sumber yang dinyatakan.",
+   "Children's Employment Commission, Fourth Report, London, 1865 — laporan komisi yang dikutip berulang dalam catatan (93)-(105) tentang kerja anak, kerja malam, dan pabrik kaca.",
+   "John Wade, History of the Middle and Working Classes, edisi ke-3, London, 1835 — dikutip dan dinilai Marx dalam catatan (64), termasuk tuduhan plagiarisme bagian historisnya."
+  ]
+ },
+ "title_id": "Unit 26 — Bab 8 Hari Kerja, Catatan Kaki (56)–(117): Pemalsuan, Kerja Anak dan Perempuan, dan Awal Perundang-undangan Pabrik",
+ "title_original": "Das Kapital. Kritik der politischen Ökonomie. Erster Band — Unit 26",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Terjemahan Indonesia baru langsung dari teks Jerman edisi keempat 1890 (MEW Band 23); bukan dari terjemahan Inggris Moore/Aveling. Teks Jerman 63 blok diambil verbatim dari berkas sumber unit proyek src-unit26.txt, yang mengikuti MEW 23 pada alamat sumber; field arabic_vocalized adalah field warisan skema dan di sini memuat teks Jerman asli, bukan teks Arab, sedangkan transliteration memuat padanan istilah kunci dan nama per blok. Rentang unit ialah catatan kaki Bab 8 (56)-(117) didahului penggalan sajak penutup catatan sebelumnya; berhenti tengah rangkaian catatan Bab 8. Catatan kaki mengikuti urutan sumber digital proyek dan dikelompokkan terpisah dari titik penandanya dalam teks utama, bukan ditempatkan pada titik penanda itu. Ejaan lama, salah ketik sumber, rumus, tabel, dan pemenggalan kata dipertahankan apa adanya dalam teks Jerman dan tidak dinormalkan diam-diam. Terjemahan Indonesia ditulis baru 1 banding 1 per blok dengan istilah dikunci Ware = komoditas, Gebrauchswert = nilai guna, Tauschwert = nilai tukar, Wertform = bentuk nilai, Äquivalentform = bentuk ekuivalen, Mehrwert = nilai lebih, Arbeitskraft = tenaga kerja, Produktionsmittel = alat produksi. Cek terbuka auditor: kolasi visual penuh terhadap cetakan edisi ke-4 tahun 1890, varian edisi pertama 1867, ketepatan kutipan sekunder dan angka tabel/rumus, serta keputusan normalisasi ejaan.",
+  "John Wade, History of the Middle and Working Classes, edisi ke-3, London 1835, hlm. 114: Dikutip Marx; penilaian plagiarisme dari Eden adalah penilaian Marx dalam catatan yang sama.",
+  "Chevallier tentang pemalsuan komoditas; Rouard de Card, Paris 1856: Daftar jumlah metode pemalsuan mengikuti sumber; judul Prancis dipertahankan apa adanya termasuk ejaan substandes.",
+  "Reynolds' Paper, Januari-Februari 1866, kesaksian pekerja North Stafford: Angka 88 jam 30 menit dan ganti 10 d. mengikuti kesaksian yang dikutip.",
+  "Dr. Richardson, Work and Overwork, Social Science Revier, 18 Juli 1863: Ejaan Revier dipertahankan dari sumber; cek kolasi terbuka.",
+  "Times, 2 Juli 1863; Standard; Thomas Carlyle dalam Macmillan's Magazine, Agustus 1863: Polemik perbudakan dibaca dalam konteks kritis, bukan persamaan historis sederhana.",
+  "Children's Employment Commission, Fourth Report, London 1865: Dialog anak dan sistem malam pabrik kertas/kaca mengikuti laporan yang dikutip.",
+  "Hegel, hlm. 249 menurut rujukan l.c.: Sumber hanya memberi l.c. hlm. 249 tanpa judul karya pada blok ini.",
+  "Petisi 26 firma tembikar Staffordshire, 1863: Alasan undang-undang paksaan dinyatakan oleh para pemilik pabrik sendiri menurut kutipan.",
+  "General Statutes of Massachusetts; undang-undang New Jersey 18 Maret 1851; Revised Statutes of Rhode Island 1 Juli 1857: Batas umur dan jam mengikuti teks undang-undang yang dikutip sumber.",
+  "J. B. Byles, Sophisms of Free Trade, edisi ke-7, London 1850, hlm. 205-206: Pengakuan Tory tentang undang-undang upah 164 tahun mengikuti kutipan."
+ ]
+}
