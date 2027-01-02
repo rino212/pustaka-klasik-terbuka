@@ -1,0 +1,428 @@
+{
+ "author_name": "Lev Semyonovich Vygotsky",
+ "book_id": "myshlenie-i-rech",
+ "book_slug": "myshlenie-i-rech",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital Kartaslov); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. KLASTER PERTAMA, BELUM TAMAT: yang terbit Unit 1–5 (154 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar utuh, Bab Pertama utuh, Bab Kedua §I utuh, dan awal Bab Kedua §II berhenti di tengah §II (seam dinyatakan terbuka); buku aslinya tujuh bab, kelanjutannya menyusul per klaster sesudah audit. Istilah psikologi 1920-an–1930-an seperti autistik, egosentris, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki [2] Unit 3 serta [3] Unit 5 masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+ "division_note": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget: 27 blok Rusia/Indonesia sejajar 1:1 (VYG-4.01–VYG-4.27); klaster pertama Unit 1–5, buku belum tamat (tujuh bab), seam Unit 5 di tengah Bab Kedua §II dinyatakan terbuka.",
+ "done_key": "pkt-myshlenie-i-rech-unit-4-done",
+ "glossary": [
+  {
+   "definition": "egotsentricheskaya mysl' = pikiran egosentris; Piazhe = Piaget; autizm = autisme (istilah historis); igra = permainan; verkhovny zakon = hukum tertinggi",
+   "term": "Blok 1"
+  },
+  {
+   "definition": "sinkretizm = sinkretisme; detskaya logika = logika anak; sny = mimpi; mechty = lamunan",
+   "term": "Blok 2"
+  },
+  {
+   "definition": "psikhoanalitiki = para psikoanalis; simvolizm snovideniy = simbolisme mimpi; Freyd = Freud; sgushchenie = kondensasi; peremeshchenie = pengalihan",
+   "term": "Blok 3"
+  },
+  {
+   "definition": "Larson = Larsson; obobshchenie = generalisasi; promezhutochnye zven'ya = mata rantai perantara",
+   "term": "Blok 4"
+  },
+  {
+   "definition": "sinkretizm = sinkretisme; mekhanizm = mekanisme; promezhutochnoe zveno = mata rantai perantara",
+   "term": "Blok 5"
+  },
+  {
+   "definition": "geneticheskie otnosheniya = hubungan genetis; chisty autizm = autisme murni; razumnoe myshlenie = pikiran yang masuk akal; strukturny = struktural; funktsional'ny = fungsional",
+   "term": "Blok 6"
+  },
+  {
+   "definition": "psikhoanaliz = psikoanalisis; autisticheskaya forma = bentuk autistis; realisticheskoe myshlenie = berpikir realistis; prinuzhdenie = paksaan; sotsial'naya sreda = lingkungan sosial",
+   "term": "Blok 7"
+  },
+  {
+   "definition": "umstvennaya deyatel'nost' = kegiatan mental; logicheskaya deyatel'nost' = kegiatan logis; dokazyvanie = pembuktian; voobrazhenie = imajinasi",
+   "term": "Blok 8"
+  },
+  {
+   "definition": "zapazdyvanie = keterlambatan; potrebnosti = kebutuhan; mirazhnoe voobrazhenie = imajinasi fatamorgana; printsip naslazhdeniya = prinsip kesenangan; printsip real'nosti = prinsip realitas",
+   "term": "Blok 9"
+  },
+  {
+   "definition": "autisticheskoe myshlenie = berpikir autistis; geneticheskaya tochka zreniya = sudut pandang genetis; perekhodnaya stupen' = tahap peralihan",
+   "term": "Blok 10"
+  },
+  {
+   "definition": "proiskhozhdenie = asal-usul; obyom = volume; okhvat = jangkauan; granitsy = batas-batas",
+   "term": "Blok 11"
+  },
+  {
+   "definition": "korni egotsentrizma = akar egosentrisme; asotsial'nost' = sifat asosial; prakticheskaya deyatel'nost' = kegiatan praktis",
+   "term": "Blok 12"
+  },
+  {
+   "definition": "gipotetichesky = hipotetis; zdravy smysl = akal sehat; trudnosti vyrazheniya = kesulitan pengungkapan",
+   "term": "Blok 13"
+  },
+  {
+   "definition": "deyatel'nost' rebenka = kegiatan anak; egoistichna = egoistis; sotsial'ny instinkt = naluri sosial; kritichesky period = masa kritis; logicheskoe razmyshlenie = perenungan logis",
+   "term": "Blok 14"
+  },
+  {
+   "definition": "biologichesky egoizm = egoisme biologis; individual'naya mysl' = pikiran individual; sotsializirovannaya mysl' = pikiran tersosialisasi; realisticheskaya mysl' = pikiran realistis",
+   "term": "Blok 15"
+  },
+  {
+   "definition": "universal'noe znachenie = makna universal; absolyutizirovat' = memutlakkan; vseobshchy = menyeluruh; detskoe povedenie = perilaku anak",
+   "term": "Blok 16"
+  },
+  {
+   "definition": "sfera vliyaniya = ranah pengaruh; sledstviya = akibat-akibat; prichiny = sebab-sebab; asotsial'ny kharakter = sifat asosial",
+   "term": "Blok 17"
+  },
+  {
+   "definition": "sinkretizm detskoy mysli = sinkretisme pikiran anak; pronizyvaet vsyu mysl' = meresapi seluruh pikiran; navyki sotsializirovannoy mysli = kebiasaan pikiran tersosialisasi",
+   "term": "Blok 18"
+  },
+  {
+   "definition": "slovesnoe ponimanie = pemahaman verbal; ponimanie vospriyaty = pemahaman persepsi; kristallizovannye = mengkristal; otvlechennaya mysl' = pikiran abstrak",
+   "term": "Blok 19"
+  },
+  {
+   "definition": "perelom = titik balik; otvlechennoe rassuzhdenie = penalaran abstrak; territoriya detskoy mysli = wilayah pikiran anak",
+   "term": "Blok 20"
+  },
+  {
+   "definition": "kontseptsiya egotsentricheskoy mysli = konsepsi pikiran egosentris; fakticheskie materialy = bahan faktual",
+   "term": "Blok 21"
+  },
+  {
+   "definition": "psikhologicheskaya priroda rebenka = kodrat psikologis anak; nezavisimo ot detskogo opyta = terlepas dari pengalaman anak; zabluzhdenie = kesesatan",
+   "term": "Blok 22"
+  },
+  {
+   "definition": "dikar' = orang liar (istilah historis dalam kutipan); magichesky obryad = upacara magis; zloy dukh = roh jahat; nepronitsaem dlya opyta = tidak tertembus pengalaman; soprotivlyaemost' veshchey = perlawanan benda-benda",
+   "term": "Blok 23"
+  },
+  {
+   "definition": "nepronitsaemost' = ketidaktertembusan; faktory vospitaniya = faktor pendidikan; fotograficheskaya plenka = film fotografi; assimiliruyutsya = diasimilasi; deformiruyutsya = dideformasi; psikhologicheskaya substantsiya = substansi psikologis",
+   "term": "Blok 24"
+  },
+  {
+   "definition": "metodologicheskaya ustanovka = sikap metodologis; sotsial'nye formy myshleniya = bentuk sosial berpikir; deformatsiya = deformasi",
+   "term": "Blok 25"
+  },
+  {
+   "definition": "filosofiya issledovaniya = filsafat penelitian; sotsial'nye i biologicheskie zakonomernosti = hukum sosial dan biologis; priroda detskogo razvitiya = kodrat perkembangan anak",
+   "term": "Blok 26"
+  },
+  {
+   "definition": "kritika po sushchestvu = kritik pada hakikatnya; teoreticheskaya i fakticheskaya sostoyatel'nost' = keteguhan teoretis dan faktual",
+   "term": "Blok 27"
+  }
+ ],
+ "id": "myshlenie-i-rech-unit-4",
+ "id_number": 4,
+ "intro": "Unit 4 melanjutkan Bab 2 Bagian I Myshlenie i rech karya Lev Semyonovich Vygotsky, mulai dari catatan bahwa Piaget senantiasa menekankan segi pikiran egosentris yang mendekatkannya kepada autisme, melalui sinkretisme, hubungan genetis, akar dan jangkauan egosentrisme anak, sampai pengumuman kritik atas keteguhan teoretis dan faktual konsepsi tersebut, dan berhenti tepat sebelum judul Bagian II. Teks Rusia dimuat verbatim per paragraf di field warisan arabic_vocalized, terjemahan Indonesia sejajar satu banding satu adalah tulisan baru, dan transliteration memuat padanan istilah kunci serta nama per blok. Pagar kritis: istilah dikar (orang liar), primitif, dan autisme dalam unit ini adalah istilah historis psikoanalisis, psikiatri, dan antropologi awal abad kedua puluh sebagaimana dikutip Vygotsky dari Piaget dan Freud; istilah-istilah itu dimuat verbatim sebagai bukti teks dan tidak dianjurkan untuk menyebut anak, penyandang autisme, atau masyarakat mana pun pada masa kini. Redaksi mengikuti edisi kelima terpulihkan yang setara cetakan pertama 1934; kolasi dengan cetakan pertama tetap cek terbuka, dan terjemahan Inggris yang masih dilindungi tidak disalin.",
+ "kicker_label": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget",
+ "lessons_for_youth": [
+  "Rumuskan teori lawan sekuat mungkin dari kutipannya sendiri sebelum mengkritiknya, sebagaimana Vygotsky memaparkan Piaget sebelum bagian kritik.",
+  "Perhatikan arah penekanan dalam pencirian ganda: sisi mana yang selalu diberi bobot lebih besar sering menentukan kesimpulan teori.",
+  "Uji klaim batas usia dan jangkauan gejala dengan bukti, dan waspadai label yang diperluas ke seluruh pikiran anak.",
+  "Bedakan istilah historis seperti autisme dan orang liar dalam teks lama dari pengertian klinis dan antropologis masa kini.",
+  "Anak tidak menerima pengaruh orang dewasa seperti film fotografi; ia mengasimilasi dan mengubahnya menurut struktur pikirannya.",
+  "Tanyakan apakah kesimpulan suatu teori sudah diam-diam terkandung dalam definisinya, seperti egosentrisme yang diturunkan dari definisi pikiran individual.",
+  "Bedakan paparan, rekonstruksi, dan kritik ketika membaca karya ilmiah, agar kutipan lawan tidak disangka persetujuan pengarang."
+ ],
+ "meta_description": "Berpikir dan Tuturan (Myshlenie i rech) Lev Semyonovich Vygotsky — Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget. Terjemahan Indonesia baru langsung dari teks Rusia 1934 dengan syarah mendalam; klaster pertama Unit 1–5, buku belum tamat.",
+ "mode_key": "pkt-myshlenie-i-rech-mode",
+ "nav_label": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget",
+ "number": 4,
+ "original_language": {
+  "code": "ru",
+  "label": "Teks Rusia"
+ },
+ "page_slug": "myshlenie-i-rech-unit-4",
+ "paragraphs": [
+  {
+   "english": "Может быть, следует с самого начала заметить, что в этой двойственной характеристике эгоцентрической мысли Пиаже подчеркивает все время моменты, скорее сближающие эгоцентрическую мысль с аутизмом, чем разделяющие их. В одном из заключительных параграфов своей книги он со всей решительностью напоминает ту истину, что «для эгоцентрической мысли игра, в общем, является верховным законом» (1, 401).",
+   "id": "VYG-4.01",
+   "indonesian": "Mungkin perlu dicatat sejak awal bahwa dalam pencirian ganda atas pikiran egosentris ini Piaget senantiasa menekankan segi-segi yang lebih mendekatkan pikiran egosentris kepada autisme daripada yang memisahkan keduanya. Dalam salah satu paragraf penutup bukunya ia dengan penuh ketegasan mengingatkan kebenaran bahwa “bagi pikiran egosentris, permainan, secara umum, adalah hukum tertinggi” (1, 401).",
+   "russian": "Может быть, следует с самого начала заметить, что в этой двойственной характеристике эгоцентрической мысли Пиаже подчеркивает все время моменты, скорее сближающие эгоцентрическую мысль с аутизмом, чем разделяющие их. В одном из заключительных параграфов своей книги он со всей решительностью напоминает ту истину, что «для эгоцентрической мысли игра, в общем, является верховным законом» (1, 401).",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Особенно заметно проявляется это подчеркивание сближающих, а не разделяющих моментов в характеристике одного из основных проявлений эгоцентрической мысли — синкретизма. Пиаже рассматривает синкретизм и другие черты детской логики как прямой результат детского эгоцентризма. Вот что говорит он об этой едва ли не центральной особенности детской логики: «При чтении результатов наших работ можно, пожалуй, подумать, что эгоцентрическая мысль, производящая явления синкретизма, ближе к аутистической мысли и к сновидению, чем к логической мысли. Факты, которые мы только что описали, действительно представляют различные аспекты, роднящие их со сновидением или с мечтами» (1, 173).",
+   "id": "VYG-4.02",
+   "indonesian": "Penekanan pada segi-segi yang mendekatkan, bukan yang memisahkan, ini tampak sangat jelas dalam pencirian salah satu perwujudan utama pikiran egosentris, yaitu sinkretisme. Piaget memandang sinkretisme dan ciri-ciri lain logika anak sebagai hasil langsung dari egosentrisme anak. Inilah yang ia katakan tentang kekhasan logika anak yang hampir merupakan pusatnya ini: “Ketika membaca hasil-hasil pekerjaan kami, orang barangkali dapat mengira bahwa pikiran egosentris, yang menghasilkan gejala-gejala sinkretisme, lebih dekat kepada pikiran autistis dan kepada mimpi daripada kepada pikiran logis. Fakta-fakta yang baru saja kami uraikan sungguh memperlihatkan berbagai aspek yang mengaitkannya dengan mimpi atau dengan lamunan” (1, 173).",
+   "russian": "Особенно заметно проявляется это подчеркивание сближающих, а не разделяющих моментов в характеристике одного из основных проявлений эгоцентрической мысли — синкретизма. Пиаже рассматривает синкретизм и другие черты детской логики как прямой результат детского эгоцентризма. Вот что говорит он об этой едва ли не центральной особенности детской логики: «При чтении результатов наших работ можно, пожалуй, подумать, что эгоцентрическая мысль, производящая явления синкретизма, ближе к аутистической мысли и к сновидению, чем к логической мысли. Факты, которые мы только что описали, действительно представляют различные аспекты, роднящие их со сновидением или с мечтами» (1, 173).",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Однако и здесь Пиаже склонен рассматривать механизм синкретической мысли как посредствующий момент между логической мыслью и тем, что психоаналитики назвали смелым словом — «символизм» сновидений. Фрейд, как известно, показал, что в сновидении действуют две основные функции, управляющие возникновением образов сновидения: сгущение, которое заставляет сливаться несколько различных образов в один, и перемещение, которое переносит с одного предмета на другой принадлежащие первому признаки.",
+   "id": "VYG-4.03",
+   "indonesian": "Namun di sini pun Piaget cenderung memandang mekanisme pikiran sinkretis sebagai segi perantara antara pikiran logis dan apa yang oleh para psikoanalis disebut dengan kata yang berani, “simbolisme” mimpi. Freud, sebagaimana diketahui, menunjukkan bahwa dalam mimpi bekerja dua fungsi utama yang mengatur kemunculan citra-citra mimpi: kondensasi, yang membuat beberapa citra berbeda melebur menjadi satu, dan pengalihan, yang memindahkan ciri-ciri yang dimiliki benda pertama kepada benda lain.",
+   "russian": "Однако и здесь Пиаже склонен рассматривать механизм синкретической мысли как посредствующий момент между логической мыслью и тем, что психоаналитики назвали смелым словом — «символизм» сновидений. Фрейд, как известно, показал, что в сновидении действуют две основные функции, управляющие возникновением образов сновидения: сгущение, которое заставляет сливаться несколько различных образов в один, и перемещение, которое переносит с одного предмета на другой принадлежащие первому признаки.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Пиаже, следуя за Ларсоном, полагает, что «между этими функциями сгущения и перемещения и функциями обобщения (которое является видом сгущения) должны иметься промежуточные звенья. Синкретизм как раз и является самым существенным из этих звеньев» (1, 174). Мы видим, таким образом, что не только эгоцентризм как основа детской логики, но и его главнейшие проявления, как синкретизм, рассматриваются в теории Пиаже как промежуточные переходные формы между логикой сновидения и логикой мышления.",
+   "id": "VYG-4.04",
+   "indonesian": "Piaget, mengikuti Larsson, berpendapat bahwa “di antara fungsi-fungsi kondensasi dan pengalihan ini dan fungsi-fungsi generalisasi (yang merupakan salah satu jenis kondensasi) harus ada mata rantai perantara. Sinkretisme justru merupakan mata rantai yang paling penting di antara mata rantai-mata rantai itu” (1, 174). Dengan demikian kita melihat bahwa bukan hanya egosentrisme sebagai dasar logika anak, melainkan juga perwujudan-perwujudan utamanya, seperti sinkretisme, dipandang dalam teori Piaget sebagai bentuk-bentuk peralihan perantara antara logika mimpi dan logika berpikir.",
+   "russian": "Пиаже, следуя за Ларсоном, полагает, что «между этими функциями сгущения и перемещения и функциями обобщения (которое является видом сгущения) должны иметься промежуточные звенья. Синкретизм как раз и является самым существенным из этих звеньев» (1, 174). Мы видим, таким образом, что не только эгоцентризм как основа детской логики, но и его главнейшие проявления, как синкретизм, рассматриваются в теории Пиаже как промежуточные переходные формы между логикой сновидения и логикой мышления.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "«Синкретизм, — говорит он в другом месте, — по самому своему механизму является промежуточным звеном между аутистической мыслью и логической, как, впрочем, и все другие проявления эгоцентрической мысли». Ради этого последнего сравнения мы и остановились на примере синкретизма. Как видим, то, что Пиаже утверждает в отношении синкретизма, он распространяет и на все прочие особенности, на все другие проявления детской эгоцентрической мысли.",
+   "id": "VYG-4.05",
+   "indonesian": "“Sinkretisme,” katanya di tempat lain, “menurut mekanismenya sendiri merupakan mata rantai perantara antara pikiran autistis dan pikiran logis, sebagaimana pula semua perwujudan lain pikiran egosentris.” Demi perbandingan terakhir inilah kami berhenti pada contoh sinkretisme. Sebagaimana kita lihat, apa yang Piaget tegaskan mengenai sinkretisme ia perluas juga kepada semua kekhasan lain, kepada semua perwujudan lain pikiran egosentris anak.",
+   "russian": "«Синкретизм, — говорит он в другом месте, — по самому своему механизму является промежуточным звеном между аутистической мыслью и логической, как, впрочем, и все другие проявления эгоцентрической мысли». Ради этого последнего сравнения мы и остановились на примере синкретизма. Как видим, то, что Пиаже утверждает в отношении синкретизма, он распространяет и на все прочие особенности, на все другие проявления детской эгоцентрической мысли.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Для выяснения центральной для всей теории Пиаже идеи об эгоцентрическом характере детского мышления остается обрисовать третий и основной момент, именно генетические отношения, в которых стоит эгоцентрическая мысль к логике сновидения, к чистому аутизму, с одной стороны, и к логике разумного мышления — с другой. Мы видели уже, что в структурном и функциональном отношениях эгоцентрическая мысль рассматривается Пиаже как промежуточное соединительное звено между этими двумя крайними ступенями в развитии мышления. Так же точно решает Пиаже вопрос и относительно генетических связей и отношений, объединяющих эти три группы в развитии мышления.",
+   "id": "VYG-4.06",
+   "indonesian": "Untuk menjelaskan gagasan yang menjadi pusat seluruh teori Piaget tentang sifat egosentris pikiran anak, masih tinggal menguraikan segi ketiga dan utama, yaitu hubungan-hubungan genetis yang mengikat pikiran egosentris dengan logika mimpi, dengan autisme murni, di satu pihak, dan dengan logika pikiran yang masuk akal di pihak lain. Kita telah melihat bahwa dalam hubungan struktural dan fungsional pikiran egosentris dipandang Piaget sebagai mata rantai penghubung perantara antara kedua tahap ekstrem perkembangan berpikir ini. Dengan cara yang sama persis Piaget menyelesaikan pula soal hubungan dan kaitan genetis yang menyatukan ketiga kelompok ini dalam perkembangan berpikir.",
+   "russian": "Для выяснения центральной для всей теории Пиаже идеи об эгоцентрическом характере детского мышления остается обрисовать третий и основной момент, именно генетические отношения, в которых стоит эгоцентрическая мысль к логике сновидения, к чистому аутизму, с одной стороны, и к логике разумного мышления — с другой. Мы видели уже, что в структурном и функциональном отношениях эгоцентрическая мысль рассматривается Пиаже как промежуточное соединительное звено между этими двумя крайними ступенями в развитии мышления. Так же точно решает Пиаже вопрос и относительно генетических связей и отношений, объединяющих эти три группы в развитии мышления.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Исходной, основной идеей всей его концепции развития мышления в целом и источником генетического определения детского эгоцентризма является положение, заимствуемое им из теории психоанализа, именно положение о том, что первичной, обусловленной самой психологической природой ребенка формой мышления является аутистическая форма; реалистическое же мышление является поздним продуктом, как бы навязываемым ребенку извне с помощью длительного и систематического принуждения, которое оказывает на него окружающая его социальная среда.",
+   "id": "VYG-4.07",
+   "indonesian": "Gagasan awal dan pokok seluruh konsepsinya tentang perkembangan berpikir secara keseluruhan, sekaligus sumber penentuan genetis egosentrisme anak, adalah dalil yang ia pinjam dari teori psikoanalisis, yaitu dalil bahwa bentuk berpikir yang primer, yang ditentukan oleh kodrat psikologis anak itu sendiri, adalah bentuk autistis; sedangkan berpikir realistis adalah produk yang datang belakangan, seolah-olah dipaksakan kepada anak dari luar dengan bantuan paksaan yang lama dan sistematis yang dilakukan lingkungan sosial di sekitarnya terhadap dirinya.",
+   "russian": "Исходной, основной идеей всей его концепции развития мышления в целом и источником генетического определения детского эгоцентризма является положение, заимствуемое им из теории психоанализа, именно положение о том, что первичной, обусловленной самой психологической природой ребенка формой мышления является аутистическая форма; реалистическое же мышление является поздним продуктом, как бы навязываемым ребенку извне с помощью длительного и систематического принуждения, которое оказывает на него окружающая его социальная среда.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "«Умственная деятельность, — из этого исходит Пиаже, — не является всецело деятельностью логической. Можно быть умным и в то же время не очень логичным». Различные функции ума вовсе не связаны друг с другом необходимо таким образом, чтобы одна не могла встречаться без другой или раньше другой. «Логическая деятельность — это доказывание, это искание истины, нахождение же решения зависит от воображения, но самая нужда, самая потребность в логической деятельности возникает довольно поздно» (1, 372).",
+   "id": "VYG-4.08",
+   "indonesian": "“Kegiatan mental,” dari sinilah Piaget bertolak, “tidaklah sepenuhnya kegiatan logis. Orang dapat cerdas dan pada saat yang sama tidak terlalu logis.” Berbagai fungsi akal sama sekali tidak terikat satu sama lain secara niscaya sedemikian rupa sehingga yang satu tidak dapat dijumpai tanpa yang lain atau sebelum yang lain. “Kegiatan logis adalah pembuktian, adalah pencarian kebenaran, sedangkan penemuan pemecahan bergantung pada imajinasi, tetapi kebutuhan itu sendiri, keperluan itu sendiri akan kegiatan logis, muncul cukup terlambat” (1, 372).",
+   "russian": "«Умственная деятельность, — из этого исходит Пиаже, — не является всецело деятельностью логической. Можно быть умным и в то же время не очень логичным». Различные функции ума вовсе не связаны друг с другом необходимо таким образом, чтобы одна не могла встречаться без другой или раньше другой. «Логическая деятельность — это доказывание, это искание истины, нахождение же решения зависит от воображения, но самая нужда, самая потребность в логической деятельности возникает довольно поздно» (1, 372).",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "«Это запаздывание, — говорит Пиаже, — объясняется двумя причинами: во-первых, мысль идет на службу непосредственному удовлетворению потребностей гораздо раньше, чем принуждает себя искать истину. Наиболее произвольно возникающее мышление — это игра или, по крайней мере, некое миражное воображение, которое позволяет принимать едва родившееся желание за осуществимое. Это наблюдали все авторы, изучавшие детские игры, детские показания и детскую мысль. То же самое с убедительностью повторил и Фрейд, установив, что принцип наслаждения предшествует принципу реальности. А ведь мысль ребенка до 7–8-летнего возраста проникнута тенденциями игры, иначе говоря — до этого возраста чрезвычайно трудно различить выдумку от мысли, принимаемой за правду» (1, 372).",
+   "id": "VYG-4.09",
+   "indonesian": "“Keterlambatan ini,” kata Piaget, “dijelaskan oleh dua sebab: pertama, pikiran mengabdi pada pemuasan langsung kebutuhan-kebutuhan jauh lebih awal daripada ia memaksa dirinya mencari kebenaran. Berpikir yang muncul dengan cara paling sewenang-wenang adalah permainan atau, setidaknya, semacam imajinasi fatamorgana yang memungkinkan keinginan yang baru lahir diterima sebagai sesuatu yang dapat diwujudkan. Hal ini diamati oleh semua pengarang yang mempelajari permainan anak, keterangan anak, dan pikiran anak. Hal yang sama ditegaskan kembali dengan meyakinkan oleh Freud, yang menetapkan bahwa prinsip kesenangan mendahului prinsip realitas. Padahal pikiran anak sampai usia 7–8 tahun diresapi kecenderungan-kecenderungan permainan, dengan kata lain, sampai usia ini sangat sulit membedakan khayalan dari pikiran yang diterima sebagai kebenaran” (1, 372).",
+   "russian": "«Это запаздывание, — говорит Пиаже, — объясняется двумя причинами: во-первых, мысль идет на службу непосредственному удовлетворению потребностей гораздо раньше, чем принуждает себя искать истину. Наиболее произвольно возникающее мышление — это игра или, по крайней мере, некое миражное воображение, которое позволяет принимать едва родившееся желание за осуществимое. Это наблюдали все авторы, изучавшие детские игры, детские показания и детскую мысль. То же самое с убедительностью повторил и Фрейд, установив, что принцип наслаждения предшествует принципу реальности. А ведь мысль ребенка до 7–8-летнего возраста проникнута тенденциями игры, иначе говоря — до этого возраста чрезвычайно трудно различить выдумку от мысли, принимаемой за правду» (1, 372).",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Таким образом, аутистическое мышление представляется с генетической точки зрения ранней, первичной формой мышления, логика возникает относительно поздно, и эгоцентрическая мысль занимает с генетической точки зрения среднее место, образует переходную ступень в развитии мышления от аутизма к логике.",
+   "id": "VYG-4.10",
+   "indonesian": "Dengan demikian, berpikir autistis tampak dari sudut pandang genetis sebagai bentuk berpikir yang awal dan primer, logika muncul relatif terlambat, dan pikiran egosentris menempati dari sudut pandang genetis tempat tengah, membentuk tahap peralihan dalam perkembangan berpikir dari autisme menuju logika.",
+   "russian": "Таким образом, аутистическое мышление представляется с генетической точки зрения ранней, первичной формой мышления, логика возникает относительно поздно, и эгоцентрическая мысль занимает с генетической точки зрения среднее место, образует переходную ступень в развитии мышления от аутизма к логике.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Для того чтобы выяснить во всей полноте эту концепцию эгоцентризма детской мысли, нигде, к сожалению, не сформулированную автором в связном, систематическом виде, но являющуюся определяющим фактором всего его построения, мы должны остановиться еще на одном, последнем моменте, именно на вопросе о происхождении этого эгоцентрического характера детского мышления и на его, если можно так выразиться, объеме или охвате, т. е. на границах, на пределах этого явления в различных сферах детского мышления.",
+   "id": "VYG-4.11",
+   "indonesian": "Untuk menjelaskan secara utuh konsepsi egosentrisme pikiran anak ini, yang sayangnya tidak pernah dirumuskan pengarangnya dalam bentuk yang runtut dan sistematis, tetapi menjadi faktor penentu seluruh bangunannya, kita harus berhenti pada satu segi terakhir lagi, yaitu soal asal-usul sifat egosentris pikiran anak ini dan, kalau boleh dikatakan demikian, volume atau jangkauannya, yakni batas-batas, ujung-ujung gejala ini dalam berbagai ranah pikiran anak.",
+   "russian": "Для того чтобы выяснить во всей полноте эту концепцию эгоцентризма детской мысли, нигде, к сожалению, не сформулированную автором в связном, систематическом виде, но являющуюся определяющим фактором всего его построения, мы должны остановиться еще на одном, последнем моменте, именно на вопросе о происхождении этого эгоцентрического характера детского мышления и на его, если можно так выразиться, объеме или охвате, т. е. на границах, на пределах этого явления в различных сферах детского мышления.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Корни эгоцентризма Пиаже видит в двух обстоятельствах. Во-первых, вслед за психоанализом, в асоциальности ребенка и, во-вторых, в своеобразном характере его практической деятельности.",
+   "id": "VYG-4.12",
+   "indonesian": "Akar egosentrisme dilihat Piaget dalam dua keadaan. Pertama, mengikuti psikoanalisis, dalam sifat asosial anak dan, kedua, dalam sifat khas kegiatan praktisnya.",
+   "russian": "Корни эгоцентризма Пиаже видит в двух обстоятельствах. Во-первых, вслед за психоанализом, в асоциальности ребенка и, во-вторых, в своеобразном характере его практической деятельности.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Пиаже много раз говорит, что его основное положение относительно срединного характера эгоцентрической мысли является гипотетическим. Но эта гипотеза так явно близка к здравому смыслу, представляется столь очевидной, что факт детского эгоцентризма представляется ему едва ли оспоримым. Весь вопрос, которому посвящена теоретическая часть этой книги, заключается в том, чтобы определить, эгоцентризм ли влечет за собой те трудности выражения и те логические явления, которые рассматриваются в этой книге, или дело происходит наоборот.",
+   "id": "VYG-4.13",
+   "indonesian": "Piaget berkali-kali mengatakan bahwa dalil pokoknya mengenai sifat tengah pikiran egosentris bersifat hipotetis. Namun hipotesis ini begitu jelas dekat dengan akal sehat, tampak begitu terang, sehingga fakta egosentrisme anak tampak baginya hampir tak dapat dibantah. Seluruh soal yang menjadi pokok bagian teoretis buku ini ialah menentukan apakah egosentrisme yang menimbulkan kesulitan-kesulitan pengungkapan dan gejala-gejala logis yang dibahas dalam buku ini, ataukah halnya terjadi sebaliknya.",
+   "russian": "Пиаже много раз говорит, что его основное положение относительно срединного характера эгоцентрической мысли является гипотетическим. Но эта гипотеза так явно близка к здравому смыслу, представляется столь очевидной, что факт детского эгоцентризма представляется ему едва ли оспоримым. Весь вопрос, которому посвящена теоретическая часть этой книги, заключается в том, чтобы определить, эгоцентризм ли влечет за собой те трудности выражения и те логические явления, которые рассматриваются в этой книге, или дело происходит наоборот.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "«Однако ясно, что с точки зрения генетической необходимо отправляться от деятельности ребенка для того, чтобы объяснить его мысль. А эта деятельность, вне всякого сомнения, эгоцентрична и эгоистична. Социальный инстинкт развивается в ясных формах поздно. Первый критический период в этом отношении следует отнести к 7–8 годам» (1, 377). К этому же возрасту Пиаже относит и приурочивает первый период логического размышления, а также первые усилия, которые делает ребенок, чтобы избегнуть последствий эгоцентризма.",
+   "id": "VYG-4.14",
+   "indonesian": "“Namun jelas bahwa dari sudut pandang genetis orang harus bertolak dari kegiatan anak untuk menjelaskan pikirannya. Dan kegiatan ini, tanpa keraguan apa pun, bersifat egosentris dan egoistis. Naluri sosial berkembang dalam bentuk yang jelas secara terlambat. Masa kritis pertama dalam hubungan ini harus ditempatkan pada usia 7–8 tahun” (1, 377). Pada usia yang sama ini pula Piaget menempatkan dan menanggalkan masa pertama perenungan logis, serta usaha-usaha pertama yang dilakukan anak untuk menghindari akibat-akibat egosentrisme.",
+   "russian": "«Однако ясно, что с точки зрения генетической необходимо отправляться от деятельности ребенка для того, чтобы объяснить его мысль. А эта деятельность, вне всякого сомнения, эгоцентрична и эгоистична. Социальный инстинкт развивается в ясных формах поздно. Первый критический период в этом отношении следует отнести к 7–8 годам» (1, 377). К этому же возрасту Пиаже относит и приурочивает первый период логического размышления, а также первые усилия, которые делает ребенок, чтобы избегнуть последствий эгоцентризма.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "В сущности говоря, эта попытка вывести эгоцентризм из позднего развития социального инстинкта и из биологического эгоизма детской натуры содержится уже в самом определении эгоцентрической мысли, которая рассматривается как индивидуальная мысль в противоположность социализированной мысли, которая для Пиаже совпадает с мыслью разумной, или реалистической.",
+   "id": "VYG-4.15",
+   "indonesian": "Pada hakikatnya, usaha menurunkan egosentrisme dari perkembangan naluri sosial yang terlambat dan dari egoisme biologis kodrat anak ini sudah terkandung dalam definisi pikiran egosentris itu sendiri, yang dipandang sebagai pikiran individual sebagai lawan pikiran tersosialisasi, yang bagi Piaget bertepatan dengan pikiran yang masuk akal, atau realistis.",
+   "russian": "В сущности говоря, эта попытка вывести эгоцентризм из позднего развития социального инстинкта и из биологического эгоизма детской натуры содержится уже в самом определении эгоцентрической мысли, которая рассматривается как индивидуальная мысль в противоположность социализированной мысли, которая для Пиаже совпадает с мыслью разумной, или реалистической.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Что касается второго вопроса относительно объема или охвата сферы влияния этого эгоцентризма, надо сказать, что Пиаже склонен придавать универсальное значение, абсолютизировать это явление, считая его не только основным, первичным, коренным всего детского мышления и поведения, но и всеобщим. Так, мы видели, что все решительно проявления детской логики во всем их богатстве и многообразии Пиаже рассматривает как прямые или отдаленные проявления детского эгоцентризма.",
+   "id": "VYG-4.16",
+   "indonesian": "Adapun soal kedua mengenai volume atau jangkauan ranah pengaruh egosentrisme ini, harus dikatakan bahwa Piaget cenderung memberi makna universal, memutlakkan gejala ini, menganggapnya bukan hanya pokok, primer, dan mendasar bagi seluruh pikiran dan perilaku anak, melainkan juga menyeluruh. Demikianlah kita telah melihat bahwa sungguh semua perwujudan logika anak dalam seluruh kekayaan dan keanekaragamannya dipandang Piaget sebagai perwujudan langsung atau jauh dari egosentrisme anak.",
+   "russian": "Что касается второго вопроса относительно объема или охвата сферы влияния этого эгоцентризма, надо сказать, что Пиаже склонен придавать универсальное значение, абсолютизировать это явление, считая его не только основным, первичным, коренным всего детского мышления и поведения, но и всеобщим. Так, мы видели, что все решительно проявления детской логики во всем их богатстве и многообразии Пиаже рассматривает как прямые или отдаленные проявления детского эгоцентризма.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Но этого мало — влияние эгоцентризма распространяется не только вверх, по линии следствий, вытекающих из этого факта, но и вниз — по линии причин, которые обусловили его возникновение. Пиаже, как уже сказано, эгоцентрический характер мышления ставит в связь с эгоистическим характером деятельности ребенка, а эту последнюю — с асоциальным характером всего развития ребенка до 8-летнего возраста.",
+   "id": "VYG-4.17",
+   "indonesian": "Namun bukan itu saja — pengaruh egosentrisme menyebar tidak hanya ke atas, mengikuti garis akibat-akibat yang mengalir dari fakta ini, tetapi juga ke bawah, mengikuti garis sebab-sebab yang menentukan kemunculannya. Piaget, sebagaimana telah dikatakan, mengaitkan sifat egosentris berpikir dengan sifat egoistis kegiatan anak, dan yang terakhir ini dengan sifat asosial seluruh perkembangan anak sampai usia 8 tahun.",
+   "russian": "Но этого мало — влияние эгоцентризма распространяется не только вверх, по линии следствий, вытекающих из этого факта, но и вниз — по линии причин, которые обусловили его возникновение. Пиаже, как уже сказано, эгоцентрический характер мышления ставит в связь с эгоистическим характером деятельности ребенка, а эту последнюю — с асоциальным характером всего развития ребенка до 8-летнего возраста.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "В отношении отдельных, наиболее центральных проявлений детского эгоцентризма, например в отношении синкретизма детской мысли, Пиаже прямо и недвусмысленно говорит, что перед нами особенности, отличающие не ту или иную сферу детского мышления, но определяющие собой все мышление ребенка в целом. «Синкретизм, — говорит он, — пронизывает, таким образом, всю мысль ребенка» (1, 390). «Детский эгоцентризм, — говорит он в другом месте, — представляется нам значительным до возраста 7–8 лет, когда начинают устанавливаться навыки социализированной мысли.",
+   "id": "VYG-4.18",
+   "indonesian": "Mengenai perwujudan-perwujudan tersendiri yang paling sentral dari egosentrisme anak, misalnya mengenai sinkretisme pikiran anak, Piaget dengan langsung dan tanpa keraguan mengatakan bahwa di hadapan kita ada kekhasan-kekhasan yang tidak membedakan ranah pikiran anak yang satu atau yang lain, melainkan menentukan seluruh pikiran anak secara keseluruhan. “Sinkretisme,” katanya, “dengan demikian meresapi seluruh pikiran anak” (1, 390). “Egosentrisme anak,” katanya di tempat lain, “tampak bagi kami berarti sampai usia 7–8 tahun, ketika kebiasaan-kebiasaan pikiran tersosialisasi mulai terbentuk.",
+   "russian": "В отношении отдельных, наиболее центральных проявлений детского эгоцентризма, например в отношении синкретизма детской мысли, Пиаже прямо и недвусмысленно говорит, что перед нами особенности, отличающие не ту или иную сферу детского мышления, но определяющие собой все мышление ребенка в целом. «Синкретизм, — говорит он, — пронизывает, таким образом, всю мысль ребенка» (1, 390). «Детский эгоцентризм, — говорит он в другом месте, — представляется нам значительным до возраста 7–8 лет, когда начинают устанавливаться навыки социализированной мысли.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Но до 7 ½ лет следствия эгоцентризма, и в частности синкретизм, пронизывают всю мысль ребенка, как чисто словесную (словесное понимание), так и направленную на непосредственное наблюдение (понимание восприятий). После 7–8 лет эти черты эгоцентризма не исчезают мгновенно, но остаются кристаллизованными в наиболее отвлеченной части мысли, которою наиболее трудно оперировать, а именно в плане чисто словесной мысли» (1, 153).",
+   "id": "VYG-4.19",
+   "indonesian": "Namun sampai usia 7½ tahun akibat-akibat egosentrisme, dan khususnya sinkretisme, meresapi seluruh pikiran anak, baik yang murni verbal (pemahaman verbal) maupun yang diarahkan pada pengamatan langsung (pemahaman persepsi). Sesudah usia 7–8 tahun ciri-ciri egosentrisme ini tidak lenyap seketika, melainkan tetap mengkristal dalam bagian pikiran yang paling abstrak, yang paling sulit dioperasikan, yaitu dalam bidang pikiran murni verbal” (1, 153).",
+   "russian": "Но до 7 ½ лет следствия эгоцентризма, и в частности синкретизм, пронизывают всю мысль ребенка, как чисто словесную (словесное понимание), так и направленную на непосредственное наблюдение (понимание восприятий). После 7–8 лет эти черты эгоцентризма не исчезают мгновенно, но остаются кристаллизованными в наиболее отвлеченной части мысли, которою наиболее трудно оперировать, а именно в плане чисто словесной мысли» (1, 153).",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Последнее не оставляет сомнений в том, что сфера влияния эгоцентризма, по Пиаже, до 8 лет совпадает непосредственно со всей областью детского мышления и восприятия в целом. Своеобразие того перелома, который проделывает развитие детского мышления после 8 лет, заключается как раз в том, что этот эгоцентрический характер мысли сохраняется лишь в известной части детского мышления, лишь в сфере отвлеченного рассуждения. Между 8 и 12 годами влияние эгоцентризма ограничено одной сферой мысли, одним ее участком. До 8 лет оно безгранично и занимает всю территорию детской мысли в целом.",
+   "id": "VYG-4.20",
+   "indonesian": "Hal terakhir ini tidak menyisakan keraguan bahwa ranah pengaruh egosentrisme, menurut Piaget, sampai usia 8 tahun bertepatan langsung dengan seluruh wilayah pikiran dan persepsi anak secara keseluruhan. Kekhasan titik balik perkembangan pikiran anak sesudah usia 8 tahun justru terletak pada kenyataan bahwa sifat egosentris pikiran ini hanya bertahan dalam sebagian tertentu pikiran anak, hanya dalam ranah penalaran abstrak. Antara usia 8 dan 12 tahun pengaruh egosentrisme terbatas pada satu ranah pikiran, satu petaknya. Sampai usia 8 tahun pengaruh itu tanpa batas dan menempati seluruh wilayah pikiran anak secara keseluruhan.",
+   "russian": "Последнее не оставляет сомнений в том, что сфера влияния эгоцентризма, по Пиаже, до 8 лет совпадает непосредственно со всей областью детского мышления и восприятия в целом. Своеобразие того перелома, который проделывает развитие детского мышления после 8 лет, заключается как раз в том, что этот эгоцентрический характер мысли сохраняется лишь в известной части детского мышления, лишь в сфере отвлеченного рассуждения. Между 8 и 12 годами влияние эгоцентризма ограничено одной сферой мысли, одним ее участком. До 8 лет оно безгранично и занимает всю территорию детской мысли в целом.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Таковы в общих чертах основные моменты, характеризующие концепцию эгоцентрической мысли в теории Пиаже, концепцию, как уже сказано, имеющую центральное, определяющее значение для всех его исследований, являющуюся ключом к пониманию анализа всех фактических материалов, заключающихся в книге.",
+   "id": "VYG-4.21",
+   "indonesian": "Demikianlah, dalam garis besarnya, segi-segi pokok yang mencirikan konsepsi pikiran egosentris dalam teori Piaget, konsepsi yang, sebagaimana telah dikatakan, mempunyai makna sentral dan menentukan bagi seluruh penelitiannya, menjadi kunci untuk memahami analisis semua bahan faktual yang terkandung dalam buku itu.",
+   "russian": "Таковы в общих чертах основные моменты, характеризующие концепцию эгоцентрической мысли в теории Пиаже, концепцию, как уже сказано, имеющую центральное, определяющее значение для всех его исследований, являющуюся ключом к пониманию анализа всех фактических материалов, заключающихся в книге.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Естественным выводом из этой концепции является положение Пиаже, гласящее, что эгоцентрический характер мысли настолько необходимо внутренне связан с самой психологической природой ребенка, что он проявляется всегда закономерно, неизбежно, устойчиво, независимо от детского опыта. «Даже опыт, — говорит Пиаже, — не в силах вывести из заблуждения настроенные таким образом детские умы; виноваты вещи, дети же — никогда.",
+   "id": "VYG-4.22",
+   "indonesian": "Kesimpulan wajar dari konsepsi ini adalah dalil Piaget yang menyatakan bahwa sifat egosentris pikiran terikat begitu niscaya dan dari dalam dengan kodrat psikologis anak itu sendiri sehingga ia selalu menampakkan diri secara teratur, tak terelakkan, dan menetap, terlepas dari pengalaman anak. “Bahkan pengalaman,” kata Piaget, “tidak mampu mengeluarkan dari kesesatan pikiran-pikiran anak yang tersetel demikian; yang bersalah adalah benda-benda, sedangkan anak-anak tidak pernah.",
+   "russian": "Естественным выводом из этой концепции является положение Пиаже, гласящее, что эгоцентрический характер мысли настолько необходимо внутренне связан с самой психологической природой ребенка, что он проявляется всегда закономерно, неизбежно, устойчиво, независимо от детского опыта. «Даже опыт, — говорит Пиаже, — не в силах вывести из заблуждения настроенные таким образом детские умы; виноваты вещи, дети же — никогда.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Дикарь, призывающий дождь магическим обрядом, объясняет свой неуспех влиянием злого духа. Согласно меткому выражению, он непроницаем для опыта. Опыт разуверяет его лишь в отдельных, весьма специальных технических случаях (земледелие, охота, производство), но этот мимолетный частичный контакт с действительностью нисколько не влияет на общее направление его мысли. И не то же ли бывает у детей и еще с большим основанием, ибо все их материальные нужды предупреждены заботой родителей, так что, пожалуй, только в ручных играх ребенок знакомится с сопротивляемостью вещей?» (1, 372–373).",
+   "id": "VYG-4.23",
+   "indonesian": "Orang liar yang memanggil hujan dengan upacara magis menjelaskan kegagalannya dengan pengaruh roh jahat. Menurut ungkapan yang tepat, ia tidak tertembus oleh pengalaman. Pengalaman hanya menyadarkannya dalam kasus-kasus teknis yang tersendiri dan sangat khusus (pertanian, perburuan, produksi), tetapi sentuhan sesaat yang parsial dengan kenyataan ini sama sekali tidak memengaruhi arah umum pikirannya. Dan bukankah hal yang sama terjadi pada anak-anak, bahkan dengan alasan yang lebih kuat, sebab semua kebutuhan material mereka telah didahului oleh perhatian orang tua, sehingga barangkali hanya dalam permainan tanganlah anak berkenalan dengan perlawanan benda-benda?” (1, 372–373).",
+   "russian": "Дикарь, призывающий дождь магическим обрядом, объясняет свой неуспех влиянием злого духа. Согласно меткому выражению, он непроницаем для опыта. Опыт разуверяет его лишь в отдельных, весьма специальных технических случаях (земледелие, охота, производство), но этот мимолетный частичный контакт с действительностью нисколько не влияет на общее направление его мысли. И не то же ли бывает у детей и еще с большим основанием, ибо все их материальные нужды предупреждены заботой родителей, так что, пожалуй, только в ручных играх ребенок знакомится с сопротивляемостью вещей?» (1, 372–373).",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Эта непроницаемость ребенка для опыта связывается для Пиаже с его основной идеей, заключающейся в том, что «детскую мысль нельзя изолировать от факторов воспитания и от всех тех влияний, которым взрослый подвергает ребенка, но эти влияния не отпечатываются на ребенке, как на фотографической пленке, они ассимилируются, т. е. деформируются живым существом, которое им подвергается, и внедряются в его собственную субстанцию. Вот эту-то психологическую субстанцию ребенка, иначе говоря, эту структуру и функционирование, свойственное детской мысли, мы и старались описать и в известной мере объяснить» (1, 408).",
+   "id": "VYG-4.24",
+   "indonesian": "Ketidaktertembusan anak oleh pengalaman ini dikaitkan Piaget dengan gagasan pokoknya, yaitu bahwa “pikiran anak tidak dapat diisolasi dari faktor-faktor pendidikan dan dari semua pengaruh yang dilakukan orang dewasa terhadap anak, tetapi pengaruh-pengaruh ini tidak tercetak pada anak seperti pada film fotografi; pengaruh-pengaruh itu diasimilasi, yakni dideformasi oleh makhluk hidup yang menerimanya, dan ditanamkan ke dalam substansinya sendiri. Substansi psikologis anak inilah, dengan kata lain struktur dan fungsi yang khas bagi pikiran anak ini, yang kami coba uraikan dan dalam kadar tertentu jelaskan” (1, 408).",
+   "russian": "Эта непроницаемость ребенка для опыта связывается для Пиаже с его основной идеей, заключающейся в том, что «детскую мысль нельзя изолировать от факторов воспитания и от всех тех влияний, которым взрослый подвергает ребенка, но эти влияния не отпечатываются на ребенке, как на фотографической пленке, они ассимилируются, т. е. деформируются живым существом, которое им подвергается, и внедряются в его собственную субстанцию. Вот эту-то психологическую субстанцию ребенка, иначе говоря, эту структуру и функционирование, свойственное детской мысли, мы и старались описать и в известной мере объяснить» (1, 408).",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "В этих словах раскрывается основная методологическая установка всего исследования Пиаже, пытающегося изучить психологическую субстанцию ребенка, которая ассимилирует влияния социальной среды и деформирует их согласно своим собственным законам. Этот эгоцентризм детской мысли и рассматривает Пиаже, коротко говоря, как результат деформации социальных форм мышления, внедряющихся в психологическую субстанцию ребенка, — деформации, совершающейся по законам, по которым живет и развивается эта субстанция.",
+   "id": "VYG-4.25",
+   "indonesian": "Dalam kata-kata ini tersingkap sikap metodologis pokok seluruh penelitian Piaget, yang berusaha mempelajari substansi psikologis anak, yang mengasimilasi pengaruh-pengaruh lingkungan sosial dan mendeformasinya menurut hukum-hukumnya sendiri. Egosentrisme pikiran anak inilah yang dipandang Piaget, singkatnya, sebagai hasil deformasi bentuk-bentuk sosial berpikir yang menanamkan diri ke dalam substansi psikologis anak, yakni deformasi yang berlangsung menurut hukum-hukum yang dengannya substansi itu hidup dan berkembang.",
+   "russian": "В этих словах раскрывается основная методологическая установка всего исследования Пиаже, пытающегося изучить психологическую субстанцию ребенка, которая ассимилирует влияния социальной среды и деформирует их согласно своим собственным законам. Этот эгоцентризм детской мысли и рассматривает Пиаже, коротко говоря, как результат деформации социальных форм мышления, внедряющихся в психологическую субстанцию ребенка, — деформации, совершающейся по законам, по которым живет и развивается эта субстанция.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Мы подошли вплотную, затронув эту последнюю и как бы вскользь брошенную автором формулировку, к вскрытию философии всего исследования Пиаже, к проблеме социальных и биологических закономерностей в психологическом развитии ребенка, к вопросу о природе детского развития в целом.",
+   "id": "VYG-4.26",
+   "indonesian": "Kita telah sampai dengan rapat, dengan menyentuh rumusan terakhir yang seolah dilemparkan sambil lalu oleh pengarang ini, pada penyingkapan filsafat seluruh penelitian Piaget, pada soal hukum-hukum sosial dan biologis dalam perkembangan psikologis anak, pada soal kodrat perkembangan anak secara keseluruhan.",
+   "russian": "Мы подошли вплотную, затронув эту последнюю и как бы вскользь брошенную автором формулировку, к вскрытию философии всего исследования Пиаже, к проблеме социальных и биологических закономерностей в психологическом развитии ребенка, к вопросу о природе детского развития в целом.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  },
+  {
+   "english": "Об этой методологически наиболее сложной стороне дела, остающейся в высшей степени мало раскрытой в изложении автора, мы будем говорить особо и дальше. Нас прежде должны интересовать рассмотрение и критика изложенной концепции детского эгоцентризма по существу, с точки зрения теоретической и фактической состоятельности этой концепции.",
+   "id": "VYG-4.27",
+   "indonesian": "Tentang sisi persoalan yang secara metodologis paling rumit ini, yang tetap sangat sedikit tersingkap dalam paparan pengarang, kami akan berbicara secara khusus dan lebih lanjut. Terlebih dahulu kita harus menaruh perhatian pada pembahasan dan kritik atas konsepsi egosentrisme anak yang telah dipaparkan ini pada hakikatnya, dari sudut pandang keteguhan teoretis dan faktual konsepsi tersebut.",
+   "russian": "Об этой методологически наиболее сложной стороне дела, остающейся в высшей степени мало раскрытой в изложении автора, мы будем говорить особо и дальше. Нас прежде должны интересовать рассмотрение и критика изложенной концепции детского эгоцентризма по существу, с точки зрения теоретической и фактической состоятельности этой концепции.",
+   "section": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  }
+ ],
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital Kartaslov); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. KLASTER PERTAMA, BELUM TAMAT: yang terbit Unit 1–5 (154 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar utuh, Bab Pertama utuh, Bab Kedua §I utuh, dan awal Bab Kedua §II berhenti di tengah §II (seam dinyatakan terbuka); buku aslinya tujuh bab, kelanjutannya menyusul per klaster sesudah audit. Istilah psikologi 1920-an–1930-an seperti autistik, egosentris, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki [2] Unit 3 serta [3] Unit 5 masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "VYG-4.01",
+  "last_paragraph_id": "VYG-4.27",
+  "paragraph_count": 27,
+  "sections": [
+   "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget"
+  ]
+ },
+ "reflection_questions": [
+  "Menurutmu, apakah permainan sungguh hukum tertinggi pikiran anak sampai usia tujuh atau delapan tahun, dan bukti apa dari pengalamanmu yang mendukung atau menggugurkannya?",
+  "Di mana kamu melihat sinkretisme, peleburan kesan yang berbeda menjadi satu keseluruhan kabur, dalam cara anak atau orang dewasa memahami suatu persoalan?",
+  "Apakah pengaruh guru dan orang tua dalam hidupmu tercetak begitu saja, ataukah kamu mengasimilasi dan mendeformasinya menurut caramu sendiri berpikir?"
+ ],
+ "rights_status": "Lev Semyonovich Vygotsky wafat 1934 sehingga Myshlenie i rech (1934) bebas hak cipta di Indonesia sejak 2005 (hidup+70 berakhir 2004). Teks Rusia dimuat dari redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Sotsekgiz 1934; aparat edisi modern tidak disalin. Terjemahan Inggris Hanfmann–Vakar 1962 dan Kozulin 1986 masih dilindungi dan tidak disalin maupun dijadikan dasar; terjemahan Indonesia, padanan istilah, dan syarah adalah tulisan baru langsung dari bahasa Rusia.",
+ "slug": "myshlenie-i-rech-unit-4",
+ "sort_order": 4,
+ "source": {
+  "name": "Kartaslov, Myshlenie i rech (sbornik) Lev Semyonovich Vygotsky, redaksi edisi kelima terpulihkan setara cetakan pertama 1934",
+  "url": "https://kartaslov.ru/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/%D0%9B%D0%B5%D0%B2_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%92%D1%8B%D0%B3%D0%BE%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%9C%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%80%D0%B5%D1%87%D1%8C_%28%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%29"
+ },
+ "source_name": "Kartaslov, Myshlenie i rech (sbornik) Lev Semyonovich Vygotsky, redaksi edisi kelima terpulihkan setara cetakan pertama 1934",
+ "source_url": "https://kartaslov.ru/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/%D0%9B%D0%B5%D0%B2_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%92%D1%8B%D0%B3%D0%BE%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%9C%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%80%D0%B5%D1%87%D1%8C_%28%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%29",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "benefits": [
+   "Pembaca melihat pola teori Piaget secara utuh: setiap gejala logika anak, terutama sinkretisme, ditempatkan sebagai mata rantai perantara antara logika mimpi dan logika berpikir.",
+   "Unit ini memperjelas fondasi genetis Piaget yang dipinjam dari psikoanalisis, yaitu keprimeran bentuk autistis dan kedatangan berpikir realistis yang terlambat melalui paksaan sosial.",
+   "Hubungan sinkretisme dengan kondensasi dan pengalihan Freud serta generalisasi dijelaskan dari kutipan Piaget sendiri, bukan dari ringkasan pihak ketiga.",
+   "Jangkauan egosentrisme menurut Piaget dinyatakan dengan batas usia yang tegas: menyeluruh sampai delapan tahun, lalu mengkristal dalam penalaran abstrak verbal sampai dua belas tahun.",
+   "Metafora film fotografi dan asimilasi menunjukkan bahwa Piaget tidak memandang anak pasif, melainkan mendeformasi pengaruh orang dewasa menurut struktur pikirannya sendiri.",
+   "Pembaca dipersiapkan memahami arah kritik Vygotsky berikutnya, yang akan menilai keteguhan teoretis dan faktual konsepsi egosentrisme sebelum membahas filsafat metodologisnya.",
+   "Istilah historis seperti autisme, orang liar, dan primitif dapat dikenali sebagai bahasa zamannya dalam kutipan, sehingga tidak dicampuradukkan dengan pengertian klinis dan antropologis masa kini."
+  ],
+  "global_meaning": "Unit ini menutup paparan Vygotsky atas konsepsi Piaget tentang egosentrisme anak sebelum kritik dimulai pada bagian II, dan seluruhnya bergerak sebagai rekonstruksi yang setia sekaligus persiapan serangan. Vygotsky menunjukkan bahwa dalam pencirian ganda pikiran egosentris, Piaget terus menekankan segi yang mendekatkannya kepada autisme: permainan adalah hukum tertingginya, sinkretisme adalah mata rantai perantara antara kondensasi mimpi Freud dan generalisasi logis, dan semua ciri logika anak diperluas menjadi perwujudan egosentrisme yang sama. Lalu ia menguraikan segi ketiga dan utama, yakni hubungan genetis: mengikuti psikoanalisis, Piaget menjadikan bentuk autistis sebagai bentuk primer yang ditentukan kodrat psikologis anak, sedangkan berpikir realistis datang belakangan sebagai hasil paksaan sosial yang lama dan sistematis, karena kebutuhan akan kegiatan logis sendiri muncul terlambat sesudah pikiran mengabdi pada pemuasan kebutuhan dan prinsip kesenangan mendahului prinsip realitas. Akar egosentrisme diletakkan pada sifat asosial anak dan sifat egoistis kegiatan praktisnya, dengan masa kritis pada usia tujuh sampai delapan tahun, dan jangkauannya dimutlakkan: sampai usia delapan tahun egosentrisme meresapi seluruh pikiran dan persepsi anak, sesudah itu hanya bertahan mengkristal dalam penalaran abstrak verbal sampai usia dua belas tahun. Akibatnya pikiran anak digambarkan tidak tertembus pengalaman, seperti orang yang memanggil hujan dengan upacara magis dalam kutipan Piaget, karena pengaruh orang dewasa tidak tercetak seperti pada film fotografi melainkan diasimilasi dan dideformasi oleh substansi psikologis anak menurut hukumnya sendiri. Vygotsky menutup dengan menyatakan bahwa di sinilah tersingkap filsafat seluruh penelitian Piaget, yakni soal hukum sosial dan biologis dalam perkembangan anak, tetapi ia menunda pembahasan metodologis itu dan menyatakan kritik berikutnya akan menilai keteguhan teoretis dan faktual konsepsi egosentrisme pada hakikatnya.",
+  "misconceptions": "Kesalahpahaman pertama ialah mengira Vygotsky dalam unit ini sudah menyetujui Piaget; unit ini masih paparan dan rekonstruksi, sedangkan kritik pada hakikatnya baru diumumkan di paragraf terakhir dan dimulai pada bagian II. Kesalahpahaman kedua ialah menyamakan autisme dalam teks ini dengan pengertian klinis masa kini; di sini autisme adalah istilah historis psikoanalisis dan psikiatri awal abad kedua puluh untuk berpikir yang mengabdi pada pemuasan keinginan dan terlepas dari kenyataan, dan kata dikar, orang liar, dalam kutipan Piaget adalah istilah historis yang merendahkan masyarakat yang disebut primitif, dimuat verbatim sebagai bukti teks, bukan istilah yang dianjurkan proyek ini. Kesalahpahaman ketiga ialah menganggap egosentrisme berarti egoisme moral anak; dalam teori Piaget ia adalah sifat struktural pikiran yang belum tersosialisasi dan belum menyadari sudut pandang lain, walaupun Piaget sendiri mengaitkannya dengan kegiatan yang egoistis. Kesalahpahaman keempat ialah membaca batas usia tujuh sampai delapan dan dua belas tahun sebagai hukum perkembangan yang sudah terbukti; dalam unit ini batas itu adalah klaim Piaget yang sedang dipaparkan untuk kemudian dikritik, bukan kesimpulan Vygotsky.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "для эгоцентрической мысли игра, в общем, является верховным законом",
+    "explanation": "Kutipan penutup buku Piaget ini dipilih Vygotsky sebagai bukti arah penekanan Piaget. Walaupun pikiran egosentris secara definisi adalah bentuk perantara yang sudah berusaha menyesuaikan diri dengan kenyataan, hukum tertingginya tetap permainan, bukan kebenaran. Dengan menempatkan kalimat ini di awal unit, Vygotsky memberi pembaca kunci baca: setiap kali Piaget menyebut dua sisi, sisi autistis hampir selalu diberi bobot lebih besar. Persiapan kritiknya juga terasa, sebab jika permainan adalah hukum tertinggi, maka pertanyaan berikutnya ialah apakah kegiatan anak yang nyata sungguh dapat dijelaskan dari permainan dan pemuasan keinginan, ataukah sejak awal anak berhadapan dengan benda dan orang lain yang menuntut penyesuaian praktis.",
+    "heading": "Kutipan penutup buku Piaget ini dipilih Vygotsky sebagai bukti arah penekanan Piaget.…"
+   },
+   {
+    "arabic_phrase": "Синкретизм как раз и является самым существенным из этих звеньев",
+    "explanation": "Sinkretisme, kecenderungan anak meleburkan kesan-kesan yang berbeda menjadi satu keseluruhan yang kabur, ditempatkan Piaget mengikuti Larsson sebagai mata rantai terpenting antara kondensasi dan pengalihan dalam mimpi Freud dan generalisasi dalam logika. Generalisasi sendiri disebut jenis kondensasi, sehingga jarak antara mimpi dan konsep dijembatani oleh satu mekanisme yang sama. Vygotsky menekankan bahwa bukan hanya egosentrisme sebagai dasar, melainkan juga perwujudan utamanya, dipandang sebagai bentuk peralihan antara logika mimpi dan logika berpikir. Di sini tampak pola teori Piaget secara keseluruhan: setiap gejala anak dijelaskan dengan menempatkannya di tengah dua kutub, autisme dan logika, dan pola inilah yang kelak diuji Vygotsky secara teoretis dan faktual.",
+    "heading": "Sinkretisme, kecenderungan anak meleburkan kesan-kesan yang berbeda menjadi satu keseluruhan yang kabur,…"
+   },
+   {
+    "arabic_phrase": "первичной, обусловленной самой психологической природой ребенка формой мышления является аутистическая форма",
+    "explanation": "Kalimat ini merumuskan dalil genetis yang dipinjam Piaget dari psikoanalisis dan menjadi sumber seluruh penentuan egosentrisme anak. Bentuk autistis bersifat primer karena ditentukan kodrat psikologis anak itu sendiri, sedangkan berpikir realistis adalah produk terlambat yang seolah dipaksakan dari luar melalui paksaan sosial yang lama dan sistematis. Susunan ini menentukan arah perkembangan sebelum bukti dibahas: yang sosial datang sebagai tekanan terhadap yang individual, bukan sebagai sumber asal perkembangan. Vygotsky menyorotinya karena di sinilah letak pertaruhan terbesar bab ini; jika urutan genetis ini keliru, maka kedudukan tengah pikiran egosentris ikut goyah, dan kritik pada bagian berikutnya memang dimulai dari soal keprimeran autisme.",
+    "heading": "Kalimat ini merumuskan dalil genetis yang dipinjam Piaget dari psikoanalisis dan menjadi…"
+   },
+   {
+    "arabic_phrase": "принцип наслаждения предшествует принципу реальности",
+    "explanation": "Dalil Freud ini dipakai Piaget untuk menjelaskan keterlambatan logika: pikiran lebih dahulu mengabdi pada pemuasan langsung kebutuhan, dan imajinasi fatamorgana permainan membuat keinginan yang baru lahir terasa dapat diwujudkan, sehingga sampai usia tujuh atau delapan tahun khayalan sulit dibedakan dari pikiran yang diterima sebagai kebenaran. Vygotsky mengutipnya utuh agar pembaca melihat bahwa urutan prinsip kesenangan sebelum prinsip realitas bukan hiasan, melainkan fondasi penjelasan Piaget tentang mengapa kebutuhan akan pembuktian dan pencarian kebenaran muncul terlambat. Pembaca masa kini perlu membaca istilah autisme dan kesenangan di sini sebagai istilah historis psikoanalisis awal abad kedua puluh, bukan diagnosis klinis masa kini.",
+    "heading": "Dalil Freud ini dipakai Piaget untuk menjelaskan keterlambatan logika: pikiran lebih dahulu…"
+   },
+   {
+    "arabic_phrase": "Социальный инстинкт развивается в ясных формах поздно",
+    "explanation": "Akar egosentrisme menurut Piaget ada dua, sifat asosial anak mengikuti psikoanalisis dan sifat khas kegiatan praktisnya, dan kutipan ini menegaskan akar pertama: kegiatan anak bersifat egosentris dan egoistis, naluri sosial baru berkembang jelas secara terlambat, dan masa kritisnya jatuh pada usia tujuh sampai delapan tahun, bersamaan dengan masa pertama perenungan logis. Vygotsky menunjukkan bahwa penurunan ini sebenarnya sudah terkandung dalam definisi pikiran egosentris sebagai pikiran individual lawan pikiran tersosialisasi yang bertepatan dengan pikiran realistis. Dengan kata lain, kesimpulan sebagian sudah dimasukkan ke dalam definisi, dan ketegangan antara definisi dan bukti inilah yang disiapkan untuk dikritik.",
+    "heading": "Akar egosentrisme menurut Piaget ada dua, sifat asosial anak mengikuti psikoanalisis dan…"
+   },
+   {
+    "arabic_phrase": "они ассимилируются, т. е. деформируются живым существом, которое им подвергается",
+    "explanation": "Metafora film fotografi menolak gambaran pasif bahwa pengaruh orang dewasa tercetak begitu saja pada anak; pengaruh itu diasimilasi, yakni dideformasi oleh makhluk hidup yang menerimanya dan ditanamkan ke dalam substansi psikologisnya sendiri. Vygotsky membaca kalimat ini sebagai sikap metodologis pokok Piaget: yang diteliti adalah substansi psikologis anak yang mengasimilasi lingkungan sosial menurut hukumnya sendiri, sehingga egosentrisme adalah hasil deformasi bentuk sosial berpikir. Dari rumusan yang dilempar sambil lalu ini Vygotsky menarik soal terbesar, yakni hubungan hukum sosial dan biologis dalam perkembangan anak, tetapi ia menundanya dan mendahulukan kritik atas keteguhan teoretis dan faktual konsepsi egosentrisme.",
+    "heading": "Metafora film fotografi menolak gambaran pasif bahwa pengaruh orang dewasa tercetak begitu…"
+   }
+  ],
+  "references": [
+   "Lev Semyonovich Vygotsky, Мышление и речь (Myshlenie i rech), cetakan pertama (1934)",
+   "Jean Piaget, Le langage et la pensée chez l'enfant (1923)",
+   "Jean Piaget, Le jugement et le raisonnement chez l'enfant (1924)",
+   "Sigmund Freud, Formulierungen über die zwei Prinzipien des psychischen Geschehens (1911)"
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, unit ini adalah latihan membedakan rekonstruksi yang adil dari persetujuan. Vygotsky mengutip Piaget panjang lebar, mengakui kedekatan hipotesisnya dengan akal sehat, dan baru sesudah itu menyatakan akan mengkritik keteguhan teoretis dan faktualnya. Sikap ini dapat dipakai ketika membaca teori perkembangan, psikologi anak, atau klaim tentang cara berpikir generasi tertentu di media sosial: rumuskan dulu dalil lawannya sekuat mungkin, catat batas usia dan jangkauan yang diklaim, lalu tanyakan bukti apa yang akan menggugurkannya. Perhatikan juga godaan memutlakkan satu gejala, sebagaimana Piaget menurut Vygotsky memperluas egosentrisme ke seluruh pikiran anak sampai usia delapan tahun; dalam belajar dan mengajar, label yang terlalu menyeluruh mudah menutupi perbedaan antar anak, antar tugas, dan antar lingkungan. Terakhir, bacalah istilah lama secara historis dan jangan memakainya untuk memberi cap kepada anak atau kelompok masa kini."
+  ]
+ },
+ "title_id": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget",
+ "title_original": "Глава вторая, §I (продолжение): генетические корни и объём детского эгоцентризма у Пиаже",
+ "toc_label": "Unit 4 — Bab 2, Bagian I (lanjutan): Akar Genetis dan Jangkauan Egosentrisme Anak menurut Piaget",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Teks Rusia diambil verbatim per paragraf dari sumber Kartaslov baris 550 sampai 671, mulai 'Может быть, следует с самого начала заметить...' sampai '...теоретической и фактической состоятельности этой концепции.', berhenti sebelum judul Bagian II, dan dimuat di field warisan arabic_vocalized karena skema proyek; transliteration memuat padanan istilah kunci dan nama per blok, bukan transliterasi penuh. Redaksi adalah edisi kelima terpulihkan yang setara cetakan pertama 1934; kolasi dengan cetakan pertama 1934 tetap cek terbuka, dan terjemahan Inggris yang masih dilindungi tidak dibuka untuk disalin. Bacaan ragu: pada paragraf pengaruh egosentrisme sumber terbaca 'распространяется только вверх ... и вниз' tanpa kata 'не' dan 'но' yang lazim diharapkan; teks dipertahankan verbatim dan terjemahan mengikuti bunyinya, perlu kolasi cetakan pertama. Kata Rusia terkirim dihitung dari berkas final; terjemahan Indonesia, padanan istilah, dan syarah adalah tulisan baru.",
+  "Kutipan Piaget (1, 401), (1, 173), (1, 174), (1, 372), (1, 377), (1, 390), (1, 153), (1, 372–373), dan (1, 408): Kutipan-kutipan Piaget dimuat sebagaimana dikutip Vygotsky dalam redaksi Rusia, dengan nomor rujukan (1, halaman) dipertahankan apa adanya; kolasi dengan teks Prancis Piaget yang dipakai Vygotsky dan kepastian karya sumber rujukan (1) adalah cek terbuka, dan terjemahan Indonesia mengikuti bunyi kutipan Rusia, bukan teks Prancisnya. (status: hati-hati)",
+  "Freud tentang kondensasi, pengalihan, dan prinsip kesenangan mendahului prinsip realitas: Disampaikan Vygotsky dan Piaget sebagai dalil psikoanalisis tanpa rujukan karya dan halaman dalam rentang ini; jangan dianggap kutipan terverifikasi dari teks Freud sebelum kolasi sumber primer. (status: hati-hati)",
+  "Larsson tentang mata rantai perantara sinkretisme: Disebut Piaget sebagai pendahulu gagasan mata rantai perantara antara kondensasi mimpi dan generalisasi, tanpa rujukan karya dalam rentang ini; identitas dan teks Larsson cek terbuka. (status: hati-hati)",
+  "Istilah dikar (orang liar), primitif, dan autisme dalam kutipan: Istilah historis awal abad kedua puluh yang dimuat verbatim sebagai bukti teks; bukan istilah yang dianjurkan untuk masa kini dan tidak boleh dipakai memberi cap kepada anak, penyandang autisme, atau masyarakat mana pun. (status: hati-hati)",
+  "Koreksi audit Ren (negasi): blok 17 transkripsi sumber kehilangan не dan но; bacaan не только вверх … но и вниз terkonfirmasi teks Rusia pembanding dan idiomnya, teks Rusia dan Indonesia diperbaiki agar tidak terbalik. Kolasi cetakan pertama 1934 tetap cek terbuka."
+ ]
+}

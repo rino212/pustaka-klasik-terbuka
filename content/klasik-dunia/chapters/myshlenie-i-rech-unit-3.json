@@ -1,0 +1,637 @@
+{
+ "author_name": "Lev Semyonovich Vygotsky",
+ "book_id": "myshlenie-i-rech",
+ "book_slug": "myshlenie-i-rech",
+ "collection": "Klasik Dunia",
+ "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital Kartaslov); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. KLASTER PERTAMA, BELUM TAMAT: yang terbit Unit 1–5 (154 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar utuh, Bab Pertama utuh, Bab Kedua §I utuh, dan awal Bab Kedua §II berhenti di tengah §II (seam dinyatakan terbuka); buku aslinya tujuh bab, kelanjutannya menyusul per klaster sesudah audit. Istilah psikologi 1920-an–1930-an seperti autistik, egosentris, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki [2] Unit 3 serta [3] Unit 5 masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+ "division_note": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1): 46 blok Rusia/Indonesia sejajar 1:1 (VYG-3.01–VYG-3.46); klaster pertama Unit 1–5, buku belum tamat (tujuh bab), seam Unit 5 di tengah Bab Kedua §II dinyatakan terbuka.",
+ "done_key": "pkt-myshlenie-i-rech-unit-3-done",
+ "glossary": [
+  {
+   "definition": "glava vtoraya = bab kedua; problema rechi i myshleniya rebenka = masalah tuturan dan berpikir anak; Zh. Piaje = J. Piaget; kriticheskoe issledovanie = kajian kritis",
+   "term": "Blok 1"
+  },
+  {
+   "definition": "I = bagian pertama",
+   "term": "Blok 2"
+  },
+  {
+   "definition": "Piaje = Piaget; rechi i myshlenii rebenka = tuturan dan berpikir anak; logike i mirovozzrenii = logika dan pandangan dunia",
+   "term": "Blok 3"
+  },
+  {
+   "definition": "klinicheskogo metoda = metode klinis; detskoy rechi i myshleniya = tuturan dan berpikir anak; detskoy logiki = logika anak",
+   "term": "Blok 4"
+  },
+  {
+   "definition": "primitivnoe myshlenie = berpikir primitif (istilah masa itu); Levi-Bryul = Lévy-Bruhl; autisticheskaya i simvolicheskaya mysl = pikiran autistik dan simbolik; Freyd = Freud; boleznennoye soznanie = kesadaran yang sakit; Blondel = Blondel; [2] = penanda catatan kaki dipertahankan",
+   "term": "Blok 5"
+  },
+  {
+   "definition": "Les fonctions mentales dans les sociétés inférieures = Fungsi-fungsi mental dalam masyarakat-masyarakat yang lebih rendah (judul Prancis); Tolkovanie snovideniy = Penafsiran Mimpi; La conscience morbide = Kesadaran yang sakit (judul Prancis)",
+   "term": "Blok 6"
+  },
+  {
+   "definition": "filosofskikh i psikhologicheskikh tendentsiy = kecenderungan filosofis dan psikologis",
+   "term": "Blok 7"
+  },
+  {
+   "definition": "E. Klapared = E. Claparède; kachestvennuyu = kualitatif; kolichestvennogo poryadka = bersifat kuantitatif; progresse detskogo uma = kemajuan akal anak",
+   "term": "Blok 8"
+  },
+  {
+   "definition": "pozitivnoy kharakteristikoy detskogo uma = pencirian positif akal anak; negativnuyu kharakteristiku = pencirian negatif; abstraktnomu myshleniyu = berpikir abstrak; obrazovaniyu ponyatiy = pembentukan pengertian; umozaklyucheniyu = penarikan kesimpulan",
+   "term": "Blok 9"
+  },
+  {
+   "definition": "to, chto u rebenka est = apa yang dimiliki anak",
+   "term": "Blok 10"
+  },
+  {
+   "definition": "Russo = Rousseau; rebenok vovse ne malenkiy vzroslyy chelovek = anak sama sekali bukan manusia dewasa kecil; ideya razvitiya = gagasan perkembangan",
+   "term": "Blok 11"
+  },
+  {
+   "definition": "krizis = krisis; dvoystvennosti = kedwian; Freyd, Blondel, Levi-Bryul = Freud, Blondel, Lévy-Bruhl; metodologicheskie osnovaniya = fondasi metodologis",
+   "term": "Blok 12"
+  },
+  {
+   "definition": "materialisticheskikh i idealisticheskikh tendentsiy = kecenderungan materialistis dan idealistis",
+   "term": "Blok 13"
+  },
+  {
+   "definition": "Brentano = Brentano; sushchestvuet mnogo psikhologii = terdapat banyak psikologi; edinoy psikhologii = psikologi yang tunggal; faktov i zavisimostey = fakta dan ketergantungan",
+   "term": "Blok 14"
+  },
+  {
+   "definition": "ad hoc = untuk keperluan itu saja; polumetafizicheskie teorii = teori setengah metafisis; donauchnykh predstavleniyakh = gambaran prailmiah",
+   "term": "Blok 15"
+  },
+  {
+   "definition": "chistoy empiriki = empiri murni; obobshcheniy = penggeneralisasian; teorii poznaniya = teori pengetahuan; istorii filosofii = sejarah filsafat",
+   "term": "Blok 16"
+  },
+  {
+   "definition": "Klapared = Claparède; klassifikatsiya materialov = penggolongan bahan; detskuyu psikhologiyu = psikologi anak",
+   "term": "Blok 17"
+  },
+  {
+   "definition": "klinicheskomu metodu = metode klinis; tselostnykh obrazovaniy detskogo myshleniya = bentukan utuh berpikir anak; klinicheskie kartiny = gambaran klinis",
+   "term": "Blok 18"
+  },
+  {
+   "definition": "grammatiki i logiki v detskoy rechi = tata bahasa dan logika dalam tuturan anak; detskoy introspektsii = introspeksi anak; logicheskikh operatsiy = operasi logis; verbalnoy mysli = pikiran verbal",
+   "term": "Blok 19"
+  },
+  {
+   "definition": "dvoystvennosti = kedwian; teorii = teori; sudba = takdir",
+   "term": "Blok 20"
+  },
+  {
+   "definition": "eksperiment = eksperimen; gipotezami = hipotesis; kto rassmatrivaet fakty = siapa meninjau fakta",
+   "term": "Blok 21"
+  },
+  {
+   "definition": "filosofiey = filsafat; filosofiyu fakta = filsafat fakta",
+   "term": "Blok 22"
+  },
+  {
+   "definition": "kriticheskomu rassmotreniyu = peninjauan kritis; obobshchit = menggeneralisasikan; obshchiy koren = akar bersama",
+   "term": "Blok 23"
+  },
+  {
+   "definition": "kritike teorii i metodologicheskoy sistemy = kritik atas teori dan sistem metodologis; metodologiyu issledovaniya = metodologi penelitian",
+   "term": "Blok 24"
+  },
+  {
+   "definition": "kriticheskogo issledovaniya = penelitian kritis; rechi i myshleniya rebenka = tuturan dan berpikir anak",
+   "term": "Blok 25"
+  },
+  {
+   "definition": "sistemy v izlozhenii = sistem dalam pemaparan; chistym izucheniem faktov = kajian murni atas fakta",
+   "term": "Blok 26"
+  },
+  {
+   "definition": "psikhologii rebenka = psikologi anak; pedagogov = para pendidik; analiz faktov vazhnee teorii = analisis fakta lebih penting daripada teori",
+   "term": "Blok 27"
+  },
+  {
+   "definition": "sintez = sintesis; teoriyu ot analiza faktov = teori dari analisis fakta",
+   "term": "Blok 28"
+  },
+  {
+   "definition": "tsentralnoe zveno = mata rantai pusat; kraeugolnye kamni zdaniya = batu penjuru gedung",
+   "term": "Blok 29"
+  },
+  {
+   "definition": "rezume = ringkasan; fakticheskimi rezultatami = hasil faktual; edinstvu = kesatuan",
+   "term": "Blok 30"
+  },
+  {
+   "definition": "obektivnoy svyazi = hubungan objektif; osobennostey detskogo myshleniya = ciri berpikir anak",
+   "term": "Blok 31"
+  },
+  {
+   "definition": "egotsentrizm rechi i myshleniya rebenka = egosentrisme tuturan dan berpikir anak; intellektualnyy realizm = realisme intelektual; sinkretizm = sinkretisme; neponimanie otnosheniy = ketidakpahaman hubungan; trudnost osoznaniya = kesulitan penyadaran; samonablyudeniyu = pengamatan diri",
+   "term": "Blok 32"
+  },
+  {
+   "definition": "bessvyaznoe tseloe = keseluruhan tak berhubungan; svyaznoe tseloe = keseluruhan berhubungan; osobuyu logiku = logikanya sendiri yang khas; analiza faktov = analisis fakta",
+   "term": "Blok 33"
+  },
+  {
+   "definition": "tsentralnoe zveno = mata rantai pusat; egotsentrizme detskogo myshleniya = egosentrisme berpikir anak; osnovnoy nerv = saraf pokok; kraeugolnyy kamen = batu penjuru",
+   "term": "Blok 34"
+  },
+  {
+   "definition": "svesti k egotsentrizmu = menghimpun kepada egosentrisme; detskoy logiki = logika anak; kompleks = kompleks",
+   "term": "Blok 35"
+  },
+  {
+   "definition": "sinkretizma = sinkretisme; pryamym rezultatom detskogo egotsentrizma = hasil langsung egosentrisme anak",
+   "term": "Blok 36"
+  },
+  {
+   "definition": "egotsentricheskuyu mysl = pikiran egosentris; perekhodnuyu, promezhutochnuyu formu = bentuk peralihan, antara; geneticheskoy, funktsionalnoy i strukturnoy = genetis, fungsional, dan struktural; autisticheskoy myslyu = pikiran autistik; napravlennym razumnym myshleniem = berpikir rasional terarah",
+   "term": "Blok 37"
+  },
+  {
+   "definition": "Bleyler = Bleuler; autisticheskoy myslyu = pikiran autistik; psikhoanaliza = psikoanalisis; mysl napravlennaya = pikiran terarah; soznatelna = sadar; razumna = rasional",
+   "term": "Blok 38"
+  },
+  {
+   "definition": "autisticheskaya mysl podsoznatelna = pikiran autistik bawah sadar; voobrazhaemuyu deystvitelnost = kenyataan khayali; deystvitelnost snovideniya = kenyataan mimpi; udovletvoreniyu zhelaniya = pemuasan keinginan; simvolov i mifov = simbol dan mitos",
+   "term": "Blok 39"
+  },
+  {
+   "definition": "sotsialna = sosial; zakonam opyta i chistoy logiki = hukum pengalaman dan logika murni; individualna = individual",
+   "term": "Blok 40"
+  },
+  {
+   "definition": "soobshchaemosti = keterkomunikasian; logikoy autizma i logikoy razuma = logika autisme dan logika akal; myslyu egotsentricheskoy = pikiran egosentris; prisposobitsya k deystvitelnosti = menyesuaikan diri dengan kenyataan",
+   "term": "Blok 41"
+  },
+  {
+   "definition": "po svoey strukture = menurut strukturnya; promezhutochnoe mesto = tempat antara; napravlennym ponimaniem = pemahaman terarah",
+   "term": "Blok 42"
+  },
+  {
+   "definition": "struktura i funktsiya = struktur dan fungsi; geneticheskom ryadu = deret genetis; prisposoblenii k deystvitelnosti = penyesuaian dengan kenyataan; udovletvorenii sobstvennykh potrebnostey = pemuasan kebutuhan sendiri",
+   "term": "Blok 43"
+  },
+  {
+   "definition": "funktsionalnye momenty = momen fungsional; realnoy myslyu vzroslogo cheloveka = pikiran nyata orang dewasa; logikoy snovideniya, mechty ili grezy = logika mimpi, lamunan, atau angan-angan",
+   "term": "Blok 44"
+  },
+  {
+   "definition": "mysl rebenka egotsentricheskoy = pikiran anak egosentris; autisticheskoy po svoey strukture = autistik menurut strukturnya; umstvennoe prisposoblenie = penyesuaian intelektual",
+   "term": "Blok 45"
+  },
+  {
+   "definition": "funktsionalnoy = fungsional; osnovnuyu gipotezu Piaje = hipotesis pokok Piaget; sredinu mezhdu autizmom = pertengahan antara autisme; sotsializirovannoy myslyu = pikiran tersosialisasi",
+   "term": "Blok 46"
+  }
+ ],
+ "id": "myshlenie-i-rech-unit-3",
+ "id_number": 3,
+ "intro": "Unit 3 memuat awal Bab Kedua, §I, dari Myshlenie i rech karya Lev Semyonovich Vygotsky, mulai judul bab sampai paragraf yang berakhir dengan kutipan Piaget bahwa pikiran anak merupakan pertengahan antara autisme dalam arti kata yang ketat dan pikiran yang tersosialisasi (1, 376). Teks Rusia dimuat verbatim per paragraf di field warisan arabic_vocalized, sedangkan terjemahan Indonesia, padanan istilah dan nama, serta syarah disusun baru sejajar blok demi blok. Penanda catatan [2] sesudah kutipan Piaget (1, 408) dipertahankan apa adanya dan isi catatannya dinyatakan sebagai cek terbuka. Pembaca wajib memakai pagar kritis terhadap istilah masa itu seperti berpikir primitif, pikiran autistik, autisme, kesadaran yang sakit, dan orang dewasa beradab yang normal: istilah-istilah tersebut berasal dari Lévy-Bruhl, psikoanalisis, Bleuler, dan Blondel pada awal abad kedua puluh, mencerminkan asumsi zamannya, dan tidak boleh dipakai sebagai diagnosis, label klinis, atau penilaian atas anak, masyarakat, dan penyandang disabilitas masa kini.",
+ "kicker_label": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)",
+ "lessons_for_youth": [
+  "Belajar membedakan pertanyaan kuantitatif tentang kekurangan anak dari pertanyaan kualitatif tentang karakter berpikirnya sendiri.",
+  "Menghargai metode klinis Piaget sebagai sumber fakta baru tanpa menganggap fakta berbicara sendiri tanpa teori.",
+  "Memahami krisis psikologi menurut Vygotsky: bahan faktual melimpah, fondasi metodologis belum tunggal, teori lahir ad hoc.",
+  "Mengenali egosentrisme sebagai mata rantai pusat yang menghimpun sinkretisme dan ciri logika anak lain dalam teori Piaget.",
+  "Membedakan pikiran terarah yang sadar, rasional, dan sosial dari pikiran autistik yang bawah sadar dan mengejar keinginan.",
+  "Melatih pembacaan kritis terhadap istilah primitif dan autistik masa itu agar tidak dipakai sebagai label bagi manusia masa kini.",
+  "Menyiapkan dasar untuk menilai kritik Vygotsky selanjutnya tentang asal-usul sosial tuturan dan berpikir anak."
+ ],
+ "meta_description": "Berpikir dan Tuturan (Myshlenie i rech) Lev Semyonovich Vygotsky — Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1). Terjemahan Indonesia baru langsung dari teks Rusia 1934 dengan syarah mendalam; klaster pertama Unit 1–5, buku belum tamat.",
+ "mode_key": "pkt-myshlenie-i-rech-mode",
+ "nav_label": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)",
+ "number": 3,
+ "original_language": {
+  "code": "ru",
+  "label": "Teks Rusia"
+ },
+ "page_slug": "myshlenie-i-rech-unit-3",
+ "paragraphs": [
+  {
+   "english": "Глава вторая Проблема речи и мышления ребенка в учении Ж. Пиаже Критическое исследование",
+   "id": "VYG-3.01",
+   "indonesian": "Bab Kedua Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget Kajian Kritis",
+   "russian": "Глава вторая Проблема речи и мышления ребенка в учении Ж. Пиаже Критическое исследование",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "I",
+   "id": "VYG-3.02",
+   "indonesian": "I",
+   "russian": "I",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Исследования Пиаже составили целую эпоху в развитии учения о речи и мышлении ребенка, о его логике и мировоззрении. Они отмечены историческим значением.",
+   "id": "VYG-3.03",
+   "indonesian": "Penelitian-penelitian Piaget merupakan satu zaman utuh dalam perkembangan ajaran tentang tuturan dan berpikir anak, tentang logika dan pandangan dunianya. Penelitian-penelitian itu ditandai oleh arti historis.",
+   "russian": "Исследования Пиаже составили целую эпоху в развитии учения о речи и мышлении ребенка, о его логике и мировоззрении. Они отмечены историческим значением.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Пиаже впервые с помощью разработанного и введенного им в науку клинического метода исследования детской речи и мышления с необычайной смелостью, глубиной и широтой охвата подверг систематическому исследованию особенности детской логики в совершенно новом разрезе. Сам Пиаже, заканчивая второй том своих работ, точно и ясно, путем простого сравнения отмечает значение сделанного им поворота в изучении старых проблем.",
+   "id": "VYG-3.04",
+   "indonesian": "Piaget untuk pertama kalinya, dengan metode klinis penelitian tuturan dan berpikir anak yang ia kembangkan dan masukkan ke dalam ilmu, dengan keberanian, kedalaman, dan keluasan cakupan yang luar biasa, mengkaji secara sistematis ciri-ciri logika anak dalam potongan yang sama sekali baru. Piaget sendiri, ketika mengakhiri jilid kedua karya-karyanya, dengan tepat dan jelas, melalui perbandingan sederhana, menandai arti perputaran yang ia lakukan dalam mempelajari masalah-masalah lama.",
+   "russian": "Пиаже впервые с помощью разработанного и введенного им в науку клинического метода исследования детской речи и мышления с необычайной смелостью, глубиной и широтой охвата подверг систематическому исследованию особенности детской логики в совершенно новом разрезе. Сам Пиаже, заканчивая второй том своих работ, точно и ясно, путем простого сравнения отмечает значение сделанного им поворота в изучении старых проблем.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "«Мы полагаем, — говорит он, — что настанет день, когда мысль ребенка по отношению к мысли нормального цивилизованного взрослого будет помещена в ту же плоскость, в какой находится “примитивное мышление”, охарактеризованное Леви-Брюлем, или аутистическая и символическая мысль, описанная Фрейдом и его учениками, или “болезненное сознание”, если только это понятие, введенное Блонделем, не сольется в один прекрасный день с предыдущим понятием» (1, 408)[2].",
+   "id": "VYG-3.05",
+   "indonesian": "“Kami berpendapat,” katanya, “bahwa akan tiba hari ketika pikiran anak, dalam hubungannya dengan pikiran orang dewasa beradab yang normal, akan ditempatkan pada bidang yang sama dengan tempat ‘berpikir primitif’ yang dicirikan Lévy-Bruhl, atau pikiran autistik dan simbolik yang digambarkan Freud dan murid-muridnya, atau ‘kesadaran yang sakit’, jika saja pengertian yang dimasukkan Blondel ini tidak pada suatu hari yang indah melebur dengan pengertian sebelumnya” (1, 408)[2].",
+   "russian": "«Мы полагаем, — говорит он, — что настанет день, когда мысль ребенка по отношению к мысли нормального цивилизованного взрослого будет помещена в ту же плоскость, в какой находится “примитивное мышление”, охарактеризованное Леви-Брюлем, или аутистическая и символическая мысль, описанная Фрейдом и его учениками, или “болезненное сознание”, если только это понятие, введенное Блонделем, не сольется в один прекрасный день с предыдущим понятием» (1, 408)[2].",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Действительно, появление его первых работ по историческому значению этого факта для дальнейшего развития психологической мысли должно быть по справедливости сопоставлено и сравнено с датами выхода в свет «Les fonctions mentales dans les sociétés inférieures» Леви-Брюля, «Толкования сновидений» Фрейда или «La conscience morbide» Блонделя.",
+   "id": "VYG-3.06",
+   "indonesian": "Memang, kemunculan karya-karya pertamanya, menurut arti historis fakta ini bagi perkembangan selanjutnya pikiran psikologis, patut secara adil disejajarkan dan dibandingkan dengan tanggal terbitnya «Les fonctions mentales dans les sociétés inférieures» karya Lévy-Bruhl, «Penafsiran Mimpi» karya Freud, atau «La conscience morbide» karya Blondel.",
+   "russian": "Действительно, появление его первых работ по историческому значению этого факта для дальнейшего развития психологической мысли должно быть по справедливости сопоставлено и сравнено с датами выхода в свет «Les fonctions mentales dans les sociétés inférieures» Леви-Брюля, «Толкования сновидений» Фрейда или «La conscience morbide» Блонделя.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Больше того, между этими явлениями в различнейших областях научной психологии есть не только внешнее сходство, определяемое уровнем их исторического значения, но глубокое, кровное, внутреннее родство — связь по самой сути заключенных и воплощенных в них философских и психологических тенденций. Недаром сам Пиаже в огромной мере опирался в своих исследованиях и построениях на эти три работы и на их авторов.",
+   "id": "VYG-3.07",
+   "indonesian": "Lebih dari itu, di antara gejala-gejala ini dalam bidang-bidang psikologi ilmiah yang paling beragam terdapat bukan hanya kemiripan lahiriah, yang ditentukan oleh tingkat arti historisnya, melainkan kekerabatan batiniah yang dalam dan sedarah — hubungan pada hakikat kecenderungan filosofis dan psikologis yang terkandung dan terwujud di dalamnya. Bukan tanpa alasan Piaget sendiri dalam penelitian dan bangunannya sangat besar bersandar pada ketiga karya ini dan pada pengarangnya.",
+   "russian": "Больше того, между этими явлениями в различнейших областях научной психологии есть не только внешнее сходство, определяемое уровнем их исторического значения, но глубокое, кровное, внутреннее родство — связь по самой сути заключенных и воплощенных в них философских и психологических тенденций. Недаром сам Пиаже в огромной мере опирался в своих исследованиях и построениях на эти три работы и на их авторов.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Мы можем не останавливаться сейчас подробно на выяснении того, в чем именно заключается поворот, сделанный Пиаже в его исследованиях, — поворот, открывший новые пути и новые перспективы в изучении речи и мышления ребенка. Это превосходно сделано в предисловии Э. Клапареда к французскому изданию книги. «В то время, — говорит он, — как из проблемы детского мышления сделали проблему количественного порядка, Пиаже поставил ее как проблему качественную. В то время как в прогрессе детского ума раньше видели результат известного числа сложений и вычитаний (обогащение новыми данными опыта и исключение некоторых ошибок, объяснение чего наука и считала своей задачей), нам теперь показывают, что этот прогресс зависит прежде всего от того, что ум ребенка понемногу меняет самый свой характер» (1, 60).",
+   "id": "VYG-3.08",
+   "indonesian": "Kita tidak perlu sekarang berhenti secara terperinci untuk menjelaskan apa sebenarnya perputaran yang dilakukan Piaget dalam penelitian-penelitiannya — perputaran yang membuka jalan dan perspektif baru dalam mempelajari tuturan dan berpikir anak. Hal itu telah dilakukan dengan sangat baik dalam kata pengantar E. Claparède untuk edisi Prancis buku itu. “Pada waktu,” katanya, “masalah berpikir anak dijadikan masalah yang bersifat kuantitatif, Piaget mengemukakannya sebagai masalah kualitatif. Pada waktu kemajuan akal anak dahulu dilihat sebagai hasil sejumlah penjumlahan dan pengurangan (pengayaan dengan data pengalaman baru dan penyingkiran beberapa kesalahan, yang penjelasannya dianggap ilmu sebagai tugasnya), kini kepada kita ditunjukkan bahwa kemajuan ini bergantung pertama-tama pada kenyataan bahwa akal anak sedikit demi sedikit mengubah karakternya sendiri” (1, 60).",
+   "russian": "Мы можем не останавливаться сейчас подробно на выяснении того, в чем именно заключается поворот, сделанный Пиаже в его исследованиях, — поворот, открывший новые пути и новые перспективы в изучении речи и мышления ребенка. Это превосходно сделано в предисловии Э. Клапареда к французскому изданию книги. «В то время, — говорит он, — как из проблемы детского мышления сделали проблему количественного порядка, Пиаже поставил ее как проблему качественную. В то время как в прогрессе детского ума раньше видели результат известного числа сложений и вычитаний (обогащение новыми данными опыта и исключение некоторых ошибок, объяснение чего наука и считала своей задачей), нам теперь показывают, что этот прогресс зависит прежде всего от того, что ум ребенка понемногу меняет самый свой характер» (1, 60).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Эта новая постановка проблемы детского мышления как качественной проблемы привела Пиаже к тому, что можно было бы назвать в противоположность господствовавшей прежде тенденции позитивной характеристикой детского ума. В то время как в традиционной психологии детское мышление получало обычно негативную характеристику, составлявшуюся из перечня тех изъянов, недостатков, минусов детского мышления, которые отличают его от взрослого мышления, Пиаже попытался раскрыть качественное своеобразие детского мышления с его положительной стороны. Прежде интересовались тем, чего у ребенка нет, чего ему недостает по сравнению со взрослым, и определяли особенности детского мышления тем, что ребенок не способен к абстрактному мышлению, к образованию понятий, к связи суждений, к умозаключению и пр., и пр.",
+   "id": "VYG-3.09",
+   "indonesian": "Perumusan baru masalah berpikir anak sebagai masalah kualitatif ini membawa Piaget kepada apa yang, berlawanan dengan kecenderungan yang berkuasa sebelumnya, dapat disebut pencirian positif akal anak. Pada waktu dalam psikologi tradisional berpikir anak biasanya menerima pencirian negatif, yang tersusun dari daftar cacat, kekurangan, dan minus berpikir anak yang membedakannya dari berpikir orang dewasa, Piaget berusaha membuka kekhasan kualitatif berpikir anak dari sisi positifnya. Dahulu orang tertarik pada apa yang tidak dimiliki anak, apa yang kurang padanya dibandingkan orang dewasa, dan menentukan ciri-ciri berpikir anak dengan kenyataan bahwa anak tidak mampu berpikir abstrak, membentuk pengertian, menghubungkan penilaian, menarik kesimpulan, dan sebagainya, dan sebagainya.",
+   "russian": "Эта новая постановка проблемы детского мышления как качественной проблемы привела Пиаже к тому, что можно было бы назвать в противоположность господствовавшей прежде тенденции позитивной характеристикой детского ума. В то время как в традиционной психологии детское мышление получало обычно негативную характеристику, составлявшуюся из перечня тех изъянов, недостатков, минусов детского мышления, которые отличают его от взрослого мышления, Пиаже попытался раскрыть качественное своеобразие детского мышления с его положительной стороны. Прежде интересовались тем, чего у ребенка нет, чего ему недостает по сравнению со взрослым, и определяли особенности детского мышления тем, что ребенок не способен к абстрактному мышлению, к образованию понятий, к связи суждений, к умозаключению и пр., и пр.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "В новых исследованиях в центр внимания было поставлено то, что у ребенка есть, чем обладает его мышление в качестве отличительных своих особенностей и свойств.",
+   "id": "VYG-3.10",
+   "indonesian": "Dalam penelitian-penelitian baru, yang ditempatkan di pusat perhatian adalah apa yang dimiliki anak, apa yang dimiliki berpikirnya sebagai ciri dan sifat pembedanya.",
+   "russian": "В новых исследованиях в центр внимания было поставлено то, что у ребенка есть, чем обладает его мышление в качестве отличительных своих особенностей и свойств.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "В сущности, то, что сделал Пиаже нового и великого, настолько обыденно и просто, как, впрочем, многие великие вещи, что может быть выражено и охарактеризовано с помощью старого и банального положения, которое приводит сам Пиаже в своей книге со слов Руссо и которое гласит, что ребенок вовсе не маленький взрослый человек и ум его вовсе не маленький ум взрослого. За этой простой истиной, которую в приложении к детскому мышлению раскрыл и обосновал фактами Пиаже, скрывается тоже простая в сущности идея — идея развития. Эта простая идея освещает великим светом все многочисленные и содержательные страницы исследований Пиаже.",
+   "id": "VYG-3.11",
+   "indonesian": "Pada hakikatnya, apa yang dilakukan Piaget yang baru dan besar itu begitu biasa dan sederhana, sebagaimana juga banyak hal besar, sehingga dapat dinyatakan dan dicirikan dengan bantuan dalil lama dan banal yang dikutip Piaget sendiri dalam bukunya dari kata-kata Rousseau dan yang berbunyi bahwa anak sama sekali bukan manusia dewasa kecil dan akalnya sama sekali bukan akal kecil orang dewasa. Di balik kebenaran sederhana ini, yang dalam penerapannya pada berpikir anak dibuka dan didasarkan Piaget dengan fakta, tersembunyi juga gagasan yang pada hakikatnya sederhana — gagasan perkembangan. Gagasan sederhana ini menerangi dengan cahaya besar semua halaman penelitian Piaget yang banyak dan kaya isi itu.",
+   "russian": "В сущности, то, что сделал Пиаже нового и великого, настолько обыденно и просто, как, впрочем, многие великие вещи, что может быть выражено и охарактеризовано с помощью старого и банального положения, которое приводит сам Пиаже в своей книге со слов Руссо и которое гласит, что ребенок вовсе не маленький взрослый человек и ум его вовсе не маленький ум взрослого. За этой простой истиной, которую в приложении к детскому мышлению раскрыл и обосновал фактами Пиаже, скрывается тоже простая в сущности идея — идея развития. Эта простая идея освещает великим светом все многочисленные и содержательные страницы исследований Пиаже.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Но глубочайший кризис, переживаемый современной психологической мыслью, не мог не сказаться и на новом направлении в исследовании проблем детской логики. Он наложил печать двойственности на эти исследования, как на все выдающиеся и действительно прокладывающие новые пути психологические произведения эпохи кризиса. В этом смысле книги Пиаже тоже могут быть с полным основанием сравнены с работами Фрейда, Блонделя и Леви-Брюля, о которых мы говорили выше. Как те, так и эти — детища кризиса, охватившего самые основы нашей науки, знаменующего превращение психологии в науку в точном и истинном значении этого слова и проистекающего из того, что фактический материал науки и ее методологические основания находятся в резком противоречии.",
+   "id": "VYG-3.12",
+   "indonesian": "Tetapi krisis terdalam yang dialami pikiran psikologis masa kini tidak mungkin tidak tercermin juga pada arah baru dalam penelitian masalah logika anak. Krisis itu membubuhkan cap kedwian pada penelitian-penelitian ini, seperti pada semua karya psikologis zaman krisis yang menonjol dan sungguh membuka jalan baru. Dalam arti ini buku-buku Piaget juga dapat dengan alasan penuh dibandingkan dengan karya-karya Freud, Blondel, dan Lévy-Bruhl yang kita bicarakan di atas. Baik yang itu maupun yang ini adalah anak-anak krisis yang meliputi fondasi ilmu kita sendiri, yang menandai perubahan psikologi menjadi ilmu dalam arti kata yang tepat dan benar dan yang berasal dari kenyataan bahwa bahan faktual ilmu dan fondasi metodologisnya berada dalam pertentangan tajam.",
+   "russian": "Но глубочайший кризис, переживаемый современной психологической мыслью, не мог не сказаться и на новом направлении в исследовании проблем детской логики. Он наложил печать двойственности на эти исследования, как на все выдающиеся и действительно прокладывающие новые пути психологические произведения эпохи кризиса. В этом смысле книги Пиаже тоже могут быть с полным основанием сравнены с работами Фрейда, Блонделя и Леви-Брюля, о которых мы говорили выше. Как те, так и эти — детища кризиса, охватившего самые основы нашей науки, знаменующего превращение психологии в науку в точном и истинном значении этого слова и проистекающего из того, что фактический материал науки и ее методологические основания находятся в резком противоречии.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Кризис в психологии есть прежде всего кризис методологических основ этой науки. Корнями своими он уходит в ее историю. Сущность его заключается в борьбе материалистических и идеалистических тенденций, которые столкнулись в этой области знания с такой остротой и силой, с какой они сейчас не сталкиваются, кажется, ни в какой другой науке.",
+   "id": "VYG-3.13",
+   "indonesian": "Krisis dalam psikologi pertama-tama adalah krisis fondasi metodologis ilmu ini. Akarnya menjalar ke dalam sejarahnya. Hakikatnya terletak pada perjuangan kecenderungan materialistis dan idealistis, yang bertabrakan dalam bidang pengetahuan ini dengan ketajaman dan kekuatan yang dengannya, tampaknya, keduanya kini tidak bertabrakan dalam ilmu lain mana pun.",
+   "russian": "Кризис в психологии есть прежде всего кризис методологических основ этой науки. Корнями своими он уходит в ее историю. Сущность его заключается в борьбе материалистических и идеалистических тенденций, которые столкнулись в этой области знания с такой остротой и силой, с какой они сейчас не сталкиваются, кажется, ни в какой другой науке.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Историческое состояние нашей науки таково, что, говоря словами Брентано, «существует много психологии, но не существует единой психологии». Мы могли бы сказать, что именно потому и возникает много психологии, что нет общей, единой психологии. Это значит, что отсутствие единой научной системы, которая охватывала бы и объединяла все современное психологическое знание, приводит к тому, что каждое новое фактическое открытие в любой области психологии, выходящее за пределы простого накопления деталей, вынуждено создавать свою собственную теорию, свою систему для объяснения и понимания вновь найденных фактов и зависимостей, вынуждено создавать свою психологию — одну из многих психологий.",
+   "id": "VYG-3.14",
+   "indonesian": "Keadaan historis ilmu kita sedemikian rupa sehingga, dengan kata-kata Brentano, “terdapat banyak psikologi, tetapi tidak terdapat psikologi yang tunggal.” Kita dapat mengatakan bahwa justru karena itulah timbul banyak psikologi, karena tidak ada psikologi umum yang tunggal. Ini berarti bahwa ketiadaan sistem ilmiah tunggal yang akan mencakup dan menyatukan semua pengetahuan psikologis masa kini membawa akibat bahwa setiap penemuan faktual baru dalam bidang psikologi mana pun, yang melampaui batas pengumpulan perincian sederhana, terpaksa menciptakan teorinya sendiri, sistemnya sendiri untuk menjelaskan dan memahami fakta dan ketergantungan yang baru ditemukan, terpaksa menciptakan psikologinya sendiri — satu dari banyak psikologi.",
+   "russian": "Историческое состояние нашей науки таково, что, говоря словами Брентано, «существует много психологии, но не существует единой психологии». Мы могли бы сказать, что именно потому и возникает много психологии, что нет общей, единой психологии. Это значит, что отсутствие единой научной системы, которая охватывала бы и объединяла все современное психологическое знание, приводит к тому, что каждое новое фактическое открытие в любой области психологии, выходящее за пределы простого накопления деталей, вынуждено создавать свою собственную теорию, свою систему для объяснения и понимания вновь найденных фактов и зависимостей, вынуждено создавать свою психологию — одну из многих психологий.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Так создали свою психологию Фрейд, Леви-Брюль, Блондель. Противоречие между фактической основой их учений и теоретическими конструкциями, возведенными на этой основе; идеалистический характер этих систем, принимающий глубоко своеобразное выражение у каждого из авторов; метафизический привкус в целом ряде их теоретических построений — все это неизбежное и роковое обнаружение той двойственности, о которой мы говорили выше как о печати кризиса. Эта двойственность проистекает из того, что наука, делая шаг вперед в области накопления фактического материала, делает два шага назад в его теоретическом истолковании и освещении. Современная психология почти на каждом шагу являет печальнейшее зрелище того, как новейшие и важнейшие открытия, составляющие гордость и последнее слово науки, положительно вязнут в донаучных представлениях, в которые обволакивают их ad hoc созданные полуметафизические теории и системы.",
+   "id": "VYG-3.15",
+   "indonesian": "Demikianlah Freud, Lévy-Bruhl, dan Blondel menciptakan psikologi mereka sendiri. Pertentangan antara fondasi faktual ajaran mereka dan bangunan teoretis yang didirikan di atas fondasi itu; karakter idealistis sistem-sistem ini, yang mengambil ungkapan yang sangat khas pada masing-masing pengarang; rasa metafisis dalam sederet bangunan teoretis mereka — semua itu adalah perwujudan yang tak terelakkan dan fatal dari kedwian yang kita bicarakan di atas sebagai cap krisis. Kedwian ini berasal dari kenyataan bahwa ilmu, dengan melangkah maju dalam bidang pengumpulan bahan faktual, melangkah dua langkah mundur dalam penafsiran dan penerangan teoretisnya. Psikologi masa kini hampir pada setiap langkah memperlihatkan pemandangan paling menyedihkan tentang bagaimana penemuan-penemuan terbaru dan terpenting, yang merupakan kebanggaan dan kata terakhir ilmu, sungguh-sungguh terbenam dalam gambaran-gambaran prailmiah, yang membungkusnya dengan teori dan sistem setengah metafisis yang diciptakan ad hoc.",
+   "russian": "Так создали свою психологию Фрейд, Леви-Брюль, Блондель. Противоречие между фактической основой их учений и теоретическими конструкциями, возведенными на этой основе; идеалистический характер этих систем, принимающий глубоко своеобразное выражение у каждого из авторов; метафизический привкус в целом ряде их теоретических построений — все это неизбежное и роковое обнаружение той двойственности, о которой мы говорили выше как о печати кризиса. Эта двойственность проистекает из того, что наука, делая шаг вперед в области накопления фактического материала, делает два шага назад в его теоретическом истолковании и освещении. Современная психология почти на каждом шагу являет печальнейшее зрелище того, как новейшие и важнейшие открытия, составляющие гордость и последнее слово науки, положительно вязнут в донаучных представлениях, в которые обволакивают их ad hoc созданные полуметафизические теории и системы.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Пиаже стремится избежать этой роковой двойственности очень простым способом: он хочет замкнуться в узком кругу фактов. Кроме фактов, он ничего не хочет знать. Он сознательно избегает обобщений, тем более выхода за собственные пределы психологических проблем в смежные области — логики, теории познания, истории философии. Самой надежной кажется ему почва чистой эмпирики. «Эти исследования, — говорит Пиаже о своих работах, — являются прежде всего собранием фактов и материалов. Не определенная система изложения, а единый метод сообщает единство различным главам нашей работы» (1, 64).",
+   "id": "VYG-3.16",
+   "indonesian": "Piaget berusaha menghindari kedwian fatal ini dengan cara yang sangat sederhana: ia ingin menutup diri dalam lingkaran fakta yang sempit. Selain fakta, ia tidak ingin mengetahui apa pun. Ia dengan sadar menghindari penggeneralisasian, apalagi keluar melampaui batas masalah psikologis sendiri ke bidang-bidang yang bersebelahan — logika, teori pengetahuan, sejarah filsafat. Tanah empiri murni tampak baginya paling dapat diandalkan. “Penelitian-penelitian ini,” kata Piaget tentang karya-karyanya, “pertama-tama merupakan kumpulan fakta dan bahan. Bukan sistem pemaparan tertentu, melainkan metode yang tunggal yang memberikan kesatuan kepada berbagai bab karya kami” (1, 64).",
+   "russian": "Пиаже стремится избежать этой роковой двойственности очень простым способом: он хочет замкнуться в узком кругу фактов. Кроме фактов, он ничего не хочет знать. Он сознательно избегает обобщений, тем более выхода за собственные пределы психологических проблем в смежные области — логики, теории познания, истории философии. Самой надежной кажется ему почва чистой эмпирики. «Эти исследования, — говорит Пиаже о своих работах, — являются прежде всего собранием фактов и материалов. Не определенная система изложения, а единый метод сообщает единство различным главам нашей работы» (1, 64).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Это самое ценное в интересующих нас сейчас работах. Добывание новых фактов, научная культура психологического факта, его тщательный анализ, классификация материалов, умение слушать, что они говорят, по выражению Клапареда, — все это составляет, несомненно, сильнейшую сторону в исследованиях Пиаже. Море новых фактов, крупных и мелких, первой и второй величины, открывающих новое и дополняющих известное раньше, хлынуло в детскую психологию со страниц Пиаже.",
+   "id": "VYG-3.17",
+   "indonesian": "Inilah yang paling berharga dalam karya-karya yang sekarang menarik perhatian kita. Perolehan fakta baru, kultur ilmiah atas fakta psikologis, analisisnya yang teliti, penggolongan bahan, kemampuan mendengarkan apa yang dikatakan bahan itu, menurut ungkapan Claparède — semua itu, tidak diragukan, merupakan sisi terkuat dalam penelitian-penelitian Piaget. Lautan fakta baru, besar dan kecil, tingkat pertama dan kedua, yang membuka yang baru dan melengkapi yang telah diketahui sebelumnya, mengalir masuk ke psikologi anak dari halaman-halaman Piaget.",
+   "russian": "Это самое ценное в интересующих нас сейчас работах. Добывание новых фактов, научная культура психологического факта, его тщательный анализ, классификация материалов, умение слушать, что они говорят, по выражению Клапареда, — все это составляет, несомненно, сильнейшую сторону в исследованиях Пиаже. Море новых фактов, крупных и мелких, первой и второй величины, открывающих новое и дополняющих известное раньше, хлынуло в детскую психологию со страниц Пиаже.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Добыванием новых фактов, их золотой россыпи Пиаже обязан в первую очередь новому методу, который он ввел, — клиническому методу, сила и своеобразие которого выдвигают его на одно из первых мест в методике психологического исследования и делают незаменимым средством при изучении сложных, целостных образований детского мышления в их изменении и развитии. Этот метод придает действительное единство всем разнообразнейшим фактическим исследованиям Пиаже, сведенным в связные, стройные, жизненно полноценные клинические картины детского мышления.",
+   "id": "VYG-3.18",
+   "indonesian": "Perolehan fakta baru, taburan emasnya, diutangkan Piaget pertama-tama kepada metode baru yang ia masukkan — metode klinis, yang kekuatan dan kekhasannya menempatkannya pada salah satu tempat pertama dalam metodik penelitian psikologis dan menjadikannya sarana yang tak tergantikan dalam mempelajari bentukan berpikir anak yang rumit dan utuh dalam perubahan dan perkembangannya. Metode ini memberikan kesatuan nyata kepada semua penelitian faktual Piaget yang paling beragam, yang dihimpun menjadi gambaran klinis berpikir anak yang berhubungan, teratur, dan penuh kehidupan.",
+   "russian": "Добыванием новых фактов, их золотой россыпи Пиаже обязан в первую очередь новому методу, который он ввел, — клиническому методу, сила и своеобразие которого выдвигают его на одно из первых мест в методике психологического исследования и делают незаменимым средством при изучении сложных, целостных образований детского мышления в их изменении и развитии. Этот метод придает действительное единство всем разнообразнейшим фактическим исследованиям Пиаже, сведенным в связные, стройные, жизненно полноценные клинические картины детского мышления.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Новые факты и новый метод их добывания и анализа рождают множество новых проблем, из которых значительная часть вообще впервые поставлена перед научной психологией, а другая часть поставлена если не вновь, то в новом виде. Стоит назвать для примера проблему грамматики и логики в детской речи, проблему развития детской интроспекции и ее функционального значения в развитии логических операций, проблему понимания вербальной мысли между детьми и многое другое.",
+   "id": "VYG-3.19",
+   "indonesian": "Fakta baru dan metode baru untuk memperoleh dan menganalisisnya melahirkan banyak masalah baru, yang sebagian besar sama sekali untuk pertama kalinya diajukan kepada psikologi ilmiah, sedangkan sebagian lain diajukan jika bukan secara baru, maka dalam bentuk baru. Cukuplah menyebut sebagai contoh masalah tata bahasa dan logika dalam tuturan anak, masalah perkembangan introspeksi anak dan arti fungsionalnya dalam perkembangan operasi logis, masalah pemahaman pikiran verbal di antara anak-anak, dan banyak lagi.",
+   "russian": "Новые факты и новый метод их добывания и анализа рождают множество новых проблем, из которых значительная часть вообще впервые поставлена перед научной психологией, а другая часть поставлена если не вновь, то в новом виде. Стоит назвать для примера проблему грамматики и логики в детской речи, проблему развития детской интроспекции и ее функционального значения в развитии логических операций, проблему понимания вербальной мысли между детьми и многое другое.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Но Пиаже не удалось избежать, как и всем остальным исследователям, той роковой двойственности, на которую обрекает современный кризис психологической науки даже лучших ее представителей. Он надеялся укрыться от кризиса за надежной, высокой стеной фактов. Но факты ему изменили и предали его. Они привели к проблемам. Проблемы — к теории, пусть неразвитой и неразвернутой, но тем не менее подлинной теории, которой так стремился избегнуть Пиаже. Да, в его книгах есть теория. Это — неизбежно, это — судьба.",
+   "id": "VYG-3.20",
+   "indonesian": "Tetapi Piaget tidak berhasil menghindari, sebagaimana semua peneliti lain, kedwian fatal yang kepadanya krisis masa kini ilmu psikologis menghukum bahkan wakil-wakilnya yang terbaik. Ia berharap berlindung dari krisis di balik dinding fakta yang dapat diandalkan dan tinggi. Tetapi fakta mengkhianati dan menyerahkannya. Fakta membawanya kepada masalah. Masalah — kepada teori, biarpun belum berkembang dan belum terurai, tetapi bagaimanapun teori yang sejati, yang begitu diusahakan Piaget untuk dihindari. Ya, dalam buku-bukunya terdapat teori. Itu tak terelakkan, itu takdir.",
+   "russian": "Но Пиаже не удалось избежать, как и всем остальным исследователям, той роковой двойственности, на которую обрекает современный кризис психологической науки даже лучших ее представителей. Он надеялся укрыться от кризиса за надежной, высокой стеной фактов. Но факты ему изменили и предали его. Они привели к проблемам. Проблемы — к теории, пусть неразвитой и неразвернутой, но тем не менее подлинной теории, которой так стремился избегнуть Пиаже. Да, в его книгах есть теория. Это — неизбежно, это — судьба.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "«Мы просто старались, — рассказывает Пиаже, — следить шаг за шагом за фактами в том их виде, в каком их нам преподнес эксперимент. Мы, конечно, знаем, что эксперимент всегда определяется породившими его гипотезами, но пока мы ограничили себя только лишь рассмотрением фактов» (1, 64). Но кто рассматривает факты, неизбежно рассматривает их в свете той или иной теории.",
+   "id": "VYG-3.21",
+   "indonesian": "“Kami hanya berusaha,” tutur Piaget, “mengikuti langkah demi langkah fakta dalam bentuk sebagaimana eksperimen menyajikannya kepada kami. Kami tentu tahu bahwa eksperimen selalu ditentukan oleh hipotesis yang melahirkannya, tetapi untuk sementara kami membatasi diri hanya pada peninjauan fakta” (1, 64). Tetapi siapa meninjau fakta, tak terelakkan meninjaunya dalam cahaya teori yang satu atau yang lain.",
+   "russian": "«Мы просто старались, — рассказывает Пиаже, — следить шаг за шагом за фактами в том их виде, в каком их нам преподнес эксперимент. Мы, конечно, знаем, что эксперимент всегда определяется породившими его гипотезами, но пока мы ограничили себя только лишь рассмотрением фактов» (1, 64). Но кто рассматривает факты, неизбежно рассматривает их в свете той или иной теории.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Факты неразрывно переплетены с философией, особенно те факты развития детского мышления, которые открывает, сообщает и анализирует Пиаже. И кто хочет найти ключ к этому богатому собранию новых фактов, должен раньше всего вскрыть философию факта, его добывания и осмысливания. Без этого факты останутся немы и мертвы.",
+   "id": "VYG-3.22",
+   "indonesian": "Fakta terjalin tak terpisahkan dengan filsafat, terutama fakta perkembangan berpikir anak yang dibuka, disampaikan, dan dianalisis Piaget. Dan siapa ingin menemukan kunci bagi kumpulan fakta baru yang kaya ini harus terlebih dahulu membuka filsafat fakta, perolehan dan pemahamannya. Tanpa itu fakta akan tetap bisu dan mati.",
+   "russian": "Факты неразрывно переплетены с философией, особенно те факты развития детского мышления, которые открывает, сообщает и анализирует Пиаже. И кто хочет найти ключ к этому богатому собранию новых фактов, должен раньше всего вскрыть философию факта, его добывания и осмысливания. Без этого факты останутся немы и мертвы.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Мы поэтому не станем в настоящей главе, посвященной критическому рассмотрению исследований Пиаже, останавливаться на отдельных проблемах. Надо попытаться свести к единству, обобщить все эти разнообразные проблемы детского мышления, нащупать их общий корень, выделить в них основное, главное, определяющее.",
+   "id": "VYG-3.23",
+   "indonesian": "Karena itu kita tidak akan dalam bab ini, yang dikhususkan untuk peninjauan kritis penelitian-penelitian Piaget, berhenti pada masalah-masalah tersendiri. Kita harus berusaha menghimpun menjadi kesatuan, menggeneralisasikan semua masalah berpikir anak yang beragam ini, meraba akar bersamanya, memilah di dalamnya yang pokok, utama, dan menentukan.",
+   "russian": "Мы поэтому не станем в настоящей главе, посвященной критическому рассмотрению исследований Пиаже, останавливаться на отдельных проблемах. Надо попытаться свести к единству, обобщить все эти разнообразные проблемы детского мышления, нащупать их общий корень, выделить в них основное, главное, определяющее.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Но тем самым наш путь должен проходить в направлении к критике теории и методологической системы, лежащих в основе тех исследований, ключ к пониманию и оценке которых мы ищем. Фактическое должно нас занимать лишь постольку, поскольку оно поддерживает теорию или конкретизирует методологию исследования.",
+   "id": "VYG-3.24",
+   "indonesian": "Tetapi dengan itu jalan kita harus berlangsung ke arah kritik atas teori dan sistem metodologis yang terletak pada fondasi penelitian-penelitian itu, yang kunci untuk memahami dan menilainya kita cari. Yang faktual hanya boleh menarik perhatian kita sejauh ia mendukung teori atau mengonkretkan metodologi penelitian.",
+   "russian": "Но тем самым наш путь должен проходить в направлении к критике теории и методологической системы, лежащих в основе тех исследований, ключ к пониманию и оценке которых мы ищем. Фактическое должно нас занимать лишь постольку, поскольку оно поддерживает теорию или конкретизирует методологию исследования.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Таков должен быть путь нашего критического исследования проблемы речи и мышления ребенка в работах Пиаже.",
+   "id": "VYG-3.25",
+   "indonesian": "Demikianlah harus menjadi jalan penelitian kritis kita atas masalah tuturan dan berpikir anak dalam karya-karya Piaget.",
+   "russian": "Таков должен быть путь нашего критического исследования проблемы речи и мышления ребенка в работах Пиаже.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Для читателя, который хотел бы охватить единым взглядом все сложное построение, лежащее в основе многочисленных и содержательных исследований Пиаже, непригоден тот путь, которым ведет его автор, излагая ход и результаты своих исследований. Пиаже сознательно и намеренно избегает системы в своем изложении. Он не боится упреков в недостаточной связности своего материала, который для него является чистым изучением фактов.",
+   "id": "VYG-3.26",
+   "indonesian": "Bagi pembaca yang ingin mencakup dengan satu pandangan seluruh bangunan rumit yang terletak pada fondasi penelitian-penelitian Piaget yang banyak dan kaya isi itu, jalan yang dilalui pengarangnya, dengan memaparkan jalannya dan hasil penelitian-penelitiannya, tidak cocok. Piaget dengan sadar dan sengaja menghindari sistem dalam pemaparannya. Ia tidak takut celaan tentang kurangnya hubungan bahannya, yang baginya merupakan kajian murni atas fakta.",
+   "russian": "Для читателя, который хотел бы охватить единым взглядом все сложное построение, лежащее в основе многочисленных и содержательных исследований Пиаже, непригоден тот путь, которым ведет его автор, излагая ход и результаты своих исследований. Пиаже сознательно и намеренно избегает системы в своем изложении. Он не боится упреков в недостаточной связности своего материала, который для него является чистым изучением фактов.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Он предостерегает от преждевременной попытки охватить единой системой все изложенное многообразие конкретных фактических особенностей детского мышления. Он принципиально, по собственным словам, воздерживается от слишком систематического изложения и тем более от всяких обобщений, выходящих за пределы психологии ребенка. Он убежден, что для педагогов и для всех тех, чья деятельность требует точного знания ребенка, анализ фактов важнее теории.",
+   "id": "VYG-3.27",
+   "indonesian": "Ia memperingatkan terhadap usaha prematur untuk mencakup dengan sistem tunggal seluruh keanekaragaman ciri faktual konkret berpikir anak yang dipaparkan. Ia pada prinsipnya, menurut kata-katanya sendiri, menahan diri dari pemaparan yang terlalu sistematis dan apalagi dari segala penggeneralisasian yang melampaui batas psikologi anak. Ia yakin bahwa bagi para pendidik dan bagi semua yang kegiatannya menuntut pengetahuan tepat tentang anak, analisis fakta lebih penting daripada teori.",
+   "russian": "Он предостерегает от преждевременной попытки охватить единой системой все изложенное многообразие конкретных фактических особенностей детского мышления. Он принципиально, по собственным словам, воздерживается от слишком систематического изложения и тем более от всяких обобщений, выходящих за пределы психологии ребенка. Он убежден, что для педагогов и для всех тех, чья деятельность требует точного знания ребенка, анализ фактов важнее теории.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Лишь в самом конце целого ряда своих исследований Пиаже обещает попытаться дать синтез, который без этого был бы постоянно стесняем изложением фактов и постоянно стремился бы, в свою очередь, к искажению этих последних. Таким образом, попытка строго отделить теорию от анализа фактов, синтез всего материала в целом от изложения отдельных исследований и стремление следить шаг за шагом за фактами, как их преподносит эксперимент, отличают этот путь, избранный Пиаже.",
+   "id": "VYG-3.28",
+   "indonesian": "Hanya pada akhir sederet penelitian-penelitiannya Piaget berjanji berusaha memberikan sintesis, yang tanpa itu akan terus-menerus terhimpit oleh pemaparan fakta dan terus-menerus berusaha, pada gilirannya, untuk memutarbalikkan fakta-fakta terakhir ini. Dengan demikian, usaha memisahkan secara ketat teori dari analisis fakta, sintesis seluruh bahan secara keseluruhan dari pemaparan penelitian tersendiri, dan usaha mengikuti langkah demi langkah fakta sebagaimana eksperimen menyajikannya, membedakan jalan yang dipilih Piaget ini.",
+   "russian": "Лишь в самом конце целого ряда своих исследований Пиаже обещает попытаться дать синтез, который без этого был бы постоянно стесняем изложением фактов и постоянно стремился бы, в свою очередь, к искажению этих последних. Таким образом, попытка строго отделить теорию от анализа фактов, синтез всего материала в целом от изложения отдельных исследований и стремление следить шаг за шагом за фактами, как их преподносит эксперимент, отличают этот путь, избранный Пиаже.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Как уже сказано, мы не можем последовать по этому пути за автором, если мы хотим охватить единым взглядом все его построение в целом и понять определяющие его принципы — краеугольные камни здания. Мы должны попытаться найти центральное звено во всей этой цепи фактов, от которого протягиваются соединительные связи ко всем остальным звеньям и которое поддерживает все это построение, взятое в целом.",
+   "id": "VYG-3.29",
+   "indonesian": "Sebagaimana telah dikatakan, kita tidak dapat mengikuti jalan ini bersama pengarangnya, jika kita ingin mencakup dengan satu pandangan seluruh bangunannya secara keseluruhan dan memahami prinsip-prinsip penentunya — batu-batu penjuru gedung itu. Kita harus berusaha menemukan mata rantai pusat dalam seluruh rantai fakta ini, yang darinya hubungan-hubungan penghubung merentang ke semua mata rantai lain dan yang menopang seluruh bangunan ini, yang diambil secara keseluruhan.",
+   "russian": "Как уже сказано, мы не можем последовать по этому пути за автором, если мы хотим охватить единым взглядом все его построение в целом и понять определяющие его принципы — краеугольные камни здания. Мы должны попытаться найти центральное звено во всей этой цепи фактов, от которого протягиваются соединительные связи ко всем остальным звеньям и которое поддерживает все это построение, взятое в целом.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "В этом отношении нам помогает сам автор. В заключении своей книги, в кратком резюме ее содержания, он пытается сделать такой общий обзор всех исследований в целом, привести их к известной системе, наметить связь между отдельными найденными в исследовании фактическими результатами и свести это сложное многообразие фактов к единству.",
+   "id": "VYG-3.30",
+   "indonesian": "Dalam hal ini pengarang sendiri membantu kita. Dalam kesimpulan bukunya, dalam ringkasan singkat isinya, ia berusaha membuat tinjauan umum semacam itu atas semua penelitian secara keseluruhan, membawanya kepada sistem tertentu, menandai hubungan antara hasil-hasil faktual tersendiri yang ditemukan dalam penelitian, dan menghimpun keanekaragaman fakta yang rumit ini menjadi kesatuan.",
+   "russian": "В этом отношении нам помогает сам автор. В заключении своей книги, в кратком резюме ее содержания, он пытается сделать такой общий обзор всех исследований в целом, привести их к известной системе, наметить связь между отдельными найденными в исследовании фактическими результатами и свести это сложное многообразие фактов к единству.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Первый вопрос, который возникает здесь, — это вопрос относительно объективной связи всех тех особенностей детского мышления, которые устанавливаются исследованиями Пиаже.",
+   "id": "VYG-3.31",
+   "indonesian": "Pertanyaan pertama yang timbul di sini adalah pertanyaan tentang hubungan objektif semua ciri berpikir anak itu, yang ditetapkan oleh penelitian-penelitian Piaget.",
+   "russian": "Первый вопрос, который возникает здесь, — это вопрос относительно объективной связи всех тех особенностей детского мышления, которые устанавливаются исследованиями Пиаже.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Представляют ли собой все эти особенности отдельные, независимые друг от друга явления, несводимые к общей причине, или они представляют собой известную структуру, известное связное целое, в основе которого лежит некоторый центральный факт, обусловливающий единство всех этих особенностей? В этих исследованиях затрагивается целый ряд особенностей детского мышления, например эгоцентризм речи и мышления ребенка, интеллектуальный реализм, синкретизм, непонимание отношений, трудность осознания, неспособность к самонаблюдению в детском возрасте и т. д.",
+   "id": "VYG-3.32",
+   "indonesian": "Apakah semua ciri ini merupakan gejala tersendiri, yang tidak bergantung satu sama lain, yang tidak dapat direduksi kepada sebab bersama, ataukah ciri-ciri itu merupakan struktur tertentu, keseluruhan berhubungan tertentu, yang pada fondasinya terletak fakta pusat tertentu yang mengondisikan kesatuan semua ciri ini? Dalam penelitian-penelitian ini disinggung sederet ciri berpikir anak, misalnya egosentrisme tuturan dan berpikir anak, realisme intelektual, sinkretisme, ketidakpahaman hubungan, kesulitan penyadaran, ketidakmampuan pengamatan diri pada usia anak, dan sebagainya.",
+   "russian": "Представляют ли собой все эти особенности отдельные, независимые друг от друга явления, несводимые к общей причине, или они представляют собой известную структуру, известное связное целое, в основе которого лежит некоторый центральный факт, обусловливающий единство всех этих особенностей? В этих исследованиях затрагивается целый ряд особенностей детского мышления, например эгоцентризм речи и мышления ребенка, интеллектуальный реализм, синкретизм, непонимание отношений, трудность осознания, неспособность к самонаблюдению в детском возрасте и т. д.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Вопрос и заключается в том, «составляют ли эти явления некоторое бессвязное целое, т. е. обязаны ли они своим существованием ряду случайных и отрывочных причин, не имеющих связи между собой, или они образуют связное целое и таким образом представляют свою особую логику» (1, 370). Положительный ответ на этот вопрос, который дает автор, естественно заставляет его перейти из области анализа фактов в область теории и обнаруживает, в какой мере сам анализ фактов (хотя в изложении автора он предшествует формулировке теории) на самом деле определяется этой теорией.",
+   "id": "VYG-3.33",
+   "indonesian": "Pertanyaannya justru terletak pada “apakah gejala-gejala ini merupakan keseluruhan yang tidak berhubungan, yakni apakah keberadaannya diutangkan kepada sederet sebab kebetulan dan terputus-putus yang tidak mempunyai hubungan satu sama lain, ataukah gejala-gejala itu membentuk keseluruhan yang berhubungan dan dengan demikian mewakili logikanya sendiri yang khas” (1, 370). Jawaban positif atas pertanyaan ini, yang diberikan pengarang, secara wajar memaksanya beralih dari bidang analisis fakta ke bidang teori dan membuka sejauh mana analisis fakta itu sendiri (walaupun dalam pemaparan pengarang analisis itu mendahului perumusan teori) pada kenyataannya ditentukan oleh teori ini.",
+   "russian": "Вопрос и заключается в том, «составляют ли эти явления некоторое бессвязное целое, т. е. обязаны ли они своим существованием ряду случайных и отрывочных причин, не имеющих связи между собой, или они образуют связное целое и таким образом представляют свою особую логику» (1, 370). Положительный ответ на этот вопрос, который дает автор, естественно заставляет его перейти из области анализа фактов в область теории и обнаруживает, в какой мере сам анализ фактов (хотя в изложении автора он предшествует формулировке теории) на самом деле определяется этой теорией.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "В чем же заключается это центральное звено, позволяющее свести к единству все отдельные особенности детского мышления? Оно заключается, с точки зрения основной теории Пиаже, в эгоцентризме детского мышления. Это — основной нерв всей его системы, это — краеугольный камень всего его построения.",
+   "id": "VYG-3.34",
+   "indonesian": "Di manakah terletak mata rantai pusat ini, yang memungkinkan penghimpunan menjadi kesatuan semua ciri tersendiri berpikir anak? Mata rantai itu terletak, dari sudut pandang teori pokok Piaget, pada egosentrisme berpikir anak. Ini adalah saraf pokok seluruh sistemnya, ini adalah batu penjuru seluruh bangunannya.",
+   "russian": "В чем же заключается это центральное звено, позволяющее свести к единству все отдельные особенности детского мышления? Оно заключается, с точки зрения основной теории Пиаже, в эгоцентризме детского мышления. Это — основной нерв всей его системы, это — краеугольный камень всего его построения.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "«Мы старались, — говорит он, — свести к эгоцентризму большую часть характерных черт детской логики» (1, 371). Все эти черты образуют комплекс, определяющий логику ребенка, а в основе этого комплекса лежит эгоцентрический характер детского мышления и детской деятельности. Все остальные особенности детского мышления вытекают из этой основной особенности, и вместе с ее утверждением или отрицанием укрепляются или падают и все остальные нити, с помощью которых теоретическое обобщение пытается осмыслить и осознать, связать в единое целое все отдельные черты детской логики.",
+   "id": "VYG-3.35",
+   "indonesian": "“Kami berusaha,” katanya, “menghimpun kepada egosentrisme sebagian besar ciri khas logika anak” (1, 371). Semua ciri ini membentuk kompleks yang menentukan logika anak, dan pada fondasi kompleks ini terletak karakter egosentris berpikir dan kegiatan anak. Semua ciri lain berpikir anak mengalir dari ciri pokok ini, dan bersama penegasan atau penolakannya menguat atau runtuh pula semua benang lain yang dengannya penggeneralisasian teoretis berusaha memahami dan menyadari, menghubungkan menjadi keseluruhan tunggal semua ciri tersendiri logika anak.",
+   "russian": "«Мы старались, — говорит он, — свести к эгоцентризму большую часть характерных черт детской логики» (1, 371). Все эти черты образуют комплекс, определяющий логику ребенка, а в основе этого комплекса лежит эгоцентрический характер детского мышления и детской деятельности. Все остальные особенности детского мышления вытекают из этой основной особенности, и вместе с ее утверждением или отрицанием укрепляются или падают и все остальные нити, с помощью которых теоретическое обобщение пытается осмыслить и осознать, связать в единое целое все отдельные черты детской логики.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Так, например, автор прямо говорит относительно одной из центральных особенностей детского мышления, относительно синкретизма, что он является прямым результатом детского эгоцентризма (1, 389).",
+   "id": "VYG-3.36",
+   "indonesian": "Demikianlah, misalnya, pengarang secara langsung mengatakan tentang salah satu ciri pusat berpikir anak, tentang sinkretisme, bahwa sinkretisme itu merupakan hasil langsung egosentrisme anak (1, 389).",
+   "russian": "Так, например, автор прямо говорит относительно одной из центральных особенностей детского мышления, относительно синкретизма, что он является прямым результатом детского эгоцентризма (1, 389).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Таким образом, и нам предстоит раньше всего посмотреть, в чем заключается этот эгоцентрический характер детского мышления и в какой связи он стоит со всеми остальными особенностями, составляющими в совокупности качественное своеобразие детской мысли по сравнению с мыслью взрослого человека. Пиаже определяет эгоцентрическую мысль как переходную, промежуточную форму мышления, располагающуюся с генетической, функциональной и структурной точки зрения между аутистической мыслью и направленным разумным мышлением. Это, таким образом, переходная ступень, связующее генетическое звено, промежуточное образование в истории развития мышления.",
+   "id": "VYG-3.37",
+   "indonesian": "Dengan demikian, kita pun harus terlebih dahulu melihat apa karakter egosentris berpikir anak ini dan dalam hubungan apa ia berdiri dengan semua ciri lain yang bersama-sama membentuk kekhasan kualitatif pikiran anak dibandingkan dengan pikiran orang dewasa. Piaget menentukan pikiran egosentris sebagai bentuk berpikir peralihan, antara, yang terletak dari sudut pandang genetis, fungsional, dan struktural di antara pikiran autistik dan berpikir rasional yang terarah. Ini dengan demikian adalah tahap peralihan, mata rantai genetis penghubung, bentukan antara dalam sejarah perkembangan berpikir.",
+   "russian": "Таким образом, и нам предстоит раньше всего посмотреть, в чем заключается этот эгоцентрический характер детского мышления и в какой связи он стоит со всеми остальными особенностями, составляющими в совокупности качественное своеобразие детской мысли по сравнению с мыслью взрослого человека. Пиаже определяет эгоцентрическую мысль как переходную, промежуточную форму мышления, располагающуюся с генетической, функциональной и структурной точки зрения между аутистической мыслью и направленным разумным мышлением. Это, таким образом, переходная ступень, связующее генетическое звено, промежуточное образование в истории развития мышления.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Это различение разумной, или направленной, мысли и мысли ненаправленной, которую Блейлер предложил назвать аутистической мыслью, Пиаже заимствует из теории психоанализа. «Мысль направленная, — говорит он, — сознательна, т. е. она преследует цели, которые ясно представляются уму того, кто думает. Она разумна, т. е. приспособлена к действительности и стремится воздействовать на нее. Она заключает истину или заблуждение, она выражается речью.",
+   "id": "VYG-3.38",
+   "indonesian": "Pembedaan pikiran rasional, atau terarah, dan pikiran tak terarah, yang diusulkan Bleuler untuk disebut pikiran autistik ini, dipinjam Piaget dari teori psikoanalisis. “Pikiran terarah,” katanya, “sadar, yakni ia mengejar tujuan yang dengan jelas terbayang bagi akal orang yang berpikir. Ia rasional, yakni disesuaikan dengan kenyataan dan berusaha memengaruhinya. Ia mengandung kebenaran atau kekeliruan, ia dinyatakan dengan tuturan.",
+   "russian": "Это различение разумной, или направленной, мысли и мысли ненаправленной, которую Блейлер предложил назвать аутистической мыслью, Пиаже заимствует из теории психоанализа. «Мысль направленная, — говорит он, — сознательна, т. е. она преследует цели, которые ясно представляются уму того, кто думает. Она разумна, т. е. приспособлена к действительности и стремится воздействовать на нее. Она заключает истину или заблуждение, она выражается речью.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Аутистическая мысль подсознательна, т. е. цели, которые она преследует, или задачи, которые она себе ставит, не представляются сознанию. Она не приспособляется к внешней действительности, а создает сама себе воображаемую действительность, или действительность сновидения. Она стремится не к установлению истины, а к удовлетворению желания и остается чисто индивидуальной. Как таковая она не может быть выражена непосредственно речью, она выявляется прежде всего в образах, а для того чтобы быть сообщенной, должна прибегать к косвенным приемам, вызывая посредством символов и мифов чувства, которые ее направляют» (1, 95).",
+   "id": "VYG-3.39",
+   "indonesian": "Pikiran autistik bawah sadar, yakni tujuan yang dikejarnya, atau tugas yang ditetapkannya bagi dirinya, tidak terbayang bagi kesadaran. Ia tidak menyesuaikan diri dengan kenyataan lahiriah, melainkan menciptakan bagi dirinya sendiri kenyataan khayali, atau kenyataan mimpi. Ia berusaha bukan untuk menetapkan kebenaran, melainkan untuk memuaskan keinginan dan tetap murni individual. Sebagai demikian ia tidak dapat dinyatakan secara langsung dengan tuturan, ia terwujud pertama-tama dalam citra, dan untuk dapat disampaikan harus menempuh kepada cara-cara tak langsung, membangkitkan melalui simbol dan mitos perasaan yang mengarahkannya” (1, 95).",
+   "russian": "Аутистическая мысль подсознательна, т. е. цели, которые она преследует, или задачи, которые она себе ставит, не представляются сознанию. Она не приспособляется к внешней действительности, а создает сама себе воображаемую действительность, или действительность сновидения. Она стремится не к установлению истины, а к удовлетворению желания и остается чисто индивидуальной. Как таковая она не может быть выражена непосредственно речью, она выявляется прежде всего в образах, а для того чтобы быть сообщенной, должна прибегать к косвенным приемам, вызывая посредством символов и мифов чувства, которые ее направляют» (1, 95).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Первая форма мышления социальна. Она по мере развития все больше и больше подчиняется законам опыта и чистой логики. Мысль же аутистическая, как показывает самое ее название, индивидуальна и подчиняется сумме специальных законов, точно определять которые здесь нет нужды.",
+   "id": "VYG-3.40",
+   "indonesian": "Bentuk berpikir pertama bersifat sosial. Ia seiring perkembangan semakin tunduk kepada hukum pengalaman dan logika murni. Pikiran autistik, sebagaimana ditunjukkan namanya sendiri, bersifat individual dan tunduk kepada sejumlah hukum khusus, yang tidak perlu ditentukan secara tepat di sini.",
+   "russian": "Первая форма мышления социальна. Она по мере развития все больше и больше подчиняется законам опыта и чистой логики. Мысль же аутистическая, как показывает самое ее название, индивидуальна и подчиняется сумме специальных законов, точно определять которые здесь нет нужды.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Между этими двумя крайними формами мысли «есть много разновидностей в отношении степени их сообщаемости. Эти промежуточные разновидности должны подчиняться специальной логике, которая, в свою очередь, является промежуточной между логикой аутизма и логикой разума. Мы предлагаем назвать мыслью эгоцентрической главнейшую из этих промежуточных форм, т. е. мысль, которая, так же как и мысль наших детей, старается приспособиться к действительности, не будучи сообщаема как таковая» (1, 96).",
+   "id": "VYG-3.41",
+   "indonesian": "Di antara kedua bentuk pikiran yang ekstrem ini “terdapat banyak ragam dalam hal tingkat keterkomunikasikannya. Ragam-ragam antara ini harus tunduk kepada logika khusus, yang pada gilirannya merupakan antara di antara logika autisme dan logika akal. Kami mengusulkan menyebut pikiran egosentris ragam antara yang terpenting ini, yakni pikiran yang, sama seperti pikiran anak-anak kita, berusaha menyesuaikan diri dengan kenyataan, tanpa dapat dikomunikasikan sebagai demikian” (1, 96).",
+   "russian": "Между этими двумя крайними формами мысли «есть много разновидностей в отношении степени их сообщаемости. Эти промежуточные разновидности должны подчиняться специальной логике, которая, в свою очередь, является промежуточной между логикой аутизма и логикой разума. Мы предлагаем назвать мыслью эгоцентрической главнейшую из этих промежуточных форм, т. е. мысль, которая, так же как и мысль наших детей, старается приспособиться к действительности, не будучи сообщаема как таковая» (1, 96).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Еще яснее это положение относительно промежуточного характера эгоцентрической детской мысли Пиаже формулирует в другом месте, говоря: «Всякая эгоцентрическая мысль по своей структуре занимает промежуточное место между аутистической мыслью (которая не направлена, т. е. витает по прихоти, как мечта) и направленным пониманием» (1, 229).",
+   "id": "VYG-3.42",
+   "indonesian": "Lebih jelas lagi dalil tentang karakter antara pikiran egosentris anak ini dirumuskan Piaget di tempat lain, dengan berkata: “Setiap pikiran egosentris menurut strukturnya menempati tempat antara di antara pikiran autistik (yang tidak terarah, yakni melayang menurut kehendak, seperti lamunan) dan pemahaman terarah” (1, 229).",
+   "russian": "Еще яснее это положение относительно промежуточного характера эгоцентрической детской мысли Пиаже формулирует в другом месте, говоря: «Всякая эгоцентрическая мысль по своей структуре занимает промежуточное место между аутистической мыслью (которая не направлена, т. е. витает по прихоти, как мечта) и направленным пониманием» (1, 229).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Не только структура, но и функция этой формы мышления заставляет поместить ее в генетическом ряду между аутистическим и реальным мышлением. Как уже сказано выше, функция этого мышления заключается не столько в приспособлении к действительности, сколько в удовлетворении собственных потребностей. Это мышление не столько направлено на действительность, сколько на удовлетворение желания. Это роднит эгоцентрическую мысль с аутистической, но вместе с тем есть существенные черты, которые их разделяют.",
+   "id": "VYG-3.43",
+   "indonesian": "Bukan hanya struktur, melainkan juga fungsi bentuk berpikir ini memaksa penempatannya dalam deret genetis di antara berpikir autistik dan berpikir nyata. Sebagaimana telah dikatakan di atas, fungsi berpikir ini terletak bukan begitu banyak pada penyesuaian dengan kenyataan, melainkan pada pemuasan kebutuhan sendiri. Berpikir ini bukan begitu banyak terarah kepada kenyataan, melainkan kepada pemuasan keinginan. Hal ini membuat pikiran egosentris berkerabat dengan pikiran autistik, tetapi bersama itu terdapat ciri-ciri hakiki yang memisahkan keduanya.",
+   "russian": "Не только структура, но и функция этой формы мышления заставляет поместить ее в генетическом ряду между аутистическим и реальным мышлением. Как уже сказано выше, функция этого мышления заключается не столько в приспособлении к действительности, сколько в удовлетворении собственных потребностей. Это мышление не столько направлено на действительность, сколько на удовлетворение желания. Это роднит эгоцентрическую мысль с аутистической, но вместе с тем есть существенные черты, которые их разделяют.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Сюда относятся новые функциональные моменты, которые сближают эгоцентрическую мысль с реальной мыслью взрослого человека, направленной на действительность, и выдвигают ее далеко вперед по сравнению с логикой сновидения, мечты или грезы.",
+   "id": "VYG-3.44",
+   "indonesian": "Ke sini termasuk momen-momen fungsional baru yang mendekatkan pikiran egosentris kepada pikiran nyata orang dewasa, yang terarah kepada kenyataan, dan mengemukakannya jauh ke depan dibandingkan dengan logika mimpi, lamunan, atau angan-angan.",
+   "russian": "Сюда относятся новые функциональные моменты, которые сближают эгоцентрическую мысль с реальной мыслью взрослого человека, направленной на действительность, и выдвигают ее далеко вперед по сравнению с логикой сновидения, мечты или грезы.",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "«Мы назвали мысль ребенка эгоцентрической, — говорит Пиаже, — желая этим сказать, что эта мысль остается еще аутистической по своей структуре, но что ее интересы уже не направлены исключительно на удовлетворение органических потребностей или потребностей игры, как при чистом аутизме, но направлены также и на умственное приспособление, подобно мысли взрослого» (1, 374).",
+   "id": "VYG-3.45",
+   "indonesian": "“Kami menyebut pikiran anak egosentris,” kata Piaget, “dengan maksud mengatakan bahwa pikiran ini masih tetap autistik menurut strukturnya, tetapi minatnya tidak lagi terarah semata-mata kepada pemuasan kebutuhan organis atau kebutuhan bermain, seperti pada autisme murni, melainkan terarah juga kepada penyesuaian intelektual, serupa pikiran orang dewasa” (1, 374).",
+   "russian": "«Мы назвали мысль ребенка эгоцентрической, — говорит Пиаже, — желая этим сказать, что эта мысль остается еще аутистической по своей структуре, но что ее интересы уже не направлены исключительно на удовлетворение органических потребностей или потребностей игры, как при чистом аутизме, но направлены также и на умственное приспособление, подобно мысли взрослого» (1, 374).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  },
+  {
+   "english": "Таким образом, и со стороны функциональной намечаются моменты как сближающие, так и разделяющие эгоцентрическую мысль от других двух крайних форм мышления. Рассмотрение этих моментов снова приводит к тому выводу, который составляет основную гипотезу Пиаже, что «мысль ребенка более эгоцентрична, чем наша, и что она представляет собой средину между аутизмом в строгом смысле слова и социализированной мыслью» (1, 376).",
+   "id": "VYG-3.46",
+   "indonesian": "Dengan demikian, dari sisi fungsional pun tertandai momen-momen yang mendekatkan maupun memisahkan pikiran egosentris dari kedua bentuk berpikir ekstrem lainnya. Peninjauan momen-momen ini kembali membawa kepada kesimpulan yang merupakan hipotesis pokok Piaget, bahwa “pikiran anak lebih egosentris daripada pikiran kita, dan bahwa ia merupakan pertengahan antara autisme dalam arti kata yang ketat dan pikiran yang tersosialisasi” (1, 376).",
+   "russian": "Таким образом, и со стороны функциональной намечаются моменты как сближающие, так и разделяющие эгоцентрическую мысль от других двух крайних форм мышления. Рассмотрение этих моментов снова приводит к тому выводу, который составляет основную гипотезу Пиаже, что «мысль ребенка более эгоцентрична, чем наша, и что она представляет собой средину между аутизмом в строгом смысле слова и социализированной мыслью» (1, 376).",
+   "section": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  }
+ ],
+ "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital Kartaslov); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. KLASTER PERTAMA, BELUM TAMAT: yang terbit Unit 1–5 (154 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar utuh, Bab Pertama utuh, Bab Kedua §I utuh, dan awal Bab Kedua §II berhenti di tengah §II (seam dinyatakan terbuka); buku aslinya tujuh bab, kelanjutannya menyusul per klaster sesudah audit. Istilah psikologi 1920-an–1930-an seperti autistik, egosentris, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki [2] Unit 3 serta [3] Unit 5 masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+ "quality": {
+  "independent_human_editor_review": false,
+  "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "note": "Belum melalui editor manusia independen."
+ },
+ "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+ "range": {
+  "first_paragraph_id": "VYG-3.01",
+  "last_paragraph_id": "VYG-3.46",
+  "paragraph_count": 46,
+  "sections": [
+   "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)"
+  ]
+ },
+ "reflection_questions": [
+  "Di mana kamu pernah menilai anak atau peserta didik hanya dari apa yang belum bisa ia lakukan, bukan dari bentukan berpikir yang sedang bekerja padanya?",
+  "Teori tersembunyi apa yang membimbing caramu menafsirkan fakta atau data yang kamu kumpulkan, dan bagaimana teori itu dapat dinyatakan serta diuji secara terbuka?",
+  "Bagaimana kamu membaca istilah primitif dan autistik dalam unit ini tanpa memakainya sebagai label bagi manusia masa kini?"
+ ],
+ "rights_status": "Lev Semyonovich Vygotsky wafat 1934 sehingga Myshlenie i rech (1934) bebas hak cipta di Indonesia sejak 2005 (hidup+70 berakhir 2004). Teks Rusia dimuat dari redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Sotsekgiz 1934; aparat edisi modern tidak disalin. Terjemahan Inggris Hanfmann–Vakar 1962 dan Kozulin 1986 masih dilindungi dan tidak disalin maupun dijadikan dasar; terjemahan Indonesia, padanan istilah, dan syarah adalah tulisan baru langsung dari bahasa Rusia.",
+ "slug": "myshlenie-i-rech-unit-3",
+ "sort_order": 3,
+ "source": {
+  "name": "Kartaslov, Myshlenie i rech (sbornik) Lev Semyonovich Vygotsky, redaksi edisi kelima terpulihkan",
+  "url": "https://kartaslov.ru/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/%D0%9B%D0%B5%D0%B2_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%92%D1%8B%D0%B3%D0%BE%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%9C%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%80%D0%B5%D1%87%D1%8C_%28%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%29"
+ },
+ "source_name": "Kartaslov, Myshlenie i rech (sbornik) Lev Semyonovich Vygotsky, redaksi edisi kelima terpulihkan",
+ "source_url": "https://kartaslov.ru/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/%D0%9B%D0%B5%D0%B2_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%92%D1%8B%D0%B3%D0%BE%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%9C%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%80%D0%B5%D1%87%D1%8C_%28%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%29",
+ "status": "Dapat dibaca",
+ "syarah": {
+  "benefits": [
+   "Belajar membedakan pertanyaan kuantitatif tentang kekurangan anak dari pertanyaan kualitatif tentang karakter berpikirnya sendiri.",
+   "Menghargai metode klinis Piaget sebagai sumber fakta baru tanpa menganggap fakta berbicara sendiri tanpa teori.",
+   "Memahami krisis psikologi menurut Vygotsky: bahan faktual melimpah, fondasi metodologis belum tunggal, teori lahir ad hoc.",
+   "Mengenali egosentrisme sebagai mata rantai pusat yang menghimpun sinkretisme dan ciri logika anak lain dalam teori Piaget.",
+   "Membedakan pikiran terarah yang sadar, rasional, dan sosial dari pikiran autistik yang bawah sadar dan mengejar keinginan.",
+   "Melatih pembacaan kritis terhadap istilah primitif dan autistik masa itu agar tidak dipakai sebagai label bagi manusia masa kini.",
+   "Menyiapkan dasar untuk menilai kritik Vygotsky selanjutnya tentang asal-usul sosial tuturan dan berpikir anak."
+  ],
+  "global_meaning": "Unit ini membuka kritik Vygotsky terhadap Piaget dengan pengakuan yang besar sebelum keberatan diajukan. Piaget dipuji karena mengganti pertanyaan kuantitatif—berapa banyak yang belum diketahui anak dibandingkan orang dewasa—dengan pertanyaan kualitatif tentang karakter berpikir anak itu sendiri, dan karena metode klinisnya membanjiri psikologi anak dengan fakta baru. Namun Vygotsky segera menempatkan keberhasilan itu di dalam krisis psikologi: bahan faktual yang melimpah tidak diimbangi fondasi metodologis yang tunggal, sehingga setiap penemuan besar terpaksa menciptakan teorinya sendiri. Piaget berusaha berlindung di balik fakta murni, tetapi menurut Vygotsky fakta perkembangan selalu dibaca dalam cahaya teori, dan tugas bab ini adalah menyingkap teori yang tersembunyi itu. Teori tersebut diringkas pada satu mata rantai pusat, egosentrisme: seluruh ciri logika anak—sinkretisme, realisme intelektual, ketidakpahaman hubungan, kesulitan penyadaran—dihimpun kepadanya. Pikiran egosentris lalu ditempatkan Piaget sebagai bentuk antara, secara struktural dan fungsional, di antara pikiran autistik yang tidak terarah dan mengejar pemuasan keinginan, dan pikiran terarah yang sadar, rasional, sosial, serta dinyatakan dalam tuturan. Dengan demikian unit ini menyiapkan sasaran kritik berikutnya: jika egosentrisme adalah pertengahan antara autisme dan pikiran tersosialisasi, maka asal-usul, arah perkembangan, dan hubungan anak dengan lingkungan sosial menjadi penentu apakah bangunan Piaget berdiri atau runtuh.",
+  "misconceptions": "Kekeliruan pertama ialah mengira Vygotsky menolak Piaget seluruhnya; unit ini justru membuka dengan pengakuan bahwa penelitian Piaget merupakan zaman utuh, metode klinisnya tak tergantikan, dan perumusan kualitatifnya membuka jalan baru. Kekeliruan kedua ialah menyamakan egosentrisme anak dengan egoisme moral atau sifat manja; dalam rekonstruksi ini egosentrisme adalah kedudukan struktural dan fungsional pikiran di antara pikiran autistik dan pikiran tersosialisasi. Kekeliruan ketiga ialah membaca autistik dan primitif sebagai istilah klinis atau antropologis yang netral masa kini; keduanya adalah istilah historis dari psikoanalisis dan Lévy-Bruhl yang sarat asumsi zamannya dan wajib diberi pagar kritis. Kekeliruan keempat ialah menganggap Piaget tidak mempunyai teori karena ia mengaku hanya mengumpulkan fakta; justru dalil Vygotsky ialah teori itu ada, menentukan analisis fakta, dan karena itu harus dikritik secara terbuka.",
+  "phrase_sections": [
+   {
+    "arabic_phrase": "ребенок вовсе не маленький взрослый человек",
+    "explanation": "Frasa yang dikaitkan Vygotsky dengan Rousseau ini merangkum perputaran Piaget dalam satu kalimat sederhana. Anak bukan orang dewasa yang dikecilkan, sehingga kekurangannya tidak boleh diukur semata-mata sebagai selisih dari norma dewasa. Di balik kesederhanaan itu Vygotsky melihat gagasan perkembangan: berpikir anak mempunyai organisasi kualitatifnya sendiri yang berubah menurut hukumnya. Pujian ini penting karena kritik Vygotsky kelak bukan penolakan terhadap fakta Piaget, melainkan terhadap penjelasan teoretis atas fakta yang sama. Ia menerima titik berangkat perkembangan, lalu mempersoalkan arah dan sumber perkembangan yang diajukan Piaget.",
+    "heading": "Frasa yang dikaitkan Vygotsky dengan Rousseau ini merangkum perputaran Piaget dalam satu…"
+   },
+   {
+    "arabic_phrase": "то, что у ребенка есть",
+    "explanation": "Penekanan pada apa yang dimiliki anak menandai peralihan dari pencirian negatif ke pencirian positif. Psikologi tradisional mendaftar ketidakmampuan: tidak abstrak, tidak membentuk pengertian, tidak menghubungkan penilaian, tidak menyimpulkan. Piaget sebaliknya bertanya bentukan apa yang sungguh bekerja dalam pikiran anak. Bagi pembaca masa kini, frasa ini adalah pengingat metodologis yang tetap tajam: daftar kekurangan menyembunyikan struktur, sedangkan pertanyaan tentang apa yang ada membuka jalan bagi analisis perkembangan. Namun Vygotsky juga menyiapkan peringatan bahwa ciri positif yang ditemukan tetap memerlukan teori yang benar untuk menjelaskannya.",
+    "heading": "Penekanan pada apa yang dimiliki anak menandai peralihan dari pencirian negatif ke…"
+   },
+   {
+    "arabic_phrase": "существует много психологии, но не существует единой психологии",
+    "explanation": "Kutipan dari Brentano ini menjadi diagnosis krisis yang membingkai seluruh bab. Tanpa sistem ilmiah yang menyatukan pengetahuan psikologis, setiap penemuan faktual yang melampaui pengumpulan perincian terpaksa membangun teorinya sendiri, dan lahirlah banyak psikologi yang saling bersaing. Vygotsky menyebut akibatnya kedwian: langkah maju dalam fakta disertai langkah mundur dalam penafsiran, sehingga penemuan terpenting terbenam dalam gambaran prailmiah dan teori setengah metafisis yang dibuat ad hoc. Menempatkan Piaget dalam krisis ini berarti memuji faktanya sambil menolak anggapan bahwa fakta itu berbicara sendiri tanpa fondasi metodologis.",
+    "heading": "Kutipan dari Brentano ini menjadi diagnosis krisis yang membingkai seluruh bab. Tanpa…"
+   },
+   {
+    "arabic_phrase": "Но кто рассматривает факты, неизбежно рассматривает их в свете той или иной теории",
+    "explanation": "Kalimat ini adalah engsel argumentasi unit. Piaget menyatakan penelitiannya terutama kumpulan fakta dan bahan, disatukan oleh metode, bukan sistem, dan bahwa ia hanya mengikuti fakta sebagaimana eksperimen menyajikannya. Vygotsky menjawab bahwa eksperimen sendiri ditentukan hipotesis, dan peninjauan fakta selalu berlangsung dalam cahaya teori tertentu. Karena itu kritik yang sah bukan berhenti pada masalah tersendiri, melainkan mencari filsafat fakta di baliknya. Tanpa membuka teori yang tersembunyi, fakta yang kaya itu tetap bisu dan mati; dengan membukanya, pembaca dapat menilai apakah egosentrisme sungguh menjelaskan kesatuan ciri logika anak.",
+    "heading": "Kalimat ini adalah engsel argumentasi unit. Piaget menyatakan penelitiannya terutama kumpulan fakta…"
+   },
+   {
+    "arabic_phrase": "в эгоцентризме детского мышления",
+    "explanation": "Di sinilah Vygotsky menamai saraf pokok dan batu penjuru bangunan Piaget. Pertanyaannya adalah apakah ciri-ciri berpikir anak merupakan gejala lepas tanpa sebab bersama, atau keseluruhan berhubungan dengan logikanya sendiri. Jawaban Piaget, sebagaimana direkonstruksi Vygotsky, menghimpun sebagian besar ciri logika anak kepada egosentrisme, termasuk sinkretisme sebagai hasil langsungnya. Rekonstruksi ini adil sekaligus strategis: dengan menunjukkan bahwa penegasan atau penolakan egosentrisme menguatkan atau meruntuhkan seluruh benang teori, Vygotsky menentukan titik tepat tempat kritik harus diarahkan pada bagian-bagian berikutnya.",
+    "heading": "Di sinilah Vygotsky menamai saraf pokok dan batu penjuru bangunan Piaget. Pertanyaannya…"
+   },
+   {
+    "arabic_phrase": "представляет собой средину между аутизмом в строгом смысле слова и социализированной мыслью",
+    "explanation": "Hipotesis pokok Piaget dirumuskan sebagai kedudukan pertengahan pikiran anak. Secara struktur pikiran egosentris masih autistik, tetapi minatnya tidak hanya mengejar kebutuhan organis dan bermain; ia juga mengejar penyesuaian intelektual seperti pikiran dewasa. Secara fungsi ia lebih diarahkan pada pemuasan keinginan daripada penyesuaian dengan kenyataan, namun sudah berusaha menyesuaikan diri tanpa dapat dikomunikasikan sebagai demikian. Vygotsky membiarkan rumusan ini berdiri utuh sebelum mengujinya, sehingga pembaca melihat beban yang dipikul istilah autisme, egosentrisme, dan sosialisasi—istilah-istilah masa itu yang harus dibaca dengan pagar kritis, bukan sebagai diagnosis masa kini.",
+    "heading": "Hipotesis pokok Piaget dirumuskan sebagai kedudukan pertengahan pikiran anak. Secara struktur pikiran…"
+   }
+  ],
+  "references": [
+   "Lev Semyonovich Vygotsky, Мышление и речь (Myshlenie i rech) (1934)",
+   "Jean Piaget, Le langage et la pensée chez l'enfant (1923)",
+   "Jean Piaget, Le jugement et le raisonnement chez l'enfant (1924)",
+   "Lucien Lévy-Bruhl, Les fonctions mentales dans les sociétés inférieures (1910)"
+  ],
+  "youth_application": [
+   "Bagi pembaca muda, terutama yang belajar psikologi, pendidikan, atau mengasuh anak, unit ini berguna sebagai latihan menahan dua godaan sekaligus. Godaan pertama ialah menilai anak hanya dari apa yang belum bisa ia lakukan dibandingkan orang dewasa; Vygotsky melalui Piaget mengajarkan untuk bertanya lebih dahulu bentukan berpikir apa yang sedang bekerja pada anak. Godaan kedua ialah mengira data, observasi, atau kutipan penelitian cukup dengan sendirinya; unit ini menunjukkan bahwa setiap pengamatan dibaca dalam cahaya teori, sehingga teori yang tersembunyi harus dinyatakan dan diuji. Dalam praktik belajar, tuliskan asumsi di balik cara kita menafsirkan ucapan anak, bedakan fakta yang teramati dari penjelasan yang kita tambahkan, dan jangan memakai istilah lama seperti primitif atau autistik untuk merendahkan anak, masyarakat, atau penyandang disabilitas masa kini."
+  ]
+ },
+ "title_id": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)",
+ "title_original": "Глава вторая. Проблема речи и мышления ребенка в учении Ж. Пиаже (§I, bagian 1)",
+ "toc_label": "Unit 3 — Bab Kedua. Masalah Tuturan dan Berpikir Anak dalam Ajaran J. Piaget (§I, bagian 1)",
+ "translation_license": "Menunggu keputusan proyek",
+ "translator_notes": [
+  "Teks Rusia diambil verbatim per paragraf dari sumber Kartaslov baris 357-548, mulai judul Bab Kedua sampai paragraf berakhir (1, 376); penanda judul markdown dan tanda miring markdown dibuang, penanda catatan [2] dipertahankan inline dan isi catatannya cek terbuka. Field warisan arabic_vocalized dipakai untuk teks Rusia verbatim, transliteration diisi padanan istilah kunci dan nama per blok. Redaksi yang dipakai adalah edisi kelima terpulihkan yang dinyatakan sama dengan cetakan pertama 1934; kolasi dengan cetakan pertama 1934 dan keputusan varian redaksi tetap cek terbuka untuk Ren. Terjemahan Inggris yang masih dilindungi tidak disalin; terjemahan Indonesia dan syarah adalah tulisan baru dari teks Rusia.",
+  "Kutipan Piaget tentang pikiran anak, berpikir primitif Lévy-Bruhl, pikiran autistik dan simbolik Freud, dan kesadaran yang sakit Blondel (1, 408)[2]: Dimuat sebagaimana dikutip Vygotsky, penanda catatan [2] dipertahankan; isi catatan dan kolasi dengan teks Prancis Piaget jilid kedua tetap cek terbuka, terjemahan mengikuti bunyi kutipan Rusia Vygotsky, bukan terjemahan Inggris yang dilindungi. (status: hati-hati)",
+  "Kutipan kata pengantar E. Claparède untuk edisi Prancis buku Piaget (1, 60): Disampaikan Vygotsky sebagai perumusan terbaik perputaran Piaget dari masalah kuantitatif ke kualitatif; kolasi dengan kata pengantar Prancis Claparède cek terbuka. (status: hati-hati)",
+  "Dalil Rousseau bahwa anak bukan manusia dewasa kecil: Disampaikan Vygotsky sebagai dalil lama yang dikutip Piaget dalam bukunya dari kata-kata Rousseau, tanpa rujukan karya atau halaman; jangan dianggap kutipan terverifikasi dari teks Rousseau sebelum kolasi sumber primer. (status: hati-hati)",
+  "Kutipan-kutipan Piaget tentang kumpulan fakta (1, 64), logika anak (1, 370-371), sinkretisme (1, 389), pikiran terarah dan autistik (1, 95-96, 229), dan hipotesis pokok egosentrisme (1, 374, 376): Nomor (1, ...) adalah rujukan Vygotsky kepada karya Piaget yang dikutipnya; terjemahan mengikuti redaksi Rusia Vygotsky, kolasi dengan teks Prancis Piaget dan keputusan varian redaksi cek terbuka untuk Ren. (status: hati-hati)",
+  "Kutipan Brentano tentang banyak psikologi tanpa psikologi tunggal: Disampaikan Vygotsky dengan kata-kata Brentano tanpa rujukan karya atau halaman dalam rentang ini; nisbat dan bunyi persisnya cek terbuka. (status: hati-hati)"
+ ]
+}
