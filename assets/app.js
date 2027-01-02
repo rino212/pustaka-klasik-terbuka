@@ -4351,6 +4351,54 @@ const books = [
     "uploadOrder": 416,
     "readUrl": "baca/max-havelaar.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "majmu-al-fatawa",
+    "title": "Majmu' al-Fatawa: Kumpulan Fatwa Ibnu Taimiyah (Edisi Utuh Susunan Ibnu Qasim, Belum Tamat)",
+    "original": "مجموع الفتاوى",
+    "author": "Ibnu Taimiyah",
+    "collection": "Khazanah Islam",
+    "category": "Akidah dan Fatwa",
+    "status": "Belum tamat — proyek multi-tahun; 51 unit/1681 blok dapat dibaca (Jilid 1 Tawhid al-Uluhiyyah dan awal Jilid 2 Tawhid ar-Rububiyyah, susunan Ibnu Qasim); Arab berharakat dari sumber digital, belum terkolasi cetakan, bacaan ragu dinyatakan terbuka; fatwa konteks zaman Ibnu Taimiyah, bukan vonis masa kini. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "minutes": 2400,
+    "color": "linear-gradient(150deg,#365314,#1a2e05)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Majmu' al-Fatawa (مجموع الفتاوى), kumpulan fatwa dan risalah Taqiyuddin Ahmad bin 'Abdul Halim Ibnu Taimiyah (661–728 H/1263–1328 M), diterjemahkan baru ke bahasa Indonesia langsung dari matn Arabnya mengikuti susunan tematis edisi 'Abdurrahman bin Muhammad bin Qasim, jilid demi jilid (Jilid 1–35 teks Ibnu Taimiyah). Susunan, pembagian jilid, dan judul Ibnu Qasim diikuti berdasarkan analisis masa perlindungan kompilasi 50 tahun UU 28/2014 Pasal 59 ayat (1) huruf i yang sudah berakhir di Indonesia; patokan Indonesia ini dinyatakan terbuka dan hitungan yurisdiksi lain bisa berbeda. Pengantar Muhammad/'Abdurrahman bin Qasim, indeks umum dan taqrib jilid 36–37, indeks khusus tiap jilid, catatan kaki penyusun/editor, dan perwajahan cetakan modern tidak disalin; pengantar dan indeks proyek dibuat sendiri. BELUM TAMAT — proyek multi-tahun: yang dimuat pada tahap ini Unit 1–51 (1681 blok), yaitu Jilid 1 Kitab Tawhid al-Uluhiyyah (khutbah pembuka, Qa'idah fi al-Jama'ah wa al-Furqah, Qa'idah Jalilah tentang tawhid, tawassul, dan syafaat) dan awal Jilid 2 Kitab Tawhid ar-Rububiyyah (Qa'idah Awwaliyyah tentang fitrah dan bantahan atas wahdatul wujud). Arab berharakat apa adanya dari sumber digital Syamilah dan belum terkolasi terhadap halaman cetak edisi Ibnu Qasim/Kompleks Raja Fahd; bacaan ragu dinyatakan terbuka di tiap unit. Pagar isi: fatwa takfir, murtad, jihad, hudud, pemberontakan, dan talak dalam kitab ini adalah jawaban atas kasus dan zaman Ibnu Taimiyah — bukan vonis atas orang masa kini dan bukan izin main hakim sendiri; keputusan pribadi pembaca diarahkan kepada guru/ulama setempat. Pembahasan tawassul, ziarah kubur, istighatsah, dan bid'ah adalah posisi Ibnu Taimiyah dalam perdebatan ulama; syarah membedakan gambaran beliau tentang lawan pendapatnya dari posisi lawan itu sendiri, tanpa menjadikan polemik historis sebagai kebencian masa kini. Klaim medis/gaib tidak disajikan sebagai kepastian medis masa kini. Label kualitas: draf AI disunting Ren, belum ditinjau ahli independen. Entri ini terpisah dari Pilihan Majmu' al-Fatawa susunan proyek yang sudah ada di katalog.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 417,
+    "readUrl": "baca/majmu-al-fatawa.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "de-lesprit-des-lois",
+    "title": "Semangat Hukum-Hukum",
+    "original": "De l'esprit des lois (1748)",
+    "author": "Montesquieu",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat",
+    "status": "Selesai — 49 unit/3883 blok dapat dibaca utuh (Peringatan Pengarang, Kata Pengantar, Buku I–XXXI sampai akhir Bab XXXIV Buku XXXI; ±258704 kata Prancis); terjemahan baru dari Prancis Wikisource Garnier 1777, kolasi cetakan faksimile cek terbuka",
+    "minutes": 1800,
+    "color": "linear-gradient(150deg,#7c2d12,#431407)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 418,
+    "readUrl": "baca/de-lesprit-des-lois.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "de-la-democratie-en-amerique",
+    "title": "Demokrasi di Amerika",
+    "original": "De la démocratie en Amérique",
+    "author": "Tocqueville",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat Politik",
+    "status": "Belum tamat — Unit 1–5/313 blok dapat dibaca (Peringatan Edisi Kesepuluh, Pendahuluan, Bab I–II + catatan pengarang 1–62); terjemahan baru dari Prancis Gutenberg #30513 edisi Pagnerre 1848, kolasi faksimile 1848 dan varian 1835 cek terbuka",
+    "minutes": 300,
+    "color": "linear-gradient(150deg,#1e3a8a,#172554)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De la démocratie en Amérique (terbit pertama 1835) karya Alexis de Tocqueville (1805–1859), kajian klasik tentang demokrasi, kesetaraan keadaan, adat, dan kebebasan di Amerika Serikat. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis Project Gutenberg #30513, edisi kedua belas yang ditinjau dan diperbaiki, Paris: Pagnerre, 1848 — edisi revisi terakhir semasa hidup pengarang, ditambah Peringatan Edisi Kesepuluh; keputusan memakai redaksi 1848 ini dinyatakan terbuka, dan terjemahan Indonesia modern tidak disalin. Yang baru terbit ialah Unit 1–5 (313 blok sejajar): halaman judul ringkas, Peringatan Edisi Kesepuluh, Pendahuluan utuh, Bab I, dan Bab II utuh beserta catatan pengarang 1–62; buku ini belum tamat dan unit berikutnya menyusul per klaster sesudah audit pola. Pembaca perlu membaca gambaran penduduk asli, ras, perbudakan, agama, dan kolonialisme pemukim Inggris dalam buku ini sebagai konteks klasik abad ke-19 yang kritis: klaim Tocqueville dibedakan dari penelitian modern dan bukan pembenaran perbudakan atau kekerasan masa kini, juga bukan vonis atas orang masa kini. Penanda miring garis bawah Gutenberg dibuang dinyatakan terbuka per unit; kolasi faksimile Pagnerre 1848 dan varian edisi pertama 1835 masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi menunggu keputusan proyek.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 419,
+    "readUrl": "baca/de-la-democratie-en-amerique.html",
+    "readLabel": "Baca"
   }
 ];
 
