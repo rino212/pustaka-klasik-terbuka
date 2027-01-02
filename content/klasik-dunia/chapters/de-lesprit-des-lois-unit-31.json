@@ -1,0 +1,1339 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII): 111 blok Prancis/Indonesia sejajar 1:1 (EDL-31.01–EDL-31.111); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-31-done",
+  "glossary": [
+    {
+      "definition": "Délos = Delos; Mithridate = Mithridates; île = pulau; chapitre = bab.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "Délos = Delos; Corinthe = Korintus; Strabon = Strabo; Romains = orang Romawi; Italie = Italia; Grece = Yunani.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "Mithridate = Mithridates; Alexandre = Aleksander; barbares = orang barbar (istilah historis); colonies = koloni; vaisseaux = kapal; liberté = kebebasan.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "Mithridate = Mithridates; Europe = Eropa; Romains = orang Romawi; barbares = orang barbar (istilah historis); fortune = keberuntungan/kekayaan; vaisseaux = kapal.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "Délos = Delos; Mithridate = Mithridates; Carthage = Kartago; Romains = orang Romawi; Grece = Yunani; commerce = perdagangan.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "Carthage = Kartago; Corinthe = Korintus; Romains = orang Romawi; colonies = koloni; terre = tanah/bumi.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "Romains = orang Romawi; marine = kelautan; chapitre = bab.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "gens de mer = pelaut; troupes de terre = pasukan darat; Romains = orang Romawi; terre = tanah/bumi; mer = laut; lois = undang-undang.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "gens de mer = pelaut; marine = kelautan; citoyens = warga; mer = laut.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "troupes de terre = pasukan darat; Romains = orang Romawi; terre = tanah/bumi; mer = laut; or = emas.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "Romains = orang Romawi; commerce = perdagangan; chapitre = bab.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "Carthage = Kartago; Marseille = Marseille; Romains = orang Romawi; barbares = orang barbar (istilah historis); commerce = perdagangan; négociant = pedagang.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "commerce = perdagangan; provinces = provinsi; guerres = perang; gouvernement = pemerintahan; ville = kota.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "droit des gens = hukum bangsa-bangsa; esclaves = budak; droit = hak/hukum; peuples = bangsa-bangsa; hommes = manusia/laki-laki.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "droit civil = hukum perdata; Constantin = Konstantinus; Romains = orang Romawi; marchandises = barang dagangan; esclaves = budak; enfans = anak-anak.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "Romains = orang Romawi; commerce = perdagangan; état = negara.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "Romains = orang Romawi; barbares = orang barbar (istilah historis); commerce = perdagangan; chapitre = bab.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "Europe = Eropa; Théodose = Theodosius; Romains = orang Romawi; barbares = orang barbar (istilah historis); empire = kekaisaran; commerce = perdagangan.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "barbares = orang barbar (istilah historis); Italie = Italia; guerre = perang; prince = pangeran/penguasa.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "Romains = orang Romawi; barbares = orang barbar (istilah historis); empire = kekaisaran; étapes = pos perbekalan; commercer = berdagang.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "Arabie = Arabia; Indes = Hindia; Romains = orang Romawi; commerce = perdagangan; chapitre = bab.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "Arabie = Arabia; Indes = Hindia; Strabon = Strabo; commerce = perdagangan; richesses = kekayaan; argent = perak/uang.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "Arabie = Arabia; Auguste = Augustus; Égypte = Mesir; peuples = bangsa-bangsa.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "commerce = perdagangan; marchandises = barang dagangan; monnoie = mata uang; argent = perak/uang; or = emas; peuples = bangsa-bangsa.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "Romains = orang Romawi; Parthes = orang Parthia; commerce = perdagangan; guerre = perang; peuples = bangsa-bangsa; nature = alam/hakikat.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "Indes = Hindia; Rome = Roma; Strabon = Strabo; Romains = orang Romawi; Égypte = Mesir; commerce = perdagangan.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "Arabie = Arabia; Indes = Hindia; Amérique = Amerika; Rome = Roma; Romains = orang Romawi; empire = kekaisaran.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "nombre des citoyens = jumlah warga; Rome = Roma; Romains = orang Romawi; univers = alam semesta/dunia; commerce = perdagangan; marchandises = barang dagangan.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "Indes = Hindia; Strabon = Strabo; Romains = orang Romawi; Égypte = Mesir; commerce = perdagangan.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "Alexandre = Aleksander; Indes = Hindia; Europe = Eropa; Égypte = Mesir; empire = kekaisaran; commerce = perdagangan.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "Indes = Hindia; étapes = pos perbekalan; commerce = perdagangan; marchandises = barang dagangan; marchands = pedagang; espece = jenis.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "Égypte = Mesir; empire = kekaisaran; commerce = perdagangan; terres = tanah; or = emas.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "Romains = orang Romawi; Parthes = orang Parthia; Égypte = Mesir; empire = kekaisaran.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "Romains = orang Romawi; Parthes = orang Parthia; commerce = perdagangan; religion = agama; mœurs = adat.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "Rome = Roma; empire = kekaisaran; matiere = pokok bahasan; commerce = perdagangan; privileges = hak istimewa; peuple = rakyat.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "Romains = orang Romawi; commerce = perdagangan; chapitre = bab.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "barbares = orang barbar (istilah historis); empire = kekaisaran; commerce = perdagangan; peuple = rakyat.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "Europe = Eropa; commerce = perdagangan.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "moitié = separuh; commerce = perdagangan; loi = undang-undang; pays = negeri.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "droit civil = hukum perdata; étrangers = orang asing; droit = hak/hukum; hommes = manusia/laki-laki.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "richesses = kekayaan; pauvreté = kemiskinan; mer = laut; peuples = bangsa-bangsa.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "Romains = orang Romawi; univers = alam semesta/dunia; lois = undang-undang.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "réglement = peraturan; chapitre = bab.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "commerce = perdagangan; marchands = pedagang; mer = laut; lois = undang-undang; peuples = bangsa-bangsa; nation = bangsa.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "Romains = orang Romawi; commerce = perdagangan; chapitre = bab.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "Indes = Hindia; Égypte = Mesir; commerce = perdagangan; marchandises = barang dagangan; richesses = kekayaan; pays = negeri.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "Europe = Eropa; commerce = perdagangan; chapitre = bab.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "prêt à intérêt = pinjaman berbunga; commerce = perdagangan; intérêt = bunga; prêt = pinjaman.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "commerce = perdagangan; usures = riba/bunga; argent = perak/uang; nation = bangsa.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "peuples = bangsa-bangsa.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "Angleterre = Inggris; citoyens = warga; privileges = hak istimewa; argent = perak/uang; pays = negeri.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "France = Prancis; biens = kebaikan/harta; espece = jenis; christianisme = kekristenan; terres = tanah; loi = undang-undang.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "commerce = perdagangan; argent = perak/uang; prince = pangeran/penguasa; pays = negeri.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "lettres de change = surat wesel; France = Prancis; Auguste = Augustus; biens = kebaikan/harta; commerce = perdagangan; négociant = pedagang.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "commerce = perdagangan.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "commerce = perdagangan; pere = ayah; loi = undang-undang; droit = hak/hukum; livre = buku.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "gouvernement = pemerintahan.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "état = negara.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "intérêt = bunga; hommes = manusia/laki-laki.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "Europe = Eropa; état = negara; chapitre = bab.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "Amérique = Amerika; univers = alam semesta/dunia; boussole = kompas.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "Indes = Hindia; mer = laut.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "Indes = Hindia; Italie = Italia; univers = alam semesta/dunia; commerce = perdagangan; nations = bangsa-bangsa; pays = negeri.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "Indes = Hindia; commerce = perdagangan; lois = undang-undang.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "maison d’Autriche = Wangsa Austria; empire = kekaisaran; fortune = keberuntungan/kekayaan; succession = pewarisan; univers = alam semesta/dunia.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "Espagne = Spanyol; Amérique = Amerika; Europe = Eropa; états = negara-negara; prince = pangeran/penguasa.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "Alexandre = Aleksander; nations = bangsa-bangsa.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "Indes = Hindia; Amérique = Amerika; Europe = Eropa; nations = bangsa-bangsa.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "empire = kekaisaran; commerce = perdagangan; conquête = penaklukan; terres = tanah; état = negara; états = negara-negara.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "compagnie commerçante = perusahaan dagang; colonies = koloni; dépendance = ketergantungan; état = negara.",
+      "term": "Blok 70"
+    },
+    {
+      "definition": "empire = kekaisaran; commerce = perdagangan; colonies = koloni; peuples = bangsa-bangsa; ville = kota.",
+      "term": "Blok 71"
+    },
+    {
+      "definition": "Europe = Eropa; commerce = perdagangan; colonie = koloni; guerre = perang; lois = undang-undang; peuples = bangsa-bangsa.",
+      "term": "Blok 72"
+    },
+    {
+      "definition": "commerce = perdagangan; colonies = koloni; état = negara.",
+      "term": "Blok 73"
+    },
+    {
+      "definition": "commerce = perdagangan; colonies = koloni; liberté = kebebasan; lois = undang-undang; état = negara.",
+      "term": "Blok 74"
+    },
+    {
+      "definition": "Europe = Eropa; commerce = perdagangan; colonie = koloni; loi = undang-undang.",
+      "term": "Blok 75"
+    },
+    {
+      "definition": "Plutarque = Plutarchus; Romains = orang Romawi; univers = alam semesta/dunia; terre = tanah/bumi; mer = laut; guerre = perang.",
+      "term": "Blok 76"
+    },
+    {
+      "definition": "colonies = koloni; nations = bangsa-bangsa.",
+      "term": "Blok 77"
+    },
+    {
+      "definition": "Tite-Live = Livius; commerce = perdagangan; colonies = koloni; lois = undang-undang; pays = negeri.",
+      "term": "Blok 78"
+    },
+    {
+      "definition": "Indes = Hindia; Amérique = Amerika; Europe = Eropa; matiere = pokok bahasan; commerce = perdagangan.",
+      "term": "Blok 79"
+    },
+    {
+      "definition": "Amérique = Amerika; univers = alam semesta/dunia; commerce = perdagangan; marchandise = barang dagangan; navigation = pelayaran; mines = tambang.",
+      "term": "Blok 80"
+    },
+    {
+      "definition": "Europe = Eropa.",
+      "term": "Blok 81"
+    },
+    {
+      "definition": "Hollande = Belanda; Angleterre = Inggris; France = Prancis; Europe = Eropa; commerce = perdagangan; navigation = pelayaran.",
+      "term": "Blok 82"
+    },
+    {
+      "definition": "Espagne = Spanyol; Amérique = Amerika; richesses = kekayaan; chapitre = bab.",
+      "term": "Blok 83"
+    },
+    {
+      "definition": "Espagne = Spanyol; Amérique = Amerika; Europe = Eropa; commerce = perdagangan; quantité = jumlah; argent = perak/uang.",
+      "term": "Blok 84"
+    },
+    {
+      "definition": "prince = pangeran/penguasa.",
+      "term": "Blok 85"
+    },
+    {
+      "definition": "Espagne = Spanyol; richesses = kekayaan; monarchie = monarki; nature = alam/hakikat.",
+      "term": "Blok 86"
+    },
+    {
+      "definition": "richesse de fiction = kekayaan fiktif; prix = harga; argent = perak/uang; or = emas; signe = tanda; signes = tanda-tanda.",
+      "term": "Blok 87"
+    },
+    {
+      "definition": "richesses de signes = kekayaan tanda; Espagne = Spanyol; Europe = Eropa; conquête = penaklukan; mines = tambang; richesses = kekayaan.",
+      "term": "Blok 88"
+    },
+    {
+      "definition": "Europe = Eropa; prix = harga; argent = perak/uang.",
+      "term": "Blok 89"
+    },
+    {
+      "definition": "Espagne = Spanyol; Europe = Eropa; moitié = separuh; mines = tambang; métal = logam; quantité = jumlah.",
+      "term": "Blok 90"
+    },
+    {
+      "definition": "moitié = separuh; argent = perak/uang.",
+      "term": "Blok 91"
+    },
+    {
+      "definition": "moitié = separuh.",
+      "term": "Blok 92"
+    },
+    {
+      "definition": "Espagne = Spanyol; Europe = Eropa; moitié = separuh; mines = tambang; quantité = jumlah; argent = perak/uang.",
+      "term": "Blok 93"
+    },
+    {
+      "definition": "Espagne = Spanyol; richesses = kekayaan.",
+      "term": "Blok 94"
+    },
+    {
+      "definition": "Indes = Hindia; commerce = perdagangan; mines = tambang; quantité = jumlah; travail = pekerjaan; argent = perak/uang.",
+      "term": "Blok 95"
+    },
+    {
+      "definition": "mines = tambang.",
+      "term": "Blok 96"
+    },
+    {
+      "definition": "Europe = Eropa; or = emas; chapitre = bab.",
+      "term": "Blok 97"
+    },
+    {
+      "definition": "Indes = Hindia; Espagne = Spanyol; or = emas.",
+      "term": "Blok 98"
+    },
+    {
+      "definition": "banques = bank; argent = perak/uang; or = emas; signe = tanda; signes = tanda-tanda; nations = bangsa-bangsa.",
+      "term": "Blok 99"
+    },
+    {
+      "definition": "crédit public = kredit publik; mines = tambang.",
+      "term": "Blok 100"
+    },
+    {
+      "definition": "Indes = Hindia; Europe = Eropa; commerce = perdagangan; marchandises = barang dagangan; prix = harga; argent = perak/uang.",
+      "term": "Blok 101"
+    },
+    {
+      "definition": "Espagne = Spanyol; commerce = perdagangan; nations = bangsa-bangsa.",
+      "term": "Blok 102"
+    },
+    {
+      "definition": "Espagne = Spanyol; Hollande = Belanda; argent = perak/uang; or = emas; états = negara-negara.",
+      "term": "Blok 103"
+    },
+    {
+      "definition": "mines = tambang; état = negara; pays = negeri; hommes = manusia/laki-laki.",
+      "term": "Blok 104"
+    },
+    {
+      "definition": "mines = tambang; travail = pekerjaan; terres = tanah.",
+      "term": "Blok 105"
+    },
+    {
+      "definition": "Indes = Hindia; Espagne = Spanyol.",
+      "term": "Blok 106"
+    },
+    {
+      "definition": "Indes = Hindia; Espagne = Spanyol; commerce = perdagangan; marchandises = barang dagangan.",
+      "term": "Blok 107"
+    },
+    {
+      "definition": "Espagne = Spanyol; fortune = keberuntungan/kekayaan; commerce = perdagangan; richesses = kekayaan; étrangers = orang asing; habitans = penduduk.",
+      "term": "Blok 108"
+    },
+    {
+      "definition": "richesses = kekayaan; provinces = provinsi; état = negara; peuple = rakyat; pays = negeri.",
+      "term": "Blok 109"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 110"
+    },
+    {
+      "definition": "Indes = Hindia; Espagne = Spanyol; commerce = perdagangan; marchandises = barang dagangan; étrangers = orang asing; obstacles = rintangan.",
+      "term": "Blok 111"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-31",
+  "id_number": 31,
+  "intro": "Unit 31 memuat paruh kedua Buku XXI (Bab XII–XXIII): Delos dan Mithridates, watak Romawi terhadap kelautan dan perdagangan, perdagangan dengan bangsa-bangsa di luar kekaisaran, Arabia dan Hindia, kehancuran perdagangan sesudah Roma runtuh di Barat, kebangkitan perdagangan Eropa melalui surat wesel, penemuan dua dunia baru, kekayaan yang ditarik Spanyol dari Amerika, dan masalah monopoli perdagangan Hindia. Penaklukan, kolonialisme, pengangkutan manusia Afrika untuk kerja tambang dan tanah Amerika, kekerasan terhadap orang Yahudi, serta istilah bangsa dan agama abad ke-18 disajikan sebagai bahan historis yang harus dibaca kritis, bukan sebagai pembenaran atau ajakan masa kini. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)",
+  "lessons_for_youth": [
+    "Perdagangan tumbuh di tempat yang aman dan dipercaya, bukan hanya di tempat yang letaknya strategis.",
+    "Watak lembaga menentukan apakah ambisi diarahkan pada penaklukan atau pertukaran yang produktif.",
+    "Alat kredit dapat melindungi kekayaan dari kekerasan, tetapi juga membuatnya makin abstrak dan tersembunyi.",
+    "Teknologi navigasi mengubah dunia sekaligus membuka jalan bagi kolonialisme dan kerja paksa.",
+    "Emas dan perak adalah tanda kekayaan; nilainya turun bila tanda bertambah lebih cepat daripada barang nyata.",
+    "Monopoli menaikkan harga dan melemahkan pertukaran, bahkan bagi negara yang mengklaim menguasainya.",
+    "Kekayaan bangsa harus diukur dari kemampuan menghasilkan dan menukar secara adil, bukan tumpukan logam."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)",
+  "number": 31,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-31",
+  "paragraphs": [
+    {
+      "english": "CHAPITRE XII. — Île de Délos. Mithridate.",
+      "french": "CHAPITRE XII. — Île de Délos. Mithridate.",
+      "id": "EDL-31.01",
+      "indonesian": "BAB XII. — Pulau Delos. Mithridates.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Corinthe ayant été détruite par les Romains, les marchands se retirerent à Délos: la religion & la vénération des peuples faisoit regarder cette île comme un lieu de sureté: de plus, elle étoit très-bien située pour le commerce de l’Italie & de l’Asie, qui, depuis l’anéantissement de l’Afrique & l’affoiblissement de la Grece, étoit devenu plus important. Note: Voyez Strabon, liv. X.",
+      "french": "Corinthe ayant été détruite par les Romains, les marchands se retirerent à Délos: la religion & la vénération des peuples faisoit regarder cette île comme un lieu de sureté: de plus, elle étoit très-bien située pour le commerce de l’Italie & de l’Asie, qui, depuis l’anéantissement de l’Afrique & l’affoiblissement de la Grece, étoit devenu plus important. Note: Voyez Strabon, liv. X.",
+      "id": "EDL-31.02",
+      "indonesian": "Setelah Korintus dihancurkan oleh orang Romawi, para pedagang mengungsi ke Delos: agama dan penghormatan bangsa-bangsa membuat pulau ini dipandang sebagai tempat yang aman; selain itu, letaknya sangat baik untuk perdagangan Italia dan Asia, yang sejak kehancuran Afrika dan melemahnya Yunani menjadi lebih penting. Catatan: Lihat Strabo, buku X.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Dès les premiers temps les Grecs envoyerent, comme nous avons dit, des colonies sur la Propontide & le Pont-Euxin: elles conserverent, sans les Perses, leurs lois & leur liberté. Alexandre, qui n’étoit parti que contre les barbares, ne les attaqua pas. Il ne paroît pas même que les rois de Pont, qui en occuperent plusieurs, leur eussent ôté leur gouvernement politique. Notes: Il confirma la liberté de la ville d’Amise, colonie Athénienne, qui avoit joui de l’état populaire, même sous les rois de Perse. Lucullus qui prit Synope & Amise, leur rendit la liberté, & rappella les habitans qui s’étoient enfuis sur leurs vaisseaux.; Voyez ce qu’écrit Appien sur les Phanagoréens, les Amisiens, les Synopiens, dans son livre de la guerre contre Mithridate.",
+      "french": "Dès les premiers temps les Grecs envoyerent, comme nous avons dit, des colonies sur la Propontide & le Pont-Euxin: elles conserverent, sans les Perses, leurs lois & leur liberté. Alexandre, qui n’étoit parti que contre les barbares, ne les attaqua pas. Il ne paroît pas même que les rois de Pont, qui en occuperent plusieurs, leur eussent ôté leur gouvernement politique. Notes: Il confirma la liberté de la ville d’Amise, colonie Athénienne, qui avoit joui de l’état populaire, même sous les rois de Perse. Lucullus qui prit Synope & Amise, leur rendit la liberté, & rappella les habitans qui s’étoient enfuis sur leurs vaisseaux.; Voyez ce qu’écrit Appien sur les Phanagoréens, les Amisiens, les Synopiens, dans son livre de la guerre contre Mithridate.",
+      "id": "EDL-31.03",
+      "indonesian": "Sejak masa-masa awal orang Yunani, sebagaimana telah kami katakan, mengirim koloni ke Propontis dan Pontus Euxinus: koloni-koloni itu, tanpa orang Persia, mempertahankan undang-undang dan kebebasan mereka. Aleksander, yang berangkat hanya melawan orang barbar, tidak menyerang mereka. Bahkan tampaknya raja-raja Pontus, yang menduduki beberapa di antaranya, tidak merampas pemerintahan politik mereka. Catatan: Ia mengukuhkan kebebasan kota Amisus, koloni Athena, yang telah menikmati keadaan rakyat bahkan di bawah raja-raja Persia. Lucullus, yang merebut Sinope dan Amisus, mengembalikan kebebasan kepada mereka dan memanggil kembali penduduk yang telah melarikan diri dengan kapal mereka.; Lihat yang ditulis Appianus tentang orang Phanagoria, Amisus, dan Sinope, dalam bukunya tentang perang melawan Mithridates.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "La puissance de ces rois augmenta, si-tôt qu’ils les eurent soumises. Mithridate se trouva en état d’acheter par-tout des troupes; de réparer continuellement ses pertes; d’avoir des ouvriers, des vaisseaux, des machines de guerre; de se procurer des alliés; de corrompre ceux des Romains, & les Romains mêmes; de soudoyer les barbares de l’Asie & de l’Europe; de faire la guerre long-temps, & par conséquent de discipliner les troupes: il put les armer, & les instruire dans l’art militaire des Romains, & former des corps considérables de leurs transfuges, enfin il put faire de grandes pertes, & souffrir de grands échecs, sans périr: & il n’auroit point péri, si, dans les prospérités, le roi voluptueux & barbare n’avoit pas détruit ce que, dans la mauvaise fortune, avoit fait le grand prince. Notes: Voyez Appien, sur les trésors immenses que Mithridate employa dans ses guerres, ceux qu’il avoit cachés, ceux qu’il perdit si souvent par la trahison des siens, ceux qu’on trouva après sa mort.; Il perdit une fois 170000 hommes, & de nouvelles armées reparurent d’abord.; Voyez Appien, de la guerre contre Mithridate.; Voyez Appien, de la guerre contre Mithridate.",
+      "french": "La puissance de ces rois augmenta, si-tôt qu’ils les eurent soumises. Mithridate se trouva en état d’acheter par-tout des troupes; de réparer continuellement ses pertes; d’avoir des ouvriers, des vaisseaux, des machines de guerre; de se procurer des alliés; de corrompre ceux des Romains, & les Romains mêmes; de soudoyer les barbares de l’Asie & de l’Europe; de faire la guerre long-temps, & par conséquent de discipliner les troupes: il put les armer, & les instruire dans l’art militaire des Romains, & former des corps considérables de leurs transfuges, enfin il put faire de grandes pertes, & souffrir de grands échecs, sans périr: & il n’auroit point péri, si, dans les prospérités, le roi voluptueux & barbare n’avoit pas détruit ce que, dans la mauvaise fortune, avoit fait le grand prince. Notes: Voyez Appien, sur les trésors immenses que Mithridate employa dans ses guerres, ceux qu’il avoit cachés, ceux qu’il perdit si souvent par la trahison des siens, ceux qu’on trouva après sa mort.; Il perdit une fois 170000 hommes, & de nouvelles armées reparurent d’abord.; Voyez Appien, de la guerre contre Mithridate.; Voyez Appien, de la guerre contre Mithridate.",
+      "id": "EDL-31.04",
+      "indonesian": "Kekuasaan raja-raja ini bertambah segera setelah mereka menundukkan koloni-koloni itu. Mithridates berada dalam keadaan mampu membeli pasukan di mana-mana; terus-menerus memulihkan kerugiannya; memiliki pekerja, kapal, dan mesin perang; memperoleh sekutu; menyuap sekutu orang Romawi dan orang Romawi sendiri; menggaji orang barbar Asia dan Eropa; berperang lama dan karena itu mendisiplinkan pasukan: ia dapat mempersenjatai mereka, melatih mereka dalam seni militer Romawi, dan membentuk korps besar dari para pembelot mereka; akhirnya ia dapat menimbulkan kerugian besar dan menanggung kegagalan besar tanpa binasa: dan ia tidak akan binasa seandainya, dalam kemakmuran, raja yang gemar kesenangan dan barbar itu tidak menghancurkan apa yang dalam nasib buruk telah dibuat oleh pangeran besar itu. Catatan: Lihat Appianus, tentang harta sangat besar yang dipakai Mithridates dalam perang-perangnya, yang disembunyikannya, yang begitu sering hilang karena pengkhianatan orang-orangnya, dan yang ditemukan sesudah kematiannya.; Ia pernah kehilangan 170000 orang, dan pasukan-pasukan baru segera muncul kembali.; Lihat Appianus, tentang perang melawan Mithridates.; Lihat Appianus, tentang perang melawan Mithridates.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "C’est ainsi que, dans le temps que les Romains étoient au comble de la grandeur, & qu’ils sembloient n’avoir à craindre qu’eux-mêmes, Mithridate remit en question ce que la prise de Carthage, les défaites de Philippe, d’Antiochus & de Persée, avoient décidé. Jamais guerre ne fut plus funeste: & les deux partis ayant une grande puissance & des avantages mutuels, les peuples de la Grece & de l’Asie furent détruits, ou comme amis de Mithridate, ou comme ses ennemis. Délos fut enveloppée dans le malheur commun. Le commerce tomba de toutes parts; il falloit bien qu’il fût détruit, les peuples mêmes l’étoient.",
+      "french": "C’est ainsi que, dans le temps que les Romains étoient au comble de la grandeur, & qu’ils sembloient n’avoir à craindre qu’eux-mêmes, Mithridate remit en question ce que la prise de Carthage, les défaites de Philippe, d’Antiochus & de Persée, avoient décidé. Jamais guerre ne fut plus funeste: & les deux partis ayant une grande puissance & des avantages mutuels, les peuples de la Grece & de l’Asie furent détruits, ou comme amis de Mithridate, ou comme ses ennemis. Délos fut enveloppée dans le malheur commun. Le commerce tomba de toutes parts; il falloit bien qu’il fût détruit, les peuples mêmes l’étoient.",
+      "id": "EDL-31.05",
+      "indonesian": "Demikianlah, pada masa orang Romawi berada di puncak kebesaran dan tampaknya hanya perlu takut kepada diri mereka sendiri, Mithridates mempertanyakan kembali apa yang telah diputuskan oleh perebutan Kartago serta kekalahan Philippus, Antiokhus, dan Perseus. Tidak pernah ada perang yang lebih celaka: dan karena kedua pihak memiliki kekuasaan besar dan keuntungan timbal balik, bangsa-bangsa Yunani dan Asia dihancurkan, entah sebagai kawan Mithridates atau sebagai musuhnya. Delos terseret dalam malapetaka bersama. Perdagangan runtuh di segala pihak; perdagangan memang harus hancur, karena bangsa-bangsanya sendiri telah hancur.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Romains, suivant un systême dont j’ai parlé ailleurs, destructeurs pour ne pas paroître conquérans, ruinerent Carthage & Corinthe: &, par une telle pratique, ils se seroient peut-être perdus, s’ils n’avoient pas conquis toute la terre. Quand les rois de Pont se rendirent maîtres des colonies Grecques du Pont-Euxin, ils n’eurent garde de détruire ce qui devoit être la cause de leur grandeur. Note: Dans les considérations sur les causes de la grandeur des Romains.",
+      "french": "Les Romains, suivant un systême dont j’ai parlé ailleurs, destructeurs pour ne pas paroître conquérans, ruinerent Carthage & Corinthe: &, par une telle pratique, ils se seroient peut-être perdus, s’ils n’avoient pas conquis toute la terre. Quand les rois de Pont se rendirent maîtres des colonies Grecques du Pont-Euxin, ils n’eurent garde de détruire ce qui devoit être la cause de leur grandeur. Note: Dans les considérations sur les causes de la grandeur des Romains.",
+      "id": "EDL-31.06",
+      "indonesian": "Orang Romawi, mengikuti suatu sistem yang telah saya bicarakan di tempat lain, menghancurkan agar tidak tampak sebagai penakluk, meruntuhkan Kartago dan Korintus: dan dengan praktik demikian mereka mungkin telah binasa seandainya tidak menaklukkan seluruh bumi. Ketika raja-raja Pontus menjadi tuan atas koloni-koloni Yunani di Pontus Euxinus, mereka berhati-hati tidak menghancurkan apa yang akan menjadi sebab kebesaran mereka. Catatan: Dalam Pertimbangan tentang sebab-sebab kebesaran orang Romawi.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Du génie des Romains pour la marine.",
+      "french": "CHAPITRE XIII. — Du génie des Romains pour la marine.",
+      "id": "EDL-31.07",
+      "indonesian": "BAB XIII. — Tentang watak orang Romawi terhadap kelautan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Romains ne faisoient cas que des troupes de terre, dont l’esprit étoit de rester toujours ferme, de combattre au même lieu & d’y mourir. Ils ne pouvoient estimer la pratique des gens de mer qui se présentent au combat, fuient, reviennent, évitent toujours le danger, emploient la ruse, rarement la force. Tout cela n’étoit point du génie des Grecs, & étoit encore moins de celui des Romains. Note: Comme l’a remarqué Platon, liv. IV. des lois.",
+      "french": "Les Romains ne faisoient cas que des troupes de terre, dont l’esprit étoit de rester toujours ferme, de combattre au même lieu & d’y mourir. Ils ne pouvoient estimer la pratique des gens de mer qui se présentent au combat, fuient, reviennent, évitent toujours le danger, emploient la ruse, rarement la force. Tout cela n’étoit point du génie des Grecs, & étoit encore moins de celui des Romains. Note: Comme l’a remarqué Platon, liv. IV. des lois.",
+      "id": "EDL-31.08",
+      "indonesian": "Orang Romawi hanya menghargai pasukan darat, yang semangatnya ialah tetap teguh selalu, bertempur di tempat yang sama, dan mati di sana. Mereka tidak dapat menghargai praktik para pelaut yang tampil bertempur, melarikan diri, kembali, selalu menghindari bahaya, memakai tipu muslihat, dan jarang memakai kekuatan. Semua itu bukan watak orang Yunani, dan lebih-lebih bukan watak orang Romawi. Catatan: Sebagaimana dicatat Plato, buku IV Undang-Undang.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Ils ne destinoient donc à la marine que ceux qui n’étoient pas des citoyens assez considérables pour avoir place dans les légions: les gens de mer étoient ordinairement des affranchis. Note: Polybe, liv. V.",
+      "french": "Ils ne destinoient donc à la marine que ceux qui n’étoient pas des citoyens assez considérables pour avoir place dans les légions: les gens de mer étoient ordinairement des affranchis. Note: Polybe, liv. V.",
+      "id": "EDL-31.09",
+      "indonesian": "Karena itu mereka hanya menempatkan di angkatan laut orang-orang yang bukan warga cukup terpandang untuk mendapat tempat dalam legiun: para pelaut biasanya adalah budak yang dimerdekakan. Catatan: Polybius, buku V.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Nous n’avons aujourd’hui ni la même estime pour les troupes de terre, ni le même mépris pour celles de mer. Chez les premieres l’art est diminué; chez les secondes il est augmenté: or on estime les choses à proportion du degré de suffisance qui est requis pour le bien faire. Notes: Voyez les considérations sur les causes de la grandeur des Romains, &c.; Ibid.",
+      "french": "Nous n’avons aujourd’hui ni la même estime pour les troupes de terre, ni le même mépris pour celles de mer. Chez les premieres l’art est diminué; chez les secondes il est augmenté: or on estime les choses à proportion du degré de suffisance qui est requis pour le bien faire. Notes: Voyez les considérations sur les causes de la grandeur des Romains, &c.; Ibid.",
+      "id": "EDL-31.10",
+      "indonesian": "Kita hari ini tidak memiliki penghargaan yang sama terhadap pasukan darat, maupun penghinaan yang sama terhadap pasukan laut. Pada yang pertama seninya berkurang; pada yang kedua seninya bertambah: padahal hal-hal dihargai sebanding dengan tingkat kecakapan yang diperlukan untuk melakukannya dengan baik. Catatan: Lihat Pertimbangan tentang sebab-sebab kebesaran orang Romawi, dan sebagainya.; Di tempat yang sama.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XIV. — Du génie des Romains pour le commerce.",
+      "french": "CHAPITRE XIV. — Du génie des Romains pour le commerce.",
+      "id": "EDL-31.11",
+      "indonesian": "BAB XIV. — Tentang watak orang Romawi terhadap perdagangan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "On n’a jamais remarqué aux Romains de jalousie sur le commerce. Ce fut comme nation rivale, & non comme nation commerçante, qu’ils attaquerent Carthage. Ils favoriserent les villes qui faisoient le commerce, quoiqu’elles ne fussent pas sujettes; ainsi ils augmenterent par la cession de plusieurs pays la puissance de Marseille. Ils craignoient tout des barbares, & rien d’un peuple négociant. D’ailleurs leur génie, leur gloire, leur éducation militaire, la forme de leur gouvernement, les éloignoient du commerce.",
+      "french": "On n’a jamais remarqué aux Romains de jalousie sur le commerce. Ce fut comme nation rivale, & non comme nation commerçante, qu’ils attaquerent Carthage. Ils favoriserent les villes qui faisoient le commerce, quoiqu’elles ne fussent pas sujettes; ainsi ils augmenterent par la cession de plusieurs pays la puissance de Marseille. Ils craignoient tout des barbares, & rien d’un peuple négociant. D’ailleurs leur génie, leur gloire, leur éducation militaire, la forme de leur gouvernement, les éloignoient du commerce.",
+      "id": "EDL-31.12",
+      "indonesian": "Tidak pernah terlihat pada orang Romawi kecemburuan terhadap perdagangan. Mereka menyerang Kartago sebagai bangsa saingan, bukan sebagai bangsa pedagang. Mereka menguntungkan kota-kota yang berdagang, sekalipun kota-kota itu tidak tunduk; demikianlah mereka menambah kekuasaan Marseille dengan penyerahan beberapa negeri. Mereka takut akan segala hal dari orang barbar, dan tidak takut apa pun dari bangsa pedagang. Lagi pula watak mereka, kemuliaan mereka, pendidikan militer mereka, dan bentuk pemerintahan mereka menjauhkan mereka dari perdagangan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Dans la ville, on n’étoit occupé que de guerres, d’élections, de brigues & de procès; à la campagne, que d’agriculture; & dans les provinces un gouvernement dur & tyrannique étoit incompatible avec le commerce.",
+      "french": "Dans la ville, on n’étoit occupé que de guerres, d’élections, de brigues & de procès; à la campagne, que d’agriculture; & dans les provinces un gouvernement dur & tyrannique étoit incompatible avec le commerce.",
+      "id": "EDL-31.13",
+      "indonesian": "Di kota, orang hanya sibuk dengan perang, pemilihan, intrik, dan perkara pengadilan; di pedesaan, hanya dengan pertanian; dan di provinsi-provinsi pemerintahan yang keras dan tiranik tidak cocok dengan perdagangan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Que si leur constitution politique y étoit opposée, leur droit des gens n’y répugnoit pas moins. « Les peuples, dit le jurisconsulte Pomponius, avec lesquels nous n’avons ni amitié, ni hospitalité, ni alliance, ne sont point nos ennemis: cependant si une chose qui nous appartient, tombe entre leurs mains, ils en sont propriétaires, les hommes libres deviennent leurs esclaves; & ils sont dans les mêmes termes à notre égard ». Note: Leg. V. §. 2. ff. de captivis.",
+      "french": "Que si leur constitution politique y étoit opposée, leur droit des gens n’y répugnoit pas moins. « Les peuples, dit le jurisconsulte Pomponius, avec lesquels nous n’avons ni amitié, ni hospitalité, ni alliance, ne sont point nos ennemis: cependant si une chose qui nous appartient, tombe entre leurs mains, ils en sont propriétaires, les hommes libres deviennent leurs esclaves; & ils sont dans les mêmes termes à notre égard ». Note: Leg. V. §. 2. ff. de captivis.",
+      "id": "EDL-31.14",
+      "indonesian": "Jika konstitusi politik mereka menentangnya, hukum bangsa-bangsa mereka pun tidak kurang menolaknya. «Bangsa-bangsa, kata ahli hukum Pomponius, yang dengan mereka kita tidak mempunyai persahabatan, keramahtamahan, maupun persekutuan, bukanlah musuh kita: namun jika sesuatu milik kita jatuh ke tangan mereka, mereka menjadi pemiliknya, orang-orang bebas menjadi budak mereka; dan mereka berada dalam kedudukan yang sama terhadap kita». Catatan: Undang-undang V, § 2, Digest, tentang tawanan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Leur droit civil n’étoit pas moins accablant. La loi de Constantin, après avoir déclaré bâtards les enfans des personnes viles qui se sont mariées avec celles d’une condition relevée, confond les femmes qui ont une boutique de marchandises, avec les esclaves, les cabaretieres, les femmes de théâtre, les filles d’un homme qui tient un lieu de prostitution, ou qui a été condamné à combattre sur l’arene: ceci descendoit des anciennes institutions des Romains. Note: Quæ mercimoniis publicè prœsuit. Leg. I. cod. de natural. liberis.",
+      "french": "Leur droit civil n’étoit pas moins accablant. La loi de Constantin, après avoir déclaré bâtards les enfans des personnes viles qui se sont mariées avec celles d’une condition relevée, confond les femmes qui ont une boutique de marchandises, avec les esclaves, les cabaretieres, les femmes de théâtre, les filles d’un homme qui tient un lieu de prostitution, ou qui a été condamné à combattre sur l’arene: ceci descendoit des anciennes institutions des Romains. Note: Quæ mercimoniis publicè prœsuit. Leg. I. cod. de natural. liberis.",
+      "id": "EDL-31.15",
+      "indonesian": "Hukum perdata mereka tidak kurang menindas. Undang-undang Konstantinus, setelah menyatakan anak haram anak-anak orang hina yang menikah dengan orang berkedudukan tinggi, menyamakan perempuan yang mempunyai toko barang dagangan dengan budak, pemilik kedai minuman, perempuan teater, anak perempuan laki-laki yang menjalankan tempat pelacuran, atau yang dihukum bertarung di arena: hal ini turun dari lembaga-lembaga kuno orang Romawi. Catatan: Yang secara terbuka mengurus barang dagangan. Undang-undang I, Kodeks, tentang anak-anak alami.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Je sais bien que des gens pleins de ces deux idées; l’une que le commerce est la chose du monde la plus utile à un état; & l’autre, que les Romains avoient la meilleure police du monde, ont cru qu’ils avoient beaucoup encouragé & honoré le commerce: mais la vérité est qu’ils y ont rarement pensé.",
+      "french": "Je sais bien que des gens pleins de ces deux idées; l’une que le commerce est la chose du monde la plus utile à un état; & l’autre, que les Romains avoient la meilleure police du monde, ont cru qu’ils avoient beaucoup encouragé & honoré le commerce: mais la vérité est qu’ils y ont rarement pensé.",
+      "id": "EDL-31.16",
+      "indonesian": "Saya tahu benar bahwa orang-orang yang penuh dengan dua gagasan ini — yang satu bahwa perdagangan adalah hal paling berguna di dunia bagi suatu negara, dan yang lain bahwa orang Romawi mempunyai ketertiban terbaik di dunia — telah percaya bahwa mereka sangat mendorong dan menghormati perdagangan: tetapi kebenarannya ialah mereka jarang memikirkannya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XV. — Commerce des Romains avec les barbares.",
+      "french": "CHAPITRE XV. — Commerce des Romains avec les barbares.",
+      "id": "EDL-31.17",
+      "indonesian": "BAB XV. — Perdagangan orang Romawi dengan orang barbar.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Romains avoient fait de l’Europe, de l’Asie & de l’Afrique, un vaste empire: la foiblesse des peuples & la tyrannie du commandement unirent toutes les parties de ce corps immense. Pour lors la politique Romaine fut de se séparer de toutes les nations qui n’avoient pas été assujetties: la crainte de leur porter l’art de vaincre, fit négliger l’art de s’enrichir. Ils firent des lois pour empêcher tout commerce avec les barbares. « Que personne, disent Valens & Gratien, n’envoie du vin, de l’huile ou d’autres liqueurs aux barbares, même pour en goûter; qu’on ne leur porte point de l’or, ajoutent Gratien, Valentinien & Théodose, & que même ce qu’ils en ont, on le leur ôte avec finesse ». Le transport du fer fut défendu sous peine de la vie. Notes: Leg. ad Barbarium, cod. quæ res exportari non debeant.; Led. II. cod. de commerc. & mercator.",
+      "french": "Les Romains avoient fait de l’Europe, de l’Asie & de l’Afrique, un vaste empire: la foiblesse des peuples & la tyrannie du commandement unirent toutes les parties de ce corps immense. Pour lors la politique Romaine fut de se séparer de toutes les nations qui n’avoient pas été assujetties: la crainte de leur porter l’art de vaincre, fit négliger l’art de s’enrichir. Ils firent des lois pour empêcher tout commerce avec les barbares. « Que personne, disent Valens & Gratien, n’envoie du vin, de l’huile ou d’autres liqueurs aux barbares, même pour en goûter; qu’on ne leur porte point de l’or, ajoutent Gratien, Valentinien & Théodose, & que même ce qu’ils en ont, on le leur ôte avec finesse ». Le transport du fer fut défendu sous peine de la vie. Notes: Leg. ad Barbarium, cod. quæ res exportari non debeant.; Led. II. cod. de commerc. & mercator.",
+      "id": "EDL-31.18",
+      "indonesian": "Orang Romawi telah menjadikan Eropa, Asia, dan Afrika suatu kekaisaran luas: kelemahan bangsa-bangsa dan tirani pemerintahan menyatukan semua bagian tubuh raksasa ini. Pada masa itu politik Romawi ialah memisahkan diri dari semua bangsa yang belum ditundukkan: ketakutan membawa kepada mereka seni menang membuat seni memperkaya diri diabaikan. Mereka membuat undang-undang untuk mencegah segala perdagangan dengan orang barbar. «Jangan seorang pun, kata Valens dan Gratianus, mengirim anggur, minyak, atau minuman lain kepada orang barbar, bahkan untuk dicicipi; jangan membawa emas kepada mereka, tambah Gratianus, Valentinianus, dan Theodosius, dan bahkan apa yang mereka miliki darinya hendaklah diambil dari mereka dengan kelicikan». Pengangkutan besi dilarang dengan ancaman hukuman mati. Catatan: Undang-undang kepada Barbarius, Kodeks, barang-barang apa yang tidak boleh diekspor.; Undang-undang II, Kodeks, tentang perdagangan dan pedagang.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Domitien, prince timide, fit arracher les vignes dans la Gaule, de crainte sans doute que cette liqueur n’y attirât les barbares, comme elle les avoit autrefois attirés en Italie. Probus & Julien, qui ne les redouterent jamais, en rétablirent la plantation. Note: Leg. II. quæ res exporti non debeant; & Procope, guerre des Perses, liv. I.",
+      "french": "Domitien, prince timide, fit arracher les vignes dans la Gaule, de crainte sans doute que cette liqueur n’y attirât les barbares, comme elle les avoit autrefois attirés en Italie. Probus & Julien, qui ne les redouterent jamais, en rétablirent la plantation. Note: Leg. II. quæ res exporti non debeant; & Procope, guerre des Perses, liv. I.",
+      "id": "EDL-31.19",
+      "indonesian": "Domitianus, pangeran penakut, menyuruh mencabut tanaman anggur di Galia, pastilah karena takut minuman itu menarik orang barbar ke sana, sebagaimana dahulu minuman itu menarik mereka ke Italia. Probus dan Julianus, yang tidak pernah takut kepada mereka, memulihkan penanamannya. Catatan: Undang-undang II, barang-barang apa yang tidak boleh diekspor; dan Procopius, Perang Persia, buku I.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Je sais bien que dans la foiblesse de l’empire, les barbares obligerent les Romains d’établir des étapes & de commercer avec eux. Mais cela même prouve que l’esprit des Romains étoit de ne pas commercer. Note: Voyez les considérations sur les causes de la grandeur des Romains & de leur décadence. Paris, 1755.",
+      "french": "Je sais bien que dans la foiblesse de l’empire, les barbares obligerent les Romains d’établir des étapes & de commercer avec eux. Mais cela même prouve que l’esprit des Romains étoit de ne pas commercer. Note: Voyez les considérations sur les causes de la grandeur des Romains & de leur décadence. Paris, 1755.",
+      "id": "EDL-31.20",
+      "indonesian": "Saya tahu benar bahwa dalam kelemahan kekaisaran, orang barbar memaksa orang Romawi mendirikan pos perbekalan dan berdagang dengan mereka. Tetapi justru itu membuktikan bahwa semangat orang Romawi ialah tidak berdagang. Catatan: Lihat Pertimbangan tentang sebab-sebab kebesaran orang Romawi dan kemunduran mereka. Paris, 1755.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XVI. — Du commerce des Romains avec l’Arabie & les Indes.",
+      "french": "CHAPITRE XVI. — Du commerce des Romains avec l’Arabie & les Indes.",
+      "id": "EDL-31.21",
+      "indonesian": "BAB XVI. — Tentang perdagangan orang Romawi dengan Arabia dan India.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Le négoce de l’Arabie heureuse & celui des Indes furent les deux branches, & presque les seules, du commerce extérieur. Les Arabes avoient de grandes richesses: ils les tiroient de leurs mers & de leurs forêts; & comme ils achetoient peu, & vendoient beaucoup, ils attiroient à eux l’or & l’argent de leurs voisins. Note: Pline, liv. VII. chapitre xxviii; & Strabon, liv. XVI.",
+      "french": "Le négoce de l’Arabie heureuse & celui des Indes furent les deux branches, & presque les seules, du commerce extérieur. Les Arabes avoient de grandes richesses: ils les tiroient de leurs mers & de leurs forêts; & comme ils achetoient peu, & vendoient beaucoup, ils attiroient à eux l’or & l’argent de leurs voisins. Note: Pline, liv. VII. chapitre xxviii; & Strabon, liv. XVI.",
+      "id": "EDL-31.22",
+      "indonesian": "Perdagangan Arabia Felix dan perdagangan India adalah dua cabang, dan hampir satu-satunya, perdagangan luar negeri. Orang Arab mempunyai kekayaan besar: mereka memperolehnya dari laut dan hutan mereka; dan karena mereka membeli sedikit serta menjual banyak, mereka menarik kepada mereka emas dan perak tetangga mereka. Catatan: Plinius, buku VII, bab xxviii; dan Strabo, buku XVI.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Auguste connut leur opulence, & il résolut de les avoir pour amis, ou pour ennemis. Il fit passer Elius Gallus d’Égypte en Arabie. Celui-ci trouva des peuples oisifs, tranquilles & peu aguerris. Il donna des batailles, fit des sieges, & ne perdit que sept soldats: mais la perfidie de ses guides, les marches, le climat, la faim, la soif, les maladies, des mesures mal prises, lui firent perdre son armée. Note: Ibid.",
+      "french": "Auguste connut leur opulence, & il résolut de les avoir pour amis, ou pour ennemis. Il fit passer Elius Gallus d’Égypte en Arabie. Celui-ci trouva des peuples oisifs, tranquilles & peu aguerris. Il donna des batailles, fit des sieges, & ne perdit que sept soldats: mais la perfidie de ses guides, les marches, le climat, la faim, la soif, les maladies, des mesures mal prises, lui firent perdre son armée. Note: Ibid.",
+      "id": "EDL-31.23",
+      "indonesian": "Augustus mengetahui kemakmuran mereka, dan ia memutuskan menjadikan mereka kawan atau musuh. Ia menyuruh Aelius Gallus berangkat dari Mesir ke Arabia. Gallus menemukan bangsa-bangsa yang menganggur, tenang, dan kurang terlatih berperang. Ia memberikan pertempuran, melakukan pengepungan, dan hanya kehilangan tujuh prajurit: tetapi pengkhianatan para pemandunya, perjalanan, iklim, kelaparan, kehausan, penyakit, dan langkah-langkah yang salah diambil membuatnya kehilangan pasukannya. Catatan: Di tempat yang sama.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Il fallut donc se contenter de négocier avec les Arabes comme les autres peuples avoient fait, c’est-à-dire, de leur porter de l’or & de l’argent pour leurs marchandises. On commerce encore avec eux de la même maniere; la caravane d’Alep & le vaisseau royal de Suez y portent des sommes immenses. Note: Les caravanes d’Alep & de Suez y portent deux millions de notre monnoie, & il en passe autant en fraude; le vaisseau royal de Suez y porte aussi deux millions.",
+      "french": "Il fallut donc se contenter de négocier avec les Arabes comme les autres peuples avoient fait, c’est-à-dire, de leur porter de l’or & de l’argent pour leurs marchandises. On commerce encore avec eux de la même maniere; la caravane d’Alep & le vaisseau royal de Suez y portent des sommes immenses. Note: Les caravanes d’Alep & de Suez y portent deux millions de notre monnoie, & il en passe autant en fraude; le vaisseau royal de Suez y porte aussi deux millions.",
+      "id": "EDL-31.24",
+      "indonesian": "Karena itu orang harus puas berdagang dengan orang Arab sebagaimana bangsa-bangsa lain telah lakukan, yaitu membawa emas dan perak kepada mereka untuk barang dagangan mereka. Orang masih berdagang dengan mereka dengan cara yang sama; kafilah Aleppo dan kapal kerajaan Suez membawa ke sana jumlah yang sangat besar. Catatan: Kafilah-kafilah Aleppo dan Suez membawa ke sana dua juta mata uang kita, dan jumlah yang sama lewat secara selundupan; kapal kerajaan Suez juga membawa dua juta ke sana.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "La nature avoit destiné les Arabes au commerce; elle ne les avoit pas destinés à la guerre: mais lorsque ces peuples tranquilles se trouverent sur les frontieres des Parthes & des Romains, ils devinrent auxiliaires des uns & des autres. Elius Gallus les avoit trouvés commerçans; Mahomet les trouva guerriers: il leur donna de l’enthousiasme, & les voilà conquérans.",
+      "french": "La nature avoit destiné les Arabes au commerce; elle ne les avoit pas destinés à la guerre: mais lorsque ces peuples tranquilles se trouverent sur les frontieres des Parthes & des Romains, ils devinrent auxiliaires des uns & des autres. Elius Gallus les avoit trouvés commerçans; Mahomet les trouva guerriers: il leur donna de l’enthousiasme, & les voilà conquérans.",
+      "id": "EDL-31.25",
+      "indonesian": "Alam telah menakdirkan orang Arab untuk perdagangan; alam tidak menakdirkan mereka untuk perang: tetapi ketika bangsa-bangsa yang tenang ini berada di perbatasan orang Parthia dan orang Romawi, mereka menjadi pembantu kedua pihak. Aelius Gallus menemukan mereka sebagai pedagang; Muhammad menemukan mereka sebagai pejuang: ia memberi mereka semangat berkobar, dan jadilah mereka penakluk.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Le commerce des Romains aux Indes étoit considérable. Strabon avoit appris en Égypte qu’ils y employoient cent vingt navires: ce commerce ne se soutenoit encore que par leur argent. Ils y envoyoient tous les ans cinquante millions de sesterces. Pline dit que les marchandises qu’on en rapportoit, se vendoient à Rome le centuple. Je crois qu’il parle trop généralement: ce profit fait une fois, tout le monde aura voulu le faire, & dès ce moment personne ne l’aura fait. Notes: Liv. II. pag 81.; Liv. VI. ch. xxiii.",
+      "french": "Le commerce des Romains aux Indes étoit considérable. Strabon avoit appris en Égypte qu’ils y employoient cent vingt navires: ce commerce ne se soutenoit encore que par leur argent. Ils y envoyoient tous les ans cinquante millions de sesterces. Pline dit que les marchandises qu’on en rapportoit, se vendoient à Rome le centuple. Je crois qu’il parle trop généralement: ce profit fait une fois, tout le monde aura voulu le faire, & dès ce moment personne ne l’aura fait. Notes: Liv. II. pag 81.; Liv. VI. ch. xxiii.",
+      "id": "EDL-31.26",
+      "indonesian": "Perdagangan orang Romawi ke India cukup besar. Strabo telah mendengar di Mesir bahwa mereka memakai seratus dua puluh kapal di sana: perdagangan ini masih hanya ditopang oleh uang mereka. Mereka mengirim ke sana setiap tahun lima puluh juta sesterces. Plinius berkata barang dagangan yang dibawa kembali dari sana dijual di Roma seratus kali lipat. Saya kira ia berbicara terlalu umum: keuntungan itu sekali diperoleh, semua orang akan ingin memperolehnya, dan sejak saat itu tidak seorang pun akan memperolehnya. Catatan: Buku II, hlm. 81.; Buku VI, bab xxiii.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "On peut mettre en question s’il fut avantageux aux Romains de faire le commerce de l’Arabie & des Indes. Il falloit qu’ils y envoyassent leur argent; & ils n’avoient pas comme nous, la ressource de l’Amérique, qui supplée à ce que nous envoyons. Je suis persuadé qu’une des raisons qui fit augmenter chez eux la valeur numéraire des monnoies, c’est-à-dire, établir le billon, fut la rareté de l’argent, causée par le transport continuel qui s’en faisoit aux Indes. Que si les marchandises de ce pays se vendoient à Rome le centuple, ce profit des Romains se faisoit sur les Romains mêmes, & n’enrichissoit point l’empire.",
+      "french": "On peut mettre en question s’il fut avantageux aux Romains de faire le commerce de l’Arabie & des Indes. Il falloit qu’ils y envoyassent leur argent; & ils n’avoient pas comme nous, la ressource de l’Amérique, qui supplée à ce que nous envoyons. Je suis persuadé qu’une des raisons qui fit augmenter chez eux la valeur numéraire des monnoies, c’est-à-dire, établir le billon, fut la rareté de l’argent, causée par le transport continuel qui s’en faisoit aux Indes. Que si les marchandises de ce pays se vendoient à Rome le centuple, ce profit des Romains se faisoit sur les Romains mêmes, & n’enrichissoit point l’empire.",
+      "id": "EDL-31.27",
+      "indonesian": "Orang dapat mempertanyakan apakah menguntungkan bagi orang Romawi melakukan perdagangan Arabia dan India. Mereka harus mengirim uang mereka ke sana; dan mereka tidak mempunyai, seperti kita, sumber daya Amerika, yang menggantikan apa yang kita kirim. Saya yakin bahwa salah satu sebab yang membuat nilai nominal mata uang mereka naik, yaitu menetapkan billon, ialah kelangkaan perak, yang disebabkan oleh pengangkutan terus-menerus yang dilakukan ke India. Jika barang dagangan negeri itu dijual di Roma seratus kali lipat, keuntungan orang Romawi ini diperoleh atas orang Romawi sendiri, dan tidak memperkaya kekaisaran.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "On pourra dire, d’un autre côté, que ce commerce procuroit aux Romains une grande navigation, c’est-à-dire, une grande puissance; que des marchandises nouvelles augmentoient le commerce intérieur, favorisoient les arts, entretenoient l’industrie; que le nombre des citoyens se multiplioit à proportion des nouveaux moyens qu’on avoit de vivre; que ce nouveau commerce produisoit le luxe que nous avons prouvé être aussi favorable au gouvernement d’un seul, que fatal à celui de plusieurs; que cet établissement fut de même date que la chute de leur république; que le luxe à Rome étoit nécessaire; & qu’il falloit bien qu’une ville qui attiroit à elle toutes les richesses de l’univers, les rendit par son luxe.",
+      "french": "On pourra dire, d’un autre côté, que ce commerce procuroit aux Romains une grande navigation, c’est-à-dire, une grande puissance; que des marchandises nouvelles augmentoient le commerce intérieur, favorisoient les arts, entretenoient l’industrie; que le nombre des citoyens se multiplioit à proportion des nouveaux moyens qu’on avoit de vivre; que ce nouveau commerce produisoit le luxe que nous avons prouvé être aussi favorable au gouvernement d’un seul, que fatal à celui de plusieurs; que cet établissement fut de même date que la chute de leur république; que le luxe à Rome étoit nécessaire; & qu’il falloit bien qu’une ville qui attiroit à elle toutes les richesses de l’univers, les rendit par son luxe.",
+      "id": "EDL-31.28",
+      "indonesian": "Di pihak lain orang dapat berkata bahwa perdagangan ini memberi orang Romawi pelayaran besar, yaitu kekuasaan besar; bahwa barang dagangan baru menambah perdagangan dalam negeri, menguntungkan kesenian, memelihara industri; bahwa jumlah warga bertambah sebanding dengan cara-cara hidup baru yang dimiliki; bahwa perdagangan baru ini menghasilkan kemewahan yang telah kami buktikan sama menguntungkannya bagi pemerintahan seorang diri sebagaimana mematikannya bagi pemerintahan banyak orang; bahwa lembaga ini sezaman dengan jatuhnya republik mereka; bahwa kemewahan di Roma diperlukan; dan bahwa kota yang menarik kepada dirinya semua kekayaan alam semesta memang harus mengembalikannya melalui kemewahannya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Strabon dit que le commerce des Romains aux Indes étoit beaucoup plus considérable que celui des rois d’Égypte: & il est singulier que les Romains, qui connoissoient peu le commerce, ayent eu pour celui des Indes plus d’attention que n’en eurent les rois d’Égypte, qui l’avoient, pour ainsi dire, sous les yeux. Il faut expliquer ceci. Note: Il dit, au liv. XII, que les Romains y employoient cent vingt navires; & au liv. XVII, que les rois Grecs y en envoyoient à peine vingt.",
+      "french": "Strabon dit que le commerce des Romains aux Indes étoit beaucoup plus considérable que celui des rois d’Égypte: & il est singulier que les Romains, qui connoissoient peu le commerce, ayent eu pour celui des Indes plus d’attention que n’en eurent les rois d’Égypte, qui l’avoient, pour ainsi dire, sous les yeux. Il faut expliquer ceci. Note: Il dit, au liv. XII, que les Romains y employoient cent vingt navires; & au liv. XVII, que les rois Grecs y en envoyoient à peine vingt.",
+      "id": "EDL-31.29",
+      "indonesian": "Strabo berkata perdagangan orang Romawi ke India jauh lebih besar daripada perdagangan raja-raja Mesir: dan aneh bahwa orang Romawi, yang sedikit mengenal perdagangan, memberi perhatian lebih besar kepada perdagangan India daripada raja-raja Mesir, yang memilikinya, boleh dikatakan, di depan mata mereka. Hal ini perlu dijelaskan. Catatan: Ia berkata, dalam buku XII, bahwa orang Romawi memakai seratus dua puluh kapal di sana; dan dalam buku XVII, bahwa raja-raja Yunani hampir tidak mengirim dua puluh kapal ke sana.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Après la mort d’Alexandre, les rois d’Égypte établirent aux Indes un commerce maritime, & les rois de Syrie, qui eurent les provinces les plus orientales de l’empire, & par conséquent les Indes, maintinrent ce commerce dont nous avons parlé au chapitre VI, qui se faisoit par les terres & par les fleuves, & qui avoit reçu de nouvelles facilités par l’établissement des colonies Macédoniennes: de sorte que l’Europe communiquoit avec les Indes, & par l’Égypte, & par le royaume de Syrie.",
+      "french": "Après la mort d’Alexandre, les rois d’Égypte établirent aux Indes un commerce maritime, & les rois de Syrie, qui eurent les provinces les plus orientales de l’empire, & par conséquent les Indes, maintinrent ce commerce dont nous avons parlé au chapitre VI, qui se faisoit par les terres & par les fleuves, & qui avoit reçu de nouvelles facilités par l’établissement des colonies Macédoniennes: de sorte que l’Europe communiquoit avec les Indes, & par l’Égypte, & par le royaume de Syrie.",
+      "id": "EDL-31.30",
+      "indonesian": "Sesudah kematian Aleksander, raja-raja Mesir mendirikan perdagangan laut ke India, dan raja-raja Suriah, yang memiliki provinsi-provinsi paling timur kekaisaran dan karena itu India, mempertahankan perdagangan yang telah kami bicarakan dalam bab VI, yang dilakukan melalui darat dan sungai, dan yang telah menerima kemudahan-kemudahan baru dari pendirian koloni-koloni Makedonia: sehingga Eropa berhubungan dengan India, baik melalui Mesir maupun melalui kerajaan Suriah.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Le démembrement qui se fit du royaume de Syrie, d’où se forma celui de Bactriane, ne fit aucun tort à ce commerce. Marin Tyrien, cité par Ptolomée, parle des découvertes faites aux Indes par le moyen de quelques marchands Macédoniens. Celles que les expéditions des rois n’avoient pas faites, les marchands les firent. Nous voyons dans Ptolomée, qu’ils allerent depuis la tour de Pierre jusqu’à Sera: & la découverte faite par les marchands d’une étape si reculée, située dans la partie orientale & septentrionale de la Chine, fut une espece de prodige. Ainsi, sous les rois de Syrie & de Bactriane, les marchandises du midi de l’Inde passoient, par l’Indus, l’Oxus & la mer Caspienne, en Occident; & celles des contrées plus orientales & plus septentrionales étoient portées depuis Sera, la tour de Pierre, & autres étapes, jusqu’à l’Euphrate. Ces marchands faisoient leur route, tenant, à peu près, le quarantieme degré de latitude nord, par des pays qui sont au couchant de la Chine, plus policés qu’ils ne sont aujourd’hui, parce que les Tartares ne les avoient pas encore infectés. Notes: Liv. I. ch. II.; Liv. VI. ch. xiii; Nos meilleures cartes placent la tour de Pierre au centieme degré de longitude, & environ le quarantieme de latitude.",
+      "french": "Le démembrement qui se fit du royaume de Syrie, d’où se forma celui de Bactriane, ne fit aucun tort à ce commerce. Marin Tyrien, cité par Ptolomée, parle des découvertes faites aux Indes par le moyen de quelques marchands Macédoniens. Celles que les expéditions des rois n’avoient pas faites, les marchands les firent. Nous voyons dans Ptolomée, qu’ils allerent depuis la tour de Pierre jusqu’à Sera: & la découverte faite par les marchands d’une étape si reculée, située dans la partie orientale & septentrionale de la Chine, fut une espece de prodige. Ainsi, sous les rois de Syrie & de Bactriane, les marchandises du midi de l’Inde passoient, par l’Indus, l’Oxus & la mer Caspienne, en Occident; & celles des contrées plus orientales & plus septentrionales étoient portées depuis Sera, la tour de Pierre, & autres étapes, jusqu’à l’Euphrate. Ces marchands faisoient leur route, tenant, à peu près, le quarantieme degré de latitude nord, par des pays qui sont au couchant de la Chine, plus policés qu’ils ne sont aujourd’hui, parce que les Tartares ne les avoient pas encore infectés. Notes: Liv. I. ch. II.; Liv. VI. ch. xiii; Nos meilleures cartes placent la tour de Pierre au centieme degré de longitude, & environ le quarantieme de latitude.",
+      "id": "EDL-31.31",
+      "indonesian": "Pemecahan kerajaan Suriah, yang darinya terbentuk kerajaan Baktria, tidak merugikan perdagangan ini sama sekali. Marinus dari Tirus, yang dikutip Ptolemaeus, berbicara tentang penemuan-penemuan yang dilakukan di India melalui beberapa pedagang Makedonia. Penemuan yang tidak dilakukan oleh ekspedisi raja-raja, dilakukan oleh para pedagang. Kita melihat dalam Ptolemaeus bahwa mereka pergi dari Menara Batu sampai Sera: dan penemuan oleh para pedagang atas pos perbekalan yang begitu jauh, terletak di bagian timur dan utara Cina, adalah semacam keajaiban. Demikianlah, di bawah raja-raja Suriah dan Baktria, barang dagangan India selatan lewat melalui Indus, Oxus, dan Laut Kaspia ke Barat; dan barang dari daerah-daerah yang lebih timur dan lebih utara dibawa dari Sera, Menara Batu, dan pos-pos lain sampai Efrat. Para pedagang ini menempuh jalan mereka, kira-kira mengikuti derajat empat puluh lintang utara, melalui negeri-negeri di sebelah barat Cina, yang lebih beradab daripada sekarang, karena orang Tartar belum menjangkiti mereka. Catatan: Buku I, bab II.; Buku VI, bab xiii; Peta-peta terbaik kita menempatkan Menara Batu pada derajat seratus bujur, dan sekitar derajat empat puluh lintang.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Or, pendant que l’empire de Syrie étendoit si fort son commerce du côté des terres, l’Égypte n’augmenta pas beaucoup son commerce maritime.",
+      "french": "Or, pendant que l’empire de Syrie étendoit si fort son commerce du côté des terres, l’Égypte n’augmenta pas beaucoup son commerce maritime.",
+      "id": "EDL-31.32",
+      "indonesian": "Padahal, sementara kekaisaran Suriah begitu memperluas perdagangannya ke arah darat, Mesir tidak banyak menambah perdagangan lautnya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Parthes parurent, & fonderent leur empire: & lorsque l’Égypte tomba sous la puissance des Romains, cet empire étoit dans sa force, & avoit reçu son extension.",
+      "french": "Les Parthes parurent, & fonderent leur empire: & lorsque l’Égypte tomba sous la puissance des Romains, cet empire étoit dans sa force, & avoit reçu son extension.",
+      "id": "EDL-31.33",
+      "indonesian": "Orang Parthia muncul dan mendirikan kekaisaran mereka: dan ketika Mesir jatuh ke bawah kekuasaan orang Romawi, kekaisaran ini berada dalam kekuatannya dan telah menerima perluasannya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Romains & les Parthes furent deux puissances rivales, qui combattirent, non pas pour savoir qui devoit regner, mais exister. Entre les deux empires, il se forma des déserts; entre les deux empires, on fut toujours sous les armes: bien loin qu’il y eût de commerce, il n’y eut pas même de communication. L’ambition, la jalousie, la religion, la haine, les mœurs, séparerent tout. Ainsi le commerce entre l’occident & l’orient, qui avoit eu plusieurs routes, n’en eut plus qu’une; & Alexandrie étant devenue la seule étape, cette étape grossit.",
+      "french": "Les Romains & les Parthes furent deux puissances rivales, qui combattirent, non pas pour savoir qui devoit regner, mais exister. Entre les deux empires, il se forma des déserts; entre les deux empires, on fut toujours sous les armes: bien loin qu’il y eût de commerce, il n’y eut pas même de communication. L’ambition, la jalousie, la religion, la haine, les mœurs, séparerent tout. Ainsi le commerce entre l’occident & l’orient, qui avoit eu plusieurs routes, n’en eut plus qu’une; & Alexandrie étant devenue la seule étape, cette étape grossit.",
+      "id": "EDL-31.34",
+      "indonesian": "Orang Romawi dan orang Parthia adalah dua kekuasaan saingan, yang bertempur bukan untuk mengetahui siapa yang harus memerintah, melainkan siapa yang harus tetap ada. Di antara kedua kekaisaran terbentuk padang-padang pasir; di antara kedua kekaisaran orang selalu bersenjata: jauh dari adanya perdagangan, bahkan tidak ada hubungan. Ambisi, kecemburuan, agama, kebencian, dan adat memisahkan segalanya. Demikianlah perdagangan antara Barat dan Timur, yang telah mempunyai beberapa jalan, tidak lagi mempunyai kecuali satu jalan; dan karena Aleksandria menjadi satu-satunya pos perbekalan, pos ini membesar.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Je ne dirai qu’un mot du commerce intérieur. Sa branche principale fut celle des blés qu’on faisoit venir pour la subsistance du peuple de Rome: ce qui étoit une matiere de police, plutôt qu’un objet de commerce. À cette occasion, les nautoniers reçurent quelques privileges, parce que le salut de l’empire dépendoit de leur vigilance. Note: Suet. in Claudio. Leg. VII, cod. Théodos. de naviculariis.",
+      "french": "Je ne dirai qu’un mot du commerce intérieur. Sa branche principale fut celle des blés qu’on faisoit venir pour la subsistance du peuple de Rome: ce qui étoit une matiere de police, plutôt qu’un objet de commerce. À cette occasion, les nautoniers reçurent quelques privileges, parce que le salut de l’empire dépendoit de leur vigilance. Note: Suet. in Claudio. Leg. VII, cod. Théodos. de naviculariis.",
+      "id": "EDL-31.35",
+      "indonesian": "Saya hanya akan mengatakan sepatah kata tentang perdagangan dalam negeri. Cabang utamanya ialah gandum yang didatangkan untuk penghidupan rakyat Roma: hal itu adalah urusan ketertiban, lebih daripada objek perdagangan. Pada kesempatan ini, para pengangkut air menerima beberapa hak istimewa, karena keselamatan kekaisaran bergantung pada kewaspadaan mereka. Catatan: Suetonius, dalam Claudius. Undang-undang VII, Kodeks Theodosius, tentang para pengangkut kapal.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XVII. — Du commerce, après la destruction des Romains en Occident.",
+      "french": "CHAPITRE XVII. — Du commerce, après la destruction des Romains en Occident.",
+      "id": "EDL-31.36",
+      "indonesian": "BAB XVII. — Tentang perdagangan, sesudah kehancuran orang Romawi di Barat.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "L’empire Romain fut envahi; & l’un des effets de la calamité générale, fut la destruction du commerce. Les barbares ne le regarderent d’abord que comme un objet de leurs brigandages; & quand ils furent établis, ils ne l’honorerent pas plus que l’agriculture & les autres professions du peuple vaincu.",
+      "french": "L’empire Romain fut envahi; & l’un des effets de la calamité générale, fut la destruction du commerce. Les barbares ne le regarderent d’abord que comme un objet de leurs brigandages; & quand ils furent établis, ils ne l’honorerent pas plus que l’agriculture & les autres professions du peuple vaincu.",
+      "id": "EDL-31.37",
+      "indonesian": "Kekaisaran Romawi diserbu; dan salah satu akibat malapetaka umum ialah kehancuran perdagangan. Orang barbar pada mulanya hanya memandangnya sebagai objek perampokan mereka; dan ketika mereka telah menetap, mereka tidak menghormatinya lebih daripada pertanian dan profesi-profesi lain bangsa yang ditaklukkan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Bientôt il n’y eut presque plus de commerce en Europe; la noblesse qui régnoit par-tout, ne s’en mettoit point en peine.",
+      "french": "Bientôt il n’y eut presque plus de commerce en Europe; la noblesse qui régnoit par-tout, ne s’en mettoit point en peine.",
+      "id": "EDL-31.38",
+      "indonesian": "Segera hampir tidak ada lagi perdagangan di Eropa; kaum bangsawan yang memerintah di mana-mana tidak mempedulikannya sama sekali.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "La loi des Wisigoths permettoit aux particuliers d’occuper la moitié du lit des grands fleuves, pourvu que l’autre restât libre pour les filets & pour les bateaux; il falloit qu’il y eût bien peu de commerce dans les pays qu’ils avoient conquis. Note: Liv. VIII, tit. 4. §. 9.",
+      "french": "La loi des Wisigoths permettoit aux particuliers d’occuper la moitié du lit des grands fleuves, pourvu que l’autre restât libre pour les filets & pour les bateaux; il falloit qu’il y eût bien peu de commerce dans les pays qu’ils avoient conquis. Note: Liv. VIII, tit. 4. §. 9.",
+      "id": "EDL-31.39",
+      "indonesian": "Undang-undang orang Wisigoth mengizinkan perorangan menduduki separuh dasar sungai-sungai besar, asalkan separuh lainnya tetap bebas untuk jala dan perahu; pastilah hanya ada sangat sedikit perdagangan di negeri-negeri yang telah mereka taklukkan. Catatan: Buku VIII, judul 4, § 9.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Dans ce temps-là s’établirent les droits insensés d’aubaine & de naufrage: les hommes penserent que les étrangers ne leur étant unis par aucune communication du droit civil, ils ne leur devoient d’un côté aucune sorte de justice, & de l’autre aucune sorte de pitié.",
+      "french": "Dans ce temps-là s’établirent les droits insensés d’aubaine & de naufrage: les hommes penserent que les étrangers ne leur étant unis par aucune communication du droit civil, ils ne leur devoient d’un côté aucune sorte de justice, & de l’autre aucune sorte de pitié.",
+      "id": "EDL-31.40",
+      "indonesian": "Pada masa itu terbentuk hak-hak gila atas harta orang asing yang mati dan atas kapal karam: manusia berpikir bahwa karena orang asing tidak terikat dengan mereka oleh hubungan hukum perdata apa pun, mereka tidak berutang kepada orang asing itu di satu pihak keadilan jenis apa pun, dan di pihak lain belas kasihan jenis apa pun.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Dans les bornes étroites où se trouvoient les peuples du nord, tout leur étoit étranger: dans leur pauvreté, tout étoit pour eux un objet de richesses. Établis avant leurs conquêtes sur les côtes d’une mer resserrée & pleine d’écueils, ils avoient tiré parti de ces écueils mêmes.",
+      "french": "Dans les bornes étroites où se trouvoient les peuples du nord, tout leur étoit étranger: dans leur pauvreté, tout étoit pour eux un objet de richesses. Établis avant leurs conquêtes sur les côtes d’une mer resserrée & pleine d’écueils, ils avoient tiré parti de ces écueils mêmes.",
+      "id": "EDL-31.41",
+      "indonesian": "Dalam batas-batas sempit tempat bangsa-bangsa utara berada, segalanya asing bagi mereka: dalam kemiskinan mereka, segalanya adalah objek kekayaan bagi mereka. Menetap sebelum penaklukan mereka di pantai laut yang sempit dan penuh karang, mereka telah memanfaatkan karang-karang itu sendiri.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Mais les Romains qui faisoient des lois pour tout l’univers, en avoient fait de très-humaines sur les naufrages: ils réprimerent à cet égard les brigandages de ceux qui habitoient les côtes, & ce qui étoit plus encore, la rapacité de leur fisc. Notes: Toto titulo, ff. de incend. ruin. naufrag. & cod. de naufragiis; & leg. III, ff. de leg. Cornel. de sicariis.; Leg. I, cod. de naufragiis.",
+      "french": "Mais les Romains qui faisoient des lois pour tout l’univers, en avoient fait de très-humaines sur les naufrages: ils réprimerent à cet égard les brigandages de ceux qui habitoient les côtes, & ce qui étoit plus encore, la rapacité de leur fisc. Notes: Toto titulo, ff. de incend. ruin. naufrag. & cod. de naufragiis; & leg. III, ff. de leg. Cornel. de sicariis.; Leg. I, cod. de naufragiis.",
+      "id": "EDL-31.42",
+      "indonesian": "Tetapi orang Romawi, yang membuat undang-undang untuk seluruh alam semesta, telah membuat undang-undang yang sangat manusiawi tentang kapal karam: dalam hal ini mereka menekan perampokan orang-orang yang tinggal di pantai, dan yang lebih lagi, ketamakan fiskus mereka. Catatan: Seluruh judul, Digest, tentang kebakaran, keruntuhan, kapal karam, dan Kodeks tentang kapal karam; dan undang-undang III, Digest, tentang undang-undang Cornelius mengenai para pembunuh.; Undang-undang I, Kodeks, tentang kapal karam.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XVIII. — Réglement particulier.",
+      "french": "CHAPITRE XVIII. — Réglement particulier.",
+      "id": "EDL-31.43",
+      "indonesian": "BAB XVIII. — Peraturan khusus.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "La loi des Wisigoths fit pourtant une disposition favorable au commerce; elle ordonna que les marchands qui venoient de delà la mer, seroient jugés dans les différens qui naissoient entr’eux, par les lois & par des juges de leur nation. Ceci étoit fondé sur l’usage établi chez tous ces peuples mêlés, que chaque homme vécut sous sa propre loi; chose dont je parlerai beaucoup dans la suite. Note: Liv. XI, tit. 3, §. 2.",
+      "french": "La loi des Wisigoths fit pourtant une disposition favorable au commerce; elle ordonna que les marchands qui venoient de delà la mer, seroient jugés dans les différens qui naissoient entr’eux, par les lois & par des juges de leur nation. Ceci étoit fondé sur l’usage établi chez tous ces peuples mêlés, que chaque homme vécut sous sa propre loi; chose dont je parlerai beaucoup dans la suite. Note: Liv. XI, tit. 3, §. 2.",
+      "id": "EDL-31.44",
+      "indonesian": "Undang-undang orang Wisigoth bagaimanapun membuat ketentuan yang menguntungkan perdagangan; undang-undang itu memerintahkan bahwa para pedagang yang datang dari seberang laut akan diadili, dalam perselisihan yang timbul di antara mereka, menurut undang-undang dan oleh hakim-hakim bangsa mereka. Hal ini didasarkan pada kebiasaan yang terbentuk di antara semua bangsa campuran ini, bahwa setiap orang hidup di bawah undang-undangnya sendiri; hal yang akan banyak saya bicarakan kemudian. Catatan: Buku XI, judul 3, § 2.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XIX. — Du commerce depuis l’affoiblissement des Romains en Orient.",
+      "french": "CHAPITRE XIX. — Du commerce depuis l’affoiblissement des Romains en Orient.",
+      "id": "EDL-31.45",
+      "indonesian": "BAB XIX. — Tentang perdagangan sejak melemahnya orang Romawi di Timur.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Mahométans parurent, conquirent, & le diviserent. L’Égypte eut ses souverains particuliers. Elle continua de faire le commerce des Indes. Maîtresse des marchandises de ce pays, elle attira les richesses de tous les autres. Ses Soudans furent les plus puissans princes de ces temps-là: on peut voir dans l’histoire comment, avec une force constante & bien ménagée, ils arrêterent l’ardeur, la fougue & l’impétuosité des croisés.",
+      "french": "Les Mahométans parurent, conquirent, & le diviserent. L’Égypte eut ses souverains particuliers. Elle continua de faire le commerce des Indes. Maîtresse des marchandises de ce pays, elle attira les richesses de tous les autres. Ses Soudans furent les plus puissans princes de ces temps-là: on peut voir dans l’histoire comment, avec une force constante & bien ménagée, ils arrêterent l’ardeur, la fougue & l’impétuosité des croisés.",
+      "id": "EDL-31.46",
+      "indonesian": "Orang Muslim muncul, menaklukkan, dan membaginya. Mesir mempunyai penguasa-penguasanya sendiri. Mesir terus melakukan perdagangan India. Sebagai penguasa barang dagangan negeri itu, Mesir menarik kekayaan semua negeri lain. Sultan-sultannya adalah pangeran-pangeran paling berkuasa pada masa itu: orang dapat melihat dalam sejarah bagaimana, dengan kekuatan yang tetap dan dikelola dengan baik, mereka menghentikan semangat, keberingasan, dan kebergegas-gegasan para tentara salib.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XX. — Comment le commerce se fit jour en Europe à travers la barbarie.",
+      "french": "CHAPITRE XX. — Comment le commerce se fit jour en Europe à travers la barbarie.",
+      "id": "EDL-31.47",
+      "indonesian": "BAB XX. — Bagaimana perdagangan menembus jalan di Eropa melalui kebarbaran.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "La philosophie d’Aristote ayant été portée en Occident, elle plut beaucoup aux esprits subtils, qui dans les temps d’ignorance, sont les beaux esprits. Des scholastiques s’en infatuerent, & prirent de ce philosophe bien des explications sur le prêt à intérêt, au lieu que la source en étoit si naturelle dans l’évangile; ils le condamnerent indistinctement & dans tous les cas. Par là le commerce, qui n’étoit que la profession des gens vils, devint encore celle des mal-honnêtes gens: car toutes les fois que l’on défend une chose naturellement permise ou nécessaire, on ne fait que rendre mal-honnêtes gens ceux qui la font. Note: Voyez Aristote, polit. liv. I, chap ix & x.",
+      "french": "La philosophie d’Aristote ayant été portée en Occident, elle plut beaucoup aux esprits subtils, qui dans les temps d’ignorance, sont les beaux esprits. Des scholastiques s’en infatuerent, & prirent de ce philosophe bien des explications sur le prêt à intérêt, au lieu que la source en étoit si naturelle dans l’évangile; ils le condamnerent indistinctement & dans tous les cas. Par là le commerce, qui n’étoit que la profession des gens vils, devint encore celle des mal-honnêtes gens: car toutes les fois que l’on défend une chose naturellement permise ou nécessaire, on ne fait que rendre mal-honnêtes gens ceux qui la font. Note: Voyez Aristote, polit. liv. I, chap ix & x.",
+      "id": "EDL-31.48",
+      "indonesian": "Setelah filsafat Aristoteles dibawa ke Barat, filsafat itu sangat menyenangkan pikiran-pikiran halus, yang dalam masa kebodohan adalah pikiran-pikiran indah. Para skolastik tergila-gila padanya, dan mengambil dari filsuf ini banyak penjelasan tentang pinjaman berbunga, padahal sumbernya begitu alami dalam Injil; mereka mengutuknya tanpa membedakan dan dalam semua kasus. Dengan demikian perdagangan, yang hanya merupakan profesi orang-orang hina, menjadi pula profesi orang-orang tidak jujur: sebab setiap kali orang melarang sesuatu yang secara alami diperbolehkan atau diperlukan, orang hanya menjadikan tidak jujur orang-orang yang melakukannya. Catatan: Lihat Aristoteles, Politik, buku I, bab ix dan x.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Le commerce passa à une nation pour lors couverte d’infamie; & bientôt il ne fut plus distingué des usures les plus affreuses, des monopoles, de la levée des subsides, & de tous les moyens mal-honnêtes d’acquérir de l’argent.",
+      "french": "Le commerce passa à une nation pour lors couverte d’infamie; & bientôt il ne fut plus distingué des usures les plus affreuses, des monopoles, de la levée des subsides, & de tous les moyens mal-honnêtes d’acquérir de l’argent.",
+      "id": "EDL-31.49",
+      "indonesian": "Perdagangan beralih kepada suatu bangsa yang pada masa itu diliputi kehinaan; dan segera perdagangan tidak lagi dibedakan dari riba yang paling mengerikan, monopoli, pemungutan subsidi, dan semua cara tidak jujur untuk memperoleh uang.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Juifs enrichis par leurs exactions, étoient pillés par les princes avec la même tyrannie; chose qui consoloit les peuples, & ne les soulageoit pas. Note: Voyez dans Marca Hispanica, les constitutions d’Arragon des années 1228 & 1231; & dans Brussel, l’accord de l’année 1206, passé entre le Roi, la comtesse de Champagne & Gui de Dampierre.",
+      "french": "Les Juifs enrichis par leurs exactions, étoient pillés par les princes avec la même tyrannie; chose qui consoloit les peuples, & ne les soulageoit pas. Note: Voyez dans Marca Hispanica, les constitutions d’Arragon des années 1228 & 1231; & dans Brussel, l’accord de l’année 1206, passé entre le Roi, la comtesse de Champagne & Gui de Dampierre.",
+      "id": "EDL-31.50",
+      "indonesian": "Orang Yahudi, yang diperkaya oleh pemerasan mereka, dijarah oleh para pangeran dengan tirani yang sama; hal yang menghibur bangsa-bangsa, dan tidak meringankan mereka. Catatan: Lihat dalam Marca Hispanica, konstitusi-konstitusi Aragon tahun 1228 dan 1231; dan dalam Brussel, persetujuan tahun 1206, yang dibuat antara Raja, countess Champagne, dan Gui de Dampierre.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Ce qui se passa en Angleterre donnera une idée de ce qu’on fit dans les autres pays. Le roi Jean ayant fait emprisonner les Juifs pour avoir leur bien, il y en eut peu qui n’eussent au moins quelqu’œil crevé: ce roi faisoit ainsi sa chambre de justice. Un d’eux, à qui on arracha sept dents, une chaque jour, donna dix mille marcs d’argent à la huitieme. Henri III tira d’Aaron, Juif d’York, quatorze mille marcs d’argent, & dix mille pour la Reine. Dans ces temps-là on faisoit violemment ce qu’on fait aujourd’hui en Pologne avec quelque mesure. Les rois ne pouvant fouiller dans la bourse de leurs sujets, à cause de leurs privileges, mettoient à la torture les Juifs, qu’on ne regardoit pas comme citoyens. Note: Slowe, in his survey of London, liv. III, p. 54.",
+      "french": "Ce qui se passa en Angleterre donnera une idée de ce qu’on fit dans les autres pays. Le roi Jean ayant fait emprisonner les Juifs pour avoir leur bien, il y en eut peu qui n’eussent au moins quelqu’œil crevé: ce roi faisoit ainsi sa chambre de justice. Un d’eux, à qui on arracha sept dents, une chaque jour, donna dix mille marcs d’argent à la huitieme. Henri III tira d’Aaron, Juif d’York, quatorze mille marcs d’argent, & dix mille pour la Reine. Dans ces temps-là on faisoit violemment ce qu’on fait aujourd’hui en Pologne avec quelque mesure. Les rois ne pouvant fouiller dans la bourse de leurs sujets, à cause de leurs privileges, mettoient à la torture les Juifs, qu’on ne regardoit pas comme citoyens. Note: Slowe, in his survey of London, liv. III, p. 54.",
+      "id": "EDL-31.51",
+      "indonesian": "Apa yang terjadi di Inggris akan memberi gambaran tentang apa yang dilakukan di negeri-negeri lain. Setelah Raja John memenjarakan orang Yahudi untuk mengambil harta mereka, hanya sedikit di antara mereka yang tidak kehilangan sekurang-kurangnya satu mata: raja ini dengan demikian mengadakan kamar keadilannya. Salah seorang dari mereka, yang tujuh giginya dicabut, satu setiap hari, memberikan sepuluh ribu mark perak pada hari kedelapan. Henry III mengambil dari Aaron, orang Yahudi dari York, empat belas ribu mark perak, dan sepuluh ribu untuk Ratu. Pada masa itu orang melakukan dengan kekerasan apa yang hari ini dilakukan di Polandia dengan suatu ukuran. Para raja, yang tidak dapat menggeledah kantong rakyat mereka karena hak-hak istimewa rakyat, menyiksa orang Yahudi, yang tidak dipandang sebagai warga negara. Catatan: Stowe, dalam Survei London-nya, buku III, hlm. 54.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Enfin il s’introduisit une coutume, qui confisqua tous les biens des Juifs qui embrassoient le christianisme. Cette coutume si bizarre, nous la savons par la loi qui l’abroge. On en a donné des raisons bien vaines; on a dit qu’on vouloit les éprouver, & faire en sorte qu’il ne restât rien de l’esclavage du démon. Mais il est visible que cette confiscation étoit une espece de droit d’amortissement pour le prince ou pour les seigneurs, des taxes qu’ils levoient sur les Juifs, & dont ils étoient frustrés lorsque ceux-ci embrassoient le christianisme. Dans ces temps-là on regardoit les hommes comme des terres. Et je remarquerai en passant, combien on s’est joué de cette nation d’un siecle à l’autre. On confisquoit leurs biens lorsqu’ils vouloient être chrétiens, & bientôt après on les fit brûler lorsqu’ils ne voulurent pas l’être. Notes: Édit donné à Baville le 4 avril 1392.; En France, les Juifs étoient serfs, main-mortables; & les seigneurs leur succédoient. M. Brussel rapporte un accord de l’an 1206, entre le Roi & Thibaut, comte de Champagne, par lequel il étoit convenu que les Juifs de l’un ne prêteroient point dans les terres de l’autre.",
+      "french": "Enfin il s’introduisit une coutume, qui confisqua tous les biens des Juifs qui embrassoient le christianisme. Cette coutume si bizarre, nous la savons par la loi qui l’abroge. On en a donné des raisons bien vaines; on a dit qu’on vouloit les éprouver, & faire en sorte qu’il ne restât rien de l’esclavage du démon. Mais il est visible que cette confiscation étoit une espece de droit d’amortissement pour le prince ou pour les seigneurs, des taxes qu’ils levoient sur les Juifs, & dont ils étoient frustrés lorsque ceux-ci embrassoient le christianisme. Dans ces temps-là on regardoit les hommes comme des terres. Et je remarquerai en passant, combien on s’est joué de cette nation d’un siecle à l’autre. On confisquoit leurs biens lorsqu’ils vouloient être chrétiens, & bientôt après on les fit brûler lorsqu’ils ne voulurent pas l’être. Notes: Édit donné à Baville le 4 avril 1392.; En France, les Juifs étoient serfs, main-mortables; & les seigneurs leur succédoient. M. Brussel rapporte un accord de l’an 1206, entre le Roi & Thibaut, comte de Champagne, par lequel il étoit convenu que les Juifs de l’un ne prêteroient point dans les terres de l’autre.",
+      "id": "EDL-31.52",
+      "indonesian": "Akhirnya masuklah suatu kebiasaan, yang menyita semua harta orang Yahudi yang memeluk agama Kristen. Kebiasaan yang begitu aneh ini kita ketahui dari undang-undang yang mencabutnya. Orang telah memberikan alasan-alasan yang sangat sia-sia untuknya; dikatakan orang ingin menguji mereka, dan mengusahakan agar tidak tersisa apa pun dari perbudakan setan. Tetapi jelas bahwa penyitaan ini adalah semacam hak pelunasan bagi pangeran atau para tuan, atas pajak-pajak yang mereka pungut dari orang Yahudi, dan yang hilang dari mereka ketika orang Yahudi memeluk agama Kristen. Pada masa itu manusia dipandang sebagai tanah. Dan saya akan mencatat sambil lalu, betapa bangsa ini telah dipermainkan dari abad ke abad. Harta mereka disita ketika mereka ingin menjadi Kristen, dan segera sesudahnya mereka dibakar ketika mereka tidak ingin menjadi Kristen. Catatan: Edik yang diberikan di Baville pada 4 April 1392.; Di Prancis, orang Yahudi adalah hamba, terikat pada tanah tuan; dan para tuan mewarisi mereka. Tuan Brussel melaporkan persetujuan tahun 1206, antara Raja dan Thibaut, count Champagne, yang dengannya disepakati bahwa orang Yahudi pihak yang satu tidak akan meminjamkan di tanah pihak yang lain.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Cependant on vit le commerce sortir du sein de la vexation & du désespoir. Les Juifs, proscrits tour-à-tour de chaque pays, trouverent le moyen de sauver leurs effets. Par-là ils rendirent pour jamais leurs retraites fixes; car tel prince qui voudroit bien se défaire d’eux, ne seroit pas pour cela d’humeur à se défaire de leur argent.",
+      "french": "Cependant on vit le commerce sortir du sein de la vexation & du désespoir. Les Juifs, proscrits tour-à-tour de chaque pays, trouverent le moyen de sauver leurs effets. Par-là ils rendirent pour jamais leurs retraites fixes; car tel prince qui voudroit bien se défaire d’eux, ne seroit pas pour cela d’humeur à se défaire de leur argent.",
+      "id": "EDL-31.53",
+      "indonesian": "Namun orang melihat perdagangan keluar dari pangkuan penindasan dan keputusasaan. Orang Yahudi, yang diusir bergiliran dari setiap negeri, menemukan cara menyelamatkan harta benda mereka. Dengan itu mereka membuat tempat pengungsian mereka tetap untuk selamanya; sebab pangeran yang ingin menyingkirkan mereka, tidak karena itu berkeinginan menyingkirkan uang mereka.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Ils inventerent les lettres de change; & par ce moyen, le commerce put éluder la violence & se maintenir par-tout; le négociant le plus riche n’ayant que des biens invisibles, qui pouvoient être envoyés par-tout, & ne laissoient de trace nulle part. Note: On sait que sous Philippe-Auguste & sous Philippe-le-long, les Juifs, chassés de France, se réfugierent en Lombardie; & que là ils donnerent aux negocians étrangers & aux voyageurs des lettres secrettes sur ceux à qui ils avoient confié leurs effets en France, qui furent acquittées.",
+      "french": "Ils inventerent les lettres de change; & par ce moyen, le commerce put éluder la violence & se maintenir par-tout; le négociant le plus riche n’ayant que des biens invisibles, qui pouvoient être envoyés par-tout, & ne laissoient de trace nulle part. Note: On sait que sous Philippe-Auguste & sous Philippe-le-long, les Juifs, chassés de France, se réfugierent en Lombardie; & que là ils donnerent aux negocians étrangers & aux voyageurs des lettres secrettes sur ceux à qui ils avoient confié leurs effets en France, qui furent acquittées.",
+      "id": "EDL-31.54",
+      "indonesian": "Mereka menemukan surat wesel; dan dengan cara ini, perdagangan dapat mengelakkan kekerasan dan mempertahankan diri di mana-mana; pedagang terkaya hanya memiliki harta tak kasatmata, yang dapat dikirim ke mana-mana, dan tidak meninggalkan jejak di mana pun. Catatan: Diketahui bahwa di bawah Philippe-Auguste dan Philippe yang Panjang, orang Yahudi, yang diusir dari Prancis, mengungsi ke Lombardia; dan bahwa di sana mereka memberikan kepada pedagang asing dan para pelancong surat-surat rahasia atas orang-orang yang kepada mereka mereka telah mempercayakan harta benda mereka di Prancis, yang kemudian dilunasi.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les théologiens furent obligés de restreindre leurs principes; & le commerce qu’on avoit violemment lié avec la mauvaise foi, rentra pour ainsi dire dans le sein de la probité.",
+      "french": "Les théologiens furent obligés de restreindre leurs principes; & le commerce qu’on avoit violemment lié avec la mauvaise foi, rentra pour ainsi dire dans le sein de la probité.",
+      "id": "EDL-31.55",
+      "indonesian": "Para teolog terpaksa membatasi prinsip-prinsip mereka; dan perdagangan, yang dengan kekerasan telah dikaitkan dengan itikad buruk, kembali, boleh dikatakan, ke pangkuan kejujuran.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Ainsi nous devons aux spéculations des scholastiques tous les malheurs qui ont accompagné la destruction du commerce; & à l’avarice des princes l’établissement d’une chose qui le met en quelque façon hors de leur pouvoir. Note: Voyez dans le corps du droit la quatre vingt-troisieme Novelle de Léon, qui révoque la loi de Basile son pere. Cette loi de Basile est dans Herménopule, sous le nom de Léon, livre III, tit. 7. §. 27",
+      "french": "Ainsi nous devons aux spéculations des scholastiques tous les malheurs qui ont accompagné la destruction du commerce; & à l’avarice des princes l’établissement d’une chose qui le met en quelque façon hors de leur pouvoir. Note: Voyez dans le corps du droit la quatre vingt-troisieme Novelle de Léon, qui révoque la loi de Basile son pere. Cette loi de Basile est dans Herménopule, sous le nom de Léon, livre III, tit. 7. §. 27",
+      "id": "EDL-31.56",
+      "indonesian": "Demikianlah kita berutang kepada spekulasi para skolastik semua malapetaka yang menyertai kehancuran perdagangan; dan kepada ketamakan para pangeran pendirian suatu hal yang dalam suatu cara menempatkan perdagangan di luar kekuasaan mereka. Catatan: Lihat dalam kumpulan hukum Novella kedelapan puluh tiga Leo, yang mencabut undang-undang Basil ayahnya. Undang-undang Basil ini ada dalam Harmenopoulos, dengan nama Leo, buku III, judul 7, § 27.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Il a fallu depuis ce temps que les princes se gouvernassent avec plus de sagesse qu’ils n’auroient eux-mêmes pensé: car, par l’événement, les grands coups d’autorité se sont trouvés si maladroits, que c’est une expérience reconnue, qu’il n’y a plus que la bonté du gouvernement qui donne de la prospérité.",
+      "french": "Il a fallu depuis ce temps que les princes se gouvernassent avec plus de sagesse qu’ils n’auroient eux-mêmes pensé: car, par l’événement, les grands coups d’autorité se sont trouvés si maladroits, que c’est une expérience reconnue, qu’il n’y a plus que la bonté du gouvernement qui donne de la prospérité.",
+      "id": "EDL-31.57",
+      "indonesian": "Sejak masa itu para pangeran harus memerintah diri dengan lebih banyak kebijaksanaan daripada yang mereka sendiri sangka: sebab, menurut kejadiannya, pukulan-pukulan besar kekuasaan ternyata begitu canggung, sehingga merupakan pengalaman yang diakui bahwa hanya kebaikan pemerintahan yang memberikan kemakmuran.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "On a commencé à se guérir du Machiavélisme, & on s’en guérira tous les jours. Il faut plus de modération dans les conseils. Ce qu’on appelloit autrefois des coups d’état, ne seroit aujourd’hui, indépendamment de l’horreur, que des imprudences.",
+      "french": "On a commencé à se guérir du Machiavélisme, & on s’en guérira tous les jours. Il faut plus de modération dans les conseils. Ce qu’on appelloit autrefois des coups d’état, ne seroit aujourd’hui, indépendamment de l’horreur, que des imprudences.",
+      "id": "EDL-31.58",
+      "indonesian": "Orang telah mulai sembuh dari Machiavellisme, dan akan sembuh darinya setiap hari. Diperlukan lebih banyak sikap moderat dalam dewan-dewan. Apa yang dahulu disebut kudeta negara, hari ini, terlepas dari kengerian, hanya akan menjadi ketidakhati-hatian.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Et il est heureux pour les hommes d’être dans une situation, où pendant que leurs passions leur inspirent la pensée d’être méchant ils ont pourtant intérêt de ne pas l’être.",
+      "french": "Et il est heureux pour les hommes d’être dans une situation, où pendant que leurs passions leur inspirent la pensée d’être méchant ils ont pourtant intérêt de ne pas l’être.",
+      "id": "EDL-31.59",
+      "indonesian": "Dan berbahagialah manusia berada dalam keadaan di mana, sementara nafsu mereka mengilhami pikiran untuk menjadi jahat, mereka bagaimanapun berkepentingan untuk tidak menjadi jahat.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XXI. — Découverte de deux nouveaux mondes. État de l’Europe à cet égard.",
+      "french": "CHAPITRE XXI. — Découverte de deux nouveaux mondes. État de l’Europe à cet égard.",
+      "id": "EDL-31.60",
+      "indonesian": "BAB XXI. — Penemuan dua dunia baru. Keadaan Eropa dalam hal ini.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "La boussole ouvrit pour ainsi dire l’univers. On trouva l’Asie et l’Afrique dont on ne connoissoit que quelques bords, & l’Amérique dont on ne connoissoit rien du tout.",
+      "french": "La boussole ouvrit pour ainsi dire l’univers. On trouva l’Asie et l’Afrique dont on ne connoissoit que quelques bords, & l’Amérique dont on ne connoissoit rien du tout.",
+      "id": "EDL-31.61",
+      "indonesian": "Kompas membuka, boleh dikatakan, alam semesta. Orang menemukan Asia dan Afrika, yang hanya dikenal beberapa tepinya, dan Amerika, yang sama sekali tidak dikenal.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Portugais naviguant sur l’océan Atlantique, découvrirent la pointe la plus méridionale de l’Afrique; ils virent une vaste mer; elle les porta aux Indes orientales. Leurs périls sur cette mer, & la découverte de Mozambique, de Mélinde & de Calicut, ont été chantés par le Camoëns, dont le poëme fait sentir quelque chose des charmes de l’Odyssée & de la magnificence de l’Enéide.",
+      "french": "Les Portugais naviguant sur l’océan Atlantique, découvrirent la pointe la plus méridionale de l’Afrique; ils virent une vaste mer; elle les porta aux Indes orientales. Leurs périls sur cette mer, & la découverte de Mozambique, de Mélinde & de Calicut, ont été chantés par le Camoëns, dont le poëme fait sentir quelque chose des charmes de l’Odyssée & de la magnificence de l’Enéide.",
+      "id": "EDL-31.62",
+      "indonesian": "Orang Portugis, berlayar di Samudra Atlantik, menemukan ujung paling selatan Afrika; mereka melihat laut yang luas; laut itu membawa mereka ke Hindia Timur. Bahaya mereka di laut ini, dan penemuan Mozambik, Melinde, dan Kalikut, telah dinyanyikan oleh Camões, yang puisinya membuat orang merasakan sesuatu dari pesona Odysseia dan keagungan Aeneis.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Vénitiens avoient fait jusques-là le commerce des Indes par les pays des Turcs, & l’avoient poursuivi au milieu des avanies & des outrages. Par la découverte du cap de Bonne-Espérance, & celles qu’on fit quelque temps après, l’Italie ne fut plus au centre du monde commerçant; elle fut pour ainsi dire, dans un coin de l’univers, & elle y est encore. Le commerce même du Levant dépendant aujourd’hui de celui que les grandes nations font aux deux Indes, l’Italie ne le fait plus qu’accessoirement.",
+      "french": "Les Vénitiens avoient fait jusques-là le commerce des Indes par les pays des Turcs, & l’avoient poursuivi au milieu des avanies & des outrages. Par la découverte du cap de Bonne-Espérance, & celles qu’on fit quelque temps après, l’Italie ne fut plus au centre du monde commerçant; elle fut pour ainsi dire, dans un coin de l’univers, & elle y est encore. Le commerce même du Levant dépendant aujourd’hui de celui que les grandes nations font aux deux Indes, l’Italie ne le fait plus qu’accessoirement.",
+      "id": "EDL-31.63",
+      "indonesian": "Orang Venesia sampai saat itu telah melakukan perdagangan India melalui negeri-negeri orang Turki, dan melanjutkannya di tengah penghinaan dan kekerasan. Dengan penemuan Tanjung Harapan, dan penemuan-penemuan yang dilakukan beberapa waktu sesudahnya, Italia tidak lagi berada di pusat dunia perdagangan; Italia berada, boleh dikatakan, di sudut alam semesta, dan masih berada di sana. Karena perdagangan Levant sendiri hari ini bergantung pada perdagangan yang dilakukan bangsa-bangsa besar di kedua Hindia, Italia hanya melakukannya sebagai tambahan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Portugais trafiquerent aux Indes en conquérans. Les lois gênantes que les Hollandois imposent aujourd’hui aux petits princes Indiens sur le commerce, les Portugais les avoient établies avant eux. Note: Voyez la relation de François Pyrard, deuxieme partie, chap. xv.",
+      "french": "Les Portugais trafiquerent aux Indes en conquérans. Les lois gênantes que les Hollandois imposent aujourd’hui aux petits princes Indiens sur le commerce, les Portugais les avoient établies avant eux. Note: Voyez la relation de François Pyrard, deuxieme partie, chap. xv.",
+      "id": "EDL-31.64",
+      "indonesian": "Orang Portugis berdagang di India sebagai penakluk. Undang-undang menyulitkan yang hari ini dipaksakan orang Belanda kepada pangeran-pangeran kecil India mengenai perdagangan, telah ditetapkan orang Portugis sebelum mereka. Catatan: Lihat kisah perjalanan François Pyrard, bagian kedua, bab xv.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "La fortune de la maison d’Autriche fut prodigieuse. Charles-Quint recueillit la succession de Bourgogne, de Castille & d’Arragon; il parvint à l’empire; & pour lui procurer un nouveau genre de grandeur, l’univers s’étendit, & l’on vit paroître un monde nouveau sous son obéissance.",
+      "french": "La fortune de la maison d’Autriche fut prodigieuse. Charles-Quint recueillit la succession de Bourgogne, de Castille & d’Arragon; il parvint à l’empire; & pour lui procurer un nouveau genre de grandeur, l’univers s’étendit, & l’on vit paroître un monde nouveau sous son obéissance.",
+      "id": "EDL-31.65",
+      "indonesian": "Keberuntungan wangsa Austria luar biasa. Charles V menerima warisan Bourgogne, Kastilia, dan Aragon; ia mencapai kekaisaran; dan untuk memberinya jenis kebesaran baru, alam semesta meluas, dan orang melihat dunia baru muncul di bawah ketaatannya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Christophe Colomb découvrit l’Amérique; & quoique l’Espagne n’y envoyât point de forces qu’un petit prince de l’Europe n’eût pu y envoyer tout de même, elle soumit deux grands empires, & d’autres grands états.",
+      "french": "Christophe Colomb découvrit l’Amérique; & quoique l’Espagne n’y envoyât point de forces qu’un petit prince de l’Europe n’eût pu y envoyer tout de même, elle soumit deux grands empires, & d’autres grands états.",
+      "id": "EDL-31.66",
+      "indonesian": "Christopher Columbus menemukan Amerika; dan sekalipun Spanyol tidak mengirim ke sana pasukan yang tidak dapat dikirim juga oleh pangeran kecil Eropa, Spanyol menundukkan dua kekaisaran besar dan negara-negara besar lain.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Pendant que les Espagnols découvroient & conquéroient du côté de l’Occident, les Portugais poussoient leurs conquêtes & leurs découvertes du côté de l’Orient: ces deux nations se rencontrerent; elles eurent recours au Pape Alexandre VI, qui fit la célebre ligne de démarquation, & jugea un grand procès.",
+      "french": "Pendant que les Espagnols découvroient & conquéroient du côté de l’Occident, les Portugais poussoient leurs conquêtes & leurs découvertes du côté de l’Orient: ces deux nations se rencontrerent; elles eurent recours au Pape Alexandre VI, qui fit la célebre ligne de démarquation, & jugea un grand procès.",
+      "id": "EDL-31.67",
+      "indonesian": "Sementara orang Spanyol menemukan dan menaklukkan ke arah Barat, orang Portugis mendorong penaklukan dan penemuan mereka ke arah Timur: kedua bangsa ini bertemu; mereka berpaling kepada Paus Aleksander VI, yang membuat garis demarkasi terkenal dan memutuskan perkara besar.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Mais les autres nations de l’Europe ne les laisserent pas jouir tranquillement de leur partage: les Hollandois chasserent les Portugais de presque toutes les Indes orientales, & diverses nations firent en Amérique des établissemens.",
+      "french": "Mais les autres nations de l’Europe ne les laisserent pas jouir tranquillement de leur partage: les Hollandois chasserent les Portugais de presque toutes les Indes orientales, & diverses nations firent en Amérique des établissemens.",
+      "id": "EDL-31.68",
+      "indonesian": "Tetapi bangsa-bangsa Eropa lain tidak membiarkan mereka menikmati pembagian mereka dengan tenang: orang Belanda mengusir orang Portugis dari hampir seluruh Hindia Timur, dan berbagai bangsa mendirikan pemukiman di Amerika.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Espagnols regarderent d’abord les terres découvertes comme des objets de conquête: des peuples plus rafinés qu’eux trouverent qu’elles étoient des objets de commerce, & c’est là-dessus qu’ils dirigerent leurs vues. Plusieurs peuples se sont conduits avec tant de sagesse, qu’ils ont donné l’empire à des compagnies de négocians, qui, gouvernant ces états éloignés uniquement pour le négoce, ont fait une grande puissance accessoire, sans embarrasser l’état principal.",
+      "french": "Les Espagnols regarderent d’abord les terres découvertes comme des objets de conquête: des peuples plus rafinés qu’eux trouverent qu’elles étoient des objets de commerce, & c’est là-dessus qu’ils dirigerent leurs vues. Plusieurs peuples se sont conduits avec tant de sagesse, qu’ils ont donné l’empire à des compagnies de négocians, qui, gouvernant ces états éloignés uniquement pour le négoce, ont fait une grande puissance accessoire, sans embarrasser l’état principal.",
+      "id": "EDL-31.69",
+      "indonesian": "Orang Spanyol pada mulanya memandang tanah-tanah yang ditemukan sebagai objek penaklukan: bangsa-bangsa yang lebih halus daripada mereka menemukan bahwa tanah-tanah itu adalah objek perdagangan, dan ke situlah mereka mengarahkan pandangan mereka. Beberapa bangsa telah bertindak dengan begitu bijaksana sehingga mereka memberikan kekaisaran kepada perusahaan-perusahaan pedagang, yang, memerintah negara-negara jauh ini semata-mata untuk perdagangan, telah membuat kekuasaan tambahan yang besar, tanpa membebani negara utama.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les colonies qu’on y a formées, sont sous un genre de dépendance dont on ne trouve que peu d’exemples dans les colonies anciennes, soit que celles d’aujourd’hui relevent de l’état même, ou de quelque compagnie commerçante établie dans cet état.",
+      "french": "Les colonies qu’on y a formées, sont sous un genre de dépendance dont on ne trouve que peu d’exemples dans les colonies anciennes, soit que celles d’aujourd’hui relevent de l’état même, ou de quelque compagnie commerçante établie dans cet état.",
+      "id": "EDL-31.70",
+      "indonesian": "Koloni-koloni yang dibentuk di sana berada di bawah jenis ketergantungan yang hanya sedikit contohnya ditemukan dalam koloni-koloni kuno, entah koloni hari ini bergantung pada negara itu sendiri atau pada perusahaan dagang yang didirikan di negara itu.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "L’objet de ces colonies est de faire le commerce à de meilleures conditions qu’on ne le fait avec les peuples voisins, avec lesquels tous les avantages sont réciproques. On a établi que la métropole seule pourroit négocier dans la colonie; & cela avec grande raison, parce que le but de l’établissement a été l’extension du commerce, non la fondation d’une ville ou d’un nouvel empire.",
+      "french": "L’objet de ces colonies est de faire le commerce à de meilleures conditions qu’on ne le fait avec les peuples voisins, avec lesquels tous les avantages sont réciproques. On a établi que la métropole seule pourroit négocier dans la colonie; & cela avec grande raison, parce que le but de l’établissement a été l’extension du commerce, non la fondation d’une ville ou d’un nouvel empire.",
+      "id": "EDL-31.71",
+      "indonesian": "Tujuan koloni-koloni ini ialah berdagang dengan syarat-syarat yang lebih baik daripada yang dilakukan dengan bangsa-bangsa tetangga, yang dengan mereka semua keuntungan bersifat timbal balik. Telah ditetapkan bahwa hanya negara induk yang dapat berdagang di koloni; dan itu dengan alasan kuat, karena tujuan pendirian itu ialah perluasan perdagangan, bukan pendirian kota atau kekaisaran baru.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Ainsi c’est encore une loi fondamentale de l’Europe, que tout commerce avec une colonie étrangere est regardé comme un pur monopole punissable par les lois du pays: & il ne faut pas juger de cela par les lois & les exemples des anciens peuples qui n’y sont guere applicables. Note: Excepté les Carthaginois, comme on voit par le traité qui termina la premiere guerre Punique.",
+      "french": "Ainsi c’est encore une loi fondamentale de l’Europe, que tout commerce avec une colonie étrangere est regardé comme un pur monopole punissable par les lois du pays: & il ne faut pas juger de cela par les lois & les exemples des anciens peuples qui n’y sont guere applicables. Note: Excepté les Carthaginois, comme on voit par le traité qui termina la premiere guerre Punique.",
+      "id": "EDL-31.72",
+      "indonesian": "Demikianlah masih merupakan undang-undang dasar Eropa bahwa segala perdagangan dengan koloni asing dipandang sebagai monopoli murni yang dapat dihukum menurut undang-undang negeri: dan hal itu tidak boleh dinilai menurut undang-undang dan contoh bangsa-bangsa kuno, yang hampir tidak dapat diterapkan di sana. Catatan: Kecuali orang Kartago, sebagaimana terlihat dari perjanjian yang mengakhiri Perang Punisia pertama.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Il est encore reçu que le commerce établi entre les métropoles, n’entraîne point une permission pour les colonies, qui restent toujours en état de prohibition.",
+      "french": "Il est encore reçu que le commerce établi entre les métropoles, n’entraîne point une permission pour les colonies, qui restent toujours en état de prohibition.",
+      "id": "EDL-31.73",
+      "indonesian": "Juga diterima bahwa perdagangan yang terbentuk antara negara-negara induk tidak membawa izin bagi koloni-koloni, yang selalu tetap dalam keadaan larangan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Le désavantage des colonies qui perdent la liberté du commerce, est visiblement compensé par la protection de la métropole, qui la défend par ses armes, ou la maintient par ses lois. Note: Métropole est, dans le langage des anciens, l’état qui a fondé la colonie.",
+      "french": "Le désavantage des colonies qui perdent la liberté du commerce, est visiblement compensé par la protection de la métropole, qui la défend par ses armes, ou la maintient par ses lois. Note: Métropole est, dans le langage des anciens, l’état qui a fondé la colonie.",
+      "id": "EDL-31.74",
+      "indonesian": "Kerugian koloni-koloni yang kehilangan kebebasan perdagangan jelas diganti oleh perlindungan negara induk, yang membelanya dengan senjatanya atau mempertahankannya dengan undang-undangnya. Catatan: Negara induk adalah, dalam bahasa orang kuno, negara yang mendirikan koloni.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "De-là suit une troisieme loi de l’Europe, que quand le commerce étranger est défendu avec la colonie, on ne peut naviguer dans ses mers, que dans les cas établis par les traités.",
+      "french": "De-là suit une troisieme loi de l’Europe, que quand le commerce étranger est défendu avec la colonie, on ne peut naviguer dans ses mers, que dans les cas établis par les traités.",
+      "id": "EDL-31.75",
+      "indonesian": "Dari sana mengikuti undang-undang Eropa ketiga, bahwa ketika perdagangan asing dengan koloni dilarang, orang hanya dapat berlayar di lautnya dalam kasus-kasus yang ditetapkan oleh perjanjian.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les nations qui sont à l’égard de tout l’univers ce que les particuliers sont dans un état, se gouvernent comme eux par le droit naturel & par les lois qu’elles se sont faites. Un peuple peut céder à un autre la mer, comme il peut céder la terre. Les Carthaginois exigerent des Romains qu’ils ne navigueroient pas au-delà de certaines limites, comme les Grecs avoient exigé du roi de Perse qu’il se tiendroit toujours éloigné des côtes de la mer de la carriere d’un cheval. Notes: Polybe, liv. III.; Le Roi de Perse s’obligea, par un traité, de ne naviguer avec aucun vaisseau de guerre au-delà des roches Scyanées & des îles Chelidoniennes. Plutarque, vie de Cimon.",
+      "french": "Les nations qui sont à l’égard de tout l’univers ce que les particuliers sont dans un état, se gouvernent comme eux par le droit naturel & par les lois qu’elles se sont faites. Un peuple peut céder à un autre la mer, comme il peut céder la terre. Les Carthaginois exigerent des Romains qu’ils ne navigueroient pas au-delà de certaines limites, comme les Grecs avoient exigé du roi de Perse qu’il se tiendroit toujours éloigné des côtes de la mer de la carriere d’un cheval. Notes: Polybe, liv. III.; Le Roi de Perse s’obligea, par un traité, de ne naviguer avec aucun vaisseau de guerre au-delà des roches Scyanées & des îles Chelidoniennes. Plutarque, vie de Cimon.",
+      "id": "EDL-31.76",
+      "indonesian": "Bangsa-bangsa, yang terhadap seluruh alam semesta adalah seperti perorangan dalam suatu negara, memerintah diri seperti mereka menurut hukum alam dan menurut undang-undang yang telah mereka buat sendiri. Suatu bangsa dapat menyerahkan laut kepada bangsa lain, sebagaimana ia dapat menyerahkan tanah. Orang Kartago menuntut dari orang Romawi agar mereka tidak berlayar melampaui batas-batas tertentu, sebagaimana orang Yunani telah menuntut dari raja Persia agar ia selalu menjauh dari pantai laut sejauh larian kuda. Catatan: Polybius, buku III.; Raja Persia mengikat diri, dengan perjanjian, untuk tidak berlayar dengan kapal perang apa pun melampaui batu-batu Scyanaea dan pulau-pulau Chelidoniae. Plutarchus, Kehidupan Cimon.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "L’extrême éloignement de nos colonies n’est point un inconvénient pour leur sureté; car si la métropole est éloignée pour les défendre, les nations rivales de la métropole ne sont pas moins éloignées pour les conquérir.",
+      "french": "L’extrême éloignement de nos colonies n’est point un inconvénient pour leur sureté; car si la métropole est éloignée pour les défendre, les nations rivales de la métropole ne sont pas moins éloignées pour les conquérir.",
+      "id": "EDL-31.77",
+      "indonesian": "Jarak koloni-koloni kita yang sangat jauh bukanlah kerugian bagi keamanan mereka; sebab jika negara induk jauh untuk membela mereka, bangsa-bangsa saingan negara induk tidak kurang jauh untuk menaklukkan mereka.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "De plus, cet éloignement fait que ceux qui vont s’y établir ne peuvent prendre la maniere de vivre d’un climat si différent; ils sont obligés de tirer toutes les commodités de la vie du pays d’où ils sont venus. Les Carthaginois, pour rendre les Sardes & les Corses plus dépendans, leur avoient défendu, sous peine de la vie, de planter, de semer & de faire rien de semblable; ils leur envoyoient d’Afrique des vivres. Nous sommes parvenus au même point, sans faire des lois si dures. Nos colonies des îles Antilles sont admirables; elles ont des objets de commerce que nous n’avons ni ne pouvons avoir; elles manquent de ce qui fait l’objet du nôtre. Note: Aristote, des choses merveilleuses, Tite-Live, liv. VII, de la seconde décade.",
+      "french": "De plus, cet éloignement fait que ceux qui vont s’y établir ne peuvent prendre la maniere de vivre d’un climat si différent; ils sont obligés de tirer toutes les commodités de la vie du pays d’où ils sont venus. Les Carthaginois, pour rendre les Sardes & les Corses plus dépendans, leur avoient défendu, sous peine de la vie, de planter, de semer & de faire rien de semblable; ils leur envoyoient d’Afrique des vivres. Nous sommes parvenus au même point, sans faire des lois si dures. Nos colonies des îles Antilles sont admirables; elles ont des objets de commerce que nous n’avons ni ne pouvons avoir; elles manquent de ce qui fait l’objet du nôtre. Note: Aristote, des choses merveilleuses, Tite-Live, liv. VII, de la seconde décade.",
+      "id": "EDL-31.78",
+      "indonesian": "Lagi pula, jarak ini membuat orang-orang yang pergi menetap di sana tidak dapat mengambil cara hidup iklim yang begitu berbeda; mereka terpaksa mengambil semua kemudahan hidup dari negeri asal mereka. Orang Kartago, untuk membuat orang Sardinia dan Korsika lebih bergantung, telah melarang mereka, dengan ancaman hukuman mati, menanam, menabur, dan melakukan hal serupa apa pun; mereka mengirim bahan makanan kepada mereka dari Afrika. Kita telah mencapai titik yang sama, tanpa membuat undang-undang sekeras itu. Koloni-koloni kita di kepulauan Antillen mengagumkan; mereka mempunyai objek perdagangan yang tidak kita miliki maupun dapat kita miliki; mereka kekurangan apa yang menjadi objek perdagangan kita. Catatan: Aristoteles, tentang hal-hal menakjubkan, Livius, buku VII, dari dekade kedua.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "L’effet de la découverte de l’Amérique fut de lier à l’Europe l’Asie & l’Afrique; l’Amérique fournit à l’Europe la matiere de son commerce avec cette vaste partie de l’Asie, qu’on appela les Indes Orientales.",
+      "french": "L’effet de la découverte de l’Amérique fut de lier à l’Europe l’Asie & l’Afrique; l’Amérique fournit à l’Europe la matiere de son commerce avec cette vaste partie de l’Asie, qu’on appela les Indes Orientales.",
+      "id": "EDL-31.79",
+      "indonesian": "Akibat penemuan Amerika ialah mengikat Asia dan Afrika kepada Eropa; Amerika menyediakan bagi Eropa bahan perdagangannya dengan bagian luas Asia ini, yang disebut Hindia Timur.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "L’argent, ce métal si utile au commerce, comme signe, fut encore la base du plus grand commerce de l’univers, comme marchandise. Enfin la navigation d’Afrique devint nécessaire; elle fournissoit des hommes pour le travail des mines & des terres de l’Amérique.",
+      "french": "L’argent, ce métal si utile au commerce, comme signe, fut encore la base du plus grand commerce de l’univers, comme marchandise. Enfin la navigation d’Afrique devint nécessaire; elle fournissoit des hommes pour le travail des mines & des terres de l’Amérique.",
+      "id": "EDL-31.80",
+      "indonesian": "Perak, logam yang begitu berguna bagi perdagangan sebagai tanda, juga menjadi dasar perdagangan terbesar alam semesta sebagai barang dagangan. Akhirnya pelayaran Afrika menjadi perlu; pelayaran itu menyediakan manusia untuk pekerjaan tambang dan tanah Amerika.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "L’Europe est parvenue à un si haut degré de puissance, que l’histoire n’a rien à comparer là-dessus; si l’on considere l’immensité des dépenses, la grandeur des engagemens, le nombre des troupes, & la continuité de leur entretien, même lorsqu’elles sont le plus inutiles, & qu’on ne les a que pour l’ostentation.",
+      "french": "L’Europe est parvenue à un si haut degré de puissance, que l’histoire n’a rien à comparer là-dessus; si l’on considere l’immensité des dépenses, la grandeur des engagemens, le nombre des troupes, & la continuité de leur entretien, même lorsqu’elles sont le plus inutiles, & qu’on ne les a que pour l’ostentation.",
+      "id": "EDL-31.81",
+      "indonesian": "Eropa telah mencapai tingkat kekuasaan yang begitu tinggi sehingga sejarah tidak mempunyai apa pun untuk dibandingkan dalam hal ini; jika orang mempertimbangkan besarnya pengeluaran, besarnya ikatan, jumlah pasukan, dan kesinambungan pemeliharaan mereka, bahkan ketika mereka paling tidak berguna dan hanya dimiliki untuk pamer.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Le P. du Halde dit que le commerce intérieur de la Chine est plus grand que celui de toute l’Europe. Cela pourroit être, si notre commerce extérieur n’augmentoit pas l’intérieur. L’Europe fait le commerce & la navigation des trois autres parties du monde; comme la France, l’Angleterre & la Hollande font à peu près la navigation & le commerce de l’Europe. Note: Tome II, pag. 170.",
+      "french": "Le P. du Halde dit que le commerce intérieur de la Chine est plus grand que celui de toute l’Europe. Cela pourroit être, si notre commerce extérieur n’augmentoit pas l’intérieur. L’Europe fait le commerce & la navigation des trois autres parties du monde; comme la France, l’Angleterre & la Hollande font à peu près la navigation & le commerce de l’Europe. Note: Tome II, pag. 170.",
+      "id": "EDL-31.82",
+      "indonesian": "Pastor du Halde berkata perdagangan dalam negeri Cina lebih besar daripada perdagangan seluruh Eropa. Itu mungkin terjadi, seandainya perdagangan luar negeri kita tidak menambah perdagangan dalam negeri. Eropa melakukan perdagangan dan pelayaran tiga bagian dunia lainnya; sebagaimana Prancis, Inggris, dan Belanda kira-kira melakukan pelayaran dan perdagangan Eropa. Catatan: Jilid II, hlm. 170.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XXII. — Des richesses que l’Espagne tira de l’Amérique.",
+      "french": "CHAPITRE XXII. — Des richesses que l’Espagne tira de l’Amérique.",
+      "id": "EDL-31.83",
+      "indonesian": "BAB XXII. — Tentang kekayaan yang diambil Spanyol dari Amerika.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Si l’Europe a trouvé tant d’avantage dans le commerce de l’Amérique, il seroit naturel de croire que l’Espagne en auroit reçu de plus grands. Elle tira du monde nouvellement découvert une quantité d’or & d’argent si prodigieuse, que ce que l’on en avoit eu jusqu’alors ne pouvoir y être comparé. Note: Ceci parut il y a plus de vingt ans, dans un petit ouvrage manuscrit de l’Auteur, qui a été presque tout fondu dans celui-ci.",
+      "french": "Si l’Europe a trouvé tant d’avantage dans le commerce de l’Amérique, il seroit naturel de croire que l’Espagne en auroit reçu de plus grands. Elle tira du monde nouvellement découvert une quantité d’or & d’argent si prodigieuse, que ce que l’on en avoit eu jusqu’alors ne pouvoir y être comparé. Note: Ceci parut il y a plus de vingt ans, dans un petit ouvrage manuscrit de l’Auteur, qui a été presque tout fondu dans celui-ci.",
+      "id": "EDL-31.84",
+      "indonesian": "Jika Eropa telah menemukan begitu banyak keuntungan dalam perdagangan Amerika, wajarlah percaya bahwa Spanyol akan menerima keuntungan yang lebih besar darinya. Spanyol mengambil dari dunia yang baru ditemukan jumlah emas dan perak yang begitu luar biasa sehingga apa yang telah dimiliki sampai saat itu tidak dapat dibandingkan dengannya. Catatan: Ini terbit lebih dari dua puluh tahun lalu, dalam karya kecil manuskrip Pengarang, yang hampir seluruhnya dilebur ke dalam karya ini.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Mais (ce qu’on n’auroit jamais soupçonné) la misere la fit échouer presque par-tout. Philippe II qui succéda à Charles-Quint, fut obligé de faire la célebre banqueroute que tout le monde fait; & il n’y a guere jamais eu de prince qui ait plus souffert que lui des murmures, de l’insolence & de la révolte de ses troupes toujours mal payées.",
+      "french": "Mais (ce qu’on n’auroit jamais soupçonné) la misere la fit échouer presque par-tout. Philippe II qui succéda à Charles-Quint, fut obligé de faire la célebre banqueroute que tout le monde fait; & il n’y a guere jamais eu de prince qui ait plus souffert que lui des murmures, de l’insolence & de la révolte de ses troupes toujours mal payées.",
+      "id": "EDL-31.85",
+      "indonesian": "Tetapi (hal yang tidak akan pernah diduga orang) kemiskinan membuatnya gagal hampir di mana-mana. Philippe II, yang menggantikan Charles V, terpaksa melakukan kebangkrutan terkenal yang diketahui semua orang; dan hampir tidak pernah ada pangeran yang lebih menderita daripada dia akibat gerutu, kelancangan, dan pemberontakan pasukannya yang selalu dibayar buruk.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Depuis ce temps la monarchie d’Espagne déclina sans cesse. C’est qu’il y avoit un vice intérieur & physique dans la nature de ces richesses qui les rendoit vaines; & ce vice augmenta tous les jours.",
+      "french": "Depuis ce temps la monarchie d’Espagne déclina sans cesse. C’est qu’il y avoit un vice intérieur & physique dans la nature de ces richesses qui les rendoit vaines; & ce vice augmenta tous les jours.",
+      "id": "EDL-31.86",
+      "indonesian": "Sejak masa itu monarki Spanyol menurun tanpa henti. Sebab ada cacat batiniah dan fisik dalam hakikat kekayaan ini yang membuatnya sia-sia; dan cacat ini bertambah setiap hari.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "L’or & l’argent sont une richesse de fiction ou de signe. Ces signes sont très-durables & se détruisent peu, comme il convient à leur nature. Plus ils se multiplient, plus ils perdent de leur prix, parce qu’ils représentent moins de choses.",
+      "french": "L’or & l’argent sont une richesse de fiction ou de signe. Ces signes sont très-durables & se détruisent peu, comme il convient à leur nature. Plus ils se multiplient, plus ils perdent de leur prix, parce qu’ils représentent moins de choses.",
+      "id": "EDL-31.87",
+      "indonesian": "Emas dan perak adalah kekayaan fiksi atau tanda. Tanda-tanda ini sangat tahan lama dan sedikit hancur, sebagaimana sesuai dengan hakikatnya. Semakin mereka berlipat ganda, semakin mereka kehilangan harganya, karena mereka mewakili lebih sedikit hal.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Lors de la conquête du Mexique & du Pérou, les Espagnols abandonnerent les richesses naturelles pour avoir des richesses de signes qui s’avilissoient par elles-mêmes. L’or et l’argent étoient très-rares en Europe; & l’Espagne maîtresse tout-à-coup d’une très-grande quantité de ces métaux, conçut des espérances qu’elle n’avoit jamais eues. Les richesses que l’on trouva dans les pays conquis, n’étoient pourtant pas proportionnées à celles de leurs mines. Les Indiens en cacherent une partie; & de plus, ces peuples, qui ne faisoient servir l’or & l’argent qu’à la magnificence des temples des dieux & des palais des rois, ne le cherchoient pas avec la même avarice que nous: enfin ils n’avoient pas le secret de tirer les métaux de toutes les mines; mais seulement de celles dans lesquelles la séparation se fait par le feu, ne connoissant pas la maniere d’employer le mercure, ni peut-être le mercure même.",
+      "french": "Lors de la conquête du Mexique & du Pérou, les Espagnols abandonnerent les richesses naturelles pour avoir des richesses de signes qui s’avilissoient par elles-mêmes. L’or et l’argent étoient très-rares en Europe; & l’Espagne maîtresse tout-à-coup d’une très-grande quantité de ces métaux, conçut des espérances qu’elle n’avoit jamais eues. Les richesses que l’on trouva dans les pays conquis, n’étoient pourtant pas proportionnées à celles de leurs mines. Les Indiens en cacherent une partie; & de plus, ces peuples, qui ne faisoient servir l’or & l’argent qu’à la magnificence des temples des dieux & des palais des rois, ne le cherchoient pas avec la même avarice que nous: enfin ils n’avoient pas le secret de tirer les métaux de toutes les mines; mais seulement de celles dans lesquelles la séparation se fait par le feu, ne connoissant pas la maniere d’employer le mercure, ni peut-être le mercure même.",
+      "id": "EDL-31.88",
+      "indonesian": "Pada penaklukan Meksiko dan Peru, orang Spanyol meninggalkan kekayaan alami untuk memperoleh kekayaan tanda yang merendahkan dirinya sendiri. Emas dan perak sangat langka di Eropa; dan Spanyol, yang tiba-tiba menjadi penguasa jumlah logam ini yang sangat besar, mengandung harapan yang tidak pernah dimilikinya. Kekayaan yang ditemukan di negeri-negeri yang ditaklukkan bagaimanapun tidak sebanding dengan kekayaan tambang mereka. Orang Indian menyembunyikan sebagian; dan lagi pula, bangsa-bangsa ini, yang hanya memakai emas dan perak untuk keagungan kuil para dewa dan istana raja-raja, tidak mencarinya dengan ketamakan yang sama seperti kita: akhirnya mereka tidak mempunyai rahasia mengambil logam dari semua tambang; melainkan hanya dari tambang yang pemisahannya dilakukan dengan api, karena tidak mengenal cara memakai air raksa, bahkan mungkin air raksa itu sendiri.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Cependant l’argent ne laissa pas de doubler bientôt en Europe; ce qui parut en ce que le prix de tout ce qui s’acheta fut environ du double.",
+      "french": "Cependant l’argent ne laissa pas de doubler bientôt en Europe; ce qui parut en ce que le prix de tout ce qui s’acheta fut environ du double.",
+      "id": "EDL-31.89",
+      "indonesian": "Namun perak tidak urung segera berlipat dua di Eropa; hal itu tampak dari harga semua yang dibeli menjadi kira-kira dua kali lipat.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Espagnols fouillerent les mines, creuserent les montagnes, inventerent des machines pour tirer les eaux, briser le minérai & le séparer; & comme ils se jouoient de la vie des Indiens, ils les firent travailler sans ménagement. L’argent doubla bientôt en Europe, & le profit diminua toujours de moitié pour l’Espagne, qui n’avoit chaque année que la même quantité d’un métal qui étoit devenu la moitié moins précieux.",
+      "french": "Les Espagnols fouillerent les mines, creuserent les montagnes, inventerent des machines pour tirer les eaux, briser le minérai & le séparer; & comme ils se jouoient de la vie des Indiens, ils les firent travailler sans ménagement. L’argent doubla bientôt en Europe, & le profit diminua toujours de moitié pour l’Espagne, qui n’avoit chaque année que la même quantité d’un métal qui étoit devenu la moitié moins précieux.",
+      "id": "EDL-31.90",
+      "indonesian": "Orang Spanyol menggali tambang, mengeruk gunung, menemukan mesin untuk mengeluarkan air, memecah bijih, dan memisahkannya; dan karena mereka mempermainkan nyawa orang Indian, mereka membuat orang Indian bekerja tanpa belas kasihan. Perak segera berlipat dua di Eropa, dan keuntungan selalu berkurang separuh bagi Spanyol, yang setiap tahun hanya mempunyai jumlah yang sama dari logam yang telah menjadi separuh kurang berharga.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Dans le double du temps, l’argent doubla encore, & le profit diminua encore de la moitié.",
+      "french": "Dans le double du temps, l’argent doubla encore, & le profit diminua encore de la moitié.",
+      "id": "EDL-31.91",
+      "indonesian": "Dalam waktu dua kali lipat, perak berlipat dua lagi, dan keuntungan berkurang lagi separuh.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Il diminua même plus de la moitié: voici comment.",
+      "french": "Il diminua même plus de la moitié: voici comment.",
+      "id": "EDL-31.92",
+      "indonesian": "Keuntungan bahkan berkurang lebih dari separuh: beginilah caranya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Pour tirer l’or des mines, pour lui donner les préparations requises, & le transporter en Europe, il falloit une dépense quelconque; je suppose qu’elle fût comme 1 est à 64: quand l’argent fut doublé une fois, & par conséquent la moitié moins précieux, la dépense fut comme 2 sont à 64. Ainsi les flottes qui porterent en Espagne la même quantité d’or, porterent une chose qui réellement valoit la moitié moins, & coûtoit la moitié plus.",
+      "french": "Pour tirer l’or des mines, pour lui donner les préparations requises, & le transporter en Europe, il falloit une dépense quelconque; je suppose qu’elle fût comme 1 est à 64: quand l’argent fut doublé une fois, & par conséquent la moitié moins précieux, la dépense fut comme 2 sont à 64. Ainsi les flottes qui porterent en Espagne la même quantité d’or, porterent une chose qui réellement valoit la moitié moins, & coûtoit la moitié plus.",
+      "id": "EDL-31.93",
+      "indonesian": "Untuk mengambil emas dari tambang, memberinya persiapan yang diperlukan, dan mengangkutnya ke Eropa, diperlukan pengeluaran tertentu; saya andaikan pengeluaran itu seperti 1 berbanding 64: ketika perak berlipat dua sekali, dan karena itu separuh kurang berharga, pengeluaran menjadi seperti 2 berbanding 64. Demikianlah armada yang membawa ke Spanyol jumlah emas yang sama, membawa sesuatu yang sungguh bernilai separuh kurang, dan berbiaya separuh lebih.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Si l’on suit la chose de doublement en doublement, on trouvera la progression de la cause de l’impuissance des richesses de l’Espagne.",
+      "french": "Si l’on suit la chose de doublement en doublement, on trouvera la progression de la cause de l’impuissance des richesses de l’Espagne.",
+      "id": "EDL-31.94",
+      "indonesian": "Jika orang mengikuti hal itu dari pelipatduaan ke pelipatduaan, orang akan menemukan perkembangan sebab ketidakberdayaan kekayaan Spanyol.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Il y a environ deux cents ans que l’on travaille les mines des Indes. Je suppose que la quantité d’argent qui est à présent dans le monde qui commerce, soit à celle qui étoit avant la découverte, comme 32 est à 1, c’est-à-dire, qu’elle ait doublé cinq fois: dans deux cents ans encore la même quantité sera à celle qui étoit avant la découverte, comme 64 est à 1, c’est-à-dire, qu’elle doublera encore. Or à présent cinquante quintaux de minérai pour l’or, donne quatre, cinq & six onces d’or; & quand il n’y en a que deux, le mineur ne retire que ses frais. Dans deux cents ans, lorsqu’il n’y en aura que quatre, le mineur ne tirera aussi que ses frais. Il y aura donc peu de profit à tirer sur l’or. Même raisonnement sur l’argent, excepté que le travail des mines d’argent est un peu plus avantageux que celui des mines d’or. Note: Voyez les voyages de Frezier.",
+      "french": "Il y a environ deux cents ans que l’on travaille les mines des Indes. Je suppose que la quantité d’argent qui est à présent dans le monde qui commerce, soit à celle qui étoit avant la découverte, comme 32 est à 1, c’est-à-dire, qu’elle ait doublé cinq fois: dans deux cents ans encore la même quantité sera à celle qui étoit avant la découverte, comme 64 est à 1, c’est-à-dire, qu’elle doublera encore. Or à présent cinquante quintaux de minérai pour l’or, donne quatre, cinq & six onces d’or; & quand il n’y en a que deux, le mineur ne retire que ses frais. Dans deux cents ans, lorsqu’il n’y en aura que quatre, le mineur ne tirera aussi que ses frais. Il y aura donc peu de profit à tirer sur l’or. Même raisonnement sur l’argent, excepté que le travail des mines d’argent est un peu plus avantageux que celui des mines d’or. Note: Voyez les voyages de Frezier.",
+      "id": "EDL-31.95",
+      "indonesian": "Sudah kira-kira dua ratus tahun tambang Hindia dikerjakan. Saya andaikan jumlah perak yang sekarang ada di dunia yang berdagang, berbanding jumlah yang ada sebelum penemuan, seperti 32 berbanding 1, yaitu telah berlipat dua lima kali: dalam dua ratus tahun lagi jumlah yang sama akan berbanding jumlah sebelum penemuan seperti 64 berbanding 1, yaitu akan berlipat dua lagi. Padahal sekarang lima puluh kuintal bijih untuk emas memberikan empat, lima, dan enam ons emas; dan ketika hanya ada dua ons, penambang hanya memperoleh kembali biayanya. Dalam dua ratus tahun, ketika hanya akan ada empat ons, penambang juga hanya akan memperoleh biayanya. Jadi akan ada sedikit keuntungan yang dapat diambil dari emas. Penalaran yang sama tentang perak, kecuali pekerjaan tambang perak sedikit lebih menguntungkan daripada tambang emas. Catatan: Lihat perjalanan-perjalanan Frézier.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Que si l’on découvre des mines si abondantes qu’elles donnent plus de profit; plus elles seront abondantes, plutôt le profit finira.",
+      "french": "Que si l’on découvre des mines si abondantes qu’elles donnent plus de profit; plus elles seront abondantes, plutôt le profit finira.",
+      "id": "EDL-31.96",
+      "indonesian": "Jika ditemukan tambang yang begitu melimpah sehingga memberikan lebih banyak keuntungan; semakin melimpah tambang itu, semakin cepat keuntungan akan berakhir.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Portugais ont trouvé tant d’or dans le Brésil, qu’il faudra nécessairement que le profit des Espagnols diminue bientôt considérablement, & le leur aussi. Note: Suivant Milord Anson, l’Europe reçoit du Brésil tous les ans pour deux millions sterling en or, que l’on trouve dans le sable au pied des montagnes, ou dans le lit des rivieres. Lorsque je fis le petit ouvrage dont j’ai parlé dans la premiere note de ce chapitre, il s’en falloit bien que les retours du Brésil fussent un objet aussi important qu’il l’est aujourd’hui.",
+      "french": "Les Portugais ont trouvé tant d’or dans le Brésil, qu’il faudra nécessairement que le profit des Espagnols diminue bientôt considérablement, & le leur aussi. Note: Suivant Milord Anson, l’Europe reçoit du Brésil tous les ans pour deux millions sterling en or, que l’on trouve dans le sable au pied des montagnes, ou dans le lit des rivieres. Lorsque je fis le petit ouvrage dont j’ai parlé dans la premiere note de ce chapitre, il s’en falloit bien que les retours du Brésil fussent un objet aussi important qu’il l’est aujourd’hui.",
+      "id": "EDL-31.97",
+      "indonesian": "Orang Portugis telah menemukan begitu banyak emas di Brasil sehingga keuntungan orang Spanyol pasti akan segera berkurang cukup besar, dan keuntungan mereka juga. Catatan: Menurut Lord Anson, Eropa menerima dari Brasil setiap tahun emas senilai dua juta sterling, yang ditemukan dalam pasir di kaki gunung atau di dasar sungai. Ketika saya membuat karya kecil yang saya bicarakan dalam catatan pertama bab ini, hasil Brasil jauh dari menjadi objek sepenting hari ini.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "J’ai oui plusieurs fois déplorer l’aveuglement du conseil de François I, qui rebuta Christophe Colomb, qui lui proposoit les Indes. En vérité, on fit peut-être par imprudence une chose bien sage. L’Espagne a fait comme ce roi insensé qui demanda que tout ce qu’il toucheroit se convertît en or, & qui fut obligé de revenir aux dieux pour les prier de finir sa misere.",
+      "french": "J’ai oui plusieurs fois déplorer l’aveuglement du conseil de François I, qui rebuta Christophe Colomb, qui lui proposoit les Indes. En vérité, on fit peut-être par imprudence une chose bien sage. L’Espagne a fait comme ce roi insensé qui demanda que tout ce qu’il toucheroit se convertît en or, & qui fut obligé de revenir aux dieux pour les prier de finir sa misere.",
+      "id": "EDL-31.98",
+      "indonesian": "Saya beberapa kali mendengar orang menyesali kebutaan dewan François I, yang menolak Christopher Columbus, yang menawarkan Hindia kepadanya. Sesungguhnya, orang mungkin karena ketidakhati-hatian melakukan hal yang sangat bijaksana. Spanyol telah berbuat seperti raja gila itu yang meminta agar semua yang disentuhnya berubah menjadi emas, dan yang terpaksa kembali kepada para dewa untuk memohon mereka mengakhiri kemiskinannya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les compagnies & les banques que plusieurs nations établirent, acheverent d’avilir l’or & l’argent dans leur qualité de signe: car, par de nouvelles fictions, ils multiplierent tellement les signes des denrées, que l’or & l’argent ne firent plus cet office qu’en partie, & en devinrent moins précieux.",
+      "french": "Les compagnies & les banques que plusieurs nations établirent, acheverent d’avilir l’or & l’argent dans leur qualité de signe: car, par de nouvelles fictions, ils multiplierent tellement les signes des denrées, que l’or & l’argent ne firent plus cet office qu’en partie, & en devinrent moins précieux.",
+      "id": "EDL-31.99",
+      "indonesian": "Perusahaan-perusahaan dan bank-bank yang didirikan beberapa bangsa menyempurnakan perendahan emas dan perak dalam kualitasnya sebagai tanda: sebab, dengan fiksi-fiksi baru, mereka begitu melipatgandakan tanda-tanda bahan makanan sehingga emas dan perak hanya lagi menjalankan fungsi itu sebagian, dan menjadi kurang berharga karenanya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Ainsi le crédit public leur tint lieu de mines, & diminua encore le profit que les Espagnols tiroient des leurs.",
+      "french": "Ainsi le crédit public leur tint lieu de mines, & diminua encore le profit que les Espagnols tiroient des leurs.",
+      "id": "EDL-31.100",
+      "indonesian": "Demikianlah kredit publik menggantikan tambang bagi mereka, dan mengurangi lagi keuntungan yang diambil orang Spanyol dari tambang mereka.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Il est vrai que, par le commerce que les Hollandois firent dans les Indes Orientales, ils donnerent quelque prix à la marchandise des Espagnols; car comme ils porterent de l’argent pour troquer contre les marchandises de l’Orient, ils soulagerent en Europe les Espagnols d’une partie de leurs denrées qui y abondoient trop.",
+      "french": "Il est vrai que, par le commerce que les Hollandois firent dans les Indes Orientales, ils donnerent quelque prix à la marchandise des Espagnols; car comme ils porterent de l’argent pour troquer contre les marchandises de l’Orient, ils soulagerent en Europe les Espagnols d’une partie de leurs denrées qui y abondoient trop.",
+      "id": "EDL-31.101",
+      "indonesian": "Benar bahwa, dengan perdagangan yang dilakukan orang Belanda di Hindia Timur, mereka memberi harga tertentu kepada barang dagangan orang Spanyol; sebab karena mereka membawa perak untuk ditukar dengan barang dagangan Timur, mereka meringankan orang Spanyol di Eropa dari sebagian bahan makanan mereka yang terlalu melimpah di sana.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Et ce commerce, qui ne semble regarder qu’indirectement l’Espagne, lui est avantageux comme aux nations mêmes qui le font.",
+      "french": "Et ce commerce, qui ne semble regarder qu’indirectement l’Espagne, lui est avantageux comme aux nations mêmes qui le font.",
+      "id": "EDL-31.102",
+      "indonesian": "Dan perdagangan ini, yang tampaknya hanya menyangkut Spanyol secara tidak langsung, menguntungkannya sama seperti bangsa-bangsa yang melakukannya sendiri.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Par tout ce qui vient d’être dit, on peut juger des ordonnances du conseil d’Espagne, qui défendent d’employer l’or & l’argent en dorures & autres superfluités; décret pareil à celui que feroient les États de Hollande, s’ils défendoient la consommation de la cannelle.",
+      "french": "Par tout ce qui vient d’être dit, on peut juger des ordonnances du conseil d’Espagne, qui défendent d’employer l’or & l’argent en dorures & autres superfluités; décret pareil à celui que feroient les États de Hollande, s’ils défendoient la consommation de la cannelle.",
+      "id": "EDL-31.103",
+      "indonesian": "Dari semua yang baru dikatakan, orang dapat menilai ordonansi dewan Spanyol, yang melarang memakai emas dan perak untuk penyepuhan dan kemewahan berlebih lain; dekret serupa dengan yang akan dibuat Negara-negara Belanda seandainya mereka melarang konsumsi kayu manis.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Mon raisonnement ne porte pas sur toutes les mines; celles d’Allemagne & de Hongrie, d’où l’on ne retire que peu de chose au-delà des frais, sont très-utiles. Elles se trouvent dans l’état principal, elles y occupent plusieurs milliers d’hommes qui y consomment les denrées surabondantes; elles sont proprement une manufacture du pays.",
+      "french": "Mon raisonnement ne porte pas sur toutes les mines; celles d’Allemagne & de Hongrie, d’où l’on ne retire que peu de chose au-delà des frais, sont très-utiles. Elles se trouvent dans l’état principal, elles y occupent plusieurs milliers d’hommes qui y consomment les denrées surabondantes; elles sont proprement une manufacture du pays.",
+      "id": "EDL-31.104",
+      "indonesian": "Penalaran saya tidak menyangkut semua tambang; tambang Jerman dan Hungaria, yang darinya orang hanya memperoleh sedikit melebihi biaya, sangat berguna. Tambang itu berada di negara utama, mempekerjakan beberapa ribu orang yang mengonsumsi bahan makanan berlebih di sana; tambang itu sesungguhnya adalah manufaktur negeri itu.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les mines d’Allemagne & de Hongrie font valoir la culture des terres; & le travail de celles du Mexique & du Pérou la détruit.",
+      "french": "Les mines d’Allemagne & de Hongrie font valoir la culture des terres; & le travail de celles du Mexique & du Pérou la détruit.",
+      "id": "EDL-31.105",
+      "indonesian": "Tambang Jerman dan Hungaria membuat pengolahan tanah bernilai; dan pekerjaan tambang Meksiko dan Peru menghancurkannya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Les Indes & l’Espagne sont deux puissances sous un même maître: mais les Indes sont le principal, l’Espagne n’est que l’accessoire. C’est en vain que la politique veut ramener le principal à l’accessoire; les Indes attirent toujours l’Espagne à elles.",
+      "french": "Les Indes & l’Espagne sont deux puissances sous un même maître: mais les Indes sont le principal, l’Espagne n’est que l’accessoire. C’est en vain que la politique veut ramener le principal à l’accessoire; les Indes attirent toujours l’Espagne à elles.",
+      "id": "EDL-31.106",
+      "indonesian": "Hindia dan Spanyol adalah dua kekuasaan di bawah tuan yang sama: tetapi Hindia adalah yang utama, Spanyol hanya tambahan. Sia-sialah politik ingin mengembalikan yang utama kepada tambahan; Hindia selalu menarik Spanyol kepadanya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "D’environ cinquante millions de marchandises qui vont toutes les années aux Indes, l’Espagne ne fournit que deux millions & demi: les Indes sont donc un commerce de cinquante millions, & l’Espagne de deux millions & demi.",
+      "french": "D’environ cinquante millions de marchandises qui vont toutes les années aux Indes, l’Espagne ne fournit que deux millions & demi: les Indes sont donc un commerce de cinquante millions, & l’Espagne de deux millions & demi.",
+      "id": "EDL-31.107",
+      "indonesian": "Dari kira-kira lima puluh juta barang dagangan yang pergi setiap tahun ke Hindia, Spanyol hanya menyediakan dua setengah juta: jadi Hindia adalah perdagangan lima puluh juta, dan Spanyol dua setengah juta.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "C’est une mauvaise espece de richesses qu’un tribut d’accident & qui ne dépend pas de l’industrie de la nation, du nombre de ses habitans, ni de la culture de ses terres. Le roi d’Espagne, qui reçoit de grandes sommes de sa douane de Cadix, n’est à cet égard qu’un particulier très-riche dans un état très-pauvre. Tout se passe des étrangers à lui, sans que ses sujets y prennent presque de part: ce commerce est indépendant de la bonne & de la mauvaise fortune de son royaume.",
+      "french": "C’est une mauvaise espece de richesses qu’un tribut d’accident & qui ne dépend pas de l’industrie de la nation, du nombre de ses habitans, ni de la culture de ses terres. Le roi d’Espagne, qui reçoit de grandes sommes de sa douane de Cadix, n’est à cet égard qu’un particulier très-riche dans un état très-pauvre. Tout se passe des étrangers à lui, sans que ses sujets y prennent presque de part: ce commerce est indépendant de la bonne & de la mauvaise fortune de son royaume.",
+      "id": "EDL-31.108",
+      "indonesian": "Kekayaan yang buruk jenisnya adalah upeti kebetulan yang tidak bergantung pada industri bangsa, jumlah penduduknya, maupun pengolahan tanahnya. Raja Spanyol, yang menerima jumlah besar dari bea cukai Cádiz-nya, dalam hal ini hanya perorangan sangat kaya di negara sangat miskin. Segalanya berlangsung dari orang asing kepadanya, tanpa rakyatnya hampir mengambil bagian: perdagangan ini bebas dari nasib baik dan buruk kerajaannya.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Si quelques provinces dans le Castille lui donnoient une somme pareille à celle de la douane de Cadix, sa puissance seroit bien plus grande: ses richesses ne pourroient être que l’effet de celles du pays; ces provinces animeroient toutes les autres, & elles seroient toutes ensemble plus en état de soutenir les charges respectives; au lieu d’un grand trésor, on auroit un grand peuple.",
+      "french": "Si quelques provinces dans le Castille lui donnoient une somme pareille à celle de la douane de Cadix, sa puissance seroit bien plus grande: ses richesses ne pourroient être que l’effet de celles du pays; ces provinces animeroient toutes les autres, & elles seroient toutes ensemble plus en état de soutenir les charges respectives; au lieu d’un grand trésor, on auroit un grand peuple.",
+      "id": "EDL-31.109",
+      "indonesian": "Seandainya beberapa provinsi di Kastilia memberinya jumlah yang sama dengan bea cukai Cádiz, kekuasaannya akan jauh lebih besar: kekayaannya hanya dapat merupakan akibat kekayaan negeri; provinsi-provinsi ini akan menghidupkan semua provinsi lain, dan semuanya bersama akan lebih mampu menanggung beban masing-masing; alih-alih perbendaharaan besar, orang akan mempunyai bangsa yang besar.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "CHAPITRE XXIII. — Problême.",
+      "french": "CHAPITRE XXIII. — Problême.",
+      "id": "EDL-31.110",
+      "indonesian": "BAB XXIII. — Masalah.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    },
+    {
+      "english": "Ce n’est point à moi à prononcer sur la question, si l’Espagne ne pouvant faire le commerce des Indes par elle-même, il ne vaudroit pas mieux qu’elle le rendît libre aux étrangers. Je dirai seulement qu’il lui convient de mettre à ce commerce le moins d’obstacles que sa politique pourra lui permettre. Quand les marchandises que les diverses nations portent aux Indes y sont cheres, les Indes donnent beaucoup de leur marchandise, qui est l’or & l’argent, pour peu de marchandises étrangeres: le contraire arrive lorsque celles-ci sont à vil prix. Il seroit peut-être utile que ces nations se nuisissent les unes les autres, afin que les marchandises qu’elles portent aux Indes y fussent toujours à bon marché. Voilà des principes qu’il faut examiner, sans les séparer pourtant des autres considérations; la sureté des Indes; l’utilité d’une douane unique; les dangers d’un grand changement; les inconvéniens qu’on prévoit, & qui souvent sont moins dangereux que ceux qu’on ne peut pas prévoir.",
+      "french": "Ce n’est point à moi à prononcer sur la question, si l’Espagne ne pouvant faire le commerce des Indes par elle-même, il ne vaudroit pas mieux qu’elle le rendît libre aux étrangers. Je dirai seulement qu’il lui convient de mettre à ce commerce le moins d’obstacles que sa politique pourra lui permettre. Quand les marchandises que les diverses nations portent aux Indes y sont cheres, les Indes donnent beaucoup de leur marchandise, qui est l’or & l’argent, pour peu de marchandises étrangeres: le contraire arrive lorsque celles-ci sont à vil prix. Il seroit peut-être utile que ces nations se nuisissent les unes les autres, afin que les marchandises qu’elles portent aux Indes y fussent toujours à bon marché. Voilà des principes qu’il faut examiner, sans les séparer pourtant des autres considérations; la sureté des Indes; l’utilité d’une douane unique; les dangers d’un grand changement; les inconvéniens qu’on prévoit, & qui souvent sont moins dangereux que ceux qu’on ne peut pas prévoir.",
+      "id": "EDL-31.111",
+      "indonesian": "Bukan tugas saya memutuskan pertanyaan apakah, karena Spanyol tidak dapat melakukan perdagangan Hindia sendiri, tidak lebih baik Spanyol membebaskannya kepada orang asing. Saya hanya akan berkata bahwa patut bagi Spanyol menempatkan pada perdagangan ini rintangan sesedikit mungkin yang dapat diizinkan politiknya. Ketika barang dagangan yang dibawa berbagai bangsa ke Hindia mahal di sana, Hindia memberikan banyak barang dagangannya, yaitu emas dan perak, untuk sedikit barang dagangan asing: kebalikannya terjadi ketika barang asing berharga murah. Mungkin berguna bangsa-bangsa ini saling merugikan, agar barang dagangan yang mereka bawa ke Hindia selalu murah di sana. Itulah prinsip-prinsip yang harus diperiksa, tanpa memisahkannya dari pertimbangan lain; keamanan Hindia; kegunaan bea cukai tunggal; bahaya perubahan besar; ketidaknyamanan yang diramalkan, dan yang sering kurang berbahaya daripada yang tidak dapat diramalkan.",
+      "section": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-31.01",
+    "last_paragraph_id": "EDL-31.111",
+    "sections": [
+      "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)"
+    ]
+  },
+  "reflection_questions": [
+    "Jaminan keamanan apa yang membuat pedagang masa kini berani bertransaksi lintas negara, dan siapa yang tidak memperoleh jaminan itu?",
+    "Mengapa negara yang sangat kuat secara militer belum tentu pandai membangun perdagangan yang sehat?",
+    "Kapan alat keuangan melindungi pertukaran dari kekerasan, dan kapan ia justru menyembunyikan ketidakadilan?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-31",
+  "sort_order": 31,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2, Buku XXI Bab XII–XXIII",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_2"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2, Buku XXI Bab XII–XXIII",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_2",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Paruh kedua Buku XXI membaca perdagangan sebagai kekuatan yang berpindah mengikuti keamanan, watak pemerintahan, dan kemampuan masyarakat melindungi pertukaran. Delos menjadi pusat karena kesucian dan letaknya, sedangkan Roma digambarkan kuat menaklukkan tetapi tidak berwatak dagang: kehormatan militer, hukum terhadap orang asing, dan ketergantungan pada penaklukan membuat perdagangan bukan poros republik. Sesudah kekaisaran melemah, perdagangan menyusut oleh kekerasan, hak sita, dan ketidakpastian; ia hidup kembali ketika kota, pelabuhan, dan alat kredit memberi perlindungan yang lebih lentur daripada kekuasaan teritorial. Surat wesel penting karena kekayaan dapat bergerak tanpa tampak dan tanpa mudah dirampas. Penemuan jalur laut dan benua Amerika lalu mengubah skala dunia, tetapi Montesquieu tidak merayakannya secara sederhana: koloni, monopoli, tambang, dan pengangkutan manusia menunjukkan keuntungan Eropa dibangun juga melalui paksaan. Spanyol memperoleh logam mulia sangat besar, namun kelimpahan tanda kekayaan menurunkan nilai tanda itu sendiri, menaikkan harga, dan tidak otomatis menjadi kemakmuran produktif. Kesimpulan unit ini tajam: kekayaan bangsa tidak sama dengan tumpukan logam atau wilayah, melainkan bergantung pada hubungan antara tanda, barang, pekerjaan, kredit, dan kebebasan bergeraknya pertukaran.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "la religion & la vénération des peuples faisoit regarder cette île comme un lieu de sureté",
+        "explanation": "Frasa ini menunjukkan perdagangan memerlukan kepercayaan sebelum memerlukan pasar yang besar. Kesucian Delos bekerja seperti jaminan kelembagaan: pedagang berani datang karena tempat itu dianggap tidak boleh diganggu. Montesquieu dengan demikian menolak penjelasan semata-mata geografis; letak yang baik baru berguna bila ada rasa aman. Dalam bahasa masa kini, kepastian hukum, perlindungan harta, dan reputasi tempat sama pentingnya dengan pelabuhan dan jalan. Namun jaminan yang bertumpu pada penghormatan keagamaan juga rapuh bila kekuasaan politik berubah, sehingga pusat dagang dapat berpindah ketika perlindungan itu hilang."
+      },
+      {
+        "arabic_phrase": "On n’a jamais remarqué aux Romains de jalousie sur le commerce.",
+        "explanation": "Kalimat ini bukan pujian bahwa Roma liberal dalam arti modern. Montesquieu justru mengatakan Roma tidak iri pada perdagangan karena perdagangan bukan sumber kehormatan dan kekuatan utamanya. Roma menyerang Kartago sebagai saingan politik, bukan semata-mata saingan dagang, dan membiarkan kota dagang berkembang selama tidak mengancam kekuasaan. Watak militer dan pendidikan kewargaan mengarahkan ambisi kepada penaklukan. Pelajarannya ialah kebijakan ekonomi lahir dari susunan nilai dan lembaga: negara yang memuliakan kemenangan perang akan memperlakukan perdagangan sebagai alat bawahan, bukan kegiatan yang membentuk wataknya."
+      },
+      {
+        "arabic_phrase": "Ils inventerent les lettres de change",
+        "explanation": "Penemuan surat wesel dibaca Montesquieu sebagai jawaban atas kekerasan dan perampasan. Kekayaan yang semula tampak dalam barang atau logam dapat diubah menjadi hak tagih yang berpindah jauh, sehingga penguasa setempat lebih sulit menyitanya. Ini bukan sekadar teknik perbankan, melainkan perubahan hubungan antara harta dan kekuasaan: nilai menjadi lebih mudah bergerak daripada tentara atau petugas pajak. Akan tetapi alat yang melindungi pedagang dari kekerasan juga dapat menyembunyikan kepemilikan dan memindahkan risiko. Karena itu surat wesel harus dinilai ganda, sebagai perlindungan pertukaran sekaligus awal keuangan yang makin abstrak."
+      },
+      {
+        "arabic_phrase": "La boussole ouvrit pour ainsi dire l’univers.",
+        "explanation": "Kompas disebut membuka alam semesta karena teknologi navigasi mengubah batas dunia yang dapat dijangkau secara teratur. Asia, Afrika, dan Amerika tidak lagi hanya tepi yang samar, melainkan ruang hubungan dagang dan politik yang terus-menerus. Montesquieu menekankan akibat sistemiknya: harga, rute, koloni, dan persaingan negara Eropa berubah bersama-sama. Frasa ini juga perlu dibaca kritis, sebab dunia yang terbuka bagi pelaut Eropa adalah dunia yang penduduknya kemudian menghadapi penaklukan, penyakit, kerja paksa, dan penguasaan tanah. Kemajuan teknik tidak dengan sendirinya berarti kemajuan moral."
+      },
+      {
+        "arabic_phrase": "L’or & l’argent sont une richesse de fiction ou de signe.",
+        "explanation": "Ini inti teori uang dalam unit ini. Emas dan perak berharga bukan hanya karena bendanya, melainkan karena masyarakat memakainya sebagai tanda yang mewakili barang lain. Tanda itu tahan lama, tetapi bila jumlahnya bertambah jauh lebih cepat daripada barang yang diwakili, setiap satuan tanda mewakili lebih sedikit dan harganya turun. Dengan rumusan ini Montesquieu menjelaskan mengapa tambang Amerika tidak membuat Spanyol kaya tanpa batas. Kekayaan tanda harus dibedakan dari kekayaan nyata berupa pangan, alat, keterampilan, dan kemampuan menghasilkan barang serta jasa."
+      },
+      {
+        "arabic_phrase": "il lui convient de mettre à ce commerce le moins d’obstacles que sa politique pourra lui permettre",
+        "explanation": "Penutup unit tidak memberi vonis mutlak tentang membuka perdagangan Hindia kepada orang asing, tetapi arah nasihatnya jelas: rintangan harus dikurangi sejauh politik memungkinkan. Alasannya ekonomis sekaligus kelembagaan. Bila barang asing mahal karena monopoli dan pembatasan, Spanyol membayar lebih banyak logam untuk barang yang sama; persaingan dapat menurunkan harga dan memperluas pertukaran. Namun Montesquieu tetap berbicara dalam kerangka kekaisaran kolonial, bukan keadilan bagi masyarakat terjajah. Pembaca perlu memisahkan kritiknya terhadap monopoli dari penerimaan zamannya terhadap penguasaan kolonial."
+      }
+    ],
+    "benefits": [
+      "Memahami perdagangan sebagai kegiatan yang bergantung pada keamanan, kepercayaan, dan perlindungan hukum, bukan hanya letak geografis.",
+      "Membedakan negara penakluk dari negara dagang melalui nilai yang dimuliakan lembaganya: kemenangan militer, kehormatan, atau pertukaran.",
+      "Melihat surat wesel sebagai teknologi kelembagaan yang membuat kekayaan bergerak dan mengurangi daya sita penguasa setempat.",
+      "Menilai penemuan jalur laut secara ganda: memperluas hubungan dunia sekaligus membuka penaklukan dan kerja paksa kolonial.",
+      "Membedakan kekayaan tanda berupa logam mulia dari kekayaan nyata berupa barang, pekerjaan, keterampilan, dan kemampuan produksi.",
+      "Memahami mengapa kelimpahan emas dan perak dapat menurunkan nilai uang dan menaikkan harga, bukan menambah kemakmuran tanpa batas.",
+      "Menguji monopoli dari akibatnya pada harga dan pilihan, sambil tetap mengkritik kerangka kolonial yang melatarinya."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini berguna untuk membaca berita tentang pelabuhan, mata uang, perusahaan teknologi, dan rantai pasok tanpa terjebak pada angka besar. Tanyakan selalu tiga hal: apakah pertukaran dilindungi hukum yang adil, siapa menanggung kekerasan atau kerja paksa di balik barang murah, dan apakah kekayaan yang dipamerkan berupa kemampuan nyata atau hanya tanda yang menggelembung. Latihan sederhana ialah menelusuri satu barang impor dari bahan, pekerja, kapal, kredit, sampai toko, lalu menandai titik tempat kekuasaan dapat menyita, memonopoli, atau melindungi. Dengan cara itu sejarah Delos, Roma, dan Spanyol menjadi alat membaca ekonomi masa kini, bukan hafalan nama kuno."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah menganggap Montesquieu memuji semua perdagangan bebas tanpa syarat; ia tetap menimbang watak pemerintahan, keamanan, dan akibat politiknya. Kekeliruan kedua ialah membaca penemuan Amerika sebagai kemajuan netral, padahal teks sendiri memperlihatkan tambang, koloni, dan manusia Afrika yang dijadikan tenaga kerja. Kekeliruan ketiga ialah menyamakan banyaknya emas dengan kayanya negara; justru kelimpahan tanda menurunkan nilai tanda. Kekeliruan keempat ialah memakai gambaran bangsa dan agama abad ke-18 sebagai penilaian tetap tentang manusia masa kini. Gambaran itu harus ditempatkan dalam sejarah, diuji dengan bukti lain, dan tidak diulang sebagai stereotip.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XXI (edisi Garnier, Londres, 1777, tome 2), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (edisi pertama, Genève, Barillot, 1748), dibuka untuk struktur dan judul buku; variannya belum dikolasi penuh"
+    ]
+  },
+  "title_id": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)",
+  "title_original": "De l'esprit des lois — Livre XXI. Des lois, dans le rapport qu’elles ont avec le commerce, considéré dans les révolutions qu’il a eues dans le monde (Chapitres XII–XXIII)",
+  "toc_label": "Unit 31 — Buku XXI. Tentang undang-undang dalam hubungannya dengan perdagangan, ditinjau dalam revolusi-revolusi yang dialaminya di dunia (Bab XII–XXIII)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XXI Bab XII–XXIII diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 2, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan urutan babnya dengan daftar isi Garnier: 111 blok (12 judul bab tanpa pengulangan judul buku, dan 99 paragraf), 6367 kata Prancis bersih terkirim = kata sumber bersih, selisih 0. Definisi hitung bersih: isi catatan Montesquieu dipertahankan di dalam blok tempat jangkarnya dan ikut dihitung; penanda redaksional Note:/Notes: tidak dihitung sebagai kata sumber. Penanda nomor catatan, kepala halaman, dan aparat halaman dibuang; ejaan Prancis abad ke-18 dipertahankan, termasuk bentuk seperti monnoie, habitans, enfans, espece, dan tanda &. Judul buku hanya dimuat pada unit pembuka buku agar tidak berulang ketika unit digabungkan; unit paruh kedua tetap menyebut bukunya dalam judul unit. Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (5609 kata) dan transliteration (padanan istilah kunci/nama per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Pagar kritis unit ini: penaklukan, kolonialisme, pengangkutan manusia Afrika, kekerasan terhadap orang Yahudi, dan istilah bangsa/agama abad ke-18 disajikan historis dan kritis, bukan pembenaran masa kini. Kolasi visual penuh terhadap faksimile Garnier 1777, varian cetakan pertama 1748, normalisasi huruf s panjang dalam transkripsi, ketepatan istilah moneter/hukum Romawi/keluarga, dan klaim sejarah serta etnografi Montesquieu adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: la religion & la vénération des peuples faisoit regarder cette île comme un lieu de sureté: Substring persis blok Delos Bab XII; keamanan sebagai syarat perdagangan. [terverifikasi]; On n’a jamais remarqué aux Romains de jalousie sur le commerce.: Substring persis blok surat wesel Bab XX; catatan pengarang dipertahankan dalam blok yang sama. [terverifikasi]; Ils inventerent les lettres de change: Substring persis blok Bab XXII; emas dan perak sebagai kekayaan tanda. [terverifikasi]; Kutipan dan rujukan pengarang lain dalam unit ini: Rujukan Strabo, Plato, Pomponius, Garcilaso, dan penulis lain dinisbatkan sebagaimana catatan Montesquieu; ketepatan kutipan klasik dan klaim kolonialnya cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}

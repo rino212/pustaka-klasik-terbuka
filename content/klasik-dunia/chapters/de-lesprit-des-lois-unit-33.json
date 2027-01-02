@@ -1,0 +1,877 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII): 69 blok Prancis/Indonesia sejajar 1:1 (EDL-33.01–EDL-33.69); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-33-done",
+  "glossary": [
+    {
+      "definition": "Romains = orang Romawi; opérations = operasi; circonstances = keadaan; monnoie = mata uang; chapitre = bab.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "Rome = Roma; Romains = orang Romawi; Italie = Italia; mines = tambang; richesses = kekayaan; monnoie = mata uang.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "Rome = Roma; Italie = Italia; Grece = Yunani; opérations = operasi; monnoies = mata uang; métaux = logam-logam.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "Espagne = Spanyol; Rome = Roma; Romains = orang Romawi; guerre = perang; paix = perdamaian; argent = perak/uang.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "Romains = orang Romawi; circonstances = keadaan; biens = kebaikan/harta; maux = keburukan.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "opérations = operasi; monnoies = mata uang; empereurs = kaisar; chapitre = bab.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "opérations = operasi; monnoies = mata uang; empereurs = kaisar; république = republik; état = negara; peuple = rakyat.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "Dion = Dio; monnoie = mata uang; argent = perak/uang; livre = buku.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "Alexandre = Aleksander; moitié = separuh; monnoie = mata uang.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "Romains = orang Romawi; opérations = operasi; monnoies = mata uang; valeur = nilai; change = kurs; especes = uang logam.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "change = kurs; despotiques = despotik; états = negara-negara; chapitre = bab.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "opérations = operasi; commerce = perdagangan; change = kurs; despotisme = despotisme; lois = undang-undang.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "empire = kekaisaran; biens = kebaikan/harta; esclaves = budak; étrangers = orang asing; change = kurs; argent = perak/uang.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "commerce = perdagangan; marchands = pedagang; esclaves = budak; terres = tanah; lois = undang-undang; état = negara.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "Italie = Italia; pays = negeri; chapitre = bab.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "Italie = Italia; richesses = kekayaan; étrangers = orang asing; change = kurs; terre = tanah/bumi; argent = perak/uang.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "banquiers = bankir; secours = bantuan; état = negara; chapitre = bab.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "usure = riba/bunga; gros = gros; banquiers = bankir; argent = perak/uang; prince = pangeran/penguasa.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "dettes publiques = utang publik; dettes = utang; chapitre = bab.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "richesses = kekayaan; état = negara.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "commerce = perdagangan; monnoie = mata uang; papier = kertas; dette = utang; signe = tanda; état = negara.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "étrangers = orang asing; intérêts = bunga; dette = utang; nation = bangsa.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "change = kurs; nation = bangsa.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "intérêts = bunga; dette = utang.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "industrie = industri/kerajinan; état = negara.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "moitié = separuh; intérêts = bunga; industrie = industri/kerajinan; terre = tanah/bumi; état = negara; nation = bangsa.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "richesses = kekayaan; papier = kertas; dette = utang; signe = tanda; état = negara; nation = bangsa.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "dettes publiques = utang publik; dettes = utang; chapitre = bab.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "état créancier = negara kreditur; état débiteur = negara debitur; créancier = kreditur; débiteur = debitur; état = negara.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "Angleterre = Inggris; Europe = Eropa; quantité = jumlah; intérêt = bunga; especes = uang logam; état = negara.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "intérêt = bunga.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "état = negara.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "gouvernement = pemerintahan; république = republik; monarchie = monarki; état = negara; nature = alam/hakikat.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "dette = utang; créancier = kreditur; citoyens = warga; réglemens = peraturan; état = negara.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "dettes = utang; citoyens = warga; industrie = industri/kerajinan; terre = tanah/bumi; état = negara.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "prêts à intérêts = pinjaman berbunga; intérêts = bunga; prêts = pinjaman; chapitre = bab.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "marchandises = barang dagangan; valeurs = nilai-nilai; prix = harga; argent = perak/uang; or = emas; signe = tanda.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "intérêt = bunga; religion = agama; argent = perak/uang; loi = undang-undang.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "commerce = perdagangan; négociant = pedagang; prix = harga; intérêt = bunga; argent = perak/uang.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "usure = riba/bunga.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "prêt à intérêt = pinjaman berbunga; usure = riba/bunga; intérêt = bunga; prêt = pinjaman; loi = undang-undang; pays = negeri.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "usure = riba/bunga; pays = negeri; hommes = manusia/laki-laki.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "usures maritimes = riba laut; usures = riba/bunga; chapitre = bab.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "usure maritime = riba laut; commerce = perdagangan; usure = riba/bunga; terre = tanah/bumi; mer = laut; argent = perak/uang.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "Romains = orang Romawi; usure = riba/bunga; prêt = pinjaman; contrat = kontrak; chapitre = bab.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "commerce = perdagangan; usure = riba/bunga; intérêt = bunga; prêt = pinjaman; contrat = kontrak; espece = jenis.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "Romains = orang Romawi; intérêts = bunga; dettes = utang; lois = undang-undang; peuple = rakyat.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "Rome = Roma; Tacite = Tacitus; usure = riba/bunga; gros = gros; débiteur = debitur; prêt = pinjaman.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "Romains = orang Romawi; usure = riba/bunga; intérêt = bunga; dureté = kekerasan; lois = undang-undang.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "Romains = orang Romawi; moitié = separuh; usure = riba/bunga; intérêt = bunga; loi = undang-undang.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "Denys d’Halicarnasse = Dionysius dari Halikarnassus; commerce = perdagangan; usures = riba/bunga; guerre = perang; peuple = rakyat.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "maux = keburukan; colonies = koloni; sénat = senat; guerre = perang; lois = undang-undang; peuple = rakyat.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "Amour = Cinta; Romains = orang Romawi; usures = riba/bunga; citoyens = warga; pauvreté = kemiskinan; sénat = senat.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "prêt à intérêt = pinjaman berbunga; Rome = Roma; Tacite = Tacitus; intérêt = bunga; prêt = pinjaman; loi = undang-undang.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "Rome = Roma; Tite-Live = Livius; intérêts = bunga; lois = undang-undang.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "Rome = Roma; Tacite = Tacitus; Tite-Live = Livius; Romains = orang Romawi; moitié = separuh; usure = riba/bunga.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "Rome = Roma; Tite-Live = Livius; législateur = pembuat undang-undang; guerre = perang; lois = undang-undang; homme = manusia/laki-laki.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "provinces = provinsi; ville = kota.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "usures = riba/bunga; provinces = provinsi; gouvernement = pemerintahan.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "Rome = Roma; argent = perak/uang; loi = undang-undang.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "Rome = Roma; Tite-Live = Livius; Romains = orang Romawi; intérêt = bunga; créancier = kreditur; prêts = pinjaman.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "Rome = Roma; Tite-Live = Livius; usure = riba/bunga; prêts = pinjaman; citoyen = warga; sénat = senat.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "Italie = Italia; provinces = provinsi; peuples = bangsa-bangsa.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "Tacite = Tacitus; usures = riba/bunga; provinces = provinsi; lois = undang-undang; homme = manusia/laki-laki.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "Rome = Roma; usures = riba/bunga; prêt = pinjaman; argent = perak/uang; loi = undang-undang.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "prêt à intérêt = pinjaman berbunga; Rome = Roma; Romains = orang Romawi; univers = alam semesta/dunia; usure = riba/bunga; intérêt = bunga.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "Romains = orang Romawi; usure = riba/bunga; citoyens = warga; pauvre = miskin; sénat = senat; loi = undang-undang.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "Ulpien = Ulpianus; république = republik.",
+      "term": "Blok 69"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-33",
+  "id_number": 33,
+  "intro": "Unit 33 memuat paruh kedua Buku XXII (Bab XII–XXII): keadaan operasi moneter Romawi, pengurangan kadar pada masa kaisar, kurs sebagai penghalang despotisme, praktik beberapa negeri Italia, bantuan bankir, utang publik dan pembayarannya, pinjaman berbunga, riba laut, serta sejarah riba Romawi dan penindasan provinsi. Pembahasan bunga dan riba disajikan sebagai analisis historis Montesquieu, bukan fatwa dan bukan nasihat keuangan; generalisasi tentang agama, bangsa, dan negeri abad ke-18 harus dibaca kritis. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)",
+  "lessons_for_youth": [
+    "Kebijakan moneter yang tepat bergantung pada keadaan dan waktu, bukan hanya keberanian penguasa.",
+    "Kurs membuka kadar mata uang dan membatasi pengurangan tersembunyi oleh negara.",
+    "Bankir berguna untuk penukaran dan pemindahan, berbahaya bila negara bergantung pada uang muka tersembunyi.",
+    "Utang publik mempunyai batas kepercayaan dan membebani pembayaran masa depan.",
+    "Kertas utang tidak sama dengan kertas yang mewakili uang atau laba perdagangan.",
+    "Bunga harus dinilai dari waktu, risiko, kebutuhan, dan kuasa, bukan angka semata.",
+    "Larangan yang mengabaikan kebutuhan dapat melahirkan praktik gelap dan penindasan yang lebih buruk."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)",
+  "number": 33,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-33",
+  "paragraphs": [
+    {
+      "english": "CHAPITRE XII. — Circonstances dans lesquelles les Romains firent leurs opérations sur la monnoie.",
+      "french": "CHAPITRE XII. — Circonstances dans lesquelles les Romains firent leurs opérations sur la monnoie.",
+      "id": "EDL-33.01",
+      "indonesian": "BAB XII. — Keadaan ketika orang Romawi melakukan operasi mereka atas mata uang.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Il y avoit anciennement très-peu d’or & d’argent en Italie; ce pays a peu ou point de mines d’or & d’argent: lorsque Rome fut prise par les Gaulois, il ne s’y trouva que mille livres d’or. Cependant les Romains avoient saccagé plusieurs villes puissantes, & ils en avoient transporté les richesses chez eux. Ils ne se servirent long-temps que de monnoie de cuivre: ce ne fut qu’après la paix de Pyrrhus, qu’ils eurent assez d’argent pour en faire de la monnoie: ils firent des deniers de ce métal, qui valoient dix as, ou dix livres de cuivre: pour lors la proportion de l’argent au cuivre étoit comme 1 à 960; car le denier Romain valant dix as ou dix livres de cuivre, il valoit cent vingt onces de cuivre; & le même denier valant un huitieme d’once d’argent, cela faisoit la proportion que nous venons de dire. Notes: Pline, livre XXXIII. art. 5.; Freinshemius, liv. V. de la seconde décade.; Ibid. loco citato: Ils frapperent aussi, dit le même Auteur, des demis, appellés quinaires, & des quarts appellés sesterces.; Un huitieme selon Budée, un septieme selon d’autres Auteurs.",
+      "french": "Il y avoit anciennement très-peu d’or & d’argent en Italie; ce pays a peu ou point de mines d’or & d’argent: lorsque Rome fut prise par les Gaulois, il ne s’y trouva que mille livres d’or. Cependant les Romains avoient saccagé plusieurs villes puissantes, & ils en avoient transporté les richesses chez eux. Ils ne se servirent long-temps que de monnoie de cuivre: ce ne fut qu’après la paix de Pyrrhus, qu’ils eurent assez d’argent pour en faire de la monnoie: ils firent des deniers de ce métal, qui valoient dix as, ou dix livres de cuivre: pour lors la proportion de l’argent au cuivre étoit comme 1 à 960; car le denier Romain valant dix as ou dix livres de cuivre, il valoit cent vingt onces de cuivre; & le même denier valant un huitieme d’once d’argent, cela faisoit la proportion que nous venons de dire. Notes: Pline, livre XXXIII. art. 5.; Freinshemius, liv. V. de la seconde décade.; Ibid. loco citato: Ils frapperent aussi, dit le même Auteur, des demis, appellés quinaires, & des quarts appellés sesterces.; Un huitieme selon Budée, un septieme selon d’autres Auteurs.",
+      "id": "EDL-33.02",
+      "indonesian": "Dahulu ada sangat sedikit emas dan perak di Italia; negeri ini mempunyai sedikit atau tidak mempunyai tambang emas dan perak: ketika Roma direbut orang Galia, hanya ditemukan seribu livre emas di sana. Namun orang Romawi telah menjarah beberapa kota berkuasa dan mengangkut kekayaannya ke negeri mereka. Mereka lama hanya memakai mata uang tembaga: baru sesudah perdamaian Pyrrhus mereka mempunyai cukup perak untuk membuat mata uang darinya: mereka membuat denarius dari logam ini, yang bernilai sepuluh as, atau sepuluh livre tembaga: pada masa itu perbandingan perak dengan tembaga adalah seperti 1 berbanding 960; sebab denarius Romawi, yang bernilai sepuluh as atau sepuluh livre tembaga, bernilai seratus dua puluh ons tembaga; dan denarius yang sama, yang bernilai seperdelapan ons perak, membuat perbandingan yang baru kami katakan. Catatan: Plinius, buku XXXIII, pasal 5.; Freinsheim, buku V dari dekade kedua.; Di tempat yang sama, tempat yang dikutip: Mereka juga mencetak, kata Pengarang yang sama, setengah denarius yang disebut quinarius, dan seperempat yang disebut sestertius.; Seperdelapan menurut Budé, sepertujuh menurut Pengarang lain.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Rome devenue maîtresse de cette partie de l’Italie la plus voisine de la Grece & de la Sicile, se trouva peu à peu entre deux peuples riches, les Grecs & les Carthaginois; l’argent augmenta chez elle; & la proportion de 1 à 960 entre l’argent & le cuivre ne pouvant plus se soutenir, elle fit diverses opérations sur les monnoies que nous ne connoissons pas. Nous savons seulement qu’au commencement de la seconde guerre Punique, le denier Romain ne valoit plus que vingt onces de cuivre; & qu’ainsi la proportion entre l’argent & le cuivre n’étoit plus que comme 1 à 160; la réduction étoit bien considérable, puisque la république gagna cinq sixiemes sur toute la monnoie de cuivre: mais on ne fit que ce que demandoit la nature des choses, & rétablir la proportion entre les métaux qui servoient la monnaie. Note: Pline, hist.nat. liv. XXXIII. art. 13.",
+      "french": "Rome devenue maîtresse de cette partie de l’Italie la plus voisine de la Grece & de la Sicile, se trouva peu à peu entre deux peuples riches, les Grecs & les Carthaginois; l’argent augmenta chez elle; & la proportion de 1 à 960 entre l’argent & le cuivre ne pouvant plus se soutenir, elle fit diverses opérations sur les monnoies que nous ne connoissons pas. Nous savons seulement qu’au commencement de la seconde guerre Punique, le denier Romain ne valoit plus que vingt onces de cuivre; & qu’ainsi la proportion entre l’argent & le cuivre n’étoit plus que comme 1 à 160; la réduction étoit bien considérable, puisque la république gagna cinq sixiemes sur toute la monnoie de cuivre: mais on ne fit que ce que demandoit la nature des choses, & rétablir la proportion entre les métaux qui servoient la monnaie. Note: Pline, hist.nat. liv. XXXIII. art. 13.",
+      "id": "EDL-33.03",
+      "indonesian": "Roma, yang menjadi penguasa bagian Italia yang paling dekat dengan Yunani dan Sisilia ini, perlahan-lahan berada di antara dua bangsa kaya, orang Yunani dan orang Kartago; perak bertambah di Roma; dan karena perbandingan 1 berbanding 960 antara perak dan tembaga tidak lagi dapat dipertahankan, Roma melakukan berbagai operasi atas mata uang yang tidak kita kenal. Kita hanya tahu bahwa pada awal Perang Punisia kedua, denarius Romawi hanya lagi bernilai dua puluh ons tembaga; dan demikianlah perbandingan antara perak dan tembaga hanya lagi seperti 1 berbanding 160; pengurangannya memang besar, karena republik memperoleh lima per enam atas seluruh mata uang tembaga: tetapi orang hanya melakukan apa yang dituntut hakikat hal-hal, dan memulihkan perbandingan antara logam-logam yang melayani mata uang. Catatan: Plinius, Sejarah Alam, buku XXXIII, pasal 13.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "La paix qui termina la premiere guerre Punique, avoit laissé les Romains maîtres de la Sicile. Bientôt ils entrerent en Sardaigne, ils commencerent à connoître l’Espagne: la masse de l’argent augmenta encore à Rome; on y fit l’opération qui réduisit le denier d’argent de vingt onces à seize; & elle eut cet effet, qu’elle remit en proportion l’argent & le cuivre; cette proportion étoit comme 1 est à 160, elle fut comme 1 est à 128. Note: Pline, hist. nat. liv. XXXIII. art. 13.",
+      "french": "La paix qui termina la premiere guerre Punique, avoit laissé les Romains maîtres de la Sicile. Bientôt ils entrerent en Sardaigne, ils commencerent à connoître l’Espagne: la masse de l’argent augmenta encore à Rome; on y fit l’opération qui réduisit le denier d’argent de vingt onces à seize; & elle eut cet effet, qu’elle remit en proportion l’argent & le cuivre; cette proportion étoit comme 1 est à 160, elle fut comme 1 est à 128. Note: Pline, hist. nat. liv. XXXIII. art. 13.",
+      "id": "EDL-33.04",
+      "indonesian": "Perdamaian yang mengakhiri Perang Punisia pertama telah membiarkan orang Romawi menjadi penguasa Sisilia. Segera mereka masuk ke Sardinia, mulai mengenal Spanyol: massa perak bertambah lagi di Roma; di sana dilakukan operasi yang mengurangi denarius perak dari dua puluh ons menjadi enam belas ons; dan operasi itu berakibat memulihkan perbandingan perak dan tembaga; perbandingan ini adalah seperti 1 berbanding 160, menjadi seperti 1 berbanding 128. Catatan: Plinius, Sejarah Alam, buku XXXIII, pasal 13.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Examinez les Romains, vous ne les trouverez jamais si supérieurs, que dans le choix des circonstances dans lesquelles ils firent les biens & les maux.",
+      "french": "Examinez les Romains, vous ne les trouverez jamais si supérieurs, que dans le choix des circonstances dans lesquelles ils firent les biens & les maux.",
+      "id": "EDL-33.05",
+      "indonesian": "Periksalah orang Romawi, Anda tidak akan pernah menemukan mereka begitu unggul seperti dalam pilihan keadaan ketika mereka melakukan kebaikan dan keburukan.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Opérations sur les monnoies du temps des Empereurs.",
+      "french": "CHAPITRE XIII. — Opérations sur les monnoies du temps des Empereurs.",
+      "id": "EDL-33.06",
+      "indonesian": "BAB XIII. — Operasi atas mata uang pada masa para Kaisar.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Dans les opérations que l’on fit sur les monnoies du temps de la république, on procéda par voie de retranchement: l’état confioit au peuple ses besoins, & ne prétendoit pas le séduire. Sous les empereurs, on procéda par voie d’alliage: ces princes réduits au désespoir par leurs libéralités mêmes, se virent obligés d’altérer les monnoies; voie indirecte qui diminuoit le mal, & sembloit ne le pas toucher: on retiroit une partie du don, & on cachoit la main; & sans parler de diminution de la paye ou des largesses, elles se trouvoient diminuées.",
+      "french": "Dans les opérations que l’on fit sur les monnoies du temps de la république, on procéda par voie de retranchement: l’état confioit au peuple ses besoins, & ne prétendoit pas le séduire. Sous les empereurs, on procéda par voie d’alliage: ces princes réduits au désespoir par leurs libéralités mêmes, se virent obligés d’altérer les monnoies; voie indirecte qui diminuoit le mal, & sembloit ne le pas toucher: on retiroit une partie du don, & on cachoit la main; & sans parler de diminution de la paye ou des largesses, elles se trouvoient diminuées.",
+      "id": "EDL-33.07",
+      "indonesian": "Dalam operasi yang dilakukan atas mata uang pada masa republik, orang bertindak dengan pengurangan: negara mempercayakan kebutuhannya kepada rakyat, dan tidak bermaksud merayunya. Di bawah para kaisar, orang bertindak dengan pencampuran logam: pangeran-pangeran ini, yang putus asa karena kemurahan hati mereka sendiri, terpaksa mengubah mata uang; jalan tidak langsung yang mengurangi keburukan dan tampaknya tidak menyentuhnya: orang menarik kembali sebagian pemberian dan menyembunyikan tangan; dan tanpa membicarakan pengurangan gaji atau pemberian, gaji dan pemberian itu ternyata berkurang.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "On voit encore dans les cabinets des médailles qu’on appelle fourrées, qui n’ont qu’une lame d’argent qui couvre le cuivre. Il est parlé de cette monnoie dans un fragment du Livre 77 de Dion. Notes: Voyez la science des médailles du P. Joubert, édition de Paris, 1730, pag. 59.; Extrait des vertus & des vices.",
+      "french": "On voit encore dans les cabinets des médailles qu’on appelle fourrées, qui n’ont qu’une lame d’argent qui couvre le cuivre. Il est parlé de cette monnoie dans un fragment du Livre 77 de Dion. Notes: Voyez la science des médailles du P. Joubert, édition de Paris, 1730, pag. 59.; Extrait des vertus & des vices.",
+      "id": "EDL-33.08",
+      "indonesian": "Orang masih melihat dalam kabinet medali yang disebut berlapis, yang hanya mempunyai lembaran perak yang menutupi tembaga. Mata uang ini dibicarakan dalam fragmen Buku 77 Dio. Catatan: Lihat Ilmu Medali Pastor Joubert, edisi Paris, 1730, hlm. 59.; Petikan tentang kebajikan dan keburukan.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Didius Julien commença l’affoiblissement. On trouve que la monnoie de Caracalla avoit plus de la moitié d’alliage, celle d’Alexandre Sévere les deux tiers: l’affoiblissement continua; & sous Gallien, on ne voyoit plus que du cuivre argenté. Notes: Voyez Savotte, part. 2. chap. xii; & le Journal des Savans du 28 Juillet 1681, sur une découverte de 50000 médailles.; Voyez Savotte, ibid.; Idem, ibid",
+      "french": "Didius Julien commença l’affoiblissement. On trouve que la monnoie de Caracalla avoit plus de la moitié d’alliage, celle d’Alexandre Sévere les deux tiers: l’affoiblissement continua; & sous Gallien, on ne voyoit plus que du cuivre argenté. Notes: Voyez Savotte, part. 2. chap. xii; & le Journal des Savans du 28 Juillet 1681, sur une découverte de 50000 médailles.; Voyez Savotte, ibid.; Idem, ibid",
+      "id": "EDL-33.09",
+      "indonesian": "Didius Julianus memulai pelemahan. Ditemukan mata uang Caracalla mempunyai lebih dari separuh campuran logam, mata uang Alexander Severus dua pertiga: pelemahan berlanjut; dan di bawah Gallienus, orang hanya lagi melihat tembaga berlapis perak. Catatan: Lihat Savot, bagian 2, bab xii; dan Jurnal Para Sarjana 28 Juli 1681, tentang penemuan 50000 medali.; Lihat Savot, di tempat yang sama.; Sama, di tempat yang sama.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "On sent que ces opérations violentes ne sauroient avoir lieu dans ces temps-ci; un prince se tromperoit lui-même, & ne tromperoit personne. Le change a appris au banquier à comparer toutes les monnoies du monde, & à les mettre à leur juste valeur; le titre des monnoies ne peut plus être un secret. Si un prince commence le billon, tout le monde continue, & le fait pour lui; les especes fortes sortent d’abord, & on les lui renvoie foibles. Si, comme les empereurs Romains, ils affoiblissoit l’argent sans affoiblir l’or, il verroit tout à coup disparoître l’or, & il seroit réduit à son mauvais argent. Le change, comme j’ai dit au Livre précédent, a ôté les grands coups d’autorité, ou du moins le succès des grands coups d’autorité. Note: Chapitre XVI.",
+      "french": "On sent que ces opérations violentes ne sauroient avoir lieu dans ces temps-ci; un prince se tromperoit lui-même, & ne tromperoit personne. Le change a appris au banquier à comparer toutes les monnoies du monde, & à les mettre à leur juste valeur; le titre des monnoies ne peut plus être un secret. Si un prince commence le billon, tout le monde continue, & le fait pour lui; les especes fortes sortent d’abord, & on les lui renvoie foibles. Si, comme les empereurs Romains, ils affoiblissoit l’argent sans affoiblir l’or, il verroit tout à coup disparoître l’or, & il seroit réduit à son mauvais argent. Le change, comme j’ai dit au Livre précédent, a ôté les grands coups d’autorité, ou du moins le succès des grands coups d’autorité. Note: Chapitre XVI.",
+      "id": "EDL-33.10",
+      "indonesian": "Terasa operasi kekerasan ini tidak dapat terjadi pada masa ini; pangeran akan menipu dirinya sendiri dan tidak menipu seorang pun. Kurs telah mengajar bankir membandingkan semua mata uang dunia dan menempatkannya pada nilai yang tepat; kadar mata uang tidak lagi dapat menjadi rahasia. Jika pangeran memulai billon, semua orang melanjutkannya dan melakukannya untuknya; uang logam kuat keluar pertama-tama, dan orang mengembalikannya kepadanya dalam keadaan lemah. Jika, seperti kaisar Romawi, ia melemahkan perak tanpa melemahkan emas, ia akan tiba-tiba melihat emas menghilang, dan akan terbatas pada perak buruknya. Kurs, sebagaimana telah saya katakan dalam Buku sebelumnya, telah menghilangkan pukulan besar kekuasaan, atau sekurang-kurangnya keberhasilan pukulan besar kekuasaan. Catatan: Bab XVI.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XIV. — Comment le change gêne les états despotiques.",
+      "french": "CHAPITRE XIV. — Comment le change gêne les états despotiques.",
+      "id": "EDL-33.11",
+      "indonesian": "BAB XIV. — Bagaimana kurs menyulitkan negara-negara despotik.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "La Moscovie voudroit descendre de son despotisme, & ne le peut. L’établissement du commerce demande celui du change; & les opérations du change contredisent toutes ses lois.",
+      "french": "La Moscovie voudroit descendre de son despotisme, & ne le peut. L’établissement du commerce demande celui du change; & les opérations du change contredisent toutes ses lois.",
+      "id": "EDL-33.12",
+      "indonesian": "Moskow ingin turun dari despotismenya, dan tidak dapat. Pendirian perdagangan menuntut pendirian kurs; dan operasi kurs bertentangan dengan semua undang-undangnya.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "En 1745, la Czarine fit une ordonnance pour chasser les Juifs, parce qu’ils avoient remis dans les pays étrangers l’argent de ceux qui étoient relégués en Sibérie, & celui des étrangers qui étoient au service. Tous les sujets de l’empire, comme des esclaves, n’en peuvent sortir, ni faire sortir leurs biens sans permission. Le change qui donne le moyen de transporter l’argent d’un pays à un autre, est donc contradictoire aux lois de Moscovie.",
+      "french": "En 1745, la Czarine fit une ordonnance pour chasser les Juifs, parce qu’ils avoient remis dans les pays étrangers l’argent de ceux qui étoient relégués en Sibérie, & celui des étrangers qui étoient au service. Tous les sujets de l’empire, comme des esclaves, n’en peuvent sortir, ni faire sortir leurs biens sans permission. Le change qui donne le moyen de transporter l’argent d’un pays à un autre, est donc contradictoire aux lois de Moscovie.",
+      "id": "EDL-33.13",
+      "indonesian": "Pada 1745, Tsarina membuat ordonansi untuk mengusir orang Yahudi, karena mereka telah mengirim ke negeri asing uang orang-orang yang dibuang ke Siberia dan uang orang asing yang berdinas. Semua rakyat kekaisaran, seperti budak, tidak dapat keluar darinya maupun mengeluarkan harta mereka tanpa izin. Jadi kurs, yang memberi cara mengangkut uang dari satu negeri ke negeri lain, bertentangan dengan undang-undang Moskow.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Le commerce même contredit ses lois. Le peuple n’est composé que d’esclaves attachés aux terres, & d’esclaves qu’on appelle ecclésiastiques ou gentilshommes, parce qu’ils sont les seigneurs de ces esclaves: il ne reste donc guere personne pour le tiers-état, qui doit former les ouvriers & les marchands.",
+      "french": "Le commerce même contredit ses lois. Le peuple n’est composé que d’esclaves attachés aux terres, & d’esclaves qu’on appelle ecclésiastiques ou gentilshommes, parce qu’ils sont les seigneurs de ces esclaves: il ne reste donc guere personne pour le tiers-état, qui doit former les ouvriers & les marchands.",
+      "id": "EDL-33.14",
+      "indonesian": "Perdagangan sendiri bertentangan dengan undang-undangnya. Rakyat hanya terdiri atas budak yang terikat pada tanah, dan budak yang disebut rohaniwan atau bangsawan, karena mereka adalah tuan budak-budak ini: jadi hampir tidak tersisa orang untuk golongan ketiga, yang harus membentuk pekerja dan pedagang.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XV. — Usage de quelques pays d’Italie.",
+      "french": "CHAPITRE XV. — Usage de quelques pays d’Italie.",
+      "id": "EDL-33.15",
+      "indonesian": "BAB XV. — Kebiasaan beberapa negeri Italia.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Dans quelques pays d’Italie on a fait des lois pour empêcher les sujets de vendre des fonds de terre pour transporter leur argent dans les pays étrangers. Ces lois pouvoient être bonnes, lorsque les richesses de chaque état étoient tellement à lui, qu’il y avoit beaucoup de difficulté à les faire passer à un autre. Mais depuis que, par l’usage du change, les richesses ne sont en quelque façon à aucun état en particulier, & qu’il y a tant de facilité à les transporter d’un pays à un autre, c’est une mauvaise loi que celle qui ne permet pas de disposer pour ses affaires de ses fonds de terre, lorsqu’on peut disposer de son argent. Cette loi est mauvaise, parce qu’elle donne de l’avantage aux effets mobiliers sur les fonds de terre, parce qu’elle dégoûte les étrangers de venir s’établir dans le pays, & enfin parce qu’on peut l’éluder.",
+      "french": "Dans quelques pays d’Italie on a fait des lois pour empêcher les sujets de vendre des fonds de terre pour transporter leur argent dans les pays étrangers. Ces lois pouvoient être bonnes, lorsque les richesses de chaque état étoient tellement à lui, qu’il y avoit beaucoup de difficulté à les faire passer à un autre. Mais depuis que, par l’usage du change, les richesses ne sont en quelque façon à aucun état en particulier, & qu’il y a tant de facilité à les transporter d’un pays à un autre, c’est une mauvaise loi que celle qui ne permet pas de disposer pour ses affaires de ses fonds de terre, lorsqu’on peut disposer de son argent. Cette loi est mauvaise, parce qu’elle donne de l’avantage aux effets mobiliers sur les fonds de terre, parce qu’elle dégoûte les étrangers de venir s’établir dans le pays, & enfin parce qu’on peut l’éluder.",
+      "id": "EDL-33.16",
+      "indonesian": "Di beberapa negeri Italia orang telah membuat undang-undang untuk mencegah rakyat menjual tanah guna mengangkut uang mereka ke negeri asing. Undang-undang ini dapat baik, ketika kekayaan setiap negara begitu menjadi miliknya sehingga ada banyak kesulitan memindahkannya ke negara lain. Tetapi sejak, dengan pemakaian kurs, kekayaan dalam suatu cara tidak menjadi milik negara mana pun secara khusus, dan ada begitu banyak kemudahan mengangkutnya dari satu negeri ke negeri lain, undang-undang yang tidak mengizinkan orang mengatur tanahnya untuk urusannya, ketika orang dapat mengatur uangnya, adalah undang-undang buruk. Undang-undang ini buruk, karena memberi keuntungan kepada harta bergerak atas tanah, karena membuat orang asing enggan datang menetap di negeri itu, dan akhirnya karena orang dapat mengelakkannya.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XVI. — Du secours que l’état peut tirer des banquiers.",
+      "french": "CHAPITRE XVI. — Du secours que l’état peut tirer des banquiers.",
+      "id": "EDL-33.17",
+      "indonesian": "BAB XVI. — Tentang bantuan yang dapat diambil negara dari para bankir.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Les banquiers sont faits pour changer de l’argent, & non pas pour en prêter. Si le prince ne s’en sert que pour changer son argent, comme il ne fait que de grosses affaires, le moindre profit qu’il leur donne pour leurs remises devient un objet considérable; & si on lui demande de gros profits, il peut être sûr que c’est un défaut de l’administration. Quand au contraire ils sont employés à faire des avances, leur art consiste à se procurer de gros profits de leur argent, sans qu’on puisse les accuser d’usure.",
+      "french": "Les banquiers sont faits pour changer de l’argent, & non pas pour en prêter. Si le prince ne s’en sert que pour changer son argent, comme il ne fait que de grosses affaires, le moindre profit qu’il leur donne pour leurs remises devient un objet considérable; & si on lui demande de gros profits, il peut être sûr que c’est un défaut de l’administration. Quand au contraire ils sont employés à faire des avances, leur art consiste à se procurer de gros profits de leur argent, sans qu’on puisse les accuser d’usure.",
+      "id": "EDL-33.18",
+      "indonesian": "Para bankir dibuat untuk menukar uang, bukan meminjamkannya. Jika pangeran hanya memakai mereka untuk menukar uangnya, karena ia hanya melakukan urusan besar, keuntungan terkecil yang diberikannya kepada mereka untuk pengiriman mereka menjadi objek besar; dan jika orang meminta keuntungan besar kepadanya, ia dapat yakin itu cacat administrasi. Sebaliknya, ketika mereka dipakai untuk memberikan uang muka, seni mereka terdiri atas memperoleh keuntungan besar dari uang mereka, tanpa orang dapat menuduh mereka melakukan riba.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XVII. — Des dettes publiques.",
+      "french": "CHAPITRE XVII. — Des dettes publiques.",
+      "id": "EDL-33.19",
+      "indonesian": "BAB XVII. — Tentang utang publik.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Quelques gens ont cru qu’il étoit bon qu’un état dût à lui-même: ils ont pensé que cela multiplioit les richesses, en augmentant la circulation.",
+      "french": "Quelques gens ont cru qu’il étoit bon qu’un état dût à lui-même: ils ont pensé que cela multiplioit les richesses, en augmentant la circulation.",
+      "id": "EDL-33.20",
+      "indonesian": "Beberapa orang telah percaya baik bagi negara berutang kepada dirinya sendiri: mereka berpikir hal itu melipatgandakan kekayaan, dengan menambah peredaran.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Je crois qu’on a confondu un papier circulant qui représente la monnoie, ou un papier circulant qui est le signe des profits qu’une compagnie a faits ou fera sur le commerce, avec un papier qui représente une dette. Les deux premiers sont très-avantageux à l’état: le dernier ne peut l’être; & tout ce qu’on peut en attendre, c’est qu’il soit un bon gage pour les particuliers de la dette de la nation, c’est-à-dire, qu’il en procure le payement. Mais voici les inconvéniens qui en résultent.",
+      "french": "Je crois qu’on a confondu un papier circulant qui représente la monnoie, ou un papier circulant qui est le signe des profits qu’une compagnie a faits ou fera sur le commerce, avec un papier qui représente une dette. Les deux premiers sont très-avantageux à l’état: le dernier ne peut l’être; & tout ce qu’on peut en attendre, c’est qu’il soit un bon gage pour les particuliers de la dette de la nation, c’est-à-dire, qu’il en procure le payement. Mais voici les inconvéniens qui en résultent.",
+      "id": "EDL-33.21",
+      "indonesian": "Saya kira orang telah mencampuradukkan kertas beredar yang mewakili mata uang, atau kertas beredar yang merupakan tanda keuntungan yang telah atau akan dibuat perusahaan dari perdagangan, dengan kertas yang mewakili utang. Dua yang pertama sangat menguntungkan negara: yang terakhir tidak dapat demikian; dan semua yang dapat diharapkan darinya ialah kertas itu menjadi jaminan baik bagi perorangan atas utang bangsa, yaitu mengusahakan pembayarannya. Tetapi inilah ketidaknyamanan yang timbul darinya.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "1°. Si les étrangers possedent beaucoup de papiers qui représentent une dette, ils tirent tous les ans de la nation une somme considérable pour les intérêts.",
+      "french": "1°. Si les étrangers possedent beaucoup de papiers qui représentent une dette, ils tirent tous les ans de la nation une somme considérable pour les intérêts.",
+      "id": "EDL-33.22",
+      "indonesian": "1°. Jika orang asing memiliki banyak kertas yang mewakili utang, mereka menarik setiap tahun dari bangsa jumlah besar untuk bunga.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "2°. Dans une nation ainsi perpétuellement débitrice, le change doit être très-bas.",
+      "french": "2°. Dans une nation ainsi perpétuellement débitrice, le change doit être très-bas.",
+      "id": "EDL-33.23",
+      "indonesian": "2°. Dalam bangsa yang demikian terus-menerus berutang, kurs harus sangat rendah.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "3°. L’impôt levé pour le payement des intérêts de la dette, fait tort aux manufactures, en rendant la main de l’ouvrier plus chere.",
+      "french": "3°. L’impôt levé pour le payement des intérêts de la dette, fait tort aux manufactures, en rendant la main de l’ouvrier plus chere.",
+      "id": "EDL-33.24",
+      "indonesian": "3°. Pajak yang dipungut untuk pembayaran bunga utang merugikan manufaktur, dengan membuat tangan pekerja lebih mahal.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "4°. On ôte les revenus véritables de l’état à ceux qui ont de l’activité & de l’industrie, pour les transporter aux gens oisifs; c’est-à-dire, qu’on donne des commodités pour travailler à ceux qui ne travaillent point, & des difficultés pour travailler à ceux qui travaillent.",
+      "french": "4°. On ôte les revenus véritables de l’état à ceux qui ont de l’activité & de l’industrie, pour les transporter aux gens oisifs; c’est-à-dire, qu’on donne des commodités pour travailler à ceux qui ne travaillent point, & des difficultés pour travailler à ceux qui travaillent.",
+      "id": "EDL-33.25",
+      "indonesian": "4°. Orang mengambil pendapatan sejati negara dari orang yang mempunyai kegiatan dan industri, untuk memindahkannya kepada orang menganggur; yaitu, orang memberi kemudahan bekerja kepada orang yang tidak bekerja, dan kesulitan bekerja kepada orang yang bekerja.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Voilà les inconvéniens; je n’en connois point les avantages. Dix personnes ont chacune mille écus de revenu en fonds de terre ou en industrie; cela fait pour la nation, à cinq pour cent, un capital de deux cents mille écus. Si ces dix personnes emploient la moitié de leur revenu, c’est-à-dire cinq mille écus, pour payer les intérêts de cent mille écus qu’elles ont empruntés à d’autres, cela ne fait encore pour l’état que deux cents mille écus: c’est, dans le langage des algébristes, 200000 écus - 100000 écus + 100000 écus = 200000 écus.",
+      "french": "Voilà les inconvéniens; je n’en connois point les avantages. Dix personnes ont chacune mille écus de revenu en fonds de terre ou en industrie; cela fait pour la nation, à cinq pour cent, un capital de deux cents mille écus. Si ces dix personnes emploient la moitié de leur revenu, c’est-à-dire cinq mille écus, pour payer les intérêts de cent mille écus qu’elles ont empruntés à d’autres, cela ne fait encore pour l’état que deux cents mille écus: c’est, dans le langage des algébristes, 200000 écus - 100000 écus + 100000 écus = 200000 écus.",
+      "id": "EDL-33.26",
+      "indonesian": "Itulah ketidaknyamanannya; saya tidak mengenal keuntungannya. Sepuluh orang masing-masing mempunyai seribu écu pendapatan dalam tanah atau industri; itu membuat bagi bangsa, pada lima persen, modal dua ratus ribu écu. Jika sepuluh orang ini memakai separuh pendapatan mereka, yaitu lima ribu écu, untuk membayar bunga seratus ribu écu yang telah mereka pinjam dari orang lain, itu masih hanya membuat bagi negara dua ratus ribu écu: itu, dalam bahasa ahli aljabar, 200000 écu - 100000 écu + 100000 écu = 200000 écu.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Ce qui peut jeter dans l’erreur, c’est qu’un papier qui représente la dette d’une nation, est un signe de richesse; car il n’y a qu’un état riche qui puisse soutenir un tel papier sans tomber dans la décadence: que s’il n’y tombe pas, il faut que l’état ait de grandes richesses d’ailleurs. On dit qu’il n’y a point de mal, parce qu’il y a des ressources contre ce mal; & on dit que le mal est un bien, parce que les ressources surpassent le mal.",
+      "french": "Ce qui peut jeter dans l’erreur, c’est qu’un papier qui représente la dette d’une nation, est un signe de richesse; car il n’y a qu’un état riche qui puisse soutenir un tel papier sans tomber dans la décadence: que s’il n’y tombe pas, il faut que l’état ait de grandes richesses d’ailleurs. On dit qu’il n’y a point de mal, parce qu’il y a des ressources contre ce mal; & on dit que le mal est un bien, parce que les ressources surpassent le mal.",
+      "id": "EDL-33.27",
+      "indonesian": "Apa yang dapat menjerumuskan ke dalam kekeliruan ialah kertas yang mewakili utang bangsa adalah tanda kekayaan; sebab hanya negara kaya yang dapat menopang kertas demikian tanpa jatuh ke dalam kemunduran: jika negara tidak jatuh, negara harus mempunyai kekayaan besar dari sumber lain. Orang berkata tidak ada keburukan, karena ada sumber daya melawan keburukan ini; dan orang berkata keburukan adalah kebaikan, karena sumber daya melampaui keburukan.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XVIII. — Du payement des dettes publiques.",
+      "french": "CHAPITRE XVIII. — Du payement des dettes publiques.",
+      "id": "EDL-33.28",
+      "indonesian": "BAB XVIII. — Tentang pembayaran utang publik.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Il faut qu’il y ait une proportion entre l’état créancier & l’état débiteur. L’état peut être créancier à l’infini, mais il ne peut être débiteur qu’à un certain degré; & quand on est parvenu à passer ce degré, le titre de créancier s’évanouit.",
+      "french": "Il faut qu’il y ait une proportion entre l’état créancier & l’état débiteur. L’état peut être créancier à l’infini, mais il ne peut être débiteur qu’à un certain degré; & quand on est parvenu à passer ce degré, le titre de créancier s’évanouit.",
+      "id": "EDL-33.29",
+      "indonesian": "Harus ada perbandingan antara negara kreditur dan negara debitur. Negara dapat menjadi kreditur tanpa batas, tetapi hanya dapat menjadi debitur sampai tingkat tertentu; dan ketika orang telah melampaui tingkat ini, gelar kreditur lenyap.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Si cet état a encore un crédit qui n’ait point reçu d’atteinte, il pourra faire ce qu’on a pratiqué si heureusement dans un état d’Europe; c’est de se procurer une grande quantité d’especes, & d’offrir à tous les particuliers leur remboursement, à moins qu’ils ne veuillent réduire l’intérêt. En effet, comme, lorsque l’état emprunte, ce sont les particuliers qui fixent le taux de l’intérêt; lorsque l’état veut payer, c’est à lui à le fixer. Note: L’Angleterre.",
+      "french": "Si cet état a encore un crédit qui n’ait point reçu d’atteinte, il pourra faire ce qu’on a pratiqué si heureusement dans un état d’Europe; c’est de se procurer une grande quantité d’especes, & d’offrir à tous les particuliers leur remboursement, à moins qu’ils ne veuillent réduire l’intérêt. En effet, comme, lorsque l’état emprunte, ce sont les particuliers qui fixent le taux de l’intérêt; lorsque l’état veut payer, c’est à lui à le fixer. Note: L’Angleterre.",
+      "id": "EDL-33.30",
+      "indonesian": "Jika negara ini masih mempunyai kredit yang tidak terkena pukulan, ia dapat melakukan apa yang telah dipraktikkan begitu berhasil di suatu negara Eropa; yaitu memperoleh jumlah besar uang logam dan menawarkan kepada semua perorangan pembayaran kembali mereka, kecuali mereka mau mengurangi bunga. Sesungguhnya, sebagaimana, ketika negara meminjam, peroranganlah yang menetapkan tingkat bunga; ketika negara ingin membayar, negaralah yang harus menetapkannya. Catatan: Inggris.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Il ne suffit pas de réduire l’intérêt: il faut que le bénéfice de la réduction forme un fonds d’amortissement pour payer chaque année une partie des capitaux; opération d’autant plus heureuse, que le succès en augmente tous les jours.",
+      "french": "Il ne suffit pas de réduire l’intérêt: il faut que le bénéfice de la réduction forme un fonds d’amortissement pour payer chaque année une partie des capitaux; opération d’autant plus heureuse, que le succès en augmente tous les jours.",
+      "id": "EDL-33.31",
+      "indonesian": "Tidak cukup mengurangi bunga: keuntungan pengurangan harus membentuk dana pelunasan untuk membayar setiap tahun sebagian modal; operasi yang semakin berhasil karena keberhasilannya bertambah setiap hari.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Lorsque le crédit de l’état n’est pas entier, c’est une nouvelle raison pour chercher à former un fonds d’amortissement; parce que ce fonds une fois établi rend bientôt la confiance.",
+      "french": "Lorsque le crédit de l’état n’est pas entier, c’est une nouvelle raison pour chercher à former un fonds d’amortissement; parce que ce fonds une fois établi rend bientôt la confiance.",
+      "id": "EDL-33.32",
+      "indonesian": "Ketika kredit negara tidak utuh, itu alasan baru untuk berusaha membentuk dana pelunasan; karena dana ini, sekali didirikan, segera mengembalikan kepercayaan.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "1°. Si l’état est une république, dont le gouvernement comporte par sa nature que l’on y fasse des projets pour long-temps, le capital du fonds d’amortissement peut être peu considérable: il faut, dans une monarchie, que ce capital soit plus grand.",
+      "french": "1°. Si l’état est une république, dont le gouvernement comporte par sa nature que l’on y fasse des projets pour long-temps, le capital du fonds d’amortissement peut être peu considérable: il faut, dans une monarchie, que ce capital soit plus grand.",
+      "id": "EDL-33.33",
+      "indonesian": "1°. Jika negara adalah republik, yang pemerintahannya menurut hakikatnya memungkinkan orang membuat rencana untuk waktu lama, modal dana pelunasan dapat kecil: dalam monarki, modal ini harus lebih besar.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "2°. Les réglemens doivent être tels, que tous les citoyens de l’état portent le poids de l’établissement de ce fonds, parce qu’ils ont tous les poids de l’établissement de la dette; le créancier de l’état, par les sommes qu’il contribue, payant lui-même à lui-même.",
+      "french": "2°. Les réglemens doivent être tels, que tous les citoyens de l’état portent le poids de l’établissement de ce fonds, parce qu’ils ont tous les poids de l’établissement de la dette; le créancier de l’état, par les sommes qu’il contribue, payant lui-même à lui-même.",
+      "id": "EDL-33.34",
+      "indonesian": "2°. Peraturan harus sedemikian rupa sehingga semua warga negara menanggung beban pendirian dana ini, karena mereka semua menanggung beban pendirian utang; kreditur negara, dengan jumlah yang disumbangkannya, membayar dirinya sendiri kepada dirinya sendiri.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "3°. Il y a quatre classes de gens qui payent les dettes de l’état; les propriétaires des fonds de terre, ceux qui exercent leur industrie par le négoce, les laboureurs & artisans, enfin les rentiers de l’état ou des particuliers. De ces quatre classes, la derniere, dans un cas de nécessité, sembleroit devoir être la moins ménagée; parce que c’est une classe entiérement passive dans l’état, tandis que ce même état est soutenu par la force active des trois autres. Mais, comme on ne peut la charger plus, sans détruire la confiance publique, dont l’état en général & ces trois classes en particulier ont un souverain besoin; comme la foi publique ne peut manquer à un certain nombre de citoyens, sans paroître manquer à tous; comme la classe des créanciers est toujours la plus exposée aux projets des ministres, & qu’elle est toujours sous les yeux & sous la main; il faut que l’état lui accorde une singuliere protection, & que la partie débitrice n’ait jamais le moindre avantage sur celle qui est créanciere.",
+      "french": "3°. Il y a quatre classes de gens qui payent les dettes de l’état; les propriétaires des fonds de terre, ceux qui exercent leur industrie par le négoce, les laboureurs & artisans, enfin les rentiers de l’état ou des particuliers. De ces quatre classes, la derniere, dans un cas de nécessité, sembleroit devoir être la moins ménagée; parce que c’est une classe entiérement passive dans l’état, tandis que ce même état est soutenu par la force active des trois autres. Mais, comme on ne peut la charger plus, sans détruire la confiance publique, dont l’état en général & ces trois classes en particulier ont un souverain besoin; comme la foi publique ne peut manquer à un certain nombre de citoyens, sans paroître manquer à tous; comme la classe des créanciers est toujours la plus exposée aux projets des ministres, & qu’elle est toujours sous les yeux & sous la main; il faut que l’état lui accorde une singuliere protection, & que la partie débitrice n’ait jamais le moindre avantage sur celle qui est créanciere.",
+      "id": "EDL-33.35",
+      "indonesian": "3°. Ada empat kelas orang yang membayar utang negara; pemilik tanah, orang yang menjalankan industri mereka dengan perdagangan, petani dan pengrajin, akhirnya penerima pendapatan negara atau perorangan. Dari empat kelas ini, yang terakhir, dalam kasus kebutuhan, tampaknya harus paling sedikit disayangi; karena itu kelas yang sepenuhnya pasif dalam negara, sementara negara yang sama ditopang oleh kekuatan aktif tiga kelas lain. Tetapi, karena orang tidak dapat membebaninya lebih tanpa menghancurkan kepercayaan publik, yang sangat diperlukan negara pada umumnya dan tiga kelas ini pada khususnya; karena kepercayaan publik tidak dapat gagal kepada sejumlah warga tertentu tanpa tampak gagal kepada semua; karena kelas kreditur selalu paling terbuka terhadap rencana para menteri, dan selalu berada di depan mata dan di bawah tangan; negara harus memberinya perlindungan khas, dan pihak debitur tidak boleh pernah mempunyai keuntungan terkecil atas pihak kreditur.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XIX. — Des prêts à intérêts.",
+      "french": "CHAPITRE XIX. — Des prêts à intérêts.",
+      "id": "EDL-33.36",
+      "indonesian": "BAB XIX. — Tentang pinjaman berbunga.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "L’argent est le signe des valeurs. Il est clair que celui qui a besoin de ce signe, doit le louer, comme il fait toutes les choses dont il peut avoir besoin. Toute la différence est, que les autres choses peuvent, ou se louer, ou s’acheter; au lieu que l’argent, qui est le prix des choses, se loue & ne s’achete pas. Note: On ne parle point des cas où l’or & l’argent sont considérés comme marchandises.",
+      "french": "L’argent est le signe des valeurs. Il est clair que celui qui a besoin de ce signe, doit le louer, comme il fait toutes les choses dont il peut avoir besoin. Toute la différence est, que les autres choses peuvent, ou se louer, ou s’acheter; au lieu que l’argent, qui est le prix des choses, se loue & ne s’achete pas. Note: On ne parle point des cas où l’or & l’argent sont considérés comme marchandises.",
+      "id": "EDL-33.37",
+      "indonesian": "Uang adalah tanda nilai. Jelas orang yang memerlukan tanda ini harus menyewanya, sebagaimana ia melakukan semua hal yang dapat diperlukannya. Seluruh perbedaannya ialah hal-hal lain dapat disewa atau dibeli; sedangkan uang, yang merupakan harga hal-hal, disewa dan tidak dibeli. Catatan: Orang tidak membicarakan kasus ketika emas dan perak dipandang sebagai barang dagangan.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "C’est bien une action très-bonne de prêter à un autre son argent sans intérêt: mais on sent que ce ne peut être qu’un conseil de religion, & non une loi civile.",
+      "french": "C’est bien une action très-bonne de prêter à un autre son argent sans intérêt: mais on sent que ce ne peut être qu’un conseil de religion, & non une loi civile.",
+      "id": "EDL-33.38",
+      "indonesian": "Meminjamkan uang kepada orang lain tanpa bunga memang tindakan sangat baik: tetapi terasa hal itu hanya dapat merupakan nasihat agama, bukan undang-undang perdata.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Pour que le commerce puisse se bien faire, il faut que l’argent ait un prix, mais que ce prix soit peu considérable. S’il est trop haut, le négociant, qui voit qu’il lui en coûteroit plus en intérêt qu’il ne pourroit gagner dans son commerce, n’entreprend rien; si l’argent n’a point de prix, personne n’en prête, & le négociant n’entreprend rien non plus.",
+      "french": "Pour que le commerce puisse se bien faire, il faut que l’argent ait un prix, mais que ce prix soit peu considérable. S’il est trop haut, le négociant, qui voit qu’il lui en coûteroit plus en intérêt qu’il ne pourroit gagner dans son commerce, n’entreprend rien; si l’argent n’a point de prix, personne n’en prête, & le négociant n’entreprend rien non plus.",
+      "id": "EDL-33.39",
+      "indonesian": "Agar perdagangan dapat dilakukan dengan baik, uang harus mempunyai harga, tetapi harga itu harus kecil. Jika harga itu terlalu tinggi, pedagang, yang melihat bunga akan berbiaya lebih baginya daripada yang dapat diperolehnya dalam perdagangannya, tidak mengusahakan apa pun; jika uang tidak mempunyai harga, tidak seorang pun meminjamkannya, dan pedagang juga tidak mengusahakan apa pun.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Je me trompe, quand je dis que personne n’en prête. Il faut toujours que les affaires de la société aillent; l’usure s’établit, mais avec les désordres que l’on a éprouvés dans tous les temps.",
+      "french": "Je me trompe, quand je dis que personne n’en prête. Il faut toujours que les affaires de la société aillent; l’usure s’établit, mais avec les désordres que l’on a éprouvés dans tous les temps.",
+      "id": "EDL-33.40",
+      "indonesian": "Saya keliru ketika berkata tidak seorang pun meminjamkannya. Urusan masyarakat harus selalu berjalan; riba terbentuk, tetapi dengan kekacauan yang telah dialami pada semua masa.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "La loi de Mahomet confond l’usure avec le prêt à intérêt. L’usure augmente dans les pays Mahométans à proportion de la sévérité de la défense: le prêteur s’indemnise du péril de la contravention.",
+      "french": "La loi de Mahomet confond l’usure avec le prêt à intérêt. L’usure augmente dans les pays Mahométans à proportion de la sévérité de la défense: le prêteur s’indemnise du péril de la contravention.",
+      "id": "EDL-33.41",
+      "indonesian": "Undang-undang Muhammad mencampuradukkan riba dengan pinjaman berbunga. Riba bertambah di negeri-negeri Muslim sebanding dengan kerasnya larangan: pemberi pinjaman mengganti kerugian dirinya dari bahaya pelanggaran.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Dans ces pays d’Orient, la plupart des hommes n’ont rien d’assuré; il n’y a presque point de rapport entre la possession actuelle d’une somme, & l’espérance de la ravoir après l’avoir prêtée; l’usure y augmente donc à proportion du péril de l’insolvabilité.",
+      "french": "Dans ces pays d’Orient, la plupart des hommes n’ont rien d’assuré; il n’y a presque point de rapport entre la possession actuelle d’une somme, & l’espérance de la ravoir après l’avoir prêtée; l’usure y augmente donc à proportion du péril de l’insolvabilité.",
+      "id": "EDL-33.42",
+      "indonesian": "Di negeri-negeri Timur ini, kebanyakan manusia tidak mempunyai apa pun yang terjamin; hampir tidak ada hubungan antara kepemilikan jumlah sekarang dan harapan memperolehnya kembali sesudah meminjamkannya; jadi riba di sana bertambah sebanding dengan bahaya ketidakmampuan membayar.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XX. — Des usures maritimes.",
+      "french": "CHAPITRE XX. — Des usures maritimes.",
+      "id": "EDL-33.43",
+      "indonesian": "BAB XX. — Tentang riba laut.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "La grandeur de l’usure maritime est fondée sur deux choses; le péril de la mer, qui fait qu’on ne s’expose à prêter son argent que pour en avoir beaucoup davantage, & la facilité que le commerce donne à l’emprunteur, de faire promptement de grandes affaires, & en grand nombre: au lieu que les usures de terre n’étant fondées sur aucune de ces deux raisons, sont ou proscrites par les législateurs, ou, ce qui est plus sensé, réduites à de justes bornes.",
+      "french": "La grandeur de l’usure maritime est fondée sur deux choses; le péril de la mer, qui fait qu’on ne s’expose à prêter son argent que pour en avoir beaucoup davantage, & la facilité que le commerce donne à l’emprunteur, de faire promptement de grandes affaires, & en grand nombre: au lieu que les usures de terre n’étant fondées sur aucune de ces deux raisons, sont ou proscrites par les législateurs, ou, ce qui est plus sensé, réduites à de justes bornes.",
+      "id": "EDL-33.44",
+      "indonesian": "Besarnya riba laut didasarkan pada dua hal; bahaya laut, yang membuat orang hanya berani meminjamkan uangnya untuk memperoleh jauh lebih banyak, dan kemudahan yang diberikan perdagangan kepada peminjam untuk segera melakukan urusan besar dan dalam jumlah besar: sedangkan riba darat, yang tidak didasarkan pada satu pun dari dua alasan ini, entah dilarang oleh para pembuat undang-undang atau, yang lebih masuk akal, dikurangi sampai batas yang adil.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XXI. — Du prêt par contrat, & de l’usure chez les Romains.",
+      "french": "CHAPITRE XXI. — Du prêt par contrat, & de l’usure chez les Romains.",
+      "id": "EDL-33.45",
+      "indonesian": "BAB XXI. — Tentang pinjaman dengan kontrak, dan riba di antara orang Romawi.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Outre le prêt fait pour le commerce, il y a encore une espece de prêt fait par un contrat civil, d’où résulte un intérêt ou usure.",
+      "french": "Outre le prêt fait pour le commerce, il y a encore une espece de prêt fait par un contrat civil, d’où résulte un intérêt ou usure.",
+      "id": "EDL-33.46",
+      "indonesian": "Selain pinjaman yang dilakukan untuk perdagangan, ada pula jenis pinjaman yang dilakukan dengan kontrak perdata, yang darinya timbul bunga atau riba.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Le peuple, chez les Romains, augmentant tous les jours sa puissance, les magistrats chercherent à le flatter, & à lui faire faire les lois qui lui étoient les plus agréables. Il retrancha les capitaux; il diminua les intérêts; il défendit d’en prendre; il ôta les contraintes par corps: enfin l’abolition des dettes fut mise en question toutes les fois qu’un tribun voulut se rendre populaire.",
+      "french": "Le peuple, chez les Romains, augmentant tous les jours sa puissance, les magistrats chercherent à le flatter, & à lui faire faire les lois qui lui étoient les plus agréables. Il retrancha les capitaux; il diminua les intérêts; il défendit d’en prendre; il ôta les contraintes par corps: enfin l’abolition des dettes fut mise en question toutes les fois qu’un tribun voulut se rendre populaire.",
+      "id": "EDL-33.47",
+      "indonesian": "Rakyat, di antara orang Romawi, yang setiap hari menambah kekuasaannya, para magistrat berusaha menyanjungnya dan membuatnya membuat undang-undang yang paling menyenangkan baginya. Rakyat mengurangi modal; mengurangi bunga; melarang mengambilnya; menghilangkan paksaan badan: akhirnya penghapusan utang dipertanyakan setiap kali tribun ingin menjadi populer.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Ces continuels changemens, soit par des lois, soit par des plébiscites, naturaliserent à Rome l’usure; car les créanciers voyant le peuple leur débiteur, leur législateur & leur juge, n’eurent plus de confiance dans les contrats. Le peuple, comme un débiteur décrédité, ne tentoit à lui prêter que par de gros profits; d’autant plus que, si les lois ne venoient que de temps en temps, les plaintes du peuple étoient continuelles & intimidoient toujours les créanciers. Cela fit que tous les moyens honnêtes de prêter & d’emprunter furent abolis à Rome, & qu’une usure affreuse, toujours foudroyée & toujours renaissante, s’y établit. Le mal venoit de ce que les choses n’avoient pas été ménagées. Les lois extrêmes dans le bien font naître le mal extrême: il fallut payer pour le prêt de l’argent, & pour le danger des peines de la loi. Note: Tacite, annal. liv. VI.",
+      "french": "Ces continuels changemens, soit par des lois, soit par des plébiscites, naturaliserent à Rome l’usure; car les créanciers voyant le peuple leur débiteur, leur législateur & leur juge, n’eurent plus de confiance dans les contrats. Le peuple, comme un débiteur décrédité, ne tentoit à lui prêter que par de gros profits; d’autant plus que, si les lois ne venoient que de temps en temps, les plaintes du peuple étoient continuelles & intimidoient toujours les créanciers. Cela fit que tous les moyens honnêtes de prêter & d’emprunter furent abolis à Rome, & qu’une usure affreuse, toujours foudroyée & toujours renaissante, s’y établit. Le mal venoit de ce que les choses n’avoient pas été ménagées. Les lois extrêmes dans le bien font naître le mal extrême: il fallut payer pour le prêt de l’argent, & pour le danger des peines de la loi. Note: Tacite, annal. liv. VI.",
+      "id": "EDL-33.48",
+      "indonesian": "Perubahan terus-menerus ini, entah dengan undang-undang atau plebisit, menaturalisasi riba di Roma; sebab para kreditur, melihat rakyat sebagai debitur, pembuat undang-undang, dan hakim mereka, tidak lagi mempunyai kepercayaan dalam kontrak. Rakyat, sebagai debitur yang kehilangan kredit, hanya menggoda orang meminjaminya dengan keuntungan besar; terlebih karena, jika undang-undang hanya datang dari waktu ke waktu, keluhan rakyat terus-menerus dan selalu mengintimidasi kreditur. Hal itu membuat semua cara jujur meminjamkan dan meminjam dihapus di Roma, dan riba mengerikan, yang selalu disambar petir dan selalu lahir kembali, terbentuk di sana. Keburukan berasal dari hal-hal yang tidak ditangani dengan hati-hati. Undang-undang ekstrem dalam kebaikan melahirkan keburukan ekstrem: orang harus membayar untuk pinjaman uang dan untuk bahaya hukuman undang-undang. Catatan: Tacitus, Annal, buku VI.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "CHAPITRE XXII. — Continuation du même sujet.",
+      "french": "CHAPITRE XXII. — Continuation du même sujet.",
+      "id": "EDL-33.49",
+      "indonesian": "BAB XXII. — Lanjutan pokok yang sama.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Les premiers Romains n’eurent point de lois pour régler le taux de l’usure. Dans les démêlés qui se formerent là-dessus entre les plébéiens & les patriciens, dans la sédition même du mont Sacré, on n’allégua d’un côté que la foi, & de l’autre que la dureté des contrats. Notes: Usure & intérêt signifioient la même chose chez les Romains.; Voyez Denys d’Halic. qui l’a si bien décrite.",
+      "french": "Les premiers Romains n’eurent point de lois pour régler le taux de l’usure. Dans les démêlés qui se formerent là-dessus entre les plébéiens & les patriciens, dans la sédition même du mont Sacré, on n’allégua d’un côté que la foi, & de l’autre que la dureté des contrats. Notes: Usure & intérêt signifioient la même chose chez les Romains.; Voyez Denys d’Halic. qui l’a si bien décrite.",
+      "id": "EDL-33.50",
+      "indonesian": "Orang Romawi pertama tidak mempunyai undang-undang untuk mengatur tingkat riba. Dalam perselisihan yang terbentuk mengenai hal itu antara plebeian dan patricius, bahkan dalam pemberontakan Gunung Suci, orang hanya mengemukakan di satu pihak kepercayaan dan di pihak lain kekerasan kontrak. Catatan: Riba dan bunga berarti hal yang sama di antara orang Romawi.; Lihat Dionysius dari Halikarnassus, yang telah menggambarkannya begitu baik.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "On suivoit donc les conventions particulieres; & je crois que les plus ordinaires étoient de douze pour cent par an. Ma raison est que dans le langage ancien chez les Romains, l’intérêt à six pour cent étoit appellé la moitié de l’usure, l’intérêt à trois pour cent le quart de l’usure: l’usure totale étoit donc l’intérêt à douze pour cent. Note: Usuræ semisses, trientes, quadrantes. Voyez là-dessus les divers traités du digeste & du code de usuris; & sur-tout la loi XVII, avec sa note, au ff. de usuris.",
+      "french": "On suivoit donc les conventions particulieres; & je crois que les plus ordinaires étoient de douze pour cent par an. Ma raison est que dans le langage ancien chez les Romains, l’intérêt à six pour cent étoit appellé la moitié de l’usure, l’intérêt à trois pour cent le quart de l’usure: l’usure totale étoit donc l’intérêt à douze pour cent. Note: Usuræ semisses, trientes, quadrantes. Voyez là-dessus les divers traités du digeste & du code de usuris; & sur-tout la loi XVII, avec sa note, au ff. de usuris.",
+      "id": "EDL-33.51",
+      "indonesian": "Jadi orang mengikuti kesepakatan perorangan; dan saya kira yang paling biasa adalah dua belas persen per tahun. Alasan saya ialah dalam bahasa kuno di antara orang Romawi, bunga enam persen disebut separuh riba, bunga tiga persen seperempat riba: jadi riba total adalah bunga dua belas persen. Catatan: Usurae semisses, trientes, quadrantes. Lihat mengenai hal itu berbagai risalah Digest dan Kodeks tentang riba; dan terutama undang-undang XVII, dengan catatannya, dalam Digest tentang riba.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Que si l’on demande comment de si grosses usures avoient pu s’établir chez un peuple qui étoit presque sans commerce, je dirai que ce peuple, très-souvent obligé d’aller sans solde à la guerre, avoit très-souvent besoin d’emprunter; & que faisant sans cesse des expéditions heureuses, il avoit très-souvent la facilité de payer. Et cela se sent bien dans le récit des démêlés qui s’éleverent à cet égard: on n’y disconvient point de l’avarice de ceux qui prêtoient; mais on dit que ceux qui se plaignoient, auroient pu payer s’ils avoient eu une conduite réglée. Note: Voyez les discours d’Appius là-dessus, dans Denys d’Halicarnasse.",
+      "french": "Que si l’on demande comment de si grosses usures avoient pu s’établir chez un peuple qui étoit presque sans commerce, je dirai que ce peuple, très-souvent obligé d’aller sans solde à la guerre, avoit très-souvent besoin d’emprunter; & que faisant sans cesse des expéditions heureuses, il avoit très-souvent la facilité de payer. Et cela se sent bien dans le récit des démêlés qui s’éleverent à cet égard: on n’y disconvient point de l’avarice de ceux qui prêtoient; mais on dit que ceux qui se plaignoient, auroient pu payer s’ils avoient eu une conduite réglée. Note: Voyez les discours d’Appius là-dessus, dans Denys d’Halicarnasse.",
+      "id": "EDL-33.52",
+      "indonesian": "Jika orang bertanya bagaimana riba sebesar itu dapat terbentuk di antara bangsa yang hampir tanpa perdagangan, saya akan berkata bangsa ini, yang sangat sering terpaksa pergi berperang tanpa gaji, sangat sering perlu meminjam; dan karena terus-menerus melakukan ekspedisi berhasil, sangat sering mempunyai kemudahan membayar. Dan hal itu terasa jelas dalam kisah perselisihan yang timbul mengenai hal ini: orang tidak menyangkal ketamakan orang yang meminjamkan; tetapi dikatakan orang yang mengeluh dapat membayar seandainya mereka mempunyai perilaku teratur. Catatan: Lihat pidato-pidato Appius mengenai hal itu, dalam Dionysius dari Halikarnassus.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "On faisoit donc des lois qui n’influoient que sur la situation actuelle: on ordonnoit, par exemple, que ceux qui s’enrôleroient pour la guerre que l’on avoit à soutenir, ne seroient point poursuivis par leurs créanciers; que ceux qui étoient dans les fers seroient délivrés; que les plus indigens seroient menés dans les colonies: quelquefois on ouvroit le trésor public. Le peuple s’appaisoit par le soulagement des maux présens; & comme il ne demandoit rien pour la suite, le sénat n’avoit garde de le prévenir.",
+      "french": "On faisoit donc des lois qui n’influoient que sur la situation actuelle: on ordonnoit, par exemple, que ceux qui s’enrôleroient pour la guerre que l’on avoit à soutenir, ne seroient point poursuivis par leurs créanciers; que ceux qui étoient dans les fers seroient délivrés; que les plus indigens seroient menés dans les colonies: quelquefois on ouvroit le trésor public. Le peuple s’appaisoit par le soulagement des maux présens; & comme il ne demandoit rien pour la suite, le sénat n’avoit garde de le prévenir.",
+      "id": "EDL-33.53",
+      "indonesian": "Jadi orang membuat undang-undang yang hanya berpengaruh pada keadaan sekarang: diperintahkan, misalnya, orang yang mendaftar untuk perang yang harus ditopang tidak akan dituntut krediturnya; orang yang berada dalam belenggu akan dibebaskan; orang paling miskin akan dibawa ke koloni: kadang-kadang perbendaharaan publik dibuka. Rakyat ditenangkan oleh peringanan keburukan sekarang; dan karena rakyat tidak meminta apa pun untuk kemudian, senat berhati-hati tidak mendahuluinya.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Dans le temps que le sénat défendoit avec tant de constance la cause des usures, l’amour de la pauvreté, de la frugalité, de la médiocrité, étoit extrême chez les Romains: mais telle étoit la constitution, que les principaux citoyens portoient toutes les charges de l’état, & que le bas peuple ne payoit rien. Quel moyen de priver ceux-là du droit de poursuivre leurs débiteurs, & de leur demander d’acquitter leurs charges, & de subvenir aux besoins pressans de la république?",
+      "french": "Dans le temps que le sénat défendoit avec tant de constance la cause des usures, l’amour de la pauvreté, de la frugalité, de la médiocrité, étoit extrême chez les Romains: mais telle étoit la constitution, que les principaux citoyens portoient toutes les charges de l’état, & que le bas peuple ne payoit rien. Quel moyen de priver ceux-là du droit de poursuivre leurs débiteurs, & de leur demander d’acquitter leurs charges, & de subvenir aux besoins pressans de la république?",
+      "id": "EDL-33.54",
+      "indonesian": "Pada masa senat membela dengan begitu teguh perkara riba, cinta kemiskinan, kesederhanaan, dan keadaan menengah sangat besar di antara orang Romawi: tetapi konstitusinya sedemikian rupa sehingga warga utama menanggung semua beban negara, dan rakyat rendah tidak membayar apa pun. Cara apa untuk merampas dari mereka hak menuntut debitur mereka dan meminta mereka melunasi beban mereka serta memenuhi kebutuhan mendesak republik?",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Tacite dit que la loi des douze tables fixa l’intérêt à un pour cent par an. Il est visible qu’il s’est trompé, & qu’il a pris pour la loi des douze tables une autre loi dont je vais parler. Si la loi des douze tables avoit réglé cela, comment, dans les disputes qui s’éleverent depuis entre les créanciers & les débiteurs, ne se seroit-on pas servi de son autorité? On ne trouve aucun vestige de cette loi sur le prêt à intérêt: & pour peu qu’on soit versé dans l’histoire de Rome, on verra qu’une loi pareille ne devoit point être l’ouvrage des décemvirs. Note: Annales, liv. VI.",
+      "french": "Tacite dit que la loi des douze tables fixa l’intérêt à un pour cent par an. Il est visible qu’il s’est trompé, & qu’il a pris pour la loi des douze tables une autre loi dont je vais parler. Si la loi des douze tables avoit réglé cela, comment, dans les disputes qui s’éleverent depuis entre les créanciers & les débiteurs, ne se seroit-on pas servi de son autorité? On ne trouve aucun vestige de cette loi sur le prêt à intérêt: & pour peu qu’on soit versé dans l’histoire de Rome, on verra qu’une loi pareille ne devoit point être l’ouvrage des décemvirs. Note: Annales, liv. VI.",
+      "id": "EDL-33.55",
+      "indonesian": "Tacitus berkata undang-undang Dua Belas Tabel menetapkan bunga satu persen per tahun. Jelas ia keliru, dan mengambil undang-undang lain yang akan saya bicarakan sebagai undang-undang Dua Belas Tabel. Seandainya undang-undang Dua Belas Tabel telah mengatur hal itu, bagaimana, dalam perselisihan yang kemudian timbul antara kreditur dan debitur, orang tidak memakai otoritasnya? Tidak ditemukan jejak undang-undang ini tentang pinjaman berbunga: dan sedikit saja orang menguasai sejarah Roma, orang akan melihat undang-undang demikian tidak boleh merupakan karya decemvir. Catatan: Annal, buku VI.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "La loi Licinienne faite quatre-vingt-cinq ans après la loi des douze tables, fut une de ces lois passageres dont nous avons parlé. Elle ordonna qu’on retrancheroit du capital ce qui avoit été payé pour les intérêts, & que le reste seroit acquitté en trois payemens égaux. Note: L’an de Rome 388. Tite-Live, liv. VI.",
+      "french": "La loi Licinienne faite quatre-vingt-cinq ans après la loi des douze tables, fut une de ces lois passageres dont nous avons parlé. Elle ordonna qu’on retrancheroit du capital ce qui avoit été payé pour les intérêts, & que le reste seroit acquitté en trois payemens égaux. Note: L’an de Rome 388. Tite-Live, liv. VI.",
+      "id": "EDL-33.56",
+      "indonesian": "Undang-undang Licinia, yang dibuat delapan puluh lima tahun sesudah undang-undang Dua Belas Tabel, adalah salah satu undang-undang sementara yang telah kami bicarakan. Undang-undang itu memerintahkan orang mengurangi dari modal apa yang telah dibayar untuk bunga, dan sisanya dilunasi dalam tiga pembayaran sama. Catatan: Tahun Roma 388. Livius, buku VI.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "L’an 398 de Rome, les tribuns Duellius & Menenius firent passer une loi qui réduisoit les intérêts à un pour cent par an. C’est cette loi que Tacite confond avec la loi des douze tables, & c’est la premiere qui ait été faite chez les Romains pour fixer le taux de l’intérêt. Dix ans après, cette usure fut réduite à la moitié; dans la suite on l’ôta tout-à-fait: & si nous en croyons quelques auteurs qu’avoit vu Tite-Live, ce fut sous le consulat de C. Martius Rutilius & de Q. Servilius, l’an 413 de Rome. Notes: Unciaria usura. Tite-Live, liv. VII. Voyez la défense de l’esprit des lois, art. usure.; Annal. liv. VI.; Sous le consulat de L. Manlius Torquatus, & de C. Plautius, selon Tite-Live, liv. VII. & c’est la loi dont parle Tacite, annal. liv. VI.; Semiunciaria usura.; Comme le dit Tacite, annal. liv. VI.; La loi en fut faite à la poursuite de M. Genucius, tribun du peuple: Tite-Live, liv. VII. à la fin.",
+      "french": "L’an 398 de Rome, les tribuns Duellius & Menenius firent passer une loi qui réduisoit les intérêts à un pour cent par an. C’est cette loi que Tacite confond avec la loi des douze tables, & c’est la premiere qui ait été faite chez les Romains pour fixer le taux de l’intérêt. Dix ans après, cette usure fut réduite à la moitié; dans la suite on l’ôta tout-à-fait: & si nous en croyons quelques auteurs qu’avoit vu Tite-Live, ce fut sous le consulat de C. Martius Rutilius & de Q. Servilius, l’an 413 de Rome. Notes: Unciaria usura. Tite-Live, liv. VII. Voyez la défense de l’esprit des lois, art. usure.; Annal. liv. VI.; Sous le consulat de L. Manlius Torquatus, & de C. Plautius, selon Tite-Live, liv. VII. & c’est la loi dont parle Tacite, annal. liv. VI.; Semiunciaria usura.; Comme le dit Tacite, annal. liv. VI.; La loi en fut faite à la poursuite de M. Genucius, tribun du peuple: Tite-Live, liv. VII. à la fin.",
+      "id": "EDL-33.57",
+      "indonesian": "Pada tahun 398 Roma, tribun Duellius dan Menenius meloloskan undang-undang yang mengurangi bunga menjadi satu persen per tahun. Undang-undang inilah yang dicampuradukkan Tacitus dengan undang-undang Dua Belas Tabel, dan undang-undang pertama yang dibuat di antara orang Romawi untuk menetapkan tingkat bunga. Sepuluh tahun kemudian, riba ini dikurangi separuh; kemudian riba itu dihilangkan sama sekali: dan jika kita percaya beberapa pengarang yang telah dilihat Livius, hal itu terjadi di bawah konsulat C. Martius Rutilius dan Q. Servilius, tahun 413 Roma. Catatan: Unciaria usura. Livius, buku VII. Lihat Pembelaan Semangat Undang-Undang, pasal riba.; Annal, buku VI.; Di bawah konsulat L. Manlius Torquatus dan C. Plautius, menurut Livius, buku VII, dan itulah undang-undang yang dibicarakan Tacitus, Annal, buku VI.; Semiunciaria usura.; Sebagaimana dikatakan Tacitus, Annal, buku VI.; Undang-undang itu dibuat atas tuntutan M. Genucius, tribun rakyat: Livius, buku VII, di akhir.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Il en fut de cette loi comme de toutes celles où le législateur a porté les choses à l’excès: on trouva un moyen de l’éluder. Il en fallut faire beaucoup d’autres pour la confirmer, corriger, tempérer. Tantôt on quitta les lois pour suivre les usages, tantôt on quitta les usages pour suivre les lois: mais dans ce cas l’usage devoit aisément prévaloir. Quand un homme emprunte, il trouve un obstacle dans la loi même qui est faite en sa faveur: cette loi a contr’elle, & celui qu’elle secourt, & celui qu’elle condamne. Le préteur Sempronius Asellus ayant permis aux débiteurs d’agir en conséquence des lois, fut tué par les créanciers, pour avoir voulu rappeller la mémoire d’une rigidité qu’on ne pouvoit plus soutenir. Notes: Veteri jam more fænus receptum erat. Appien, de la guerre civile, liv. I.; Permisit eos legibus agere. Appien, de la guerre civile, livre I; & l’épitome de Tite-Live, livre LXIV.; L’an de Rome 663.",
+      "french": "Il en fut de cette loi comme de toutes celles où le législateur a porté les choses à l’excès: on trouva un moyen de l’éluder. Il en fallut faire beaucoup d’autres pour la confirmer, corriger, tempérer. Tantôt on quitta les lois pour suivre les usages, tantôt on quitta les usages pour suivre les lois: mais dans ce cas l’usage devoit aisément prévaloir. Quand un homme emprunte, il trouve un obstacle dans la loi même qui est faite en sa faveur: cette loi a contr’elle, & celui qu’elle secourt, & celui qu’elle condamne. Le préteur Sempronius Asellus ayant permis aux débiteurs d’agir en conséquence des lois, fut tué par les créanciers, pour avoir voulu rappeller la mémoire d’une rigidité qu’on ne pouvoit plus soutenir. Notes: Veteri jam more fænus receptum erat. Appien, de la guerre civile, liv. I.; Permisit eos legibus agere. Appien, de la guerre civile, livre I; & l’épitome de Tite-Live, livre LXIV.; L’an de Rome 663.",
+      "id": "EDL-33.58",
+      "indonesian": "Undang-undang ini mengalami nasib seperti semua undang-undang ketika pembuat undang-undang membawa hal-hal ke kelebihan: orang menemukan cara mengelakkannya. Perlu dibuat banyak undang-undang lain untuk mengukuhkan, memperbaiki, dan melunakkannya. Kadang-kadang orang meninggalkan undang-undang untuk mengikuti kebiasaan, kadang-kadang meninggalkan kebiasaan untuk mengikuti undang-undang: tetapi dalam kasus ini kebiasaan harus mudah menang. Ketika seseorang meminjam, ia menemukan rintangan dalam undang-undang itu sendiri yang dibuat untuk kepentingannya: undang-undang ini mempunyai lawan, baik orang yang ditolongnya maupun orang yang dihukumnya. Praetor Sempronius Asellus, yang telah mengizinkan debitur bertindak menurut undang-undang, dibunuh kreditur, karena ingin mengingatkan kembali kekakuan yang tidak lagi dapat ditopang. Catatan: Veteri jam more faenus receptum erat. Appianus, tentang Perang Saudara, buku I.; Permisit eos legibus agere. Appianus, tentang Perang Saudara, buku I; dan ringkasan Livius, buku LXIV.; Tahun Roma 663.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Je quitte la ville pour jeter un peu les yeux sur les provinces.",
+      "french": "Je quitte la ville pour jeter un peu les yeux sur les provinces.",
+      "id": "EDL-33.59",
+      "indonesian": "Saya meninggalkan kota untuk sedikit mengarahkan mata ke provinsi-provinsi.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "J’ai dit ailleurs, que les provinces Romaines étoient désolées par un gouvernement despotique & dur. Ce n’est pas tout: elles l’étoient encore par des usures affreuses. Note: Liv. XI. Ch. xix.",
+      "french": "J’ai dit ailleurs, que les provinces Romaines étoient désolées par un gouvernement despotique & dur. Ce n’est pas tout: elles l’étoient encore par des usures affreuses. Note: Liv. XI. Ch. xix.",
+      "id": "EDL-33.60",
+      "indonesian": "Saya telah berkata di tempat lain bahwa provinsi-provinsi Romawi dirusak oleh pemerintahan despotik dan keras. Bukan itu saja: provinsi itu juga dirusak oleh riba mengerikan. Catatan: Buku XI, Bab xix.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Cicéron dit que ceux de Salamine vouloient emprunter de l’argent à Rome, & qu’ils ne le pouvoient pas à cause de la loi Gabinienne. Il faut que je cherche ce que c’étoit que cette loi. Note: Lettres à Atticus, liv. V. lett. 27.",
+      "french": "Cicéron dit que ceux de Salamine vouloient emprunter de l’argent à Rome, & qu’ils ne le pouvoient pas à cause de la loi Gabinienne. Il faut que je cherche ce que c’étoit que cette loi. Note: Lettres à Atticus, liv. V. lett. 27.",
+      "id": "EDL-33.61",
+      "indonesian": "Cicero berkata orang Salamis ingin meminjam uang di Roma, dan tidak dapat karena undang-undang Gabinia. Saya harus mencari apa undang-undang itu. Catatan: Surat kepada Atticus, buku V, surat 27.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Lorsque les prêts à intérêt eurent été défendus à Rome, on imagina toutes sortes de moyens pour éluder la loi: & comme les alliés & ceux de la nation Latine n’étoient point assujettis aux lois civiles des Romains, on se servit d’un Latin, ou d’un allié, qui prêtoit son nom, & paroissoit être le créancier. La loi n’avoit donc fait que soumettre les créanciers à une formalité, & le peuple n’étoit pas soulagé. Notes: Tite-Live.; Ibid.",
+      "french": "Lorsque les prêts à intérêt eurent été défendus à Rome, on imagina toutes sortes de moyens pour éluder la loi: & comme les alliés & ceux de la nation Latine n’étoient point assujettis aux lois civiles des Romains, on se servit d’un Latin, ou d’un allié, qui prêtoit son nom, & paroissoit être le créancier. La loi n’avoit donc fait que soumettre les créanciers à une formalité, & le peuple n’étoit pas soulagé. Notes: Tite-Live.; Ibid.",
+      "id": "EDL-33.62",
+      "indonesian": "Ketika pinjaman berbunga telah dilarang di Roma, orang membayangkan segala cara untuk mengelakkan undang-undang: dan karena sekutu dan orang bangsa Latin tidak tunduk pada undang-undang perdata Romawi, orang memakai orang Latin atau sekutu, yang meminjamkan namanya dan tampak menjadi kreditur. Jadi undang-undang hanya membuat kreditur tunduk pada formalitas, dan rakyat tidak diringankan. Catatan: Livius.; Di tempat yang sama.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Le peuple se plaignit de cette fraude; & Marcus Sempronius, tribun du peuple, par l’autorité du sénat, fit faire un plébiscite qui portoit, qu’en fait de prêts, les lois qui défendoient les prêts à usure entre un citoyen Romain & un autre citoyen Romain, auroient également lieu entre un citoyen & un allié, ou un Latin. Note: L’an 561 de Rome, Voyez Tite-Live.",
+      "french": "Le peuple se plaignit de cette fraude; & Marcus Sempronius, tribun du peuple, par l’autorité du sénat, fit faire un plébiscite qui portoit, qu’en fait de prêts, les lois qui défendoient les prêts à usure entre un citoyen Romain & un autre citoyen Romain, auroient également lieu entre un citoyen & un allié, ou un Latin. Note: L’an 561 de Rome, Voyez Tite-Live.",
+      "id": "EDL-33.63",
+      "indonesian": "Rakyat mengeluh tentang penipuan ini; dan Marcus Sempronius, tribun rakyat, dengan otoritas senat, membuat plebisit yang menyatakan bahwa, dalam hal pinjaman, undang-undang yang melarang pinjaman riba antara warga Romawi dan warga Romawi lain juga berlaku antara warga dan sekutu, atau orang Latin. Catatan: Tahun 561 Roma, lihat Livius.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Dans ces temps-là, on appelloit alliés les peuples de l’Italie proprement dite, qui s’étendoit jusqu’à l’Arno & le Rubicon, & qui n’étoit point gouvernée en provinces Romaines.",
+      "french": "Dans ces temps-là, on appelloit alliés les peuples de l’Italie proprement dite, qui s’étendoit jusqu’à l’Arno & le Rubicon, & qui n’étoit point gouvernée en provinces Romaines.",
+      "id": "EDL-33.64",
+      "indonesian": "Pada masa itu, yang disebut sekutu adalah bangsa-bangsa Italia dalam arti sebenarnya, yang membentang sampai Arno dan Rubicon, dan yang tidak diperintah sebagai provinsi Romawi.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Tacite dit qu’on faisoit toujours de nouvelles fraudes aux lois faites pour arrêter les usures. Quand on ne put plus prêter ni emprunter sous le nom d’un allié, il fut aisé de faire paroître un homme des provinces qui prêtoit son nom. Note: Annal. Liv. VI.",
+      "french": "Tacite dit qu’on faisoit toujours de nouvelles fraudes aux lois faites pour arrêter les usures. Quand on ne put plus prêter ni emprunter sous le nom d’un allié, il fut aisé de faire paroître un homme des provinces qui prêtoit son nom. Note: Annal. Liv. VI.",
+      "id": "EDL-33.65",
+      "indonesian": "Tacitus berkata orang selalu melakukan penipuan baru terhadap undang-undang yang dibuat untuk menghentikan riba. Ketika orang tidak lagi dapat meminjamkan maupun meminjam dengan nama sekutu, mudah membuat orang dari provinsi tampil meminjamkan namanya. Catatan: Annal, Buku VI.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Il falloit une nouvelle loi contre cet abus: & Gabinius faisant la loi fameuse qui avoit pour objet d’arrêter la corruption dans les suffrages, dut naturellement penser que le meilleur moyen pour y parvenir, étoit de décourager les emprunts: ces deux choses étoient naturellement liées; car les usures augmentoient toujours au temps des élections, parce qu’on avoit besoin d’argent pour gagner des voix. On voit bien que la loi Gabinienne avoit étendu le sénatus-consulte Sempronien aux provinciaux, puisque les Salaminiens ne pouvoient emprunter de l’argent à Rome à cause de cette loi. Brutus, sous des noms empruntés, leur en prêta à quatre pour cent par mois, & obtint pour cela deux sénatus-consultes; dans le premier desquels il étoit dit que ce prêt ne seroit pas regardé comme une fraude faite à la loi, & que le gouverneur de Cilicie jugeroit en conformité des conventions portées par le billet des Salaminiens. Notes: L’an 615 de Rome.; Voyez les lettres de Cicéron à Atticus, liv. IV. lett. 15 & 16; Cicéron à Atticus, liv. VI. lett. I.; Pompée, qui avoit prêté au roi Ariobarsane six cents talens, se faisoit payer trente-trois talens Attiques tous les trente jours. Cicéron à Atticus, liv. III. lett. 21: liv. VI, lett. I.; Ut neque Salaminis, neque cui eis dedisset, fraudi esset. Ibid.",
+      "french": "Il falloit une nouvelle loi contre cet abus: & Gabinius faisant la loi fameuse qui avoit pour objet d’arrêter la corruption dans les suffrages, dut naturellement penser que le meilleur moyen pour y parvenir, étoit de décourager les emprunts: ces deux choses étoient naturellement liées; car les usures augmentoient toujours au temps des élections, parce qu’on avoit besoin d’argent pour gagner des voix. On voit bien que la loi Gabinienne avoit étendu le sénatus-consulte Sempronien aux provinciaux, puisque les Salaminiens ne pouvoient emprunter de l’argent à Rome à cause de cette loi. Brutus, sous des noms empruntés, leur en prêta à quatre pour cent par mois, & obtint pour cela deux sénatus-consultes; dans le premier desquels il étoit dit que ce prêt ne seroit pas regardé comme une fraude faite à la loi, & que le gouverneur de Cilicie jugeroit en conformité des conventions portées par le billet des Salaminiens. Notes: L’an 615 de Rome.; Voyez les lettres de Cicéron à Atticus, liv. IV. lett. 15 & 16; Cicéron à Atticus, liv. VI. lett. I.; Pompée, qui avoit prêté au roi Ariobarsane six cents talens, se faisoit payer trente-trois talens Attiques tous les trente jours. Cicéron à Atticus, liv. III. lett. 21: liv. VI, lett. I.; Ut neque Salaminis, neque cui eis dedisset, fraudi esset. Ibid.",
+      "id": "EDL-33.66",
+      "indonesian": "Diperlukan undang-undang baru melawan penyalahgunaan ini: dan Gabinius, yang membuat undang-undang terkenal yang tujuannya menghentikan korupsi dalam pemungutan suara, secara alami harus berpikir cara terbaik mencapainya ialah membuat pinjaman enggan: kedua hal ini secara alami terikat; sebab riba selalu bertambah pada masa pemilihan, karena orang memerlukan uang untuk memperoleh suara. Jelas undang-undang Gabinia telah memperluas senatus consultum Sempronius kepada orang provinsi, karena orang Salamis tidak dapat meminjam uang di Roma karena undang-undang ini. Brutus, dengan nama pinjaman, meminjamkan uang kepada mereka dengan bunga empat persen per bulan, dan memperoleh untuk itu dua senatus consultum; dalam yang pertama dikatakan pinjaman ini tidak akan dipandang sebagai penipuan terhadap undang-undang, dan gubernur Kilikia akan mengadili sesuai kesepakatan yang tercantum dalam surat utang orang Salamis. Catatan: Tahun 615 Roma.; Lihat surat-surat Cicero kepada Atticus, buku IV, surat 15 dan 16; Cicero kepada Atticus, buku VI, surat I.; Pompeius, yang telah meminjamkan kepada Raja Ariobarzanes enam ratus talenta, membuat dirinya dibayar tiga puluh tiga talenta Attika setiap tiga puluh hari. Cicero kepada Atticus, buku III, surat 21: buku VI, surat I.; Ut neque Salaminis, neque cui eis dedisset, fraudi esset. Di tempat yang sama.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Le prêt à intérêt étant interdit par la loi Gabinienne entre les gens des provinces & les citoyens romains, & ceux-ci ayant pour lors tout l’argent de l’univers entre leurs mains, il fallut les tenter par des grosses usures, qui fissent disparoître aux yeux de l’avarice le danger de perdre la dette. Et comme il y avoit à Rome des gens puissans, qui intimidoient les magistrats, & faisoient taire les lois, ils furent plus hardis à prêter & plus hardis à exiger de grosses usures. Cela fit que les provinces furent tour à tour ravagées par tous ceux qui avoient du crédit à Rome; & comme chaque gouverneur faisoit son édit en entrant dans sa province, dans lequel il mettoit à l’usure le taux qu’il lui plaisoit, l’avarice prêtoit la main à la législation, & la législation à l’avarice. Note: L’édit de Cicéron la fixoit à un pour cent par mois, avec l’usure de l’usure au bout de l’an. Quant aux fermiers de la république, il les engageoit à donner un délai à leurs débiteurs: Si ceux-ci ne payoient pas au temps fixé, il adjugeoit l’usure portée par le billet. Cicéron à Atticus, liv VI. lett. I.",
+      "french": "Le prêt à intérêt étant interdit par la loi Gabinienne entre les gens des provinces & les citoyens romains, & ceux-ci ayant pour lors tout l’argent de l’univers entre leurs mains, il fallut les tenter par des grosses usures, qui fissent disparoître aux yeux de l’avarice le danger de perdre la dette. Et comme il y avoit à Rome des gens puissans, qui intimidoient les magistrats, & faisoient taire les lois, ils furent plus hardis à prêter & plus hardis à exiger de grosses usures. Cela fit que les provinces furent tour à tour ravagées par tous ceux qui avoient du crédit à Rome; & comme chaque gouverneur faisoit son édit en entrant dans sa province, dans lequel il mettoit à l’usure le taux qu’il lui plaisoit, l’avarice prêtoit la main à la législation, & la législation à l’avarice. Note: L’édit de Cicéron la fixoit à un pour cent par mois, avec l’usure de l’usure au bout de l’an. Quant aux fermiers de la république, il les engageoit à donner un délai à leurs débiteurs: Si ceux-ci ne payoient pas au temps fixé, il adjugeoit l’usure portée par le billet. Cicéron à Atticus, liv VI. lett. I.",
+      "id": "EDL-33.67",
+      "indonesian": "Karena pinjaman berbunga dilarang oleh undang-undang Gabinia antara orang provinsi dan warga Romawi, dan warga ini pada masa itu mempunyai semua uang alam semesta di tangan mereka, mereka harus digoda dengan riba besar, yang membuat bahaya kehilangan utang lenyap di mata ketamakan. Dan karena di Roma ada orang berkuasa, yang mengintimidasi magistrat dan membuat undang-undang diam, mereka lebih berani meminjamkan dan lebih berani menuntut riba besar. Hal itu membuat provinsi bergiliran dirusak oleh semua orang yang mempunyai kredit di Roma; dan karena setiap gubernur membuat ediknya ketika masuk ke provinsinya, yang di dalamnya ia menetapkan tingkat riba sesukanya, ketamakan mengulurkan tangan kepada legislasi, dan legislasi kepada ketamakan. Catatan: Edik Cicero menetapkannya satu persen per bulan, dengan riba atas riba pada akhir tahun. Mengenai para pemungut pajak republik, ia mendorong mereka memberi tenggang kepada debitur mereka: jika debitur ini tidak membayar pada waktu yang ditetapkan, ia memutuskan riba yang tercantum dalam surat utang. Cicero kepada Atticus, buku VI, surat I.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Il faut que les affaires aillent; & un état est perdu, si tout y est dans l’inaction. Il y avoit des occasions, où il falloit que les villes, les corps, les sociétés des villes, les particuliers empruntassent: & on n’avoit que trop besoin d’emprunter, ne fût-ce que pour subvenir aux ravages des armées, aux rapines des magistrats, aux concussions des gens d’affaires, & aux mauvais usages qui s’établissoient tous les jours; car on ne fut jamais si riche, ni si pauvre. Le sénat, qui avoit la puissance exécutrice, donnoit, par nécessité, souvent par faveur, la permission d’emprunter des citoyens Romains, & faisoit là-dessus des sénatus-consultes. Mais ces sénatus-consultes même étoient décrédités par la loi: ces sénatus-consultes pouvoient donner occasion au peuple de demander de nouvelles tables; ce qui, augmentant le danger de la perte du capital, augmentoit encore l’usure. Je le dirai toujours; c’est la modération qui gouverne les hommes, & non pas les excès. Note: Voyez ce que dit Luccéius, lett. 21 à Atticus, liv. V. Il y eut même un Sénatus-Consulte général pour fixer l’usure à un pour cent par mois. Voyez la même lettre.",
+      "french": "Il faut que les affaires aillent; & un état est perdu, si tout y est dans l’inaction. Il y avoit des occasions, où il falloit que les villes, les corps, les sociétés des villes, les particuliers empruntassent: & on n’avoit que trop besoin d’emprunter, ne fût-ce que pour subvenir aux ravages des armées, aux rapines des magistrats, aux concussions des gens d’affaires, & aux mauvais usages qui s’établissoient tous les jours; car on ne fut jamais si riche, ni si pauvre. Le sénat, qui avoit la puissance exécutrice, donnoit, par nécessité, souvent par faveur, la permission d’emprunter des citoyens Romains, & faisoit là-dessus des sénatus-consultes. Mais ces sénatus-consultes même étoient décrédités par la loi: ces sénatus-consultes pouvoient donner occasion au peuple de demander de nouvelles tables; ce qui, augmentant le danger de la perte du capital, augmentoit encore l’usure. Je le dirai toujours; c’est la modération qui gouverne les hommes, & non pas les excès. Note: Voyez ce que dit Luccéius, lett. 21 à Atticus, liv. V. Il y eut même un Sénatus-Consulte général pour fixer l’usure à un pour cent par mois. Voyez la même lettre.",
+      "id": "EDL-33.68",
+      "indonesian": "Urusan harus berjalan; dan negara hilang jika segalanya berada dalam kelumpuhan di sana. Ada kesempatan ketika kota, badan, persekutuan kota, dan perorangan harus meminjam: dan orang terlalu perlu meminjam, sekalipun hanya untuk memenuhi kerusakan pasukan, perampokan magistrat, pemerasan orang urusan, dan kebiasaan buruk yang terbentuk setiap hari; sebab orang tidak pernah begitu kaya maupun begitu miskin. Senat, yang mempunyai kekuasaan eksekutif, memberikan, karena kebutuhan, sering karena keberpihakan, izin meminjam dari warga Romawi, dan membuat senatus consultum mengenai hal itu. Tetapi senatus consultum ini sendiri kehilangan kredit karena undang-undang: senatus consultum ini dapat memberi kesempatan kepada rakyat meminta tabel baru; hal itu, dengan menambah bahaya kehilangan modal, menambah lagi riba. Saya akan selalu mengatakannya; sikap moderatlah yang memerintah manusia, bukan kelebihan. Catatan: Lihat yang dikatakan Lucceius, surat 21 kepada Atticus, buku V. Bahkan ada Senatus Consultum umum untuk menetapkan riba satu persen per bulan. Lihat surat yang sama.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    },
+    {
+      "english": "Celui-là paye moins, dit Ulpien, qui paye plus tard. C’est ce principe qui conduisit les législateurs après la destruction de la république Romaine. Note: Leg. XII. ff. de verbor. signif.",
+      "french": "Celui-là paye moins, dit Ulpien, qui paye plus tard. C’est ce principe qui conduisit les législateurs après la destruction de la république Romaine. Note: Leg. XII. ff. de verbor. signif.",
+      "id": "EDL-33.69",
+      "indonesian": "Orang yang membayar lebih lambat, kata Ulpianus, membayar lebih sedikit. Prinsip inilah yang memimpin para pembuat undang-undang sesudah kehancuran republik Romawi. Catatan: Undang-undang XII, Digest, tentang makna kata-kata.",
+      "section": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-33.01",
+    "last_paragraph_id": "EDL-33.69",
+    "sections": [
+      "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)"
+    ]
+  },
+  "reflection_questions": [
+    "Kapan utang publik membantu masa depan, dan kapan ia hanya memindahkan krisis kepada generasi berikutnya?",
+    "Bagaimana membedakan kompensasi risiko yang wajar dari pemerasan terhadap peminjam lemah?",
+    "Mengapa keterbukaan nilai mata uang dapat membatasi kekuasaan penguasa?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-33",
+  "sort_order": 33,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3, Buku XXII Bab XII–XXII",
+    "url": "https://fr.wikisource.org/wiki/Livre:Montesquieu_Esprit_des_Lois_1777_Garnier_3.djvu"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 3, Buku XXII Bab XII–XXII",
+  "source_url": "https://fr.wikisource.org/wiki/Livre:Montesquieu_Esprit_des_Lois_1777_Garnier_3.djvu",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Paruh kedua Buku XXII bergerak dari teknik moneter menuju hubungan uang dengan kekuasaan. Operasi Roma pada masa republik dibedakan dari pengurangan kadar tersembunyi pada masa kaisar: yang pertama digambarkan lebih terbuka dan sesuai keadaan, yang kedua menarik kembali sebagian pemberian sambil menyembunyikan tangan penguasa. Kurs kemudian tampil sebagai kekuatan pembatas karena bankir dapat membandingkan mata uang dunia dan memindahkan kekayaan melintasi batas; negara despotik yang ingin menguasai harta rakyat berhadapan dengan jaringan pertukaran yang tidak mudah diperintah. Bankir berguna untuk pemindahan dan penukaran, tetapi berbahaya bila negara bergantung pada uang muka yang keuntungannya tersembunyi. Utang publik juga dinilai ganda: kertas yang mewakili uang atau laba perdagangan berbeda dari kertas yang hanya mewakili utang negara, dan kredit publik mempunyai batas karena negara dapat menjadi kreditur tanpa batas tetapi debitur hanya sampai titik tertentu. Pada pinjaman berbunga, Montesquieu membedakan kebutuhan meminjamkan tanda nilai, risiko, dan penyalahgunaan. Riba laut tinggi karena bahaya dan peluang dagang, sedangkan riba darat perlu dibatasi. Sejarah Roma memperlihatkan larangan tanpa memahami kebutuhan justru melahirkan jalan memutar, penindasan provinsi, dan keuntungan bagi yang kuat.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "vous ne les trouverez jamais si supérieurs, que dans le choix des circonstances",
+        "explanation": "Keunggulan Roma menurut frasa ini bukan hanya keberanian atau kekerasan, melainkan ketepatan memilih keadaan untuk melakukan kebaikan dan keburukan. Dalam operasi moneter, waktu menentukan apakah perubahan dapat diterima masyarakat atau justru menghancurkan kepercayaan. Negara yang mengubah mata uang ketika logam bertambah dan kebutuhan berubah berada dalam kedudukan berbeda dari negara yang melakukannya karena kas kosong. Pelajarannya berlaku luas: kebijakan yang sama dapat menolong atau merusak bergantung pada keadaan, urutan, dan kesiapan lembaga. Ketepatan waktu adalah bagian dari keadilan kebijakan, bukan sekadar taktik penguasa."
+      },
+      {
+        "arabic_phrase": "Le change a appris au banquier à comparer toutes les monnoies du monde",
+        "explanation": "Kurs membuat kadar mata uang tidak lagi rahasia istana. Bankir membandingkan kandungan, harga, dan kebutuhan pembayaran antarnegeri, lalu memberi nilai yang lebih dekat pada kenyataan. Bila penguasa mengurangi kadar, uang kuat keluar, uang lemah kembali, dan operasi itu berbalik melawan penguasa. Frasa ini menunjukkan pasar pertukaran dapat menjadi alat pengetahuan sekaligus pembatas kekuasaan. Namun bankir bukan penjaga moral yang netral; pengetahuan mereka juga memberi keuntungan pribadi. Karena itu keterbukaan nilai harus disertai pengawasan agar pembatas despotisme tidak berubah menjadi kekuasaan keuangan baru."
+      },
+      {
+        "arabic_phrase": "Les banquiers sont faits pour changer de l’argent, & non pas pour en prêter.",
+        "explanation": "Pembedaan fungsi ini penting bagi keuangan negara. Bankir membantu memindahkan dan menukar uang dalam jumlah besar; keuntungan kecil dari layanan itu wajar dan mudah diawasi. Bahaya muncul ketika penguasa memakai bankir untuk uang muka, sebab keuntungan dapat disembunyikan dalam syarat pinjaman dan kebutuhan negara yang mendesak. Montesquieu tidak menolak jasa keuangan, tetapi menolak ketergantungan yang mengaburkan tanggung jawab. Negara yang tidak dapat membedakan layanan pembayaran dari pembiayaan akan mudah membayar mahal untuk krisis yang dibuat oleh administrasinya sendiri."
+      },
+      {
+        "arabic_phrase": "L’état peut être créancier à l’infini, mais il ne peut être débiteur qu’à un certain degré",
+        "explanation": "Kalimat ini memberi batas pada kredit publik. Negara dapat menagih pajak dan menjadi pihak yang berpiutang dalam banyak hubungan, tetapi kemampuannya berutang bergantung pada kepercayaan bahwa pembayaran masa depan benar-benar akan terjadi. Melewati batas tertentu, gelar kreditur kehilangan arti karena janji negara tidak lagi dipercaya. Utang publik bukan kekayaan yang tercipta dari kertas; ia adalah tuntutan atas hasil kerja dan pajak masa depan. Penilaian utang harus melihat penggunaan dana, kemampuan membayar, dan beban yang dipindahkan kepada generasi berikutnya."
+      },
+      {
+        "arabic_phrase": "L’argent est le signe des valeurs.",
+        "explanation": "Definisi singkat ini menjadi dasar pembahasan pinjaman berbunga. Orang yang memerlukan tanda nilai untuk berdagang atau memenuhi kebutuhan dapat menyewanya, sebagaimana ia menyewa alat atau rumah, karena tanda itu memberi kesempatan memperoleh manfaat. Akan tetapi uang juga alat kebutuhan pokok dan kekuasaan; membiarkan harga sewanya tanpa batas dapat menindas peminjam yang lemah. Montesquieu karena itu tidak berhenti pada pembenaran bunga. Ia menuntut batas yang masuk akal, membedakan risiko nyata dari pemerasan, dan melihat akibat larangan yang terlalu keras terhadap praktik tersembunyi."
+      },
+      {
+        "arabic_phrase": "Celui-là paye moins, dit Ulpien, qui paye plus tard.",
+        "explanation": "Prinsip bahwa pembayaran terlambat berarti membayar lebih sedikit menjelaskan mengapa waktu mempunyai nilai dalam utang. Penundaan memberi kesempatan memakai uang, menunda pengorbanan, dan memindahkan risiko kepada kreditur. Karena itu bunga, denda, dan syarat pembayaran tidak dapat dinilai hanya dari angka pokok. Namun prinsip ini juga dapat disalahgunakan untuk membenarkan beban yang tidak adil kepada orang yang terlambat karena kemiskinan. Pembaca perlu membedakan kompensasi waktu yang wajar dari hukuman yang memperdalam ketidakmampuan membayar. Keadilan utang terletak pada hubungan antara waktu, risiko, kebutuhan, dan kuasa para pihak."
+      }
+    ],
+    "benefits": [
+      "Menilai operasi moneter dari keadaan, waktu, dan keterbukaannya, bukan hanya hasil kas yang diperoleh negara.",
+      "Memahami kurs sebagai alat perbandingan yang membatasi pengurangan kadar tersembunyi oleh penguasa.",
+      "Membedakan jasa penukaran dan pemindahan uang dari ketergantungan negara pada pinjaman bankir.",
+      "Melihat utang publik sebagai tuntutan atas pembayaran masa depan yang mempunyai batas kepercayaan.",
+      "Membedakan kertas yang mewakili uang atau laba perdagangan dari kertas yang hanya mewakili utang negara.",
+      "Menilai bunga melalui fungsi tanda nilai, waktu, risiko, kebutuhan peminjam, dan kemungkinan pemerasan.",
+      "Memahami mengapa larangan riba yang tidak memahami kebutuhan dapat melahirkan praktik tersembunyi dan penindasan."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini membantu membaca utang negara, pinjaman daring, kartu kredit, dan investasi tanpa slogan sederhana. Tanyakan untuk apa uang dipinjam, siapa menanggung risiko, berapa biaya waktu, dan apakah syaratnya dapat dipahami pihak yang lemah. Dalam keuangan publik, tanyakan apakah utang membiayai kemampuan masa depan atau hanya menunda pengakuan krisis. Montesquieu mengajar kewaspadaan ganda: menolak semua bunga dapat mendorong praktik gelap, tetapi membiarkan semua bunga dapat melegalkan pemerasan. Kedewasaan ekonomi terletak pada kemampuan membedakan layanan, risiko, dan penyalahgunaan kuasa."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah menjadikan pembahasan bunga dalam unit ini fatwa atau nasihat keuangan; teks adalah analisis historis abad ke-18 dan harus dibaca bersama hukum serta etika yang berlaku. Kekeliruan kedua ialah menganggap utang publik selalu menambah kekayaan karena uang beredar; Montesquieu membedakan kertas produktif dari kertas utang dan memberi batas kredit. Kekeliruan ketiga ialah memuja bankir sebagai pembebas dari despotisme tanpa melihat keuntungan dan kekuasaan mereka. Kekeliruan keempat ialah mengulang generalisasi tentang agama atau negeri tertentu sebagai sifat tetap. Penjelasan Montesquieu tentang larangan, risiko, dan jalan memutar harus diuji secara historis dan tidak dijadikan stereotip.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XXII (edisi Garnier, Londres, 1777, tome 3), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (edisi pertama, Genève, Barillot, 1748), dibuka untuk struktur dan judul buku; variannya belum dikolasi penuh"
+    ]
+  },
+  "title_id": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)",
+  "title_original": "De l'esprit des lois — Livre XXII. Des Lois, dans le rapport qu’elles ont avec l’usage de la monnoie (Chapitres XII–XXII)",
+  "toc_label": "Unit 33 — Buku XXII. Tentang undang-undang dalam hubungannya dengan penggunaan mata uang (Bab XII–XXII)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XXII Bab XII–XXII diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 3, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan urutan babnya dengan daftar isi Garnier: 69 blok (11 judul bab tanpa pengulangan judul buku, dan 58 paragraf), 4361 kata Prancis bersih terkirim = kata sumber bersih, selisih 0. Definisi hitung bersih: isi catatan Montesquieu dipertahankan di dalam blok tempat jangkarnya dan ikut dihitung; penanda redaksional Note:/Notes: tidak dihitung sebagai kata sumber. Penanda nomor catatan, kepala halaman, dan aparat halaman dibuang; ejaan Prancis abad ke-18 dipertahankan, termasuk bentuk seperti monnoie, habitans, enfans, espece, dan tanda &. Judul buku hanya dimuat pada unit pembuka buku agar tidak berulang ketika unit digabungkan; unit paruh kedua tetap menyebut bukunya dalam judul unit. Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (3626 kata) dan transliteration (padanan istilah kunci/nama per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Pagar kritis unit ini: bunga dan riba dibaca sebagai analisis historis, bukan fatwa atau nasihat keuangan; generalisasi agama dan negeri abad ke-18 tidak dijadikan penilaian masa kini. Kolasi visual penuh terhadap faksimile Garnier 1777, varian cetakan pertama 1748, normalisasi huruf s panjang dalam transkripsi, ketepatan istilah moneter/hukum Romawi/keluarga, dan klaim sejarah serta etnografi Montesquieu adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: vous ne les trouverez jamais si supérieurs, que dans le choix des circonstances: Substring persis blok Bab XII; ketepatan memilih keadaan dalam operasi Romawi. [terverifikasi]; Le change a appris au banquier à comparer toutes les monnoies du monde: Substring persis blok Bab XIII; kurs dan perbandingan mata uang dunia. [terverifikasi]; Les banquiers sont faits pour changer de l’argent, & non pas pour en prêter.: Substring persis blok Bab XXII; prinsip pembayaran terlambat dari Ulpianus. [terverifikasi]; Kutipan dan rujukan pengarang lain dalam unit ini: Rujukan Ulpianus, hukum Romawi, praktik Italia, dan sejarah riba dinisbatkan sebagaimana teks Montesquieu; ketepatan hukum dan klaim agamanya cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}

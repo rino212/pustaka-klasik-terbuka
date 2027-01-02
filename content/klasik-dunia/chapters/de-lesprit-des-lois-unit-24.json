@@ -1,0 +1,723 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV): 55 blok Prancis/Indonesia sejajar 1:1 (EDL-24.01–EDL-24.55); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-24-done",
+  "glossary": [
+    {
+      "definition": "terrain = tanah; lois = undang-undang; nature = alam; livre = buku.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "terrain = tanah; lois = undang-undang; nature = alam; chapitre = bab.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "peuple = rakyat; monarchie = monarki; liberté = kebebasan; biens = harta.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "gouvernement = pemerintahan.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "or = emas; terrain = tanah; fertilité = kesuburan; stérilité = kemandulan.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "gouvernement = pemerintahan.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "montagnes = pegunungan; plaines = dataran; liberté = kebebasan; biens = harta.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "assemblées = perkumpulan; conquête = penaklukan; peuple = rakyat; sureté = keamanan.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "terrain = tanah; fertilité = kesuburan; liberté = kebebasan; peuples = bangsa-bangsa.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "peuple = rakyat; raison = akal/alasan; nature = alam.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "conquête = penaklukan; terres = tanah; peuples = bangsa-bangsa.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "transmigrations = transmigrasi.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; lois = undang-undang; peine = hukuman; livre = buku.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "dévastations = kehancuran; tartares = orang Tartar.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "fertilité = kesuburan; stérilité = kemandulan; chapitre = bab.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; terrain = tanah; fertilité = kesuburan; stérilité = kemandulan.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "troupes = pasukan; paysans = petani; lois = undang-undang.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "îles = pulau; peuples = bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "conquérans = penakluk; servitude = perhambaan; conquête = penaklukan; îles = pulau.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; chapitre = bab.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; gouvernement modéré = pemerintahan moderat.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; europe = Eropa; conquérans = penakluk; fertilité = kesuburan.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "climat = iklim; empire = kekaisaran; législateurs = para pembuat undang-undang; lois = undang-undang.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; chapitre = bab.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; lois = undang-undang; nature = alam.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "biens = harta.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "lois = undang-undang; chapitre = bab.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "subsistance = penghidupan; chasse = perburuan; troupeaux = ternak; peuple = rakyat.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "terrain = tanah; chapitre = bab.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; sauvages = bangsa liar; empire = kekaisaran; chasse = perburuan.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "avantages = keuntungan; europe = Eropa.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; subsistance = penghidupan; chapitre = bab.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; terrain = tanah; sauvages = bangsa liar; peuple = rakyat.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "pasteurs = penggembala; nation = bangsa.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; nation = bangsa.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "sauvages = bangsa liar; barbares = bangsa barbar; peuple = rakyat; chapitre = bab.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "tartares = orang Tartar; pasteurs = penggembala; sauvages = bangsa liar; barbares = bangsa barbar.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "droit des gens = hukum bangsa-bangsa; terres = tanah; peuples = bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "terrain = tanah; droit des gens = hukum bangsa-bangsa; droit civil = hukum perdata; citoyens = warga negara.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "lois civiles = undang-undang perdata; terres = tanah; peuples = bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "lois civiles = undang-undang perdata; partage des terres = pembagian tanah; code = kodeks.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "mœurs = adat; lois = undang-undang; peuples = bangsa-bangsa.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "biens = harta.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "femmes = perempuan; mariage = perkawinan; peuples = bangsa-bangsa.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "pasteurs = penggembala; subsistance = penghidupan; plaines = dataran; troupeaux = ternak.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "lois saliques = undang-undang Salia.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "terres = tanah; état = negara; peuples = bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "famille = keluarga; citoyen = warga negara; liberté = kebebasan; terres = tanah.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "monnoie = uang; peuples = bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "peuple = rakyat.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "monnoie = uang; peuple = rakyat; nation = bangsa.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "monnoie = uang; culture des terres = pembudidayaan tanah.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "or = emas; terres = tanah.",
+      "term": "Blok 55"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-24",
+  "id_number": 24,
+  "intro": "Unit 24 memuat paruh pertama Buku XVIII, Bab I–XV dari total 31 bab: kesuburan dan kemandulan tanah, dataran dan pegunungan, pulau, negeri yang dibentuk kerajinan manusia, cara bangsa memperoleh penghidupan, bangsa liar dan barbar, hukum pada bangsa yang tidak membudidayakan tanah, dan penggunaan uang. Penggolongan bangsa liar/barbar dan klaim watak dari tanah adalah bahasa abad ke-18 yang harus dibaca kritis; gagasan yang bertahan adalah kaitan antara cara hidup, pembagian tanah, dan luasnya kode hukum. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)",
+  "lessons_for_youth": [
+    "Memetakan cara mencari penghidupan ke hukum yang dibutuhkan masyarakat.",
+    "Menguji klaim tanah dengan contoh lawan negeri subur bebas dan mandul despotik.",
+    "Melihat penghalang geografis sebagai biaya penindasan, bukan watak.",
+    "Memahami pembagian tanah sebagai sumber hukum sipil.",
+    "Menilai uang dari dua sisi: pertukaran dan penimbunan.",
+    "Mengganti istilah liar/barbar dengan uraian mata pencaharian yang tepat.",
+    "Mengenali karya manusia — pengairan dan tanggul — sebagai penuntut pemerintahan moderat."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)",
+  "number": 24,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-24",
+  "paragraphs": [
+    {
+      "english": "LIVRE XVIII. Des Lois dans le rapport qu’elles ont avec la nature du terrain.",
+      "french": "LIVRE XVIII. Des Lois dans le rapport qu’elles ont avec la nature du terrain.",
+      "id": "EDL-24.01",
+      "indonesian": "BUKU XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE PREMIER. — Comment la nature du terrain influe sur les lois.",
+      "french": "CHAPITRE PREMIER. — Comment la nature du terrain influe sur les lois.",
+      "id": "EDL-24.02",
+      "indonesian": "BAB I. — Bagaimana sifat tanah mempengaruhi undang-undang.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "La bonté des terres d’un pays y établit naturellement la dépendance. Les gens de la campagne qui y font la principale partie du peuple, ne sont pas si jaloux de leur liberté : ils sont trop occupés & trop pleins de leurs affaires particulieres. Une campagne qui regorge de biens, craint le pillage, elle craint une armée. Qui est-ce qui forme le bon parti, disoit Cicéron à Atticus ? « Seront-ce les gens de commerce & de la campagne ? à moins que nous n’imaginions qu’ils sont opposés à la monarchie, eux, à qui tous les gouvernemens sont égaux, dès-lors qu’ils sont tranquilles ». Note: Livre VII.",
+      "french": "La bonté des terres d’un pays y établit naturellement la dépendance. Les gens de la campagne qui y font la principale partie du peuple, ne sont pas si jaloux de leur liberté : ils sont trop occupés & trop pleins de leurs affaires particulieres. Une campagne qui regorge de biens, craint le pillage, elle craint une armée. Qui est-ce qui forme le bon parti, disoit Cicéron à Atticus ? « Seront-ce les gens de commerce & de la campagne ? à moins que nous n’imaginions qu’ils sont opposés à la monarchie, eux, à qui tous les gouvernemens sont égaux, dès-lors qu’ils sont tranquilles ». Note: Livre VII.",
+      "id": "EDL-24.03",
+      "indonesian": "Kebaikan tanah suatu negeri menetapkan di sana secara alami ketergantungan. Orang pedesaan yang membentuk di sana bagian utama rakyat, tidak begitu cemburu terhadap kebebasan mereka: mereka terlalu sibuk dan terlalu penuh urusan khusus mereka. Pedesaan yang melimpah harta, takut penjarahan, ia takut tentara. Siapa yang membentuk partai baik, kata Cicero kepada Atticus? «Akankah orang perdagangan dan pedesaan? kecuali jika kita membayangkan mereka menentang monarki, mereka, yang bagi mereka semua pemerintahan setara, sejak mereka tenang». Catatan: Buku VII.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ainsi le gouvernement d’un seul se trouve plus souvent dans les pays fertiles, & le gouvernement de plusieurs dans les pays qui ne le sont pas, ce qui est quelquefois un dédommagement.",
+      "french": "Ainsi le gouvernement d’un seul se trouve plus souvent dans les pays fertiles, & le gouvernement de plusieurs dans les pays qui ne le sont pas, ce qui est quelquefois un dédommagement.",
+      "id": "EDL-24.04",
+      "indonesian": "Jadi pemerintahan satu orang ditemukan lebih sering di negeri subur, dan pemerintahan beberapa orang di negeri yang tidak subur, yang kadang merupakan ganti rugi.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "La stérilité du terrain de l’Attique y établit le gouvernement populaire ; & la fertilité de celui de Lacédémone, le gouvernement aristocratique. Car, dans ces temps-là, on ne vouloit point dans la Grece du gouvernement d’un seul : or le gouvernement aristocratique a plus de rapport avec le gouvernement d’un seul.",
+      "french": "La stérilité du terrain de l’Attique y établit le gouvernement populaire ; & la fertilité de celui de Lacédémone, le gouvernement aristocratique. Car, dans ces temps-là, on ne vouloit point dans la Grece du gouvernement d’un seul : or le gouvernement aristocratique a plus de rapport avec le gouvernement d’un seul.",
+      "id": "EDL-24.05",
+      "indonesian": "Kemandulan tanah Attika menetapkan di sana pemerintahan rakyat; dan kesuburan tanah Lakedaimon, pemerintahan aristokratis. Karena, pada masa itu, orang tidak menghendaki di Yunani pemerintahan satu orang: adapun pemerintahan aristokratis mempunyai lebih banyak kaitan dengan pemerintahan satu orang.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Plutarque nous dit que la sédition Cilonienne ayant été appaisée à Athenes, la ville retomba dans ses anciennes dissentions, & se divisa en autant de partis qu’il y avoit de sortes de territoires dans les pays de l’Attique. Les gens de la montagne vouloient à toute force le gouvernement populaire ; ceux de la plaine demandoient le gouvernement des principaux ; ceux qui étoient près de la mer, étoient pour un gouvernement mêlé des deux. Note: Vie de Solon.",
+      "french": "Plutarque nous dit que la sédition Cilonienne ayant été appaisée à Athenes, la ville retomba dans ses anciennes dissentions, & se divisa en autant de partis qu’il y avoit de sortes de territoires dans les pays de l’Attique. Les gens de la montagne vouloient à toute force le gouvernement populaire ; ceux de la plaine demandoient le gouvernement des principaux ; ceux qui étoient près de la mer, étoient pour un gouvernement mêlé des deux. Note: Vie de Solon.",
+      "id": "EDL-24.06",
+      "indonesian": "Plutarkhos mengatakan kepada kita bahwa pemberontakan Kylon yang telah ditenangkan di Athena, kota jatuh kembali ke dalam perselisihan lamanya, dan membagi diri menjadi sebanyak partai seperti ada macam wilayah di negeri Attika. Orang pegunungan menghendaki dengan segala kekuatan pemerintahan rakyat; orang dataran menuntut pemerintahan para pemimpin; orang yang berada di dekat laut, mendukung pemerintahan campuran keduanya. Catatan: Vie de Solon.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE II. — Continuation du même sujet.",
+      "french": "CHAPITRE II. — Continuation du même sujet.",
+      "id": "EDL-24.07",
+      "indonesian": "BAB II. — Lanjutan pokok yang sama.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ces pays fertiles sont des plaines, où l’on ne peut rien disputer au plus fort : on se soumet donc à lui ; & quand on lui est soumis, l’esprit de liberté n’y sauroit revenir ; les biens de la campagne sont un gage de la fidélité. Mais dans les pays de montagnes, on peut conserver ce que l’on a, & l’on a peu à conserver. La liberté, c’est-à-dire le gouvernement dont on jouit, est le seul bien qui mérite qu’on le défende. Elle regne donc plus dans les pays montagneux & difficiles, que dans ceux que la nature sembloit avoir plus favorisés.",
+      "french": "Ces pays fertiles sont des plaines, où l’on ne peut rien disputer au plus fort : on se soumet donc à lui ; & quand on lui est soumis, l’esprit de liberté n’y sauroit revenir ; les biens de la campagne sont un gage de la fidélité. Mais dans les pays de montagnes, on peut conserver ce que l’on a, & l’on a peu à conserver. La liberté, c’est-à-dire le gouvernement dont on jouit, est le seul bien qui mérite qu’on le défende. Elle regne donc plus dans les pays montagneux & difficiles, que dans ceux que la nature sembloit avoir plus favorisés.",
+      "id": "EDL-24.08",
+      "indonesian": "Negeri subur ini adalah dataran, tempat orang tidak dapat mempersengketakan apa pun dengan yang terkuat: jadi orang tunduk kepadanya; dan ketika orang tunduk kepadanya, semangat kebebasan tidak dapat kembali di sana; harta pedesaan adalah jaminan kesetiaan. Tetapi di negeri pegunungan, orang dapat memelihara apa yang dimilikinya, dan orang mempunyai sedikit untuk dipelihara. Kebebasan, yaitu pemerintahan yang dinikmati orang, adalah satu-satunya harta yang layak dibela. Jadi ia lebih berkuasa di negeri pegunungan dan sulit, daripada di negeri yang tampaknya lebih disukai alam.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les montagnards conservent un gouvernement plus modéré, parce qu’ils ne sont pas si fort exposés à la conquête. Ils se défendent aisément, ils sont attaqués difficilement ; les munitions de guerre & de bouche sont assemblées & portées contr’eux avec beaucoup de dépense, le pays n’en fournit point. Il est donc plus difficile de leur faire la guerre, plus dangereux de l’entreprendre ; & toutes les lois que l’on fait pour la sureté du peuple y ont moins de lieu.",
+      "french": "Les montagnards conservent un gouvernement plus modéré, parce qu’ils ne sont pas si fort exposés à la conquête. Ils se défendent aisément, ils sont attaqués difficilement ; les munitions de guerre & de bouche sont assemblées & portées contr’eux avec beaucoup de dépense, le pays n’en fournit point. Il est donc plus difficile de leur faire la guerre, plus dangereux de l’entreprendre ; & toutes les lois que l’on fait pour la sureté du peuple y ont moins de lieu.",
+      "id": "EDL-24.09",
+      "indonesian": "Orang pegunungan memelihara pemerintahan lebih moderat, karena mereka tidak begitu terkena penaklukan. Mereka membela diri dengan mudah, mereka diserang dengan sulit; perbekalan perang dan makanan dikumpulkan dan dibawa melawan mereka dengan banyak biaya, negeri tidak menyediakannya. Jadi lebih sulit berperang melawan mereka, lebih berbahaya mengusahakannya; dan semua undang-undang yang dibuat orang untuk keamanan rakyat kurang mempunyai tempat di sana.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE III. — Quels sont les pays les plus cultivés.",
+      "french": "CHAPITRE III. — Quels sont les pays les plus cultivés.",
+      "id": "EDL-24.10",
+      "indonesian": "BAB III. — Negeri mana yang paling dibudidayakan.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les pays ne sont pas cultivés en raison de leur fertilité, mais en raison de leur liberté ; & si l’on divise la terre par la pensée, on sera étonné de voir la plupart du temps des déserts dans ses parties les plus fertiles, & de grands peuples dans celles où le terrain semble refuser tout.",
+      "french": "Les pays ne sont pas cultivés en raison de leur fertilité, mais en raison de leur liberté ; & si l’on divise la terre par la pensée, on sera étonné de voir la plupart du temps des déserts dans ses parties les plus fertiles, & de grands peuples dans celles où le terrain semble refuser tout.",
+      "id": "EDL-24.11",
+      "indonesian": "Negeri tidak dibudidayakan sebanding kesuburannya, tetapi sebanding kebebasannya; dan jika orang membagi bumi dengan pikiran, orang akan heran melihat kebanyakan waktu padang pasir di bagian paling suburnya, dan bangsa besar di bagian tempat tanah tampaknya menolak segalanya.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Il est naturel qu’un peuple quitte un mauvais pays pour en chercher un meilleur, & non pas qu’il quitte un bon pays pour en chercher un pire. La plupart des invasions se font donc dans les pays que la nature avoit faits pour être heureux : & comme rien n’est plus près de la dévastation que l’invasion, les meilleurs pays sont le plus souvent dépeuplés, tandis que l’affreux pays du nord reste toujours habité, par la raison qu’il est presqu’inhabitable.",
+      "french": "Il est naturel qu’un peuple quitte un mauvais pays pour en chercher un meilleur, & non pas qu’il quitte un bon pays pour en chercher un pire. La plupart des invasions se font donc dans les pays que la nature avoit faits pour être heureux : & comme rien n’est plus près de la dévastation que l’invasion, les meilleurs pays sont le plus souvent dépeuplés, tandis que l’affreux pays du nord reste toujours habité, par la raison qu’il est presqu’inhabitable.",
+      "id": "EDL-24.12",
+      "indonesian": "Wajar bangsa meninggalkan negeri buruk untuk mencari negeri lebih baik, dan bukan meninggalkan negeri baik untuk mencari negeri lebih buruk. Jadi kebanyakan invasi dilakukan di negeri yang telah dibuat alam untuk bahagia: dan karena tidak ada yang lebih dekat kehancuran daripada invasi, negeri terbaik paling sering dikosongkan penduduknya, sedangkan negeri utara yang mengerikan tetap selalu dihuni, karena alasan ia hampir tidak dapat dihuni.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "On voit, par ce que les historiens nous disent du passage des peuples de la Scandinavie sur les bords du Danube, que ce n’étoit point une conquête, mais seulement une transmigration dans des terres désertes.",
+      "french": "On voit, par ce que les historiens nous disent du passage des peuples de la Scandinavie sur les bords du Danube, que ce n’étoit point une conquête, mais seulement une transmigration dans des terres désertes.",
+      "id": "EDL-24.13",
+      "indonesian": "Terlihat, dari apa yang dikatakan sejarawan kepada kita tentang perpindahan bangsa Skandinavia ke tepi Danube, bahwa itu bukan penaklukan, tetapi hanya transmigrasi ke tanah kosong.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ces climats heureux avoient donc été dépeuplés par d’autres transmigrations, & nous ne savons pas les choses tragiques qui s’y sont passées.",
+      "french": "Ces climats heureux avoient donc été dépeuplés par d’autres transmigrations, & nous ne savons pas les choses tragiques qui s’y sont passées.",
+      "id": "EDL-24.14",
+      "indonesian": "Jadi iklim bahagia ini telah dikosongkan penduduknya oleh transmigrasi lain, dan kita tidak mengetahui hal tragis yang telah terjadi di sana.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "« Il paroît par plusieurs monumens, dit Aristote, que la Sardaigne est une colonie Grecque. Elle étoit autrefois très-riche ; & Aristée, dont on a tant vanté l’amour pour l’agriculture, lui donna des lois. Mais elle a bien déchu depuis ; car les Carthaginois s’en étant rendus les maîtres, ils y détruisirent tout ce qui pouvoit la rendre propre à la nourriture des hommes, & défendirent, sous peine de la vie, d’y cultiver la terre ». La Sardaigne n’étoit point rétablie du temps d’Aristote ; elle ne l’est point encore aujourd’hui. Note: Ou celui qui a écrit le livre de mirabilibus.",
+      "french": "« Il paroît par plusieurs monumens, dit Aristote, que la Sardaigne est une colonie Grecque. Elle étoit autrefois très-riche ; & Aristée, dont on a tant vanté l’amour pour l’agriculture, lui donna des lois. Mais elle a bien déchu depuis ; car les Carthaginois s’en étant rendus les maîtres, ils y détruisirent tout ce qui pouvoit la rendre propre à la nourriture des hommes, & défendirent, sous peine de la vie, d’y cultiver la terre ». La Sardaigne n’étoit point rétablie du temps d’Aristote ; elle ne l’est point encore aujourd’hui. Note: Ou celui qui a écrit le livre de mirabilibus.",
+      "id": "EDL-24.15",
+      "indonesian": "«Tampaknya dari beberapa monumen, kata Aristoteles, bahwa Sardinia adalah koloni Yunani. Dahulu ia sangat kaya; dan Aristaios, yang cintanya terhadap pertanian sedemikian dipuji orang, memberinya undang-undang. Tetapi ia telah sangat merosot sejak itu; karena orang Kartago yang telah menjadikan diri tuan atasnya, menghancurkan di sana semua yang dapat menjadikannya cocok untuk makanan manusia, dan melarang, dengan hukuman mati, membudidayakan tanah di sana». Sardinia tidak dipulihkan pada zaman Aristoteles; ia masih belum dipulihkan hari ini. Catatan: Atau orang yang telah menulis buku de mirabilibus.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les parties les plus tempérées de la Perse, de la Turquie, de la Moscovie & de la Pologne, n’ont pu se rétablir des dévastations des grand & des petits Tartares.",
+      "french": "Les parties les plus tempérées de la Perse, de la Turquie, de la Moscovie & de la Pologne, n’ont pu se rétablir des dévastations des grand & des petits Tartares.",
+      "id": "EDL-24.16",
+      "indonesian": "Bagian paling sedang Persia, Turki, Moskow dan Polandia, tidak dapat memulihkan diri dari kehancuran orang Tartar besar dan kecil.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE IV. — Nouveaux effets de la fertilité & de la stérilité du pays.",
+      "french": "CHAPITRE IV. — Nouveaux effets de la fertilité & de la stérilité du pays.",
+      "id": "EDL-24.17",
+      "indonesian": "BAB IV. — Akibat baru kesuburan dan kemandulan negeri.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "La stérilité des terres rend les hommes industrieux, sobres, endurcis au travail, courageux, propres à la guerre ; il faut bien qu’ils se procurent ce que le terrain leur refuse. La fertilité d’un pays donne, avec l’aisance, la mollesse, & un certain amour pour la conservation de la vie.",
+      "french": "La stérilité des terres rend les hommes industrieux, sobres, endurcis au travail, courageux, propres à la guerre ; il faut bien qu’ils se procurent ce que le terrain leur refuse. La fertilité d’un pays donne, avec l’aisance, la mollesse, & un certain amour pour la conservation de la vie.",
+      "id": "EDL-24.18",
+      "indonesian": "Kemandulan tanah menjadikan manusia rajin, sederhana, tahan pekerjaan, berani, cocok perang; mereka harus memperoleh apa yang ditolak tanah kepada mereka. Kesuburan negeri memberi, bersama kemudahan, kelembekan, dan cinta tertentu terhadap pemeliharaan nyawa.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "On a remarqué que les troupes d’Allemagne levées dans des lieux où les paysans sont riches, comme en Saxe, ne sont pas si bonnes que les autres. Les lois militaires pourront pourvoir à cet inconvénient par une plus sévere discipline.",
+      "french": "On a remarqué que les troupes d’Allemagne levées dans des lieux où les paysans sont riches, comme en Saxe, ne sont pas si bonnes que les autres. Les lois militaires pourront pourvoir à cet inconvénient par une plus sévere discipline.",
+      "id": "EDL-24.19",
+      "indonesian": "Diperhatikan pasukan Jerman yang diangkat di tempat petani kaya, seperti di Sachsen, tidak sebaik pasukan lain. Undang-undang militer akan dapat menyediakan untuk ketidaknyamanan ini dengan disiplin lebih keras.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE V. — Des peuples des îles.",
+      "french": "CHAPITRE V. — Des peuples des îles.",
+      "id": "EDL-24.20",
+      "indonesian": "BAB V. — Tentang bangsa pulau.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les peuples des îles sont plus portés à la liberté que les peuples du continent. Les îles sont ordinairement d’une petite étendue ; une partie du peuple ne peut pas être si bien employée à opprimer l’autre ; la mer les sépare des grands empires, & la tyrannie ne peut pas s’y prêter la main, les conquérans sont arrêtés par la mer ; les insulaires ne sont pas enveloppés dans la conquête, & ils conservent plus aisément leurs lois. Note: Le Japon déroge à ceci par sa grandeur & par sa servitude.",
+      "french": "Les peuples des îles sont plus portés à la liberté que les peuples du continent. Les îles sont ordinairement d’une petite étendue ; une partie du peuple ne peut pas être si bien employée à opprimer l’autre ; la mer les sépare des grands empires, & la tyrannie ne peut pas s’y prêter la main, les conquérans sont arrêtés par la mer ; les insulaires ne sont pas enveloppés dans la conquête, & ils conservent plus aisément leurs lois. Note: Le Japon déroge à ceci par sa grandeur & par sa servitude.",
+      "id": "EDL-24.21",
+      "indonesian": "Bangsa pulau lebih terdorong kepada kebebasan daripada bangsa benua. Pulau biasanya berukuran kecil; sebagian rakyat tidak dapat digunakan sebaik itu menindas bagian lain; laut memisahkan mereka dari kekaisaran besar, dan tirani tidak dapat saling membantu di sana, penakluk dihentikan laut; penduduk pulau tidak terbungkus dalam penaklukan, dan mereka memelihara undang-undang mereka lebih mudah. Catatan: Jepang menyimpang dari hal ini karena kebesarannya dan karena perhambaannya.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VI. — Des pays formés par l’industrie des hommes.",
+      "french": "CHAPITRE VI. — Des pays formés par l’industrie des hommes.",
+      "id": "EDL-24.22",
+      "indonesian": "BAB VI. — Tentang negeri yang dibentuk kerajinan manusia.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les pays que l’industrie des hommes a rendus habitables, & qui ont besoin pour exister de la même industrie, appellent à eux le gouvernement modéré. Il y en a principalement trois de cette espece ; les deux belles provinces de Kiang-nan & Tche-kiang à la Chine, l’Égypte & la Hollande.",
+      "french": "Les pays que l’industrie des hommes a rendus habitables, & qui ont besoin pour exister de la même industrie, appellent à eux le gouvernement modéré. Il y en a principalement trois de cette espece ; les deux belles provinces de Kiang-nan & Tche-kiang à la Chine, l’Égypte & la Hollande.",
+      "id": "EDL-24.23",
+      "indonesian": "Negeri yang telah dijadikan kerajinan manusia dapat dihuni, dan yang membutuhkan untuk ada kerajinan yang sama, memanggil kepada mereka pemerintahan moderat. Ada terutama tiga dari jenis ini; dua provinsi indah Kiang-nan dan Tche-kiang di Tiongkok, Mesir dan Belanda.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les anciens empereurs de la Chine n’étoient point conquérans. La premiere chose qu’ils firent pour s’agrandir, fut celle qui prouva le plus leur sagesse. On vit sortir de dessous les eaux les deux plus belles provinces de l’empire ; elles furent faites par les hommes. C’est la fertilité inexprimable de ces deux provinces, qui a donné à l’Europe les idées de la félicité de cette vaste contrée. Mais un soin continuel & nécessaire pour garantir de la destruction une partie si considérable de l’empire, demandoit plutôt les mœurs d’un peuple sage, que celles d’un peuple voluptueux ; plutôt le pouvoir légitime d’un monarque, que la puissance tyrannique d’un despote. Il falloit que le pouvoir y fût modéré, comme il l’étoit autrefois en Égypte. Il falloit que le pouvoir y fût modéré, comme il l’est en Hollande, que la nature a faite pour avoir attention sur elle-même, & non pas pour être abandonnée à la nonchalance ou au caprice.",
+      "french": "Les anciens empereurs de la Chine n’étoient point conquérans. La premiere chose qu’ils firent pour s’agrandir, fut celle qui prouva le plus leur sagesse. On vit sortir de dessous les eaux les deux plus belles provinces de l’empire ; elles furent faites par les hommes. C’est la fertilité inexprimable de ces deux provinces, qui a donné à l’Europe les idées de la félicité de cette vaste contrée. Mais un soin continuel & nécessaire pour garantir de la destruction une partie si considérable de l’empire, demandoit plutôt les mœurs d’un peuple sage, que celles d’un peuple voluptueux ; plutôt le pouvoir légitime d’un monarque, que la puissance tyrannique d’un despote. Il falloit que le pouvoir y fût modéré, comme il l’étoit autrefois en Égypte. Il falloit que le pouvoir y fût modéré, comme il l’est en Hollande, que la nature a faite pour avoir attention sur elle-même, & non pas pour être abandonnée à la nonchalance ou au caprice.",
+      "id": "EDL-24.24",
+      "indonesian": "Kaisar kuno Tiongkok bukan penakluk. Hal pertama yang mereka lakukan untuk membesarkan diri, adalah hal yang paling membuktikan kebijaksanaan mereka. Terlihat keluar dari bawah air dua provinsi terindah kekaisaran; provinsi itu dibuat manusia. Kesuburan tak terkatakan dua provinsi inilah, yang telah memberi Eropa gagasan kebahagiaan daerah luas ini. Tetapi perawatan terus-menerus dan perlu untuk menjamin dari kehancuran bagian sedemikian besar kekaisaran, menuntut lebih adat bangsa bijaksana, daripada adat bangsa yang dikuasai nafsu; lebih kekuasaan sah raja, daripada kekuasaan tiran despot. Kekuasaan harus moderat di sana, sebagaimana dahulu di Mesir. Kekuasaan harus moderat di sana, sebagaimana di Belanda, yang telah dibuat alam untuk memperhatikan dirinya sendiri, dan bukan untuk ditinggalkan kepada kelalaian atau kehendak berubah-ubah.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ainsi, malgré le climat de la Chine, où l’on est naturellement porté à l’obéissance servile, malgré les horreurs qui suivent la trop grande étendue d’un empire, les premiers législateurs de la Chine furent obligés de faire de très-bonnes lois, & le gouvernement fut souvent obligé de les suivre.",
+      "french": "Ainsi, malgré le climat de la Chine, où l’on est naturellement porté à l’obéissance servile, malgré les horreurs qui suivent la trop grande étendue d’un empire, les premiers législateurs de la Chine furent obligés de faire de très-bonnes lois, & le gouvernement fut souvent obligé de les suivre.",
+      "id": "EDL-24.25",
+      "indonesian": "Jadi, meskipun iklim Tiongkok, tempat orang secara alami terdorong kepada ketaatan menghamba, meskipun kengerian yang mengikuti ukuran kekaisaran yang terlalu besar, pembuat undang-undang pertama Tiongkok wajib membuat undang-undang sangat baik, dan pemerintahan sering wajib mengikutinya.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VII. — Des ouvrages des hommes.",
+      "french": "CHAPITRE VII. — Des ouvrages des hommes.",
+      "id": "EDL-24.26",
+      "indonesian": "BAB VII. — Tentang karya manusia.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les hommes, par leurs soins & par de bonnes lois, ont rendu la terre plus propre à être leur demeure. Nous voyons couler des rivieres là où étoient des lacs & des marais : c’est un bien que la nature n’a point fait, mais qui est entretenu par la nature. Lorsque les Perses étoient les maîtres de l’Asie, ils permettoient à ceux qui ameneroient de l’eau de fontaine en quelque lieu qui n’auroit point été encore arrosé, d’en jouir pendant cinq générations ; & comme il sort quantité de ruisseaux du mont Taurus, ils n’épargnerent aucune dépense pour en faire venir de l’eau. Aujourd’hui, sans savoir d’où elle peut venir, on la trouve dans les champs & dans ses jardins. Note: Polybe, liv. X.",
+      "french": "Les hommes, par leurs soins & par de bonnes lois, ont rendu la terre plus propre à être leur demeure. Nous voyons couler des rivieres là où étoient des lacs & des marais : c’est un bien que la nature n’a point fait, mais qui est entretenu par la nature. Lorsque les Perses étoient les maîtres de l’Asie, ils permettoient à ceux qui ameneroient de l’eau de fontaine en quelque lieu qui n’auroit point été encore arrosé, d’en jouir pendant cinq générations ; & comme il sort quantité de ruisseaux du mont Taurus, ils n’épargnerent aucune dépense pour en faire venir de l’eau. Aujourd’hui, sans savoir d’où elle peut venir, on la trouve dans les champs & dans ses jardins. Note: Polybe, liv. X.",
+      "id": "EDL-24.27",
+      "indonesian": "Manusia, oleh perawatan mereka dan oleh undang-undang baik, telah menjadikan bumi lebih cocok menjadi tempat tinggal mereka. Kita melihat sungai mengalir di tempat dahulu danau dan rawa: itu harta yang tidak dibuat alam, tetapi yang dipelihara alam. Ketika orang Persia adalah tuan Asia, mereka mengizinkan mereka yang akan membawa air sumber ke tempat yang belum diairi, menikmatinya selama lima generasi; dan karena keluar banyak aliran dari gunung Taurus, mereka tidak menghemat biaya apa pun untuk mendatangkan air darinya. Hari ini, tanpa mengetahui dari mana air dapat berasal, orang menemukannya di ladang dan di kebunnya. Catatan: Polybios, buku X.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ainsi, comme les nations destructrices font des maux qui durent plus qu’elles, il y a des nations industrieuses qui font des biens qui ne finissent pas même avec elles.",
+      "french": "Ainsi, comme les nations destructrices font des maux qui durent plus qu’elles, il y a des nations industrieuses qui font des biens qui ne finissent pas même avec elles.",
+      "id": "EDL-24.28",
+      "indonesian": "Jadi, sebagaimana bangsa perusak membuat keburukan yang berlangsung lebih lama daripada mereka, ada bangsa rajin yang membuat kebaikan yang bahkan tidak berakhir bersama mereka.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE VIII. — Rapport général des lois.",
+      "french": "CHAPITRE VIII. — Rapport général des lois.",
+      "id": "EDL-24.29",
+      "indonesian": "BAB VIII. — Kaitan umum undang-undang.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les lois ont un très-grand rapport avec la façon dont les divers peuples se procurent la subsistance. Il faut un code de lois plus étendu pour un peuple qui s’attache au commerce & à la mer, que pour un peuple qui se contente de cultiver ses terres. Il en faut un plus grand pour celui-ci, que pour un peuple qui vit de ses troupeaux. Il en faut un plus grand pour ce dernier, que pour un peuple qui vit de sa chasse.",
+      "french": "Les lois ont un très-grand rapport avec la façon dont les divers peuples se procurent la subsistance. Il faut un code de lois plus étendu pour un peuple qui s’attache au commerce & à la mer, que pour un peuple qui se contente de cultiver ses terres. Il en faut un plus grand pour celui-ci, que pour un peuple qui vit de ses troupeaux. Il en faut un plus grand pour ce dernier, que pour un peuple qui vit de sa chasse.",
+      "id": "EDL-24.30",
+      "indonesian": "Undang-undang mempunyai kaitan sangat besar dengan cara berbagai bangsa memperoleh penghidupan. Diperlukan kode undang-undang lebih luas untuk bangsa yang melekatkan diri pada perdagangan dan laut, daripada untuk bangsa yang puas membudidayakan tanahnya. Diperlukan kode lebih besar untuk bangsa ini, daripada untuk bangsa yang hidup dari ternaknya. Diperlukan kode lebih besar untuk bangsa terakhir ini, daripada untuk bangsa yang hidup dari perburuannya.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE IX. — Du terrain de l’Amérique.",
+      "french": "CHAPITRE IX. — Du terrain de l’Amérique.",
+      "id": "EDL-24.31",
+      "indonesian": "BAB IX. — Tentang tanah Amerika.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ce qui fait qu’il y a tant de nations sauvages en Amérique, c’est que la terre y produit d’elle-même beaucoup de fruits dont on peut se nourrir. Si les femmes y cultivent autour de la cabane un morceau de terre, le maïs y vient d’abord. La chasse & la pêche achevent de mettre les hommes dans l’abondance, De plus, les animaux qui paissent, comme les bœufs, les buffles, &c. y réussissent mieux que les bêtes carnassieres. Celles-ci ont eu de tout temps l’empire de l’Afrique.",
+      "french": "Ce qui fait qu’il y a tant de nations sauvages en Amérique, c’est que la terre y produit d’elle-même beaucoup de fruits dont on peut se nourrir. Si les femmes y cultivent autour de la cabane un morceau de terre, le maïs y vient d’abord. La chasse & la pêche achevent de mettre les hommes dans l’abondance, De plus, les animaux qui paissent, comme les bœufs, les buffles, &c. y réussissent mieux que les bêtes carnassieres. Celles-ci ont eu de tout temps l’empire de l’Afrique.",
+      "id": "EDL-24.32",
+      "indonesian": "Yang membuat ada begitu banyak bangsa liar di Amerika, ialah bahwa bumi di sana menghasilkan sendiri banyak buah yang dapat dijadikan makanan orang. Jika perempuan di sana membudidayakan di sekitar gubuk sepotong tanah, jagung tumbuh di sana segera. Perburuan dan penangkapan ikan menyelesaikan menempatkan manusia dalam kelimpahan, Lagi pula, binatang yang merumput, seperti sapi, kerbau, dll. berhasil lebih baik di sana daripada binatang pemakan daging. Binatang terakhir ini telah memiliki di semua masa kekaisaran Afrika.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Je crois qu’on n’auroit point tous ces avantages en Europe, si l’on y laissoit la terre inculte ; il n’y viendroit guere que des forêts, des chênes & autres arbres stériles.",
+      "french": "Je crois qu’on n’auroit point tous ces avantages en Europe, si l’on y laissoit la terre inculte ; il n’y viendroit guere que des forêts, des chênes & autres arbres stériles.",
+      "id": "EDL-24.33",
+      "indonesian": "Saya kira orang tidak akan mempunyai semua keuntungan ini di Eropa, jika orang meninggalkan bumi tidak dibudidayakan di sana; di sana hampir hanya akan tumbuh hutan, pohon ek dan pohon mandul lain.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE X. — Du nombre des hommes dans le rapport avec la maniere dont ils se procurent la subsistance.",
+      "french": "CHAPITRE X. — Du nombre des hommes dans le rapport avec la maniere dont ils se procurent la subsistance.",
+      "id": "EDL-24.34",
+      "indonesian": "BAB X. — Tentang jumlah manusia dalam kaitan dengan cara mereka memperoleh penghidupan.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Quand les nations ne cultivent pas les terres, voici dans quelle proportion le nombre des hommes s’y trouve. Comme le produit d’un terrain inculte est au produit d’un terrain cultivé ; de même le nombre des sauvages dans un pays, est au nombre des laboureurs dans un autre : & quand le peuple qui cultive les terres, cultive aussi les arts, cela suit des proportions qui demanderoient bien des détails.",
+      "french": "Quand les nations ne cultivent pas les terres, voici dans quelle proportion le nombre des hommes s’y trouve. Comme le produit d’un terrain inculte est au produit d’un terrain cultivé ; de même le nombre des sauvages dans un pays, est au nombre des laboureurs dans un autre : & quand le peuple qui cultive les terres, cultive aussi les arts, cela suit des proportions qui demanderoient bien des détails.",
+      "id": "EDL-24.35",
+      "indonesian": "Ketika bangsa tidak membudidayakan tanah, inilah dalam perbandingan apa jumlah manusia ditemukan di sana. Sebagaimana hasil tanah tidak dibudidayakan terhadap hasil tanah dibudidayakan; demikian jumlah orang liar di suatu negeri, terhadap jumlah petani di negeri lain: dan ketika bangsa yang membudidayakan tanah, juga membudidayakan seni, itu mengikuti perbandingan yang akan menuntut banyak perincian.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ils ne peuvent guere former une grande nation. S’ils sont pasteurs, ils ont besoin d’un grand pays, pour qu’ils puissent subsister en certain nombre : s’ils sont chasseurs, ils sont encore en plus petit nombre ; & forment, pour vivre, une plus petite nation.",
+      "french": "Ils ne peuvent guere former une grande nation. S’ils sont pasteurs, ils ont besoin d’un grand pays, pour qu’ils puissent subsister en certain nombre : s’ils sont chasseurs, ils sont encore en plus petit nombre ; & forment, pour vivre, une plus petite nation.",
+      "id": "EDL-24.36",
+      "indonesian": "Mereka hampir tidak dapat membentuk bangsa besar. Jika mereka penggembala, mereka membutuhkan negeri besar, agar mereka dapat bertahan dalam jumlah tertentu: jika mereka pemburu, mereka masih dalam jumlah lebih kecil; dan membentuk, untuk hidup, bangsa lebih kecil.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Leur pays est ordinairement plein de forêts ; & comme les hommes n’y ont point donné de cours aux eaux, il est rempli de marécages, où chaque troupe se cantonne & forme une petite nation.",
+      "french": "Leur pays est ordinairement plein de forêts ; & comme les hommes n’y ont point donné de cours aux eaux, il est rempli de marécages, où chaque troupe se cantonne & forme une petite nation.",
+      "id": "EDL-24.37",
+      "indonesian": "Negeri mereka biasanya penuh hutan; dan karena manusia tidak memberi aliran kepada air di sana, ia penuh rawa, tempat setiap kelompok menempatkan diri dan membentuk bangsa kecil.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XI. — Des peuple sauvages, & des peuples barbares.",
+      "french": "CHAPITRE XI. — Des peuple sauvages, & des peuples barbares.",
+      "id": "EDL-24.38",
+      "indonesian": "BAB XI. — Tentang bangsa liar, dan bangsa barbar.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Il y a cette différence entre les peuples sauvages & les peuples barbares, que les premiers sont de petites nations dispersées, qui, par quelques raisons particulieres, ne peuvent pas se réunir ; au lieu que les barbares sont ordinairement de petites nations qui se peuvent réunir. Les premiers sont ordinairement des peuples chasseurs ; les seconds, des peuples pasteurs. Cela se voit bien dans le nord de l’Asie. Les peuples de la Sibérie ne sauroient vivre en corps, parce qu’ils ne pourroient se nourrir ; les Tartares peuvent vivre en corps pendant quelque temps, parce que leurs troupeaux peuvent être rassemblés pendant quelque temps. Toutes les hordes peuvent donc se réunir ; & cela se fait lorsqu’un chef en a soumis beaucoup d’autres, après quoi, il faut qu’elles fassent de deux choses l’une, qu’elles se séparent, ou qu’elles aillent faire quelque grande conquête dans quelque empire du midi.",
+      "french": "Il y a cette différence entre les peuples sauvages & les peuples barbares, que les premiers sont de petites nations dispersées, qui, par quelques raisons particulieres, ne peuvent pas se réunir ; au lieu que les barbares sont ordinairement de petites nations qui se peuvent réunir. Les premiers sont ordinairement des peuples chasseurs ; les seconds, des peuples pasteurs. Cela se voit bien dans le nord de l’Asie. Les peuples de la Sibérie ne sauroient vivre en corps, parce qu’ils ne pourroient se nourrir ; les Tartares peuvent vivre en corps pendant quelque temps, parce que leurs troupeaux peuvent être rassemblés pendant quelque temps. Toutes les hordes peuvent donc se réunir ; & cela se fait lorsqu’un chef en a soumis beaucoup d’autres, après quoi, il faut qu’elles fassent de deux choses l’une, qu’elles se séparent, ou qu’elles aillent faire quelque grande conquête dans quelque empire du midi.",
+      "id": "EDL-24.39",
+      "indonesian": "Ada perbedaan ini antara bangsa liar dan bangsa barbar, bahwa bangsa pertama adalah bangsa kecil tersebar, yang, karena alasan khusus tertentu, tidak dapat bersatu; sedangkan orang barbar biasanya bangsa kecil yang dapat bersatu. Bangsa pertama biasanya bangsa pemburu; bangsa kedua, bangsa penggembala. Itu terlihat benar di utara Asia. Bangsa Siberia tidak dapat hidup sebagai tubuh, karena mereka tidak dapat memberi makan diri; orang Tartar dapat hidup sebagai tubuh selama beberapa waktu, karena ternak mereka dapat dikumpulkan selama beberapa waktu. Jadi semua gerombolan dapat bersatu; dan itu terjadi ketika kepala telah menundukkan banyak gerombolan lain, sesudah itu, mereka harus melakukan salah satu dari dua hal, berpisah, atau pergi membuat penaklukan besar di kekaisaran selatan tertentu.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XII. — Du droit des gens chez les peuples qui ne cultivent point les terres.",
+      "french": "CHAPITRE XII. — Du droit des gens chez les peuples qui ne cultivent point les terres.",
+      "id": "EDL-24.40",
+      "indonesian": "BAB XII. — Tentang hukum bangsa-bangsa pada bangsa yang tidak membudidayakan tanah.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ces peuples ne vivant pas dans un terrain limité & circonscrit, auront entr’eux bien des sujets de querelle ; ils se disputeront la terre inculte, comme parmi nous les citoyens se disputent les héritages. Ainsi ils trouveront de fréquentes occasions de guerre pour leurs chasses, pour leurs pêches, pour la nourriture de leurs bestiaux, pour l’enlévement de leurs esclaves ; & n’ayant point de territoire, ils auront autant de choses à régler par le droit des gens, qu’ils en auront peu à décider par le droit civil.",
+      "french": "Ces peuples ne vivant pas dans un terrain limité & circonscrit, auront entr’eux bien des sujets de querelle ; ils se disputeront la terre inculte, comme parmi nous les citoyens se disputent les héritages. Ainsi ils trouveront de fréquentes occasions de guerre pour leurs chasses, pour leurs pêches, pour la nourriture de leurs bestiaux, pour l’enlévement de leurs esclaves ; & n’ayant point de territoire, ils auront autant de choses à régler par le droit des gens, qu’ils en auront peu à décider par le droit civil.",
+      "id": "EDL-24.41",
+      "indonesian": "Bangsa ini yang tidak hidup dalam tanah terbatas dan terlingkungi, akan mempunyai di antara mereka banyak pokok pertengkaran; mereka akan mempersengketakan tanah tidak dibudidayakan, sebagaimana di kalangan kita warga mempersengketakan warisan. Jadi mereka akan menemukan kesempatan perang yang sering untuk perburuan mereka, untuk penangkapan ikan mereka, untuk makanan ternak mereka, untuk penculikan budak mereka; dan karena tidak mempunyai wilayah, mereka akan mempunyai sebanyak hal yang harus diatur hukum bangsa-bangsa, seperti sedikit hal yang harus diputuskan hukum sipil.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Des lois civiles chez les peuples qui ne cultivent point les terres.",
+      "french": "CHAPITRE XIII. — Des lois civiles chez les peuples qui ne cultivent point les terres.",
+      "id": "EDL-24.42",
+      "indonesian": "BAB XIII. — Tentang hukum sipil pada bangsa yang tidak membudidayakan tanah.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "C’est le partage des terres qui grossit principalement le code civil. Chez les nations où l’on n’aura pas fait ce partage, il y aura très-peu de lois civiles.",
+      "french": "C’est le partage des terres qui grossit principalement le code civil. Chez les nations où l’on n’aura pas fait ce partage, il y aura très-peu de lois civiles.",
+      "id": "EDL-24.43",
+      "indonesian": "Pembagian tanah-lah yang terutama memperbesar kode sipil. Pada bangsa tempat pembagian ini tidak akan dilakukan orang, akan ada sangat sedikit hukum sipil.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "On peut appeller les institutions de ces peuples, des mœurs plutôt que des lois.",
+      "french": "On peut appeller les institutions de ces peuples, des mœurs plutôt que des lois.",
+      "id": "EDL-24.44",
+      "indonesian": "Orang dapat menyebut lembaga bangsa ini, adat daripada undang-undang.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Chez de pareilles nations, les vieillards, qui se souviennent des choses passées, ont une grande autorité ; on n’y peut être distingué par les biens, mais par la main & par les conseils.",
+      "french": "Chez de pareilles nations, les vieillards, qui se souviennent des choses passées, ont une grande autorité ; on n’y peut être distingué par les biens, mais par la main & par les conseils.",
+      "id": "EDL-24.45",
+      "indonesian": "Pada bangsa semacam itu, orang tua, yang mengingat hal masa lalu, mempunyai otoritas besar; orang di sana tidak dapat dibedakan oleh harta, tetapi oleh tangan dan oleh nasihat.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ces peuples errent & se dispersent dans les pâturages ou dans les forêts. Le mariage n’y sera pas aussi assuré que parmi nous, où il est fixé par la demeure, & où la femme tient à une maison ; ils peuvent donc plus aisément changer de femmes, en avoir plusieurs, & quelquefois se mêler indifféremment comme les bêtes.",
+      "french": "Ces peuples errent & se dispersent dans les pâturages ou dans les forêts. Le mariage n’y sera pas aussi assuré que parmi nous, où il est fixé par la demeure, & où la femme tient à une maison ; ils peuvent donc plus aisément changer de femmes, en avoir plusieurs, & quelquefois se mêler indifféremment comme les bêtes.",
+      "id": "EDL-24.46",
+      "indonesian": "Bangsa ini mengembara dan menyebar di padang rumput atau di hutan. Perkawinan di sana tidak akan seaman di kalangan kita, tempat ia ditetapkan tempat tinggal, dan tempat perempuan melekat pada rumah; jadi mereka dapat lebih mudah berganti perempuan, mempunyai beberapa perempuan, dan kadang bercampur tanpa membedakan seperti binatang.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les peuples pasteurs ne peuvent se séparer de leurs troupeaux qui sont leur subsistance ; ils ne sauroient non plus se séparer de leurs femmes qui en ont soin. Tout cela doit donc marcher ensemble ; d’autant plus que vivant ordinairement dans de grandes plaines, où il y a peu de lieux forts d’assiette, leurs femmes, leurs enfans, leurs troupeaux deviendroient la proie de leurs ennemis.",
+      "french": "Les peuples pasteurs ne peuvent se séparer de leurs troupeaux qui sont leur subsistance ; ils ne sauroient non plus se séparer de leurs femmes qui en ont soin. Tout cela doit donc marcher ensemble ; d’autant plus que vivant ordinairement dans de grandes plaines, où il y a peu de lieux forts d’assiette, leurs femmes, leurs enfans, leurs troupeaux deviendroient la proie de leurs ennemis.",
+      "id": "EDL-24.47",
+      "indonesian": "Bangsa penggembala tidak dapat berpisah dari ternak mereka yang adalah penghidupan mereka; mereka juga tidak dapat berpisah dari istri mereka yang merawat ternak. Semua itu jadi harus berjalan bersama; terlebih karena hidup biasanya di dataran besar, tempat ada sedikit tempat kuat letaknya, istri mereka, anak mereka, ternak mereka akan menjadi mangsa musuh mereka.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Leurs lois régleront le partage du butin ; & auront, comme nos lois saliques, une attention particuliere sur les vols.",
+      "french": "Leurs lois régleront le partage du butin ; & auront, comme nos lois saliques, une attention particuliere sur les vols.",
+      "id": "EDL-24.48",
+      "indonesian": "Undang-undang mereka akan mengatur pembagian rampasan; dan akan mempunyai, seperti undang-undang Salik kita, perhatian khusus terhadap pencurian.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XIV. — De l’état politique des peuples qui ne cultivent point les terres.",
+      "french": "CHAPITRE XIV. — De l’état politique des peuples qui ne cultivent point les terres.",
+      "id": "EDL-24.49",
+      "indonesian": "BAB XIV. — Tentang keadaan politik bangsa yang tidak membudidayakan tanah.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Ces peuples jouissent d’une grande liberté : car, comme ils ne cultivent point les terres, ils n’y sont point attachés ; ils sont errans, vagabonds ; & si un chef vouloit leur ôter leur liberté, ils l’iroient d’abord chercher chez un autre, ou se retireroient dans les bois pour y vivre avec leur famille. Chez ces peuples, la liberté de l’homme est si grande, qu’elle entraîne nécessairement la liberté du citoyen.",
+      "french": "Ces peuples jouissent d’une grande liberté : car, comme ils ne cultivent point les terres, ils n’y sont point attachés ; ils sont errans, vagabonds ; & si un chef vouloit leur ôter leur liberté, ils l’iroient d’abord chercher chez un autre, ou se retireroient dans les bois pour y vivre avec leur famille. Chez ces peuples, la liberté de l’homme est si grande, qu’elle entraîne nécessairement la liberté du citoyen.",
+      "id": "EDL-24.50",
+      "indonesian": "Bangsa ini menikmati kebebasan besar: karena, karena mereka tidak membudidayakan tanah, mereka tidak melekat padanya; mereka mengembara, berkeliaran; dan jika kepala ingin mencabut kebebasan mereka, mereka akan segera pergi mencarinya pada kepala lain, atau mengundurkan diri ke hutan untuk hidup di sana bersama keluarga mereka. Pada bangsa ini, kebebasan manusia sedemikian besar, sehingga ia tentu menarik kebebasan warga.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "CHAPITRE XV. — Des peuples qui connoissent l’usage de la monnoie.",
+      "french": "CHAPITRE XV. — Des peuples qui connoissent l’usage de la monnoie.",
+      "id": "EDL-24.51",
+      "indonesian": "BAB XV. — Tentang bangsa yang mengenal penggunaan uang.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Aristipe ayant fait naufrage, nagea & aborda au rivage prochain ; il vit qu’on avoit tracé sur le sable des figures de géométrie : il se sentit ému de joie, jugeant qu’il étoit arrivé chez un peuple Grec, & non pas chez un peuple barbare.",
+      "french": "Aristipe ayant fait naufrage, nagea & aborda au rivage prochain ; il vit qu’on avoit tracé sur le sable des figures de géométrie : il se sentit ému de joie, jugeant qu’il étoit arrivé chez un peuple Grec, & non pas chez un peuple barbare.",
+      "id": "EDL-24.52",
+      "indonesian": "Aristippos yang mengalami karam kapal, berenang dan mendarat di pantai dekat; ia melihat orang telah menggambar di pasir gambar geometri: ia merasa tergerak kegembiraan, menilai ia telah tiba pada bangsa Yunani, dan bukan pada bangsa barbar.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Soyez seul, & arrivez par quelque accident chez un peuple inconnu ; si vous voyez une piece de monnoie, comptez que vous êtes arrivé chez une nation policée.",
+      "french": "Soyez seul, & arrivez par quelque accident chez un peuple inconnu ; si vous voyez une piece de monnoie, comptez que vous êtes arrivé chez une nation policée.",
+      "id": "EDL-24.53",
+      "indonesian": "Sendirilah, dan tibalah karena kecelakaan tertentu pada bangsa tidak dikenal; jika Anda melihat sepotong uang, hitunglah Anda telah tiba pada bangsa beradab.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "La culture des terres demande l’usage de la monnoie. Cette culture suppose beaucoup d’arts & de connoissances ; & l’on voit toujours marcher d’un pas égal les arts, les connoissances & les besoins. Tout cela conduit à l’établissement d’un signe de valeurs.",
+      "french": "La culture des terres demande l’usage de la monnoie. Cette culture suppose beaucoup d’arts & de connoissances ; & l’on voit toujours marcher d’un pas égal les arts, les connoissances & les besoins. Tout cela conduit à l’établissement d’un signe de valeurs.",
+      "id": "EDL-24.54",
+      "indonesian": "Pembudidayaan tanah menuntut penggunaan uang. Pembudidayaan ini mengandaikan banyak seni dan pengetahuan; dan orang selalu melihat berjalan dengan langkah setara seni, pengetahuan dan kebutuhan. Semua itu membawa kepada penetapan tanda nilai.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    },
+    {
+      "english": "Les torrens & les incendies nous ont fait découvrir que les terres contenoient des métaux. Quand ils en ont été une fois séparés, il a été aisé de les employer. Note: C’est ainsi que Diodore nous dit que des bergers trouverent l’or des Pyrénées.",
+      "french": "Les torrens & les incendies nous ont fait découvrir que les terres contenoient des métaux. Quand ils en ont été une fois séparés, il a été aisé de les employer. Note: C’est ainsi que Diodore nous dit que des bergers trouverent l’or des Pyrénées.",
+      "id": "EDL-24.55",
+      "indonesian": "Arus deras dan kebakaran telah membuat kita menemukan bahwa tanah mengandung logam. Ketika logam sekali telah dipisahkan darinya, mudah menggunakannya. Catatan: Demikian Diodoros mengatakan kepada kita bahwa penggembala menemukan emas Pirene.",
+      "section": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-24.01",
+    "last_paragraph_id": "EDL-24.55",
+    "sections": [
+      "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)"
+    ]
+  },
+  "reflection_questions": [
+    "Apakah harta membuat orang memilih ketertiban di atas kebebasan, dan kapan sebaliknya?",
+    "Hukum baru apa yang lahir ketika mata pencaharian masyarakat berubah?",
+    "Bagaimana uang mengubah bentuk ketidakadilan dan kekuasaan?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-24",
+  "sort_order": 24,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2 (Montesquieu Esprit des Lois 1777 Garnier 2.djvu), Livre XVIII",
+    "url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L18/C1"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2 (Montesquieu Esprit des Lois 1777 Garnier 2.djvu), Livre XVIII",
+  "source_url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L18/C1",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Paruh pertama Buku XVIII memindahkan sebab alami dari iklim ke tanah dan cara memperoleh penghidupan. Tanah subur dikatakan melahirkan ketergantungan karena petani sibuk dan takut penjarahan, dataran mudah ditundukkan yang terkuat, sedangkan pegunungan dan pulau memelihara kebebasan; kemandulan menjadikan manusia rajin dan berani. Namun Montesquieu juga membalik arah sebab: negeri dibudidayakan sebanding kebebasannya, bukan kesuburannya, dan karya manusia — pengairan Mesir, Belanda, provinsi Tiongkok — menuntut pemerintahan moderat. Dari sana ia menyusun tangga cara hidup: pemburu, penggembala, petani, pedagang, masing-masing membutuhkan kode hukum yang makin luas, dan pembagian tanah memperbesar hukum sipil. Bab-bab tentang bangsa yang tidak membudidayakan tanah dan tentang uang menunjukkan bagaimana harta yang dapat ditimbun mengubah ketidakadilan dan kekuasaan. Istilah liar dan barbar serta klaim watak dari tanah harus dibaca sebagai bahasa zamannya; pertanyaan kelembagaannya — bagaimana mata pencaharian dan milik membentuk hukum — tetap tajam.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "La bonté des terres d’un pays y établit naturellement la dépendance",
+        "explanation": "Kalimat pembuka menyatakan tanah baik melahirkan ketergantungan: petani yang menjadi bagian utama rakyat terlalu sibuk urusannya dan pedesaan yang kaya takut penjarahan serta tentara. Mekanismenya bukan kesuburan itu sendiri, melainkan harta yang harus dilindungi dan waktu yang habis untuk urusan pribadi. Itu sebabnya pemerintahan satu orang lebih sering di negeri subur. Klaim ini terlalu umum sebagai kaidah, tetapi mekanismenya dapat diuji: apakah pemilik harta kecil lebih memilih ketertiban daripada kebebasan, dan dalam keadaan apa sebaliknya?"
+      },
+      {
+        "arabic_phrase": "Les pays ne sont pas cultivés en raison de leur fertilité, mais en raison de leur liberté",
+        "explanation": "Bab III membalik determinisme tanah: pembudidayaan mengikuti kebebasan, sehingga padang pasir ditemukan di bagian bumi paling subur dan bangsa besar di tanah yang tampaknya menolak segalanya. Contoh Sardinia yang dirusak Kartago dan negeri yang tidak pulih dari kehancuran Tartar menunjukkan penindasan dan invasi, bukan tanah, yang mengosongkan negeri. Frasa ini adalah koreksi penting terhadap bab-bab sebelumnya dan menunjukkan Montesquieu tidak selalu determinis: lembaga politik dapat mengalahkan pemberian alam."
+      },
+      {
+        "arabic_phrase": "Les peuples des îles sont plus portés à la liberté que les peuples du continent",
+        "explanation": "Bab V berargumen pulau kecil membatasi penindasan karena sebagian rakyat tidak dapat digunakan menindas bagian lain, laut memisahkan dari kekaisaran besar, dan penakluk dihentikan laut. Catatan pengarang sendiri mengakui Jepang menyimpang karena kebesaran dan perhambaannya, pengakuan bahwa ukuran mengubah akibat. Argumen ini dapat dibaca sebagai teori penghalang dan skala: geografi mempengaruhi biaya penindasan dan penaklukan. Ia tidak membuktikan penduduk pulau secara alami lebih cinta kebebasan."
+      },
+      {
+        "arabic_phrase": "Les lois ont un très-grand rapport avec la façon dont les divers peuples se procurent la subsistance",
+        "explanation": "Bab VIII adalah poros paruh pertama buku: kode hukum makin luas dari pemburu ke penggembala, petani, lalu bangsa perdagangan dan laut. Hukum tumbuh bersama kerumitan hubungan yang harus diatur — milik, kontrak, utang, warisan. Gagasan ini menggeser penjelasan dari watak bangsa ke struktur mata pencaharian. Ia juga menyiapkan bab uang: tanda kekayaan yang dapat ditimbun menciptakan ketidakadilan kelicikan yang menuntut hukum sipil baik. Pembaca dapat menguji tangga ini pada masyarakat masa kini yang mata pencahariannya campuran."
+      },
+      {
+        "arabic_phrase": "C’est le partage des terres qui grossit principalement le code civil",
+        "explanation": "Bab XIII menyatakan pembagian tanah terutama memperbesar kode sipil; tanpa pembagian itu hukum sipil sangat sedikit dan lembaga bangsa lebih layak disebut adat. Milik tanah yang tetap menciptakan warisan, batas, utang, dan sengketa yang harus diatur. Sebaliknya bangsa penggembala mengatur pembagian rampasan dan pencurian. Frasa ini menunjukkan hukum bukan sekadar perintah penguasa, melainkan jawaban atas bentuk milik dan cara hidup. Ia juga menjelaskan mengapa reformasi tanah selalu mengguncang hukum yang lebih luas."
+      },
+      {
+        "arabic_phrase": "si vous voyez une piece de monnoie, comptez que vous êtes arrivé chez une nation policée",
+        "explanation": "Bab XV memakai anekdot Aristippos dan gambar geometri untuk menyatakan uang tanda bangsa beradab: pembudidayaan tanah menuntut uang, dan seni, pengetahuan, serta kebutuhan berjalan seiring. Uang adalah tanda nilai yang memungkinkan pertukaran rumit. Tetapi bab berikutnya dalam unit lanjutan menunjukkan sisi gelapnya: tanda yang serupa mudah disembunyikan dan ditimbun untuk merusak orang lain. Jadi uang dalam Montesquieu sekaligus tanda peradaban dan sumber ketidakadilan baru yang menuntut hukum."
+      }
+    ],
+    "benefits": [
+      "Membedakan mekanisme harta dan ketakutan penjarahan dari klaim kesuburan melahirkan ketergantungan.",
+      "Melihat kebebasan sebagai sebab pembudidayaan, bukan hanya akibat tanah.",
+      "Memahami pulau dan pegunungan sebagai penghalang yang menaikkan biaya penindasan.",
+      "Mengaitkan luas kode hukum dengan cara bangsa memperoleh penghidupan.",
+      "Memahami pembagian tanah sebagai penggerak hukum sipil dan warisan.",
+      "Menilai uang sebagai tanda nilai sekaligus sumber ketidakadilan kelicikan.",
+      "Mengritik istilah liar dan barbar sebagai bahasa abad ke-18."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, paruh pertama Buku XVIII melatih cara berpikir kelembagaan: mulai dari cara orang mencari makan dan bentuk miliknya, lalu tanyakan hukum apa yang dibutuhkan dan kekuasaan apa yang dimungkinkan. Petakan satu komunitas masa kini — petani, nelayan, pedagang, pekerja digital — dan periksa sengketa khasnya serta aturan yang lahir darinya. Uji juga klaim tanah subur melahirkan ketergantungan pada contoh lawan: negeri subur yang bebas dan negeri mandul yang despotik. Dengan begitu geografi diperlakukan sebagai keadaan yang mempengaruhi biaya dan pilihan, bukan takdir."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah membaca tanah subur dan mandul sebagai penentu watak bangsa; Montesquieu sendiri menyatakan pembudidayaan mengikuti kebebasan. Kekeliruan kedua ialah menerima istilah liar dan barbar sebagai golongan ilmiah; itu bahasa abad ke-18 untuk bangsa pemburu dan penggembala. Kekeliruan ketiga ialah menganggap tangga pemburu sampai pedagang sebagai tahapan kemajuan yang wajib dilalui semua masyarakat. Kekeliruan keempat ialah memuji uang hanya sebagai tanda peradaban; bab lanjutan menunjukkan uang juga memungkinkan penimbunan dan perusakan.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XVIII (edisi Garnier, Londres, 1777, tome 2), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), Pemberitahuan Pengarang tentang kebajikan politik"
+    ]
+  },
+  "title_id": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)",
+  "title_original": "De l'esprit des lois — Livre XVIII. Des Lois dans le rapport qu’elles ont avec la nature du terrain (Chapitres I–XV)",
+  "toc_label": "Unit 24 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab I–XV)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XVIII Bab I–XV, paruh pertama dari total 31 bab diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 2 (halaman djvu 171–187, tercetak hlm. 139–155): 55 blok (judul buku/bab dan paragraf), 2577 kata Prancis terkirim = kata sumber termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan dan aparat halaman/kepala halaman dibuang; huruf s panjang (ſ) pada sebagian halaman dinormalkan menjadi s, ejaan abad ke-18 lain dipertahankan (esclavage, connoissance, monnoie, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (1992 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Judul Bab XI tercetak Des peuple sauvages (tunggal) dipertahankan apa adanya. Kolasi visual penuh terhadap faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: Les pays ne sont pas cultivés en raison de leur fertilité, mais en raison de leur liberté: Substring persis Bab III; koreksi terhadap determinisme tanah. [terverifikasi]; Judul Bab XI tercetak Des peuple sauvages: Bentuk peuple tunggal dipertahankan dari transkripsi Garnier; tabel isi memakai peuples, kolasi faksimile cek terbuka. [cek terbuka]; Kutipan Aristoteles tentang Sardinia, Bab III: Catatan pengarang sendiri ragu antara Aristoteles dan penulis de mirabilibus; nisbat cek terbuka. [cek terbuka]"
+  ]
+}

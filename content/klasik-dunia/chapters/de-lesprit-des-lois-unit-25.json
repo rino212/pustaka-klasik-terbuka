@@ -1,0 +1,954 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI): 76 blok Prancis/Indonesia sejajar 1:1 (EDL-25.01–EDL-25.76); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-25-done",
+  "glossary": [
+    {
+      "definition": "monnoie = uang; lois civiles = undang-undang perdata; peuples = bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "monnoie = uang; lois civiles = undang-undang perdata; peuple = rakyat.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "monnoie = uang.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "monnoie = uang; lois politiques = undang-undang politik; peuples = bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "monnoie = uang; chasse = perburuan; troupeaux = ternak; richesses = kekayaan.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "monnoie = uang; peuples = bangsa-bangsa.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "superstition = takhayul; chapitre = bab.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "héritier = ahli waris; enfans = anak-anak; peuple = rakyat; seigneur = tuan tanah.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "sauvages = bangsa liar; superstition = takhayul; despotisme = despotisme; préjugés = prasangka.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "tartares = orang Tartar; servitude = perhambaan; liberté = kebebasan; chapitre = bab.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "tartares = orang Tartar; esclavage = perbudakan; pasteurs = penggembala; peuple = rakyat.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "esclavage civil = perbudakan sipil; maître = tuan; troupeaux = ternak; enfans = anak-anak.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "nation = bangsa; effet = akibat; guerre = perang.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "tartares = orang Tartar; liberté = kebebasan; état = negara; peuples = bangsa-bangsa.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "tartares = orang Tartar; plaines = dataran; circonstances = keadaan; chapitre = bab.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "tartares = orang Tartar; droit des gens = hukum bangsa-bangsa; chapitre = bab.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "tartares = orang Tartar; conquérans = penakluk.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "droit des gens = hukum bangsa-bangsa; coutumes = adat; peuples = bangsa-bangsa.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "tartares = orang Tartar; loi = undang-undang; chapitre = bab.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "tartares = orang Tartar; héritier = ahli waris; pere = ayah; état = negara.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "peuple = rakyat; loi = undang-undang; coutume = adat; terres = tanah.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "peuples germains = bangsa Jermanik; loi = undang-undang; chapitre = bab.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "loi salique = undang-undang Salia; peuple = rakyat; terres = tanah.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "terre salique = tanah Salik; loi salique = undang-undang Salia; enfans = anak-anak.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "francs = orang Franka; terres = tanah.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "terre salique = tanah Salik.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "terrain = tanah; barbares = bangsa barbar; lois = undang-undang; codes = kodeks.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "terres = tanah; effet = akibat.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "terre salique = tanah Salik; conquête = penaklukan; francs = orang Franka; terres = tanah.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "fille = anak perempuan; conquête = penaklukan; troupeaux = ternak; francs = orang Franka.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "loi salique = undang-undang Salia; enfans = anak-anak; formules = formula.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "famille = keluarga; loi salique = undang-undang Salia; objet = sasaran.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "alleus = alleu/tanah bebas; loi salique = undang-undang Salia.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "terre salique = tanah Salik; enfans = anak-anak; pere = ayah; mere = ibu.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "succession = pewarisan; enfans = anak-anak.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "avantages = keuntungan; succession = pewarisan; femmes = perempuan; enfans = anak-anak.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "francs = orang Franka; enfans = anak-anak; pere = ayah; mere = ibu.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "famille = keluarga; avantages = keuntungan; or = emas; loi salique = undang-undang Salia.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "alleus = alleu/tanah bebas; loi salique = undang-undang Salia; francs = orang Franka; succession = pewarisan.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "terre salique = tanah Salik; loi salique = undang-undang Salia; succession = pewarisan; enfans = anak-anak.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "terre salique = tanah Salik; loi salique = undang-undang Salia; hérédité = warisan; femmes = perempuan.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "alleus = alleu/tanah bebas; loi salique = undang-undang Salia; francs = orang Franka.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "fille = anak perempuan; barbares = bangsa barbar; hérédité = warisan; pere = ayah.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "loi salique = undang-undang Salia; formules = formula.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "formule = formula; fille = anak perempuan; petit-fils = cucu laki-laki.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "loi salique = undang-undang Salia; succession = pewarisan; femmes = perempuan; biens = harta.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "alleus = alleu/tanah bebas; conquête = penaklukan; loi salique = undang-undang Salia; francs = orang Franka.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "barbares = bangsa barbar; loi salique = undang-undang Salia; wisigoths = orang Wisigoth; bourguignons = orang Burgundia.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "loi salique = undang-undang Salia; francs = orang Franka; bourguignons = orang Burgundia; monarchie = monarki.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "chevelure = rambut; francs = orang Franka; chapitre = bab.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "famille = keluarga; luxe = kemewahan; chevelure = rambut; peuples germains = bangsa Jermanik.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "mariages = perkawinan; francs = orang Franka; chapitre = bab.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "barbares = bangsa barbar; mariages = perkawinan; femmes = perempuan; terres = tanah.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "mariages = perkawinan; femmes = perempuan.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "mariages = perkawinan; nation = bangsa.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "mœurs = adat; conquête = penaklukan.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "majorité = kedewasaan; francs = orang Franka; chapitre = bab.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "famille = keluarga; barbares = bangsa barbar; droit des gens = hukum bangsa-bangsa; droit civil = hukum perdata.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "majorité = kedewasaan; vertu = kebajikan; roi = raja.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "majorité = kedewasaan; bourguignons = orang Burgundia; pere = ayah; loi = undang-undang.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "capitulaires = kapitularia; francs = orang Franka.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "chapitre = bab.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; famille = keluarga; majorité = kedewasaan; conquête = penaklukan.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "francs = orang Franka; roi = raja; nation = bangsa; esprit = jiwa/semangat.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "adoption = adopsi; chapitre = bab.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "hommes = manusia/laki-laki; enfans = anak-anak; coutume = adat; roi = raja.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "francs = orang Franka; esprit = jiwa/semangat; chapitre = bab.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "famille = keluarga; francs = orang Franka; enfans = anak-anak; pere = ayah.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "assemblées = perkumpulan; francs = orang Franka; nation = bangsa; chapitre = bab.",
+      "term": "Blok 70"
+    },
+    {
+      "definition": "francs = orang Franka; liberté = kebebasan; justice = keadilan; roi = raja.",
+      "term": "Blok 71"
+    },
+    {
+      "definition": "conquête = penaklukan; capitulaires = kapitularia; peuple = rakyat; nation = bangsa.",
+      "term": "Blok 72"
+    },
+    {
+      "definition": "conquête = penaklukan; crimes = kejahatan.",
+      "term": "Blok 73"
+    },
+    {
+      "definition": "clergé = rohaniwan; chapitre = bab.",
+      "term": "Blok 74"
+    },
+    {
+      "definition": "barbares = bangsa barbar; superstition = takhayul; peuple = rakyat; religion = agama.",
+      "term": "Blok 75"
+    },
+    {
+      "definition": "assemblées = perkumpulan; évêques = uskup; biens = harta; constitution = konstitusi.",
+      "term": "Blok 76"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-25",
+  "id_number": 25,
+  "intro": "Unit 25 memuat paruh kedua Buku XVIII, Bab XVI–XXXI dari total 31 bab: hukum pada bangsa tanpa uang, kekuatan takhayul, kebebasan orang Arab dan perhambaan orang Tartar, lalu kajian panjang undang-undang Salik dan tanah Salik, rambut panjang, perkawinan, kedewasaan, adopsi, semangat haus darah, perkumpulan, dan otoritas rohaniwan raja Franka dinasti pertama. Klaim tentang bangsa Tartar, Arab, dan Jerman adalah gambaran abad ke-18 yang harus dibaca kritis; kajian Salik menunjukkan bagaimana hukum sipil tentang tanah rumah dapat membentuk hukum politik pewarisan mahkota. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)",
+  "lessons_for_youth": [
+    "Membaca teks undang-undang utuh sebelum menyimpulkan siapa yang dikecualikan.",
+    "Tidak membaca lembaga kemudian mundur ke teks yang lebih tua.",
+    "Memetakan harta yang mudah diubah menjadi kekuasaan politik.",
+    "Melihat legitimasi sakral sebagai sumber despotisme.",
+    "Memahami aturan waris rumah tangga yang membentuk konstitusi.",
+    "Menilai lembaga dari insentif kekerasan yang diciptakannya.",
+    "Mengritik gambaran watak bangsa Tartar, Arab, dan Jerman."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)",
+  "number": 25,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-25",
+  "paragraphs": [
+    {
+      "english": "CHAPITRE XVI. — Des lois civiles, chez les peuples qui ne connoissent point l’usage de la monnoie.",
+      "french": "CHAPITRE XVI. — Des lois civiles, chez les peuples qui ne connoissent point l’usage de la monnoie.",
+      "id": "EDL-25.01",
+      "indonesian": "BAB XVI. — Tentang hukum sipil, pada bangsa yang tidak mengenal penggunaan uang.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Quand un peuple n’a pas l’usage de la monnoie, on ne connoît guere chez lui que les injustices qui viennent de la violence ; & les gens foibles, en s’unissant, se défendent contre la violence. Il n’y a guere là que des arrangemens politiques. Mais chez un peuple ou la monnoie est établie, on est sujet aux injustices qui viennent de la ruse ; & ces injustices peuvent être exercées de mille façons. On y est donc forcé d’avoir de bonnes lois civiles ; elles naissent avec les nouveaux moyens & les diverses manieres d’être méchant.",
+      "french": "Quand un peuple n’a pas l’usage de la monnoie, on ne connoît guere chez lui que les injustices qui viennent de la violence ; & les gens foibles, en s’unissant, se défendent contre la violence. Il n’y a guere là que des arrangemens politiques. Mais chez un peuple ou la monnoie est établie, on est sujet aux injustices qui viennent de la ruse ; & ces injustices peuvent être exercées de mille façons. On y est donc forcé d’avoir de bonnes lois civiles ; elles naissent avec les nouveaux moyens & les diverses manieres d’être méchant.",
+      "id": "EDL-25.02",
+      "indonesian": "Ketika bangsa tidak mempunyai penggunaan uang, orang hampir hanya mengenal padanya ketidakadilan yang berasal dari kekerasan; dan orang lemah, dengan bersatu, membela diri melawan kekerasan. Hampir hanya ada di sana pengaturan politik. Tetapi pada bangsa tempat uang ditetapkan, orang tunduk ketidakadilan yang berasal dari kelicikan; dan ketidakadilan ini dapat dijalankan dengan seribu cara. Jadi orang di sana terpaksa mempunyai hukum sipil baik; hukum itu lahir bersama sarana baru dan berbagai cara menjadi jahat.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Dans les pays où il n’y a point de monnoie, le ravisseur n’enleve que des choses ; & les choses ne se ressemblent jamais. Dans les pays où il y a de la monnoie, le ravisseur enleve des signes ; & les signes se ressemblent toujours. Dans les premiers pays, rien ne peut être caché, parce que le ravisseur porte toujours avec lui des preuves de sa conviction : cela n’est pas de même dans les autres.",
+      "french": "Dans les pays où il n’y a point de monnoie, le ravisseur n’enleve que des choses ; & les choses ne se ressemblent jamais. Dans les pays où il y a de la monnoie, le ravisseur enleve des signes ; & les signes se ressemblent toujours. Dans les premiers pays, rien ne peut être caché, parce que le ravisseur porte toujours avec lui des preuves de sa conviction : cela n’est pas de même dans les autres.",
+      "id": "EDL-25.03",
+      "indonesian": "Di negeri tempat tidak ada uang, perampas hanya mengambil benda; dan benda tidak pernah menyerupai satu sama lain. Di negeri tempat ada uang, perampas mengambil tanda; dan tanda selalu menyerupai satu sama lain. Di negeri pertama, tidak ada yang dapat disembunyikan, karena perampas selalu membawa bersamanya bukti keyakinannya: itu tidak sama di negeri lain.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XVII. — Des lois politiques, chez les peuples qui n’ont point l’usage de la monnoie.",
+      "french": "CHAPITRE XVII. — Des lois politiques, chez les peuples qui n’ont point l’usage de la monnoie.",
+      "id": "EDL-25.04",
+      "indonesian": "BAB XVII. — Tentang undang-undang politik, pada bangsa yang tidak mempunyai penggunaan uang.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Ce qui assure le plus la liberté des peuples qui ne cultivent point les terres, c’est que la monnoie leur est inconnue. Les fruits de la chasse, de la pêche, ou des troupeaux, ne peuvent s’assembler en assez grande quantité, ni se garder assez, pour qu’un homme se trouve en état de corrompre tous les autres : au lieu que, lorsque l’on a des signes de richesses, on peut faire un amas de ces signes, & les distribuer à qui l’on veut.",
+      "french": "Ce qui assure le plus la liberté des peuples qui ne cultivent point les terres, c’est que la monnoie leur est inconnue. Les fruits de la chasse, de la pêche, ou des troupeaux, ne peuvent s’assembler en assez grande quantité, ni se garder assez, pour qu’un homme se trouve en état de corrompre tous les autres : au lieu que, lorsque l’on a des signes de richesses, on peut faire un amas de ces signes, & les distribuer à qui l’on veut.",
+      "id": "EDL-25.05",
+      "indonesian": "Yang paling menjamin kebebasan bangsa yang tidak membudidayakan tanah, ialah bahwa uang tidak dikenal mereka. Buah perburuan, penangkapan ikan, atau ternak, tidak dapat dikumpulkan dalam jumlah cukup besar, maupun disimpan cukup, sehingga seseorang menemukan diri dalam keadaan merusak semua orang lain: sedangkan, ketika orang mempunyai tanda kekayaan, orang dapat membuat timbunan tanda ini, dan membagikannya kepada siapa yang dikehendaki.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Chez les peuples qui n’ont point de monnoie, chacun a peu de besoins, & les satisfait aisément & également. L’égalité est donc forcée ; aussi leurs chefs ne sont-ils point despotiques.",
+      "french": "Chez les peuples qui n’ont point de monnoie, chacun a peu de besoins, & les satisfait aisément & également. L’égalité est donc forcée ; aussi leurs chefs ne sont-ils point despotiques.",
+      "id": "EDL-25.06",
+      "indonesian": "Pada bangsa yang tidak mempunyai uang, setiap orang mempunyai sedikit kebutuhan, dan memenuhinya dengan mudah dan setara. Jadi kesetaraan dipaksakan; juga kepala mereka tidak despotik.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XVIII. — Force de la superstition.",
+      "french": "CHAPITRE XVIII. — Force de la superstition.",
+      "id": "EDL-25.07",
+      "indonesian": "BAB XVIII. — Kekuatan takhayul.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Si ce que les relations nous disent est vrai, la constitution d’un peuple de la Louisianne, nommé les Natchés, déroge à ceci. Leur chef dispose des biens de tous ses sujets, & les fait travailler à sa fantaisie ; ils ne peuvent lui refuser leur tête ; il est comme le grand-seigneur. Lorsque l’héritier présomptif vient à naître, on lui donne tous les enfans à la mamelle, pour le servir pendant sa vie. Vous diriez que c’est le grand Sésostris. Ce chef est traité dans sa cabane avec les cérémonies qu’on feroit à un empereur du Japon ou de la Chine. Note: Lettres édif. vingtieme recueil.",
+      "french": "Si ce que les relations nous disent est vrai, la constitution d’un peuple de la Louisianne, nommé les Natchés, déroge à ceci. Leur chef dispose des biens de tous ses sujets, & les fait travailler à sa fantaisie ; ils ne peuvent lui refuser leur tête ; il est comme le grand-seigneur. Lorsque l’héritier présomptif vient à naître, on lui donne tous les enfans à la mamelle, pour le servir pendant sa vie. Vous diriez que c’est le grand Sésostris. Ce chef est traité dans sa cabane avec les cérémonies qu’on feroit à un empereur du Japon ou de la Chine. Note: Lettres édif. vingtieme recueil.",
+      "id": "EDL-25.08",
+      "indonesian": "Jika apa yang dikatakan laporan kepada kita benar, konstitusi bangsa Louisiana, bernama Natchez, menyimpang dari hal ini. Kepala mereka mengatur harta semua rakyatnya, dan membuat mereka bekerja menurut kehendaknya; mereka tidak dapat menolak kepalanya kepadanya; ia seperti tuan besar. Ketika pewaris yang diduga lahir, orang memberi kepadanya semua anak yang menyusu, untuk melayaninya selama hidupnya. Anda akan mengatakan itu Sesostris besar. Kepala ini diperlakukan dalam gubuknya dengan upacara yang akan dilakukan orang kepada kaisar Jepang atau Tiongkok. Catatan: Lettres édif. kumpulan kedua puluh.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Les préjugés de la superstition sont supérieurs à tous les autres préjugés, & ses raisons à toutes les autres raisons. Ainsi, quoique les peuples sauvages ne connoissent point naturellement le despotisme, ce peuple-ci le connoît. Ils adorent le soleil : & si leur chef n’avoit pas imaginé qu’il étoit le frere du soleil, ils n’auroient trouvé en lui qu’un misérable comme eux.",
+      "french": "Les préjugés de la superstition sont supérieurs à tous les autres préjugés, & ses raisons à toutes les autres raisons. Ainsi, quoique les peuples sauvages ne connoissent point naturellement le despotisme, ce peuple-ci le connoît. Ils adorent le soleil : & si leur chef n’avoit pas imaginé qu’il étoit le frere du soleil, ils n’auroient trouvé en lui qu’un misérable comme eux.",
+      "id": "EDL-25.09",
+      "indonesian": "Prasangka takhayul lebih tinggi daripada semua prasangka lain, dan alasannya daripada semua alasan lain. Jadi, walaupun bangsa liar tidak mengenal secara alami despotisme, bangsa ini mengenalnya. Mereka menyembah matahari: dan jika kepala mereka tidak membayangkan ia adalah saudara matahari, mereka hanya akan menemukan padanya orang sengsara seperti mereka.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XIX. — De la liberté des Arabes, & de la servitude des Tartares.",
+      "french": "CHAPITRE XIX. — De la liberté des Arabes, & de la servitude des Tartares.",
+      "id": "EDL-25.10",
+      "indonesian": "BAB XIX. — Tentang kebebasan orang Arab, dan perhambaan orang Tartar.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Les Arabes & les Tartares sont des peuples pasteurs. Les Arabes se trouvent dans les cas généraux dont nous avons parlé, & sont libres ; au lieu que les Tartares (peuple le plus singulier de la terre) se trouvent dans l’esclavage politique. J’ai déjà donné quelques raisons de ce dernier fait : en voici de nouvelles. Notes: Lorsqu’on proclame un kan, tout le peuple s’écrie : Que sa parole lui serve de glaive.; Liv. XVII. chap. V.",
+      "french": "Les Arabes & les Tartares sont des peuples pasteurs. Les Arabes se trouvent dans les cas généraux dont nous avons parlé, & sont libres ; au lieu que les Tartares (peuple le plus singulier de la terre) se trouvent dans l’esclavage politique. J’ai déjà donné quelques raisons de ce dernier fait : en voici de nouvelles. Notes: Lorsqu’on proclame un kan, tout le peuple s’écrie : Que sa parole lui serve de glaive.; Liv. XVII. chap. V.",
+      "id": "EDL-25.11",
+      "indonesian": "Orang Arab dan orang Tartar adalah bangsa penggembala. Orang Arab berada dalam keadaan umum yang telah kita bicarakan, dan bebas; sedangkan orang Tartar (bangsa paling khas di bumi) berada dalam perbudakan politik. Saya telah memberi beberapa alasan fakta terakhir ini: berikut alasan baru. Catatan: Ketika orang memproklamasikan khan, seluruh bangsa berseru: Semoga perkataannya berguna baginya sebagai pedang.; Buku XVII. bab V.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Ils n’ont point de villes, ils n’ont point de forêts, ils ont peu de marais ; leurs rivieres sont presque toujours glacées, ils habitent une immense plaine, ils ont des pâturages & des troupeaux, & par conséquent des biens : mais ils n’ont aucune espece de retraite ni de défense. Si-tôt qu’un kan est vaincu, on lui coupe la tête ; on traite de la même maniere ses enfans ; & tous ses sujets appartiennent au vainqueur. On ne les condamne pas à un esclavage civil ; ils seroient à charge à une nation simple, qui n’a point de terres à cultiver, & n’a besoin d’aucun service domestique. Ils augmentent donc la nation. Mais au lieu de l’esclavage civil, on conçoit que l’esclavage politique a dû s’introduire. Note: Ainsi il ne faut pas être étonné si Mirivéis, s’étant rendu maître d’Ispahan, fit tuer tous les princes du sang.",
+      "french": "Ils n’ont point de villes, ils n’ont point de forêts, ils ont peu de marais ; leurs rivieres sont presque toujours glacées, ils habitent une immense plaine, ils ont des pâturages & des troupeaux, & par conséquent des biens : mais ils n’ont aucune espece de retraite ni de défense. Si-tôt qu’un kan est vaincu, on lui coupe la tête ; on traite de la même maniere ses enfans ; & tous ses sujets appartiennent au vainqueur. On ne les condamne pas à un esclavage civil ; ils seroient à charge à une nation simple, qui n’a point de terres à cultiver, & n’a besoin d’aucun service domestique. Ils augmentent donc la nation. Mais au lieu de l’esclavage civil, on conçoit que l’esclavage politique a dû s’introduire. Note: Ainsi il ne faut pas être étonné si Mirivéis, s’étant rendu maître d’Ispahan, fit tuer tous les princes du sang.",
+      "id": "EDL-25.12",
+      "indonesian": "Mereka tidak mempunyai kota, mereka tidak mempunyai hutan, mereka mempunyai sedikit rawa; sungai mereka hampir selalu membeku, mereka menghuni dataran sangat luas, mereka mempunyai padang rumput dan ternak, dan karena itu harta: tetapi mereka tidak mempunyai macam tempat perlindungan maupun pertahanan apa pun. Segera setelah khan dikalahkan, orang memotong kepalanya; orang memperlakukan dengan cara sama anaknya; dan semua rakyatnya milik pemenang. Orang tidak menghukum mereka perbudakan sipil; mereka akan menjadi beban bangsa sederhana, yang tidak mempunyai tanah untuk dibudidayakan, dan tidak membutuhkan pelayanan domestik apa pun. Jadi mereka menambah bangsa. Tetapi menggantikan perbudakan sipil, orang memahami perbudakan politik harus masuk. Catatan: Jadi tidak perlu heran jika Mirivéis, yang telah menjadikan diri tuan Isfahan, membuat semua pangeran darah dibunuh.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "En effet, dans un pays où les diverses hordes se font continuellement la guerre & se conquierent sans cesse les unes les autres ; dans un pays où, par la mort du chef, le corps politique de chaque horde vaincue est toujours détruit, la nation en général ne peut guere être libre : car il n’y en a pas une seule partie qui ne doive avoir été un très-grand nombre de fois subjuguée.",
+      "french": "En effet, dans un pays où les diverses hordes se font continuellement la guerre & se conquierent sans cesse les unes les autres ; dans un pays où, par la mort du chef, le corps politique de chaque horde vaincue est toujours détruit, la nation en général ne peut guere être libre : car il n’y en a pas une seule partie qui ne doive avoir été un très-grand nombre de fois subjuguée.",
+      "id": "EDL-25.13",
+      "indonesian": "Memang, di negeri tempat berbagai gerombolan terus-menerus berperang dan tanpa henti menaklukkan satu sama lain; di negeri tempat, oleh kematian kepala, tubuh politik setiap gerombolan yang dikalahkan selalu dihancurkan, bangsa secara umum hampir tidak dapat bebas: karena tidak ada satu bagian pun yang tidak harus telah ditundukkan sejumlah sangat besar kali.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Les peuples vaincus peuvent conserver quelque liberté, lorsque, par la force de leur situation, ils sont en état de faire des traités après leur défaite. Mais les Tartares toujours sans défense, vaincus une fois, n’ont jamais pu faire des conditions.",
+      "french": "Les peuples vaincus peuvent conserver quelque liberté, lorsque, par la force de leur situation, ils sont en état de faire des traités après leur défaite. Mais les Tartares toujours sans défense, vaincus une fois, n’ont jamais pu faire des conditions.",
+      "id": "EDL-25.14",
+      "indonesian": "Bangsa yang dikalahkan dapat memelihara kebebasan tertentu, ketika, oleh kekuatan letak mereka, mereka berada dalam keadaan membuat perjanjian sesudah kekalahan mereka. Tetapi orang Tartar yang selalu tanpa pertahanan, sekali dikalahkan, tidak pernah dapat membuat syarat.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "J’ai dit, au chapitre II, que les habitans des plaines cultivées n’étoient guere libres : des circonstances font que les Tartares, habitant une terre inculte, sont dans le même cas.",
+      "french": "J’ai dit, au chapitre II, que les habitans des plaines cultivées n’étoient guere libres : des circonstances font que les Tartares, habitant une terre inculte, sont dans le même cas.",
+      "id": "EDL-25.15",
+      "indonesian": "Saya telah mengatakan, pada bab II, bahwa penduduk dataran yang dibudidayakan hampir tidak bebas: keadaan membuat orang Tartar, yang menghuni tanah tidak dibudidayakan, berada dalam keadaan sama.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XX. — Du droit des gens des Tartares.",
+      "french": "CHAPITRE XX. — Du droit des gens des Tartares.",
+      "id": "EDL-25.16",
+      "indonesian": "BAB XX. — Tentang hukum bangsa-bangsa orang Tartar.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Les Tartares paroissent entr’eux doux & humains ; & ils sont des conquérans très-cruels : ils passent au fil de l’épée les habitans des villes qu’ils prennent ; ils croient leur faire grace lorsqu’ils les vendent ou les distribuent à leurs soldats. Ils ont détruit l’Asie depuis les Indes jusqu’à la Méditerranée ; tout le pays qui forme l’orient de la Perse en est resté désert.",
+      "french": "Les Tartares paroissent entr’eux doux & humains ; & ils sont des conquérans très-cruels : ils passent au fil de l’épée les habitans des villes qu’ils prennent ; ils croient leur faire grace lorsqu’ils les vendent ou les distribuent à leurs soldats. Ils ont détruit l’Asie depuis les Indes jusqu’à la Méditerranée ; tout le pays qui forme l’orient de la Perse en est resté désert.",
+      "id": "EDL-25.17",
+      "indonesian": "Orang Tartar tampak di antara mereka lembut dan manusiawi; dan mereka adalah penakluk sangat kejam: mereka melewatkan pada mata pedang penduduk kota yang mereka ambil; mereka percaya memberi mereka anugerah ketika menjual mereka atau membagikan mereka kepada prajurit mereka. Mereka telah menghancurkan Asia dari India sampai Mediterania; seluruh negeri yang membentuk timur Persia tetap kosong karenanya.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Voici ce qui me paroît avoir produit un pareil droit des gens. Ces peuples n’avoient point de villes ; toutes leurs guerres se faisoient avec promptitude & avec impétuosité. Quand ils espéroient de vaincre, ils combattoient ; ils augmentoient l’armée des plus forts, quand ils ne l’espéroient pas. Avec de pareilles coutumes, ils trouvoient qu’il étoit contre leur droit des gens, qu’une ville qui ne pouvoit leur résister les arrêtât. Ils ne regardoient pas les villes comme une assemblée d’habitans, mais comme des lieux propres à se soustraire à leur puissance. Ils n’avoient aucun art pour les assiéger, & ils s’exposoient beaucoup en les assiégeant ; ils vengeoient par le sang tout celui qu’ils venoient de répandre.",
+      "french": "Voici ce qui me paroît avoir produit un pareil droit des gens. Ces peuples n’avoient point de villes ; toutes leurs guerres se faisoient avec promptitude & avec impétuosité. Quand ils espéroient de vaincre, ils combattoient ; ils augmentoient l’armée des plus forts, quand ils ne l’espéroient pas. Avec de pareilles coutumes, ils trouvoient qu’il étoit contre leur droit des gens, qu’une ville qui ne pouvoit leur résister les arrêtât. Ils ne regardoient pas les villes comme une assemblée d’habitans, mais comme des lieux propres à se soustraire à leur puissance. Ils n’avoient aucun art pour les assiéger, & ils s’exposoient beaucoup en les assiégeant ; ils vengeoient par le sang tout celui qu’ils venoient de répandre.",
+      "id": "EDL-25.18",
+      "indonesian": "Inilah yang tampaknya bagi saya telah menghasilkan hukum bangsa-bangsa semacam itu. Bangsa ini tidak mempunyai kota; semua perang mereka dilakukan dengan kecepatan dan dengan keberingasan. Ketika mereka berharap menang, mereka bertempur; mereka menambah tentara yang terkuat, ketika mereka tidak berharap menang. Dengan adat semacam itu, mereka menemukan bahwa bertentangan dengan hukum bangsa-bangsa mereka, bahwa kota yang tidak dapat melawan mereka menghentikan mereka. Mereka tidak memandang kota sebagai perkumpulan penduduk, tetapi sebagai tempat cocok untuk menarik diri dari kekuasaan mereka. Mereka tidak mempunyai seni apa pun mengepung kota, dan mereka sangat membahayakan diri mengepungnya; mereka membalas dengan darah semua darah yang baru mereka tumpahkan.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXI. — Loi civile des Tartares.",
+      "french": "CHAPITRE XXI. — Loi civile des Tartares.",
+      "id": "EDL-25.19",
+      "indonesian": "BAB XXI. — Hukum sipil orang Tartar.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Le pere du Halde dit, que chez les Tartares, c’est toujours le dernier des mâles qui est l’héritier : par la raison qu’à mesure que les aînés sont en état de mener la vie pastorale, ils sortent de la maison avec une certaine quantité de bétail que le pere leur donne, & vont former une nouvelle habitation. Le dernier des mâles, qui reste dans la maison avec son pere, est donc son héritier naturel.",
+      "french": "Le pere du Halde dit, que chez les Tartares, c’est toujours le dernier des mâles qui est l’héritier : par la raison qu’à mesure que les aînés sont en état de mener la vie pastorale, ils sortent de la maison avec une certaine quantité de bétail que le pere leur donne, & vont former une nouvelle habitation. Le dernier des mâles, qui reste dans la maison avec son pere, est donc son héritier naturel.",
+      "id": "EDL-25.20",
+      "indonesian": "Pater du Halde mengatakan, bahwa pada orang Tartar, selalu laki-laki terakhir yang adalah pewaris: karena alasan sebanding anak sulung berada dalam keadaan menjalani hidup penggembala, mereka keluar rumah dengan sejumlah tertentu ternak yang diberikan ayah kepada mereka, dan pergi membentuk tempat tinggal baru. Laki-laki terakhir, yang tinggal di rumah bersama ayahnya, jadi pewaris alaminya.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "J’ai ouï dire qu’une pareille coutume étoit observée dans quelques petits districts d’Angleterre : & on la trouve encore en Bretagne, dans le duché de Rohan, où elle a lieu pour les rotures. C’est sans doute une loi pastorale venue de quelque petit peuple Breton, ou portée par quelque peuple Germain. On sait, par César & Tacite, que ces derniers cultivoient peu les terres.",
+      "french": "J’ai ouï dire qu’une pareille coutume étoit observée dans quelques petits districts d’Angleterre : & on la trouve encore en Bretagne, dans le duché de Rohan, où elle a lieu pour les rotures. C’est sans doute une loi pastorale venue de quelque petit peuple Breton, ou portée par quelque peuple Germain. On sait, par César & Tacite, que ces derniers cultivoient peu les terres.",
+      "id": "EDL-25.21",
+      "indonesian": "Saya telah mendengar dikatakan adat semacam itu diamati di beberapa distrik kecil Inggris: dan orang menemukannya masih di Bretagne, di kadipaten Rohan, tempat ia berlaku untuk tanah rakyat biasa. Itu tentu undang-undang penggembala yang berasal dari bangsa Breton kecil tertentu, atau dibawa bangsa Jerman tertentu. Diketahui, oleh Caesar dan Tacitus, bahwa bangsa terakhir ini sedikit membudidayakan tanah.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXII. — D’une loi civile des peuples Germains.",
+      "french": "CHAPITRE XXII. — D’une loi civile des peuples Germains.",
+      "id": "EDL-25.22",
+      "indonesian": "BAB XXII. — Tentang hukum sipil bangsa Jerman.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "J’expliquerai ici comment ce texte particulier de la loi salique que l’on appelle ordinairement la loi salique, tient aux institutions d’un peuple qui ne cultivoit point les terres, ou du moins qui les cultivoit peu.",
+      "french": "J’expliquerai ici comment ce texte particulier de la loi salique que l’on appelle ordinairement la loi salique, tient aux institutions d’un peuple qui ne cultivoit point les terres, ou du moins qui les cultivoit peu.",
+      "id": "EDL-25.23",
+      "indonesian": "Saya akan menjelaskan di sini bagaimana teks khusus undang-undang Salik yang biasanya disebut undang-undang Salik, berkaitan dengan lembaga bangsa yang tidak membudidayakan tanah, atau setidaknya yang sedikit membudidayakannya.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "La loi salique veut que, lorsqu’un homme laisse des enfans, les mâles succedent à la terre salique au préjudice des filles. Note: Tit. 62.",
+      "french": "La loi salique veut que, lorsqu’un homme laisse des enfans, les mâles succedent à la terre salique au préjudice des filles. Note: Tit. 62.",
+      "id": "EDL-25.24",
+      "indonesian": "Undang-undang Salik menghendaki bahwa, ketika seseorang meninggalkan anak, laki-laki mewarisi tanah Salik dengan merugikan anak perempuan. Catatan: Tit. 62.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Pour savoir ce que c’étoit que les terres saliques, il faut chercher ce que c’étoit que les propriétés ou l’usage des terres chez les Francs, avant qu’ils fussent sortis de la Germanie.",
+      "french": "Pour savoir ce que c’étoit que les terres saliques, il faut chercher ce que c’étoit que les propriétés ou l’usage des terres chez les Francs, avant qu’ils fussent sortis de la Germanie.",
+      "id": "EDL-25.25",
+      "indonesian": "Untuk mengetahui apa tanah Salik itu, harus dicari apa milik atau penggunaan tanah pada orang Franka, sebelum mereka keluar dari Germania.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "M. Echard a très bien prouvé que le mot salique vient du mot sala, qui signifie maison ; & qu’ainsi la terre salique étoit la terre de la maison. J’irai plus loin ; & j’examinerai ce que c’étoit que la maison, & la terre de la maison, chez les Germains.",
+      "french": "M. Echard a très bien prouvé que le mot salique vient du mot sala, qui signifie maison ; & qu’ainsi la terre salique étoit la terre de la maison. J’irai plus loin ; & j’examinerai ce que c’étoit que la maison, & la terre de la maison, chez les Germains.",
+      "id": "EDL-25.26",
+      "indonesian": "Tuan Echard telah membuktikan sangat baik bahwa kata salique berasal dari kata sala, yang berarti rumah; dan bahwa jadi tanah Salik adalah tanah rumah. Saya akan pergi lebih jauh; dan saya akan memeriksa apa rumah itu, dan tanah rumah, pada orang Jerman.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "« Ils n’habitent point de villes, dit Tacite, & ils ne peuvent souffrir que leurs maisons se touchent les unes les autres ; chacun laisse autour de sa maison un petit terrain ou espace, qui est clos & fermé ». Tacite parloit exactement. Car plusieurs lois des codes barbares ont des dispositions différentes contre ceux qui renversoient cette enceinte, & ceux qui pénétroient dans la maison même. Notes: Nullas Germanorum populis urbes habitari sotis notum est, ne pati quidem inter se junctas sedes ; colunt discreti, ut nemus placuit. Vicos locant, non in nostrum morem connexis & cohærentibus ædificiis : suam quisque domum spatio circumdat. De morib. Germ.; La loi des Allemands, ch. X ; & la loi des Bavarois, tit. 10. §. 1 & 2.",
+      "french": "« Ils n’habitent point de villes, dit Tacite, & ils ne peuvent souffrir que leurs maisons se touchent les unes les autres ; chacun laisse autour de sa maison un petit terrain ou espace, qui est clos & fermé ». Tacite parloit exactement. Car plusieurs lois des codes barbares ont des dispositions différentes contre ceux qui renversoient cette enceinte, & ceux qui pénétroient dans la maison même. Notes: Nullas Germanorum populis urbes habitari sotis notum est, ne pati quidem inter se junctas sedes ; colunt discreti, ut nemus placuit. Vicos locant, non in nostrum morem connexis & cohærentibus ædificiis : suam quisque domum spatio circumdat. De morib. Germ.; La loi des Allemands, ch. X ; & la loi des Bavarois, tit. 10. §. 1 & 2.",
+      "id": "EDL-25.27",
+      "indonesian": "«Mereka tidak menghuni kota, kata Tacitus, dan mereka tidak dapat menanggung rumah mereka bersentuhan satu sama lain; setiap orang meninggalkan di sekitar rumahnya tanah kecil atau ruang, yang tertutup dan terkurung». Tacitus berbicara tepat. Karena beberapa undang-undang kode barbar mempunyai ketentuan berbeda melawan mereka yang merobohkan pagar ini, dan mereka yang menembus ke dalam rumah sendiri. Catatan: Nullas Germanorum populis urbes habitari sotis notum est, ne pati quidem inter se junctas sedes; colunt discreti, ut nemus placuit. Vicos locant, non in nostrum morem connexis & cohærentibus ædificiis: suam quisque domum spatio circumdat. De morib. Germ.; Undang-undang orang Aleman, bab X; dan undang-undang orang Bavaria, tit. 10. §. 1 dan 2.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Nous savons, par Tacite & César, que les terres que les Germains cultivoient ne leur étoient données que pour un an ; après quoi elles redevenoient publiques. Ils n’avoient de patrimoine que la maison, & un morceau de terre dans l’enceinte autour de la maison. C’est ce patrimoine particulier qui appartenoit aux mâles. En effet, pourquoi auroit-il appartenu aux filles ? Elles passoient dans une autre maison. Note: Cette enceinte s’appelle curtis dans les chartres.",
+      "french": "Nous savons, par Tacite & César, que les terres que les Germains cultivoient ne leur étoient données que pour un an ; après quoi elles redevenoient publiques. Ils n’avoient de patrimoine que la maison, & un morceau de terre dans l’enceinte autour de la maison. C’est ce patrimoine particulier qui appartenoit aux mâles. En effet, pourquoi auroit-il appartenu aux filles ? Elles passoient dans une autre maison. Note: Cette enceinte s’appelle curtis dans les chartres.",
+      "id": "EDL-25.28",
+      "indonesian": "Kita mengetahui, oleh Tacitus dan Caesar, bahwa tanah yang dibudidayakan orang Jerman hanya diberikan kepada mereka untuk satu tahun; sesudah itu tanah itu menjadi umum kembali. Mereka tidak mempunyai warisan selain rumah, dan sepotong tanah dalam pagar di sekitar rumah. Warisan khusus inilah yang milik laki-laki. Memang, mengapa ia akan milik anak perempuan? Mereka pindah ke rumah lain. Catatan: Pagar ini disebut curtis dalam piagam.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "La terre salique étoit donc cette enceinte qui dépendait de la maison du Germain ; c’étoit la seule propriété qu’il eût. Les Francs, après la conquête, acquirent de nouvelles propriétés, & on continua à les appeler des terres saliques.",
+      "french": "La terre salique étoit donc cette enceinte qui dépendait de la maison du Germain ; c’étoit la seule propriété qu’il eût. Les Francs, après la conquête, acquirent de nouvelles propriétés, & on continua à les appeler des terres saliques.",
+      "id": "EDL-25.29",
+      "indonesian": "Jadi tanah Salik adalah pagar yang bergantung rumah orang Jerman ini; itu satu-satunya milik yang dimilikinya. Orang Franka, sesudah penaklukan, memperoleh milik baru, dan orang terus menyebutnya tanah Salik.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Lorsque les Francs vivoient dans la Germaine, leurs biens étoient des esclaves, des troupeaux, des chevaux, des armes, etc. La maison & la petite portion de terre qui y étoit jointe, étoient naturellement données aux enfans mâles qui devoient y habiter. Mais lorsqu’après la conquête, les Francs eurent acquis de grandes terres, on trouva dur que les filles & leurs enfans ne pussent y avoir de part. Il s’introduisit un usage, qui permettoit au pere de rappeler sa fille & les enfans de sa fille. On fit taire la loi ; & il falloit bien que ces sortes de rappels fussent communs, puisqu’on en fit des formules. Note: Voyez Marculfe, liv. II. form. 10 & 12 ; l’appendice de Marculfe, form. 49 ; & les formules anciennes, appellées de Sirmond, form. 22.",
+      "french": "Lorsque les Francs vivoient dans la Germaine, leurs biens étoient des esclaves, des troupeaux, des chevaux, des armes, etc. La maison & la petite portion de terre qui y étoit jointe, étoient naturellement données aux enfans mâles qui devoient y habiter. Mais lorsqu’après la conquête, les Francs eurent acquis de grandes terres, on trouva dur que les filles & leurs enfans ne pussent y avoir de part. Il s’introduisit un usage, qui permettoit au pere de rappeler sa fille & les enfans de sa fille. On fit taire la loi ; & il falloit bien que ces sortes de rappels fussent communs, puisqu’on en fit des formules. Note: Voyez Marculfe, liv. II. form. 10 & 12 ; l’appendice de Marculfe, form. 49 ; & les formules anciennes, appellées de Sirmond, form. 22.",
+      "id": "EDL-25.30",
+      "indonesian": "Ketika orang Franka hidup di Germania, harta mereka adalah budak, ternak, kuda, senjata, dll. Rumah dan bagian kecil tanah yang bergabung padanya, secara alami diberikan kepada anak laki-laki yang harus menghuninya. Tetapi ketika sesudah penaklukan, orang Franka telah memperoleh tanah besar, orang menemukan keras bahwa anak perempuan dan anak mereka tidak dapat mempunyai bagian di sana. Masuk kebiasaan, yang mengizinkan ayah memanggil kembali anak perempuannya dan anak anak perempuannya. Orang membuat undang-undang diam; dan pemanggilan kembali semacam ini tentu umum, karena orang membuat formulanya. Catatan: Lihat Marculfe, buku II. form. 10 dan 12; lampiran Marculfe, form. 49; dan formula kuno, disebut Sirmond, form. 22.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Parmi toutes ces formules, j’en trouve une singuliere. Un aïeul rappelle ses petits-enfans pour succéder avec ses fils & avec ses filles. Que devenoit donc la loi salique ? Il falloit que, dans ces temps-là même, elle ne fût plus observée ; ou que l’usage continuel de rappeller les filles eût fait regarder leur capacité de succéder comme le cas le plus ordinaire. Note: Form. 55, dans le recueil de Lindembroch.",
+      "french": "Parmi toutes ces formules, j’en trouve une singuliere. Un aïeul rappelle ses petits-enfans pour succéder avec ses fils & avec ses filles. Que devenoit donc la loi salique ? Il falloit que, dans ces temps-là même, elle ne fût plus observée ; ou que l’usage continuel de rappeller les filles eût fait regarder leur capacité de succéder comme le cas le plus ordinaire. Note: Form. 55, dans le recueil de Lindembroch.",
+      "id": "EDL-25.31",
+      "indonesian": "Di antara semua formula ini, saya menemukan formula khas. Kakek memanggil kembali cucunya untuk mewarisi bersama anak laki-laki dan anak perempuannya. Jadi apa yang terjadi dengan undang-undang Salik? Tentu, pada masa itu sendiri, ia tidak lagi diamati; atau kebiasaan terus-menerus memanggil kembali anak perempuan telah membuat orang memandang kemampuan mereka mewarisi sebagai keadaan paling biasa. Catatan: Form. 55, dalam kumpulan Lindembroch.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "La loi salique n’ayant point pour objet une certaine préférence d’un sexe sur un autre, elle avoit encore moins celui d’une perpétuité de famille, de nom, ou de transmission de terre : tout cela n’entroit point dans la tête des Germains. C’étoit une loi purement économique, qui donnoit la maison, & la terre dépendante de la maison, aux mâles qui devoient l’habiter, & à qui par conséquent elle convenoit le mieux.",
+      "french": "La loi salique n’ayant point pour objet une certaine préférence d’un sexe sur un autre, elle avoit encore moins celui d’une perpétuité de famille, de nom, ou de transmission de terre : tout cela n’entroit point dans la tête des Germains. C’étoit une loi purement économique, qui donnoit la maison, & la terre dépendante de la maison, aux mâles qui devoient l’habiter, & à qui par conséquent elle convenoit le mieux.",
+      "id": "EDL-25.32",
+      "indonesian": "Undang-undang Salik yang tidak mempunyai sasaran pengutamaan tertentu satu jenis kelamin atas jenis kelamin lain, terlebih lagi tidak mempunyai sasaran keabadian keluarga, nama, atau pemindahan tanah: semua itu tidak masuk kepala orang Jerman. Itu undang-undang murni ekonomis, yang memberi rumah, dan tanah yang bergantung rumah, kepada laki-laki yang harus menghuninya, dan yang karena itu paling cocok baginya.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Il n’y a qu’à transcrire ici le titre des alleus de la loi salique, ce texte si fameux, dont tant de gens ont parlé, & que si peu de gens ont lu.",
+      "french": "Il n’y a qu’à transcrire ici le titre des alleus de la loi salique, ce texte si fameux, dont tant de gens ont parlé, & que si peu de gens ont lu.",
+      "id": "EDL-25.33",
+      "indonesian": "Hanya perlu menyalin di sini titel alleu undang-undang Salik, teks sedemikian terkenal ini, yang sedemikian banyak orang telah bicarakan, dan yang sedemikian sedikit orang telah baca.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "1.º « Si un homme meurt sans enfans, son pere ou sa mere lui succéderont. 2.º S’il n’a ni pere ni mere, son frere ou sa sœur lui succéderont. 3º. S’il n’a ni frere ni sœur, la sœur de sa mere lui succédera. 4º. Si sa mere n’a point de sœur, la sœur de son pere lui succédera. 5º. Si son pere n’a point de sœur, le plus proche parent par mâle lui succédera. 6º. Aucune portion de la terre salique ne passera aux femelles ; mais elle appartiendra aux mâles, c’est-à-dire que les enfans mâles succéderont à leur pere ». Note: De terrâ verò salicâ in mulierem nulla portis hæreditatis transit, sed hoc virilis sexus acquirit, hoc est filii in ipsâ hæreditate succedunt. Tit. 62. §. 6.",
+      "french": "1.º « Si un homme meurt sans enfans, son pere ou sa mere lui succéderont. 2.º S’il n’a ni pere ni mere, son frere ou sa sœur lui succéderont. 3º. S’il n’a ni frere ni sœur, la sœur de sa mere lui succédera. 4º. Si sa mere n’a point de sœur, la sœur de son pere lui succédera. 5º. Si son pere n’a point de sœur, le plus proche parent par mâle lui succédera. 6º. Aucune portion de la terre salique ne passera aux femelles ; mais elle appartiendra aux mâles, c’est-à-dire que les enfans mâles succéderont à leur pere ». Note: De terrâ verò salicâ in mulierem nulla portis hæreditatis transit, sed hoc virilis sexus acquirit, hoc est filii in ipsâ hæreditate succedunt. Tit. 62. §. 6.",
+      "id": "EDL-25.34",
+      "indonesian": "1.º «Jika seseorang meninggal tanpa anak, ayah atau ibunya akan mewarisinya. 2.º Jika ia tidak mempunyai ayah maupun ibu, saudara laki-laki atau saudara perempuannya akan mewarisinya. 3º. Jika ia tidak mempunyai saudara laki-laki maupun saudara perempuan, saudara perempuan ibunya akan mewarisinya. 4º. Jika ibunya tidak mempunyai saudara perempuan, saudara perempuan ayahnya akan mewarisinya. 5º. Jika ayahnya tidak mempunyai saudara perempuan, kerabat terdekat melalui laki-laki akan mewarisinya. 6º. Tidak ada bagian tanah Salik yang akan pindah kepada perempuan; tetapi ia akan milik laki-laki, yaitu anak laki-laki akan mewarisi ayah mereka». Catatan: De terrâ verò salicâ in mulierem nulla portis hæreditatis transit, sed hoc virilis sexus acquirit, hoc est filii in ipsâ hæreditate succedunt. Tit. 62. §. 6.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Il est clair que les cinq premiers articles concernent la succession de celui qui meurt sans enfans ; & le sixieme, la succession de celui qui a des enfans.",
+      "french": "Il est clair que les cinq premiers articles concernent la succession de celui qui meurt sans enfans ; & le sixieme, la succession de celui qui a des enfans.",
+      "id": "EDL-25.35",
+      "indonesian": "Jelas lima pasal pertama menyangkut pewarisan orang yang meninggal tanpa anak; dan pasal keenam, pewarisan orang yang mempunyai anak.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Lorsqu’un homme mouroit sans enfans, la loi vouloit qu’un des deux sexes n’eût de préférence sur l’autre que dans de certains cas. Dans les deux premiers degrés de succession, les avantages des mâles & des femelles étoient les mêmes ; dans le troisieme & le quatrieme, les femmes avoient la préférence ; & les mâles l’avoient dans le cinquieme.",
+      "french": "Lorsqu’un homme mouroit sans enfans, la loi vouloit qu’un des deux sexes n’eût de préférence sur l’autre que dans de certains cas. Dans les deux premiers degrés de succession, les avantages des mâles & des femelles étoient les mêmes ; dans le troisieme & le quatrieme, les femmes avoient la préférence ; & les mâles l’avoient dans le cinquieme.",
+      "id": "EDL-25.36",
+      "indonesian": "Ketika seseorang meninggal tanpa anak, undang-undang menghendaki salah satu dari kedua jenis kelamin tidak mempunyai pengutamaan atas jenis kelamin lain selain dalam keadaan tertentu. Dalam dua derajat pertama pewarisan, keuntungan laki-laki dan perempuan sama; dalam derajat ketiga dan keempat, perempuan mempunyai pengutamaan; dan laki-laki mempunyainya dalam derajat kelima.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Je trouve les semences de ces bizarreries dans Tacite. « Les enfans des sœurs, dit-il, sont chéris de leur oncle comme de leur propre pere. Il y a des gens qui regardent ce lien comme plus étroit & même plus saint ; ils le préferent, quand ils reçoivent des otages ». C’est pour cela que nos premiers historiens nous parlent tant de l’amour des rois Francs pour leur sœur & pour les enfans de leur sœur. Que si les enfans des sœurs étoient regardés dans la maison comme les enfans même, il étoit naturel que les enfans regardassent leur tante comme leur propre mere. Notes: Sororum filiis idem apud avunculum quam apud patrem honor. Quidam sanctiorem arctioremque hunc nexum sanguinis arbitrantur, & in accipiendis obsidibus magis exigunt, tanquàm ii & animum firmiùs & donum latius teneant. De morib. Germ.; Voyez dans Grégoire de Tours, liv. VIII. ch. XVIII & XX ; liv. IX. ch. XVI & XX, les fureurs de Gontran sur les mêmes traitemens faits à Ingunde sa niece par Leuvigilde : & comme Childebert, son frere, fit la guerre pour la venger.",
+      "french": "Je trouve les semences de ces bizarreries dans Tacite. « Les enfans des sœurs, dit-il, sont chéris de leur oncle comme de leur propre pere. Il y a des gens qui regardent ce lien comme plus étroit & même plus saint ; ils le préferent, quand ils reçoivent des otages ». C’est pour cela que nos premiers historiens nous parlent tant de l’amour des rois Francs pour leur sœur & pour les enfans de leur sœur. Que si les enfans des sœurs étoient regardés dans la maison comme les enfans même, il étoit naturel que les enfans regardassent leur tante comme leur propre mere. Notes: Sororum filiis idem apud avunculum quam apud patrem honor. Quidam sanctiorem arctioremque hunc nexum sanguinis arbitrantur, & in accipiendis obsidibus magis exigunt, tanquàm ii & animum firmiùs & donum latius teneant. De morib. Germ.; Voyez dans Grégoire de Tours, liv. VIII. ch. XVIII & XX ; liv. IX. ch. XVI & XX, les fureurs de Gontran sur les mêmes traitemens faits à Ingunde sa niece par Leuvigilde : & comme Childebert, son frere, fit la guerre pour la venger.",
+      "id": "EDL-25.37",
+      "indonesian": "Saya menemukan benih keanehan ini dalam Tacitus. «Anak saudara perempuan, katanya, disayangi paman mereka seperti ayah mereka sendiri. Ada orang yang memandang ikatan ini lebih erat dan bahkan lebih suci; mereka mengutamakannya, ketika mereka menerima sandera». Itulah sebabnya sejarawan pertama kita sedemikian banyak berbicara kepada kita tentang cinta raja Franka terhadap saudara perempuan mereka dan terhadap anak saudara perempuan mereka. Jika anak saudara perempuan dipandang dalam rumah seperti anak sendiri, wajar anak memandang bibi mereka seperti ibu mereka sendiri. Catatan: Sororum filiis idem apud avunculum quam apud patrem honor. Quidam sanctiorem arctioremque hunc nexum sanguinis arbitrantur, & in accipiendis obsidibus magis exigunt, tanquàm ii & animum firmiùs & donum latius teneant. De morib. Germ.; Lihat dalam Gregorius dari Tours, buku VIII. bab XVIII dan XX; buku IX. bab XVI dan XX, kemarahan Gontran atas perlakuan sama yang dilakukan kepada Ingunde keponakannya oleh Leuvigilde: dan bagaimana Childebert, saudaranya, berperang untuk membalasnya.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "La sœur de la mere étoit préférée à la sœur du pere ; cela s’explique par d’autres textes de la loi salique : Lorsqu’une femme étoit veuve, elle tomboit sous la tutelle des parens de son mari ; la loi préféroit pour cette tutelle les parens par femmes aux parens par mâles. En effet, une femme qui entroit dans une famille, s’unissant avec les personnes de son sexe, elle étoit plus liée avec les parens par femmes, qu’avec les parens par mâle. De plus, quand un homme en avoit tué un autre, & qu’il n’avoit pas de quoi satisfaire à la peine pécuniaire qu’il avoit encourue, la loi lui permettoit de céder ses biens, & les parens devoient suppléer à ce qui manquoit. Après le pere, la mere & le frere, c’étoit la sœur de la mere qui payoit, comme si ce lien avoit quelque chose de plus tendre : or la parente, qui donne les charges, devoit de même donner les avantages. Notes: Loi salique, tit. 47.; Ibid. tit. 61. §. 1.",
+      "french": "La sœur de la mere étoit préférée à la sœur du pere ; cela s’explique par d’autres textes de la loi salique : Lorsqu’une femme étoit veuve, elle tomboit sous la tutelle des parens de son mari ; la loi préféroit pour cette tutelle les parens par femmes aux parens par mâles. En effet, une femme qui entroit dans une famille, s’unissant avec les personnes de son sexe, elle étoit plus liée avec les parens par femmes, qu’avec les parens par mâle. De plus, quand un homme en avoit tué un autre, & qu’il n’avoit pas de quoi satisfaire à la peine pécuniaire qu’il avoit encourue, la loi lui permettoit de céder ses biens, & les parens devoient suppléer à ce qui manquoit. Après le pere, la mere & le frere, c’étoit la sœur de la mere qui payoit, comme si ce lien avoit quelque chose de plus tendre : or la parente, qui donne les charges, devoit de même donner les avantages. Notes: Loi salique, tit. 47.; Ibid. tit. 61. §. 1.",
+      "id": "EDL-25.38",
+      "indonesian": "Saudara perempuan ibu diutamakan daripada saudara perempuan ayah; itu dijelaskan teks lain undang-undang Salik: Ketika perempuan menjadi janda, ia jatuh di bawah perwalian kerabat suaminya; undang-undang mengutamakan untuk perwalian ini kerabat melalui perempuan daripada kerabat melalui laki-laki. Memang, perempuan yang masuk keluarga, dengan bersatu dengan orang jenis kelaminnya, ia lebih terikat dengan kerabat melalui perempuan, daripada dengan kerabat melalui laki-laki. Lagi pula, ketika seseorang telah membunuh orang lain, dan ia tidak mempunyai apa untuk memenuhi hukuman uang yang telah ditanggungnya, undang-undang mengizinkannya menyerahkan hartanya, dan kerabat harus melengkapi apa yang kurang. Sesudah ayah, ibu dan saudara laki-laki, saudara perempuan ibulah yang membayar, seolah ikatan ini mempunyai sesuatu yang lebih lembut: adapun kerabat perempuan, yang memberi beban, harus sama memberi keuntungan. Catatan: Undang-undang Salik, tit. 47.; Ibid. tit. 61. §. 1.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "La loi salique vouloit qu’après la sœur du pere, le plus proche parent par mâle eût la succession : mais s’il étoit parent au-delà du cinquieme degré, il ne succédoit pas. Ainsi une femme au cinquieme degré auroit succédé au préjudice d’un mâle du sixieme : & cela se voit dans la loi des Francs Ripuaires, fidelle interprete de la loi salique dans le titre des alleus, où elle suit pas à pas le même titre de la loi salique. Note: Et deinceps usque ad quintum genuculum qui proximus fuerit in hæreditatem succedat. Tit. 56. § 6.",
+      "french": "La loi salique vouloit qu’après la sœur du pere, le plus proche parent par mâle eût la succession : mais s’il étoit parent au-delà du cinquieme degré, il ne succédoit pas. Ainsi une femme au cinquieme degré auroit succédé au préjudice d’un mâle du sixieme : & cela se voit dans la loi des Francs Ripuaires, fidelle interprete de la loi salique dans le titre des alleus, où elle suit pas à pas le même titre de la loi salique. Note: Et deinceps usque ad quintum genuculum qui proximus fuerit in hæreditatem succedat. Tit. 56. § 6.",
+      "id": "EDL-25.39",
+      "indonesian": "Undang-undang Salik menghendaki sesudah saudara perempuan ayah, kerabat terdekat melalui laki-laki mempunyai pewarisan: tetapi jika ia kerabat melampaui derajat kelima, ia tidak mewarisi. Jadi perempuan pada derajat kelima akan mewarisi dengan merugikan laki-laki derajat keenam: dan itu terlihat dalam undang-undang orang Franka Ripuaria, penafsir setia undang-undang Salik dalam titel alleu, tempat ia mengikuti langkah demi langkah titel sama undang-undang Salik. Catatan: Et deinceps usque ad quintum genuculum qui proximus fuerit in hæreditatem succedat. Tit. 56. § 6.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Si le pere laissoit des enfans, la loi salique vouloit que les filles fussent exclues de la succession à la terre salique, & qu’elle appartînt aux enfans mâles.",
+      "french": "Si le pere laissoit des enfans, la loi salique vouloit que les filles fussent exclues de la succession à la terre salique, & qu’elle appartînt aux enfans mâles.",
+      "id": "EDL-25.40",
+      "indonesian": "Jika ayah meninggalkan anak, undang-undang Salik menghendaki anak perempuan dikecualikan dari pewarisan tanah Salik, dan tanah itu milik anak laki-laki.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Il me sera aisé de prouver que la loi salique n’exclut pas indistinctement les filles de la terre salique, mais dans le cas seulement où des freres les excluroient. Cela se voit dans la loi salique même, qui, après avoir dit que les femmes ne posséderoient rien de la terre salique, mais seulement les mâles, s’interprete & se restreint elle-même : « c’est-à-dire, dit-elle, que le fils succédera à l’hérédité du pere ».",
+      "french": "Il me sera aisé de prouver que la loi salique n’exclut pas indistinctement les filles de la terre salique, mais dans le cas seulement où des freres les excluroient. Cela se voit dans la loi salique même, qui, après avoir dit que les femmes ne posséderoient rien de la terre salique, mais seulement les mâles, s’interprete & se restreint elle-même : « c’est-à-dire, dit-elle, que le fils succédera à l’hérédité du pere ».",
+      "id": "EDL-25.41",
+      "indonesian": "Akan mudah bagi saya membuktikan undang-undang Salik tidak mengecualikan tanpa membedakan anak perempuan dari tanah Salik, tetapi hanya dalam keadaan saudara laki-laki akan mengecualikan mereka. Itu terlihat dalam undang-undang Salik sendiri, yang, sesudah mengatakan perempuan tidak akan memiliki apa pun dari tanah Salik, tetapi hanya laki-laki, menafsirkan dan membatasi dirinya sendiri: «yaitu, katanya, anak laki-laki akan mewarisi warisan ayah».",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "2.º Le texte de la loi salique est éclairci par la loi des Francs Ripuaires, qui a aussi un titre des alleus très-conforme à celui de la loi salique. Note: Tit. 56.",
+      "french": "2.º Le texte de la loi salique est éclairci par la loi des Francs Ripuaires, qui a aussi un titre des alleus très-conforme à celui de la loi salique. Note: Tit. 56.",
+      "id": "EDL-25.42",
+      "indonesian": "2.º Teks undang-undang Salik diterangkan undang-undang orang Franka Ripuaria, yang juga mempunyai titel alleu sangat sesuai dengan titel undang-undang Salik. Catatan: Tit. 56.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "3.º Les lois de ces peuples barbares, tous originaires de la Germanie, s’interpretent les unes les autres, d’autant plus qu’elles ont toutes à peu près le même esprit. La loi des Saxons veut que le pere & la mere laissent leur hérédité à leur fils, & non pas à leur fille ; mais que s’il n’y a que des filles, elles ayent toute l’hérédité. Note: Tit. 7. §. 1. Pater aut mater defuncti, filio non filiæ hæreditatem relinquant. §. 4. Qui defunctus, non filios, sed filias reliquerit, ad eas omnis hæreditas pertineat.",
+      "french": "3.º Les lois de ces peuples barbares, tous originaires de la Germanie, s’interpretent les unes les autres, d’autant plus qu’elles ont toutes à peu près le même esprit. La loi des Saxons veut que le pere & la mere laissent leur hérédité à leur fils, & non pas à leur fille ; mais que s’il n’y a que des filles, elles ayent toute l’hérédité. Note: Tit. 7. §. 1. Pater aut mater defuncti, filio non filiæ hæreditatem relinquant. §. 4. Qui defunctus, non filios, sed filias reliquerit, ad eas omnis hæreditas pertineat.",
+      "id": "EDL-25.43",
+      "indonesian": "3.º Undang-undang bangsa barbar ini, semua berasal dari Germania, saling menafsirkan satu sama lain, terlebih karena semuanya mempunyai kira-kira semangat sama. Undang-undang orang Sachsen menghendaki ayah dan ibu meninggalkan warisan mereka kepada anak laki-laki mereka, dan bukan kepada anak perempuan mereka; tetapi jika hanya ada anak perempuan, mereka mempunyai seluruh warisan. Catatan: Tit. 7. §. 1. Pater aut mater defuncti, filio non filiæ hæreditatem relinquant. §. 4. Qui defunctus, non filios, sed filias reliquerit, ad eas omnis hæreditas pertineat.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "4.º Nous avons deux anciennes formules qui posent le cas où, suivant la loi salique, les filles sont exclues par les mâles ; c’est lorsqu’elles concourent avec leur frere. Note: Dans Marculfe, liv. II. form. 12 ; & dans l’appendice de Marculfe, form. 49.",
+      "french": "4.º Nous avons deux anciennes formules qui posent le cas où, suivant la loi salique, les filles sont exclues par les mâles ; c’est lorsqu’elles concourent avec leur frere. Note: Dans Marculfe, liv. II. form. 12 ; & dans l’appendice de Marculfe, form. 49.",
+      "id": "EDL-25.44",
+      "indonesian": "4.º Kita mempunyai dua formula kuno yang menaruh keadaan tempat, menurut undang-undang Salik, anak perempuan dikecualikan laki-laki; itu ketika mereka bersaing dengan saudara laki-laki mereka. Catatan: Dalam Marculfe, buku II. form. 12; dan dalam lampiran Marculfe, form. 49.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "5.º Une autre formule prouve que la fille succédoit au préjudice du petit-fils ; elle n’étoit donc exclue que par le fils. Note: Dans le recueil de Lindembroch, form. 55.",
+      "french": "5.º Une autre formule prouve que la fille succédoit au préjudice du petit-fils ; elle n’étoit donc exclue que par le fils. Note: Dans le recueil de Lindembroch, form. 55.",
+      "id": "EDL-25.45",
+      "indonesian": "5.º Formula lain membuktikan anak perempuan mewarisi dengan merugikan cucu laki-laki; jadi ia hanya dikecualikan anak laki-laki. Catatan: Dalam kumpulan Lindembroch, form. 55.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "6.º Si les filles, par la loi salique, avoient été généralement exclues de la succession des terres, il seroit impossible d’expliquer les histoires, les formules & les chartres, qui parlent continuellement des terres & des biens des femmes dans la premiere race.",
+      "french": "6.º Si les filles, par la loi salique, avoient été généralement exclues de la succession des terres, il seroit impossible d’expliquer les histoires, les formules & les chartres, qui parlent continuellement des terres & des biens des femmes dans la premiere race.",
+      "id": "EDL-25.46",
+      "indonesian": "6.º Jika anak perempuan, oleh undang-undang Salik, secara umum telah dikecualikan dari pewarisan tanah, mustahil menjelaskan sejarah, formula dan piagam, yang terus-menerus berbicara tentang tanah dan harta perempuan dalam dinasti pertama.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "On a eu tort de dire que les terres saliques étoient des fiefs. 1.º Ce titre est intitulé des alleus. 2.º Dans les commencemens, les fiefs n’étoient point héréditaires. 3.º Si les terres saliques avoient été des fiefs, comment Marculfe auroit-il traité d’impie la coutume qui excluoit les femmes d’y succéder, puisque les mâles même ne succédoient pas aux fiefs ? 4.º Les chartres que l’on cite pour prouver que les terres saliques étoient des fiefs, prouvent seulement qu’elles étoient des terres franches. 5.º Les fiefs ne furent établis qu’après la conquête ; & les usages saliques existoient avant que les Francs partissent de la Germanie. 6.º Ce ne fut point la loi salique qui, en bornant la succession des femmes, forma l’établissement des fiefs ; mais ce fut l’établissement des fiefs qui mit des limites à la succession des femmes & aux dispositions de la loi salique. Note: Du Cange, Pithou, etc.",
+      "french": "On a eu tort de dire que les terres saliques étoient des fiefs. 1.º Ce titre est intitulé des alleus. 2.º Dans les commencemens, les fiefs n’étoient point héréditaires. 3.º Si les terres saliques avoient été des fiefs, comment Marculfe auroit-il traité d’impie la coutume qui excluoit les femmes d’y succéder, puisque les mâles même ne succédoient pas aux fiefs ? 4.º Les chartres que l’on cite pour prouver que les terres saliques étoient des fiefs, prouvent seulement qu’elles étoient des terres franches. 5.º Les fiefs ne furent établis qu’après la conquête ; & les usages saliques existoient avant que les Francs partissent de la Germanie. 6.º Ce ne fut point la loi salique qui, en bornant la succession des femmes, forma l’établissement des fiefs ; mais ce fut l’établissement des fiefs qui mit des limites à la succession des femmes & aux dispositions de la loi salique. Note: Du Cange, Pithou, etc.",
+      "id": "EDL-25.47",
+      "indonesian": "Orang salah mengatakan tanah Salik adalah fief. 1.º Titel ini berjudul tentang alleu. 2.º Pada permulaan, fief tidak turun-temurun. 3.º Jika tanah Salik telah menjadi fief, bagaimana Marculfe akan memperlakukan sebagai tidak saleh adat yang mengecualikan perempuan mewarisinya, karena bahkan laki-laki tidak mewarisi fief? 4.º Piagam yang dikutip orang untuk membuktikan tanah Salik adalah fief, hanya membuktikan tanah itu adalah tanah bebas. 5.º Fief hanya ditetapkan sesudah penaklukan; dan kebiasaan Salik ada sebelum orang Franka berangkat dari Germania. 6.º Bukan undang-undang Salik yang, dengan membatasi pewarisan perempuan, membentuk penetapan fief; tetapi penetapan fief-lah yang menaruh batas pewarisan perempuan dan ketentuan undang-undang Salik. Catatan: Du Cange, Pithou, dll.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Après ce que nous venons de dire, on ne croiroit pas que la succession perpétuelle des mâles à la couronne de France put venir de la loi salique. Il est pourtant indubitable qu’elle en vient. Je le prouve par les divers codes des peuples barbares. La loi salique & la loi des Bourguignons ne donnerent point aux filles le droit de succéder à la terre avec leurs freres ; elles ne succéderent pas non plus à la couronne. La loi des Wisigoths au contraire admit les filles à succéder aux terres avec leurs freres ; les femmes furrent capables de succéder à la couronne. Chez ces peuples, la disposition de la loi civile força la loi politique. Notes: Tit. 62.; Tit. i. §. 3. tit. 14. §. 1. & tit. 51.; Liv. IV. tit. 2. §. 1.; Les nations Germaines dit Tacite, avoient des usages communs ; elles en avoient aussi de particuliers.; La couronne, chez les Ostrogoths, passa deux fois par les femmes aux mâles ; l’une par Amalasunthe, dans la personne d’Athalarie ; & l’autre, par Amalafrede, dans la personne de Théodat. Ce n’est pas que, chez eux, les femmes ne pussent régner par elles-mêmes : Amalasunthe, après la mort d’Athalarie, régna, & régna même après l’élection de Théodat & concurremment avec lui. Voyez les lettres d’Amalasunthe & de Théodat, dans Cassiodore, liv. X.",
+      "french": "Après ce que nous venons de dire, on ne croiroit pas que la succession perpétuelle des mâles à la couronne de France put venir de la loi salique. Il est pourtant indubitable qu’elle en vient. Je le prouve par les divers codes des peuples barbares. La loi salique & la loi des Bourguignons ne donnerent point aux filles le droit de succéder à la terre avec leurs freres ; elles ne succéderent pas non plus à la couronne. La loi des Wisigoths au contraire admit les filles à succéder aux terres avec leurs freres ; les femmes furrent capables de succéder à la couronne. Chez ces peuples, la disposition de la loi civile força la loi politique. Notes: Tit. 62.; Tit. i. §. 3. tit. 14. §. 1. & tit. 51.; Liv. IV. tit. 2. §. 1.; Les nations Germaines dit Tacite, avoient des usages communs ; elles en avoient aussi de particuliers.; La couronne, chez les Ostrogoths, passa deux fois par les femmes aux mâles ; l’une par Amalasunthe, dans la personne d’Athalarie ; & l’autre, par Amalafrede, dans la personne de Théodat. Ce n’est pas que, chez eux, les femmes ne pussent régner par elles-mêmes : Amalasunthe, après la mort d’Athalarie, régna, & régna même après l’élection de Théodat & concurremment avec lui. Voyez les lettres d’Amalasunthe & de Théodat, dans Cassiodore, liv. X.",
+      "id": "EDL-25.48",
+      "indonesian": "Sesudah apa yang baru kita katakan, orang tidak akan percaya pewarisan abadi laki-laki kepada mahkota Prancis dapat berasal dari undang-undang Salik. Namun tidak dapat diragukan ia berasal darinya. Saya membuktikannya oleh berbagai kode bangsa barbar. Undang-undang Salik dan undang-undang orang Burgundi tidak memberi anak perempuan hak mewarisi tanah bersama saudara laki-laki mereka; mereka juga tidak mewarisi mahkota. Undang-undang orang Wisigoth sebaliknya menerima anak perempuan mewarisi tanah bersama saudara laki-laki mereka; perempuan mampu mewarisi mahkota. Pada bangsa ini, ketentuan hukum sipil memaksa undang-undang politik. Catatan: Tit. 62.; Tit. i. §. 3. tit. 14. §. 1. dan tit. 51.; Buku IV. tit. 2. §. 1.; Bangsa Jerman kata Tacitus, mempunyai kebiasaan umum; mereka juga mempunyai kebiasaan khusus.; Mahkota, pada orang Ostrogoth, pindah dua kali melalui perempuan kepada laki-laki; satu melalui Amalasuntha, dalam pribadi Athalaric; dan lain, melalui Amalafreda, dalam pribadi Theodahad. Bukan bahwa, pada mereka, perempuan tidak dapat berkuasa sendiri: Amalasuntha, sesudah kematian Athalaric, berkuasa, dan bahkan berkuasa sesudah pemilihan Theodahad dan bersamaan dengannya. Lihat surat Amalasuntha dan Theodahad, dalam Cassiodorus, buku X.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Ce ne fut pas le seul cas où la loi politique chez les Francs céda à la loi civile. Par la disposition de la loi salique, tous les freres succédoient également à la terre ; & c’étoit aussi la disposition de la loi des Bourguignons. Aussi, dans la monarchie des Francs & dans celle des Bourguignons, tous les freres succéderent-ils à la couronne, à quelques violences, meurtres & usurpations près, chez les Bourguignons.",
+      "french": "Ce ne fut pas le seul cas où la loi politique chez les Francs céda à la loi civile. Par la disposition de la loi salique, tous les freres succédoient également à la terre ; & c’étoit aussi la disposition de la loi des Bourguignons. Aussi, dans la monarchie des Francs & dans celle des Bourguignons, tous les freres succéderent-ils à la couronne, à quelques violences, meurtres & usurpations près, chez les Bourguignons.",
+      "id": "EDL-25.49",
+      "indonesian": "Itu bukan satu-satunya keadaan tempat undang-undang politik pada orang Franka menyerah kepada hukum sipil. Oleh ketentuan undang-undang Salik, semua saudara laki-laki mewarisi sama tanah; dan itu juga ketentuan undang-undang orang Burgundi. Demikian, dalam monarki orang Franka dan dalam monarki orang Burgundi, semua saudara laki-laki mewarisi mahkota, kecuali beberapa kekerasan, pembunuhan dan perebutan, pada orang Burgundi.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXIII. — De la longue chevelure des Rois Francs.",
+      "french": "CHAPITRE XXIII. — De la longue chevelure des Rois Francs.",
+      "id": "EDL-25.50",
+      "indonesian": "BAB XXIII. — Tentang rambut panjang Raja Franka.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Les peuples qui ne cultivent point les terres, n’ont pas même l’idée du luxe. Il faut voir dans Tacite l’admirable simplicité des peuples Germains ; les arts ne travailloient point à leurs ornemens, ils les trouvoient dans la nature. Si la famille de leur chef devoit être remarquée par quelque signe, c’étoit dans cette même nature qu’ils devoient le chercher : les rois des Francs, des Bourguignons & des Wisigoths, avoient pour diadême leur longue chevelure.",
+      "french": "Les peuples qui ne cultivent point les terres, n’ont pas même l’idée du luxe. Il faut voir dans Tacite l’admirable simplicité des peuples Germains ; les arts ne travailloient point à leurs ornemens, ils les trouvoient dans la nature. Si la famille de leur chef devoit être remarquée par quelque signe, c’étoit dans cette même nature qu’ils devoient le chercher : les rois des Francs, des Bourguignons & des Wisigoths, avoient pour diadême leur longue chevelure.",
+      "id": "EDL-25.51",
+      "indonesian": "Bangsa yang tidak membudidayakan tanah, bahkan tidak mempunyai gagasan kemewahan. Harus dilihat dalam Tacitus kesederhanaan mengagumkan bangsa Jerman; seni tidak bekerja untuk hiasan mereka, mereka menemukannya dalam alam. Jika keluarga kepala mereka harus ditandai tanda tertentu, dalam alam yang sama inilah mereka harus mencarinya: raja orang Franka, orang Burgundi dan orang Wisigoth, mempunyai sebagai mahkota rambut panjang mereka.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXIV. — Des mariages des Rois Francs.",
+      "french": "CHAPITRE XXIV. — Des mariages des Rois Francs.",
+      "id": "EDL-25.52",
+      "indonesian": "BAB XXIV. — Tentang perkawinan Raja Franka.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "J’ai dit ci-dessus que chez les peuples qui ne cultivent point les terres, les mariages étoient beaucoup moins fixes, & qu’on y prenoit ordinairement plusieurs femmes. « Les Germains étoient presque les seuls de tous les barbares qui se contentassent d’une seule femme, si l’on en excepte, dit Tacite, quelques personnes qui, non par dissolution, mais à cause de leur noblesse, en avoient plusieurs. » Notes: Propè soli barbarorum singulis uxoribus contenti sunt. De morib. Germ.; Exceptis admodum paucis qui, non libidine, sed ob nobilitatem, plurimis nuptiis ambiuntur. Ibid.",
+      "french": "J’ai dit ci-dessus que chez les peuples qui ne cultivent point les terres, les mariages étoient beaucoup moins fixes, & qu’on y prenoit ordinairement plusieurs femmes. « Les Germains étoient presque les seuls de tous les barbares qui se contentassent d’une seule femme, si l’on en excepte, dit Tacite, quelques personnes qui, non par dissolution, mais à cause de leur noblesse, en avoient plusieurs. » Notes: Propè soli barbarorum singulis uxoribus contenti sunt. De morib. Germ.; Exceptis admodum paucis qui, non libidine, sed ob nobilitatem, plurimis nuptiis ambiuntur. Ibid.",
+      "id": "EDL-25.53",
+      "indonesian": "Saya telah mengatakan di atas bahwa pada bangsa yang tidak membudidayakan tanah, perkawinan jauh kurang tetap, dan orang di sana biasanya mengambil beberapa perempuan. «Orang Jerman hampir satu-satunya dari semua orang barbar yang puas dengan satu perempuan, jika dikecualikan, kata Tacitus, beberapa orang yang, bukan karena kerusakan, tetapi karena kebangsawanan mereka, mempunyai beberapa perempuan.» Catatan: Propè soli barbarorum singulis uxoribus contenti sunt. De morib. Germ.; Exceptis admodum paucis qui, non libidine, sed ob nobilitatem, plurimis nuptiis ambiuntur. Ibid.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Cela explique comment les rois de la premiere race eurent un si grand nombre de femmes. Ces mariages étoient moins un témoignage d’incontinence, qu’un attribut de dignité : c’eût été les blesser dans un endroit bien tendre, que de leur faire perdre une telle prérogative. Cela explique comment l’exemple des rois ne fut pas suivi par les sujets. Note: Voyez la chronique de Frédégaire, sur l’an 628.",
+      "french": "Cela explique comment les rois de la premiere race eurent un si grand nombre de femmes. Ces mariages étoient moins un témoignage d’incontinence, qu’un attribut de dignité : c’eût été les blesser dans un endroit bien tendre, que de leur faire perdre une telle prérogative. Cela explique comment l’exemple des rois ne fut pas suivi par les sujets. Note: Voyez la chronique de Frédégaire, sur l’an 628.",
+      "id": "EDL-25.54",
+      "indonesian": "Itu menjelaskan bagaimana raja dinasti pertama mempunyai jumlah perempuan sedemikian besar. Perkawinan ini kurang merupakan kesaksian ketidakmampuan menahan diri, daripada sifat martabat: akan melukai mereka di tempat sangat lembut, membuat mereka kehilangan hak istimewa semacam itu. Itu menjelaskan bagaimana contoh raja tidak diikuti rakyat. Catatan: Lihat kronik Fredegarius, tentang tahun 628.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXV. — Childéric.",
+      "french": "CHAPITRE XXV. — Childéric.",
+      "id": "EDL-25.55",
+      "indonesian": "BAB XXV. — Childeric.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "« Les mariages chez les Germains sont séveres, dit Tacite : les vices n’y sont point un sujet de ridicule : corrompre, ou être corrompu, ne s’appelle point un usage ou une maniere de vivre : il y a peu d’exemples dans une nation si nombreuse de la violation de la foi conjugale ». Notes: Severa matrimonia… Nemo illic vitia ridet ; nec corrumpere & corrumpi sæculum vocatur. De Moribus Germ.; Paucissima in tam numerosâ gente adulteria. Ibid.",
+      "french": "« Les mariages chez les Germains sont séveres, dit Tacite : les vices n’y sont point un sujet de ridicule : corrompre, ou être corrompu, ne s’appelle point un usage ou une maniere de vivre : il y a peu d’exemples dans une nation si nombreuse de la violation de la foi conjugale ». Notes: Severa matrimonia… Nemo illic vitia ridet ; nec corrumpere & corrumpi sæculum vocatur. De Moribus Germ.; Paucissima in tam numerosâ gente adulteria. Ibid.",
+      "id": "EDL-25.56",
+      "indonesian": "«Perkawinan pada orang Jerman keras, kata Tacitus: cacat di sana bukan pokok ejekan: merusak, atau dirusak, tidak disebut kebiasaan atau cara hidup: ada sedikit contoh dalam bangsa sedemikian banyak pelanggaran kesetiaan suami-istri». Catatan: Severa matrimonia… Nemo illic vitia ridet; nec corrumpere & corrumpi sæculum vocatur. De Moribus Germ.; Paucissima in tam numerosâ gente adulteria. Ibid.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Cela explique l’expulsion de Childéric : il choquoit des mœurs rigides, que la conquête n’avoit pas eu le temps de changer.",
+      "french": "Cela explique l’expulsion de Childéric : il choquoit des mœurs rigides, que la conquête n’avoit pas eu le temps de changer.",
+      "id": "EDL-25.57",
+      "indonesian": "Itu menjelaskan pengusiran Childeric: ia mengejutkan adat kaku, yang belum sempat diubah penaklukan.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXVI. — De la majorité des Rois Francs.",
+      "french": "CHAPITRE XXVI. — De la majorité des Rois Francs.",
+      "id": "EDL-25.58",
+      "indonesian": "BAB XXVI. — Tentang kedewasaan Raja Franka.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Les peuples barbares qui ne cultivent point les terres, n’ont point proprement de territoire ; & sont, comme nous avons dit, plutôt gouvernés par le droit des gens que par le droit civil. Ils sont donc presque toujours armés. Aussi Tacite dit-il « que les Germains ne faisoient aucune affaire publique ni particuliere sans être armés ». Ils donnoient leur avis par un signe qu’ils faisoient avec leurs armes. Si-tôt qu’ils pouvoient les porter, ils étoient présentés à l’assemblée ; on leur mettoit dans les mains un javelot : dès ce moment, ils sortoient de l’enfance ; ils étoient une part de la famille, ils en devenoient une de la république. Notes: Nihil neque publicæ, neque privatæ rei, nisi armati agunt. Tacite, de morib. Germ.; Si displicuit sententia, aspernantur ; sin placuit, frameas concutiunt. Ibid.; Sed arma sumere non ante cuiquam moris quàm civitas suffecturum probaverit.; Tam in ipso concilia, vel principum aliquis, vel pater, vel propinquas, scuto, frameáque juvenem ornant.; Hæc apud illos toga, hic primus juventæ honos ; ante hoc domni pars videntur, mox reipublicæ.",
+      "french": "Les peuples barbares qui ne cultivent point les terres, n’ont point proprement de territoire ; & sont, comme nous avons dit, plutôt gouvernés par le droit des gens que par le droit civil. Ils sont donc presque toujours armés. Aussi Tacite dit-il « que les Germains ne faisoient aucune affaire publique ni particuliere sans être armés ». Ils donnoient leur avis par un signe qu’ils faisoient avec leurs armes. Si-tôt qu’ils pouvoient les porter, ils étoient présentés à l’assemblée ; on leur mettoit dans les mains un javelot : dès ce moment, ils sortoient de l’enfance ; ils étoient une part de la famille, ils en devenoient une de la république. Notes: Nihil neque publicæ, neque privatæ rei, nisi armati agunt. Tacite, de morib. Germ.; Si displicuit sententia, aspernantur ; sin placuit, frameas concutiunt. Ibid.; Sed arma sumere non ante cuiquam moris quàm civitas suffecturum probaverit.; Tam in ipso concilia, vel principum aliquis, vel pater, vel propinquas, scuto, frameáque juvenem ornant.; Hæc apud illos toga, hic primus juventæ honos ; ante hoc domni pars videntur, mox reipublicæ.",
+      "id": "EDL-25.59",
+      "indonesian": "Bangsa barbar yang tidak membudidayakan tanah, tidak mempunyai sebenarnya wilayah; dan, sebagaimana telah kita katakan, lebih diperintah hukum bangsa-bangsa daripada hukum sipil. Jadi mereka hampir selalu bersenjata. Demikian Tacitus mengatakan «bahwa orang Jerman tidak melakukan urusan umum maupun khusus tanpa bersenjata». Mereka memberi pendapat mereka dengan tanda yang mereka buat dengan senjata mereka. Segera setelah mereka dapat membawanya, mereka dihadapkan kepada perkumpulan; orang menaruh di tangan mereka lembing: sejak saat itu, mereka keluar dari masa kanak-kanak; mereka adalah bagian keluarga, mereka menjadi bagian republik. Catatan: Nihil neque publicæ, neque privatæ rei, nisi armati agunt. Tacitus, de morib. Germ.; Si displicuit sententia, aspernantur; sin placuit, frameas concutiunt. Ibid.; Sed arma sumere non ante cuiquam moris quàm civitas suffecturum probaverit.; Tam in ipso concilia, vel principum aliquis, vel pater, vel propinquas, scuto, frameáque juvenem ornant.; Hæc apud illos toga, hic primus juventæ honos; ante hoc domni pars videntur, mox reipublicæ.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "« Les aigles, disoit le roi des Ostrogoths, cessent de donner la nourriture à leurs petits, si-tôt que leurs plumes & leurs ongles sont formés ; ceux-ci n’ont plus besoin du secours d’autrui, quand ils vont eux-mêmes chercher une proie. Il seroit indigne que nos jeunes gens qui sont dans nos armées fussent censés être dans un âge trop foible pour régir leur bien, & pour régler la conduite de leur vie. C’est la vertu qui fait la majorité chez les Goths ». Note: Théodoric, dans Cassiodorus, liv. I. lett. 38.",
+      "french": "« Les aigles, disoit le roi des Ostrogoths, cessent de donner la nourriture à leurs petits, si-tôt que leurs plumes & leurs ongles sont formés ; ceux-ci n’ont plus besoin du secours d’autrui, quand ils vont eux-mêmes chercher une proie. Il seroit indigne que nos jeunes gens qui sont dans nos armées fussent censés être dans un âge trop foible pour régir leur bien, & pour régler la conduite de leur vie. C’est la vertu qui fait la majorité chez les Goths ». Note: Théodoric, dans Cassiodorus, liv. I. lett. 38.",
+      "id": "EDL-25.60",
+      "indonesian": "«Elang, kata raja orang Ostrogoth, berhenti memberi makanan kepada anaknya, segera setelah bulu dan kukunya terbentuk; anak itu tidak lagi membutuhkan pertolongan orang lain, ketika mereka pergi sendiri mencari mangsa. Tidak layak pemuda kita yang berada dalam tentara kita dipandang berada dalam usia terlalu lemah mengatur harta mereka, dan mengatur perilaku hidup mereka. Kebajikanlah yang membuat kedewasaan pada orang Goth». Catatan: Theodorik, dalam Cassiodorus, buku I. surat 38.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Childebert II. avoit quinze ans, lorsque Gontran son oncle le déclara majeur, & capable de gouverner par lui-même. On voit dans la loi des Ripuaires cet âge de quinze ans, la capacité de porter les armes, & la majorité marcher ensemble. « Si un Ripuaire est mort, ou a été tué, y est-il dit, & qu’il ait laissé un fils, il ne pourra poursuivre, ni être poursuivi en jugement, qu’il n’ait quinze ans complets ; pour lors il répondra lui-même, ou choisira un champion ». Il falloit que l’esprit fût assez formé pour se défendre dans le jugement, & que le corps le fût assez pour se défendre dans le combat. Chez les Bourguignons, qui avoient aussi l’usage du combat dans les actions judiciaires, la majorité étoit encore a quinze ans. Notes: Il avoit à peine cinq ans, dit Grégoire de Tours, liv. V. ch. I. lorsqu’il succéda à son pere, en l’an 575 ; c’est-à-dire, qu’il avoit cinq ans. Gontrand le déclara majeur en l’an 585 : il avoit donc quinze ans.; Tit. 81.; Tit. 87.",
+      "french": "Childebert II. avoit quinze ans, lorsque Gontran son oncle le déclara majeur, & capable de gouverner par lui-même. On voit dans la loi des Ripuaires cet âge de quinze ans, la capacité de porter les armes, & la majorité marcher ensemble. « Si un Ripuaire est mort, ou a été tué, y est-il dit, & qu’il ait laissé un fils, il ne pourra poursuivre, ni être poursuivi en jugement, qu’il n’ait quinze ans complets ; pour lors il répondra lui-même, ou choisira un champion ». Il falloit que l’esprit fût assez formé pour se défendre dans le jugement, & que le corps le fût assez pour se défendre dans le combat. Chez les Bourguignons, qui avoient aussi l’usage du combat dans les actions judiciaires, la majorité étoit encore a quinze ans. Notes: Il avoit à peine cinq ans, dit Grégoire de Tours, liv. V. ch. I. lorsqu’il succéda à son pere, en l’an 575 ; c’est-à-dire, qu’il avoit cinq ans. Gontrand le déclara majeur en l’an 585 : il avoit donc quinze ans.; Tit. 81.; Tit. 87.",
+      "id": "EDL-25.61",
+      "indonesian": "Childebert II. berusia lima belas tahun, ketika Gontran pamannya menyatakannya dewasa, dan mampu memerintah sendiri. Terlihat dalam undang-undang orang Ripuaria usia lima belas tahun ini, kemampuan membawa senjata, dan kedewasaan berjalan bersama. «Jika orang Ripuaria telah meninggal, atau telah dibunuh, dikatakan di sana, dan ia telah meninggalkan anak laki-laki, ia tidak akan dapat menuntut, maupun dituntut dalam pengadilan, sebelum ia berusia lima belas tahun penuh; saat itu ia akan menjawab sendiri, atau memilih juara». Pikiran harus cukup terbentuk membela diri dalam pengadilan, dan tubuh cukup terbentuk membela diri dalam pertempuran. Pada orang Burgundi, yang juga mempunyai kebiasaan pertempuran dalam tindakan yudisial, kedewasaan masih pada usia lima belas tahun. Catatan: Ia hampir berusia lima tahun, kata Gregorius dari Tours, buku V. bab I. ketika ia mewarisi ayahnya, pada tahun 575; yaitu, ia berusia lima tahun. Gontran menyatakannya dewasa pada tahun 585: jadi ia berusia lima belas tahun.; Tit. 81.; Tit. 87.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Agathias nous dit que les armes des Francs étoient légeres ; ils pouvoient donc être majeurs à quinze ans. Dans la suite, les armes devinrent pesantes ; & elles l’étoient déjà beaucoup du temps de Charlemagne, comme il paroît par nos capitulaires & par nos romans. Ceux qui avoient des fiefs, & qui par conséquent devoient faire le service militaire, ne furent plus majeurs qu’à vingt-un ans. Notes: Il n’y eut point de changement pour les roturiers.; Saint Louis ne fut majeur qu’à cet âge. Cela changea par un édit de Charles V. de l’an 1374.",
+      "french": "Agathias nous dit que les armes des Francs étoient légeres ; ils pouvoient donc être majeurs à quinze ans. Dans la suite, les armes devinrent pesantes ; & elles l’étoient déjà beaucoup du temps de Charlemagne, comme il paroît par nos capitulaires & par nos romans. Ceux qui avoient des fiefs, & qui par conséquent devoient faire le service militaire, ne furent plus majeurs qu’à vingt-un ans. Notes: Il n’y eut point de changement pour les roturiers.; Saint Louis ne fut majeur qu’à cet âge. Cela changea par un édit de Charles V. de l’an 1374.",
+      "id": "EDL-25.62",
+      "indonesian": "Agathias mengatakan kepada kita senjata orang Franka ringan; jadi mereka dapat dewasa pada usia lima belas tahun. Kemudian, senjata menjadi berat; dan senjata itu sudah sangat berat pada zaman Charlemagne, sebagaimana tampak oleh kapitulari kita dan oleh roman kita. Mereka yang mempunyai fief, dan yang karena itu harus melakukan pelayanan militer, tidak lagi dewasa selain pada usia dua puluh satu tahun. Catatan: Tidak ada perubahan untuk rakyat biasa.; Santo Louis hanya dewasa pada usia ini. Itu berubah oleh maklumat Charles V. tahun 1374.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXVII. — Continuation du même sujet.",
+      "french": "CHAPITRE XXVII. — Continuation du même sujet.",
+      "id": "EDL-25.63",
+      "indonesian": "BAB XXVII. — Lanjutan pokok yang sama.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "On a vu que, chez les Germains, on n’alloit point à l’assemblée avant la majorité ; on étoit partie de la famille, & non pas de la république. Cela fit que les enfans de Clodomir, roi d’Orléans & conquérant de la Bourgogne, ne furent point déclarés rois ; parce que, dans l’âge tendre où ils étoient, ils ne pouvoient pas être présentés à l’assemblée. Ils n’étoient pas rois encore, mais ils devoient l’être lorsqu’ils seroient capables de porter les armes ; & cependant Clotilde leur aïeule gouvernoit l’état. Leurs oncles Clotaire & Childebert les égorgerent, & partagerent leur royaume. Cet exemple fut cause que dans la suite les princes pupilles furent déclarés rois, d’abord après la mort de leurs peres. Ainsi le duc Gondovalde sauva Childebert II. de la cruauté de Chilpéric, & le fit déclarer roi à l’âge de cinq ans. Notes: Il paroît par Grégoire de Tours, liv. III. qu’elle choisit deux hommes de Bourgogne, qui étoit une conquête de Clodomir, pour les élever au siege de Tours, qui étoit aussi du royaume de Clodomir.; Grégoire de Tours, liv. V. chap. I. Vix lustro ætatis uno jam peracto qui die dominicæ Natalis regnare cœpit.",
+      "french": "On a vu que, chez les Germains, on n’alloit point à l’assemblée avant la majorité ; on étoit partie de la famille, & non pas de la république. Cela fit que les enfans de Clodomir, roi d’Orléans & conquérant de la Bourgogne, ne furent point déclarés rois ; parce que, dans l’âge tendre où ils étoient, ils ne pouvoient pas être présentés à l’assemblée. Ils n’étoient pas rois encore, mais ils devoient l’être lorsqu’ils seroient capables de porter les armes ; & cependant Clotilde leur aïeule gouvernoit l’état. Leurs oncles Clotaire & Childebert les égorgerent, & partagerent leur royaume. Cet exemple fut cause que dans la suite les princes pupilles furent déclarés rois, d’abord après la mort de leurs peres. Ainsi le duc Gondovalde sauva Childebert II. de la cruauté de Chilpéric, & le fit déclarer roi à l’âge de cinq ans. Notes: Il paroît par Grégoire de Tours, liv. III. qu’elle choisit deux hommes de Bourgogne, qui étoit une conquête de Clodomir, pour les élever au siege de Tours, qui étoit aussi du royaume de Clodomir.; Grégoire de Tours, liv. V. chap. I. Vix lustro ætatis uno jam peracto qui die dominicæ Natalis regnare cœpit.",
+      "id": "EDL-25.64",
+      "indonesian": "Terlihat bahwa, pada orang Jerman, orang tidak pergi ke perkumpulan sebelum kedewasaan; orang adalah bagian keluarga, dan bukan bagian republik. Itu membuat anak Clodomir, raja Orleans dan penakluk Burgundi, tidak dinyatakan raja; karena, dalam usia lembut tempat mereka berada, mereka tidak dapat dihadapkan kepada perkumpulan. Mereka belum raja, tetapi mereka harus menjadi raja ketika mereka mampu membawa senjata; dan namun Clotilde nenek mereka memerintah negara. Paman mereka Clotaire dan Childebert menggorok mereka, dan membagi kerajaan mereka. Contoh ini menyebabkan kemudian pangeran di bawah umur dinyatakan raja, segera sesudah kematian ayah mereka. Demikian adipati Gondovald menyelamatkan Childebert II. dari kekejaman Chilperic, dan membuatnya dinyatakan raja pada usia lima tahun. Catatan: Tampaknya oleh Gregorius dari Tours, buku III. bahwa ia memilih dua orang Burgundi, yang adalah penaklukan Clodomir, untuk mengangkat mereka ke takhta Tours, yang juga dari kerajaan Clodomir.; Gregorius dari Tours, buku V. bab I. Vix lustro ætatis uno jam peracto qui die dominicæ Natalis regnare cœpit.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Mais dans ce changement même, on suivit le premier esprit de la nation ; de sorte que les actes ne se passoient pas même au nom des rois pupilles. Aussi y eut-il chez les Francs une double administration ; l’une, qui regardoit la personne du roi pupille ; & l’autre, qui regardoit le royaume ; & dans les fiefs, il y eut une différence entre la tutelle & la baillie.",
+      "french": "Mais dans ce changement même, on suivit le premier esprit de la nation ; de sorte que les actes ne se passoient pas même au nom des rois pupilles. Aussi y eut-il chez les Francs une double administration ; l’une, qui regardoit la personne du roi pupille ; & l’autre, qui regardoit le royaume ; & dans les fiefs, il y eut une différence entre la tutelle & la baillie.",
+      "id": "EDL-25.65",
+      "indonesian": "Tetapi bahkan dalam perubahan ini, orang mengikuti semangat pertama bangsa; sehingga tindakan bahkan tidak dilakukan atas nama raja di bawah umur. Demikian ada pada orang Franka administrasi ganda; satu, yang menyangkut pribadi raja di bawah umur; dan lain, yang menyangkut kerajaan; dan dalam fief, ada perbedaan antara perwalian dan baillie.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXVIII. — De l’adoption chez les Germains.",
+      "french": "CHAPITRE XXVIII. — De l’adoption chez les Germains.",
+      "id": "EDL-25.66",
+      "indonesian": "BAB XXVIII. — Tentang adopsi pada orang Jerman.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Comme chez les Germains on devenoit majeur en recevant les armes, on étoit adopté par le même signe. Ainsi Gontran voulant déclarer majeur son neveu Childebert, & de plus l’adopter, il lui dit : « J’ai mis ce javelot dans tes mains, comme un signe que je t’ai donné mon royaume. » Et se tournant vers l’assemblée : « Vous voyez que mon fils Childebert est devenu un homme ; obéissez-lui. » Théodoric, roi des Ostrogoths, voulant adopter le roi des Hérules, lui écrivit : « C’est une belle chose parmi nous, de pouvoir être adopté par les armes : car les hommes courageux sont les seuls qui méritent de devenir nos enfans. Il y a une telle force dans cet acte, que celui qui en est l’objet, aimera toujours mieux mourir, que de souffrir quelque chose de honteux. Ainsi, par la coutume des nations, & parce que vous êtes un homme, nous vous adoptons par ces boucliers, ces épées, ces chevaux, que nous vous envoyons. » Notes: Voyez Grégoire de Tours, liv. 7. chap. 23.; Dans Cassiodore, liv. IV. lett. 2.",
+      "french": "Comme chez les Germains on devenoit majeur en recevant les armes, on étoit adopté par le même signe. Ainsi Gontran voulant déclarer majeur son neveu Childebert, & de plus l’adopter, il lui dit : « J’ai mis ce javelot dans tes mains, comme un signe que je t’ai donné mon royaume. » Et se tournant vers l’assemblée : « Vous voyez que mon fils Childebert est devenu un homme ; obéissez-lui. » Théodoric, roi des Ostrogoths, voulant adopter le roi des Hérules, lui écrivit : « C’est une belle chose parmi nous, de pouvoir être adopté par les armes : car les hommes courageux sont les seuls qui méritent de devenir nos enfans. Il y a une telle force dans cet acte, que celui qui en est l’objet, aimera toujours mieux mourir, que de souffrir quelque chose de honteux. Ainsi, par la coutume des nations, & parce que vous êtes un homme, nous vous adoptons par ces boucliers, ces épées, ces chevaux, que nous vous envoyons. » Notes: Voyez Grégoire de Tours, liv. 7. chap. 23.; Dans Cassiodore, liv. IV. lett. 2.",
+      "id": "EDL-25.67",
+      "indonesian": "Sebagaimana pada orang Jerman orang menjadi dewasa dengan menerima senjata, orang diadopsi dengan tanda yang sama. Demikian Gontran yang ingin menyatakan dewasa keponakannya Childebert, dan lagi mengadopsinya, mengatakan kepadanya: «Saya telah menaruh lembing ini di tanganmu, sebagai tanda bahwa saya telah memberimu kerajaanku.» Dan berbalik kepada perkumpulan: «Kalian melihat anakku Childebert telah menjadi laki-laki; patuhilah dia.» Theodorik, raja orang Ostrogoth, yang ingin mengadopsi raja orang Heruli, menulis kepadanya: «Hal indah di kalangan kita, dapat diadopsi oleh senjata: karena laki-laki berani adalah satu-satunya yang layak menjadi anak kita. Ada kekuatan sedemikian dalam tindakan ini, sehingga orang yang menjadi sasarannya, akan selalu lebih suka meninggal, daripada menanggung sesuatu yang memalukan. Jadi, oleh adat bangsa, dan karena Anda adalah laki-laki, kami mengadopsi Anda oleh perisai, pedang, kuda ini, yang kami kirimkan kepada Anda.» Catatan: Lihat Gregorius dari Tours, buku 7. bab 23.; Dalam Cassiodorus, buku IV. surat 2.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXIX. — Esprit sanguinaire des Rois Francs.",
+      "french": "CHAPITRE XXIX. — Esprit sanguinaire des Rois Francs.",
+      "id": "EDL-25.68",
+      "indonesian": "BAB XXIX. — Semangat haus darah Raja Franka.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Clovis n’avoit pas été le seul des princes chez les Francs, qui eût entrepris des expéditions dans les Gaules ; plusieurs de ses parens y avoient mené des tribus particulieres : & comme il y eut de plus grands succès, & qu’il put donner des établissemens considérables à ceux qui l’avoient suivi, les Francs accoururent à lui de toutes les tribus, & les autres chefs se trouverent trop foibles pour lui résister. Il forma le dessein d’exterminer toute sa maison, & il y réussit. Il craignoit, dit Grégoire de Tours, que les Francs ne prissent un autre chef. Ses enfans & ses successeurs suivirent cette pratique autant qu’ils purent : on vit sans cesse le frere, l’oncle, le neveu, que dis-je ? le fils, le pere, conspirer contre toute sa famille. La loi séparoit sans cesse la monarchie ; la crainte, l’ambition & la cruauté vouloient la réunir. Notes: Grégoire de Tours, liv. II.; Ibid.",
+      "french": "Clovis n’avoit pas été le seul des princes chez les Francs, qui eût entrepris des expéditions dans les Gaules ; plusieurs de ses parens y avoient mené des tribus particulieres : & comme il y eut de plus grands succès, & qu’il put donner des établissemens considérables à ceux qui l’avoient suivi, les Francs accoururent à lui de toutes les tribus, & les autres chefs se trouverent trop foibles pour lui résister. Il forma le dessein d’exterminer toute sa maison, & il y réussit. Il craignoit, dit Grégoire de Tours, que les Francs ne prissent un autre chef. Ses enfans & ses successeurs suivirent cette pratique autant qu’ils purent : on vit sans cesse le frere, l’oncle, le neveu, que dis-je ? le fils, le pere, conspirer contre toute sa famille. La loi séparoit sans cesse la monarchie ; la crainte, l’ambition & la cruauté vouloient la réunir. Notes: Grégoire de Tours, liv. II.; Ibid.",
+      "id": "EDL-25.69",
+      "indonesian": "Clovis bukan satu-satunya pangeran pada orang Franka, yang telah mengusahakan ekspedisi di Galia; beberapa kerabatnya telah membawa ke sana suku khusus: dan karena ia mempunyai keberhasilan lebih besar, dan ia dapat memberi permukiman besar kepada mereka yang telah mengikutinya, orang Franka bergegas kepadanya dari semua suku, dan kepala lain menemukan diri terlalu lemah melawaninya. Ia membentuk rencana memusnahkan seluruh rumahnya, dan ia berhasil. Ia takut, kata Gregorius dari Tours, orang Franka mengambil kepala lain. Anak dan penerusnya mengikuti praktik ini sebanyak yang mereka dapat: terlihat tanpa henti saudara laki-laki, paman, keponakan, apa yang saya katakan? anak, ayah, bersekongkol melawan seluruh keluarganya. Undang-undang tanpa henti memisahkan monarki; rasa takut, ambisi dan kekejaman ingin menyatukannya kembali. Catatan: Gregorius dari Tours, buku II.; Ibid.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXX. — Des assemblées de la nation chez les Francs.",
+      "french": "CHAPITRE XXX. — Des assemblées de la nation chez les Francs.",
+      "id": "EDL-25.70",
+      "indonesian": "BAB XXX. — Tentang perkumpulan bangsa pada orang Franka.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "On a dit ci-dessus, que les peuples qui ne cultivent point les terres, jouissoient d’une grande liberté. Les Germains furent dans ce cas. Tacite dit qu’ils ne donnoient à leurs rois ou chefs qu’un pouvoir très-modéré ; & César, qu’ils n’avoient pas de magistrat commun pendant la paix, mais que dans chaque village les princes rendoient la justice entre les leurs. Aussi les Francs dans la Germanie n’avoient-ils point de roi, comme Grégoire de Tours le prouve très-bien. Notes: Nec Regibus libera aut infinita potestas. Ceterùm neque animadvertere, neque vincire, neque verberare, &c. De Morib. Germ.; In pace nullus est communis magistratus ; sed principes regionum atque pagorum inter suos jus dicunt. De bello Gall. lib. VI.; Liv. II.",
+      "french": "On a dit ci-dessus, que les peuples qui ne cultivent point les terres, jouissoient d’une grande liberté. Les Germains furent dans ce cas. Tacite dit qu’ils ne donnoient à leurs rois ou chefs qu’un pouvoir très-modéré ; & César, qu’ils n’avoient pas de magistrat commun pendant la paix, mais que dans chaque village les princes rendoient la justice entre les leurs. Aussi les Francs dans la Germanie n’avoient-ils point de roi, comme Grégoire de Tours le prouve très-bien. Notes: Nec Regibus libera aut infinita potestas. Ceterùm neque animadvertere, neque vincire, neque verberare, &c. De Morib. Germ.; In pace nullus est communis magistratus ; sed principes regionum atque pagorum inter suos jus dicunt. De bello Gall. lib. VI.; Liv. II.",
+      "id": "EDL-25.71",
+      "indonesian": "Telah dikatakan di atas, bahwa bangsa yang tidak membudidayakan tanah, menikmati kebebasan besar. Orang Jerman berada dalam keadaan ini. Tacitus mengatakan mereka hanya memberi raja atau kepala mereka kekuasaan sangat sedang; dan Caesar, bahwa mereka tidak mempunyai magistrat umum selama perdamaian, tetapi di setiap desa pangeran memberikan keadilan di antara orang mereka. Demikian orang Franka di Germania tidak mempunyai raja, sebagaimana dibuktikan Gregorius dari Tours sangat baik. Catatan: Nec Regibus libera aut infinita potestas. Ceterùm neque animadvertere, neque vincire, neque verberare, &c. De Morib. Germ.; In pace nullus est communis magistratus; sed principes regionum atque pagorum inter suos jus dicunt. De bello Gall. lib. VI.; Buku II.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "« Les princes, dit Tacite, déliberent sur les petites choses, toute la nation sur les grandes ; de sorte pourtant que les affaires dont le peuple prend connoissance, sont portées de même devant les princes. » Cet usage se conserva après la conquête, comme on le voit dans tous les monumens. Notes: De minoribus principes consultant, de majoribus omnes ; ità tamen ut ea quorum penes plebem arbitrium est, apud principes pertractentur. De morib. Germ.; Lex consensu populi fit & constitutione regis. Capitulaires de Charles le Chauve, an 864. art 6.",
+      "french": "« Les princes, dit Tacite, déliberent sur les petites choses, toute la nation sur les grandes ; de sorte pourtant que les affaires dont le peuple prend connoissance, sont portées de même devant les princes. » Cet usage se conserva après la conquête, comme on le voit dans tous les monumens. Notes: De minoribus principes consultant, de majoribus omnes ; ità tamen ut ea quorum penes plebem arbitrium est, apud principes pertractentur. De morib. Germ.; Lex consensu populi fit & constitutione regis. Capitulaires de Charles le Chauve, an 864. art 6.",
+      "id": "EDL-25.72",
+      "indonesian": "«Para pangeran, kata Tacitus, bermusyawarah tentang hal kecil, seluruh bangsa tentang hal besar; namun sedemikian rupa sehingga urusan yang diketahui rakyat, dibawa sama ke hadapan para pangeran.» Kebiasaan ini terpelihara sesudah penaklukan, sebagaimana terlihat dalam semua monumen. Catatan: De minoribus principes consultant, de majoribus omnes; ità tamen ut ea quorum penes plebem arbitrium est, apud principes pertractentur. De morib. Germ.; Lex consensu populi fit & constitutione regis. Kapitulari Charles si Botak, tahun 864. art 6.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Tacite dit que les crimes capitaux pouvoient être portés devant l’assemblée. Il en fut de même après la conquête, & les grands vassaux y furent jugés. Note: Licet apud concilium accusare & discrimen capitis intendere. De morib. Germ.",
+      "french": "Tacite dit que les crimes capitaux pouvoient être portés devant l’assemblée. Il en fut de même après la conquête, & les grands vassaux y furent jugés. Note: Licet apud concilium accusare & discrimen capitis intendere. De morib. Germ.",
+      "id": "EDL-25.73",
+      "indonesian": "Tacitus mengatakan kejahatan yang dapat dihukum mati dapat dibawa ke hadapan perkumpulan. Hal sama terjadi sesudah penaklukan, dan vasal besar diadili di sana. Catatan: Licet apud concilium accusare & discrimen capitis intendere. De morib. Germ.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "CHAPITRE XXXI. — De l’autorité du clergé dans la premiere race.",
+      "french": "CHAPITRE XXXI. — De l’autorité du clergé dans la premiere race.",
+      "id": "EDL-25.74",
+      "indonesian": "BAB XXXI. — Tentang otoritas rohaniwan dalam dinasti pertama.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Chez les peuples barbares, les prêtres ont ordinairement du pouvoir, parce qu’ils ont & l’autorité qu’ils doivent tenir de la religion, & la puissance que chez des peuples pareils donne la superstition. Aussi voyons-nous, dans Tacite, que les prêtres étoient fort accrédités chez les Germains, qu’ils mettoient la police dans l’assemblée du peuple. Il n’étoit permis qu’à eux de châtier, de lier, de frapper : ce qu’ils faisoient, non pas par un ordre du prince, ni pour infliger une peine, mais comme par une inspiration de la divinité, toujours présente à ceux qui font la guerre, Notes: Silentium per Sacerdotes, quibus & coercendi jus est, imperatur. De morib. Germ.; Nec regibus libera aut infinita potestas. Ceterùm neque animadvertere, neque vincire, neque verberare, nisi sacerdotibus est permissum ; non quasi in pœnam, nec ducis jussu, sed velut Deo imperante, quem adesse bellatoribus credunt. Ibid.",
+      "french": "Chez les peuples barbares, les prêtres ont ordinairement du pouvoir, parce qu’ils ont & l’autorité qu’ils doivent tenir de la religion, & la puissance que chez des peuples pareils donne la superstition. Aussi voyons-nous, dans Tacite, que les prêtres étoient fort accrédités chez les Germains, qu’ils mettoient la police dans l’assemblée du peuple. Il n’étoit permis qu’à eux de châtier, de lier, de frapper : ce qu’ils faisoient, non pas par un ordre du prince, ni pour infliger une peine, mais comme par une inspiration de la divinité, toujours présente à ceux qui font la guerre, Notes: Silentium per Sacerdotes, quibus & coercendi jus est, imperatur. De morib. Germ.; Nec regibus libera aut infinita potestas. Ceterùm neque animadvertere, neque vincire, neque verberare, nisi sacerdotibus est permissum ; non quasi in pœnam, nec ducis jussu, sed velut Deo imperante, quem adesse bellatoribus credunt. Ibid.",
+      "id": "EDL-25.75",
+      "indonesian": "Pada bangsa barbar, imam biasanya mempunyai kekuasaan, karena mereka mempunyai otoritas yang harus mereka pegang dari agama, dan kekuasaan yang pada bangsa semacam itu diberikan takhayul. Demikian kita melihat, dalam Tacitus, bahwa imam sangat dipercaya pada orang Jerman, bahwa mereka menaruh ketertiban dalam perkumpulan rakyat. Hanya mereka yang diizinkan menghukum, mengikat, memukul: yang mereka lakukan, bukan oleh perintah pangeran, maupun untuk menjatuhkan hukuman, tetapi seperti oleh ilham ketuhanan, yang selalu hadir bagi mereka yang berperang, Catatan: Silentium per Sacerdotes, quibus & coercendi jus est, imperatur. De morib. Germ.; Nec regibus libera aut infinita potestas. Ceterùm neque animadvertere, neque vincire, neque verberare, nisi sacerdotibus est permissum; non quasi in pœnam, nec ducis jussu, sed velut Deo imperante, quem adesse bellatoribus credunt. Ibid.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    },
+    {
+      "english": "Il ne faut pas être étonné si, dès le commencement de la premiere race, on voit les évêques arbitres des jugemens, si on les voit paroître dans les assemblées de la nation, s’ils influent si fort dans les résolutions des rois, & si on leur donne tant de biens. Note: Voyez la constitution de Clotaire de l’an 560, article 6.",
+      "french": "Il ne faut pas être étonné si, dès le commencement de la premiere race, on voit les évêques arbitres des jugemens, si on les voit paroître dans les assemblées de la nation, s’ils influent si fort dans les résolutions des rois, & si on leur donne tant de biens. Note: Voyez la constitution de Clotaire de l’an 560, article 6.",
+      "id": "EDL-25.76",
+      "indonesian": "Tidak perlu heran jika, sejak permulaan dinasti pertama, terlihat uskup menjadi penengah pengadilan, jika terlihat mereka tampil dalam perkumpulan bangsa, jika mereka sedemikian mempengaruhi keputusan raja, dan jika orang memberi mereka begitu banyak harta. Catatan: Lihat konstitusi Clotaire tahun 560, pasal 6.",
+      "section": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-25.01",
+    "last_paragraph_id": "EDL-25.76",
+    "sections": [
+      "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)"
+    ]
+  },
+  "reflection_questions": [
+    "Aturan masa kini apa yang masih dipertahankan padahal cara hidup yang melahirkannya sudah hilang?",
+    "Harta macam apa yang paling mudah diubah menjadi kekuasaan, dan aturan apa yang dapat membatasinya?",
+    "Bagaimana aturan waris dapat membentuk atau memecah negara?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-25",
+  "sort_order": 25,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2 (Montesquieu Esprit des Lois 1777 Garnier 2.djvu), Livre XVIII",
+    "url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L18/C16"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 2 (Montesquieu Esprit des Lois 1777 Garnier 2.djvu), Livre XVIII",
+  "source_url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L18/C16",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Paruh kedua Buku XVIII bergerak dari uang dan takhayul ke sejarah hukum Franka. Tanpa uang, ketidakadilan terutama kekerasan dan kesetaraan dipaksakan karena harta tidak dapat ditimbun untuk merusak orang lain; dengan uang lahir ketidakadilan kelicikan yang menuntut hukum sipil baik. Takhayul dapat mengalahkan keadaan itu, seperti Natchez yang kepalanya dipandang saudara matahari. Orang Arab yang bebas dan orang Tartar yang diperbudak politik dibandingkan dari ada tidaknya tempat perlindungan. Kemudian Bab XXII yang sangat panjang membedah undang-undang Salik: tanah Salik adalah tanah rumah, diberikan kepada laki-laki yang menghuninya, bukan pengutamaan abadi satu jenis kelamin; anak perempuan hanya dikecualikan bila bersaing dengan saudara laki-laki, dan fief bukan asal-usulnya. Dari hukum sipil itu Montesquieu menurunkan pewarisan mahkota Prancis dan pembagian kerajaan di antara saudara. Bab-bab penutup tentang rambut panjang, perkawinan raja, kedewasaan pada usia lima belas tahun, adopsi dengan senjata, pembunuhan keluarga Clovis, perkumpulan bangsa, dan otoritas imam memperlihatkan lembaga dinasti pertama lahir dari cara hidup bangsa yang tidak membudidayakan tanah.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "L’égalité est donc forcée ; aussi leurs chefs ne sont-ils point despotiques",
+        "explanation": "Bab XVII menyatakan bangsa tanpa uang mempunyai sedikit kebutuhan yang dipenuhi mudah dan setara, sehingga kesetaraan dipaksakan dan kepala mereka tidak despotik. Mekanismenya ialah harta yang tidak dapat ditimbun: hasil buruan, ikan, dan ternak tidak dapat dikumpulkan cukup untuk merusak semua orang lain, sedangkan tanda kekayaan dapat. Ini teori material tentang korupsi: bentuk harta menentukan kemudahan membeli kesetiaan. Klaimnya terlalu mutlak, tetapi pertanyaannya tetap berguna — harta macam apa yang paling mudah diubah menjadi kekuasaan politik?"
+      },
+      {
+        "arabic_phrase": "Les préjugés de la superstition sont supérieurs à tous les autres préjugés",
+        "explanation": "Bab XVIII mengakui pengecualian terhadap teori cara hidup: takhayul dapat mengalahkan keadaan yang seharusnya menjaga kebebasan, seperti kepala Natchez yang mengatur harta rakyat dan dipandang saudara matahari. Prasangka takhayul lebih kuat daripada prasangka lain dan alasannya mengalahkan alasan lain. Pengakuan ini menunjukkan Montesquieu tahu sebab alami tidak bekerja sendirian; kepercayaan dapat melembagakan despotisme bahkan pada bangsa liar. Pembaca perlu memeriksa contoh Natchez secara historis, tetapi gagasan legitimasi sakral sebagai sumber kekuasaan tetap penting."
+      },
+      {
+        "arabic_phrase": "la terre salique étoit la terre de la maison",
+        "explanation": "Inti Bab XXII ialah etimologi dan sejarah lembaga: salique berasal dari sala, rumah, sehingga tanah Salik adalah tanah rumah beserta pagarnya, satu-satunya milik orang Jerman yang tanah garapannya diberikan hanya setahun. Karena itu tanah itu diberikan kepada laki-laki yang tinggal dan harus menghuni rumah, sedangkan anak perempuan pindah ke rumah lain. Penjelasan ini mengubah undang-undang Salik dari misteri pengutamaan laki-laki menjadi aturan ekonomis rumah tangga penggembala. Ketepatan etimologinya dapat diperdebatkan ahli, tetapi cara membaca hukum dari cara hidup adalah pelajaran metodenya."
+      },
+      {
+        "arabic_phrase": "Ce ne fut point la loi salique qui, en bornant la succession des femmes, forma l’établissement des fiefs",
+        "explanation": "Montesquieu membalik arah sebab yang lazim: bukan undang-undang Salik yang membentuk fief dengan membatasi pewarisan perempuan, melainkan penetapan fief yang kemudian membatasi pewarisan perempuan dan ketentuan Salik. Ia membuktikannya dengan titel alleu, fief yang mula-mula tidak turun-temurun, dan kebiasaan Salik yang ada sebelum penaklukan. Pembalikan sebab-akibat ini adalah contoh kritik sejarah hukum: lembaga kemudian tidak boleh dibaca mundur ke teks yang lebih tua. Ia juga menunjukkan pembatasan perempuan dapat mengeras oleh lembaga baru, bukan oleh teks asal saja."
+      },
+      {
+        "arabic_phrase": "la disposition de la loi civile força la loi politique",
+        "explanation": "Dari tanah Salik Montesquieu menurunkan pewarisan mahkota: bangsa yang hukum sipilnya tidak memberi anak perempuan hak mewarisi tanah bersama saudara laki-laki juga tidak memberi mereka mahkota, sedangkan Wisigoth yang menerima anak perempuan mewarisi tanah menjadikan perempuan mampu mewarisi mahkota. Ketentuan hukum sipil memaksa hukum politik. Demikian pula semua saudara laki-laki mewarisi tanah dan mahkota, sehingga kerajaan terbagi. Gagasan besarnya ialah aturan waris rumah tangga dapat membentuk konstitusi kerajaan; sejarah politik tidak hanya dibuat keputusan raja."
+      },
+      {
+        "arabic_phrase": "La loi séparoit sans cesse la monarchie ; la crainte, l’ambition & la cruauté vouloient la réunir",
+        "explanation": "Bab XXIX merangkum tragedi dinasti pertama: undang-undang membagi monarki di antara saudara, sedangkan rasa takut, ambisi, dan kekejaman ingin menyatukannya kembali melalui pembunuhan keluarga, dari Clovis sampai anak dan penerusnya. Kalimat ini menunjukkan akibat kelembagaan yang tidak dimaksudkan: aturan waris yang masuk akal untuk tanah rumah menjadi sumber perang saudara ketika diterapkan pada kerajaan. Montesquieu tidak membenarkan kekejaman itu; ia menjelaskannya sebagai hasil benturan antara hukum dan nafsu kekuasaan. Pelajarannya ialah lembaga harus dinilai juga dari insentif kekerasan yang diciptakannya."
+      }
+    ],
+    "benefits": [
+      "Memahami bagaimana harta yang dapat ditimbun mengubah korupsi dan kesetaraan.",
+      "Melihat takhayul dan legitimasi sakral sebagai pengecualian teori cara hidup.",
+      "Membaca tanah Salik sebagai tanah rumah, bukan pengutamaan abadi laki-laki.",
+      "Membedakan anak perempuan yang dikecualikan saudara laki-laki dari pengecualian mutlak.",
+      "Membalik arah sebab antara undang-undang Salik dan fief secara kritis.",
+      "Memahami hukum waris sipil yang membentuk pewarisan mahkota dan pembagian kerajaan.",
+      "Menilai lembaga dari insentif kekerasan yang diciptakannya, seperti pembunuhan keluarga Franka."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, paruh kedua Buku XVIII melatih kritik sejarah hukum: baca teks undang-undang yang dikutip utuh, periksa siapa yang dikecualikan dalam keadaan apa, dan jangan membaca lembaga kemudian mundur ke masa sebelumnya. Terapkan cara itu pada aturan masa kini yang diklaim kuno atau alami — tanyakan cara hidup apa yang melahirkannya dan apakah cara hidup itu masih ada. Latihan kedua: petakan harta yang mudah ditimbun dan diubah menjadi pengaruh politik di sekitar Anda, lalu rancang aturan yang membatasi pengubahan itu. Dengan begitu sejarah Franka menjadi alat berpikir kelembagaan, bukan sekadar cerita raja."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah menganggap undang-undang Salik sejak awal melarang mutlak perempuan mewarisi tanah dan mahkota; Montesquieu menunjukkan anak perempuan hanya dikecualikan bila bersaing dengan saudara laki-laki dan dapat mewarisi dalam keadaan lain. Kekeliruan kedua ialah menyamakan tanah Salik dengan fief; ia membuktikan tanah itu alleu dan fief datang kemudian. Kekeliruan ketiga ialah menerima gambaran orang Tartar, Arab, dan Jerman sebagai watak bangsa yang tetap. Kekeliruan keempat ialah membaca pembunuhan keluarga Franka sebagai kekejaman pribadi semata; Montesquieu mengaitkannya dengan aturan pembagian kerajaan.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre XVIII (edisi Garnier, Londres, 1777, tome 2), transkripsi Wikisource Prancis",
+      "Montesquieu, De l’esprit des lois (1748), Pemberitahuan Pengarang tentang kebajikan politik"
+    ]
+  },
+  "title_id": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)",
+  "title_original": "De l'esprit des lois — Livre XVIII. Des Lois dans le rapport qu’elles ont avec la nature du terrain (Chapitres XVI–XXXI)",
+  "toc_label": "Unit 25 — Buku XVIII. Tentang undang-undang dalam kaitan yang dimilikinya dengan sifat tanah (Bab XVI–XXXI)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku XVIII Bab XVI–XXXI, paruh kedua dari total 31 bab diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 2 (halaman djvu 187–216, tercetak hlm. 155–184): 76 blok (judul buku/bab dan paragraf), 5374 kata Prancis terkirim = kata sumber termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0. Penanda nomor catatan dan aparat halaman/kepala halaman dibuang; huruf s panjang (ſ) pada sebagian halaman dinormalkan menjadi s, ejaan abad ke-18 lain dipertahankan (esclavage, connoissance, monnoie, &). Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (4300 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Bab XXII sangat panjang (28 blok) sehingga paruh kedua lebih besar daripada paruh pertama. Kolasi visual penuh terhadap faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: la terre salique étoit la terre de la maison: Substring persis Bab XXII; inti tafsir Salik Montesquieu. [terverifikasi]; Teks titel alleu undang-undang Salik, Bab XXII: Dikutip Montesquieu dari Tit. 62; kolasi edisi hukum Salik cek terbuka untuk ahli. [cek terbuka]; Kutipan Latin Tacitus dan Cassiodorus Bab XXII–XXXI: Dinisbatkan sebagaimana catatan pengarang; ketepatan kutipan cek terbuka. [cek terbuka]; Kalimat akhir Bab XXXI berakhir koma dalam transkripsi: Dipertahankan apa adanya; kelengkapan kalimat kolasi faksimile cek terbuka. [cek terbuka]"
+  ]
+}
