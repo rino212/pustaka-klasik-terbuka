@@ -1,0 +1,932 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI): 74 blok Prancis/Indonesia sejajar 1:1 (EDL-8.01–EDL-8.74); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-8-done",
+  "glossary": [
+    {
+      "definition": "conséquences = akibat; principes = prinsip; simplicité = kesederhanaan; lois civiles = undang-undang sipil; lois criminelles = undang-undang pidana; peines = hukuman.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "simplicité des lois civiles = kesederhanaan undang-undang sipil; gouvernemens = pemerintahan.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "gouvernement monarchique = pemerintahan monarki; tribunaux = pengadilan; décisions = keputusan; propriété = kepemilikan; constitution = konstitusi.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "justice = keadilan; honneur = kehormatan; juge = hakim; dépôt = simpanan.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "regles = aturan; restrictions = pembatasan; extensions = perluasan; cas particuliers = hal khusus.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "rang = pangkat; origine = asal; condition = keadaan; biens = harta; propres = harta bawaan; acquêts = perolehan; fiefs = tanah lungguh; rentes = sewa.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "fiefs héréditaires = tanah lungguh turun-temurun; noblesse = kebangsawanan; propriétaire = pemilik; cadets = anak bungsu.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "monarque = raja; provinces = provinsi; coutumes = kebiasaan; despote = despot; volonté rigide = kehendak kaku.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "jugemens = penghakiman; jurisprudence = yurisprudensi; décisions contradictoires = keputusan bertentangan; abus = penyalahgunaan; législateur = pembuat undang-undang.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "distinctions = perbedaan; privileges = hak istimewa; exceptions = pengecualian.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "plaider = berperkara; tribunal = pengadilan.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "états despotiques = negara despotik; terres du prince = tanah pangeran; successions = pewarisan; filles esclaves = anak perempuan budak; esclaves = budak; volonté propre = kehendak sendiri.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "honneur = kehormatan; despotisme = despotisme; vide = kosong.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "voyageurs = pelancong; lois civiles = undang-undang sipil; loi écrite = undang-undang tertulis; coutumes = kebiasaan; préceptes religieux = ajaran agama.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "dispute = perselisihan; procès = perkara; plaideurs = pihak berperkara; injustice = ketidakadilan.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "simplicité des lois criminelles = kesederhanaan undang-undang pidana.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "justice = keadilan; Turquie = Turki; ignorans = bodoh.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "formalités de la justice = formalitas keadilan; citoyen = warga; liberté = kebebasan; sureté = keamanan; prix = harga.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "Turquie = Turki; fortune = kekayaan; honneur = kehormatan; bacha = pasya; coups de bâton = pukulan tongkat.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "passions des plaideurs = nafsu pihak berperkara; crainte = rasa takut; révolutions = revolusi; anéantissement = pemusnahan diri.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "états modérés = negara sederhana; citoyen = warga; honneur = kehormatan; patrie = tanah air; défendre = mempertahankan.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "absolu = mutlak; simplifier les lois = menyederhanakan undang-undang; liberté des sujets = kebebasan kawula.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "républiques = republik; formalités = formalitas; monarchies = monarki; honneur = kehormatan; liberté = kebebasan.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "égaux = setara; gouvernement républicain = pemerintahan republik; gouvernement despotique = pemerintahan despotik.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "gouvernemens = pemerintahan; juger = mengadili; texte précis de la Loi = teks undang-undang tepat.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "république = republik; maniere de juger = cara mengadili; éphores = ephor; lois précises = undang-undang tepat.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "états despotiques = negara despotik; juge = hakim; regle = aturan; esprit de la loi = semangat undang-undang; lettre de la loi = huruf undang-undang.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "accusé coupable = terdakwa bersalah; peine = hukuman; Angleterre = Inggris; jurés = juri; fait = fakta.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "maniere de former les jugemens = cara membentuk penghakiman.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "juges = hakim; arbitres = arbiter; avis = pendapat; peuple = rakyat; jurisconsulte = ahli hukum; condamner = menghukum; absoudre = membebaskan.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "formules d’actions = formula tindakan; état de la question = keadaan pertanyaan; peuple = rakyat.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "demande précise = tuntutan tepat; préteurs = praetor; bonne foi = itikad baik; jurisconsultes François = ahli hukum Prancis.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "gouvernemens = pemerintahan; Souverain = Penguasa; juge = hakim.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "Machiavel = Machiavelli; liberté de Florence = kebebasan Firenze; crimes de lese-majesté = kejahatan pengkhianatan; intérêt politique = kepentingan politik; sureté des particuliers = keamanan perseorangan.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "législateurs de Rome = pembuat undang-undang Roma; accusés = terdakwa; exiler = mengasingkan diri; biens consacrés = harta dikuduskan; confiscation = penyitaan.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "Solon = Solon; abus = penyalahgunaan; Aréopage = Areopagus; accusé absous = terdakwa dibebaskan; condamné = dihukum; censure = sensor.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "lenteur = kelambatan; prisonnier = tawanan; sang froid = darah dingin.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "états despotiques = negara despotik; prince = pangeran; monarchies = monarki; constitution détruite = konstitusi hancur; crainte = rasa takut; confiance = kepercayaan.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "états monarchiques = negara monarki; partie = pihak; accusés = terdakwa; juge & partie = hakim dan pihak.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "confiscations = penyitaan; crimes = kejahatan; juge & partie = hakim dan pihak.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "souveraineté = kedaulatan; faire grace = memberikan anugerah; jugemens = penghakiman; contradiction = pertentangan.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "idées confondues = gagasan tercampur; absous = dibebaskan; grace = anugerah.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "Louis XIII = Louis XIII; duc de la Valette = adipati La Valette; parlement = parlemen; graces = anugerah; condamnations = hukuman; sellette = kursi terdakwa.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "jugemens du prince = penghakiman pangeran; injustices = ketidakadilan; abus = penyalahgunaan; courtisans = courtiers; empereurs Romains = kaisar Romawi.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "Claude = Claudius; Tacite = Tacitus; magistrats = pejabat; rapines = perampasan; Néron = Nero; affranchis = orang merdeka.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "Arcadius = Arcadius; calomniateurs = pemfitnah; cour = istana; rescrit = reskrip; avarice = ketamakan.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "Procope = Prokopius; Justinien = Yustinianus; juges = hakim; tribunaux déserts = pengadilan kosong; palais = istana; lois vendues = undang-undang dijual.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "lois = undang-undang; yeux du prince = mata pangeran; tribunaux = pengadilan; séducteurs = penyesat.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "monarchie = monarki; ministres = menteri; juger = mengadili.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "ministres du prince = menteri pangeran; affaires contentieuses = urusan diperselisihkan; affaires fiscales = urusan fiskal; juges = hakim.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "conseil du monarque = dewan raja; tribunaux de judicature = pengadilan kehakiman; passion = nafsu; sang froid = darah dingin.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "magistrat unique = pejabat tunggal.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "gouvernement despotique = pemerintahan despotik; juge unique = hakim tunggal; Appius = Appius; Virginie = Virginia; esclave = budak; jugement définitif = penghakiman definitif.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "accusations = tuduhan; divers gouvernemens = berbagai pemerintahan.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "Rome = Roma; citoyen = warga; bien public = kebaikan publik; délateurs = pengadu; vices = keburukan; talens = bakat; honneurs = kehormatan; fortune = kekayaan.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "loi admirable = undang-undang mengagumkan; officier = pejabat; tribunal = pengadilan; crimes = kejahatan; vengeur public = pembalas publik; dénonciateur = pengadu.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "lois de Platon = undang-undang Plato; magistrats = pejabat; secours = bantuan; partie publique = pihak publik; citoyens = warga.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "sévérité des peines = kekerasan hukuman; divers gouvernemens = berbagai pemerintahan.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "gouvernement despotique = pemerintahan despotik; terreur = teror; monarchie = monarki; république = republik; honneur = kehormatan; vertu = kebajikan.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "états modérés = negara sederhana; amour de la patrie = cinta tanah air; honte = rasa malu; blâme = celaan; lois civiles = undang-undang sipil.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; punir les crimes = menghukum kejahatan; prévenir = mencegah; mœurs = adat; supplices = siksaan.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "auteurs Chinois = pengarang Cina; empire = kekaisaran; supplices = siksaan; révolution = revolusi; mœurs = adat.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "états d’Europe = negara Eropa; peines = hukuman; liberté = kebebasan.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "pays despotiques = negeri despotik; mort = mati; vie = hidup; supplices rigoureux = siksaan keras; états modérés = negara sederhana.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "heureux = bahagia; malheureux = malang; dureté = kekerasan; moines = rahib; conquérans = penakluk; douceur = kelembutan; pitié = belas kasihan.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "nations = bangsa; peuples sauvages = bangsa liar; gouvernemens despotiques = pemerintahan despotik; cruel = kejam; douceur = kelembutan.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "histoires = sejarah; justice atroce = keadilan kejam; sultans = sultan; nature humaine = hakikat manusia.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "gouvernemens modérés = pemerintahan sederhana; législateur = pembuat undang-undang; peines = hukuman; Sparte = Sparta; vierges = perawan.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "anciennes lois françoises = undang-undang Prancis kuno.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "esprit de la monarchie = semangat monarki; peines pécuniaires = hukuman uang; nobles = bangsawan; crimes = kejahatan; vilain = orang hina; corps = tubuh.",
+      "term": "Blok 70"
+    },
+    {
+      "definition": "peuple vertueux = bangsa berbudi; peu de peines = sedikit hukuman.",
+      "term": "Blok 71"
+    },
+    {
+      "definition": "peuple Romain = bangsa Romawi; probité = kejujuran; législateur = pembuat undang-undang; ordonnances = ordonansi; conseils = nasihat.",
+      "term": "Blok 72"
+    },
+    {
+      "definition": "lois royales = undang-undang kerajaan; lois des douze tables = undang-undang dua belas tabel; loi Valérienne = undang-undang Valeria; loi Porcie = undang-undang Porcia; police = kepolisian.",
+      "term": "Blok 73"
+    },
+    {
+      "definition": "loi Valérienne = undang-undang Valeria; magistrats = pejabat; citoyen = warga; appellé au peuple = mengajukan banding kepada rakyat; méchant = jahat.",
+      "term": "Blok 74"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-8",
+  "id_number": 8,
+  "intro": "Unit 8 memuat Buku VI Bab I–XI dari 21 bab: kesederhanaan hukum sipil dan pidana menurut rezim, pengadilan dan preseden, perbedaan status dan harta, hak istimewa, kekosongan hukum sipil dalam despotisme, formalitas keadilan sebagai harga kebebasan, teks undang-undang yang tepat, pembentukan penghakiman, penguasa sebagai hakim, larangan menteri mengadili, hakim tunggal, tuduhan dan pengadu, kekerasan hukuman, hukum Prancis kuno, dan rakyat berbudi yang memerlukan sedikit hukuman. Perbudakan, anak perempuan budak, mahar dan keuntungan perempuan, kekerasan yudisial, pukulan, hukuman badan, serta gambaran Turki, India, Mazulipatan, dan Weda harus dibaca kritis sebagai laporan dan generalisasi abad ke-18, bukan pembenaran kekerasan atau ketimpangan; contoh Sparta tentang meminjamkan istri dalam Bab IX juga memerlukan pagar gender. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)",
+  "lessons_for_youth": [
+    "Menguji konsistensi putusan hari ini dengan preseden kemarin.",
+    "Membedakan kesederhanaan hukum yang melindungi hak dari kesederhanaan despotik yang miskin hak.",
+    "Menilai formalitas sebagai harga kebebasan dalam satu perkara nyata.",
+    "Menolak pihak berkepentingan menjadi hakim atas perkaranya sendiri.",
+    "Mewaspadai hakim tunggal dan tuduhan tanpa pengadu yang bertanggung jawab.",
+    "Melihat hukuman keras sebagai tanda teror, bukan otomatis kekuatan hukum.",
+    "Memberi pagar kritis pada contoh budak, perempuan, dan bangsa lain dalam teks."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)",
+  "number": 8,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-8",
+  "paragraphs": [
+    {
+      "english": "LIVRE VI. Conséquences des principes des divers gouvernemens, par rapport à la simplicité des Lois civiles & criminelles, la forme des jugemens, & l’établissement des peines.",
+      "french": "LIVRE VI. Conséquences des principes des divers gouvernemens, par rapport à la simplicité des Lois civiles & criminelles, la forme des jugemens, & l’établissement des peines.",
+      "id": "EDL-8.01",
+      "indonesian": "BUKU VI. Akibat prinsip-prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE PREMIER. — De la simplicité des lois civiles dans les divers gouvernemens.",
+      "french": "CHAPITRE PREMIER. — De la simplicité des lois civiles dans les divers gouvernemens.",
+      "id": "EDL-8.02",
+      "indonesian": "BAB I. — Tentang kesederhanaan undang-undang sipil dalam berbagai pemerintahan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Le gouvernement monarchique ne comporte pas des lois aussi simples que le despotique. Il y faut des tribunaux. Ces tribunaux donnent des décisions; elles doivent être conservées; elles doivent être apprises, pour que l’on y juge aujourd’hui comme l’on y jugea hier, & que la propriété & la vie des citoyens y soient assurées & fixes comme la constitution même de l’état.",
+      "french": "Le gouvernement monarchique ne comporte pas des lois aussi simples que le despotique. Il y faut des tribunaux. Ces tribunaux donnent des décisions; elles doivent être conservées; elles doivent être apprises, pour que l’on y juge aujourd’hui comme l’on y jugea hier, & que la propriété & la vie des citoyens y soient assurées & fixes comme la constitution même de l’état.",
+      "id": "EDL-8.03",
+      "indonesian": "Pemerintahan monarki tidak memungkinkan undang-undang sesederhana pemerintahan despotik. Di dalamnya diperlukan pengadilan. Pengadilan ini memberikan keputusan; keputusan itu harus dilestarikan; harus dipelajari, agar orang mengadili hari ini sebagaimana orang mengadili kemarin, dan agar kepemilikan dan nyawa warga terjamin dan tetap seperti konstitusi negara itu sendiri.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans une monarchie, l’administration d’une justice qui ne décide pas seulement de la vie & des biens, mais aussi de l’honneur, demande des recherches scrupuleuses. La délicatesse du juge augmente à mesure qu’il a un plus grand dépôt, & qu’il prononce sur de plus grands intérêts.",
+      "french": "Dans une monarchie, l’administration d’une justice qui ne décide pas seulement de la vie & des biens, mais aussi de l’honneur, demande des recherches scrupuleuses. La délicatesse du juge augmente à mesure qu’il a un plus grand dépôt, & qu’il prononce sur de plus grands intérêts.",
+      "id": "EDL-8.04",
+      "indonesian": "Dalam monarki, penyelenggaraan keadilan yang tidak hanya memutuskan nyawa dan harta, tetapi juga kehormatan, menuntut penelitian yang teliti. Kehalusan hakim bertambah seiring ia mempunyai simpanan lebih besar, dan memutuskan kepentingan lebih besar.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Il ne faut donc pas être étonné de trouver dans les lois de ces états tant de regles, de restrictions, d’extensions, qui multiplient les cas particuliers, & semblent faire un art de la raison même.",
+      "french": "Il ne faut donc pas être étonné de trouver dans les lois de ces états tant de regles, de restrictions, d’extensions, qui multiplient les cas particuliers, & semblent faire un art de la raison même.",
+      "id": "EDL-8.05",
+      "indonesian": "Karena itu orang tidak boleh heran menemukan dalam undang-undang negara-negara ini begitu banyak aturan, pembatasan, perluasan, yang memperbanyak hal khusus, dan tampaknya menjadikan akal itu sendiri suatu kesenian.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "La différence de rang, d’origine, de condition, qui est établie dans le gouvernement monarchique, entraîne souvent des distinctions dans la nature des biens; & des lois, relatives à la constitution de cet état, peuvent augmenter le nombre de ces distinctions. Ainsi parmi nous, les biens sont propres, acquêts, ou conquêts; dotaux, paraphernaux; paternels & maternels; meubles de plusieurs especes; libres, substitués; du lignage ou non; nobles, en franc-aleu, ou roturiers; rentes foncieres, ou constituées à prix d’argent. Chaque sorte de bien est soumise à des regles particulieres; il faut les suivre pour en disposer: ce qui ôte encore de la simplicité.",
+      "french": "La différence de rang, d’origine, de condition, qui est établie dans le gouvernement monarchique, entraîne souvent des distinctions dans la nature des biens; & des lois, relatives à la constitution de cet état, peuvent augmenter le nombre de ces distinctions. Ainsi parmi nous, les biens sont propres, acquêts, ou conquêts; dotaux, paraphernaux; paternels & maternels; meubles de plusieurs especes; libres, substitués; du lignage ou non; nobles, en franc-aleu, ou roturiers; rentes foncieres, ou constituées à prix d’argent. Chaque sorte de bien est soumise à des regles particulieres; il faut les suivre pour en disposer: ce qui ôte encore de la simplicité.",
+      "id": "EDL-8.06",
+      "indonesian": "Perbedaan pangkat, asal, keadaan, yang ditetapkan dalam pemerintahan monarki, sering membawa perbedaan dalam hakikat harta; dan undang-undang, yang berkaitan dengan konstitusi negara ini, dapat menambah jumlah perbedaan ini. Demikianlah di kalangan kita, harta adalah harta bawaan, perolehan, atau perolehan bersama; mahar, harta di luar mahar; ayah dan ibu; benda bergerak berbagai macam; bebas, disubstitusi; dari keluarga atau bukan; bangsawan, bebas penuh, atau rakyat biasa; sewa tanah, atau ditetapkan dengan harga uang. Setiap macam harta tunduk kepada aturan khusus; orang harus mengikutinya untuk mengaturnya: hal itu lagi menghapus kesederhanaan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans nos gouvernemens, les fiefs sont devenus héréditaires. Il a fallu que la noblesse eût une certaine consistance, afin que le propriétaire du fief fût en état de servir le prince. Cela a dû produire bien des variétés: par exemple, il y a des pays où l’on n’a pu partager les fiefs entre les freres; dans d’autres, les cadets ont pu avoir leur subsistance avec plus d’étendue.",
+      "french": "Dans nos gouvernemens, les fiefs sont devenus héréditaires. Il a fallu que la noblesse eût une certaine consistance, afin que le propriétaire du fief fût en état de servir le prince. Cela a dû produire bien des variétés: par exemple, il y a des pays où l’on n’a pu partager les fiefs entre les freres; dans d’autres, les cadets ont pu avoir leur subsistance avec plus d’étendue.",
+      "id": "EDL-8.07",
+      "indonesian": "Dalam pemerintahan kita, tanah lungguh telah menjadi turun-temurun. Kebangsawanan harus mempunyai kekonsistenan tertentu, agar pemilik tanah lungguh berada dalam keadaan melayani pangeran. Hal itu harus menghasilkan banyak keragaman: misalnya, ada negeri tempat orang tidak dapat membagi tanah lungguh antara saudara; di negeri lain, anak bungsu dapat mempunyai nafkahnya dengan lebih luas.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Le monarque, qui connoît chacune de ses provinces, peut établir diverses lois, ou souffrir différentes coutumes. Mais le despote ne connoît rien, & ne peut avoir d’attention sur rien; il lui faut une allure générale; il gouverne par une volonté rigide qui est par-tout la même; tout s’applanit sous ses pieds.",
+      "french": "Le monarque, qui connoît chacune de ses provinces, peut établir diverses lois, ou souffrir différentes coutumes. Mais le despote ne connoît rien, & ne peut avoir d’attention sur rien; il lui faut une allure générale; il gouverne par une volonté rigide qui est par-tout la même; tout s’applanit sous ses pieds.",
+      "id": "EDL-8.08",
+      "indonesian": "Raja, yang mengetahui setiap provinsinya, dapat menetapkan berbagai undang-undang, atau menanggung kebiasaan berbeda. Tetapi despot tidak mengetahui apa pun, dan tidak dapat mempunyai perhatian atas apa pun; ia memerlukan langkah umum; ia memerintah melalui kehendak kaku yang di mana-mana sama; segala sesuatu diratakan di bawah kakinya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "À mesure que les jugemens des tribunaux se multiplient dans les monarchies, la jurisprudence se charge de décisions, qui quelquefois se contredisent; ou parce que les juges qui se succedent pensent différemment; ou parce que les affaires sont tantôt bien, tantôt mal défendues; ou enfin par une infinité d’abus qui se glissent dans tout ce qui passe par la main des hommes. C’est un mal nécessaire, que le législateur corrige de temps en temps, comme contraire même à l’esprit des gouvernemens modérés. Car quand on est obligé de recourir aux tribunaux, il faut que cela vienne de la nature de la constitution, & non pas des contradictions & de l’incertitude des lois.",
+      "french": "À mesure que les jugemens des tribunaux se multiplient dans les monarchies, la jurisprudence se charge de décisions, qui quelquefois se contredisent; ou parce que les juges qui se succedent pensent différemment; ou parce que les affaires sont tantôt bien, tantôt mal défendues; ou enfin par une infinité d’abus qui se glissent dans tout ce qui passe par la main des hommes. C’est un mal nécessaire, que le législateur corrige de temps en temps, comme contraire même à l’esprit des gouvernemens modérés. Car quand on est obligé de recourir aux tribunaux, il faut que cela vienne de la nature de la constitution, & non pas des contradictions & de l’incertitude des lois.",
+      "id": "EDL-8.09",
+      "indonesian": "Seiring penghakiman pengadilan berlipat ganda dalam monarki, yurisprudensi terbebani keputusan, yang kadang-kadang bertentangan; atau karena hakim yang bergantian berpikir berbeda; atau karena urusan kadang dibela dengan baik, kadang buruk; atau akhirnya melalui tak berhingga penyalahgunaan yang menyelinap ke dalam semua yang melewati tangan manusia. Itu adalah kejahatan perlu, yang diperbaiki pembuat undang-undang dari waktu ke waktu, sebagai bertentangan bahkan dengan semangat pemerintahan sederhana. Sebab apabila orang wajib mencari pengadilan, hal itu harus berasal dari hakikat konstitusi, dan bukan dari pertentangan dan ketidakpastian undang-undang.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans les gouvernemens où il y a nécessairement des distinctions dans les personnes, il faut qu’il y ait des privileges. Cela diminue encore la simplicité, & fait mille exceptions.",
+      "french": "Dans les gouvernemens où il y a nécessairement des distinctions dans les personnes, il faut qu’il y ait des privileges. Cela diminue encore la simplicité, & fait mille exceptions.",
+      "id": "EDL-8.10",
+      "indonesian": "Dalam pemerintahan tempat dengan sendirinya ada perbedaan dalam orang, harus ada hak istimewa. Hal itu lagi mengurangi kesederhanaan, dan membuat seribu pengecualian.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Un des privileges le moins à charge à la société, & sur-tout à celui qui le donne, c’est de plaider devant un tribunal, plutôt que devant un autre. Voilà de nouvelles affaires; c’est-à-dire, celles où il s’agit de savoir devant quel tribunal il faut plaider.",
+      "french": "Un des privileges le moins à charge à la société, & sur-tout à celui qui le donne, c’est de plaider devant un tribunal, plutôt que devant un autre. Voilà de nouvelles affaires; c’est-à-dire, celles où il s’agit de savoir devant quel tribunal il faut plaider.",
+      "id": "EDL-8.11",
+      "indonesian": "Salah satu hak istimewa yang paling tidak membebani masyarakat, dan terutama yang memberikannya, adalah berperkara di hadapan satu pengadilan, daripada di hadapan pengadilan lain. Itulah urusan baru; yaitu, urusan tempat dipersoalkan mengetahui di hadapan pengadilan mana orang harus berperkara.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Les peuples des états despotiques sont dans un cas bien différent. Je ne sais sur quoi, dans ces pays, le législateur pourroit statuer, ou le magistrat juger. Il suit, de ce que les terres appartiennent au prince, qu’il n’y a presque point de lois civiles sur la propriété des terres. Il suit, du droit que le souverain a de succéder, qu’il n’y en a pas non plus sur les successions. Le négoce exclusif qu’il fait dans quelques pays, rend inutiles toutes sortes de lois sur le commerce. Les mariages que l’on y contracte avec des filles esclaves, font qu’il n’y a guere de lois civiles sur les dots & sur les avantages des femmes. Il résulte encore de cette prodigieuse multitude d’esclaves, qu’il n’y a presque point de gens qui ayent une volonté propre, & qui par conséquent doivent répondre de leur conduite devant un juge. La plupart des actions morales, qui ne sont que les volontés du pere, du mari, du maître, se reglent par eux, & non par les magistrats.",
+      "french": "Les peuples des états despotiques sont dans un cas bien différent. Je ne sais sur quoi, dans ces pays, le législateur pourroit statuer, ou le magistrat juger. Il suit, de ce que les terres appartiennent au prince, qu’il n’y a presque point de lois civiles sur la propriété des terres. Il suit, du droit que le souverain a de succéder, qu’il n’y en a pas non plus sur les successions. Le négoce exclusif qu’il fait dans quelques pays, rend inutiles toutes sortes de lois sur le commerce. Les mariages que l’on y contracte avec des filles esclaves, font qu’il n’y a guere de lois civiles sur les dots & sur les avantages des femmes. Il résulte encore de cette prodigieuse multitude d’esclaves, qu’il n’y a presque point de gens qui ayent une volonté propre, & qui par conséquent doivent répondre de leur conduite devant un juge. La plupart des actions morales, qui ne sont que les volontés du pere, du mari, du maître, se reglent par eux, & non par les magistrats.",
+      "id": "EDL-8.12",
+      "indonesian": "Bangsa negara despotik berada dalam hal yang sangat berbeda. Saya tidak tahu atas apa, di negeri-negeri ini, pembuat undang-undang dapat menetapkan, atau pejabat mengadili. Dari bahwa tanah milik pangeran, timbul hampir tidak ada undang-undang sipil tentang kepemilikan tanah. Dari hak yang dimiliki penguasa untuk mewarisi, timbul juga tidak ada undang-undang tentang pewarisan. Perdagangan eksklusif yang dilakukannya di beberapa negeri menjadikan tidak berguna segala macam undang-undang perdagangan. Perkawinan yang diadakan orang di dalamnya dengan anak perempuan budak membuat hampir tidak ada undang-undang sipil tentang mahar dan keuntungan perempuan. Dari kerumunan budak yang luar biasa ini juga timbul hampir tidak ada orang yang mempunyai kehendak sendiri, dan yang karena itu harus mempertanggungjawabkan perilakunya di hadapan hakim. Kebanyakan tindakan moral, yang hanyalah kehendak ayah, suami, tuan, diatur oleh mereka, dan bukan oleh para pejabat.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "J’oubliois de dire que ce que nous appellons l’honneur, étant à peine connu dans ces états, toutes les affaires qui regardent cet honneur, qui est un si grand chapitre parmi nous, n’y ont point de lieu. Le despotisme se suffit à lui-même; tout est vide autour de lui.",
+      "french": "J’oubliois de dire que ce que nous appellons l’honneur, étant à peine connu dans ces états, toutes les affaires qui regardent cet honneur, qui est un si grand chapitre parmi nous, n’y ont point de lieu. Le despotisme se suffit à lui-même; tout est vide autour de lui.",
+      "id": "EDL-8.13",
+      "indonesian": "Saya lupa mengatakan bahwa apa yang kita sebut kehormatan, karena hampir tidak dikenal dalam negara-negara ini, semua urusan yang menyangkut kehormatan ini, yang merupakan bab begitu besar di kalangan kita, tidak mempunyai tempat di dalamnya. Despotisme mencukupi dirinya sendiri; segala sesuatu kosong di sekitarnya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Aussi, lorsque les voyageurs nous décrivent les pays où il regne, rarement nous parlent-ils des lois civiles. Note: Au Mazulipatan, on n’a pu découvrir qu’il y eût de loi écrite. Voyez le recueil des voyages qui ont servi à l’établissement de la compagn. des Indes, tom. IV, part. I, p. 391. Les Indiens ne se reglent, dans les jugemens, que sur de certaines coutumes. Le Vedan & autres livres pareils, ne contiennent point de lois civiles, mais des préceptes religieux. Voyez lettres édif. quatorzieme recueil.",
+      "french": "Aussi, lorsque les voyageurs nous décrivent les pays où il regne, rarement nous parlent-ils des lois civiles. Note: Au Mazulipatan, on n’a pu découvrir qu’il y eût de loi écrite. Voyez le recueil des voyages qui ont servi à l’établissement de la compagn. des Indes, tom. IV, part. I, p. 391. Les Indiens ne se reglent, dans les jugemens, que sur de certaines coutumes. Le Vedan & autres livres pareils, ne contiennent point de lois civiles, mais des préceptes religieux. Voyez lettres édif. quatorzieme recueil.",
+      "id": "EDL-8.14",
+      "indonesian": "Karena itu, apabila para pelancong menggambarkan kepada kita negeri tempat ia berkuasa, jarang mereka berbicara kepada kita tentang undang-undang sipil. Catatan: Di Mazulipatan, orang tidak dapat menemukan bahwa ada undang-undang tertulis. Lihat kumpulan perjalanan yang telah berguna untuk pendirian perusahaan Hindia, jilid IV, bagian I, halaman 391. Orang India hanya mengatur diri, dalam penghakiman, menurut kebiasaan tertentu. Weda dan buku lain semacam itu tidak memuat undang-undang sipil, tetapi ajaran agama. Lihat surat-surat membangun, kumpulan keempat belas.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Toutes les occasions de dispute & de procès y sont donc ôtées. C’est ce qui fait en partie qu’on y maltraite si fort les plaideurs: l’injustice de leur demande paroît à découvert, n’étant pas cachée, palliée, ou protegée par une infinité de lois.",
+      "french": "Toutes les occasions de dispute & de procès y sont donc ôtées. C’est ce qui fait en partie qu’on y maltraite si fort les plaideurs: l’injustice de leur demande paroît à découvert, n’étant pas cachée, palliée, ou protegée par une infinité de lois.",
+      "id": "EDL-8.15",
+      "indonesian": "Karena itu semua kesempatan perselisihan dan perkara dihapus di dalamnya. Itulah yang sebagian membuat orang begitu menganiaya para pihak berperkara di dalamnya: ketidakadilan tuntutan mereka tampak terbuka, karena tidak tersembunyi, ditutupi, atau dilindungi oleh tak berhingga undang-undang.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE II. — De la simplicité des lois criminelles dans les divers gouvernemens.",
+      "french": "CHAPITRE II. — De la simplicité des lois criminelles dans les divers gouvernemens.",
+      "id": "EDL-8.16",
+      "indonesian": "BAB II. — Tentang kesederhanaan undang-undang pidana dalam berbagai pemerintahan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "On entend dire sans cesse qu’il faudroit que la justice fût rendue par-tout comme en Turquie. Il n’y aura donc que les plus ignorans de tous les peuples, qui auront vu clair dans la chose du monde qu’il importe le plus aux hommes de savoir?",
+      "french": "On entend dire sans cesse qu’il faudroit que la justice fût rendue par-tout comme en Turquie. Il n’y aura donc que les plus ignorans de tous les peuples, qui auront vu clair dans la chose du monde qu’il importe le plus aux hommes de savoir?",
+      "id": "EDL-8.17",
+      "indonesian": "Orang mendengar dikatakan tanpa henti bahwa keadilan harus diberikan di mana-mana seperti di Turki. Jadi hanya bangsa paling bodoh dari semua bangsa yang akan melihat dengan jelas hal dunia yang paling penting diketahui manusia?",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Si vous examinez les formalités de la justice, par rapport à la peine qu’a un citoyen à se faire rendre son bien ou à obtenir satisfaction de quelque outrage, vous en trouverez sans doute trop: Si vous les regardez dans le rapport qu’elles ont avec la liberté & la sureté des citoyens, vous en trouverez souvent trop peu; & vous verrez que les peines, les dépenses, les longueurs, les dangers même de la justice, sont le prix que chaque citoyen donne pour sa liberté.",
+      "french": "Si vous examinez les formalités de la justice, par rapport à la peine qu’a un citoyen à se faire rendre son bien ou à obtenir satisfaction de quelque outrage, vous en trouverez sans doute trop: Si vous les regardez dans le rapport qu’elles ont avec la liberté & la sureté des citoyens, vous en trouverez souvent trop peu; & vous verrez que les peines, les dépenses, les longueurs, les dangers même de la justice, sont le prix que chaque citoyen donne pour sa liberté.",
+      "id": "EDL-8.18",
+      "indonesian": "Apabila Anda memeriksa formalitas keadilan, berkenaan dengan kesusahan warga untuk membuat hartanya dikembalikan atau memperoleh kepuasan atas suatu penghinaan, Anda tanpa ragu akan menemukan terlalu banyak: apabila Anda melihatnya dalam hubungan yang dimilikinya dengan kebebasan dan keamanan warga, Anda sering akan menemukan terlalu sedikit; dan Anda akan melihat bahwa kesusahan, pengeluaran, kepanjangan, bahkan bahaya keadilan, adalah harga yang diberikan setiap warga untuk kebebasannya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "En Turquie, où l’on fait très-peu d’attention à la fortune, à la vie, à l’honneur des sujets, on termine promptement d’une façon ou d’une autre toutes les disputes. La maniere de les finir est indifférente, pourvu qu’on les finisse. Le bacha d’abord éclairci, fait distribuer à sa fantaisie des coups de bâton sur la plante des pieds des plaideurs, & les renvoie chez eux.",
+      "french": "En Turquie, où l’on fait très-peu d’attention à la fortune, à la vie, à l’honneur des sujets, on termine promptement d’une façon ou d’une autre toutes les disputes. La maniere de les finir est indifférente, pourvu qu’on les finisse. Le bacha d’abord éclairci, fait distribuer à sa fantaisie des coups de bâton sur la plante des pieds des plaideurs, & les renvoie chez eux.",
+      "id": "EDL-8.19",
+      "indonesian": "Di Turki, tempat orang sangat sedikit memperhatikan kekayaan, nyawa, kehormatan kawula, orang mengakhiri dengan cepat dengan satu cara atau cara lain semua perselisihan. Cara mengakhirinya tidak penting, asalkan orang mengakhirinya. Pasya, setelah pertama-tama diterangkan, membuat dibagikan menurut khayalannya pukulan tongkat pada telapak kaki para pihak berperkara, dan mengirim mereka pulang.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Et il seroit bien dangereux que l’on y eût les passions des plaideurs; elles supposent un désir ardent de se faire rendre justice, une haine, une action dans l’esprit, une confiance à poursuivre. Tout cela doit être évité dans un gouvernement où il ne faut avoir d’autre sentiment que la crainte, & où tout mene tout-à-coup, & sans qu’on le puisse prévoir à des révolutions. Chacun doit connoître qu’il ne faut point que le magistrat entende parler de lui, & qu’il ne tient sa sureté que de son anéantissement.",
+      "french": "Et il seroit bien dangereux que l’on y eût les passions des plaideurs; elles supposent un désir ardent de se faire rendre justice, une haine, une action dans l’esprit, une confiance à poursuivre. Tout cela doit être évité dans un gouvernement où il ne faut avoir d’autre sentiment que la crainte, & où tout mene tout-à-coup, & sans qu’on le puisse prévoir à des révolutions. Chacun doit connoître qu’il ne faut point que le magistrat entende parler de lui, & qu’il ne tient sa sureté que de son anéantissement.",
+      "id": "EDL-8.20",
+      "indonesian": "Dan akan sangat berbahaya apabila orang di dalamnya mempunyai nafsu para pihak berperkara; nafsu itu mengandaikan keinginan membara untuk membuat keadilan diberikan, kebencian, tindakan dalam akal, kepercayaan untuk menuntut. Semua itu harus dihindari dalam pemerintahan tempat orang hanya boleh mempunyai perasaan rasa takut, dan tempat segala sesuatu membawa tiba-tiba, dan tanpa orang dapat meramalkannya, kepada revolusi. Setiap orang harus mengetahui bahwa pejabat tidak boleh mendengar tentang dirinya, dan bahwa ia hanya memegang keamanannya dari pemusnahan dirinya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Mais dans les états modérés, où la tête du moindre citoyen est considérable, on ne lui ôte son honneur & ses biens qu’après un long examen: on ne le prive de la vie que lorsque la patrie elle-même l’attaque; & elle ne l’attaque qu’en lui laissant tous les moyens possibles de la défendre.",
+      "french": "Mais dans les états modérés, où la tête du moindre citoyen est considérable, on ne lui ôte son honneur & ses biens qu’après un long examen: on ne le prive de la vie que lorsque la patrie elle-même l’attaque; & elle ne l’attaque qu’en lui laissant tous les moyens possibles de la défendre.",
+      "id": "EDL-8.21",
+      "indonesian": "Tetapi dalam negara sederhana, tempat kepala warga terkecil penting, orang hanya menghapus kehormatan dan hartanya sesudah pemeriksaan panjang: orang hanya merampas nyawanya apabila tanah air itu sendiri menyerangnya; dan tanah air hanya menyerangnya dengan meninggalkan kepadanya semua cara yang mungkin untuk mempertahankannya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Aussi, lorsqu’un homme se rend plus absolu, songe-t-il d’abord à simplifier les lois. On commence dans cet état à être plus frappé des inconvéniens particuliers, que de la liberté des sujets dont on ne se soucie point du tout. Note: César, Cromwell, & tant d’autres.",
+      "french": "Aussi, lorsqu’un homme se rend plus absolu, songe-t-il d’abord à simplifier les lois. On commence dans cet état à être plus frappé des inconvéniens particuliers, que de la liberté des sujets dont on ne se soucie point du tout. Note: César, Cromwell, & tant d’autres.",
+      "id": "EDL-8.22",
+      "indonesian": "Karena itu, apabila seorang manusia menjadikan dirinya lebih mutlak, ia pertama-tama berpikir menyederhanakan undang-undang. Orang mulai dalam keadaan ini lebih terkesan oleh ketidaknyamanan khusus, daripada oleh kebebasan kawula yang sama sekali tidak dipedulikan orang. Catatan: Caesar, Cromwell, dan begitu banyak orang lain.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "On voit que dans les républiques il faut pour le moins autant de formalités que dans les monarchies. Dans l’un & dans l’autre gouvernement, elles augmentent en raison du cas que l’on y fait de l’honneur, de la fortune, de la vie, de la liberté des citoyens.",
+      "french": "On voit que dans les républiques il faut pour le moins autant de formalités que dans les monarchies. Dans l’un & dans l’autre gouvernement, elles augmentent en raison du cas que l’on y fait de l’honneur, de la fortune, de la vie, de la liberté des citoyens.",
+      "id": "EDL-8.23",
+      "indonesian": "Orang melihat bahwa dalam republik diperlukan setidaknya formalitas sebanyak dalam monarki. Dalam pemerintahan yang satu dan yang lain, formalitas bertambah sebanding dengan penghargaan yang dibuat orang di dalamnya kepada kehormatan, kekayaan, nyawa, kebebasan warga.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Les hommes sont tous égaux dans le gouvernement républicain; ils sont égaux dans le gouvernement despotique: dans le premier, c’est parce qu’ils sont tout; dans le second, c’est parce qu’ils ne sont rien.",
+      "french": "Les hommes sont tous égaux dans le gouvernement républicain; ils sont égaux dans le gouvernement despotique: dans le premier, c’est parce qu’ils sont tout; dans le second, c’est parce qu’ils ne sont rien.",
+      "id": "EDL-8.24",
+      "indonesian": "Manusia semuanya setara dalam pemerintahan republik; mereka setara dalam pemerintahan despotik: dalam yang pertama, itu karena mereka adalah segala sesuatu; dalam yang kedua, itu karena mereka bukan apa-apa.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE III. — Dans quels gouvernemens, & dans quels cas on doit juger selon un texte précis de la Loi.",
+      "french": "CHAPITRE III. — Dans quels gouvernemens, & dans quels cas on doit juger selon un texte précis de la Loi.",
+      "id": "EDL-8.25",
+      "indonesian": "BAB III. — Dalam pemerintahan apa, dan dalam hal apa orang harus mengadili menurut teks undang-undang yang tepat.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Plus le gouvernement approche de la république, plus la maniere de juger devient fixe; & c’étoit un vice de la république de Lacédémone, que les éphores jugeassent arbitrairement, sans qu’il y eût des lois pour les diriger. À Rome, les premiers consuls jugerent comme les éphores; on en sentit les inconvéniens, & l’on fit des lois précises.",
+      "french": "Plus le gouvernement approche de la république, plus la maniere de juger devient fixe; & c’étoit un vice de la république de Lacédémone, que les éphores jugeassent arbitrairement, sans qu’il y eût des lois pour les diriger. À Rome, les premiers consuls jugerent comme les éphores; on en sentit les inconvéniens, & l’on fit des lois précises.",
+      "id": "EDL-8.26",
+      "indonesian": "Semakin pemerintahan mendekati republik, semakin cara mengadili menjadi tetap; dan adalah cacat republik Lakedaimon, bahwa para ephor mengadili secara sewenang-wenang, tanpa ada undang-undang untuk mengarahkan mereka. Di Roma, konsul pertama mengadili seperti para ephor; orang merasakan ketidaknyamanannya, dan orang membuat undang-undang yang tepat.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans les états despotiques, il n’y a point de loi; le juge est lui-même sa regle. Dans les états monarchiques, il y a une loi; & là où elle ne l’est pas, il en cherche l’esprit. Dans le gouvernement républicain, il est de la nature de la constitution, que les juges suivent la lettre de la loi. Il n’y a point de citoyen contre qui on puisse interpréter une loi, quand il s’agit de ses biens, de son honneur, ou de sa vie.",
+      "french": "Dans les états despotiques, il n’y a point de loi; le juge est lui-même sa regle. Dans les états monarchiques, il y a une loi; & là où elle ne l’est pas, il en cherche l’esprit. Dans le gouvernement républicain, il est de la nature de la constitution, que les juges suivent la lettre de la loi. Il n’y a point de citoyen contre qui on puisse interpréter une loi, quand il s’agit de ses biens, de son honneur, ou de sa vie.",
+      "id": "EDL-8.27",
+      "indonesian": "Dalam negara despotik, tidak ada undang-undang; hakim adalah aturannya sendiri. Dalam negara monarki, ada undang-undang; dan di tempat undang-undang tidak ada, hakim mencari semangatnya. Dalam pemerintahan republik, menurut hakikat konstitusi, para hakim mengikuti huruf undang-undang. Tidak ada warga yang terhadapnya orang dapat menafsirkan undang-undang, apabila dipersoalkan hartanya, kehormatannya, atau nyawanya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "À Rome, les juges prononçoient seulement que l’accusé étoit coupable d’un certain crime, & la peine se trouvoit dans la loi, comme on le voit dans diverses lois qui furent faites. De même, en Angleterre, les jurés décident si l’accusé est coupable ou non du fait qui a été porté devant eux; & s’il est déclaré coupable, le juge prononce la peine que la loi inflige pour ce fait: & pour cela, il ne lui faut que des yeux.",
+      "french": "À Rome, les juges prononçoient seulement que l’accusé étoit coupable d’un certain crime, & la peine se trouvoit dans la loi, comme on le voit dans diverses lois qui furent faites. De même, en Angleterre, les jurés décident si l’accusé est coupable ou non du fait qui a été porté devant eux; & s’il est déclaré coupable, le juge prononce la peine que la loi inflige pour ce fait: & pour cela, il ne lui faut que des yeux.",
+      "id": "EDL-8.28",
+      "indonesian": "Di Roma, para hakim hanya menyatakan bahwa terdakwa bersalah atas kejahatan tertentu, dan hukuman terdapat dalam undang-undang, sebagaimana orang melihatnya dalam berbagai undang-undang yang dibuat. Demikian pula, di Inggris, para juri memutuskan apakah terdakwa bersalah atau tidak atas fakta yang telah dibawa di hadapan mereka; dan apabila ia dinyatakan bersalah, hakim menyatakan hukuman yang dikenakan undang-undang untuk fakta ini: dan untuk itu, ia hanya memerlukan mata.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE IV. — De la maniere de former les jugemens.",
+      "french": "CHAPITRE IV. — De la maniere de former les jugemens.",
+      "id": "EDL-8.29",
+      "indonesian": "BAB IV. — Tentang cara membentuk penghakiman.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "De là suivent les différentes manieres de former les jugemens. Dans les monarchies, les juges prennent la maniere des arbitres; ils déliberent ensemble, ils se communiquent leurs pensées, ils se concilient; on modifie son avis, pour le rendre conforme à celui d’un autre; les avis les moins nombreux sont rappellés aux deux plus grands. Cela n’est point de la nature de la république. À Rome, & dans les villes Grecques, les juges ne se communiquoient point: chacun donnoit son avis d’une de ces trois manieres, J’absous, je condamne, il ne me paroît pas: c’est que le peuple jugeoit, ou étoit censé juger. Mais le peuple n’est pas jurisconsulte, toutes ces modifications & tempéramens des arbitres ne sont pas pour lui; il faut lui présenter un seul objet, un fait & un seul fait, & qu’il n’ait qu’à voir s’il doit condamner, absoudre, ou remettre le jugement. Note: Non liquet.",
+      "french": "De là suivent les différentes manieres de former les jugemens. Dans les monarchies, les juges prennent la maniere des arbitres; ils déliberent ensemble, ils se communiquent leurs pensées, ils se concilient; on modifie son avis, pour le rendre conforme à celui d’un autre; les avis les moins nombreux sont rappellés aux deux plus grands. Cela n’est point de la nature de la république. À Rome, & dans les villes Grecques, les juges ne se communiquoient point: chacun donnoit son avis d’une de ces trois manieres, J’absous, je condamne, il ne me paroît pas: c’est que le peuple jugeoit, ou étoit censé juger. Mais le peuple n’est pas jurisconsulte, toutes ces modifications & tempéramens des arbitres ne sont pas pour lui; il faut lui présenter un seul objet, un fait & un seul fait, & qu’il n’ait qu’à voir s’il doit condamner, absoudre, ou remettre le jugement. Note: Non liquet.",
+      "id": "EDL-8.30",
+      "indonesian": "Dari situ mengikuti berbagai cara membentuk penghakiman. Dalam monarki, para hakim mengambil cara para arbiter; mereka bermusyawarah bersama, mengomunikasikan pikiran mereka, mendamaikan diri; orang mengubah pendapatnya, untuk membuatnya sesuai dengan pendapat orang lain; pendapat yang kurang banyak ditarik kembali kepada dua pendapat terbesar. Hal itu bukan dari hakikat republik. Di Roma, dan di kota-kota Yunani, para hakim tidak berkomunikasi: masing-masing memberikan pendapatnya dengan salah satu dari tiga cara ini, Saya membebaskan, saya menghukum, tidak tampak bagiku: itu karena rakyat mengadili, atau dianggap mengadili. Tetapi rakyat bukan ahli hukum, semua modifikasi dan jalan tengah para arbiter ini bukan untuknya; orang harus menyajikan kepadanya satu sasaran, satu fakta dan hanya satu fakta, dan ia hanya harus melihat apakah ia harus menghukum, membebaskan, atau menunda penghakiman. Catatan: Tidak jelas.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Les Romains, à l’exemple des Grecs, introduisirent des formules d’actions, & établirent la nécessité de diriger chaque affaire par l’action qui lui étoit propre. Cela étoit nécessaire dans leur maniere de juger; il falloit fixer l’état de la question, pour que le peuple l’eût toujours devant les yeux. Autrement, dans le cours d’une grande affaire, cet état de la question changeroit continuellement, & on ne le reconnoîtroit plus. Note: Quas actiones ne populus prout vellet institueret, certas solemnesque esse voluerunt. Leg. 2. §. 6. digest. de orig. jur.",
+      "french": "Les Romains, à l’exemple des Grecs, introduisirent des formules d’actions, & établirent la nécessité de diriger chaque affaire par l’action qui lui étoit propre. Cela étoit nécessaire dans leur maniere de juger; il falloit fixer l’état de la question, pour que le peuple l’eût toujours devant les yeux. Autrement, dans le cours d’une grande affaire, cet état de la question changeroit continuellement, & on ne le reconnoîtroit plus. Note: Quas actiones ne populus prout vellet institueret, certas solemnesque esse voluerunt. Leg. 2. §. 6. digest. de orig. jur.",
+      "id": "EDL-8.31",
+      "indonesian": "Orang Romawi, mencontoh orang Yunani, memperkenalkan formula tindakan, dan menetapkan keharusan mengarahkan setiap urusan melalui tindakan yang khas baginya. Hal itu perlu dalam cara mengadili mereka; orang harus menetapkan keadaan pertanyaan, agar rakyat selalu mempunyainya di depan mata. Jika tidak, dalam perjalanan urusan besar, keadaan pertanyaan ini akan berubah terus-menerus, dan orang tidak akan mengenalnya lagi. Catatan: Agar rakyat tidak menetapkan tindakan sebagaimana dikehendakinya, mereka menghendaki tindakan itu tertentu dan khidmat. Undang-undang 2, paragraf 6, Digesta tentang asal hukum.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "De-là il suivoit que les juges, chez les Romains, n’accordoient que la demande précise, sans rien augmenter, diminuer ni modifier. Mais les préteurs imaginerent d’autres formules d’actions qu’on appella de bonne foi, où la maniere de prononcer étoit plus dans la disposition du juge. Ceci étoit plus conforme à l’esprit de la monarchie. Aussi les jurisconsultes François disent-ils: En France toutes les actions sont de bonne foi. Notes: Dans lesquelles on mettoit ces mots: ex bonâ fide. On y condamne aux dépens de celui-là même à qui on demande plus qu’il ne doit, s’il n’a offert & consigné ce qu’il doit.",
+      "french": "De-là il suivoit que les juges, chez les Romains, n’accordoient que la demande précise, sans rien augmenter, diminuer ni modifier. Mais les préteurs imaginerent d’autres formules d’actions qu’on appella de bonne foi, où la maniere de prononcer étoit plus dans la disposition du juge. Ceci étoit plus conforme à l’esprit de la monarchie. Aussi les jurisconsultes François disent-ils: En France toutes les actions sont de bonne foi. Notes: Dans lesquelles on mettoit ces mots: ex bonâ fide. On y condamne aux dépens de celui-là même à qui on demande plus qu’il ne doit, s’il n’a offert & consigné ce qu’il doit.",
+      "id": "EDL-8.32",
+      "indonesian": "Dari situ timbul bahwa para hakim, di kalangan orang Romawi, hanya memberikan tuntutan yang tepat, tanpa menambah, mengurangi, atau mengubah apa pun. Tetapi para praetor membayangkan formula tindakan lain yang disebut itikad baik, tempat cara menyatakan lebih berada dalam pengaturan hakim. Hal ini lebih sesuai dengan semangat monarki. Karena itu para ahli hukum Prancis mengatakan: Di Prancis semua tindakan adalah itikad baik. Catatan-catatan: Di dalamnya orang menempatkan kata-kata ini: dari itikad baik. Di dalamnya orang menghukum biaya orang itu sendiri yang dituntut lebih daripada yang diutangnya, apabila ia tidak menawarkan dan menitipkan apa yang diutangnya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE V. — Dans quels gouvernemens le Souverain peut être juge.",
+      "french": "CHAPITRE V. — Dans quels gouvernemens le Souverain peut être juge.",
+      "id": "EDL-8.33",
+      "indonesian": "BAB V. — Dalam pemerintahan apa Penguasa dapat menjadi hakim.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Machiavel attribue la perte de la liberté de Florence à ce que le peuple ne jugeoit pas en corps, comme à Rome, des crimes de lese-majesté commis contre lui. Il y avoit pour cela huit juges établis: Mais, dit Machiavel, peu sont corrompus par peu. J’adopterois bien la maxime de ce grand homme: mais comme dans ces cas, l’intérêt politique force, pour ainsi dire, l’intérêt civil, (car c’est toujours un inconvénient, que le peuple juge lui-même ses offenses;) il faut, pour y remédier, que les lois pourvoient autant qu’il est en elles à la sureté des particuliers. Note: Discours sur la premiere décade de Tite-Live, liv. I. chap. VII.",
+      "french": "Machiavel attribue la perte de la liberté de Florence à ce que le peuple ne jugeoit pas en corps, comme à Rome, des crimes de lese-majesté commis contre lui. Il y avoit pour cela huit juges établis: Mais, dit Machiavel, peu sont corrompus par peu. J’adopterois bien la maxime de ce grand homme: mais comme dans ces cas, l’intérêt politique force, pour ainsi dire, l’intérêt civil, (car c’est toujours un inconvénient, que le peuple juge lui-même ses offenses;) il faut, pour y remédier, que les lois pourvoient autant qu’il est en elles à la sureté des particuliers. Note: Discours sur la premiere décade de Tite-Live, liv. I. chap. VII.",
+      "id": "EDL-8.34",
+      "indonesian": "Machiavelli mengaitkan hilangnya kebebasan Firenze dengan bahwa rakyat tidak mengadili sebagai badan, seperti di Roma, kejahatan pengkhianatan yang dilakukan melawannya. Untuk itu ada delapan hakim yang ditetapkan: Tetapi, kata Machiavelli, sedikit orang dirusak oleh sedikit orang. Saya akan mengadopsi kaidah orang besar ini: tetapi karena dalam hal-hal ini, kepentingan politik memaksa, boleh dikatakan, kepentingan sipil, (sebab selalu merupakan ketidaknyamanan, bahwa rakyat mengadili sendiri penghinaannya;) untuk mengobatinya, undang-undang harus menyediakan sebanyak yang ada padanya keamanan perseorangan. Catatan: Wacana tentang dekade pertama Titus Livius, buku I, bab VII.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans cette idée, les législateurs de Rome firent deux choses; ils permirent aux accusés de s’exiler avant le jugement: & ils voulurent que les biens des condamnés fussent consacrés, pour que le peuple n’en eût pas la confiscation. On verra dans le livre XI les autres limitations que l’on mit à la puissance que le peuple avoit de juger. Notes: Cela est bien expliqué dans l’oraison de Cicéron pro Cinnâ, à la fin. C’étoit une loi d’Athenes, comme il paroît par Démosthene. Socrate refusa de s’en servir.",
+      "french": "Dans cette idée, les législateurs de Rome firent deux choses; ils permirent aux accusés de s’exiler avant le jugement: & ils voulurent que les biens des condamnés fussent consacrés, pour que le peuple n’en eût pas la confiscation. On verra dans le livre XI les autres limitations que l’on mit à la puissance que le peuple avoit de juger. Notes: Cela est bien expliqué dans l’oraison de Cicéron pro Cinnâ, à la fin. C’étoit une loi d’Athenes, comme il paroît par Démosthene. Socrate refusa de s’en servir.",
+      "id": "EDL-8.35",
+      "indonesian": "Dalam gagasan ini, para pembuat undang-undang Roma melakukan dua hal; mereka mengizinkan terdakwa mengasingkan diri sebelum penghakiman: dan mereka menghendaki harta orang terhukum dikuduskan, agar rakyat tidak mempunyai penyitaannya. Orang akan melihat dalam buku XI pembatasan lain yang ditempatkan orang pada kekuasaan yang dimiliki rakyat untuk mengadili. Catatan-catatan: Hal itu dijelaskan dengan baik dalam pidato Cicero untuk Cinna, pada akhirnya. Itu adalah undang-undang Athena, sebagaimana tampak oleh Demosthenes. Sokrates menolak menggunakannya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Solon sut bien prévenir l’abus que le peuple pourroit faire de sa puissance dans le jugement des crimes: il voulut que l’Aréopage revît l’affaire; que, s’il croyoit l’accusé injustement absous, il l’accusât de nouveau devant le peuple; que, s’il le croyoit injustement condamné, il arrêtât l’exécution, & lui fit rejuger l’affaire: Loi admirable, qui soumettoit le peuple à la censure de la magistrature qu’il respectoit le plus, & à la sienne même! Notes: Démosthene, sur la couronne, pag. 494. édit. de Francfort, de l’an 1604. Voyez Philostrate, vie des sophistes, liv. I. vie d’Eschines.",
+      "french": "Solon sut bien prévenir l’abus que le peuple pourroit faire de sa puissance dans le jugement des crimes: il voulut que l’Aréopage revît l’affaire; que, s’il croyoit l’accusé injustement absous, il l’accusât de nouveau devant le peuple; que, s’il le croyoit injustement condamné, il arrêtât l’exécution, & lui fit rejuger l’affaire: Loi admirable, qui soumettoit le peuple à la censure de la magistrature qu’il respectoit le plus, & à la sienne même! Notes: Démosthene, sur la couronne, pag. 494. édit. de Francfort, de l’an 1604. Voyez Philostrate, vie des sophistes, liv. I. vie d’Eschines.",
+      "id": "EDL-8.36",
+      "indonesian": "Solon tahu dengan baik mencegah penyalahgunaan yang dapat dilakukan rakyat atas kekuasaannya dalam penghakiman kejahatan: ia menghendaki Areopagus meninjau kembali urusan; bahwa, apabila ia percaya terdakwa dibebaskan secara tidak adil, ia menuduhnya kembali di hadapan rakyat; bahwa, apabila ia percaya terdakwa dihukum secara tidak adil, ia menghentikan pelaksanaan, dan membuatnya mengadili kembali urusan: Undang-undang mengagumkan, yang menundukkan rakyat kepada sensor jabatan yang paling dihormatinya, dan kepada sensornya sendiri! Catatan-catatan: Demosthenes, tentang mahkota, halaman 494, edisi Frankfurt, tahun 1604. Lihat Philostratos, riwayat para sofis, buku I, riwayat Aiskhines.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Il sera bon de mettre quelque lenteur dans des affaires pareilles, sur-tout du moment que l’accusé sera prisonnier, afin que le peuple puisse se calmer & juger de sang froid.",
+      "french": "Il sera bon de mettre quelque lenteur dans des affaires pareilles, sur-tout du moment que l’accusé sera prisonnier, afin que le peuple puisse se calmer & juger de sang froid.",
+      "id": "EDL-8.37",
+      "indonesian": "Akan baik menempatkan suatu kelambatan dalam urusan semacam itu, terutama sejak terdakwa menjadi tawanan, agar rakyat dapat menenangkan diri dan mengadili dengan darah dingin.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans les états despotiques, le prince peut juger lui-même. Il ne le peut dans les monarchies: la constitution seroit détruite; les pouvoirs intermédiaires dépendans, anéantis; on verroit cesser toutes les formalités des jugemens; la crainte s’empareroit de tous les esprits; on verroit la pâleur sur tous les visages; plus de confiance, plus d’honneur, plus d’amour, plus de sureté, plus de monarchie.",
+      "french": "Dans les états despotiques, le prince peut juger lui-même. Il ne le peut dans les monarchies: la constitution seroit détruite; les pouvoirs intermédiaires dépendans, anéantis; on verroit cesser toutes les formalités des jugemens; la crainte s’empareroit de tous les esprits; on verroit la pâleur sur tous les visages; plus de confiance, plus d’honneur, plus d’amour, plus de sureté, plus de monarchie.",
+      "id": "EDL-8.38",
+      "indonesian": "Dalam negara despotik, pangeran dapat mengadili sendiri. Ia tidak dapat melakukannya dalam monarki: konstitusi akan hancur; kekuasaan perantara yang bergantung dimusnahkan; orang akan melihat semua formalitas penghakiman berhenti; rasa takut akan menguasai semua pikiran; orang akan melihat kepucatan pada semua wajah; tidak ada lagi kepercayaan, kehormatan, cinta, keamanan, monarki.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Voici d’autres réflexions. Dans les états monarchiques, le prince est la partie qui poursuit les accusés, & les fait punir ou absoudre; s’il jugeoit lui-même, il seroit le juge & la partie.",
+      "french": "Voici d’autres réflexions. Dans les états monarchiques, le prince est la partie qui poursuit les accusés, & les fait punir ou absoudre; s’il jugeoit lui-même, il seroit le juge & la partie.",
+      "id": "EDL-8.39",
+      "indonesian": "Berikut renungan lain. Dalam negara monarki, pangeran adalah pihak yang menuntut terdakwa, dan membuatnya dihukum atau dibebaskan; apabila ia mengadili sendiri, ia akan menjadi hakim dan pihak.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans ces mêmes états, le prince a souvent des confiscations; s’il jugeoit les crimes, il seroit encore le juge & la partie.",
+      "french": "Dans ces mêmes états, le prince a souvent des confiscations; s’il jugeoit les crimes, il seroit encore le juge & la partie.",
+      "id": "EDL-8.40",
+      "indonesian": "Dalam negara yang sama ini, pangeran sering mempunyai penyitaan; apabila ia mengadili kejahatan, ia juga akan menjadi hakim dan pihak.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "De plus, il perdroit le plus bel attribut de sa souveraineté, qui est celui de faire grace: il seroit insensé qu’il fît & défît ses jugemens: il ne voudroit pas être en contradiction avec lui-même. Note: Platon ne pense pas que les rois, qui sont, dit-il, prêtres, puissent assister au jugement où l’on condamne à la mort, à l’exil, à la prison.",
+      "french": "De plus, il perdroit le plus bel attribut de sa souveraineté, qui est celui de faire grace: il seroit insensé qu’il fît & défît ses jugemens: il ne voudroit pas être en contradiction avec lui-même. Note: Platon ne pense pas que les rois, qui sont, dit-il, prêtres, puissent assister au jugement où l’on condamne à la mort, à l’exil, à la prison.",
+      "id": "EDL-8.41",
+      "indonesian": "Selain itu, ia akan kehilangan atribut terindah kedaulatannya, yaitu memberikan anugerah: akan gila bahwa ia membuat dan membatalkan penghakimannya: ia tidak ingin bertentangan dengan dirinya sendiri. Catatan: Plato tidak berpikir bahwa para raja, yang menurutnya adalah imam, dapat menghadiri penghakiman tempat orang menghukum mati, pengasingan, penjara.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Outre que cela confondroit toutes les idées, on ne sauroit si un homme seroit absous ou s’il recevroit sa grace.",
+      "french": "Outre que cela confondroit toutes les idées, on ne sauroit si un homme seroit absous ou s’il recevroit sa grace.",
+      "id": "EDL-8.42",
+      "indonesian": "Selain hal itu akan mencampuradukkan semua gagasan, orang tidak akan tahu apakah seorang manusia dibebaskan atau menerima anugerahnya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Lorsque Louis XIII voulut être juge dans le procès du duc de la Valette, & qu’il appella, pour cela, dans son cabinet quelques officiers du parlement & quelques conseillers d’état; le roi les ayant forcés d’opiner sur le décret de prise de corps, le président de Believre dit: « Qu’il voyoit dans cette affaire une chose étrange, un prince opiner au procès d’un de ses sujets; que les rois ne s’étoient réservé que les graces, & qu’ils renvoyoient les condamnations vers leurs officiers. Et votre majesté voudroit bien voir sur la sellette un homme devant elle, qui, par son jugement, iroit dans une heure à la mort! Que la face du prince, qui porte les graces, ne peut soutenir cela; que sa vue seule levoit les interdits des églises; qu’on ne devoit sortir que content de devant le prince. » Lorsqu’on jugea le fond, le même président dit dans son avis: « Cela est un jugement sans exemple, voie contre tous les exemples du passé jusqu’à huy, qu’un Roi de France ait condamné en qualité de juge, par son avis, un gentilhomme à mort. » Notes: Voyez la relation du procès fait à M. le duc de la Vallette. Elle est imprimée dans les mémoires de Montresor, tom. II. pag. 62. Cela fut changé dans la suite. Voyez la même relation.",
+      "french": "Lorsque Louis XIII voulut être juge dans le procès du duc de la Valette, & qu’il appella, pour cela, dans son cabinet quelques officiers du parlement & quelques conseillers d’état; le roi les ayant forcés d’opiner sur le décret de prise de corps, le président de Believre dit: « Qu’il voyoit dans cette affaire une chose étrange, un prince opiner au procès d’un de ses sujets; que les rois ne s’étoient réservé que les graces, & qu’ils renvoyoient les condamnations vers leurs officiers. Et votre majesté voudroit bien voir sur la sellette un homme devant elle, qui, par son jugement, iroit dans une heure à la mort! Que la face du prince, qui porte les graces, ne peut soutenir cela; que sa vue seule levoit les interdits des églises; qu’on ne devoit sortir que content de devant le prince. » Lorsqu’on jugea le fond, le même président dit dans son avis: « Cela est un jugement sans exemple, voie contre tous les exemples du passé jusqu’à huy, qu’un Roi de France ait condamné en qualité de juge, par son avis, un gentilhomme à mort. » Notes: Voyez la relation du procès fait à M. le duc de la Vallette. Elle est imprimée dans les mémoires de Montresor, tom. II. pag. 62. Cela fut changé dans la suite. Voyez la même relation.",
+      "id": "EDL-8.43",
+      "indonesian": "Apabila Louis XIII ingin menjadi hakim dalam perkara adipati La Valette, dan memanggil, untuk itu, ke kabinetnya beberapa pejabat parlemen dan beberapa penasihat negara; raja setelah memaksa mereka berpendapat tentang dekret penangkapan, presiden de Bellièvre berkata: «Bahwa ia melihat dalam urusan ini hal aneh, seorang pangeran berpendapat dalam perkara salah satu kawulanya; bahwa para raja hanya menyimpan anugerah bagi diri mereka, dan mereka menyerahkan hukuman kepada pejabat mereka. Dan Yang Mulia ingin melihat di kursi terdakwa seorang manusia di hadapannya, yang, melalui penghakimannya, dalam satu jam akan pergi kepada kematian! Bahwa wajah pangeran, yang membawa anugerah, tidak dapat menanggung hal itu; bahwa pandangannya saja mengangkat larangan gereja; bahwa orang hanya boleh keluar dengan puas dari hadapan pangeran.» Apabila orang mengadili pokoknya, presiden yang sama berkata dalam pendapatnya: «Itu adalah penghakiman tanpa contoh, jalan melawan semua contoh masa lalu sampai hari ini, bahwa Raja Prancis telah menghukum sebagai hakim, melalui pendapatnya, seorang bangsawan mati.» Catatan-catatan: Lihat laporan perkara yang dibuat terhadap Tuan adipati La Valette. Ia dicetak dalam memoar Montresor, jilid II, halaman 62. Hal itu diubah kemudian. Lihat laporan yang sama.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Les jugemens rendus par le prince, seroient une source intarissable d’injustices & d’abus; les courtisans extorqueroient, par leur importunité, ses jugemens. Quelques empereurs Romains eurent la fureur de juger; nul regnes n’étonnerent plus l’univers par leurs injustices.",
+      "french": "Les jugemens rendus par le prince, seroient une source intarissable d’injustices & d’abus; les courtisans extorqueroient, par leur importunité, ses jugemens. Quelques empereurs Romains eurent la fureur de juger; nul regnes n’étonnerent plus l’univers par leurs injustices.",
+      "id": "EDL-8.44",
+      "indonesian": "Penghakiman yang diberikan pangeran akan menjadi sumber ketidakadilan dan penyalahgunaan yang tak habis; para courtiers akan memeras, melalui desakan mereka, penghakimannya. Beberapa kaisar Romawi mempunyai kegilaan mengadili; tidak ada pemerintahan yang lebih mengejutkan alam semesta melalui ketidakadilannya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "« Claude, dit Tacite, ayant attiré à lui le jugement des affaires & les fonctions des magistrats, donna occasion à toutes sortes de rapines. » Aussi Néron, parvenant à l’empire après Claude, voulant se concilier les esprits, déclara-t-il: « Qu’il se garderoit bien d’être le juge de toutes les affaires, pour que les accusateurs & les accusés, dans les murs d’un palais, ne fussent pas exposés à l’unique pouvoir de quelques affranchis. Notes: Annal. liv. XI. Ibid. liv. XIII.",
+      "french": "« Claude, dit Tacite, ayant attiré à lui le jugement des affaires & les fonctions des magistrats, donna occasion à toutes sortes de rapines. » Aussi Néron, parvenant à l’empire après Claude, voulant se concilier les esprits, déclara-t-il: « Qu’il se garderoit bien d’être le juge de toutes les affaires, pour que les accusateurs & les accusés, dans les murs d’un palais, ne fussent pas exposés à l’unique pouvoir de quelques affranchis. Notes: Annal. liv. XI. Ibid. liv. XIII.",
+      "id": "EDL-8.45",
+      "indonesian": "«Claudius, kata Tacitus, setelah menarik kepada dirinya penghakiman urusan dan fungsi para pejabat, memberikan kesempatan kepada segala macam perampasan.» Karena itu Nero, yang mencapai kekaisaran sesudah Claudius, karena ingin mendamaikan pikiran, menyatakan: «Bahwa ia akan sangat menjaga tidak menjadi hakim semua urusan, agar para penuduh dan terdakwa, dalam dinding istana, tidak terpapar kepada kekuasaan tunggal beberapa orang merdeka. Catatan-catatan: Annal, buku XI. Ibid. buku XIII.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "« Sous le regne d’Arcadius, dit Zozime, la nation des calomniateurs se répandit, entoura la cour, & l’infecta. Lorsqu’un homme étoit mort, on supposoit qu’il n’avoit point laissé d’enfans; on donnoit ses biens par un rescrit. Car comme le prince étoit étrangement stupide, & l’impératrice entreprenante à l’excès, elle servoit l’insatiable avarice de ses domestiques & de ses confidentes; de sorte que, pour les gens modérés, il n’y avoit rien de plus désirable que la mort. Notes: Hist. liv. V. Même désordre sous Théodose le jeune.",
+      "french": "« Sous le regne d’Arcadius, dit Zozime, la nation des calomniateurs se répandit, entoura la cour, & l’infecta. Lorsqu’un homme étoit mort, on supposoit qu’il n’avoit point laissé d’enfans; on donnoit ses biens par un rescrit. Car comme le prince étoit étrangement stupide, & l’impératrice entreprenante à l’excès, elle servoit l’insatiable avarice de ses domestiques & de ses confidentes; de sorte que, pour les gens modérés, il n’y avoit rien de plus désirable que la mort. Notes: Hist. liv. V. Même désordre sous Théodose le jeune.",
+      "id": "EDL-8.46",
+      "indonesian": "«Di bawah pemerintahan Arcadius, kata Zosimos, bangsa para pemfitnah menyebar, mengelilingi istana, dan menginfeksinya. Apabila seorang manusia telah mati, orang mengandaikan ia tidak meninggalkan anak; orang memberikan hartanya melalui reskrip. Sebab karena pangeran sangat bodoh, dan permaisuri berusaha berlebihan, ia melayani ketamakan tak terpuaskan pelayan dan orang kepercayaannya; sehingga, bagi orang sederhana, tidak ada yang lebih diinginkan daripada kematian. Catatan-catatan: Sejarah, buku V. Kekacauan sama di bawah Theodosius muda.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "« Il y avoit autrefois, dit Procope, fort peu de gens à la cour: mais sous Justinien, comme les juges n’avoient plus la liberté de rendre justice, leurs tribunaux étoient déserts, tandis que le palais du prince retentissoit des clameurs des parties qui y sollicitoient leurs affaires. » Tout le monde sait comment on y vendoit les jugemens & même les lois. Note: Histoire secrette.",
+      "french": "« Il y avoit autrefois, dit Procope, fort peu de gens à la cour: mais sous Justinien, comme les juges n’avoient plus la liberté de rendre justice, leurs tribunaux étoient déserts, tandis que le palais du prince retentissoit des clameurs des parties qui y sollicitoient leurs affaires. » Tout le monde sait comment on y vendoit les jugemens & même les lois. Note: Histoire secrette.",
+      "id": "EDL-8.47",
+      "indonesian": "«Dahulu ada, kata Prokopius, sangat sedikit orang di istana: tetapi di bawah Yustinianus, karena para hakim tidak lagi mempunyai kebebasan memberikan keadilan, pengadilan mereka kosong, sedangkan istana pangeran bergema dengan teriakan para pihak yang meminta urusan mereka di sana.» Setiap orang tahu bagaimana orang menjual penghakiman dan bahkan undang-undang di sana. Catatan: Sejarah rahasia.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Les lois sont les yeux du prince; il voit par elles ce qu’il ne pourroit pas voir sans elles. Veut-il faire la fonction des tribunaux? Il travaille non pas pour lui, mais pour ses séducteurs contre lui.",
+      "french": "Les lois sont les yeux du prince; il voit par elles ce qu’il ne pourroit pas voir sans elles. Veut-il faire la fonction des tribunaux? Il travaille non pas pour lui, mais pour ses séducteurs contre lui.",
+      "id": "EDL-8.48",
+      "indonesian": "Undang-undang adalah mata pangeran; ia melihat melaluinya apa yang tidak dapat dilihatnya tanpanya. Apakah ia ingin melakukan fungsi pengadilan? Ia bekerja bukan untuk dirinya, tetapi untuk para penyesatnya melawan dirinya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE VI. — Que dans la monarchie les ministres ne doivent pas juger.",
+      "french": "CHAPITRE VI. — Que dans la monarchie les ministres ne doivent pas juger.",
+      "id": "EDL-8.49",
+      "indonesian": "BAB VI. — Bahwa dalam monarki para menteri tidak boleh mengadili.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "C’est encore un grand inconvénient dans la monarchie, que les ministres du prince jugent eux-mêmes les affaires contentieuses. Nous voyons encore aujourd’hui des états où il y a des juges sans nombre pour décider les affaires fiscales, & où les ministres, qui le croiroit! veulent encore les juger. Les réflexions viennent en foule, je ne ferai que celle-ci.",
+      "french": "C’est encore un grand inconvénient dans la monarchie, que les ministres du prince jugent eux-mêmes les affaires contentieuses. Nous voyons encore aujourd’hui des états où il y a des juges sans nombre pour décider les affaires fiscales, & où les ministres, qui le croiroit! veulent encore les juger. Les réflexions viennent en foule, je ne ferai que celle-ci.",
+      "id": "EDL-8.50",
+      "indonesian": "Juga merupakan ketidaknyamanan besar dalam monarki, bahwa menteri pangeran mengadili sendiri urusan yang diperselisihkan. Kita masih melihat hari ini negara tempat ada hakim tak terhitung untuk memutuskan urusan fiskal, dan tempat para menteri, siapa yang akan percaya! masih ingin mengadilinya. Renungan datang berbondong-bondong, saya hanya akan melakukan yang ini.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Il y a par la nature des choses, une espece de contradiction entre le conseil du monarque & de ses tribunaux. Le conseil des rois doit être composé de peu de personnes, & les tribunaux de judicature en demandent beaucoup. La raison en est que dans le premier, on doit prendre les affaires avec une certaine passion, & les suivre de même; ce qu’on ne peut guere espérer que de quatre ou cinq hommes qui en font leur affaire. Il faut au contraire des tribunaux de judicature de sang froid, & à qui toutes les affaires soient en quelque façon indifférentes.",
+      "french": "Il y a par la nature des choses, une espece de contradiction entre le conseil du monarque & de ses tribunaux. Le conseil des rois doit être composé de peu de personnes, & les tribunaux de judicature en demandent beaucoup. La raison en est que dans le premier, on doit prendre les affaires avec une certaine passion, & les suivre de même; ce qu’on ne peut guere espérer que de quatre ou cinq hommes qui en font leur affaire. Il faut au contraire des tribunaux de judicature de sang froid, & à qui toutes les affaires soient en quelque façon indifférentes.",
+      "id": "EDL-8.51",
+      "indonesian": "Ada menurut hakikat hal, semacam pertentangan antara dewan raja dan pengadilannya. Dewan para raja harus tersusun dari sedikit orang, dan pengadilan kehakiman menuntut banyak orang. Alasannya adalah bahwa dalam yang pertama, orang harus mengambil urusan dengan nafsu tertentu, dan mengikutinya pula; hal yang hampir hanya dapat diharapkan dari empat atau lima manusia yang menjadikannya urusan mereka. Sebaliknya diperlukan pengadilan kehakiman berdarah dingin, dan yang baginya semua urusan dalam suatu cara tidak penting.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE VII. — Du magistrat unique.",
+      "french": "CHAPITRE VII. — Du magistrat unique.",
+      "id": "EDL-8.52",
+      "indonesian": "BAB VII. — Tentang pejabat tunggal.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Un tel magistrat ne peut avoir lieu que dans le gouvernement despotique. On voit dans l’histoire Romaine, à quel point un juge unique peut abuser de son pouvoir. Comment Appius, sur son tribunal, n’auroit-il pas méprisé les lois, puisqu’il viola même celle qu’il avoit faite? Tite-Live nous apprend l’inique distinction du décemvir. Il avoit aposté un homme qui réclamoit devant lui Virginie comme son esclave; les parens de Virginie lui demanderent qu’en vertu de la loi on la leur remît jusqu’au jugement définitif. Il déclara que sa loi n’avoit été faite qu’en faveur du pere; & que Virginius étant absent, elle ne pouvoit avoir d’application. Notes: Voyez la loi II. §. 24. ff. de orig. jur. Quod pater puellœ abesset, locum injuriœ esse ratus. Tite-Live, décade I. liv. III.",
+      "french": "Un tel magistrat ne peut avoir lieu que dans le gouvernement despotique. On voit dans l’histoire Romaine, à quel point un juge unique peut abuser de son pouvoir. Comment Appius, sur son tribunal, n’auroit-il pas méprisé les lois, puisqu’il viola même celle qu’il avoit faite? Tite-Live nous apprend l’inique distinction du décemvir. Il avoit aposté un homme qui réclamoit devant lui Virginie comme son esclave; les parens de Virginie lui demanderent qu’en vertu de la loi on la leur remît jusqu’au jugement définitif. Il déclara que sa loi n’avoit été faite qu’en faveur du pere; & que Virginius étant absent, elle ne pouvoit avoir d’application. Notes: Voyez la loi II. §. 24. ff. de orig. jur. Quod pater puellœ abesset, locum injuriœ esse ratus. Tite-Live, décade I. liv. III.",
+      "id": "EDL-8.53",
+      "indonesian": "Pejabat semacam itu hanya dapat terjadi dalam pemerintahan despotik. Orang melihat dalam sejarah Romawi, sampai titik apa hakim tunggal dapat menyalahgunakan kekuasaannya. Bagaimana Appius, di pengadilannya, tidak akan meremehkan undang-undang, karena ia bahkan melanggar undang-undang yang telah dibuatnya? Titus Livius mengajar kita perbedaan tidak adil decemvir. Ia telah menempatkan seorang laki-laki yang menuntut di hadapannya Virginia sebagai budaknya; kerabat Virginia meminta kepadanya agar menurut undang-undang ia dikembalikan kepada mereka sampai penghakiman definitif. Ia menyatakan undang-undangnya hanya dibuat untuk ayah; dan karena Virginius tidak hadir, undang-undang itu tidak dapat diterapkan. Catatan-catatan: Lihat undang-undang II, paragraf 24, Digesta tentang asal hukum. Karena ayah gadis tidak hadir, ia menganggap ada tempat untuk ketidakadilan. Titus Livius, dekade I, buku III.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE VIII. — Des accusations dans les divers gouvernemens.",
+      "french": "CHAPITRE VIII. — Des accusations dans les divers gouvernemens.",
+      "id": "EDL-8.54",
+      "indonesian": "BAB VIII. — Tentang tuduhan dalam berbagai pemerintahan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "À Rome, il étoit permis à un citoyen d’en accuser un autre; cela étoit établi selon l’esprit de la république, où chaque citoyen doit avoir pour le bien public un zele sans bornes, où chaque citoyen est censé tenir tous les droits de la patrie dans ses mains. On suivit sous les empereurs les maximes de la république; & d’abord on vit paroître un genre d’hommes funestes, une troupe de délateurs. Quiconque avoit bien des vices & bien des talens, une ame bien basse & un esprit ambitieux, cherchoit un criminel dont la condamnation pût plaire au prince; c’étoit la voie pour aller aux honneurs & à la fortune, chose que nous ne voyons point parmi nous. Notes: Et dans bien d’autres cités. Voyez dans Tacite les récompenses accordées à ces délateurs.",
+      "french": "À Rome, il étoit permis à un citoyen d’en accuser un autre; cela étoit établi selon l’esprit de la république, où chaque citoyen doit avoir pour le bien public un zele sans bornes, où chaque citoyen est censé tenir tous les droits de la patrie dans ses mains. On suivit sous les empereurs les maximes de la république; & d’abord on vit paroître un genre d’hommes funestes, une troupe de délateurs. Quiconque avoit bien des vices & bien des talens, une ame bien basse & un esprit ambitieux, cherchoit un criminel dont la condamnation pût plaire au prince; c’étoit la voie pour aller aux honneurs & à la fortune, chose que nous ne voyons point parmi nous. Notes: Et dans bien d’autres cités. Voyez dans Tacite les récompenses accordées à ces délateurs.",
+      "id": "EDL-8.55",
+      "indonesian": "Di Roma, diizinkan warga menuduh warga lain; hal itu ditetapkan menurut semangat republik, tempat setiap warga harus mempunyai untuk kebaikan publik semangat tanpa batas, tempat setiap warga dianggap memegang semua hak tanah air dalam tangannya. Orang mengikuti di bawah kaisar kaidah republik; dan pertama-tama orang melihat muncul macam manusia yang mencelakakan, rombongan pengadu. Siapa pun yang mempunyai banyak keburukan dan banyak bakat, jiwa yang sangat rendah dan akal ambisius, mencari penjahat yang hukumannya dapat menyenangkan pangeran; itu adalah jalan untuk pergi kepada kehormatan dan kekayaan, hal yang tidak kita lihat di kalangan kita. Catatan-catatan: Dan di banyak kota lain. Lihat dalam Tacitus imbalan yang diberikan kepada pengadu ini.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Nous avons aujourd’hui une loi admirable; c’est celle qui veut que le prince établi pour faire exécuter les lois, prépose un officier dans chaque tribunal, pour poursuivre en son nom tous les crimes: de sorte que la fonction des délateurs est inconnue parmi nous; & si ce vengeur public étoit soupçonné d’abuser de son ministere, on l’obligeroit de nommer son dénonciateur.",
+      "french": "Nous avons aujourd’hui une loi admirable; c’est celle qui veut que le prince établi pour faire exécuter les lois, prépose un officier dans chaque tribunal, pour poursuivre en son nom tous les crimes: de sorte que la fonction des délateurs est inconnue parmi nous; & si ce vengeur public étoit soupçonné d’abuser de son ministere, on l’obligeroit de nommer son dénonciateur.",
+      "id": "EDL-8.56",
+      "indonesian": "Kita mempunyai hari ini undang-undang mengagumkan; yaitu undang-undang yang menghendaki pangeran yang ditetapkan untuk membuat undang-undang dilaksanakan menempatkan pejabat dalam setiap pengadilan, untuk menuntut atas namanya semua kejahatan: sehingga fungsi pengadu tidak dikenal di kalangan kita; dan apabila pembalas publik ini dicurigai menyalahgunakan pelayanannya, orang akan mewajibkannya menyebut pengadunya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans les lois de Platon, ceux qui négligent d’avertir les magistrats, ou de leur donner du secours, doivent être punis. Cela ne conviendroit point aujourd’hui. La partie publique veille pour les citoyens; elle agit, & ils sont tranquilles. Note: Liv. IX.",
+      "french": "Dans les lois de Platon, ceux qui négligent d’avertir les magistrats, ou de leur donner du secours, doivent être punis. Cela ne conviendroit point aujourd’hui. La partie publique veille pour les citoyens; elle agit, & ils sont tranquilles. Note: Liv. IX.",
+      "id": "EDL-8.57",
+      "indonesian": "Dalam undang-undang Plato, mereka yang mengabaikan memperingatkan para pejabat, atau memberikan bantuan kepada mereka, harus dihukum. Hal itu tidak akan cocok hari ini. Pihak publik mengawasi warga; ia bertindak, dan mereka tenang. Catatan: Buku IX.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE IX. — De la sévérité des peines dans les divers gouvernemens.",
+      "french": "CHAPITRE IX. — De la sévérité des peines dans les divers gouvernemens.",
+      "id": "EDL-8.58",
+      "indonesian": "BAB IX. — Tentang kekerasan hukuman dalam berbagai pemerintahan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "La sévérité des peines convient mieux au gouvernement despotique, dont le principe est la terreur, qu’à la monarchie & à la république, qui ont pour ressort l’honneur & la vertu.",
+      "french": "La sévérité des peines convient mieux au gouvernement despotique, dont le principe est la terreur, qu’à la monarchie & à la république, qui ont pour ressort l’honneur & la vertu.",
+      "id": "EDL-8.59",
+      "indonesian": "Kekerasan hukuman lebih cocok dengan pemerintahan despotik, yang prinsipnya adalah teror, daripada monarki dan republik, yang mempunyai kehormatan dan kebajikan sebagai pegas.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans les états modérés, l’amour de la patrie, la honte & la crainte du blâme, sont des motifs réprimans, qui peuvent arrêter bien des crimes. La plus grande peine d’une mauvaise action, sera d’en être convaincu. Les lois civiles y corrigeront donc plus aisément, & n’auront pas besoin de tant de force.",
+      "french": "Dans les états modérés, l’amour de la patrie, la honte & la crainte du blâme, sont des motifs réprimans, qui peuvent arrêter bien des crimes. La plus grande peine d’une mauvaise action, sera d’en être convaincu. Les lois civiles y corrigeront donc plus aisément, & n’auront pas besoin de tant de force.",
+      "id": "EDL-8.60",
+      "indonesian": "Dalam negara sederhana, cinta tanah air, rasa malu, dan rasa takut celaan adalah motif penekan, yang dapat menghentikan banyak kejahatan. Hukuman terbesar tindakan buruk akan menjadi terbukti melakukannya. Karena itu undang-undang sipil di dalamnya akan memperbaiki lebih mudah, dan tidak memerlukan begitu banyak kekuatan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans ces états, un bon législateur s’attachera moins à punir les crimes, qu’à les prévenir; il s’appliquera plus à donner des mœurs, qu’à infliger des supplices.",
+      "french": "Dans ces états, un bon législateur s’attachera moins à punir les crimes, qu’à les prévenir; il s’appliquera plus à donner des mœurs, qu’à infliger des supplices.",
+      "id": "EDL-8.61",
+      "indonesian": "Dalam negara-negara ini, pembuat undang-undang yang baik akan kurang melekat menghukum kejahatan, daripada mencegahnya; ia akan lebih menerapkan diri memberikan adat, daripada mengenakan siksaan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "C’est une remarque perpétuelle des auteurs Chinois, que plus dans leur empire on voyoit augmenter les supplices, plus la révolution étoit prochaine. C’est qu’on augmentoit les supplices à mesure qu’on manquoit de mœurs. Note: Je ferai voir dans la suite que la Chine, à cet égard, est dans le cas d’une république, ou d’une monarchie.",
+      "french": "C’est une remarque perpétuelle des auteurs Chinois, que plus dans leur empire on voyoit augmenter les supplices, plus la révolution étoit prochaine. C’est qu’on augmentoit les supplices à mesure qu’on manquoit de mœurs. Note: Je ferai voir dans la suite que la Chine, à cet égard, est dans le cas d’une république, ou d’une monarchie.",
+      "id": "EDL-8.62",
+      "indonesian": "Adalah pengamatan abadi pengarang Cina, bahwa semakin dalam kekaisaran mereka orang melihat siksaan bertambah, semakin revolusi dekat. Itu karena orang menambah siksaan seiring kekurangan adat. Catatan: Saya akan memperlihatkan kemudian bahwa Cina, dalam hal ini, berada dalam hal republik, atau monarki.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Il seroit aisé de prouver que, dans tous ou presque tous les états d’Europe, les peines ont diminué ou augmenté à mesure qu’on s’est plus approché ou plus éloigné de la liberté.",
+      "french": "Il seroit aisé de prouver que, dans tous ou presque tous les états d’Europe, les peines ont diminué ou augmenté à mesure qu’on s’est plus approché ou plus éloigné de la liberté.",
+      "id": "EDL-8.63",
+      "indonesian": "Akan mudah membuktikan bahwa, dalam semua atau hampir semua negara Eropa, hukuman telah berkurang atau bertambah seiring orang lebih mendekati atau menjauhi kebebasan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans les pays despotiques, on est si malheureux, que l’on y craint plus la mort qu’on ne regrette la vie; les supplices y doivent donc être plus rigoureux. Dans les états modérés, on craint plus de perdre la vie qu’on ne redoute la mort en elle-même; les supplices qui ôtent simplement la vie y sont donc suffisans.",
+      "french": "Dans les pays despotiques, on est si malheureux, que l’on y craint plus la mort qu’on ne regrette la vie; les supplices y doivent donc être plus rigoureux. Dans les états modérés, on craint plus de perdre la vie qu’on ne redoute la mort en elle-même; les supplices qui ôtent simplement la vie y sont donc suffisans.",
+      "id": "EDL-8.64",
+      "indonesian": "Di negeri despotik, orang begitu malang, sehingga orang lebih takut mati daripada menyesali hidup; karena itu siksaan di dalamnya harus lebih keras. Dalam negara sederhana, orang lebih takut kehilangan hidup daripada takut mati itu sendiri; karena itu siksaan yang hanya menghapus hidup cukup di dalamnya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Les hommes extrêmement heureux, & les hommes extrêmement malheureux, sont également portés à la dureté; témoins les moines & les conquérans. Il n’y a que la médiocrité & le mélange de la bonne & de la mauvaise fortune, qui donnent de la douceur & de la pitié.",
+      "french": "Les hommes extrêmement heureux, & les hommes extrêmement malheureux, sont également portés à la dureté; témoins les moines & les conquérans. Il n’y a que la médiocrité & le mélange de la bonne & de la mauvaise fortune, qui donnent de la douceur & de la pitié.",
+      "id": "EDL-8.65",
+      "indonesian": "Manusia yang sangat bahagia, dan manusia yang sangat malang, sama-sama terdorong kepada kekerasan; saksi para rahib dan penakluk. Hanya kesederhanaan dan campuran nasib baik dan buruk yang memberikan kelembutan dan belas kasihan.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Ce que l’on voit dans les hommes en particulier, se trouve dans les diverses nations. Chez les peuples sauvages qui menent une vie très-dure, & chez les peuples des gouvernemens despotiques où il n’y a qu’un homme exorbitamment favorisé de la fortune, tandis que tout le reste en est outragé, on est également cruel. La douceur regne dans les gouvernemens modérés.",
+      "french": "Ce que l’on voit dans les hommes en particulier, se trouve dans les diverses nations. Chez les peuples sauvages qui menent une vie très-dure, & chez les peuples des gouvernemens despotiques où il n’y a qu’un homme exorbitamment favorisé de la fortune, tandis que tout le reste en est outragé, on est également cruel. La douceur regne dans les gouvernemens modérés.",
+      "id": "EDL-8.66",
+      "indonesian": "Apa yang dilihat orang dalam manusia secara khusus terdapat dalam berbagai bangsa. Di kalangan bangsa liar yang menjalani hidup sangat keras, dan di kalangan bangsa pemerintahan despotik tempat hanya ada satu manusia yang sangat diuntungkan nasib, sedangkan sisanya dihina olehnya, orang sama-sama kejam. Kelembutan berkuasa dalam pemerintahan sederhana.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Lorsque nous lisons dans les histoires les exemples de la justice atroce des sultans, nous sentons avec une espece de douleur les maux de la nature humaine.",
+      "french": "Lorsque nous lisons dans les histoires les exemples de la justice atroce des sultans, nous sentons avec une espece de douleur les maux de la nature humaine.",
+      "id": "EDL-8.67",
+      "indonesian": "Apabila kita membaca dalam sejarah contoh keadilan kejam para sultan, kita merasakan dengan semacam kesakitan kejahatan hakikat manusia.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Dans les gouvernemens modérés, tout pour un bon législateur, peut servir à former des peines. N’est-il pas bien extraordinaire qu’à Sparte, une des principales fût de ne pouvoir prêter sa femme à un autre, ni recevoir celle d’un autre, de n’être jamais dans sa maison qu’avec des vierges? En un mot, tout ce que la loi appelle une peine, est effectivement une peine.",
+      "french": "Dans les gouvernemens modérés, tout pour un bon législateur, peut servir à former des peines. N’est-il pas bien extraordinaire qu’à Sparte, une des principales fût de ne pouvoir prêter sa femme à un autre, ni recevoir celle d’un autre, de n’être jamais dans sa maison qu’avec des vierges? En un mot, tout ce que la loi appelle une peine, est effectivement une peine.",
+      "id": "EDL-8.68",
+      "indonesian": "Dalam pemerintahan sederhana, segala sesuatu bagi pembuat undang-undang yang baik dapat berguna membentuk hukuman. Bukankah sangat luar biasa bahwa di Sparta, salah satu hukuman utama adalah tidak dapat meminjamkan istrinya kepada orang lain, maupun menerima istri orang lain, tidak pernah berada di rumahnya kecuali dengan perawan? Singkatnya, semua yang disebut undang-undang hukuman sungguh-sungguh adalah hukuman.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE X. — Des anciennes lois françoises.",
+      "french": "CHAPITRE X. — Des anciennes lois françoises.",
+      "id": "EDL-8.69",
+      "indonesian": "BAB X. — Tentang undang-undang Prancis kuno.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "C’est bien dans les anciennes lois françoises que l’on trouve l’esprit de la monarchie. Dans le cas où il s’agit de peines pécuniaires, les non-nobles sont moins punis que les nobles. C’est tout le contraire dans les crimes; le noble perd l’honneur & réponse en cour, pendant que le vilain qui n’a point d’honneur est puni en son corps. Notes: « Si comme pour briser un arrêt, les non-nobles doivent une amende de quarante sous, & les nobles de soixante livres ». Somme rurale. liv. II. pag. 198. édit. got. de l’an 1512; & Beaumanoir, chap. 61. pg. 309. Voyez le conseil de Pierre Desfontaines. chap. XIII. sur-tout l’art. 22.",
+      "french": "C’est bien dans les anciennes lois françoises que l’on trouve l’esprit de la monarchie. Dans le cas où il s’agit de peines pécuniaires, les non-nobles sont moins punis que les nobles. C’est tout le contraire dans les crimes; le noble perd l’honneur & réponse en cour, pendant que le vilain qui n’a point d’honneur est puni en son corps. Notes: « Si comme pour briser un arrêt, les non-nobles doivent une amende de quarante sous, & les nobles de soixante livres ». Somme rurale. liv. II. pag. 198. édit. got. de l’an 1512; & Beaumanoir, chap. 61. pg. 309. Voyez le conseil de Pierre Desfontaines. chap. XIII. sur-tout l’art. 22.",
+      "id": "EDL-8.70",
+      "indonesian": "Dalam undang-undang Prancis kunolah orang menemukan semangat monarki. Dalam hal hukuman uang, bukan bangsawan dihukum kurang daripada bangsawan. Sebaliknya dalam kejahatan; bangsawan kehilangan kehormatan dan jawaban di istana, sedangkan orang hina yang tidak mempunyai kehormatan dihukum pada tubuhnya. Catatan-catatan: «Apabila seperti untuk membatalkan putusan, bukan bangsawan berutang denda empat puluh sou, dan bangsawan enam puluh livre». Jumlah pedesaan, buku II, halaman 198, edisi Gotik tahun 1512; dan Beaumanoir, bab 61, halaman 309. Lihat nasihat Pierre Desfontaines, bab XIII, terutama pasal 22.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "CHAPITRE XI. — Que lorsqu’un peuple est vertueux, il faut peu de peines.",
+      "french": "CHAPITRE XI. — Que lorsqu’un peuple est vertueux, il faut peu de peines.",
+      "id": "EDL-8.71",
+      "indonesian": "BAB XI. — Bahwa apabila bangsa berbudi, diperlukan sedikit hukuman.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Le peuple Romain avoit de la probité. Cette probité eut tant de force, que souvent le législateur n’eut besoin que de lui montrer le bien pour le lui faire suivre; il sembloit qu’au lieu d’ordonnances, il suffisoit de lui donner des conseils.",
+      "french": "Le peuple Romain avoit de la probité. Cette probité eut tant de force, que souvent le législateur n’eut besoin que de lui montrer le bien pour le lui faire suivre; il sembloit qu’au lieu d’ordonnances, il suffisoit de lui donner des conseils.",
+      "id": "EDL-8.72",
+      "indonesian": "Bangsa Romawi mempunyai kejujuran. Kejujuran ini mempunyai begitu banyak kekuatan, sehingga sering pembuat undang-undang hanya perlu memperlihatkan kebaikan kepadanya untuk membuatnya mengikutinya; tampaknya alih-alih ordonansi, cukup memberikan nasihat kepadanya.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Les peines des lois royales & celles des lois des douze tables furent presque toutes ôtées dans la république, soit par une suite de la loi Valérienne, soit par une conséquence de la loi Porcie. On ne remarqua pas que la république en fût plus mal réglée, & il n’en résulta aucune lésion de police. Notes: Elle fut faite par Valerius Publicola, bientôt après l’expulsion des rois; elle fut renouvellée deux fois, toujours par des magistrats de la même famille, comme le dit Tite-Live, liv. X. Il n’étoit pas question de lui donner plus de force, mais d’en perfectionner les dispositions. diligentius sanctum, dit Tite-Live, ibid. Lex Porcia pro tergo civium lata; elle fut faite en 454 de la fondation de Rome.",
+      "french": "Les peines des lois royales & celles des lois des douze tables furent presque toutes ôtées dans la république, soit par une suite de la loi Valérienne, soit par une conséquence de la loi Porcie. On ne remarqua pas que la république en fût plus mal réglée, & il n’en résulta aucune lésion de police. Notes: Elle fut faite par Valerius Publicola, bientôt après l’expulsion des rois; elle fut renouvellée deux fois, toujours par des magistrats de la même famille, comme le dit Tite-Live, liv. X. Il n’étoit pas question de lui donner plus de force, mais d’en perfectionner les dispositions. diligentius sanctum, dit Tite-Live, ibid. Lex Porcia pro tergo civium lata; elle fut faite en 454 de la fondation de Rome.",
+      "id": "EDL-8.73",
+      "indonesian": "Hukuman undang-undang kerajaan dan hukuman undang-undang dua belas tabel hampir semuanya dihapus dalam republik, baik sebagai kelanjutan undang-undang Valeria, maupun sebagai akibat undang-undang Porcia. Orang tidak memperhatikan bahwa republik karenanya lebih buruk diatur, dan tidak timbul cedera kepolisian apa pun darinya. Catatan-catatan: Ia dibuat oleh Valerius Publicola, segera sesudah pengusiran para raja; ia diperbarui dua kali, selalu oleh pejabat keluarga yang sama, sebagaimana dikatakan Titus Livius, buku X. Tidak dipersoalkan memberikannya lebih banyak kekuatan, tetapi menyempurnakan ketentuannya. Ditetapkan lebih teliti, kata Titus Livius, ibid. Undang-undang Porcia yang dibuat untuk punggung warga; ia dibuat pada 454 sejak pendirian Roma.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    },
+    {
+      "english": "Cette loi Valérienne, qui défendoit aux magistrats toute voie de fait contre un citoyen qui avoit appellé au peuple, n’infligeoit à celui qui y contreviendroit, que la peine d’être réputé méchant. Note: Nihil ultrà quàm improbè factum adjecit, Tite-Live.",
+      "french": "Cette loi Valérienne, qui défendoit aux magistrats toute voie de fait contre un citoyen qui avoit appellé au peuple, n’infligeoit à celui qui y contreviendroit, que la peine d’être réputé méchant. Note: Nihil ultrà quàm improbè factum adjecit, Tite-Live.",
+      "id": "EDL-8.74",
+      "indonesian": "Undang-undang Valeria ini, yang melarang para pejabat segala tindakan kekerasan melawan warga yang telah mengajukan banding kepada rakyat, hanya mengenakan kepada orang yang melanggarnya hukuman dianggap jahat. Catatan: Ia tidak menambahkan apa pun selain dilakukan secara tidak jujur, Titus Livius.",
+      "section": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-8.01",
+    "last_paragraph_id": "EDL-8.74",
+    "sections": [
+      "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)"
+    ]
+  },
+  "reflection_questions": [
+    "Formalitas peradilan apa yang pernah melindungi pihak lemah, dan formalitas apa yang hanya menjadi beban?",
+    "Mengapa pengadilan yang sangat cepat dapat menjadi tanda kesewenang-wenangan, bukan keadilan?",
+    "Apa beda kesederhanaan hukum dalam despotisme dan kesederhanaan yang diinginkan warga bebas?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-8",
+  "sort_order": 8,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Livre VI, Chapitres I–XI",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Livre VI, Chapitres I–XI",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Buku VI memindahkan pertanyaan prinsip ke ranah peradilan: seberapa sederhana hukum sipil dan pidana, bagaimana penghakiman dibentuk, dan seberapa keras hukuman ditetapkan, semuanya mengikuti prinsip pemerintahan. Monarki memerlukan pengadilan, preseden yang dipelajari, dan perbedaan status serta harta, sehingga hukumnya tidak dapat sesederhana despotisme yang hampir tidak mengenal hukum sipil karena tanah, pewarisan, perdagangan, dan perkawinan budak dikuasai penguasa. Formalitas yang tampak merepotkan justru harga kebebasan, sedangkan keadilan secepat pukulan tongkat yang dikaitkan dengan Turki adalah tanda kesewenang-wenangan. Semakin dekat pemerintahan ke republik, semakin tetap cara mengadilinya menurut teks undang-undang yang tepat; penguasa dan menterinya tidak boleh menjadi hakim atas perkara yang menyangkut kekuasaan mereka sendiri, hakim tunggal berbahaya, dan tuduhan memerlukan pengadu yang bertanggung jawab. Kekerasan hukuman cocok dengan teror despotik, bukan kehormatan dan kebajikan, sehingga rakyat yang berbudi memerlukan sedikit hukuman — tesis yang akan dikembangkan separuh kedua buku ini.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "elles doivent être apprises, pour que l’on y juge aujourd’hui comme l’on y jugea hier",
+        "explanation": "Bab I menjelaskan mengapa monarki memerlukan pengadilan dan preseden: keputusan harus disimpan dan dipelajari agar perkara hari ini diadili seperti kemarin, dan kepemilikan serta hidup warga tetap seperti konstitusi itu sendiri. Kepastian hukum di sini lahir dari ingatan institusional pengadilan, bukan dari kehendak sesaat penguasa, dan itulah yang membedakannya dari kesederhanaan despotik."
+      },
+      {
+        "arabic_phrase": "On entend dire sans cesse qu’il faudroit que la justice fût rendue par-tout comme en Turquie.",
+        "explanation": "Bab II menolak pujian terhadap keadilan cepat yang dikaitkan dengan Turki: apabila hanya bangsa paling tidak tahu yang melihat jelas hal terpenting bagi manusia, pujian itu patut dicurigai. Gambaran Turki adalah generalisasi Eropa abad ke-18, tetapi argumennya tetap tajam — kecepatan tanpa formalitas adalah kesewenang-wenangan, dan formalitas adalah harga yang dibayar untuk kebebasan warga."
+      },
+      {
+        "arabic_phrase": "Plus le gouvernement approche de la république, plus la maniere de juger devient fixe",
+        "explanation": "Pembuka Bab III mengikat ketetapan cara mengadili pada kedekatan dengan republik: hakim terikat teks undang-undang yang tepat, bukan penilaian sewenang-wenang seperti ephor Sparta atau konsul pertama Roma. Prinsip legalitas ini melindungi warga dari hakim yang menciptakan hukum dalam perkara itu sendiri, dan menjadi fondasi gagasan Montesquieu tentang hakim sebagai mulut undang-undang."
+      },
+      {
+        "arabic_phrase": "peu sont corrompus par peu",
+        "explanation": "Kutipan Machiavelli dalam Bab IV — sedikit orang dirusak oleh sedikit orang — dipakai untuk menilai siapa yang boleh mengadili kejahatan terhadap rakyat. Montesquieu mengadopsi kaidahnya dengan syarat, karena kepentingan politik dapat memaksa kepentingan sipil. Bab ini menunjukkan kehati-hatiannya: susunan pengadilan harus mencegah korupsi sekaligus mencegah pengadilan menjadi senjata faksi."
+      },
+      {
+        "arabic_phrase": "que les ministres du prince jugent eux-mêmes les affaires contentieuses",
+        "explanation": "Bab VI menyatakan ketidaknyamanan besar monarki apabila menteri pangeran mengadili sendiri perkara sengketa, termasuk perkara fiskal yang menyangkut kekuasaan mereka. Pemisahan fungsi mengadili dari fungsi memerintah di sini masih dalam kerangka monarki, tetapi logikanya jelas: pihak yang berkepentingan tidak boleh menjadi hakim, dan jumlah hakim yang banyak tidak berguna bila keputusan akhir kembali ke menteri."
+      },
+      {
+        "arabic_phrase": "La sévérité des peines convient mieux au gouvernement despotique, dont le principe est la terreur",
+        "explanation": "Pembuka Bab IX adalah tesis hukuman Buku VI: kekerasan hukuman cocok dengan despotisme yang prinsipnya teror, bukan monarki dan republik yang pegasnya kehormatan dan kebajikan. Dengan itu kekejaman bukan tanda kekuatan hukum, melainkan tanda prinsip rezim yang rusak. Bab-bab berikutnya akan menunjukkan bahwa hukuman yang berlebihan justru kehilangan daya dan merusak pikiran warga."
+      }
+    ],
+    "benefits": [
+      "Memahami preseden pengadilan sebagai ingatan institusional yang memberi kepastian kepemilikan dan hidup warga.",
+      "Membedakan kesederhanaan hukum despotik yang miskin hak dari kesederhanaan yang melindungi warga.",
+      "Menilai formalitas peradilan sebagai harga kebebasan, bukan sekadar kelambatan birokrasi.",
+      "Mengikat hakim pada teks undang-undang yang tepat untuk mencegah penilaian sewenang-wenang.",
+      "Menolak penguasa dan menteri sebagai hakim atas perkara yang menyangkut kekuasaan mereka sendiri.",
+      "Melihat kekerasan hukuman sebagai tanda prinsip teror, bukan kekuatan hukum.",
+      "Membaca contoh budak, perempuan, Turki, dan India secara kritis sebagai generalisasi abad ke-18."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini memberi alat menilai peradilan yang mereka dengar beritanya: apakah keputusan hari ini konsisten dengan keputusan kemarin, apakah formalitas melindungi pihak lemah atau hanya memperlambat, apakah pejabat yang berkepentingan ikut mengadili, dan apakah hukuman keras benar-benar mengurangi kejahatan atau hanya menunjukkan teror. Contoh Sparta tentang meminjamkan istri dan pembahasan anak perempuan budak harus dibaca dengan pagar gender dan perbudakan: keduanya menunjukkan dunia yang memperlakukan perempuan dan budak sebagai milik, bukan teladan. Latihannya: ambil satu putusan atau aturan disiplin, lalu uji dengan tiga pertanyaan Montesquieu tentang preseden, formalitas, dan proporsi hukuman."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah memuji kesederhanaan hukum despotisme sebagai efisiensi; bagi Montesquieu kesederhanaan itu lahir karena hampir tidak ada hak sipil yang perlu dilindungi. Kekeliruan kedua ialah menganggap formalitas peradilan musuh keadilan, padahal ia harga kebebasan dan penghalang keputusan sewenang-wenang, meskipun formalitas yang berlebihan tetap dapat menjadi beban. Kekeliruan ketiga ialah membaca gambaran Turki, India, Mazulipatan, dan Weda sebagai fakta final; semuanya laporan dan generalisasi Eropa abad ke-18. Perbudakan, hukuman badan, dan perlakuan terhadap perempuan dalam unit ini adalah bahan kritik historis, bukan pembenaran kekerasan yudisial atau ketimpangan gender masa kini.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre VI, Chapitres I–XI (edisi Garnier, Londres, 1777, tome 1), transkripsi Wikisource Prancis",
+      "Stanford Encyclopedia of Philosophy, “Baron de Montesquieu, Charles-Louis de Secondat” (Spring 2005 Edition)"
+    ]
+  },
+  "title_id": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)",
+  "title_original": "De l'esprit des lois — Livre VI. Conséquences des principes des divers gouvernemens, par rapport à la simplicité des Lois civiles & criminelles, la forme des jugemens, & l’établissement des peines (Chapitres I–XI)",
+  "toc_label": "Unit 8 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab I–XI)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku VI Bab I–XI dari 21 bab (Bab XII–XXI pada unit berikutnya) diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 1, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan dengan halaman Wikisource Garnier 1777: 74 blok, 4393 kata Prancis terkirim termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0 terhadap salinan sumber yang dibaca. Penanda nomor catatan, aparat editor, dan kepala halaman dibuang; ejaan abad ke-18 dipertahankan. Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (3567 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Kolasi visual penuh terhadap faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: pour que l’on y juge aujourd’hui comme l’on y jugea hier: Substring persis blok Bab I; fungsi preseden pengadilan monarki. [terverifikasi]; La sévérité des peines convient mieux au gouvernement despotique, dont le principe est la terreur: Substring persis blok pembuka Bab IX; tesis kekerasan hukuman. [terverifikasi]; Contoh Appius dan Virginia, Sparta, Turki, dan Mazulipatan dalam Bab II–IX: Dinisbatkan sebagaimana catatan dan laporan yang dirujuk Montesquieu; ketepatan nisbatnya cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}

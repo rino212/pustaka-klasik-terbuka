@@ -1,0 +1,910 @@
+{
+  "author_name": "Montesquieu",
+  "book_id": "de-lesprit-des-lois",
+  "book_slug": "de-lesprit-des-lois",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "division_note": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI): 72 blok Prancis/Indonesia sejajar 1:1 (EDL-9.01–EDL-9.72); pembagian 49 unit pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-de-lesprit-des-lois-unit-9-done",
+  "glossary": [
+    {
+      "definition": "puissance des peines = kekuatan hukuman.",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "peines douces = hukuman lembut; esprit du citoyen = akal warga.",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "peine cruelle = hukuman kejam; ressort du gouvernement = pegas pemerintahan; roue = roda siksaan.",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "désertion = desersi; flétrissure = cap kehinaan.",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "voies extrêmes = jalan ekstrem; impunité = impunitas; modération = kesederhanaan.",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "honte = rasa malu; fléau = cambuk; infamie = kehinaan.",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "tyrannie = tirani; scélérats = penjahat; gens de bien = orang baik.",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "supplices cruels = siksaan kejam; fautes légeres = kesalahan ringan.",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "législateur = pembuat undang-undang; dureté = kekerasan; despotisme = despotisme.",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "prisonniers = tawanan; leçons de cruauté = pelajaran kekejaman.",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "sacrifices d’expiation = persembahan penebusan; cruelle pensée = pikiran kejam.",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "corruption = kerusakan; remede = obat.",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "lois Japonoises = undang-undang Jepang; impuissance = ketidakberdayaan.",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "peines outrées = hukuman berlebihan.",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "désobéissance = ketidaktaatan; venger le prince = membalas pangeran; servitude = perbudakan.",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "mensonges = kebohongan; magistrats = pejabat; défense naturelle = pertahanan alami.",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "jeu = perjudian; puni de mort = dihukum mati.",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "caractere = watak; s’ouvrent le ventre = membuka perut.",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "éducation = pendidikan; esclaves = budak; gouvernement domestique = pemerintahan rumah tangga.",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "juste tempérament = jalan tengah adil; récompenses = imbalan; honneur = kehormatan.",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "despotisme = despotisme; ressorts = pegas.",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "ames effarouchées = jiwa ketakutan; atrocité = kekejaman.",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "fureur = amukan; christianisme = kekristenan; police = kepolisian.",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "deyro = deyro; Meaco = Meaco; Hollandois = orang Belanda.",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "plaisirs infames = kenikmatan tercela; successeur = pengganti; armurier = pembuat senjata.",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "atrocité des lois = kekejaman undang-undang; impunité = impunitas.",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "esprit du Sénat de Rome = semangat Senat Roma.",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "Sénat = Senat; brigues = intrik; peines modiques = hukuman sederhana.",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "lois des Romains = undang-undang Romawi; peines = hukuman.",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "maximes = kaidah; lois civiles = undang-undang sipil; lois politiques = undang-undang politik.",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "lois royales = undang-undang kerajaan; décemvirs = decemvir; douze tables = dua belas tabel.",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "humanité = kemanusiaan; supplice du feu = siksaan api.",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "libelles = pamflet; poëtes = penyair; liberté = kebebasan.",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "loi Porcia = undang-undang Porcia; citoyen Romain = warga Romawi.",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "modération des peines = kesederhanaan hukuman.",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "accusé = terdakwa; jugement = penghakiman; république = republik.",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "tyrannie = tirani; anarchie = anarki; lois Cornéliennes = undang-undang Cornelia.",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "eau & feu = air dan api; confiscation = penyitaan.",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "gouvernement militaire = pemerintahan militer; dignités = martabat.",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "trois classes = tiga kelas; peines = hukuman.",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "Maximin = Maximinus; discipline militaire = disiplin militer.",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "Constantin = Constantinus; despotisme militaire = despotisme militer; impunité = impunitas.",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "juste proportion = perbandingan adil; crime = kejahatan.",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "harmonie = harmoni; grand crime = kejahatan besar.",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "imposteur = penipu; lese-majesté = pengkhianatan; calomnie = fitnah.",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "pilori = tiang hukuman; libelles = pamflet.",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "conspirerent = berkomplot; fustiger = mencambuk.",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "vole sur un grand chemin = mencuri di jalan besar; assassine = membunuh.",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "Chine = Cina; coupés en morceaux = dipotong berkeping-keping.",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "Moscovie = Moskow; assassins = pembunuh.",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "espérance de la grace = harapan anugerah; colonies = koloni.",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "lettres de grace = surat anugerah; pardonner = mengampuni.",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "torture = penyiksaan; question = pertanyaan siksaan.",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "deux témoins = dua saksi; vérité = kebenaran; mariage = perkawinan.",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "voix de la nature = suara alam; esclaves = budak.",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "peines pécuniaires = hukuman uang; peines corporelles = hukuman badan.",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "Germains = orang Jerman; sang = darah; armes à la main = senjata di tangan.",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "juste milieu = jalan tengah adil.",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "loi du talion = undang-undang pembalasan setimpal.",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "états despotiques = negara despotik; alcoran = Al-Qur'an.",
+      "term": "Blok 60"
+    },
+    {
+      "definition": "douze tables = dua belas tabel; dommages & intérêts = kerugian dan bunga.",
+      "term": "Blok 61"
+    },
+    {
+      "definition": "punition des peres = hukuman ayah; enfans = anak.",
+      "term": "Blok 62"
+    },
+    {
+      "definition": "Chine = Cina; Pérou = Peru; idées despotiques = gagasan despotik.",
+      "term": "Blok 63"
+    },
+    {
+      "definition": "pouvoir paternel = kekuasaan ayah; honneur = kehormatan; honte = rasa malu.",
+      "term": "Blok 64"
+    },
+    {
+      "definition": "clémence = kemurahan hati; Prince = Pangeran.",
+      "term": "Blok 65"
+    },
+    {
+      "definition": "qualité distinctive = kualitas khas; vertu = kebajikan; crainte = rasa takut; honneur = kehormatan.",
+      "term": "Blok 66"
+    },
+    {
+      "definition": "disgrace = kehilangan anugerah; crédit = kredit; respect = rasa hormat.",
+      "term": "Blok 67"
+    },
+    {
+      "definition": "instabilité = ketidakstabilan; sureté = keamanan; monarchie = monarki.",
+      "term": "Blok 68"
+    },
+    {
+      "definition": "amour = cinta; gloire = kemuliaan.",
+      "term": "Blok 69"
+    },
+    {
+      "definition": "autorité = kekuasaan; couronne = mahkota.",
+      "term": "Blok 70"
+    },
+    {
+      "definition": "punir = menghukum; pardonner = mengampuni; foiblesse = kelemahan.",
+      "term": "Blok 71"
+    },
+    {
+      "definition": "Maurice = Maurikios; Anastase = Anastasios; Isaac l’Ange = Isaakios Angelos; épée = pedang.",
+      "term": "Blok 72"
+    }
+  ],
+  "id": "de-lesprit-des-lois-unit-9",
+  "id_number": 9,
+  "intro": "Unit 9 memuat Buku VI Bab XII–XXI, penutup buku itu: kekuatan hukuman dan kegagalan hukuman kejam, ketidakberdayaan undang-undang Jepang, semangat Senat Roma, undang-undang Romawi tentang hukuman, perbandingan adil hukuman dengan kejahatan, penolakan penyiksaan, hukuman uang dan badan, undang-undang pembalasan setimpal, hukuman ayah untuk anak, dan kemurahan hati pangeran. Gambaran Jepang, Cina, Moskow, dan Peru, penghancuran Kekristenan, bunuh diri, selir dan anak perempuan, budak, serta penyebutan Al-Qur'an dalam catatan talion harus dibaca kritis sebagai laporan perjalanan dan generalisasi Eropa abad ke-18, bukan fakta antropologis final, bukan ajakan kekerasan atau pembalasan masa kini, dan bukan pembenaran ketimpangan gender atau perbudakan. Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "kicker_label": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)",
+  "lessons_for_youth": [
+    "Menguji apakah masalah penegakan hukum adalah impunitas atau hukuman yang kurang berat.",
+    "Mengenali pembiasaan terhadap hukuman besar dalam wacana publik.",
+    "Menilai rasa malu sebagai hukuman yang memperbaiki, bukan perundungan tanpa jalan kembali.",
+    "Menuntut proporsi hukuman agar kejahatan lebih besar tetap lebih dihindari.",
+    "Menolak penyiksaan dan kekerasan pemeriksaan dengan dalih apa pun.",
+    "Membedakan kemurahan hati dari kelemahan dan impunitas orang besar.",
+    "Membaca contoh Jepang dan Cina secara kritis sebagai laporan abad ke-18."
+  ],
+  "meta_description": "Semangat Hukum-Hukum Montesquieu — Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI). Terjemahan Indonesia baru dari teks Prancis edisi Garnier 1777 (Wikisource) dengan syarah mendalam.",
+  "mode_key": "pkt-de-lesprit-des-lois-mode",
+  "nav_label": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)",
+  "number": 9,
+  "original_language": {
+    "code": "fr",
+    "label": "Teks Prancis"
+  },
+  "page_slug": "de-lesprit-des-lois-unit-9",
+  "paragraphs": [
+    {
+      "english": "CHAPITRE XII. — De la puissance des peines.",
+      "french": "CHAPITRE XII. — De la puissance des peines.",
+      "id": "EDL-9.01",
+      "indonesian": "BAB XII. — Tentang kekuatan hukuman.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "L’expérience a fait remarquer que dans les pays où les peines sont douces, l’esprit du citoyen en est frappé, comme il l’est ailleurs par les grandes.",
+      "french": "L’expérience a fait remarquer que dans les pays où les peines sont douces, l’esprit du citoyen en est frappé, comme il l’est ailleurs par les grandes.",
+      "id": "EDL-9.02",
+      "indonesian": "Pengalaman telah membuat orang memperhatikan bahwa di negeri tempat hukuman lembut, akal warga tersentuh olehnya, sebagaimana di tempat lain ia tersentuh oleh hukuman besar.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Quelqu’inconvénient se fait-il sentir dans un état? un gouvernement violent veut soudain le corriger; & au lieu de songer à faire exécuter les anciennes lois, on établit une peine cruelle qui arrête le mal sur le champ. Mais on use le ressort du gouvernement; l’imagination se fait à cette grande peine, comme elle s’étoit faite à la moindre; & comme on diminue la crainte pour celle-ci, l’on est bientôt forcé d’établir l’autre dans tous les cas. Les vols sur les grands chemins étoient communs dans quelques états; on voulut les arrêter: on inventa le supplice de la roue, qui les suspendit pendant quelque temps. Depuis ce temps, on a volé comme auparavant sur les grands chemins.",
+      "french": "Quelqu’inconvénient se fait-il sentir dans un état? un gouvernement violent veut soudain le corriger; & au lieu de songer à faire exécuter les anciennes lois, on établit une peine cruelle qui arrête le mal sur le champ. Mais on use le ressort du gouvernement; l’imagination se fait à cette grande peine, comme elle s’étoit faite à la moindre; & comme on diminue la crainte pour celle-ci, l’on est bientôt forcé d’établir l’autre dans tous les cas. Les vols sur les grands chemins étoient communs dans quelques états; on voulut les arrêter: on inventa le supplice de la roue, qui les suspendit pendant quelque temps. Depuis ce temps, on a volé comme auparavant sur les grands chemins.",
+      "id": "EDL-9.03",
+      "indonesian": "Apakah suatu ketidaknyamanan terasa dalam negara? Pemerintahan keras ingin tiba-tiba memperbaikinya; dan alih-alih berpikir membuat undang-undang kuno dilaksanakan, orang menetapkan hukuman kejam yang menghentikan kejahatan di tempat. Tetapi orang menghabiskan pegas pemerintahan; imajinasi membiasakan diri dengan hukuman besar ini, sebagaimana ia telah membiasakan diri dengan hukuman terkecil; dan karena orang mengurangi rasa takut terhadap yang ini, orang segera wajib menetapkan yang lain dalam semua hal. Pencurian di jalan besar biasa di beberapa negara; orang ingin menghentikannya: orang menemukan siksaan roda, yang menangguhkannya selama suatu masa. Sejak masa itu, orang mencuri seperti sebelumnya di jalan besar.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "De nos jours, la désertion fut très-fréquente; on établit la peine de mort contre les déserteurs, & la désertion n’est pas diminuée. La raison en est bien naturelle: un soldat accoutumé tous les jours à exposer sa vie, en méprise ou se flatte d’en mépriser le danger. Il est tous les jours accoutumé à craindre la honte; il falloit donc laisser une peine qui faisoit porter une flétrissure pendant la vie; on a prétendu augmenter la peine, & on l’a réellement diminuée. Note: On fendoit le nez, on coupoit les oreilles.",
+      "french": "De nos jours, la désertion fut très-fréquente; on établit la peine de mort contre les déserteurs, & la désertion n’est pas diminuée. La raison en est bien naturelle: un soldat accoutumé tous les jours à exposer sa vie, en méprise ou se flatte d’en mépriser le danger. Il est tous les jours accoutumé à craindre la honte; il falloit donc laisser une peine qui faisoit porter une flétrissure pendant la vie; on a prétendu augmenter la peine, & on l’a réellement diminuée. Note: On fendoit le nez, on coupoit les oreilles.",
+      "id": "EDL-9.04",
+      "indonesian": "Pada masa kita, desersi sangat sering; orang menetapkan hukuman mati melawan para desertir, dan desersi tidak berkurang. Alasannya sangat alami: prajurit yang terbiasa setiap hari mempertaruhkan nyawanya meremehkan atau membujuk diri meremehkan bahayanya. Ia setiap hari terbiasa takut rasa malu; karena itu orang harus meninggalkan hukuman yang membuat orang menanggung cap selama hidup; orang bermaksud menambah hukuman, dan sungguh menguranginya. Catatan: Orang membelah hidung, memotong telinga.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Il ne faut point mener les hommes par les voies extrêmes; on doit être ménager des moyens que la nature nous donne pour les conduire. Qu’on examine la cause de tous les relâchemens, on verra qu’elle vient de l’impunité des crimes, & non pas de la modération des peines.",
+      "french": "Il ne faut point mener les hommes par les voies extrêmes; on doit être ménager des moyens que la nature nous donne pour les conduire. Qu’on examine la cause de tous les relâchemens, on verra qu’elle vient de l’impunité des crimes, & non pas de la modération des peines.",
+      "id": "EDL-9.05",
+      "indonesian": "Orang tidak boleh membawa manusia melalui jalan ekstrem; orang harus hemat dengan cara yang diberikan alam kepada kita untuk memimpin mereka. Periksalah sebab semua kelonggaran, orang akan melihat bahwa ia berasal dari impunitas kejahatan, dan bukan dari kesederhanaan hukuman.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Suivons la nature, qui a donné aux hommes la honte comme leur fléau; & que la plus grande partie de la peine, soit l’infamie de la souffrir.",
+      "french": "Suivons la nature, qui a donné aux hommes la honte comme leur fléau; & que la plus grande partie de la peine, soit l’infamie de la souffrir.",
+      "id": "EDL-9.06",
+      "indonesian": "Ikutilah alam, yang telah memberikan kepada manusia rasa malu sebagai cambuk mereka; dan biarlah bagian terbesar hukuman adalah kehinaan menanggungnya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Que s’il se trouve des pays où la honte ne soit pas une suite du supplice, cela vient de la tyrannie, qui a infligé les mêmes peines aux scélérats & aux gens de bien.",
+      "french": "Que s’il se trouve des pays où la honte ne soit pas une suite du supplice, cela vient de la tyrannie, qui a infligé les mêmes peines aux scélérats & aux gens de bien.",
+      "id": "EDL-9.07",
+      "indonesian": "Apabila terdapat negeri tempat rasa malu bukan akibat siksaan, hal itu berasal dari tirani, yang telah mengenakan hukuman sama kepada penjahat dan orang baik.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Et si vous en voyez d’autres, où les hommes ne sont retenus que par des supplices cruels, comptez encore que cela vient en grande partie de la violence du gouvernement, qui a employé ces supplices pour des fautes légeres.",
+      "french": "Et si vous en voyez d’autres, où les hommes ne sont retenus que par des supplices cruels, comptez encore que cela vient en grande partie de la violence du gouvernement, qui a employé ces supplices pour des fautes légeres.",
+      "id": "EDL-9.08",
+      "indonesian": "Dan apabila Anda melihat negeri lain, tempat manusia hanya ditahan oleh siksaan kejam, hitunglah juga bahwa hal itu sebagian besar berasal dari kekerasan pemerintahan, yang telah menggunakan siksaan ini untuk kesalahan ringan.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Souvent un législateur, qui veut corriger un mal, ne songe qu’à cette correction; ses yeux sont ouverts sur cet objet, & fermés sur les inconvéniens. Lorsque le mal est une fois corrigé, on ne voit plus que la dureté du législateur: mais il reste un vice dans l’état que cette dureté a produit; les esprits sont corrompus, ils se sont accoutumés au despotisme.",
+      "french": "Souvent un législateur, qui veut corriger un mal, ne songe qu’à cette correction; ses yeux sont ouverts sur cet objet, & fermés sur les inconvéniens. Lorsque le mal est une fois corrigé, on ne voit plus que la dureté du législateur: mais il reste un vice dans l’état que cette dureté a produit; les esprits sont corrompus, ils se sont accoutumés au despotisme.",
+      "id": "EDL-9.09",
+      "indonesian": "Sering pembuat undang-undang, yang ingin memperbaiki kejahatan, hanya memikirkan perbaikan ini; matanya terbuka atas sasaran ini, dan tertutup atas ketidaknyamanan. Apabila kejahatan sekali diperbaiki, orang hanya melihat kekerasan pembuat undang-undang: tetapi masih tersisa cacat dalam negara yang telah dihasilkan kekerasan ini; pikiran rusak, mereka telah membiasakan diri dengan despotisme.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Lysandre ayant remporté la victoire sur les Athéniens, on jugea les prisonniers; on accusa les Athéniens d’avoir précipité tous les captifs de deux galeres, & résolu en pleine assemblée de couper le poing aux prisonniers qu’ils feroient. Ils furent tous égorgés, excepté Adymante, qui s’étoit opposé à ce décret. Lysandre reprocha à Philoclès, avant de le faire mourir, qu’il avoit dépravé les esprits, & fait des leçons de cruauté à toute la Grece. Note: Xénophon, hist. liv. II.",
+      "french": "Lysandre ayant remporté la victoire sur les Athéniens, on jugea les prisonniers; on accusa les Athéniens d’avoir précipité tous les captifs de deux galeres, & résolu en pleine assemblée de couper le poing aux prisonniers qu’ils feroient. Ils furent tous égorgés, excepté Adymante, qui s’étoit opposé à ce décret. Lysandre reprocha à Philoclès, avant de le faire mourir, qu’il avoit dépravé les esprits, & fait des leçons de cruauté à toute la Grece. Note: Xénophon, hist. liv. II.",
+      "id": "EDL-9.10",
+      "indonesian": "Lysandros setelah memperoleh kemenangan atas orang Athena, orang mengadili para tawanan; orang menuduh orang Athena telah melemparkan semua tawanan dua galai, dan memutuskan dalam majelis penuh memotong pergelangan tangan tawanan yang akan mereka buat. Mereka semua dibantai, kecuali Adeimantos, yang telah menentang dekret ini. Lysandros mencela Philokles, sebelum membuatnya mati, bahwa ia telah merusak pikiran, dan memberikan pelajaran kekejaman kepada seluruh Yunani. Catatan: Xenophon, sejarah, buku II.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "« Les Argiens, dit Plutarque, ayant fait mourir quinze cens de leurs citoyens, les Athéniens firent apporter les sacrifices d’expiation, afin qu’il plût aux dieux de détourner du cœur des Athéniens une si cruelle pensée. » Note: Œuvres morales, de ceux qui manient les affaires d’état.",
+      "french": "« Les Argiens, dit Plutarque, ayant fait mourir quinze cens de leurs citoyens, les Athéniens firent apporter les sacrifices d’expiation, afin qu’il plût aux dieux de détourner du cœur des Athéniens une si cruelle pensée. » Note: Œuvres morales, de ceux qui manient les affaires d’état.",
+      "id": "EDL-9.11",
+      "indonesian": "«Orang Argos, kata Plutarkhos, setelah membuat lima belas ratus warga mereka mati, orang Athena membuat persembahan penebusan dibawa, agar para dewa berkenan mengalihkan dari hati orang Athena pikiran sekejam itu.» Catatan: Karya moral, tentang mereka yang menangani urusan negara.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Il y a deux genres de corruption; l’un, lorsque le peuple n’observe point les lois; l’autre, lorsqu’il est corrompu par les lois: mal incurable, parce qu’il est dans le remede même.",
+      "french": "Il y a deux genres de corruption; l’un, lorsque le peuple n’observe point les lois; l’autre, lorsqu’il est corrompu par les lois: mal incurable, parce qu’il est dans le remede même.",
+      "id": "EDL-9.12",
+      "indonesian": "Ada dua macam kerusakan; yang satu, apabila rakyat tidak menaati undang-undang; yang lain, apabila ia dirusak oleh undang-undang: kejahatan tak tersembuhkan, karena ia berada dalam obat itu sendiri.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XIII. — Impuissance des lois Japonoises.",
+      "french": "CHAPITRE XIII. — Impuissance des lois Japonoises.",
+      "id": "EDL-9.13",
+      "indonesian": "BAB XIII. — Ketidakberdayaan undang-undang Jepang.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Les peines outrées peuvent corrompre le despotisme même. Jetons les yeux sur le Japon.",
+      "french": "Les peines outrées peuvent corrompre le despotisme même. Jetons les yeux sur le Japon.",
+      "id": "EDL-9.14",
+      "indonesian": "Hukuman berlebihan dapat merusak bahkan despotisme. Marilah kita melemparkan mata ke Jepang.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "On y punit de mort presque tous les crimes, parce que la désobéissance à un si grand empereur que celui du Japon, est un crime énorme. Il n’est pas question de corriger le coupable, mais de venger le prince. Ces idées sont tirées de la servitude, & viennent sur-tout de ce que l’empereur étant propriétaire de tous les biens, presque tous les crimes se font directement contre ses intérêts. Note: Voyez Kempfer.",
+      "french": "On y punit de mort presque tous les crimes, parce que la désobéissance à un si grand empereur que celui du Japon, est un crime énorme. Il n’est pas question de corriger le coupable, mais de venger le prince. Ces idées sont tirées de la servitude, & viennent sur-tout de ce que l’empereur étant propriétaire de tous les biens, presque tous les crimes se font directement contre ses intérêts. Note: Voyez Kempfer.",
+      "id": "EDL-9.15",
+      "indonesian": "Di dalamnya orang menghukum mati hampir semua kejahatan, karena ketidaktaatan kepada kaisar sebesar kaisar Jepang adalah kejahatan sangat besar. Tidak dipersoalkan memperbaiki orang bersalah, tetapi membalas pangeran. Gagasan ini ditarik dari perbudakan, dan terutama berasal dari bahwa kaisar adalah pemilik semua harta, hampir semua kejahatan dilakukan langsung melawan kepentingannya. Catatan: Lihat Kaempfer.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "On punit de mort les mensonges qui se font devant les magistrats; chose contraire à la défense naturelle. Note: Recueil des voyages qui ont servi à l’établissement de la Compagnie des Indes, tome III. part. 2. pag. 428.",
+      "french": "On punit de mort les mensonges qui se font devant les magistrats; chose contraire à la défense naturelle. Note: Recueil des voyages qui ont servi à l’établissement de la Compagnie des Indes, tome III. part. 2. pag. 428.",
+      "id": "EDL-9.16",
+      "indonesian": "Orang menghukum mati kebohongan yang dilakukan di hadapan para pejabat; hal yang bertentangan dengan pertahanan alami. Catatan: Kumpulan perjalanan yang telah berguna untuk pendirian Perusahaan Hindia, jilid III, bagian 2, halaman 428.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Ce qui n’a point l’apparence d’un crime, est là sévérement puni; par exemple, un homme qui hasarde de l’argent au jeu, est puni de mort.",
+      "french": "Ce qui n’a point l’apparence d’un crime, est là sévérement puni; par exemple, un homme qui hasarde de l’argent au jeu, est puni de mort.",
+      "id": "EDL-9.17",
+      "indonesian": "Apa yang tidak mempunyai penampilan kejahatan dihukum keras di sana; misalnya, manusia yang mempertaruhkan uang dalam perjudian dihukum mati.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Il est vrai que le caractere étonnant de ce peuple opiniâtre, capricieux, déterminé, bizarre, & qui brave tous les périls & tous les malheurs, semble à la premiere vue absoudre les législateurs de l’atrocité de leurs lois. Mais des gens qui naturellement méritent la mort, & qui s’ouvrent le ventre pour la moindre fantaisie, sont-ils corrigés ou arrêtés par la vue continuelle des supplices? & ne s’y familiarisent-ils pas?",
+      "french": "Il est vrai que le caractere étonnant de ce peuple opiniâtre, capricieux, déterminé, bizarre, & qui brave tous les périls & tous les malheurs, semble à la premiere vue absoudre les législateurs de l’atrocité de leurs lois. Mais des gens qui naturellement méritent la mort, & qui s’ouvrent le ventre pour la moindre fantaisie, sont-ils corrigés ou arrêtés par la vue continuelle des supplices? & ne s’y familiarisent-ils pas?",
+      "id": "EDL-9.18",
+      "indonesian": "Memang benar watak mengherankan bangsa yang keras kepala, berubah-ubah, bertekad, aneh, dan menantang semua bahaya dan kemalangan ini tampaknya pada pandangan pertama membebaskan para pembuat undang-undang dari kekejaman undang-undang mereka. Tetapi orang yang secara alami layak mati, dan membuka perutnya untuk khayalan terkecil, apakah mereka diperbaiki atau dihentikan oleh pandangan siksaan yang terus-menerus? Dan tidakkah mereka membiasakan diri dengannya?",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Les relations nous disent, au sujet de l’éducation des Japonois, qu’il faut traiter les enfans avec douceur, parce qu’ils s’obstinent contre les peines; que les esclaves ne doivent point être trop rudement traités, parce qu’ils se mettent d’abord en défense. Par l’esprit qui doit régner dans le gouvernement domestique, n’auroit-on pas pu juger de celui qu’on devoit porter dans le gouvernement politique & civil?",
+      "french": "Les relations nous disent, au sujet de l’éducation des Japonois, qu’il faut traiter les enfans avec douceur, parce qu’ils s’obstinent contre les peines; que les esclaves ne doivent point être trop rudement traités, parce qu’ils se mettent d’abord en défense. Par l’esprit qui doit régner dans le gouvernement domestique, n’auroit-on pas pu juger de celui qu’on devoit porter dans le gouvernement politique & civil?",
+      "id": "EDL-9.19",
+      "indonesian": "Laporan mengatakan kepada kita, tentang pendidikan orang Jepang, bahwa orang harus memperlakukan anak dengan kelembutan, karena mereka berkeras melawan hukuman; bahwa budak tidak boleh diperlakukan terlalu kasar, karena mereka segera membela diri. Melalui semangat yang harus berkuasa dalam pemerintahan rumah tangga, tidak dapatkah orang menilai semangat yang harus dibawa orang ke dalam pemerintahan politik dan sipil?",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Un législateur sage auroit cherché à ramener les esprits par un juste tempérament des peines & des récompenses; par des maximes de philosophie, de morale & de religion assorties à ces caractères; par la juste application des regles de l’honneur; par le supplice de la honte; par la jouissance d’un bonheur constant & d’une douce tranquillité. Et s’il avoit craint que les esprits, accoutumés à n’être arrêtés que par une peine cruelle, ne pussent plus l’être par une plus douce, il auroit agit d’une maniere sourde & insensible; il auroit dans les cas particuliers les plus graciables modéré la peine du crime, jusqu’à ce qu’il eût pu parvenir à la modifier dans tous les cas. Note: Remarquez bien ceci comme une maxime de pratique, dans les cas où les esprits ont été gâtés par des peines trop rigoureuses.",
+      "french": "Un législateur sage auroit cherché à ramener les esprits par un juste tempérament des peines & des récompenses; par des maximes de philosophie, de morale & de religion assorties à ces caractères; par la juste application des regles de l’honneur; par le supplice de la honte; par la jouissance d’un bonheur constant & d’une douce tranquillité. Et s’il avoit craint que les esprits, accoutumés à n’être arrêtés que par une peine cruelle, ne pussent plus l’être par une plus douce, il auroit agit d’une maniere sourde & insensible; il auroit dans les cas particuliers les plus graciables modéré la peine du crime, jusqu’à ce qu’il eût pu parvenir à la modifier dans tous les cas. Note: Remarquez bien ceci comme une maxime de pratique, dans les cas où les esprits ont été gâtés par des peines trop rigoureuses.",
+      "id": "EDL-9.20",
+      "indonesian": "Pembuat undang-undang bijaksana akan berusaha membawa kembali pikiran melalui jalan tengah yang adil hukuman dan imbalan; melalui kaidah filsafat, moral, dan agama yang disesuaikan dengan watak ini; melalui penerapan adil aturan kehormatan; melalui siksaan rasa malu; melalui kenikmatan kebahagiaan tetap dan ketenangan lembut. Dan apabila ia takut pikiran, yang terbiasa hanya dihentikan oleh hukuman kejam, tidak lagi dapat dihentikan oleh hukuman lebih lembut, ia akan bertindak dengan cara senyap dan tak terasa; ia akan dalam hal khusus yang paling dapat diampuni menyederhanakan hukuman kejahatan, sampai ia dapat berhasil mengubahnya dalam semua hal. Catatan: Perhatikan baik-baik ini sebagai kaidah praktik, dalam hal tempat pikiran telah dirusak oleh hukuman terlalu keras.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Mais le despotisme ne connoît point ces ressorts; il ne mene pas par ces voies; il peut abuser de lui, mais c’est tout ce qu’il peut faire: au Japon il a fait un effort, il est devenu plus cruel que lui-même.",
+      "french": "Mais le despotisme ne connoît point ces ressorts; il ne mene pas par ces voies; il peut abuser de lui, mais c’est tout ce qu’il peut faire: au Japon il a fait un effort, il est devenu plus cruel que lui-même.",
+      "id": "EDL-9.21",
+      "indonesian": "Tetapi despotisme tidak mengenal pegas ini; ia tidak membawa melalui jalan ini; ia dapat menyalahgunakan dirinya, tetapi itulah semua yang dapat dilakukannya: di Jepang ia telah melakukan usaha, ia menjadi lebih kejam daripada dirinya sendiri.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Des ames par-tout effarouchées & rendues plus atroces, n’ont pu être conduites que par une atrocité plus grande.",
+      "french": "Des ames par-tout effarouchées & rendues plus atroces, n’ont pu être conduites que par une atrocité plus grande.",
+      "id": "EDL-9.22",
+      "indonesian": "Jiwa yang di mana-mana ketakutan dan dijadikan lebih kejam hanya dapat dipimpin oleh kekejaman lebih besar.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Voilà l’origine, voilà l’esprit des lois du Japon. Mais elles ont eu plus de fureur que de force. Elles ont réussi à détruire le christianisme; mais des efforts si inouis sont une preuve de leur impuissance. Elles ont voulu établir une bonne police, & leur foiblesse a paru encore mieux.",
+      "french": "Voilà l’origine, voilà l’esprit des lois du Japon. Mais elles ont eu plus de fureur que de force. Elles ont réussi à détruire le christianisme; mais des efforts si inouis sont une preuve de leur impuissance. Elles ont voulu établir une bonne police, & leur foiblesse a paru encore mieux.",
+      "id": "EDL-9.23",
+      "indonesian": "Itulah asal, itulah semangat undang-undang Jepang. Tetapi undang-undang itu mempunyai lebih banyak amukan daripada kekuatan. Ia berhasil menghancurkan kekristenan; tetapi usaha yang begitu belum pernah terdengar adalah bukti ketidakberdayaannya. Ia ingin mendirikan kepolisian baik, dan kelemahannya tampak lebih baik lagi.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Il faut lire la relation de l’entrevue de l’empereur & du deyro à Meaco. Le nombre de ceux qui y furent étouffés, ou tués par des garnemens, fut incroyable; on enleva les jeunes filles & les garçons; on les retrouvoit tous les jours exposés dans des lieux publics à des heures indues, tous nuds, cousus dans des sacs de toile, afin qu’ils ne connussent pas les lieux par où ils avoient passé; on vola tout ce qu’on voulut; on fendit le ventre à des chevaux pour faire tomber ceux qui les montoient; on renversa des voitures pour dépouiller les dames. Les Hollandois à qui l’on dit qu’ils ne pouvoient passer la nuit sur des échafauds, sans être assassinés, en descendirent, &c. Note: Recueil des voyages qui ont servi à l’établissement de la Compagnie des Indes, tome V. p. 2.",
+      "french": "Il faut lire la relation de l’entrevue de l’empereur & du deyro à Meaco. Le nombre de ceux qui y furent étouffés, ou tués par des garnemens, fut incroyable; on enleva les jeunes filles & les garçons; on les retrouvoit tous les jours exposés dans des lieux publics à des heures indues, tous nuds, cousus dans des sacs de toile, afin qu’ils ne connussent pas les lieux par où ils avoient passé; on vola tout ce qu’on voulut; on fendit le ventre à des chevaux pour faire tomber ceux qui les montoient; on renversa des voitures pour dépouiller les dames. Les Hollandois à qui l’on dit qu’ils ne pouvoient passer la nuit sur des échafauds, sans être assassinés, en descendirent, &c. Note: Recueil des voyages qui ont servi à l’établissement de la Compagnie des Indes, tome V. p. 2.",
+      "id": "EDL-9.24",
+      "indonesian": "Orang harus membaca laporan pertemuan kaisar dan deyro di Meaco. Jumlah mereka yang dicekik di sana, atau dibunuh oleh penjahat, tidak dapat dipercaya; orang menculik anak perempuan dan anak laki-laki; orang menemukan mereka setiap hari terpapar di tempat publik pada jam tidak patut, semuanya telanjang, dijahit dalam karung kain, agar mereka tidak mengetahui tempat yang telah mereka lewati; orang mencuri semua yang dikehendaki; orang membelah perut kuda untuk membuat mereka yang menungganginya jatuh; orang membalikkan kereta untuk merampas para wanita. Orang Belanda yang dikatakan kepada mereka bahwa mereka tidak dapat melewati malam di perancah, tanpa dibunuh, turun darinya, dan sebagainya. Catatan: Kumpulan perjalanan yang telah berguna untuk pendirian Perusahaan Hindia, jilid V, halaman 2.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Je passerai vîte sur un autre trait. L’empereur adonné à des plaisirs infames, ne se marioit point; il couroit risque de mourir sans successeur. Le deyro lui envoya deux filles très-belles. Il en épousa une par respect, mais il n’eut aucun commerce avec elle. Sa nourrice fit chercher les plus belles femmes de l’empire; tout étoit inutile: la fille d’un armurier étonna son goût; il se détermina, il en eut un fils. Les dames de la cour, indignées de ce qu’il leur avoit préféré une personne d’une si basse naissance, étoufferent l’enfant. Ce crime fut caché à l’empereur, il auroit versé un torrent de sang. Note: Ibid.",
+      "french": "Je passerai vîte sur un autre trait. L’empereur adonné à des plaisirs infames, ne se marioit point; il couroit risque de mourir sans successeur. Le deyro lui envoya deux filles très-belles. Il en épousa une par respect, mais il n’eut aucun commerce avec elle. Sa nourrice fit chercher les plus belles femmes de l’empire; tout étoit inutile: la fille d’un armurier étonna son goût; il se détermina, il en eut un fils. Les dames de la cour, indignées de ce qu’il leur avoit préféré une personne d’une si basse naissance, étoufferent l’enfant. Ce crime fut caché à l’empereur, il auroit versé un torrent de sang. Note: Ibid.",
+      "id": "EDL-9.25",
+      "indonesian": "Saya akan melewati dengan cepat ciri lain. Kaisar yang kecanduan kenikmatan tercela tidak menikah; ia berisiko mati tanpa pengganti. Deyro mengirimkan kepadanya dua anak perempuan sangat cantik. Ia menikahi satu karena hormat, tetapi tidak mempunyai hubungan dengannya. Pengasuhnya membuat dicari perempuan tercantik kekaisaran; semuanya tidak berguna: anak perempuan pembuat senjata mengejutkan seleranya; ia memutuskan, ia mempunyai anak laki-laki darinya. Para wanita istana, marah karena ia telah mengutamakan atas mereka orang kelahiran begitu rendah, mencekik anak itu. Kejahatan ini disembunyikan dari kaisar, ia akan menumpahkan aliran darah. Catatan: Ibid.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "L’atrocité des lois en empêche donc l’exécution. Lorsque la peine est sans mesure, on est souvent obligé de lui préférer l’impunité.",
+      "french": "L’atrocité des lois en empêche donc l’exécution. Lorsque la peine est sans mesure, on est souvent obligé de lui préférer l’impunité.",
+      "id": "EDL-9.26",
+      "indonesian": "Karena itu kekejaman undang-undang mencegah pelaksanaannya. Apabila hukuman tanpa ukuran, orang sering wajib mengutamakan impunitas atasnya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XIV. — De l’esprit du Sénat de Rome.",
+      "french": "CHAPITRE XIV. — De l’esprit du Sénat de Rome.",
+      "id": "EDL-9.27",
+      "indonesian": "BAB XIV. — Tentang semangat Senat Roma.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Sous le consulat d’Acilius Glabrio & de Pison, on fit la loi Acilia pour arrêter les brigues. Dion dit que le sénat engagea les consuls à la proposer, parce que le tribun C. Cornelius avoit résolu de faire établir des peines terribles contre ce crime, à quoi le peuple étoit fort porté. Le Sénat pensoit que des peines immodérées jetteroient bien la terreur dans les esprits; mais qu’elles auroient cet effet, qu’on ne trouveroit plus personnes pour accuser, ni pour condamner; au lieu qu’en proposant des peines modiques, on auroit des juges & des accusateurs. Notes: Les coupables étoient condamnés à une amende; ils ne pouvoient plus être admis dans l’ordre des sénateurs & nommés à aucune magistrature: Dion, liv. XXXVI. Ibid.",
+      "french": "Sous le consulat d’Acilius Glabrio & de Pison, on fit la loi Acilia pour arrêter les brigues. Dion dit que le sénat engagea les consuls à la proposer, parce que le tribun C. Cornelius avoit résolu de faire établir des peines terribles contre ce crime, à quoi le peuple étoit fort porté. Le Sénat pensoit que des peines immodérées jetteroient bien la terreur dans les esprits; mais qu’elles auroient cet effet, qu’on ne trouveroit plus personnes pour accuser, ni pour condamner; au lieu qu’en proposant des peines modiques, on auroit des juges & des accusateurs. Notes: Les coupables étoient condamnés à une amende; ils ne pouvoient plus être admis dans l’ordre des sénateurs & nommés à aucune magistrature: Dion, liv. XXXVI. Ibid.",
+      "id": "EDL-9.28",
+      "indonesian": "Di bawah konsulat Acilius Glabrio dan Piso, orang membuat undang-undang Acilia untuk menghentikan intrik. Dion mengatakan senat mendorong para konsul mengusulkannya, karena tribun C. Cornelius telah memutuskan membuat hukuman mengerikan ditetapkan melawan kejahatan ini, yang sangat didorong rakyat. Senat berpikir hukuman tak terkendali akan melemparkan teror ke dalam pikiran; tetapi hukuman itu akan mempunyai akibat, bahwa orang tidak lagi menemukan orang untuk menuduh, maupun menghukum; sedangkan dengan mengusulkan hukuman sederhana, orang akan mempunyai hakim dan penuduh. Catatan-catatan: Orang bersalah dihukum denda; mereka tidak lagi dapat diterima dalam orde senator dan ditunjuk untuk jabatan apa pun: Dion, buku XXXVI. Ibid.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XV. — Des lois des Romains à l’égard des peines.",
+      "french": "CHAPITRE XV. — Des lois des Romains à l’égard des peines.",
+      "id": "EDL-9.29",
+      "indonesian": "BAB XV. — Tentang undang-undang orang Romawi berkenaan dengan hukuman.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Je me trouve fort dans mes maximes, lorsque j’ai pour moi les Romains; & je crois que les peines tiennent à la nature du gouvernement, lorsque je vois ce grand peuple changer à cet égard de lois civiles, à mesure qu’il changeoit de lois politiques.",
+      "french": "Je me trouve fort dans mes maximes, lorsque j’ai pour moi les Romains; & je crois que les peines tiennent à la nature du gouvernement, lorsque je vois ce grand peuple changer à cet égard de lois civiles, à mesure qu’il changeoit de lois politiques.",
+      "id": "EDL-9.30",
+      "indonesian": "Saya merasa kuat dalam kaidah saya, apabila saya mempunyai orang Romawi untuk saya; dan saya percaya hukuman melekat pada hakikat pemerintahan, apabila saya melihat bangsa besar ini mengubah dalam hal ini undang-undang sipil, seiring ia mengubah undang-undang politik.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Les lois royales, faites pour un peuple composé de fugitifs, d’esclaves & de brigands, furent très-séveres. L’esprit de la république auroit demandé que les décemvirs n’eussent pas mis ces lois dans leurs douze tables; mais des gens qui aspiroient à la tyrannie, n’avoient garde de suivre l’esprit de la république.",
+      "french": "Les lois royales, faites pour un peuple composé de fugitifs, d’esclaves & de brigands, furent très-séveres. L’esprit de la république auroit demandé que les décemvirs n’eussent pas mis ces lois dans leurs douze tables; mais des gens qui aspiroient à la tyrannie, n’avoient garde de suivre l’esprit de la république.",
+      "id": "EDL-9.31",
+      "indonesian": "Undang-undang kerajaan, yang dibuat untuk bangsa tersusun dari pelarian, budak, dan perampok, sangat keras. Semangat republik akan menuntut agar para decemvir tidak menempatkan undang-undang ini dalam dua belas tabel mereka; tetapi orang yang bercita-cita kepada tirani sangat menjaga tidak mengikuti semangat republik.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Tite-live dit, sur le supplice de Métius Suffétius, dictateur d’Albe, qui fut condamné par Tullus Hostilius à être tiré par deux chariots, que ce fut le premier & le dernier supplice où l’on témoigna avoir perdu la mémoire de l’humanité. Il se trompe: la loi des douze tables est pleine de dispositions très-cruelles. Notes: Livre I. On y trouve le supplice du feu, des peines presque toujours capitales, le vol puni de mort, &c.",
+      "french": "Tite-live dit, sur le supplice de Métius Suffétius, dictateur d’Albe, qui fut condamné par Tullus Hostilius à être tiré par deux chariots, que ce fut le premier & le dernier supplice où l’on témoigna avoir perdu la mémoire de l’humanité. Il se trompe: la loi des douze tables est pleine de dispositions très-cruelles. Notes: Livre I. On y trouve le supplice du feu, des peines presque toujours capitales, le vol puni de mort, &c.",
+      "id": "EDL-9.32",
+      "indonesian": "Titus Livius mengatakan, tentang siksaan Mettius Suffetius, diktator Alba, yang dihukum Tullus Hostilius untuk ditarik dua kereta, bahwa itu adalah siksaan pertama dan terakhir tempat orang menyaksikan telah kehilangan ingatan kemanusiaan. Ia keliru: undang-undang dua belas tabel penuh ketentuan sangat kejam. Catatan-catatan: Buku I. Di dalamnya orang menemukan siksaan api, hukuman hampir selalu mati, pencurian dihukum mati, dan sebagainya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Celle qui découvre le mieux le dessein des décemvirs, est la peine capitale prononcée contre les auteurs des libelles & les poëtes. Cela n’est guere du génie de la république, où le peuple aime à voir les grands humiliés. Mais des gens qui vouloient renverser la liberté, craignoient des écrits qui pouvoient rappeller l’esprit de la liberté. Note: Sylla, animé du même esprit que les décemvirs, augmenta comme eux les peines contre les écrivains satiriques.",
+      "french": "Celle qui découvre le mieux le dessein des décemvirs, est la peine capitale prononcée contre les auteurs des libelles & les poëtes. Cela n’est guere du génie de la république, où le peuple aime à voir les grands humiliés. Mais des gens qui vouloient renverser la liberté, craignoient des écrits qui pouvoient rappeller l’esprit de la liberté. Note: Sylla, animé du même esprit que les décemvirs, augmenta comme eux les peines contre les écrivains satiriques.",
+      "id": "EDL-9.33",
+      "indonesian": "Ketentuan yang paling baik menyingkapkan maksud para decemvir adalah hukuman mati yang dinyatakan melawan pengarang pamflet dan penyair. Hal itu hampir bukan dari kejeniusan republik, tempat rakyat suka melihat orang besar direndahkan. Tetapi orang yang ingin menggulingkan kebebasan takut tulisan yang dapat memanggil kembali semangat kebebasan. Catatan: Sulla, yang digerakkan semangat sama seperti para decemvir, menambah seperti mereka hukuman melawan penulis satir.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Après l’expulsion des décemvirs, presque toutes les lois qui avoient fixé les peines furent ôtées. On ne les abrogea pas expressément: mais la loi Porcia ayant défendu de mettre à mort un citoyen Romain, elles n’eurent plus d’application.",
+      "french": "Après l’expulsion des décemvirs, presque toutes les lois qui avoient fixé les peines furent ôtées. On ne les abrogea pas expressément: mais la loi Porcia ayant défendu de mettre à mort un citoyen Romain, elles n’eurent plus d’application.",
+      "id": "EDL-9.34",
+      "indonesian": "Sesudah pengusiran para decemvir, hampir semua undang-undang yang telah menetapkan hukuman dihapus. Orang tidak mencabutnya secara tegas: tetapi karena undang-undang Porcia telah melarang membunuh warga Romawi, undang-undang itu tidak lagi mempunyai penerapan.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Voilà le temps auquel on peut rapporter ce que Tite-Live dit des Romains, que jamais peuple n’a plus aimé la modération des peines. Note: Livre I.",
+      "french": "Voilà le temps auquel on peut rapporter ce que Tite-Live dit des Romains, que jamais peuple n’a plus aimé la modération des peines. Note: Livre I.",
+      "id": "EDL-9.35",
+      "indonesian": "Itulah masa yang kepadanya orang dapat mengaitkan apa yang dikatakan Titus Livius tentang orang Romawi, bahwa tidak pernah bangsa lebih mencintai kesederhanaan hukuman. Catatan: Buku I.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Que si l’on ajoute à la douceur des peines, le droit qu’avoit un accusé de se retirer avant le jugement, on verra bien que les Romains avoient suivi cet esprit que j’ai dit être naturel à la république.",
+      "french": "Que si l’on ajoute à la douceur des peines, le droit qu’avoit un accusé de se retirer avant le jugement, on verra bien que les Romains avoient suivi cet esprit que j’ai dit être naturel à la république.",
+      "id": "EDL-9.36",
+      "indonesian": "Apabila orang menambahkan kepada kelembutan hukuman hak yang dimiliki terdakwa untuk menarik diri sebelum penghakiman, orang akan melihat dengan baik bahwa orang Romawi telah mengikuti semangat yang saya katakan alami bagi republik.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Sylla, qui confondit la tyrannie, l’anarchie & la liberté, fit les lois Cornéliennes. Il sembla ne faire des réglemens que pour établir des crimes. Ainsi qualifiant une infinité d’actions du nom de meurtre, il trouva par-tout des meurtriers, & par une pratique qui ne fut que trop suivie, il tendit des pieges, sema des épines, ouvrit des abymes sur le chemin de tous les citoyens.",
+      "french": "Sylla, qui confondit la tyrannie, l’anarchie & la liberté, fit les lois Cornéliennes. Il sembla ne faire des réglemens que pour établir des crimes. Ainsi qualifiant une infinité d’actions du nom de meurtre, il trouva par-tout des meurtriers, & par une pratique qui ne fut que trop suivie, il tendit des pieges, sema des épines, ouvrit des abymes sur le chemin de tous les citoyens.",
+      "id": "EDL-9.37",
+      "indonesian": "Sulla, yang mencampuradukkan tirani, anarki, dan kebebasan, membuat undang-undang Cornelia. Ia tampaknya hanya membuat peraturan untuk mendirikan kejahatan. Demikianlah dengan menyebut tak berhingga tindakan dengan nama pembunuhan, ia menemukan di mana-mana pembunuh, dan melalui praktik yang terlalu diikuti, ia memasang perangkap, menabur duri, membuka jurang di jalan semua warga.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Presque toutes les lois de Sylla ne portoient que l’interdiction de l’eau & du feu. César y ajouta la confiscation des biens, parce que les riches gardant dans l’exil leur patrimoine, ils étoient plus hardis à commettre des crimes.",
+      "french": "Presque toutes les lois de Sylla ne portoient que l’interdiction de l’eau & du feu. César y ajouta la confiscation des biens, parce que les riches gardant dans l’exil leur patrimoine, ils étoient plus hardis à commettre des crimes.",
+      "id": "EDL-9.38",
+      "indonesian": "Hampir semua undang-undang Sulla hanya membawa larangan air dan api. Caesar menambahkan penyitaan harta kepadanya, karena orang kaya yang menyimpan warisannya dalam pengasingan lebih berani melakukan kejahatan.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Les empereurs ayant établi un gouvernement militaire, ils sentirent bientôt qu’il n’étoit pas moins terrible contr’eux que contre les sujets; ils chercherent à le tempérer; ils crurent avoir besoin des dignités & du respect qu’on avoit pour elles.",
+      "french": "Les empereurs ayant établi un gouvernement militaire, ils sentirent bientôt qu’il n’étoit pas moins terrible contr’eux que contre les sujets; ils chercherent à le tempérer; ils crurent avoir besoin des dignités & du respect qu’on avoit pour elles.",
+      "id": "EDL-9.39",
+      "indonesian": "Para kaisar setelah mendirikan pemerintahan militer segera merasakan bahwa pemerintahan itu tidak kurang mengerikan melawan mereka daripada melawan kawula; mereka berusaha menyederhanakannya; mereka percaya memerlukan martabat dan rasa hormat yang dimiliki orang kepadanya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "On s’approcha un peu de la monarchie, & l’on divisa les peines en trois classes; celles qui regardoient les premieres personnes de l’état, & qui étoient assez douces; celles qu’on infligeoit aux personnes d’un rang inférieur, & qui étoient plus séveres; enfin celles qui ne concernoient que les conditions basses, & qui furent les plus rigoureuses. Notes: Voyez la loi 3. §. legis ad leg. Cornel. de sicariis, & un très-grand nombre d’autres au digeste & au code. Sublimiores. Medios. Infimos. Leg. 3. §. legis ad leg. Cornell. de sicariis.",
+      "french": "On s’approcha un peu de la monarchie, & l’on divisa les peines en trois classes; celles qui regardoient les premieres personnes de l’état, & qui étoient assez douces; celles qu’on infligeoit aux personnes d’un rang inférieur, & qui étoient plus séveres; enfin celles qui ne concernoient que les conditions basses, & qui furent les plus rigoureuses. Notes: Voyez la loi 3. §. legis ad leg. Cornel. de sicariis, & un très-grand nombre d’autres au digeste & au code. Sublimiores. Medios. Infimos. Leg. 3. §. legis ad leg. Cornell. de sicariis.",
+      "id": "EDL-9.40",
+      "indonesian": "Orang mendekati sedikit monarki, dan membagi hukuman menjadi tiga kelas; hukuman yang menyangkut orang pertama negara, dan cukup lembut; hukuman yang dikenakan orang kepada orang pangkat lebih rendah, dan lebih keras; akhirnya hukuman yang hanya menyangkut keadaan rendah, dan paling keras. Catatan-catatan: Lihat undang-undang 3, paragraf undang-undang tentang undang-undang Cornelia tentang pembunuh, dan sangat banyak undang-undang lain dalam Digesta dan Kode. Yang lebih tinggi. Yang tengah. Yang terendah. Undang-undang 3, paragraf undang-undang tentang undang-undang Cornelia tentang pembunuh.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Le féroce & insensé Maximin irrita pour ainsi dire le gouvernement militaire qu’il auroit fallu adoucir. Le sénat apprenoit, dit Capitolin, que les uns avoient été mis en croix, & les autres exposés aux bêtes, ou enfermés dans des peaux de bêtes récemment tuées, sans aucun égard pour les dignités. Il sembloit vouloir exercer la discipline militaire, sur le modele de laquelle il prétendoit régler les affaires civiles. Note: Jul. Cap. Maximini duo.",
+      "french": "Le féroce & insensé Maximin irrita pour ainsi dire le gouvernement militaire qu’il auroit fallu adoucir. Le sénat apprenoit, dit Capitolin, que les uns avoient été mis en croix, & les autres exposés aux bêtes, ou enfermés dans des peaux de bêtes récemment tuées, sans aucun égard pour les dignités. Il sembloit vouloir exercer la discipline militaire, sur le modele de laquelle il prétendoit régler les affaires civiles. Note: Jul. Cap. Maximini duo.",
+      "id": "EDL-9.41",
+      "indonesian": "Maximinus yang ganas dan gila mengiritasi boleh dikatakan pemerintahan militer yang harus dilembutkan. Senat mempelajari, kata Capitolinus, bahwa yang satu telah disalib, dan yang lain terpapar kepada binatang, atau terkurung dalam kulit binatang yang baru dibunuh, tanpa penghargaan apa pun untuk martabat. Ia tampaknya ingin menjalankan disiplin militer, yang menurut modelnya ia bermaksud mengatur urusan sipil. Catatan: Julius Capitolinus, dua Maximinus.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "On trouvera dans les Considérations sur la grandeur des Romains & leur décadence, comment Constantin changea le despotisme militaire en un despotisme militaire & civil, & s’approcha de la monarchie. On y peut suivre les diverses révolutions de cet état; & voir comment on y passa de la rigueur à l’indolence, & de l’indolence à l’impunité.",
+      "french": "On trouvera dans les Considérations sur la grandeur des Romains & leur décadence, comment Constantin changea le despotisme militaire en un despotisme militaire & civil, & s’approcha de la monarchie. On y peut suivre les diverses révolutions de cet état; & voir comment on y passa de la rigueur à l’indolence, & de l’indolence à l’impunité.",
+      "id": "EDL-9.42",
+      "indonesian": "Orang akan menemukan dalam Pertimbangan tentang kebesaran orang Romawi dan kemerosotannya, bagaimana Constantinus mengubah despotisme militer menjadi despotisme militer dan sipil, dan mendekati monarki. Orang dapat mengikuti di dalamnya berbagai revolusi negara ini; dan melihat bagaimana orang berpindah dari kekerasan kepada kelambanan, dan dari kelambanan kepada impunitas.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XVI. — De la juste proportion des peines avec le crime.",
+      "french": "CHAPITRE XVI. — De la juste proportion des peines avec le crime.",
+      "id": "EDL-9.43",
+      "indonesian": "BAB XVI. — Tentang perbandingan adil hukuman dengan kejahatan.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Il est essentiel que les peines ayent de l’harmonie entr’elles, parce qu’il est essentiel que l’on évite plutôt un grand crime qu’un moindre; ce qui attaque plus la société, que ce qui la choque moins.",
+      "french": "Il est essentiel que les peines ayent de l’harmonie entr’elles, parce qu’il est essentiel que l’on évite plutôt un grand crime qu’un moindre; ce qui attaque plus la société, que ce qui la choque moins.",
+      "id": "EDL-9.44",
+      "indonesian": "Penting hukuman mempunyai harmoni di antara mereka, karena penting orang menghindari kejahatan besar daripada kejahatan lebih kecil; yang lebih menyerang masyarakat, daripada yang kurang mengguncangnya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "« Un imposteur, qui se disoit Constantin Ducas, suscita un grand soulevement à Constantinople. Il fut pris & condamné au fouet; mais ayant accusé des personnes considérables, il fut condamné, comme calomniateur, à être brûlé ». Il est singulier qu’on eût ainsi proportionné les peines entre le crime de lese-majesté & celui de calomnie. Note: Histoire de Nicéphore, patriarche de Constantinople.",
+      "french": "« Un imposteur, qui se disoit Constantin Ducas, suscita un grand soulevement à Constantinople. Il fut pris & condamné au fouet; mais ayant accusé des personnes considérables, il fut condamné, comme calomniateur, à être brûlé ». Il est singulier qu’on eût ainsi proportionné les peines entre le crime de lese-majesté & celui de calomnie. Note: Histoire de Nicéphore, patriarche de Constantinople.",
+      "id": "EDL-9.45",
+      "indonesian": "«Seorang penipu, yang menyebut dirinya Constantinus Ducas, membangkitkan pemberontakan besar di Konstantinopel. Ia ditangkap dan dihukum cambuk; tetapi setelah menuduh orang penting, ia dihukum, sebagai pemfitnah, untuk dibakar». Aneh bahwa orang telah membandingkan demikian hukuman antara kejahatan pengkhianatan dan kejahatan fitnah. Catatan: Sejarah Nikephoros, patriark Konstantinopel.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Cela fait souvenir d’un mot de Charles II, roi d’Angleterre. Il vit en passant un homme au pilori: il demanda pourquoi il étoit là. Sire, lui dit-on, c’est parce qu’il fait des libelles contre vos ministres. Le grand sot, dit le roi, que ne les écrivoit-il contre moi? on ne lui auroit rien fait.",
+      "french": "Cela fait souvenir d’un mot de Charles II, roi d’Angleterre. Il vit en passant un homme au pilori: il demanda pourquoi il étoit là. Sire, lui dit-on, c’est parce qu’il fait des libelles contre vos ministres. Le grand sot, dit le roi, que ne les écrivoit-il contre moi? on ne lui auroit rien fait.",
+      "id": "EDL-9.46",
+      "indonesian": "Hal itu membuat orang teringat kata Charles II, raja Inggris. Ia melihat sambil lewat seorang laki-laki di tiang hukuman: ia bertanya mengapa ia di sana. Baginda, dikatakan kepadanya, itu karena ia membuat pamflet melawan menteri Anda. Orang bodoh besar, kata raja, mengapa ia tidak menulisnya melawan saya? Orang tidak akan melakukan apa pun kepadanya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "« Soixante-dix personnes conspirerent contre l’empereur Basile; il les fit fustiger; on leur brûla les cheveux & le poil. Un cerf l’ayant pris avec son bois par la ceinture, quelqu’un de sa suite tira son épée, coupa sa ceinture, & le délivra. Il lui fit trancher la tête, parce qu’il avoit, disoit-il, tiré l’épée contre lui ». Qui pourroit penser que sous le même prince on eût rendu ces deux jugemens? Note: Idem, ibid.",
+      "french": "« Soixante-dix personnes conspirerent contre l’empereur Basile; il les fit fustiger; on leur brûla les cheveux & le poil. Un cerf l’ayant pris avec son bois par la ceinture, quelqu’un de sa suite tira son épée, coupa sa ceinture, & le délivra. Il lui fit trancher la tête, parce qu’il avoit, disoit-il, tiré l’épée contre lui ». Qui pourroit penser que sous le même prince on eût rendu ces deux jugemens? Note: Idem, ibid.",
+      "id": "EDL-9.47",
+      "indonesian": "«Tujuh puluh orang berkomplot melawan kaisar Basileios; ia membuat mereka dicambuk; orang membakar rambut dan bulu mereka. Seekor rusa setelah menangkapnya dengan tanduknya pada ikat pinggang, seseorang dari pengiringnya menarik pedangnya, memotong ikat pinggangnya, dan membebaskannya. Ia membuat kepalanya dipotong, karena ia telah, katanya, menarik pedang melawannya». Siapa dapat berpikir bahwa di bawah pangeran sama orang telah memberikan dua penghakiman ini? Catatan: Idem, ibid.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "C’est un grand mal parmi nous de faire subir la même peine à celui qui vole sur un grand chemin, & à celui qui vole & assassine. Il est visible, que pour la sureté publique, il faudroit mettre quelque différence dans la peine.",
+      "french": "C’est un grand mal parmi nous de faire subir la même peine à celui qui vole sur un grand chemin, & à celui qui vole & assassine. Il est visible, que pour la sureté publique, il faudroit mettre quelque différence dans la peine.",
+      "id": "EDL-9.48",
+      "indonesian": "Adalah kejahatan besar di kalangan kita membuat orang menanggung hukuman sama yang mencuri di jalan besar, dan yang mencuri dan membunuh. Jelas, untuk keamanan publik, orang harus menempatkan perbedaan dalam hukuman.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "À la Chine, les voleurs cruels sont coupés en morceaux, les autres non: cette différence fait que l’on y vole; mais que l’on n’y assassine pas. Note: Du Halde, tom. I. p. 6.",
+      "french": "À la Chine, les voleurs cruels sont coupés en morceaux, les autres non: cette différence fait que l’on y vole; mais que l’on n’y assassine pas. Note: Du Halde, tom. I. p. 6.",
+      "id": "EDL-9.49",
+      "indonesian": "Di Cina, pencuri kejam dipotong berkeping-keping, yang lain tidak: perbedaan ini membuat orang mencuri di dalamnya; tetapi orang tidak membunuh di dalamnya. Catatan: Du Halde, jilid I, halaman 6.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "En Moscovie, où la peine des voleurs & celle des assassins sont les mêmes, on assassine toujours. Les morts, y dit-on, ne racontent rien. Note: État présent de la grande Russie, par Perry.",
+      "french": "En Moscovie, où la peine des voleurs & celle des assassins sont les mêmes, on assassine toujours. Les morts, y dit-on, ne racontent rien. Note: État présent de la grande Russie, par Perry.",
+      "id": "EDL-9.50",
+      "indonesian": "Di Moskow, tempat hukuman pencuri dan hukuman pembunuh sama, orang selalu membunuh. Orang mati, dikatakan di sana, tidak menceritakan apa pun. Catatan: Keadaan kini Rusia besar, oleh Perry.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Quand il n’y a point de différence dans la peine, il faut en mettre dans l’espérance de la grace. En Angleterre, on n’assassine point, parce que les voleurs peuvent espérer d’être transportés dans les colonies, non pas les assassins.",
+      "french": "Quand il n’y a point de différence dans la peine, il faut en mettre dans l’espérance de la grace. En Angleterre, on n’assassine point, parce que les voleurs peuvent espérer d’être transportés dans les colonies, non pas les assassins.",
+      "id": "EDL-9.51",
+      "indonesian": "Apabila tidak ada perbedaan dalam hukuman, orang harus menempatkannya dalam harapan anugerah. Di Inggris, orang tidak membunuh, karena pencuri dapat berharap diangkut ke koloni, bukan pembunuh.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "C’est un grand ressort des gouvernemens modérés, que les lettres de grace. Ce pouvoir que le prince a de pardonner, exécuté avec sagesse, peut avoir d’admirables effets. Le principe du gouvernement despotique, qui ne pardonne pas, & à qui on ne pardonne jamais, le prive de ces avantages.",
+      "french": "C’est un grand ressort des gouvernemens modérés, que les lettres de grace. Ce pouvoir que le prince a de pardonner, exécuté avec sagesse, peut avoir d’admirables effets. Le principe du gouvernement despotique, qui ne pardonne pas, & à qui on ne pardonne jamais, le prive de ces avantages.",
+      "id": "EDL-9.52",
+      "indonesian": "Adalah pegas besar pemerintahan sederhana, surat anugerah. Kekuasaan yang dimiliki pangeran untuk mengampuni, yang dilaksanakan dengan bijaksana, dapat mempunyai akibat mengagumkan. Prinsip pemerintahan despotik, yang tidak mengampuni, dan yang kepadanya orang tidak pernah mengampuni, merampas keuntungan ini darinya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XVII. — De la torture ou question contre les criminels.",
+      "french": "CHAPITRE XVII. — De la torture ou question contre les criminels.",
+      "id": "EDL-9.53",
+      "indonesian": "BAB XVII. — Tentang penyiksaan atau pertanyaan melawan penjahat.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Parce que les hommes sont méchans, la loi est obligée de les supposer meilleurs qu’ils ne sont. Ainsi la déposition de deux témoins suffit dans la punition de tous les crimes. La loi les croit, comme s’ils parloient par la bouche de la vérité. L’on juge aussi que tout enfant conçu pendant le mariage, est légitime: la loi a confiance en la mere, comme si elle étoit la pudicité même. Mais la question contre les criminels n’est pas dans un cas forcé comme ceux-ci. Nous voyons aujourd’hui une nation très-bien policée la rejeter sans inconvénient. Elle n’est donc pas nécessaire par sa nature. Notes: La nation Angloise. Les citoyens d’Athenes ne pouvoient être mis à la question, (Lysias, orat. in Argorat.) excepté dans le crime de lese-majesté. On donnoit la question trente jours après la condamnation, (Curius Fortunatus, rethor. schol. lib. II.) Il n’y avoit pas de question préparatoire. Quant aux Romains, la loi 3 & 4 ad leg. Juliam majest. fait voir que la naissance, la dignité, la profession de la milice garantissoient de la question, si ce n’est dans le cas de crime de lese-majesté. Voyez les sages restrictions que les lois des Wisigoths mettoient à cette pratique.",
+      "french": "Parce que les hommes sont méchans, la loi est obligée de les supposer meilleurs qu’ils ne sont. Ainsi la déposition de deux témoins suffit dans la punition de tous les crimes. La loi les croit, comme s’ils parloient par la bouche de la vérité. L’on juge aussi que tout enfant conçu pendant le mariage, est légitime: la loi a confiance en la mere, comme si elle étoit la pudicité même. Mais la question contre les criminels n’est pas dans un cas forcé comme ceux-ci. Nous voyons aujourd’hui une nation très-bien policée la rejeter sans inconvénient. Elle n’est donc pas nécessaire par sa nature. Notes: La nation Angloise. Les citoyens d’Athenes ne pouvoient être mis à la question, (Lysias, orat. in Argorat.) excepté dans le crime de lese-majesté. On donnoit la question trente jours après la condamnation, (Curius Fortunatus, rethor. schol. lib. II.) Il n’y avoit pas de question préparatoire. Quant aux Romains, la loi 3 & 4 ad leg. Juliam majest. fait voir que la naissance, la dignité, la profession de la milice garantissoient de la question, si ce n’est dans le cas de crime de lese-majesté. Voyez les sages restrictions que les lois des Wisigoths mettoient à cette pratique.",
+      "id": "EDL-9.54",
+      "indonesian": "Karena manusia jahat, undang-undang wajib mengandaikan mereka lebih baik daripada mereka. Demikianlah keterangan dua saksi cukup dalam hukuman semua kejahatan. Undang-undang mempercayai mereka, seolah mereka berbicara melalui mulut kebenaran. Orang juga menilai bahwa setiap anak yang dikandung selama perkawinan sah: undang-undang mempunyai kepercayaan kepada ibu, seolah ia adalah kesucian itu sendiri. Tetapi pertanyaan melawan penjahat bukan dalam hal terpaksa seperti ini. Kita melihat hari ini bangsa yang sangat baik kepolisiannya menolaknya tanpa ketidaknyamanan. Karena itu ia tidak perlu menurut hakikatnya. Catatan-catatan: Bangsa Inggris. Warga Athena tidak dapat disiksa, (Lysias, pidato melawan Agoratos) kecuali dalam kejahatan pengkhianatan. Orang memberikan pertanyaan tiga puluh hari sesudah hukuman, (Curius Fortunatus, retorika sekolah, buku II) Tidak ada pertanyaan persiapan. Berkenaan dengan orang Romawi, undang-undang 3 dan 4 tentang undang-undang Julia pengkhianatan memperlihatkan bahwa kelahiran, martabat, profesi milisi menjamin dari pertanyaan, kecuali dalam hal kejahatan pengkhianatan. Lihat pembatasan bijaksana yang ditempatkan undang-undang Visigoth pada praktik ini.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Tant d’habiles gens & tant de beaux génies ont écrit contre cette pratique, que je n’ose parler après eux. J’allois dire qu’elle pourroit convenir dans les gouvernemens despotiques, où tout ce qui inspire la crainte entre plus dans les ressorts du gouvernement: j’allois dire que les esclaves, chez les Grecs & chez les Romains…Mais j’entends la voix de la nature qui crie contre moi.",
+      "french": "Tant d’habiles gens & tant de beaux génies ont écrit contre cette pratique, que je n’ose parler après eux. J’allois dire qu’elle pourroit convenir dans les gouvernemens despotiques, où tout ce qui inspire la crainte entre plus dans les ressorts du gouvernement: j’allois dire que les esclaves, chez les Grecs & chez les Romains…Mais j’entends la voix de la nature qui crie contre moi.",
+      "id": "EDL-9.55",
+      "indonesian": "Begitu banyak orang pandai dan kejeniusan indah telah menulis melawan praktik ini, sehingga saya tidak berani berbicara sesudah mereka. Saya akan mengatakan bahwa ia dapat cocok dalam pemerintahan despotik, tempat semua yang mengilhamkan rasa takut lebih masuk ke pegas pemerintahan: saya akan mengatakan bahwa budak, di kalangan orang Yunani dan Romawi…Tetapi saya mendengar suara alam yang berteriak melawan saya.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XVIII. — Des peines pécuniaires, & des peines corporelles.",
+      "french": "CHAPITRE XVIII. — Des peines pécuniaires, & des peines corporelles.",
+      "id": "EDL-9.56",
+      "indonesian": "BAB XVIII. — Tentang hukuman uang, dan hukuman badan.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Nos peres les Germains n’admettoient guere que des peines pécuniaires. Ces hommes guerriers & libres estimoient que leur sang ne devoit être versé que les armes à la main. Les Japonois, au contraire, rejettent ces sorte de peines, sous prétexte que les gens riches éluderoient la punition. Mais les gens riches ne craignent-ils pas de perdre leurs biens? les peines pécuniaires ne peuvent-elles pas se proportionner aux fortunes? Et enfin, ne peut-on pas joindre l’infamie à ces peines? Note: Voyez Kempfer.",
+      "french": "Nos peres les Germains n’admettoient guere que des peines pécuniaires. Ces hommes guerriers & libres estimoient que leur sang ne devoit être versé que les armes à la main. Les Japonois, au contraire, rejettent ces sorte de peines, sous prétexte que les gens riches éluderoient la punition. Mais les gens riches ne craignent-ils pas de perdre leurs biens? les peines pécuniaires ne peuvent-elles pas se proportionner aux fortunes? Et enfin, ne peut-on pas joindre l’infamie à ces peines? Note: Voyez Kempfer.",
+      "id": "EDL-9.57",
+      "indonesian": "Ayah kita orang Jerman hampir hanya menerima hukuman uang. Manusia pejuang dan bebas ini menilai darah mereka hanya boleh ditumpahkan dengan senjata di tangan. Orang Jepang, sebaliknya, menolak macam hukuman ini, dengan dalih orang kaya akan mengelakkan hukuman. Tetapi tidakkah orang kaya takut kehilangan hartanya? Tidak dapatkah hukuman uang dibandingkan dengan kekayaan? Dan akhirnya, tidak dapatkah orang menggabungkan kehinaan dengan hukuman ini? Catatan: Lihat Kaempfer.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Un bon législateur prend un juste milieu; il n’ordonne pas toujours des peines pécuniaires, il n’inflige pas toujours des peines corporelles.",
+      "french": "Un bon législateur prend un juste milieu; il n’ordonne pas toujours des peines pécuniaires, il n’inflige pas toujours des peines corporelles.",
+      "id": "EDL-9.58",
+      "indonesian": "Pembuat undang-undang baik mengambil jalan tengah adil; ia tidak selalu memerintahkan hukuman uang, ia tidak selalu mengenakan hukuman badan.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XIX. — De la loi du talion.",
+      "french": "CHAPITRE XIX. — De la loi du talion.",
+      "id": "EDL-9.59",
+      "indonesian": "BAB XIX. — Tentang undang-undang pembalasan setimpal.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Les états despotiques qui aiment les lois simples, usent beaucoup de la loi du talion. Les états modérés la reçoivent quelquefois; mais il y a cette différence, que les premiers la font exercer rigoureusement, & que les autres lui donnent presque toujours des tempéramens. Note: Elle est établie dans l’alcoran. Voyez le chapitre de la vache.",
+      "french": "Les états despotiques qui aiment les lois simples, usent beaucoup de la loi du talion. Les états modérés la reçoivent quelquefois; mais il y a cette différence, que les premiers la font exercer rigoureusement, & que les autres lui donnent presque toujours des tempéramens. Note: Elle est établie dans l’alcoran. Voyez le chapitre de la vache.",
+      "id": "EDL-9.60",
+      "indonesian": "Negara despotik yang mencintai undang-undang sederhana banyak menggunakan undang-undang pembalasan setimpal. Negara sederhana kadang menerimanya; tetapi ada perbedaan ini, bahwa yang pertama membuatnya dilaksanakan dengan keras, dan yang lain hampir selalu memberikan jalan tengah kepadanya. Catatan: Ia ditetapkan dalam Al-Qur'an. Lihat bab sapi betina.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "La loi des douze tables en admettoit deux; elle ne condamnoit au talion que lorsqu’on n’avoit pu appaiser celui qui se plaignoit. On pouvoit, après la condamnation, payer les dommages & intérêts, & la peine corporelle se convertissoit en peine pécuniaire. Notes: Si membrum rupit, ni cum eo pacit, talio esto. Aulugelle, liv. XX. chap. I. Ibid. Voyez aussi la loi des Wisigoths, liv. VI., tit. 4. §. 3 & 5.",
+      "french": "La loi des douze tables en admettoit deux; elle ne condamnoit au talion que lorsqu’on n’avoit pu appaiser celui qui se plaignoit. On pouvoit, après la condamnation, payer les dommages & intérêts, & la peine corporelle se convertissoit en peine pécuniaire. Notes: Si membrum rupit, ni cum eo pacit, talio esto. Aulugelle, liv. XX. chap. I. Ibid. Voyez aussi la loi des Wisigoths, liv. VI., tit. 4. §. 3 & 5.",
+      "id": "EDL-9.61",
+      "indonesian": "Undang-undang dua belas tabel menerima dua di antaranya; ia hanya menghukum pembalasan setimpal apabila orang tidak dapat menenangkan orang yang mengeluh. Orang dapat, sesudah hukuman, membayar kerugian dan bunga, dan hukuman badan berubah menjadi hukuman uang. Catatan-catatan: Apabila ia mematahkan anggota, kecuali berdamai dengannya, biarlah ada pembalasan setimpal. Aulus Gellius, buku XX, bab I. Ibid. Lihat juga undang-undang Visigoth, buku VI, judul 4, paragraf 3 dan 5.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XX. — De la punition des peres pour leurs enfans.",
+      "french": "CHAPITRE XX. — De la punition des peres pour leurs enfans.",
+      "id": "EDL-9.62",
+      "indonesian": "BAB XX. — Tentang hukuman ayah untuk anak mereka.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "On punit à la Chine les peres pour les fautes de leurs enfans. C’étoit l’usage du Pérou. Ceci est encore tiré des idées despotiques. Note: Voyez Garcillosso, histoire des guerres civiles des Espagnols.",
+      "french": "On punit à la Chine les peres pour les fautes de leurs enfans. C’étoit l’usage du Pérou. Ceci est encore tiré des idées despotiques. Note: Voyez Garcillosso, histoire des guerres civiles des Espagnols.",
+      "id": "EDL-9.63",
+      "indonesian": "Orang menghukum di Cina ayah untuk kesalahan anak mereka. Itu adalah kebiasaan Peru. Hal ini juga ditarik dari gagasan despotik. Catatan: Lihat Garcilaso, sejarah perang saudara orang Spanyol.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "On a beau dire qu’on punit à la Chine le pere pour n’avoir pas fait usage de ce pouvoir paternel que la nature a établi, & que les lois même y ont augmenté. Cela suppose toujours qu’il n’y a point d’honneur chez les Chinois. Parmi nous les peres dont les enfans sont condamnés au supplice, & les enfans dont les peres ont subi le même sort, sont aussi punis par la honte, qu’ils le feroient à la Chine par la perte de la vie. Note: Au lieu de les punir, disoit Platon, il faut les louer de ne pas ressembler à leur pere. Liv. IX. des Lois.",
+      "french": "On a beau dire qu’on punit à la Chine le pere pour n’avoir pas fait usage de ce pouvoir paternel que la nature a établi, & que les lois même y ont augmenté. Cela suppose toujours qu’il n’y a point d’honneur chez les Chinois. Parmi nous les peres dont les enfans sont condamnés au supplice, & les enfans dont les peres ont subi le même sort, sont aussi punis par la honte, qu’ils le feroient à la Chine par la perte de la vie. Note: Au lieu de les punir, disoit Platon, il faut les louer de ne pas ressembler à leur pere. Liv. IX. des Lois.",
+      "id": "EDL-9.64",
+      "indonesian": "Sia-sia orang mengatakan orang menghukum di Cina ayah karena tidak menggunakan kekuasaan ayah yang telah ditetapkan alam, dan yang bahkan telah ditambah undang-undang di dalamnya. Hal itu selalu mengandaikan tidak ada kehormatan di kalangan orang Cina. Di kalangan kita ayah yang anaknya dihukum siksaan, dan anak yang ayahnya telah menanggung nasib sama, juga dihukum oleh rasa malu, sebagaimana mereka akan dihukum di Cina oleh kehilangan hidup. Catatan: Alih-alih menghukum mereka, kata Plato, orang harus memuji mereka karena tidak menyerupai ayah mereka. Buku IX Undang-undang.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "CHAPITRE XXI. — De la clémence du Prince.",
+      "french": "CHAPITRE XXI. — De la clémence du Prince.",
+      "id": "EDL-9.65",
+      "indonesian": "BAB XXI. — Tentang kemurahan hati Pangeran.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "La clémence est la qualité distinctive des monarques. Dans la république où l’on a pour principe la vertu, elle est moins nécessaire. Dans l’état despotique où regne la crainte, elle est moins en usage, parce qu’il faut contenir les grands de l’état par des exemples de sévérité. Dans les monarchies où l’on est gouverné par l’honneur, qui souvent exige ce que la loi défend, elle est plus nécessaire. La disgrace y est un équivalent à la peine: les formalités même des jugemens y sont des punitions. C’est là que la honte vient de tous côtés pour former des genres particuliers de peine.",
+      "french": "La clémence est la qualité distinctive des monarques. Dans la république où l’on a pour principe la vertu, elle est moins nécessaire. Dans l’état despotique où regne la crainte, elle est moins en usage, parce qu’il faut contenir les grands de l’état par des exemples de sévérité. Dans les monarchies où l’on est gouverné par l’honneur, qui souvent exige ce que la loi défend, elle est plus nécessaire. La disgrace y est un équivalent à la peine: les formalités même des jugemens y sont des punitions. C’est là que la honte vient de tous côtés pour former des genres particuliers de peine.",
+      "id": "EDL-9.66",
+      "indonesian": "Kemurahan hati adalah kualitas khas raja. Dalam republik tempat orang mempunyai kebajikan sebagai prinsip, ia kurang perlu. Dalam negara despotik tempat rasa takut berkuasa, ia kurang digunakan, karena orang harus menahan orang besar negara melalui contoh kekerasan. Dalam monarki tempat orang diperintah oleh kehormatan, yang sering menuntut apa yang dilarang undang-undang, ia lebih perlu. Kehilangan anugerah di dalamnya setara hukuman: bahkan formalitas penghakiman di dalamnya adalah hukuman. Di sanalah rasa malu datang dari segala sisi untuk membentuk macam hukuman khusus.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Les grands y sont si fort punis par la disgrace, par la perte souvent imaginaire de leur fortune, de leur crédit, de leurs habitudes, de leurs plaisirs, que la rigueur à leur égard est inutile; elle ne peut servir qu’à ôter aux sujets l’amour qu’ils ont pour la personne du prince, & le respect qu’ils doivent avoir pour les places.",
+      "french": "Les grands y sont si fort punis par la disgrace, par la perte souvent imaginaire de leur fortune, de leur crédit, de leurs habitudes, de leurs plaisirs, que la rigueur à leur égard est inutile; elle ne peut servir qu’à ôter aux sujets l’amour qu’ils ont pour la personne du prince, & le respect qu’ils doivent avoir pour les places.",
+      "id": "EDL-9.67",
+      "indonesian": "Orang besar di dalamnya begitu dihukum oleh kehilangan anugerah, oleh kehilangan sering khayalan kekayaan, kredit, kebiasaan, kenikmatan mereka, sehingga kekerasan terhadap mereka tidak berguna; ia hanya dapat berguna menghapus dari kawula cinta yang mereka miliki kepada pribadi pangeran, dan rasa hormat yang harus mereka miliki kepada kedudukan.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Comme l’instabilité des grands est de la nature du gouvernement despotique, leur sureté entre dans la nature de la monarchie.",
+      "french": "Comme l’instabilité des grands est de la nature du gouvernement despotique, leur sureté entre dans la nature de la monarchie.",
+      "id": "EDL-9.68",
+      "indonesian": "Sebagaimana ketidakstabilan orang besar berasal dari hakikat pemerintahan despotik, keamanan mereka masuk ke hakikat monarki.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Les monarques ont tant à gagner par la clémence, elle est suivie de tant d’amour, ils en tirent tant de gloire, que c’est presque toujours un bonheur pour eux d’avoir l’occasion de l’exercer; & on le peut presque toujours dans nos contrées.",
+      "french": "Les monarques ont tant à gagner par la clémence, elle est suivie de tant d’amour, ils en tirent tant de gloire, que c’est presque toujours un bonheur pour eux d’avoir l’occasion de l’exercer; & on le peut presque toujours dans nos contrées.",
+      "id": "EDL-9.69",
+      "indonesian": "Raja mempunyai begitu banyak keuntungan melalui kemurahan hati, ia diikuti begitu banyak cinta, mereka menarik begitu banyak kemuliaan darinya, sehingga hampir selalu kebahagiaan bagi mereka mempunyai kesempatan menjalankannya; dan orang hampir selalu dapat melakukannya di negeri kita.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "On leur disputera peut-être quelque branche de l’autorité, & presque jamais l’autorité entiere; & si quelquefois ils combattent pour la couronne, ils ne combattent point pour la vie.",
+      "french": "On leur disputera peut-être quelque branche de l’autorité, & presque jamais l’autorité entiere; & si quelquefois ils combattent pour la couronne, ils ne combattent point pour la vie.",
+      "id": "EDL-9.70",
+      "indonesian": "Orang barangkali akan memperebutkan cabang kekuasaan dari mereka, dan hampir tidak pernah kekuasaan utuh; dan apabila kadang mereka bertempur untuk mahkota, mereka tidak bertempur untuk hidup.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "Mais, dira-t-on, quand faut-il punir? quand faut-il pardonner? C’est une chose qui se fait mieux sentir qu’elle ne peut se prescrire. Quand la clémence a des dangers, ces dangers sont très-visibles; on la distingue aisément de cette foiblesse qui mene le prince au mépris, & à l’impuissance même de punir.",
+      "french": "Mais, dira-t-on, quand faut-il punir? quand faut-il pardonner? C’est une chose qui se fait mieux sentir qu’elle ne peut se prescrire. Quand la clémence a des dangers, ces dangers sont très-visibles; on la distingue aisément de cette foiblesse qui mene le prince au mépris, & à l’impuissance même de punir.",
+      "id": "EDL-9.71",
+      "indonesian": "Tetapi, akan dikatakan orang, kapan orang harus menghukum? Kapan orang harus mengampuni? Itu adalah hal yang lebih dirasakan daripada dapat ditentukan. Apabila kemurahan hati mempunyai bahaya, bahaya ini sangat terlihat; orang membedakannya dengan mudah dari kelemahan yang membawa pangeran kepada penghinaan, dan bahkan ketidakberdayaan menghukum.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    },
+    {
+      "english": "L’empereur Maurice prit la résolution de ne verser jamais le sang de ses sujets. Anastase ne punissoit point les crimes. Isaac l’Ange jura que de son regne il ne feroit mourir personne. Les empereurs Grecs avoient oublié que ce n’étoit pas en vain qu’ils portoient l’épée. Notes: Evagre, hist. Fragment de Suidas, dans Constantin Porphyrogenese.",
+      "french": "L’empereur Maurice prit la résolution de ne verser jamais le sang de ses sujets. Anastase ne punissoit point les crimes. Isaac l’Ange jura que de son regne il ne feroit mourir personne. Les empereurs Grecs avoient oublié que ce n’étoit pas en vain qu’ils portoient l’épée. Notes: Evagre, hist. Fragment de Suidas, dans Constantin Porphyrogenese.",
+      "id": "EDL-9.72",
+      "indonesian": "Kaisar Maurikios mengambil keputusan tidak pernah menumpahkan darah kawulanya. Anastasios tidak menghukum kejahatan. Isaakios Angelos bersumpah bahwa selama pemerintahannya ia tidak akan membuat siapa pun mati. Kaisar Yunani telah lupa bahwa bukan sia-sia mereka membawa pedang. Catatan-catatan: Euagrios, sejarah. Fragmen Suda, dalam Constantinus Porphyrogennetos.",
+      "section": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah De l'esprit des lois (1748) karya Montesquieu (Charles Louis de Secondat, baron de Montesquieu, 1689–1755), diterjemahkan baru ke bahasa Indonesia langsung dari teks Prancis transkripsi Wikisource Prancis atas edisi Garnier (Londres, 1777); terjemahan Indonesia modern tidak disalin. Seluruh karya terbit utuh dalam 49 unit/3883 blok sejajar Prancis–Indonesia: Peringatan dari Pengarang, Kata Pengantar, dan Buku I–XXXI sampai kalimat penutup Buku XXXI Bab XXXIV. Aparat penyunting edisi Garnier tidak dimuat; catatan kaki Montesquieu sendiri dipertahankan di blok jangkarnya. Gagasan despotisme, iklim, perbudakan, kedudukan perempuan, dan agama di dalamnya adalah teori abad ke-18 yang dibaca historis-kritis dengan pagar syarah, bukan vonis atas bangsa, agama, atau orang masa kini dan bukan pembenaran perbudakan. Kolasi visual faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "EDL-9.01",
+    "last_paragraph_id": "EDL-9.72",
+    "sections": [
+      "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)"
+    ]
+  },
+  "reflection_questions": [
+    "Di mana Anda melihat impunitas, bukan hukuman ringan, menjadi sebab aturan diabaikan?",
+    "Mengapa hukuman yang sama untuk pencurian dan pembunuhan dapat membahayakan keamanan publik?",
+    "Kapan kemurahan hati penguasa memperkuat keadilan, dan kapan ia berubah menjadi impunitas?"
+  ],
+  "rights_status": "Montesquieu wafat 1755; karya dan edisi Garnier 1777 bebas hak cipta di Indonesia. Transkripsi Wikisource berlisensi CC BY-SA; terjemahan dan syarah baru proyek ini.",
+  "slug": "de-lesprit-des-lois-unit-9",
+  "sort_order": 9,
+  "source": {
+    "name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Livre VI, Chapitres XII–XXI",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1"
+  },
+  "source_name": "Wikisource Prancis, De l’esprit des lois, Garnier, 1777, tome 1 (Montesquieu Esprit des Lois 1777 Garnier 1.djvu), Livre VI, Chapitres XII–XXI",
+  "source_url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois,_Garnier,_1777/Tome_1",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "global_meaning": "Separuh kedua Buku VI adalah teori hukuman Montesquieu yang paling berpengaruh. Kekuatan hukuman tidak terletak pada kekejamannya: pikiran membiasakan diri dengan hukuman besar seperti dengan hukuman kecil, roda dan hukuman mati desertir gagal menghentikan kejahatan, dan kelonggaran berasal dari impunitas, bukan kesederhanaan hukuman. Rasa malu yang diberikan alam adalah cambuk yang lebih tepat, sedangkan hukuman tanpa ukuran seperti di Jepang justru mencegah pelaksanaannya sendiri dan memaksa orang memilih impunitas. Roma menunjukkan hukuman berubah mengikuti perubahan politik, dari kekerasan kerajaan dan Dua Belas Tabel menuju kesederhanaan republik, lalu kekerasan lagi di bawah Sulla dan kaisar. Dari sana Montesquieu menarik kaidah proporsi hukuman dengan kejahatan, menolak penyiksaan dengan suara alam, mengambil jalan tengah hukuman uang dan badan, membatasi talion dengan jalan tengah, menolak menghukum ayah untuk anak, dan menutup dengan kemurahan hati sebagai kualitas khas monarki yang dibedakan dari kelemahan. Contoh Jepang, Cina, dan negeri lain adalah laporan Eropa abad ke-18 yang harus dibaca kritis, terutama soal agama, gender, dan kekerasan.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "elle vient de l’impunité des crimes, & non pas de la modération des peines",
+        "explanation": "Kalimat Bab XII ini membalik intuisi hukuman keras: sebab kelonggaran adalah impunitas kejahatan, bukan kesederhanaan hukuman. Kepastian penindakan lebih menentukan daripada beratnya ancaman, karena ancaman yang tidak dilaksanakan mengajarkan warga bahwa undang-undang dapat diabaikan. Kaidah ini menjadi dasar kritik Montesquieu atas roda, hukuman mati desertir, dan seluruh perlombaan kekejaman pembuat undang-undang."
+      },
+      {
+        "arabic_phrase": "la plus grande partie de la peine, soit l’infamie de la souffrir",
+        "explanation": "Bab XII mengusulkan rasa malu sebagai bagian terbesar hukuman: alam telah memberikan rasa malu sebagai cambuk manusia, sehingga kehinaan menanggung hukuman lebih bekerja daripada rasa sakit badan. Usulan ini hanya masuk akal dalam masyarakat yang masih mempunyai kehormatan; di bawah tirani yang menghukum orang baik dan penjahat sama, rasa malu kehilangan maknanya."
+      },
+      {
+        "arabic_phrase": "L’atrocité des lois en empêche donc l’exécution.",
+        "explanation": "Kesimpulan Bab XIII tentang Jepang merumuskan paradoks hukuman tanpa ukuran: kekejaman undang-undang mencegah pelaksanaannya, karena penegak dan masyarakat akhirnya lebih memilih impunitas daripada menerapkan hukuman yang tidak sebanding. Contoh Jepang, termasuk bunuh diri, penghancuran Kekristenan, dan kisah istana, berasal dari laporan perjalanan Eropa dan generalisasi watak bangsa yang harus dibaca kritis, bukan diterima sebagai potret final Jepang."
+      },
+      {
+        "arabic_phrase": "il est essentiel que l’on évite plutôt un grand crime qu’un moindre",
+        "explanation": "Bab XVI menuntut harmoni hukuman di antara mereka: undang-undang harus membuat orang lebih menghindari kejahatan besar daripada kejahatan kecil. Apabila pencurian dan pembunuhan dihukum sama, undang-undang menghapus alasan untuk tidak membunuh, seperti contoh Cina dan Moskow yang dikutipnya. Proporsi hukuman dengan demikian bukan kelembutan, melainkan rekayasa insentif untuk keamanan publik."
+      },
+      {
+        "arabic_phrase": "Mais j’entends la voix de la nature qui crie contre moi.",
+        "explanation": "Penutup Bab XVII adalah penolakan penyiksaan yang paling terkenal dalam buku ini: Montesquieu hampir membenarkannya untuk despotisme dan budak Yunani-Romawi, lalu berhenti karena suara alam berteriak melawannya. Gerakan retoris itu menunjukkan batas teori prinsipnya — ada praktik yang tidak dapat dibenarkan rezim apa pun, dan penyiksaan termasuk di dalamnya."
+      },
+      {
+        "arabic_phrase": "La clémence est la qualité distinctive des monarques.",
+        "explanation": "Pembuka Bab XXI menempatkan kemurahan hati sebagai kualitas khas raja: kurang perlu dalam republik yang berprinsip kebajikan, kurang dipakai dalam despotisme yang berprinsip rasa takut, dan paling perlu dalam monarki yang diperintah kehormatan. Kemurahan hati dibedakan dari kelemahan yang membawa pangeran kepada penghinaan; ia adalah penggunaan kekuasaan mengampuni yang memperkuat, bukan melemahkan, takhta."
+      }
+    ],
+    "benefits": [
+      "Memahami impunitas, bukan kesederhanaan hukuman, sebagai sebab kelonggaran penegakan hukum.",
+      "Melihat pembiasaan pikiran terhadap hukuman besar sebagai alasan perlombaan kekejaman selalu gagal.",
+      "Menggunakan rasa malu dan kehinaan sebagai hukuman yang lebih tepat daripada rasa sakit badan dalam masyarakat berkehormatan.",
+      "Menuntut proporsi hukuman dengan kejahatan agar undang-undang tidak menghapus alasan menghindari kejahatan lebih besar.",
+      "Menolak penyiksaan sebagai praktik yang tidak dibenarkan rezim apa pun menurut suara alam.",
+      "Membedakan kemurahan hati penguasa dari kelemahan yang mengundang penghinaan.",
+      "Membaca contoh Jepang, Cina, Moskow, dan talion secara kritis sebagai laporan dan perbandingan abad ke-18."
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini memberi pertanyaan tajam untuk menilai kebijakan hukuman hari ini: apakah masalahnya hukuman kurang berat, atau penindakan yang tidak pasti dan impunitas bagi yang berkuasa? Apakah hukuman pencurian dan pembunuhan dibedakan cukup sehingga pelaku mempunyai alasan berhenti? Apakah rasa malu publik dipakai untuk memperbaiki, atau berubah menjadi perundungan tanpa jalan kembali? Penolakan penyiksaan Montesquieu juga relevan untuk menolak kekerasan dalam pemeriksaan dengan dalih apa pun. Latihannya: ambil satu aturan disiplin, lalu periksa proporsi, kepastian pelaksanaan, dan ruang kemurahan hatinya, tanpa mengorbankan korban."
+    ],
+    "misconceptions": "Kekeliruan pertama ialah membaca Bab XIII sebagai potret final Jepang; gambaran watak bangsa, bunuh diri, dan istana berasal dari laporan perjalanan Eropa abad ke-18 dan generalisasi yang sarat prasangka ras serta agama. Kekeliruan kedua ialah menganggap talion dalam Bab XIX, termasuk penyebutan Al-Qur'an surah al-Baqarah dalam catatan, sebagai ajakan pembalasan masa kini; Montesquieu membandingkannya secara institusional dan menekankan jalan tengah negara sederhana. Kekeliruan ketiga ialah menyamakan kemurahan hati dengan impunitas bagi orang besar; Montesquieu membedakannya dari kelemahan dan tetap menuntut hukuman yang pasti serta sebanding. Hukuman ayah untuk anak, perbudakan, dan kekerasan terhadap perempuan dalam contoh-contohnya adalah bahan kritik, bukan norma.",
+    "references": [
+      "Montesquieu, De l’esprit des lois, Livre VI, Chapitres XII–XXI (edisi Garnier, Londres, 1777, tome 1), transkripsi Wikisource Prancis",
+      "Stanford Encyclopedia of Philosophy, “Baron de Montesquieu, Charles-Louis de Secondat” (Spring 2005 Edition)"
+    ]
+  },
+  "title_id": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)",
+  "title_original": "De l'esprit des lois — Livre VI. Conséquences des principes des divers gouvernemens, par rapport à la simplicité des Lois civiles & criminelles, la forme des jugemens, & l’établissement des peines (Chapitres XII–XXI)",
+  "toc_label": "Unit 9 — Buku VI. Akibat prinsip berbagai pemerintahan, berkenaan dengan kesederhanaan undang-undang sipil dan pidana, bentuk penghakiman, dan penetapan hukuman (Bab XII–XXI)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Prancis Buku VI Bab XII–XXI, penutup Buku VI yang seluruhnya 21 bab diambil kata-per-kata dari transkripsi Wikisource edisi Garnier 1777 tome 1, dibaca lewat salinan teks lengkap transkripsi yang sama dan dicocokkan dengan halaman Wikisource Garnier 1777: 72 blok, 3730 kata Prancis terkirim termasuk catatan kaki Montesquieu yang dipertahankan di dalam blok tempat jangkarnya dengan penanda Note/Notes, selisih 0 terhadap salinan sumber yang dibaca. Penanda nomor catatan, aparat editor, dan kepala halaman dibuang; ejaan abad ke-18 dipertahankan. Field arabic_vocalized adalah field warisan skema yang dalam unit ini memuat blok-blok teks Prancis asli, bukan teks Arab; indonesian (3045 kata) dan transliteration (glosarium istilah kunci per blok) sejajar 1:1. Terjemahan dan syarah baru sendiri, bukan salinan terjemahan modern. Kolasi visual penuh terhadap faksimile Garnier 1777 dan varian cetakan pertama 1748 adalah cek terbuka untuk Ren; label draf belum ditinjau ahli independen. Field english/french pada paragraphs memuat teks Prancis asli (field warisan arabic_vocalized paket masuk); glossary memuat padanan istilah kunci per blok dari transliteration paket masuk. Label bahasa pendamping: Teks Prancis.",
+    "Audit kutipan paket masuk: elle vient de l’impunité des crimes, & non pas de la modération des peines: Substring persis blok Bab XII; sebab kelonggaran penegakan hukum. [terverifikasi]; Mais j’entends la voix de la nature qui crie contre moi.: Substring persis blok penutup Bab XVII; penolakan penyiksaan. [terverifikasi]; Elle est établie dans l’alcoran. Voyez le chapitre de la vache.: Catatan Montesquieu Bab XIX dipertahankan di dalam bloknya; penyebutan Al-Qur'an surah al-Baqarah dibaca dalam konteks perbandingan institusional, bukan ajakan pembalasan. [terverifikasi]; Contoh Jepang, Cina, Moskow, dan Peru dalam Bab XIII–XX: Berasal dari laporan perjalanan dan karya yang dirujuk catatan Montesquieu; ketepatan laporan dan nisbatnya cek terbuka untuk ahli. [cek terbuka]"
+  ]
+}
