@@ -1,0 +1,506 @@
+{
+  "author_name": "Lev Semyonovich Vygotsky",
+  "book_id": "myshlenie-i-rech",
+  "book_slug": "myshlenie-i-rech",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "division_note": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik: 35 blok Rusia/Indonesia sejajar 1:1 (VYG-7.01–VYG-7.35); bagian dari kitab tamat Unit 1–44 (1.381 blok, tujuh bab).",
+  "done_key": "pkt-myshlenie-i-rech-unit-7-done",
+  "glossary": [
+    {
+      "definition": "eksperimentalnoe i klinicheskoe issledovanie = penelitian eksperimental dan klinis; psikhologicheskaya priroda = hakikat psikologis",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "fakty = fakta; detskiy egotsentrizm = egosentrisme anak",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "svoeobraznaya rol = peran khas; opyty = percobaan; prichiny = sebab",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "zatrudneniya = kesulitan; svobodnoe risovanie = menggambar bebas; tsvetnoy karandash = pensil warna",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "sinij karandash = pensil biru; rassuzhdeniya s samim soboy = penalaran dengan diri sendiri",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "gladko tekushchaya deyatelnost = kegiatan mengalir mulus; faktory = faktor",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "teoreticheskie polozheniya = proposisi teoretis; izlozhenie = pemaparan",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "zakon osoznaniya = hukum penyadaran; Klapared = Claparède; planirovanie = perencanaan",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "doshkolnik = anak prasekolah; shkolnik = anak sekolah; myshlenie vslukh = berpikir keras-keras; vnutrennyaya rech = tuturan batin",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "ekspressivnaya funktsiya = fungsi ekspresif; funktsiya razryada = fungsi pelepasan; tramvay = trem; grafit = grafit; vagon = gerbong; plan = rencana; namerenie = niat",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "intellektualnaya funktsiya = fungsi intelektual; strukturnye sdvigi = pergeseran struktural",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "prakticheskaya operatsiya = operasi praktis; planirovanie = perencanaan; itog deystviya = hasil tindakan; tselesoobraznaya deyatelnost = kegiatan bertujuan",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "sdyig slova i risunka = pergeseran kata dan gambar; nazyvanie temy = penamaan tema",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "dinamika = dinamika; funktsionalnye sdvigi = pergeseran fungsional; udelnyy ves = bobot spesifik",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "perekhodnaya stadiya = tahap peralihan; vneshnyaya rech = tuturan eksternal; gipoteza = hipotesis",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "perekhodnyy etap = tahap peralihan; sotsializirovannaya rech = tuturan tersosialisasi",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "geneticheskaya tochka zreniya = sudut pandang genetik; tezis = tesis",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "obektivnye dannye = data objektif; nauchnaya sostoyatelnost = kelayakan ilmiah",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "funktsionalnaya psikhologiya = psikologi fungsional; D. Uotson = D. Watson; individualnoe prisposoblenie = penyesuaian individual",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "obshchnost funktsii = kesamaan fungsi; soobshchenie = penyampaian; myslitelnaya zadacha = tugas berpikir",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "strukturnye osobennosti = kekhususan struktural; protokol = protokol; situatsiya = situasi",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "sokrashchennaya rech = tuturan dipersingkat; propuski = penghilangan; korotkie zamykaniya = hubungan singkat",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "tendentsiya k sokrashcheniyu = kecenderungan pemersingkatan; prevrashchenie = perubahan; ukhod vnutr = pergi ke dalam",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "molchalivoe obdumyvanie = pemikiran dalam diam; ekvivalentnost = kesetaraan",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "pervyy shkolnyy vozrast = usia sekolah pertama; padenie koeffitsienta = jatuhnya koefisien",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "Lemetr = Lemaitre; labilnyy tip = tipe labil; geneticheski molodye protsessy = proses muda secara genetik",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "razrez = potongan (sudut telaah); podtverzhdenie = pengukuhan",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "sredstvo realisticheskogo myshleniya = sarana berpikir realistik; usloviya = kondisi",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "nalichie = keberadaan; kharakter myshleniya = karakter berpikir; svyaz = hubungan",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "eksperimentalno ustanovlennyy fakt = fakta ditetapkan eksperimental; logika razumnogo deystviya = logika tindakan masuk akal",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "pryamaya svyaz = hubungan langsung; eksperimentalnaya kritika = kritik eksperimental",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "teoreticheskaya nesostoyatelnost = ketidaklayakan teoretis; obshchee uchenie o razvitii myshleniya = ajaran umum perkembangan berpikir",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "rezyume = ringkasan; spetsialnye issledovaniya = penelitian khusus; proverka = pemeriksaan",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "sila dokazatelstva = kekuatan bukti; prichiny egotsentrizma = sebab egosentrisme",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "eksperimentalnaya razrabotka = pengolahan eksperimental; khod dokazatelstva = perjalanan pembuktian",
+      "term": "Blok 35"
+    }
+  ],
+  "id": "myshlenie-i-rech-unit-7",
+  "id_number": 7,
+  "intro": "Unit 7 melanjutkan seam tengah Bagian IV Bab 2 dari unit sebelumnya dan menuntaskan Bagian IV: penelitian eksperimental Vygotsky yang menyulitkan kegiatan anak, contoh pensil patah saat menggambar trem, pergeseran tuturan egosentrik ke awal operasi, dan hipotesis bahwa tuturan egosentrik adalah tahap peralihan dari tuturan eksternal kepada tuturan batin, bukan ungkapan egosentrisme pikiran. Redaksi yang dipakai adalah redaksi edisi kelima yang terpulihkan, sama dengan cetakan pertama Sotsekgiz 1934; terjemahan Inggris yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan terjemahan Indonesia serta syarah di sini adalah tulisan baru dari teks Rusia. Pagar kritis: istilah autistik, egosentrik, primitif, dan sejenisnya dalam unit ini adalah istilah psikologi historis awal abad kedua puluh, dipertahankan verbatim agar argumen zamannya terbaca apa adanya; istilah itu bukan diagnosis masa kini, bukan ejekan, dan tidak boleh dipakai menilai orang sekarang. Data dan eksperimen anak masa itu dibedakan dari psikologi perkembangan modern.",
+  "kicker_label": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik",
+  "lessons_for_youth": [
+    "Kesulitan yang memanggil kata penuntun adalah tanda pikiran bekerja.",
+    "Uji tafsir dengan mengubah situasi, bukan hanya mengulang pengamatan.",
+    "Kata yang menetapkan masalah dapat mengubah arah seluruh kegiatan.",
+    "Fungsi yang bergeser ke awal operasi sedang belajar merencanakan.",
+    "Bentuk yang menghilang dapat berubah menjadi bentuk batin.",
+    "Bedakan fakta eksperimental dari hipotesis yang dibangun di atasnya.",
+    "Berbicara untuk diri sendiri bukan bukti pikiran egois."
+  ],
+  "meta_description": "Berpikir dan Tuturan (Myshlenie i rech) Lev Semyonovich Vygotsky — Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik. Terjemahan Indonesia baru langsung dari teks Rusia 1934 dengan syarah mendalam; kitab tamat Unit 1–44.",
+  "mode_key": "pkt-myshlenie-i-rech-mode",
+  "nav_label": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik",
+  "number": 7,
+  "original_language": {
+    "code": "ru",
+    "label": "Teks Rusia"
+  },
+  "page_slug": "myshlenie-i-rech-unit-7",
+  "paragraphs": [
+    {
+      "english": "Нами был подвергнут экспериментальному и клиническому исследованию вопрос о судьбе и функции эгоцентрической речи в детском возрасте[4]. Эти исследования привели нас к установлению некоторых чрезвычайно существенных моментов, характеризующих интересующий нас процесс, и привели нас к иному пониманию психологической природы эгоцентрической речи ребенка, нежели то, которое развивает Пиаже.",
+      "id": "VYG-7.01",
+      "indonesian": "Oleh kami telah dikenai penelitian eksperimental dan klinis pertanyaan tentang nasib dan fungsi tuturan egosentrik pada usia anak[4]. Penelitian-penelitian ini membawa kami kepada penetapan beberapa momen yang sangat hakiki, yang mencirikan proses yang menarik bagi kita, dan membawa kami kepada pemahaman lain tentang hakikat psikologis tuturan egosentrik anak, daripada pemahaman yang dikembangkan Piaget.",
+      "russian": "Нами был подвергнут экспериментальному и клиническому исследованию вопрос о судьбе и функции эгоцентрической речи в детском возрасте[4]. Эти исследования привели нас к установлению некоторых чрезвычайно существенных моментов, характеризующих интересующий нас процесс, и привели нас к иному пониманию психологической природы эгоцентрической речи ребенка, нежели то, которое развивает Пиаже.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Основное содержание, ход и результаты этого исследования мы не станем излагать: все это изложено в другом месте и сейчас не вызывает интереса само по себе. Нас сейчас может интересовать только то, что мы можем почерпнуть из него для фактического подтверждении или опровержения основных выдвинутых Пиаже положений, на которых, напомним это, держится все учение о детском эгоцентризме.",
+      "id": "VYG-7.02",
+      "indonesian": "Isi utama, perjalanan, dan hasil penelitian ini tidak akan kami paparkan: semua itu dipaparkan di tempat lain dan sekarang tidak menimbulkan minat pada dirinya sendiri. Kita sekarang hanya dapat tertarik pada apa yang dapat kita timba darinya untuk pengukuhan atau penyangkalan faktual proposisi-proposisi utama yang diajukan Piaget, yang di atasnya, kami ingatkan hal ini, berdiri seluruh ajaran tentang egosentrisme anak.",
+      "russian": "Основное содержание, ход и результаты этого исследования мы не станем излагать: все это изложено в другом месте и сейчас не вызывает интереса само по себе. Нас сейчас может интересовать только то, что мы можем почерпнуть из него для фактического подтверждении или опровержения основных выдвинутых Пиаже положений, на которых, напомним это, держится все учение о детском эгоцентризме.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Наши исследования привели нас к выводу, что эгоцентрическая речь ребенка очень рано начинает выполнять в его деятельности чрезвычайно своеобразную роль. Мы постарались проследить в своих опытах, в общем сходных с опытами Пиаже, чем вызывается эгоцентрическая речь ребенка, какие причины порождают ее.",
+      "id": "VYG-7.03",
+      "indonesian": "Penelitian-penelitian kami membawa kami kepada kesimpulan bahwa tuturan egosentrik anak sangat dini mulai menjalankan dalam kegiatannya peran yang sangat khas. Kami berusaha menelusuri dalam percobaan-percobaan kami, yang secara umum mirip dengan percobaan-percobaan Piaget, oleh apa tuturan egosentrik anak ditimbulkan, sebab-sebab apa yang melahirkannya.",
+      "russian": "Наши исследования привели нас к выводу, что эгоцентрическая речь ребенка очень рано начинает выполнять в его деятельности чрезвычайно своеобразную роль. Мы постарались проследить в своих опытах, в общем сходных с опытами Пиаже, чем вызывается эгоцентрическая речь ребенка, какие причины порождают ее.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Для этого мы организовали поведение ребенка таким же образом, как и Пиаже, с той только разницей, что мы ввели целый ряд затрудняющих поведение ребенка моментов. Например, там, где дело шло о свободном рисовании детей, мы затрудняли обстановку тем, что в нужную минуту у ребенка не оказывалось под рукой необходимого ему цветного карандаша, бумаги, краски и т. д. Короче говоря, мы вызывали экспериментально нарушения и затруднения в свободном течении детской деятельности.",
+      "id": "VYG-7.04",
+      "indonesian": "Untuk ini kami mengorganisasikan perilaku anak dengan cara yang sama seperti Piaget, dengan hanya perbedaan bahwa kami memasukkan serangkaian momen yang menyulitkan perilaku anak. Misalnya, di tempat persoalannya adalah menggambar bebas anak-anak, kami menyulitkan keadaannya dengan hal bahwa pada saat yang diperlukan anak tidak memiliki di tangannya pensil warna, kertas, cat, dan sebagainya yang diperlukannya. Singkat kata, kami menimbulkan secara eksperimental gangguan dan kesulitan dalam aliran bebas kegiatan anak.",
+      "russian": "Для этого мы организовали поведение ребенка таким же образом, как и Пиаже, с той только разницей, что мы ввели целый ряд затрудняющих поведение ребенка моментов. Например, там, где дело шло о свободном рисовании детей, мы затрудняли обстановку тем, что в нужную минуту у ребенка не оказывалось под рукой необходимого ему цветного карандаша, бумаги, краски и т. д. Короче говоря, мы вызывали экспериментально нарушения и затруднения в свободном течении детской деятельности.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Наши исследования показали, что коэффициент эгоцентрической детской речи, подсчитанный только для этих случаев затруднений, быстро возрастает почти вдвое по сравнению с нормальным коэффициентом Пиаже и с коэффициентом, вычисленным для тех же детей в ситуации без затруднений. Наши дети показали, таким образом, нарастание эгоцентрической речи во всех тех случаях, где они встречались с затруднениями. Ребенок, натолкнувшись на затруднение, пытался осмыслить положение: «Где карандаш, теперь мне нужен синий карандаш; ничего, я вместо этого нарисую красным и смочу водой, это потемнеет и будет как синее». Все это — рассуждения с самим собой.",
+      "id": "VYG-7.05",
+      "indonesian": "Penelitian-penelitian kami menunjukkan bahwa koefisien tuturan egosentrik anak, yang dihitung hanya untuk kasus-kasus kesulitan ini, dengan cepat meningkat hampir dua kali lipat dibandingkan dengan koefisien normal Piaget dan dengan koefisien yang dihitung untuk anak-anak yang sama dalam situasi tanpa kesulitan. Anak-anak kami menunjukkan, dengan demikian, peningkatan tuturan egosentrik dalam semua kasus ketika mereka berhadapan dengan kesulitan. Anak, yang terbentur kesulitan, berusaha memaknai keadaan: «Di mana pensilnya, sekarang saya memerlukan pensil biru; tidak apa-apa, sebagai gantinya saya akan menggambar dengan merah dan membasahinya dengan air, ini akan menggelap dan menjadi seperti biru». Semua ini adalah penalaran dengan dirinya sendiri.",
+      "russian": "Наши исследования показали, что коэффициент эгоцентрической детской речи, подсчитанный только для этих случаев затруднений, быстро возрастает почти вдвое по сравнению с нормальным коэффициентом Пиаже и с коэффициентом, вычисленным для тех же детей в ситуации без затруднений. Наши дети показали, таким образом, нарастание эгоцентрической речи во всех тех случаях, где они встречались с затруднениями. Ребенок, натолкнувшись на затруднение, пытался осмыслить положение: «Где карандаш, теперь мне нужен синий карандаш; ничего, я вместо этого нарисую красным и смочу водой, это потемнеет и будет как синее». Все это — рассуждения с самим собой.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "При подсчете тех же самых случаев, но без экспериментально вызванных нарушений деятельности мы получили даже несколько более низкий коэффициент, чем у Пиаже. Таким образом, мы приобретаем право полагать, что затруднения или нарушения гладко текущей деятельности являются одним из главных факторов, вызывающих к жизни эгоцентрическую речь.",
+      "id": "VYG-7.06",
+      "indonesian": "Dalam penghitungan kasus-kasus yang sama itu, tetapi tanpa gangguan kegiatan yang ditimbulkan secara eksperimental, kami memperoleh bahkan koefisien yang agak lebih rendah daripada pada Piaget. Dengan demikian, kami memperoleh hak untuk mengandaikan bahwa kesulitan atau gangguan kegiatan yang mengalir mulus adalah salah satu faktor utama yang memanggil tuturan egosentrik ke dalam kehidupan.",
+      "russian": "При подсчете тех же самых случаев, но без экспериментально вызванных нарушений деятельности мы получили даже несколько более низкий коэффициент, чем у Пиаже. Таким образом, мы приобретаем право полагать, что затруднения или нарушения гладко текущей деятельности являются одним из главных факторов, вызывающих к жизни эгоцентрическую речь.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Читатель книги Пиаже легко увидит, что сам по себе найденный нами факт может быть легко теоретически сопоставлен с двумя мыслями, с двумя теоретическими положениями, неоднократно развиваемыми Пиаже на протяжении его изложения.",
+      "id": "VYG-7.07",
+      "indonesian": "Pembaca buku Piaget dengan mudah akan melihat bahwa fakta yang kami temukan itu sendiri dapat dengan mudah dibandingkan secara teoretis dengan dua pikiran, dengan dua proposisi teoretis, yang berulang kali dikembangkan Piaget sepanjang pemaparannya.",
+      "russian": "Читатель книги Пиаже легко увидит, что сам по себе найденный нами факт может быть легко теоретически сопоставлен с двумя мыслями, с двумя теоретическими положениями, неоднократно развиваемыми Пиаже на протяжении его изложения.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Это, во-первых, закон осознания, формулировка которого принадлежит Клапареду и который гласит, что затруднения и нарушения в автоматически текущей деятельности приводят к осознанию этой деятельности, затем положение о том, что появление речи всегда свидетельствует об этом процессе осознания. Нечто подобное могли мы наблюдать у наших детей: у них эгоцентрическая речь, т. е. попытка в словах осмыслить ситуацию, наметить выход, спланировать ближайшее действие, возникла в ответ на трудности в том же положении, только несколько более сложного порядка.",
+      "id": "VYG-7.08",
+      "indonesian": "Ini, pertama, hukum penyadaran, yang rumusannya adalah milik Claparède dan yang menyatakan bahwa kesulitan dan gangguan dalam kegiatan yang mengalir secara otomatis membawa kepada penyadaran kegiatan ini, lalu proposisi bahwa kemunculan tuturan selalu menyaksikan proses penyadaran ini. Sesuatu yang serupa dapat kami amati pada anak-anak kami: pada mereka tuturan egosentrik, yaitu usaha dalam kata-kata memaknai situasi, menandai jalan keluar, merencanakan tindakan terdekat, muncul sebagai jawaban atas kesulitan-kesulitan dalam keadaan yang sama, hanya dalam tatanan yang agak lebih rumit.",
+      "russian": "Это, во-первых, закон осознания, формулировка которого принадлежит Клапареду и который гласит, что затруднения и нарушения в автоматически текущей деятельности приводят к осознанию этой деятельности, затем положение о том, что появление речи всегда свидетельствует об этом процессе осознания. Нечто подобное могли мы наблюдать у наших детей: у них эгоцентрическая речь, т. е. попытка в словах осмыслить ситуацию, наметить выход, спланировать ближайшее действие, возникла в ответ на трудности в том же положении, только несколько более сложного порядка.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Ребенок старшего возраста вел себя несколько иначе: он всматривался, обдумывал (о чем мы судим по значительным паузам), затем находил выход. На вопрос, о чем он думал, он всегда давал ответы, которые в значительной степени можно сблизить с мышлением вслух дошкольника. Мы, таким образом, предполагаем, что та же операция, которая у дошкольника совершается в открытой речи, совершается у школьника уже в речи внутренней, беззвучной.",
+      "id": "VYG-7.09",
+      "indonesian": "Anak yang lebih besar usianya berperilaku agak lain: ia menatap, memikirkan (yang tentangnya kami menilai dari jeda-jeda yang berarti), lalu menemukan jalan keluar. Atas pertanyaan, tentang apa ia berpikir, ia selalu memberikan jawaban-jawaban, yang dalam ukuran yang berarti dapat didekatkan dengan berpikir keras-keras anak prasekolah. Kami, dengan demikian, mengandaikan bahwa operasi yang sama, yang pada anak prasekolah terlaksana dalam tuturan terbuka, terlaksana pada anak sekolah sudah dalam tuturan batin, yang tanpa suara.",
+      "russian": "Ребенок старшего возраста вел себя несколько иначе: он всматривался, обдумывал (о чем мы судим по значительным паузам), затем находил выход. На вопрос, о чем он думал, он всегда давал ответы, которые в значительной степени можно сблизить с мышлением вслух дошкольника. Мы, таким образом, предполагаем, что та же операция, которая у дошкольника совершается в открытой речи, совершается у школьника уже в речи внутренней, беззвучной.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Но об этом мы скажем несколько дальше. Возвращаясь к вопросу об эгоцентрической речи, мы должны сказать, что, видимо, эгоцентрическая речь, помимо чисто экспрессивной функции и функции разряда, помимо того, что она просто сопровождает детскую активность, очень легко становится средством мышления в собственном смысле, т. е. начинает выполнять функцию образования плана разрешения задачи, возникающей в поведении. Для иллюстрации ограничимся одним примером. Ребенок (5½ лет) рисует — в наших опытах — трамвай: обводя карандашом линию, которая должна изображать одно из колес, ребенок с силой нажимает на карандаш. Графит ломается. Ребенок пытается все же, с силой нажимая карандашом на бумагу, замкнуть круг, но на бумаге не остается ничего, кроме вогнутого следа от сломанного карандаша. Ребенок произносит тихо, как будто про себя: «Оно сломанное» — и начинает красками, отложив карандаш, рисовать поломанный, находящийся после катастрофы в ремонте вагон, продолжая говорить время от времени сам с собой по поводу изменившегося сюжета его рисунка. Это случайно возникшее эгоцентрическое высказывание ребенка настолько ясно связано со всем ходом его деятельности, настолько очевидно образует поворотный пункт всего его рисования, настолько недвусмысленно говорит об осознании ситуации и затруднения, о поисках выхода и создания плана и нового намерения, которые определили весь путь дальнейшего поведения, — короче, настолько неотличимо по всей своей функции от типического процесса мышления, что принять его за простой аккомпанемент, не вмешивающийся в течение основной мелодии, за побочный продукт детской активности просто невозможно.",
+      "id": "VYG-7.10",
+      "indonesian": "Tetapi tentang ini kami akan berbicara agak lebih jauh. Kembali kepada pertanyaan tentang tuturan egosentrik, kami harus mengatakan bahwa, tampaknya, tuturan egosentrik, selain fungsi ekspresif murni dan fungsi pelepasan, selain hal bahwa ia begitu saja menyertai aktivitas anak, sangat mudah menjadi sarana berpikir dalam arti yang sebenarnya, yaitu mulai menjalankan fungsi pembentukan rencana penyelesaian tugas yang muncul dalam perilaku. Untuk ilustrasi kami membatasi diri pada satu contoh. Anak (5½ tahun) menggambar — dalam percobaan-percobaan kami — trem: sambil menelusuri dengan pensil garis yang harus menggambarkan salah satu roda, anak dengan kuat menekan pensil. Grafitnya patah. Anak berusaha tetap, dengan kuat menekan pensil pada kertas, menutup lingkaran, tetapi pada kertas tidak tersisa apa pun, selain jejak cekung dari pensil yang patah. Anak mengucapkan dengan pelan, seolah-olah untuk dirinya: «Ini patah» — dan mulai dengan cat, sambil meletakkan pensil, menggambar gerbong yang rusak, yang sesudah katastrofe berada dalam perbaikan, sambil terus berbicara dari waktu ke waktu dengan dirinya sendiri tentang subjek gambarnya yang berubah. Ucapan egosentrik anak yang muncul secara kebetulan ini begitu jelas terhubung dengan seluruh perjalanan kegiatannya, begitu nyata membentuk titik balik seluruh penggambarannya, begitu tidak ambigu berbicara tentang penyadaran situasi dan kesulitan, tentang pencarian jalan keluar dan penciptaan rencana dan niat baru, yang menentukan seluruh jalan perilaku selanjutnya, — singkat kata, begitu tidak dapat dibedakan dalam seluruh fungsinya dari proses berpikir yang tipikal, sehingga menerimanya sebagai iringan sederhana, yang tidak campur tangan dalam perjalanan melodi utama, sebagai produk sampingan aktivitas anak, begitu saja tidak mungkin.",
+      "russian": "Но об этом мы скажем несколько дальше. Возвращаясь к вопросу об эгоцентрической речи, мы должны сказать, что, видимо, эгоцентрическая речь, помимо чисто экспрессивной функции и функции разряда, помимо того, что она просто сопровождает детскую активность, очень легко становится средством мышления в собственном смысле, т. е. начинает выполнять функцию образования плана разрешения задачи, возникающей в поведении. Для иллюстрации ограничимся одним примером. Ребенок (5½ лет) рисует — в наших опытах — трамвай: обводя карандашом линию, которая должна изображать одно из колес, ребенок с силой нажимает на карандаш. Графит ломается. Ребенок пытается все же, с силой нажимая карандашом на бумагу, замкнуть круг, но на бумаге не остается ничего, кроме вогнутого следа от сломанного карандаша. Ребенок произносит тихо, как будто про себя: «Оно сломанное» — и начинает красками, отложив карандаш, рисовать поломанный, находящийся после катастрофы в ремонте вагон, продолжая говорить время от времени сам с собой по поводу изменившегося сюжета его рисунка. Это случайно возникшее эгоцентрическое высказывание ребенка настолько ясно связано со всем ходом его деятельности, настолько очевидно образует поворотный пункт всего его рисования, настолько недвусмысленно говорит об осознании ситуации и затруднения, о поисках выхода и создания плана и нового намерения, которые определили весь путь дальнейшего поведения, — короче, настолько неотличимо по всей своей функции от типического процесса мышления, что принять его за простой аккомпанемент, не вмешивающийся в течение основной мелодии, за побочный продукт детской активности просто невозможно.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Мы не хотим вовсе сказать, что эгоцентрическая речь ребенка проявляется всегда только в этой функции. Мы не хотим утверждать далее, что эта интеллектуальная функция эгоцентрической речи возникает у ребенка сразу. В наших опытах мы могли проследить достаточно подробно чрезвычайно сложные структурные изменения и сдвиги во взаимном сплетении эгоцентрической речи ребенка и его деятельности.",
+      "id": "VYG-7.11",
+      "indonesian": "Kami sama sekali tidak ingin mengatakan bahwa tuturan egosentrik anak termanifestasi selalu hanya dalam fungsi ini. Kami tidak ingin menegaskan lebih lanjut bahwa fungsi intelektual tuturan egosentrik ini muncul pada anak sekaligus. Dalam percobaan-percobaan kami kami dapat menelusuri cukup rinci perubahan-perubahan dan pergeseran-pergeseran struktural yang sangat rumit dalam jalinan timbal balik tuturan egosentrik anak dan kegiatannya.",
+      "russian": "Мы не хотим вовсе сказать, что эгоцентрическая речь ребенка проявляется всегда только в этой функции. Мы не хотим утверждать далее, что эта интеллектуальная функция эгоцентрической речи возникает у ребенка сразу. В наших опытах мы могли проследить достаточно подробно чрезвычайно сложные структурные изменения и сдвиги во взаимном сплетении эгоцентрической речи ребенка и его деятельности.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Мы могли наблюдать, как ребенок в эгоцентрических высказываниях, сопровождающих его практическую деятельность, отражает и фиксирует конечный результат или главные поворотные моменты своей практической операции; как эта речь по мере развития деятельности ребенка сдвигается все более и более к середине, а затем к началу самой операции, приобретая функции планирования и направления будущего действия. Мы наблюдали, как слово, выражающее итог действия, неразрывно сплеталось с этим действием, и именно в силу того, что оно запечатлевало и отражало в себе главнейшие структурные моменты практической интеллектуальной операции, само начинало освещать и направлять действие ребенка, подчиняя его намерению и плану, поднимая его на ступень целесообразной деятельности.",
+      "id": "VYG-7.12",
+      "indonesian": "Kami dapat mengamati, bagaimana anak dalam ucapan-ucapan egosentrik, yang menyertai kegiatan praktisnya, mencerminkan dan menetapkan hasil akhir atau momen-momen balik utama operasi praktisnya; bagaimana tuturan ini seiring perkembangan kegiatan anak bergeser semakin dan semakin ke tengah, lalu ke awal operasi itu sendiri, sambil memperoleh fungsi perencanaan dan pengarahan tindakan masa depan. Kami mengamati, bagaimana kata, yang mengungkapkan hasil tindakan, terjalin tak terputuskan dengan tindakan ini, dan justru karena ia mencetak dan mencerminkan dalam dirinya momen-momen struktural utama operasi intelektual praktis, ia sendiri mulai menerangi dan mengarahkan tindakan anak, menundukkannya pada niat dan rencana, mengangkatnya ke tahap kegiatan yang bertujuan.",
+      "russian": "Мы могли наблюдать, как ребенок в эгоцентрических высказываниях, сопровождающих его практическую деятельность, отражает и фиксирует конечный результат или главные поворотные моменты своей практической операции; как эта речь по мере развития деятельности ребенка сдвигается все более и более к середине, а затем к началу самой операции, приобретая функции планирования и направления будущего действия. Мы наблюдали, как слово, выражающее итог действия, неразрывно сплеталось с этим действием, и именно в силу того, что оно запечатлевало и отражало в себе главнейшие структурные моменты практической интеллектуальной операции, само начинало освещать и направлять действие ребенка, подчиняя его намерению и плану, поднимая его на ступень целесообразной деятельности.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Здесь происходило нечто, близко напоминающее давно сделанные фактические наблюдения в отношении сдвига слова и рисунка в первоначальной изобразительной деятельности ребенка. Как известно, ребенок, берущий впервые в руки карандаш, сначала рисует, а затем называет то, что у него получилось. Постепенно, по мере развития его деятельности, называние темы рисунка сдвигается к середине процесса, а затем идет наперед, определяя цель будущего действия и намерение того, кто его выполняет.",
+      "id": "VYG-7.13",
+      "indonesian": "Di sini terjadi sesuatu, yang dekat mengingatkan pada pengamatan-pengamatan faktual yang telah lama dibuat dalam hubungan pergeseran kata dan gambar dalam kegiatan penggambaran mula-mula anak. Sebagaimana diketahui, anak, yang mengambil pensil ke tangan untuk pertama kali, mula-mula menggambar, lalu menamai apa yang telah ia peroleh. Secara berangsur, seiring perkembangan kegiatannya, penamaan tema gambar bergeser ke tengah proses, lalu berjalan ke depan, menentukan tujuan tindakan masa depan dan niat orang yang melaksanakannya.",
+      "russian": "Здесь происходило нечто, близко напоминающее давно сделанные фактические наблюдения в отношении сдвига слова и рисунка в первоначальной изобразительной деятельности ребенка. Как известно, ребенок, берущий впервые в руки карандаш, сначала рисует, а затем называет то, что у него получилось. Постепенно, по мере развития его деятельности, называние темы рисунка сдвигается к середине процесса, а затем идет наперед, определяя цель будущего действия и намерение того, кто его выполняет.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Нечто подобное происходит и с эгоцентрической речью ребенка вообще, и мы склонны в этом сдвиге называния в процессе детского рисования видеть частный случай более общего закона, о котором мы говорили. Но в наши задачи сейчас не входит ни более близкое определение удельного веса данной функции в ряду других функций, выполняемых эгоцентрической речью, ни более близкое рассмотрение всей динамики структурных и функциональных сдвигов в развитии эгоцентрической речи ребенка — об этом в другом месте.",
+      "id": "VYG-7.14",
+      "indonesian": "Sesuatu yang serupa terjadi juga dengan tuturan egosentrik anak pada umumnya, dan kami cenderung dalam pergeseran penamaan ini dalam proses menggambar anak melihat kasus khusus hukum yang lebih umum, yang telah kami bicarakan. Tetapi ke dalam tugas-tugas kami sekarang tidak masuk, baik penentuan yang lebih dekat bobot spesifik fungsi yang diberikan ini dalam deretan fungsi-fungsi lain yang dijalankan tuturan egosentrik, maupun penelaahan yang lebih dekat seluruh dinamika pergeseran struktural dan fungsional dalam perkembangan tuturan egosentrik anak — tentang ini di tempat lain.",
+      "russian": "Нечто подобное происходит и с эгоцентрической речью ребенка вообще, и мы склонны в этом сдвиге называния в процессе детского рисования видеть частный случай более общего закона, о котором мы говорили. Но в наши задачи сейчас не входит ни более близкое определение удельного веса данной функции в ряду других функций, выполняемых эгоцентрической речью, ни более близкое рассмотрение всей динамики структурных и функциональных сдвигов в развитии эгоцентрической речи ребенка — об этом в другом месте.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Нас же интересует существенно иное: функция и судьба эгоцентрической речи. В зависимости от пересмотра вопроса о функции эгоцентрической речи стоит и вопрос об истолковании того факта, что эгоцентрическая речь исчезает на пороге школьного возраста. Здесь прямое экспериментальное исследование самой сути вопроса чрезвычайно затруднено. В эксперименте мы находим только косвенные данные, которые дают повод для построения намеченной нами гипотезы, заключающейся в том, что в эгоцентрической речи мы склонны видеть переходную стадию в развитии речи от внешней к внутренней.",
+      "id": "VYG-7.15",
+      "indonesian": "Kita justru tertarik pada hal yang secara hakiki lain: fungsi dan nasib tuturan egosentrik. Bergantung pada peninjauan ulang pertanyaan tentang fungsi tuturan egosentrik berdirilah juga pertanyaan tentang penafsiran fakta bahwa tuturan egosentrik menghilang di ambang usia sekolah. Di sini penelitian eksperimental langsung hakikat persoalan itu sendiri sangatlah sulit. Dalam eksperimen kita menemukan hanya data tidak langsung, yang memberi alasan untuk membangun hipotesis yang kami tandai, yang terdiri dalam hal bahwa dalam tuturan egosentrik kami cenderung melihat tahap peralihan dalam perkembangan tuturan dari yang eksternal kepada yang batin.",
+      "russian": "Нас же интересует существенно иное: функция и судьба эгоцентрической речи. В зависимости от пересмотра вопроса о функции эгоцентрической речи стоит и вопрос об истолковании того факта, что эгоцентрическая речь исчезает на пороге школьного возраста. Здесь прямое экспериментальное исследование самой сути вопроса чрезвычайно затруднено. В эксперименте мы находим только косвенные данные, которые дают повод для построения намеченной нами гипотезы, заключающейся в том, что в эгоцентрической речи мы склонны видеть переходную стадию в развитии речи от внешней к внутренней.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Сам Пиаже, разумеется, не дает для этого никакого основания и нигде не указывает на то, что эгоцентрическую речь следует рассматривать в качестве переходного этапа. Напротив, Пиаже считает, что судьба эгоцентрической речи — отмирание, вопрос же о развитии внутренней речи ребенка остается во всем его исследовании вообще наиболее темным из всех вопросов детской речи, и возникает представление, что внутренняя речь, если понимать под этим внутреннюю в психологическом смысле слова речь, т. е. речь, исполняющую внутренние функции, аналогичные эгоцентрической внешней речи, предшествует внешней, или социализированной, речи.",
+      "id": "VYG-7.16",
+      "indonesian": "Piaget sendiri, tentu saja, tidak memberikan untuk ini dasar apa pun dan tidak di mana pun menunjukkan bahwa tuturan egosentrik harus dipandang sebagai tahap peralihan. Sebaliknya, Piaget menganggap bahwa nasib tuturan egosentrik adalah kematian, sedangkan pertanyaan tentang perkembangan tuturan batin anak tetap dalam seluruh penelitiannya pada umumnya yang paling gelap dari semua pertanyaan tuturan anak, dan muncullah representasi bahwa tuturan batin, jika yang dimaksud dengan ini adalah tuturan batin dalam arti psikologis kata itu, yaitu tuturan yang menjalankan fungsi-fungsi batin, yang analog dengan tuturan eksternal egosentrik, mendahului tuturan eksternal, atau yang tersosialisasi.",
+      "russian": "Сам Пиаже, разумеется, не дает для этого никакого основания и нигде не указывает на то, что эгоцентрическую речь следует рассматривать в качестве переходного этапа. Напротив, Пиаже считает, что судьба эгоцентрической речи — отмирание, вопрос же о развитии внутренней речи ребенка остается во всем его исследовании вообще наиболее темным из всех вопросов детской речи, и возникает представление, что внутренняя речь, если понимать под этим внутреннюю в психологическом смысле слова речь, т. е. речь, исполняющую внутренние функции, аналогичные эгоцентрической внешней речи, предшествует внешней, или социализированной, речи.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Как ни чудовищно это положение с точки зрения генетической, мы думаем, что именно к такому выводу должен был бы прийти Пиаже, если бы он последовательно и до конца развил свой тезис о том, что социализированная речь возникает позже эгоцентрической и утверждается только после ее отмирания.",
+      "id": "VYG-7.17",
+      "indonesian": "Betapa pun mengerikannya proposisi ini dari sudut pandang genetik, kami berpikir bahwa justru kepada kesimpulan semacam itulah Piaget seharusnya sampai, jika ia secara konsisten dan sampai akhir mengembangkan tesisnya bahwa tuturan tersosialisasi muncul lebih lambat daripada yang egosentrik dan tegak hanya sesudah kematiannya.",
+      "russian": "Как ни чудовищно это положение с точки зрения генетической, мы думаем, что именно к такому выводу должен был бы прийти Пиаже, если бы он последовательно и до конца развил свой тезис о том, что социализированная речь возникает позже эгоцентрической и утверждается только после ее отмирания.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Однако, несмотря на теоретические взгляды самого Пиаже, целый ряд объективных данных в его исследовании, отчасти и собственные наши исследования говорят в пользу того предположения, которое мы сделали выше и которое, конечно, является только гипотезой, но с точки зрения всего того, что мы знаем сейчас о развитии детской речи, гипотезой, наиболее состоятельной в научном отношении.",
+      "id": "VYG-7.18",
+      "indonesian": "Namun, terlepas dari pandangan-pandangan teoretis Piaget sendiri, serangkaian data objektif dalam penelitiannya, sebagian juga penelitian-penelitian kami sendiri, berbicara untuk pengandaian yang telah kami buat di atas dan yang, tentu saja, hanyalah hipotesis, tetapi dari sudut pandang semua yang kita ketahui sekarang tentang perkembangan tuturan anak, hipotesis yang paling layak dalam hubungan ilmiah.",
+      "russian": "Однако, несмотря на теоретические взгляды самого Пиаже, целый ряд объективных данных в его исследовании, отчасти и собственные наши исследования говорят в пользу того предположения, которое мы сделали выше и которое, конечно, является только гипотезой, но с точки зрения всего того, что мы знаем сейчас о развитии детской речи, гипотезой, наиболее состоятельной в научном отношении.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "В самом деле, стоит только сравнить количественно эгоцентрическую речь ребенка с эгоцентрической речью взрослого, для того чтобы заметить, что взрослый гораздо богаче своей эгоцентрической речью, ибо все, что мы обдумываем молча, является с точки зрения функциональной психологии такой эгоцентрической, а не социальной речью. Д. Уотсон сказал бы, что она является речью, служащей для индивидуального, а не социального приспособления.",
+      "id": "VYG-7.19",
+      "indonesian": "Sungguh, cukuplah membandingkan secara kuantitatif tuturan egosentrik anak dengan tuturan egosentrik orang dewasa, untuk memperhatikan bahwa orang dewasa jauh lebih kaya dalam tuturan egosentriknya, sebab semua yang kita pikirkan dalam diam adalah, dari sudut pandang psikologi fungsional, tuturan egosentrik semacam itu, dan bukan tuturan sosial. D. Watson akan mengatakan bahwa ia adalah tuturan yang melayani penyesuaian individual, dan bukan penyesuaian sosial.",
+      "russian": "В самом деле, стоит только сравнить количественно эгоцентрическую речь ребенка с эгоцентрической речью взрослого, для того чтобы заметить, что взрослый гораздо богаче своей эгоцентрической речью, ибо все, что мы обдумываем молча, является с точки зрения функциональной психологии такой эгоцентрической, а не социальной речью. Д. Уотсон сказал бы, что она является речью, служащей для индивидуального, а не социального приспособления.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Таким образом, первое, что роднит внутреннюю речь взрослого человека с эгоцентрической речью дошкольника, — это общность функции: и та и другая есть речь для себя, отделившаяся от речи социальной, выполняющей задачи сообщения и связи с окружающими. Стоит только прибегнуть в психологическом эксперименте к способу, предложенному Уотсоном, и заставить решать человека какую-нибудь мыслительную задачу вслух, т. е. вызвать обнаружение его внутренней речи, и мы сейчас же увидим глубокое сходство, существующее между этим мышлением вслух взрослого человека и эгоцентрической речью ребенка.",
+      "id": "VYG-7.20",
+      "indonesian": "Dengan demikian, hal pertama yang menyatukan tuturan batin manusia dewasa dengan tuturan egosentrik anak prasekolah adalah kesamaan fungsi: yang satu dan yang lain adalah tuturan untuk diri sendiri, yang terpisah dari tuturan sosial, yang menjalankan tugas-tugas penyampaian dan hubungan dengan orang di sekitar. Cukuplah menempuh dalam eksperimen psikologis cara yang diusulkan Watson, dan memaksa manusia menyelesaikan tugas berpikir apa pun dengan keras, yaitu menimbulkan manifestasi tuturan batinnya, dan kita segera akan melihat kemiripan mendalam yang ada antara berpikir keras-keras manusia dewasa ini dan tuturan egosentrik anak.",
+      "russian": "Таким образом, первое, что роднит внутреннюю речь взрослого человека с эгоцентрической речью дошкольника, — это общность функции: и та и другая есть речь для себя, отделившаяся от речи социальной, выполняющей задачи сообщения и связи с окружающими. Стоит только прибегнуть в психологическом эксперименте к способу, предложенному Уотсоном, и заставить решать человека какую-нибудь мыслительную задачу вслух, т. е. вызвать обнаружение его внутренней речи, и мы сейчас же увидим глубокое сходство, существующее между этим мышлением вслух взрослого человека и эгоцентрической речью ребенка.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Второе, что роднит внутреннюю речь взрослого человека с эгоцентрической речью ребенка, — это их структурные особенности. В самом деле, Пиаже уже удалось показать, что эгоцентрическая речь обладает следующим свойством: она непонятна окружающим, если ее записать просто в протокол, т. е. оторвать от того конкретного действия, от той ситуации, в которой она родилась.",
+      "id": "VYG-7.21",
+      "indonesian": "Hal kedua yang menyatukan tuturan batin manusia dewasa dengan tuturan egosentrik anak adalah kekhususan struktural keduanya. Sungguh, Piaget telah berhasil menunjukkan bahwa tuturan egosentrik memiliki sifat berikut: ia tidak dapat dipahami orang di sekitarnya, jika ia dicatat begitu saja ke dalam protokol, yaitu dipisahkan dari tindakan konkret itu, dari situasi itu, tempat ia dilahirkan.",
+      "russian": "Второе, что роднит внутреннюю речь взрослого человека с эгоцентрической речью ребенка, — это их структурные особенности. В самом деле, Пиаже уже удалось показать, что эгоцентрическая речь обладает следующим свойством: она непонятна окружающим, если ее записать просто в протокол, т. е. оторвать от того конкретного действия, от той ситуации, в которой она родилась.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Она понятна только для себя, она сокращена, она обнаруживает тенденцию к пропускам или коротким замыканиям, она опускает то, что находится перед глазами, и, таким образом, она претерпевает сложные структурные изменения.",
+      "id": "VYG-7.22",
+      "indonesian": "Ia dapat dipahami hanya untuk dirinya sendiri, ia dipersingkat, ia menunjukkan kecenderungan kepada penghilangan atau hubungan singkat, ia menghilangkan apa yang berada di depan mata, dan, dengan demikian, ia mengalami perubahan-perubahan struktural yang rumit.",
+      "russian": "Она понятна только для себя, она сокращена, она обнаруживает тенденцию к пропускам или коротким замыканиям, она опускает то, что находится перед глазами, и, таким образом, она претерпевает сложные структурные изменения.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Достаточно простейшего анализа для того, чтобы показать, что эти структурные изменения имеют тенденцию, совершенно сходную с той, которую можно признать как основную структурную тенденцию внутренней речи, именно тенденцию к сокращению. Наконец, устанавливаемый Пиаже факт быстрого отмирания эгоцентрической речи в школьном возрасте позволяет предположить, что в данном случае происходит не просто отмирание эгоцентрической речи, а ее превращение во внутреннюю речь, или уход ее внутрь.",
+      "id": "VYG-7.23",
+      "indonesian": "Cukuplah analisis yang paling sederhana untuk menunjukkan bahwa perubahan-perubahan struktural ini memiliki kecenderungan, yang sama sekali mirip dengan kecenderungan yang dapat diakui sebagai kecenderungan struktural utama tuturan batin, yaitu kecenderungan kepada pemersingkatan. Akhirnya, fakta kematian cepat tuturan egosentrik pada usia sekolah, yang ditetapkan Piaget, memungkinkan pengandaian bahwa dalam hal yang diberikan ini terjadi bukan begitu saja kematian tuturan egosentrik, melainkan perubahannya menjadi tuturan batin, atau perginya ia ke dalam.",
+      "russian": "Достаточно простейшего анализа для того, чтобы показать, что эти структурные изменения имеют тенденцию, совершенно сходную с той, которую можно признать как основную структурную тенденцию внутренней речи, именно тенденцию к сокращению. Наконец, устанавливаемый Пиаже факт быстрого отмирания эгоцентрической речи в школьном возрасте позволяет предположить, что в данном случае происходит не просто отмирание эгоцентрической речи, а ее превращение во внутреннюю речь, или уход ее внутрь.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "К этим теоретическим соображениям мы хотели бы прибавить еще соображение, продиктованное экспериментальным исследованием, которое показывает, как в одной и той же ситуации у дошкольника и у школьника возникает то эгоцентрическая речь, то молчаливое обдумывание, т. е. процессы внутренней речи. Это исследование показало нам, что критическое сравнение в переходном по отношению к эгоцентрической речи возрасте одинаковых экспериментальных ситуаций приводит к установлению того несомненного факта, что процессы молчаливого обдумывания могут быть с функциональной стороны эквивалентны процессам эгоцентрической речи.",
+      "id": "VYG-7.24",
+      "indonesian": "Kepada pertimbangan-pertimbangan teoretis ini kami ingin menambahkan lagi pertimbangan, yang didiktekan oleh penelitian eksperimental, yang menunjukkan, bagaimana dalam situasi yang sama pada anak prasekolah dan pada anak sekolah muncul kadang tuturan egosentrik, kadang pemikiran dalam diam, yaitu proses-proses tuturan batin. Penelitian ini menunjukkan kepada kami bahwa perbandingan kritis, pada usia peralihan dalam hubungan dengan tuturan egosentrik, situasi-situasi eksperimental yang sama membawa kepada penetapan fakta yang tak terbantahkan itu bahwa proses-proses pemikiran dalam diam dapat, dari pihak fungsional, setara dengan proses-proses tuturan egosentrik.",
+      "russian": "К этим теоретическим соображениям мы хотели бы прибавить еще соображение, продиктованное экспериментальным исследованием, которое показывает, как в одной и той же ситуации у дошкольника и у школьника возникает то эгоцентрическая речь, то молчаливое обдумывание, т. е. процессы внутренней речи. Это исследование показало нам, что критическое сравнение в переходном по отношению к эгоцентрической речи возрасте одинаковых экспериментальных ситуаций приводит к установлению того несомненного факта, что процессы молчаливого обдумывания могут быть с функциональной стороны эквивалентны процессам эгоцентрической речи.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Если бы наше предположение сколько-нибудь оправдалось в ходе дальнейших исследований, мы могли бы сделать вывод, что процессы внутренней речи образуются и складываются у ребенка примерно в первом школьном возрасте, и это дает основание быстрому падению коэффициента эгоцентрической речи в школьном возрасте.",
+      "id": "VYG-7.25",
+      "indonesian": "Jika pengandaian kami entah bagaimana terbenarkan dalam perjalanan penelitian-penelitian selanjutnya, kami dapat membuat kesimpulan bahwa proses-proses tuturan batin terbentuk dan tersusun pada anak kira-kira pada usia sekolah pertama, dan ini memberi dasar bagi jatuhnya secara cepat koefisien tuturan egosentrik pada usia sekolah.",
+      "russian": "Если бы наше предположение сколько-нибудь оправдалось в ходе дальнейших исследований, мы могли бы сделать вывод, что процессы внутренней речи образуются и складываются у ребенка примерно в первом школьном возрасте, и это дает основание быстрому падению коэффициента эгоцентрической речи в школьном возрасте.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "В пользу этого говорят наблюдения Леметра и других авторов над внутренней речью в школьном возрасте. Эти наблюдения показали, что тип внутренней речи у школьника является еще в высшей степени лабильным, неустановившимся, что говорит в пользу того, что перед нами генетически молодые, недостаточно оформившиеся и неопределившиеся процессы. Таким образом, если бы мы хотели суммировать основные результаты, к которым приводит нас фактическое исследование, мы могли бы сказать, что как функция, так и судьба эгоцентрической речи в свете новых фактических данных отнюдь не подтверждают приведенного выше положения Пиаже, рассматривающего эгоцентрическую речь ребенка как прямое выражение эгоцентризма его мысли.",
+      "id": "VYG-7.26",
+      "indonesian": "Untuk ini berbicara pengamatan-pengamatan Lemaitre dan pengarang-pengarang lain atas tuturan batin pada usia sekolah. Pengamatan-pengamatan ini menunjukkan bahwa tipe tuturan batin pada anak sekolah masih dalam ukuran tertinggi labil, belum mapan, yang berbicara untuk hal bahwa di hadapan kita adalah proses-proses yang secara genetik muda, belum cukup terbentuk dan belum tertentu. Dengan demikian, jika kami ingin merangkum hasil-hasil utama yang kepadanya penelitian faktual membawa kami, kami dapat mengatakan bahwa baik fungsi maupun nasib tuturan egosentrik dalam cahaya data faktual baru sama sekali tidak mengukuhkan proposisi Piaget yang dikemukakan di atas, yang memandang tuturan egosentrik anak sebagai ungkapan langsung egosentrisme pikirannya.",
+      "russian": "В пользу этого говорят наблюдения Леметра и других авторов над внутренней речью в школьном возрасте. Эти наблюдения показали, что тип внутренней речи у школьника является еще в высшей степени лабильным, неустановившимся, что говорит в пользу того, что перед нами генетически молодые, недостаточно оформившиеся и неопределившиеся процессы. Таким образом, если бы мы хотели суммировать основные результаты, к которым приводит нас фактическое исследование, мы могли бы сказать, что как функция, так и судьба эгоцентрической речи в свете новых фактических данных отнюдь не подтверждают приведенного выше положения Пиаже, рассматривающего эгоцентрическую речь ребенка как прямое выражение эгоцентризма его мысли.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Приведенные нами выше соображения не говорят в пользу того, что до 6–7 лет дети думают и действуют более эгоцентрично, чем взрослые. Во всяком случае, эгоцентрическая речь в рассмотренном нами разрезе не может явиться подтверждением этого.",
+      "id": "VYG-7.27",
+      "indonesian": "Pertimbangan-pertimbangan yang kami kemukakan di atas tidak berbicara untuk hal bahwa sampai usia 6–7 tahun anak-anak berpikir dan bertindak lebih egosentrik daripada orang dewasa. Dalam hal apa pun, tuturan egosentrik dalam potongan yang kami telaah tidak dapat menjadi pengukuhan hal ini.",
+      "russian": "Приведенные нами выше соображения не говорят в пользу того, что до 6–7 лет дети думают и действуют более эгоцентрично, чем взрослые. Во всяком случае, эгоцентрическая речь в рассмотренном нами разрезе не может явиться подтверждением этого.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Интеллектуальная функция эгоцентрической речи, стоящая, по-видимому, в непосредственной связи с развитием внутренней речи и ее функциональных особенностей, ни в какой мере не является прямым отражением эгоцентризма детской мысли, но показывает, что эгоцентрическая речь очень рано при соответствующих условиях становится средством реалистического мышления ребенка.",
+      "id": "VYG-7.28",
+      "indonesian": "Fungsi intelektual tuturan egosentrik, yang berdiri, tampaknya, dalam hubungan langsung dengan perkembangan tuturan batin dan kekhususan fungsionalnya, sama sekali bukan cerminan langsung egosentrisme pikiran anak, tetapi menunjukkan bahwa tuturan egosentrik sangat dini, pada kondisi-kondisi yang sesuai, menjadi sarana berpikir realistik anak.",
+      "russian": "Интеллектуальная функция эгоцентрической речи, стоящая, по-видимому, в непосредственной связи с развитием внутренней речи и ее функциональных особенностей, ни в какой мере не является прямым отражением эгоцентризма детской мысли, но показывает, что эгоцентрическая речь очень рано при соответствующих условиях становится средством реалистического мышления ребенка.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Поэтому основной вывод, который делает Пиаже из своего исследования и который позволяет ему перейти от наличия эгоцентрической речи в детском возрасте к гипотезе об эгоцентрическом характере детского мышления, снова не подтверждается фактами. Пиаже полагает, что если речь ребенка в 6½ лет на 44–47 % эгоцентрична, то и мышление ребенка в 6½ лет также еще эгоцентрично в размерах от 44 до 47 %. Но наши опыты показали, что между эгоцентрической речью и эгоцентрическим характером мышления может не существовать никакой связи.",
+      "id": "VYG-7.29",
+      "indonesian": "Karena itu kesimpulan utama, yang dibuat Piaget dari penelitiannya dan yang memungkinkannya beralih dari keberadaan tuturan egosentrik pada usia anak kepada hipotesis tentang karakter egosentrik berpikir anak, sekali lagi tidak terukuhkan oleh fakta-fakta. Piaget mengandaikan bahwa jika tuturan anak pada usia 6½ tahun 44–47 % egosentrik, maka berpikir anak pada usia 6½ tahun juga masih egosentrik dalam ukuran dari 44 sampai 47 %. Tetapi percobaan-percobaan kami menunjukkan bahwa antara tuturan egosentrik dan karakter egosentrik berpikir dapat tidak ada hubungan apa pun.",
+      "russian": "Поэтому основной вывод, который делает Пиаже из своего исследования и который позволяет ему перейти от наличия эгоцентрической речи в детском возрасте к гипотезе об эгоцентрическом характере детского мышления, снова не подтверждается фактами. Пиаже полагает, что если речь ребенка в 6½ лет на 44–47 % эгоцентрична, то и мышление ребенка в 6½ лет также еще эгоцентрично в размерах от 44 до 47 %. Но наши опыты показали, что между эгоцентрической речью и эгоцентрическим характером мышления может не существовать никакой связи.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "В этом главный интерес наших исследований в том разрезе, который определяется задачами этой главы. Перед нами — несомненный, установленный экспериментально факт, который остается в силе независимо от того, насколько состоятельной или несостоятельной окажется связываемая нами с этим фактом гипотеза. Повторяем, это факт, что эгоцентрическая речь ребенка может не только не являться выражением эгоцентрического мышления, но и выполнять функцию, прямо противоположную эгоцентрическому мышлению, функцию реалистического мышления, сближаясь не с логикой мечты и сновидения, а с логикой разумного, целесообразного действия и мышления.",
+      "id": "VYG-7.30",
+      "indonesian": "Dalam hal inilah minat utama penelitian-penelitian kami dalam potongan yang ditentukan oleh tugas-tugas bab ini. Di hadapan kita adalah fakta yang tak terbantahkan, yang ditetapkan secara eksperimental, yang tetap berlaku terlepas dari seberapa layak atau tidak layaknya hipotesis yang kami hubungkan dengan fakta ini ternyata. Kami ulangi, ini adalah fakta bahwa tuturan egosentrik anak dapat bukan hanya tidak menjadi ungkapan berpikir egosentrik, melainkan juga menjalankan fungsi, yang langsung berlawanan dengan berpikir egosentrik, fungsi berpikir realistik, sambil mendekat bukan pada logika impian dan mimpi, melainkan pada logika tindakan dan berpikir yang masuk akal dan bertujuan.",
+      "russian": "В этом главный интерес наших исследований в том разрезе, который определяется задачами этой главы. Перед нами — несомненный, установленный экспериментально факт, который остается в силе независимо от того, насколько состоятельной или несостоятельной окажется связываемая нами с этим фактом гипотеза. Повторяем, это факт, что эгоцентрическая речь ребенка может не только не являться выражением эгоцентрического мышления, но и выполнять функцию, прямо противоположную эгоцентрическому мышлению, функцию реалистического мышления, сближаясь не с логикой мечты и сновидения, а с логикой разумного, целесообразного действия и мышления.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Таким образом, прямая связь между фактом эгоцентрической речи и вытекающим из этого факта признанием эгоцентрического характера детского мышления не выдерживает экспериментальной критики.",
+      "id": "VYG-7.31",
+      "indonesian": "Dengan demikian, hubungan langsung antara fakta tuturan egosentrik dan pengakuan karakter egosentrik berpikir anak yang mengalir dari fakta ini tidak bertahan terhadap kritik eksperimental.",
+      "russian": "Таким образом, прямая связь между фактом эгоцентрической речи и вытекающим из этого факта признанием эгоцентрического характера детского мышления не выдерживает экспериментальной критики.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Это — главное и основное, это — центральное, а вместе с этой связью падает и главное фактическое основание, на котором построена концепция детского эгоцентризма. Несостоятельность концепции с теоретической стороны, с точки зрения общего учения о развитии мышления мы пытались раскрыть в предшествующей части.",
+      "id": "VYG-7.32",
+      "indonesian": "Ini adalah yang utama dan dasar, ini adalah yang sentral, dan bersama dengan hubungan ini runtuhlah juga dasar faktual utama, yang di atasnya dibangun konsep egosentrisme anak. Ketidaklayakan konsep dari pihak teoretis, dari sudut pandang ajaran umum tentang perkembangan berpikir, kami telah berusaha menyingkap dalam bagian sebelumnya.",
+      "russian": "Это — главное и основное, это — центральное, а вместе с этой связью падает и главное фактическое основание, на котором построена концепция детского эгоцентризма. Несостоятельность концепции с теоретической стороны, с точки зрения общего учения о развитии мышления мы пытались раскрыть в предшествующей части.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Правда, Пиаже указывает и в ходе своего исследования, и в заключающем его резюме, что эгоцентрический характер детской мысли был установлен не одним рассмотренным нами, но тремя специальными исследованиями. Однако, как мы указывали уже выше, первое исследование, посвященное эгоцентрической речи, является основным и наиболее прямым из всех фактических доказательств, приводимых Пиаже; именно оно позволяет Пиаже непосредственно перейти от результатов исследования к формулировке основной гипотезы; два остальных служат как бы проверкой первого исследования.",
+      "id": "VYG-7.33",
+      "indonesian": "Memang, Piaget menunjukkan, baik dalam perjalanan penelitiannya maupun dalam ringkasan yang menutupnya, bahwa karakter egosentrik pikiran anak ditetapkan bukan oleh satu penelitian yang kami telaah, melainkan oleh tiga penelitian khusus. Namun, sebagaimana telah kami tunjukkan di atas, penelitian pertama, yang dikhususkan untuk tuturan egosentrik, adalah yang utama dan paling langsung dari semua bukti faktual yang dikemukakan Piaget; justru ia memungkinkan Piaget secara langsung beralih dari hasil-hasil penelitian kepada perumusan hipotesis utama; dua yang lain melayani semacam pemeriksaan penelitian pertama.",
+      "russian": "Правда, Пиаже указывает и в ходе своего исследования, и в заключающем его резюме, что эгоцентрический характер детской мысли был установлен не одним рассмотренным нами, но тремя специальными исследованиями. Однако, как мы указывали уже выше, первое исследование, посвященное эгоцентрической речи, является основным и наиболее прямым из всех фактических доказательств, приводимых Пиаже; именно оно позволяет Пиаже непосредственно перейти от результатов исследования к формулировке основной гипотезы; два остальных служат как бы проверкой первого исследования.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Они служат скорее для распространения силы доказательства, заключенного в первом, чем существенно новыми фактическими основаниями, поддерживающими основную концепцию. Так, второе исследование показало, что даже в социализированной части детского языка замечаются эгоцентрические формы речи, и, наконец, третье исследование, по признанию самого Пиаже, послужило приемом проверки первых двух и позволило точнее выяснить причины детского эгоцентризма.",
+      "id": "VYG-7.34",
+      "indonesian": "Keduanya melayani lebih untuk penyebaran kekuatan bukti yang terkandung dalam yang pertama, daripada dasar-dasar faktual yang secara hakiki baru, yang menyokong konsep utama. Jadi, penelitian kedua menunjukkan bahwa bahkan dalam bagian tersosialisasi bahasa anak terlihat bentuk-bentuk tuturan egosentrik, dan, akhirnya, penelitian ketiga, menurut pengakuan Piaget sendiri, melayani sebagai cara pemeriksaan dua yang pertama dan memungkinkan penjelasan yang lebih tepat sebab-sebab egosentrisme anak.",
+      "russian": "Они служат скорее для распространения силы доказательства, заключенного в первом, чем существенно новыми фактическими основаниями, поддерживающими основную концепцию. Так, второе исследование показало, что даже в социализированной части детского языка замечаются эгоцентрические формы речи, и, наконец, третье исследование, по признанию самого Пиаже, послужило приемом проверки первых двух и позволило точнее выяснить причины детского эгоцентризма.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    },
+    {
+      "english": "Само собой разумеется, что в ходе дальнейшего исследования тех проблем, которые пытается объяснить теория Пиаже, и эти два основания должны подвергнуться тщательной экспериментальной разработке. Но задачи настоящей главы заставляют нас оставить в стороне оба эти фактические исследования как не вносящие по существу ничего принципиально нового в основной ход доказательства и рассуждения, приводящий Пиаже к теории детского эгоцентризма.",
+      "id": "VYG-7.35",
+      "indonesian": "Sudah dengan sendirinya bahwa dalam perjalanan penelitian selanjutnya persoalan-persoalan yang berusaha dijelaskan teori Piaget, kedua dasar ini juga harus dikenai pengolahan eksperimental yang teliti. Tetapi tugas-tugas bab ini memaksa kami meninggalkan di samping kedua penelitian faktual ini sebagai yang tidak membawa, pada hakikatnya, sesuatu yang secara prinsip baru ke dalam perjalanan utama pembuktian dan penalaran, yang membawa Piaget kepada teori egosentrisme anak.",
+      "russian": "Само собой разумеется, что в ходе дальнейшего исследования тех проблем, которые пытается объяснить теория Пиаже, и эти два основания должны подвергнуться тщательной экспериментальной разработке. Но задачи настоящей главы заставляют нас оставить в стороне оба эти фактические исследования как не вносящие по существу ничего принципиально нового в основной ход доказательства и рассуждения, приводящий Пиаже к теории детского эгоцентризма.",
+      "section": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "VYG-7.01",
+    "last_paragraph_id": "VYG-7.35",
+    "paragraph_count": 35,
+    "sections": [
+      "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik"
+    ]
+  },
+  "reflection_questions": [
+    "Kesulitan apa yang pernah membuatmu berbicara kepada diri sendiri, dan rencana apa yang lahir dari kata-kata itu?",
+    "Kapan kata yang menetapkan masalah mengubah arah pekerjaanmu, seperti pensil patah mengubah gambar anak?",
+    "Bentuk kebiasaan apa dalam hidupmu yang tampak menghilang padahal berubah menjadi proses batin?"
+  ],
+  "rights_status": "Lev Semyonovich Vygotsky wafat 1934 sehingga Myshlenie i rech (1934) bebas hak cipta di Indonesia sejak 2005 (hidup+70 berakhir 2004). Teks Rusia dimuat dari redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Sotsekgiz 1934; aparat edisi modern tidak disalin. Terjemahan Inggris Hanfmann–Vakar 1962 dan Kozulin 1986 masih dilindungi dan tidak disalin maupun dijadikan dasar; terjemahan Indonesia, padanan istilah, dan syarah adalah tulisan baru langsung dari bahasa Rusia.",
+  "slug": "myshlenie-i-rech-unit-7",
+  "sort_order": 7,
+  "source": {
+    "name": "Kartaslov, Lev Semyonovich Vygotsky, Myshlenie i rech (sbornik), redaksi edisi kelima terpulihkan sama dengan cetakan pertama 1934",
+    "url": "https://kartaslov.ru/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/%D0%9B%D0%B5%D0%B2_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%92%D1%8B%D0%B3%D0%BE%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%9C%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%80%D0%B5%D1%87%D1%8C_%28%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%29"
+  },
+  "source_name": "Kartaslov, Lev Semyonovich Vygotsky, Myshlenie i rech (sbornik), redaksi edisi kelima terpulihkan sama dengan cetakan pertama 1934",
+  "source_url": "https://kartaslov.ru/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/%D0%9B%D0%B5%D0%B2_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%92%D1%8B%D0%B3%D0%BE%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%9C%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%80%D0%B5%D1%87%D1%8C_%28%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%29",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Ubah satu kondisi yang menurut teori lawan tidak penting, lalu amati apakah gejala yang dianggap tak berfungsi justru meningkat.",
+      "Kesulitan memanggil tuturan untuk diri sendiri sebagai alat memaknai situasi dan merencanakan jalan keluar.",
+      "Kata yang menetapkan kesulitan dapat menjadi titik balik seluruh kegiatan, seperti ucapan anak tentang pensil patah.",
+      "Perhatikan pergeseran fungsi dari mencerminkan hasil ke merencanakan tindakan; itu tanda perkembangan, bukan kemunduran.",
+      "Menghilangnya suatu bentuk dapat berarti perubahannya menjadi bentuk batin, bukan kematiannya tanpa keturunan.",
+      "Nyatakan hipotesis sebagai hipotesis dan fakta eksperimental sebagai fakta; keduanya tidak sama kekuatannya.",
+      "Persentase tuturan untuk diri sendiri bukan persentase egosentrisme pikiran; hubungan keduanya harus dibuktikan, bukan diandaikan."
+    ],
+    "global_meaning": "Unit ini adalah jantung eksperimental Bab 2. Vygotsky mengubah situasi anak dengan memasukkan kesulitan, seperti pensil warna yang tidak ada pada saat diperlukan, dan menemukan koefisien tuturan egosentrik hampir berlipat dua pada kasus-kasus kesulitan, sedangkan tanpa gangguan koefisiennya bahkan sedikit lebih rendah daripada Piaget. Kesulitan memanggil tuturan untuk diri sendiri sebagai usaha memaknai situasi, menandai jalan keluar, dan merencanakan tindakan, sejalan dengan hukum penyadaran Claparède. Contoh anak yang menggambar trem dan pensilnya patah menunjukkan ucapan egosentrik sebagai titik balik kegiatan, bukan iringan. Tuturan itu bergeser dari hasil akhir operasi ke tengah lalu ke awalnya, memperoleh fungsi perencanaan, serupa pergeseran penamaan dalam menggambar. Dari fungsi dan nasibnya, Vygotsky mengajukan hipotesis bahwa tuturan egosentrik adalah tahap peralihan dari tuturan eksternal kepada tuturan batin: keduanya tuturan untuk diri sendiri, keduanya dipersingkat, dan menghilangnya yang pertama adalah perubahannya menjadi yang kedua. Kesimpulannya tegas, hubungan langsung antara fakta tuturan egosentrik dan egosentrisme berpikir tidak bertahan terhadap kritik eksperimental.",
+    "misconceptions": "Kesalahpahaman pertama ialah menganggap contoh trem sebagai bukti tunggal seluruh teori; contoh itu mengilustrasikan mekanisme yang ditunjukkan perubahan koefisien dalam eksperimen kesulitan. Kesalahpahaman kedua ialah membaca hipotesis tuturan batin sebagai kepastian; Vygotsky sendiri menyebutnya hipotesis yang didukung data tidak langsung dan pengamatan atas kelabilan tuturan batin anak sekolah. Kesalahpahaman ketiga ialah menyangka Vygotsky mengklaim tuturan egosentrik selalu intelektual sejak awal; ia menegaskan fungsi intelektualnya tidak muncul sekaligus dan jalinan tuturan dengan kegiatan berubah secara rumit. Kesalahpahaman keempat ialah menyamakan tuturan egosentrik historis dengan sifat egois atau diagnosis masa kini; istilah itu menamai tuturan untuk diri sendiri dalam penelitian zaman itu.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "мы ввели целый ряд затрудняющих поведение ребенка моментов",
+        "explanation": "Satu perubahan situasi ini adalah seluruh kunci eksperimen. Vygotsky meniru susunan Piaget lalu menambahkan kesulitan, sehingga perbedaan hasil dapat dihubungkan dengan perbedaan kondisi, bukan dengan perbedaan anak atau alat ukur. Pensil, kertas, atau cat yang hilang pada saat diperlukan memaksa anak berhenti mengalir otomatis dan mulai berbicara kepada dirinya. Rancangan sederhana ini menunjukkan kekuatan eksperimen yang baik: ubah satu hal yang menurut teori lawan tidak penting, lalu lihat apakah gejala yang dianggap tidak berfungsi justru meningkat ketika anak membutuhkannya."
+      },
+      {
+        "arabic_phrase": "коэффициент эгоцентрической детской речи, подсчитанный только для этих случаев затруднений, быстро возрастает почти вдвое",
+        "explanation": "Kenaikan hampir dua kali lipat ini adalah fakta yang membalik tafsir Piaget. Jika tuturan egosentrik hanyalah iringan tanpa fungsi, kesulitan tidak punya alasan memanggilnya; jika ia adalah alat memaknai situasi dan merencanakan jalan keluar, kenaikannya tepat seperti yang diramalkan. Kontrolnya juga penting: tanpa gangguan yang ditimbulkan, koefisiennya bahkan sedikit lebih rendah daripada Piaget, sehingga kenaikan itu bukan sifat anak-anak Vygotsky, melainkan jawaban atas kesulitan. Dengan itu kesulitan atau gangguan kegiatan yang mulus terbukti salah satu faktor utama yang memanggil tuturan egosentrik ke dalam kehidupan."
+      },
+      {
+        "arabic_phrase": "Оно сломанное",
+        "explanation": "Dua kata anak ini memikul seluruh argumen contoh trem. Ucapan pelan seolah untuk dirinya itu menandai penyadaran kesulitan, mengubah subjek gambar dari trem utuh menjadi gerbong rusak yang diperbaiki, dan menentukan jalan perilaku selanjutnya. Vygotsky menekankan bahwa ucapan yang muncul kebetulan ini tidak dapat dibedakan fungsinya dari proses berpikir tipikal. Contoh tunggal tidak membuktikan teori sendirian, tetapi ia membuat mekanisme yang ditunjukkan koefisien menjadi terlihat: kata yang menetapkan hasil dan kesulitan mulai menerangi dan mengarahkan tindakan berikutnya."
+      },
+      {
+        "arabic_phrase": "эта речь по мере развития деятельности ребенка сдвигается все более и более к середине, а затем к началу самой операции",
+        "explanation": "Pergeseran posisi tuturan ini adalah bukti perkembangan fungsinya. Mula-mula kata mencerminkan hasil akhir operasi, lalu berpindah ke tengah, akhirnya mendahului operasi dan merencanakan serta mengarahkan tindakan masa depan. Pola yang sama terlihat pada penamaan tema gambar, yang bergeser dari sesudah gambar selesai ke sebelum menggambar. Dengan demikian tuturan egosentrik bukan sisa yang memudar, melainkan fungsi yang sedang berubah bentuk dan mengambil alih pengarahan kegiatan, diangkat ke tahap kegiatan yang bertujuan."
+      },
+      {
+        "arabic_phrase": "в эгоцентрической речи мы склонны видеть переходную стадию в развитии речи от внешней к внутренней",
+        "explanation": "Hipotesis tahap peralihan ini membalik nasib tuturan egosentrik menurut Piaget. Ia tidak mati tanpa keturunan di ambang usia sekolah; ia berubah menjadi tuturan batin, atau pergi ke dalam. Vygotsky menyatakannya hati-hati sebagai hipotesis yang didukung data tidak langsung, sebab penelitian eksperimental langsung atas hakikat persoalannya sangat sulit. Kehati-hatian itu bagian dari pelajarannya: kesimpulan eksperimental tentang fungsi dinyatakan tegas, sedangkan hipotesis genetik tentang nasibnya dinyatakan sebagai hipotesis yang paling layak, bukan kepastian."
+      },
+      {
+        "arabic_phrase": "между эгоцентрической речью и эгоцентрическим характером мышления может не существовать никакой связи",
+        "explanation": "Kalimat ini memotong mata rantai utama teori Piaget. Jika anak yang paling banyak berbicara untuk dirinya dalam kesulitan justru sedang berpikir paling realistik, maka persentase tuturan egosentrik tidak dapat dibaca sebagai persentase egosentrisme pikiran. Tuturan egosentrik dapat menjalankan fungsi yang langsung berlawanan dengan berpikir egosentrik, mendekat pada logika tindakan yang masuk akal dan bertujuan, bukan logika impian. Karena itu runtuhnya hubungan ini berarti runtuhnya dasar faktual utama konsep egosentrisme anak, betapa pun teliti pengukuran awalnya."
+      }
+    ],
+    "references": [
+      "Lev Semyonovich Vygotsky, Myshlenie i rech (1934)",
+      "Jean Piaget, Le langage et la pensée chez l'enfant (1923)",
+      "John B. Watson, Behaviorism (1925)"
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini memberi nama bagi pengalaman yang sangat dikenal: berbicara kepada diri sendiri ketika tugas menjadi sulit. Anak yang mencari pensil biru lalu memutuskan memakai merah dan membasahinya, atau yang berkata pelan bahwa pensilnya patah lalu mengubah gambarnya, sedang memakai kata untuk berpikir. Orang dewasa melakukan hal yang sama dalam diam, dan Vygotsky menunjukkan bahwa pemikiran dalam diam itu secara fungsional setara dengan tuturan egosentrik anak. Pelajarannya bukan bahwa berbicara sendiri selalu baik, melainkan bahwa kesulitan yang memanggil kata-kata penuntun adalah tanda pikiran sedang bekerja, bukan tanda pikiran terpusat pada diri. Ketika menghadapi soal, pekerjaan, atau keputusan yang macet, mengucapkan masalahnya, menandai jalan keluar, dan merencanakan langkah terdekat adalah cara lama yang sejak masa kanak-kanak membantu manusia mengarahkan tindakannya."
+    ]
+  },
+  "title_id": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik",
+  "title_original": "Глава вторая, §IV (продолжение)",
+  "toc_label": "Unit 7 — Bab Dua, Bagian IV (lanjutan): Fungsi dan Nasib Tuturan Egosentrik",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Rusia dimuat verbatim per paragraf dari sumber Kartaslov baris 951–1108, mulai «Нами был подвергнут экспериментальному и клиническому исследованию» sampai akhir Bagian IV sebelum judul V; bacaan janggal sumber «для фактического подтверждении» dipertahankan verbatim dan ditandai cek terbuka. Redaksi edisi kelima yang terpulihkan sama dengan cetakan pertama 1934; terjemahan Inggris yang masih dilindungi tidak disalin dan tidak dijadikan dasar. Field warisan arabic_vocalized memuat teks Rusia asli, bukan Arab; indonesian adalah terjemahan Indonesia baru sejajar 1:1 per blok, transliteration memuat padanan istilah kunci dan nama per blok. Penanda catatan kaki [4] dipertahankan apa adanya, isi catatannya cek terbuka; kolasi visual cetakan pertama 1934 cek terbuka untuk Ren.",
+    "Ucapan anak dalam eksperimen kesulitan dan contoh trem, termasuk «Где карандаш, теперь мне нужен синий карандаш» dan «Оно сломанное»: Dimuat sebagai laporan eksperimen Vygotsky sendiri; penanda catatan kaki [4] pada awal unit dipertahankan dan isi catatannya cek terbuka. Rincian prosedur lengkap berada di tempat lain menurut teks dan tidak diverifikasi di sini. (status: hati-hati)",
+    "Rujukan hukum penyadaran Claparède, cara Watson, dan pengamatan Lemaitre tentang tuturan batin: Dimuat sebagai rujukan Vygotsky atas nama-nama itu; kolasi dengan teks primer Claparède, Watson, dan Lemaitre cek terbuka. (status: hati-hati)"
+  ]
+}
