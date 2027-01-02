@@ -1,0 +1,617 @@
+{
+  "author_name": "Lev Semyonovich Vygotsky",
+  "book_id": "myshlenie-i-rech",
+  "book_slug": "myshlenie-i-rech",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "division_note": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5): 45 blok Rusia/Indonesia sejajar 1:1 (VYG-19.01–VYG-19.45); bagian dari kitab tamat Unit 1–44 (1.381 blok, tujuh bab).",
+  "done_key": "pkt-myshlenie-i-rech-unit-19-done",
+  "glossary": [
+    {
+      "definition": "высшие психические функции = fungsi psikis lebih tinggi; опосредствованные процессы = proses diperantarai",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "символ = simbol",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "функциональное употребление слова = penggunaan fungsional kata",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "снизу вверх = dari bawah ke atas",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "Фогель = Vogel; пирамида понятий = piramida konsep",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "творческий характер = sifat kreatif",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "телеологическое объяснение = penjelasan teleologis",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "методологическая несостоятельность = ketidaklayakan metodologis",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "каузально-динамическое объяснение = penjelasan kausal-dinamis",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "II = bagian kedua",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "двойная стимуляция = stimulasi ganda; стимулы-знаки = rangsangan-tanda",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "Л. С. Сахаров = L. S. Sakharov; период заучивания = periode penghafalan",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "переменная величина = besaran berubah; постоянная величина = besaran tetap",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "пирамида понятий = piramida konsep; Ф. Гальтон = F. Galton",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "свободное ассоциирование = pengasosiasian bebas; суждения = penilaian",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "рис. 1 = gambar 1; бессмысленное слово = kata tanpa arti",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "признаки = tanda-ciri",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "экспериментальное понятие = konsep eksperimental",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "Рис. 1 = Gambar 1",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "III = bagian ketiga",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "Ю.В.Котелова = Yu. V. Kotelova; Е.И.Пашковская = E. I. Pashkovskaya",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "закономерности = keteraturan",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "переходный возраст = usia peralihan",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "интеллектуальные образования = bentukan intelektual",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "зародыш = janin",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "половое созревание = kematangan seksual",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "кризис созревания = krisis kematangan",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "внимание = perhatian; синтез = sintesis",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "Мюллер = Müller; К.Бюлер = K. Bühler",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "элементарные функции = fungsi elementer",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "синтез = sintesis",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "опосредствованные процессы = proses diperantarai",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "специфическое употребление слова = penggunaan spesifik kata",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "пушечное ядро = peluru meriam",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "социальная среда = lingkungan sosial",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "инстинкты = insting; врожденные влечения = dorongan bawaan",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "жизненная задача = tugas kehidupan; генетический ключ = kunci genetis",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "сигнификативное употребление = penggunaan signifikatif",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "подчиненная инстанция = instansi bawahan",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "Торндайк = Thorndike; распад = keruntuhan",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "непосредственные процессы = proses langsung",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "сигнификативная структура = struktur signifikatif",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "количество связей = jumlah kaitan",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "качественные новообразования = bentukan baru kualitatif",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "примитивный человек = manusia primitif (istilah historis); биологическая эволюция = evolusi biologis",
+      "term": "Blok 45"
+    }
+  ],
+  "id": "myshlenie-i-rech-unit-19",
+  "id_number": 19,
+  "intro": "Unit 19 menyelesaikan Bab 5 Bagian I dari fungsi psikis yang diperantarai tanda, lalu Bagian II metodika stimulasi ganda Sakharov beserta keterangan Gambar 1, dan Bagian III utuh sampai akhir tentang hukum perkembangan konsep dan kritik atas Thorndike. Unit berhenti tepat sebelum Bagian IV tentang tiga anak tangga. Redaksi yang dipakai adalah redaksi edisi kelima yang terpulihkan, sama dengan cetakan pertama Sotsekgiz 1934; terjemahan Inggris yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan terjemahan Indonesia serta syarah di sini adalah tulisan baru dari teks Rusia. Pagar kritis: istilah primitif, orang tuli-bisu, bangsa primitif, manusia primitif, dan sebutan sejenis dalam unit ini adalah istilah psikologi dan antropologi 1920-an–1930-an, dipertahankan verbatim agar argumen zamannya terbaca apa adanya; istilah itu bukan diagnosis, ejekan, atau penilaian masa kini dan tidak boleh dipakai menilai orang sekarang. Eksperimen hewan dan anak yang dilaporkan adalah data historis zamannya, dibedakan dari etika dan temuan psikologi perkembangan modern.",
+  "kicker_label": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)",
+  "lessons_for_youth": [
+    "Bedakan objek yang dikerjakan dari tanda yang mengorganisasikan kerja.",
+    "Ubah sarana secara bertahap untuk melihat strategi yang berkembang.",
+    "Belajar bergerak dari umum ke khusus, bukan hanya sebaliknya.",
+    "Bentuk ekuivalen anak adalah tahap, bukan konsep matang yang gagal.",
+    "Pakai kata untuk mengatur perhatian dan operasi sendiri.",
+    "Perubahan kualitatif tidak dijelaskan jumlah kaitan semata.",
+    "Nyatakan terbuka bagian gambar atau data yang tidak dimuat."
+  ],
+  "meta_description": "Berpikir dan Tuturan (Myshlenie i rech) Lev Semyonovich Vygotsky — Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5). Terjemahan Indonesia baru langsung dari teks Rusia 1934 dengan syarah mendalam; kitab tamat Unit 1–44.",
+  "mode_key": "pkt-myshlenie-i-rech-mode",
+  "nav_label": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)",
+  "number": 19,
+  "original_language": {
+    "code": "ru",
+    "label": "Teks Rusia"
+  },
+  "page_slug": "myshlenie-i-rech-unit-19",
+  "paragraphs": [
+    {
+      "english": "Как показывают исследования, на которых мы не станем здесь останавливаться, все высшие психические функции объединяет тот общий признак, что они являются опосредствованными процессами, т.е. что они включают в свою структуру как центральную и основную часть всего процесса в целом употребление знака как основного средства направления и овладения психическими процессами.",
+      "id": "VYG-19.01",
+      "indonesian": "Sebagaimana ditunjukkan penelitian-penelitian yang tidak akan kami berhenti padanya di sini, semua fungsi psikis yang lebih tinggi disatukan ciri umum bahwa mereka adalah proses-proses yang diperantarai, yaitu bahwa mereka mencakup dalam strukturnya sebagai bagian sentral dan pokok seluruh proses secara keseluruhan penggunaan tanda sebagai sarana pokok pengarahan dan penguasaan proses psikis.",
+      "russian": "Как показывают исследования, на которых мы не станем здесь останавливаться, все высшие психические функции объединяет тот общий признак, что они являются опосредствованными процессами, т.е. что они включают в свою структуру как центральную и основную часть всего процесса в целом употребление знака как основного средства направления и овладения психическими процессами.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В интересующей нас проблеме образования понятий таким знаком является слово, выступающее в роли средства образования понятий и являющееся позже его символом.",
+      "id": "VYG-19.02",
+      "indonesian": "Dalam masalah pembentukan konsep yang menarik perhatian kita tanda semacam itu ialah kata, yang tampil dalam peran sarana pembentukan konsep dan yang kemudian menjadi simbolnya.",
+      "russian": "В интересующей нас проблеме образования понятий таким знаком является слово, выступающее в роли средства образования понятий и являющееся позже его символом.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Только изучение функционального употребления слова и его развития, его многообразных, качественно различных на каждой возрастной ступени, но генетически связанных друг с другом форм применения может послужить ключом к изучению образования понятий.",
+      "id": "VYG-19.03",
+      "indonesian": "Hanya mempelajari penggunaan fungsional kata dan perkembangannya, bentuk-bentuk penerapannya yang beraneka, yang secara kualitatif berbeda pada setiap anak tangga usia, tetapi berkaitan secara genetis satu sama lain, dapat berfungsi sebagai kunci untuk mempelajari pembentukan konsep.",
+      "russian": "Только изучение функционального употребления слова и его развития, его многообразных, качественно различных на каждой возрастной ступени, но генетически связанных друг с другом форм применения может послужить ключом к изучению образования понятий.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Главнейшим недостатком методики Аха является то обстоятельство, что с ее помощью мы выясняем не генетический процесс образования понятий, но только констатируем наличие или отсутствие этого процесса. Самая организация опыта предполагает, что средства, с помощью которых образуется понятие, т.е. экспериментальные слова, играющие роль знаков, даны с самого начала, они являются постоянной величиной, не изменяющейся в течение всего опыта, больше того, способ их применения наперед предусмотрен в инструкции. Слова не выступают с самого начала в роли знаков, они принципиально ничем не отличаются от другого ряда стимулов, выступающих в опыте, от предметов, с которыми они связываются. В критических, полемических целях, стремясь доказать, что одной ассоциативной связи между словами и предметами недостаточно для возникновения значения, что значение слова или понятие не равно ассоциативной связи между звуковым комплексом и рядом объектов, Ах сохраняет всецело традиционный ход всего процесса образования понятий, подчиненный известной схеме, которую можно выразить словами: снизу вверх, от отдельных конкретных предметов к немногим охватывающим их понятиям.",
+      "id": "VYG-19.04",
+      "indonesian": "Kekurangan utama metodika Ach ialah keadaan bahwa dengan bantuannya kita tidak menjelaskan proses genetis pembentukan konsep, melainkan hanya menetapkan ada atau tidak adanya proses ini. Organisasi percobaan itu sendiri mengandaikan bahwa sarana yang dengan bantuannya konsep terbentuk, yaitu kata-kata eksperimental yang memainkan peran tanda, diberikan sejak awal; mereka adalah besaran tetap, yang tidak berubah selama seluruh percobaan; lebih dari itu, cara penerapannya sudah diramalkan sebelumnya dalam instruksi. Kata-kata tidak tampil sejak awal dalam peran tanda; mereka secara prinsipil tidak berbeda sama sekali dari deretan rangsangan lain yang tampil dalam percobaan, dari benda-benda yang dengannya mereka dikaitkan. Untuk tujuan kritis, polemis, sambil berusaha membuktikan bahwa kaitan asosiatif saja antara kata dan benda tidak cukup untuk timbulnya arti, bahwa arti kata atau konsep tidak sama dengan kaitan asosiatif antara kompleks bunyi dan serangkaian objek, Ach mempertahankan sepenuhnya jalan tradisional seluruh proses pembentukan konsep, yang tunduk pada skema tertentu yang dapat diungkapkan dengan kata-kata: dari bawah ke atas, dari benda-benda konkret tersendiri kepada sedikit konsep yang mencakup mereka.",
+      "russian": "Главнейшим недостатком методики Аха является то обстоятельство, что с ее помощью мы выясняем не генетический процесс образования понятий, но только констатируем наличие или отсутствие этого процесса. Самая организация опыта предполагает, что средства, с помощью которых образуется понятие, т.е. экспериментальные слова, играющие роль знаков, даны с самого начала, они являются постоянной величиной, не изменяющейся в течение всего опыта, больше того, способ их применения наперед предусмотрен в инструкции. Слова не выступают с самого начала в роли знаков, они принципиально ничем не отличаются от другого ряда стимулов, выступающих в опыте, от предметов, с которыми они связываются. В критических, полемических целях, стремясь доказать, что одной ассоциативной связи между словами и предметами недостаточно для возникновения значения, что значение слова или понятие не равно ассоциативной связи между звуковым комплексом и рядом объектов, Ах сохраняет всецело традиционный ход всего процесса образования понятий, подчиненный известной схеме, которую можно выразить словами: снизу вверх, от отдельных конкретных предметов к немногим охватывающим их понятиям.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Но, как устанавливает и сам Ах, такой ход эксперимента находится в резком противоречии с действительным процессом образования понятий и, как мы увидим ниже, отнюдь не строится на основе ряда ассоциативных цепей. Он, употребляя ставшие уже известными слова Фогеля, не сводится к подниманию вверх по пирамиде понятий, к переходу от конкретного ко все более и более абстрактному.",
+      "id": "VYG-19.05",
+      "indonesian": "Tetapi, sebagaimana ditetapkan Ach sendiri juga, jalan eksperimen semacam itu berada dalam pertentangan tajam dengan proses sesungguhnya pembentukan konsep dan, sebagaimana akan kita lihat di bawah, sama sekali tidak dibangun atas dasar serangkaian rantai asosiatif. Ia, dengan menggunakan kata-kata Vogel yang sudah menjadi terkenal, tidak tereduksi kepada naik ke atas mengikuti piramida konsep, kepada peralihan dari yang konkret kepada yang makin dan makin abstrak.",
+      "russian": "Но, как устанавливает и сам Ах, такой ход эксперимента находится в резком противоречии с действительным процессом образования понятий и, как мы увидим ниже, отнюдь не строится на основе ряда ассоциативных цепей. Он, употребляя ставшие уже известными слова Фогеля, не сводится к подниманию вверх по пирамиде понятий, к переходу от конкретного ко все более и более абстрактному.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В этом и заключается один из основных результатов, к которым привели исследования Аха и Римата, разоблачившие неправильность ассоциативной точки зрения на процесс образования понятия, указавшие на продуктивный, творческий характер понятия, выяснившие существенную роль функционального момента в возникновении понятия, подчеркнувшие тот факт, что только при возникновении известной потребности, надобности в понятии, только в процессе какой-то осмысленной целесообразной деятельности, направленной на достижение известной цели или решение определенной задачи, может возникнуть и оформиться понятие.",
+      "id": "VYG-19.06",
+      "indonesian": "Di sinilah terletak salah satu hasil pokok yang kepadanya penelitian Ach dan Rimat membawa, yang membuka ketidakbenaran sudut pandang asosiatif atas proses pembentukan konsep, yang menunjukkan sifat produktif, kreatif konsep, yang menjelaskan peran penting momen fungsional dalam timbulnya konsep, yang menekankan fakta bahwa hanya ketika timbul kebutuhan tertentu, keperluan akan konsep, hanya dalam proses kegiatan bertujuan yang bermakna tertentu, yang diarahkan kepada pencapaian tujuan tertentu atau pemecahan tugas tertentu, konsep dapat timbul dan terbentuk.",
+      "russian": "В этом и заключается один из основных результатов, к которым привели исследования Аха и Римата, разоблачившие неправильность ассоциативной точки зрения на процесс образования понятия, указавшие на продуктивный, творческий характер понятия, выяснившие существенную роль функционального момента в возникновении понятия, подчеркнувшие тот факт, что только при возникновении известной потребности, надобности в понятии, только в процессе какой-то осмысленной целесообразной деятельности, направленной на достижение известной цели или решение определенной задачи, может возникнуть и оформиться понятие.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Эти исследования, покончившие раз и навсегда с механистическим представлением об образовании понятий, тем не менее не раскрыли действительной генетической, функциональной и структурной природы этого процесса и сбились на путь чисто телеологического объяснения высших функций, сводящегося по существу к утверждению, что цель сама создает соответствующую и целесообразную деятельность с помощью детерминирующих тенденций, что задача сама заключает в себе свое решение.",
+      "id": "VYG-19.07",
+      "indonesian": "Penelitian-penelitian ini, yang mengakhiri sekali untuk selamanya gambaran mekanistis tentang pembentukan konsep, namun demikian tidak membuka sifat genetis, fungsional, dan struktural sesungguhnya proses ini dan tersesat ke jalan penjelasan murni teleologis fungsi-fungsi yang lebih tinggi, yang pada hakikatnya tereduksi kepada pernyataan bahwa tujuan itu sendiri menciptakan kegiatan yang bersesuaian dan bertujuan dengan bantuan kecenderungan yang menentukan, bahwa tugas itu sendiri mengandung dalam dirinya pemecahannya.",
+      "russian": "Эти исследования, покончившие раз и навсегда с механистическим представлением об образовании понятий, тем не менее не раскрыли действительной генетической, функциональной и структурной природы этого процесса и сбились на путь чисто телеологического объяснения высших функций, сводящегося по существу к утверждению, что цель сама создает соответствующую и целесообразную деятельность с помощью детерминирующих тенденций, что задача сама заключает в себе свое решение.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Помимо общей философской и методологической несостоятельности этого взгляда, мы говорили уже, что и в чисто фактическом отношении такого рода объяснение приводит к неразрешимым противоречиям, к невозможности объяснить, почему при функциональном тождестве задач или целей формы мышления, с помощью которых ребенок разрешает эти задачи, глубоко отличны друг от друга на каждой возрастной ступени.",
+      "id": "VYG-19.08",
+      "indonesian": "Selain ketidaklayakan filosofis dan metodologis umum pandangan ini, kami sudah mengatakan bahwa dalam hal murni faktual pun penjelasan semacam ini membawa kepada pertentangan yang tidak terpecahkan, kepada kemustahilan menjelaskan mengapa dengan kesamaan fungsional tugas atau tujuan bentuk-bentuk berpikir yang dengan bantuannya anak memecahkan tugas-tugas ini berbeda dalam satu sama lain pada setiap anak tangga usia.",
+      "russian": "Помимо общей философской и методологической несостоятельности этого взгляда, мы говорили уже, что и в чисто фактическом отношении такого рода объяснение приводит к неразрешимым противоречиям, к невозможности объяснить, почему при функциональном тождестве задач или целей формы мышления, с помощью которых ребенок разрешает эти задачи, глубоко отличны друг от друга на каждой возрастной ступени.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "С этой точки зрения вообще является непонятным тот факт, что формы мышления развиваются. Поэтому исследования Аха и Римата, открывшие, несомненно, новую эпоху в изучении понятий, тем не менее оставили совершенно открытой проблему с точки зрения ее каузально-динамического объяснения, и экспериментальному исследованию предстояло изучить процесс образования понятий в его развитии, в его каузально-динамической обусловленности.",
+      "id": "VYG-19.09",
+      "indonesian": "Dari sudut pandang ini pada umumnya tidak dapat dipahami fakta bahwa bentuk-bentuk berpikir berkembang. Karena itu penelitian Ach dan Rimat, yang membuka, tidak diragukan, zaman baru dalam mempelajari konsep, namun demikian meninggalkan sama sekali terbuka masalah dari sudut pandang penjelasan kausal-dinamisnya, dan penelitian eksperimental harus mempelajari proses pembentukan konsep dalam perkembangannya, dalam keterentuan kausal-dinamisnya.",
+      "russian": "С этой точки зрения вообще является непонятным тот факт, что формы мышления развиваются. Поэтому исследования Аха и Римата, открывшие, несомненно, новую эпоху в изучении понятий, тем не менее оставили совершенно открытой проблему с точки зрения ее каузально-динамического объяснения, и экспериментальному исследованию предстояло изучить процесс образования понятий в его развитии, в его каузально-динамической обусловленности.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "II",
+      "id": "VYG-19.10",
+      "indonesian": "II",
+      "russian": "II",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В разрешении этой задачи мы опирались на специальную методику экспериментального исследования, которую мы могли бы обозначить как функциональную методику двойной стимуляции. Сущность этой методики заключается в том, что она исследует развитие и деятельность высших психологических функций с помощью двух рядов стимулов, из которых каждый выполняет различную роль по отношению к поведению испытуемого. Один ряд стимулов выполняет функцию объекта, на который направлена деятельность испытуемого, а другой — функцию знаков, с помощью которых эта деятельность организуется.",
+      "id": "VYG-19.11",
+      "indonesian": "Dalam memecahkan tugas ini kami bersandar pada metodika khusus penelitian eksperimental yang dapat kami tandai sebagai metodika fungsional stimulasi ganda. Hakikat metodika ini terletak pada kenyataan bahwa ia meneliti perkembangan dan kegiatan fungsi psikologis yang lebih tinggi dengan bantuan dua deretan rangsangan, yang masing-masing menjalankan peran berbeda berkenaan dengan perilaku subjek yang diuji. Satu deretan rangsangan menjalankan fungsi objek yang kepadanya kegiatan subjek yang diuji diarahkan, dan deretan lain fungsi tanda yang dengan bantuannya kegiatan ini diorganisasikan.",
+      "russian": "В разрешении этой задачи мы опирались на специальную методику экспериментального исследования, которую мы могли бы обозначить как функциональную методику двойной стимуляции. Сущность этой методики заключается в том, что она исследует развитие и деятельность высших психологических функций с помощью двух рядов стимулов, из которых каждый выполняет различную роль по отношению к поведению испытуемого. Один ряд стимулов выполняет функцию объекта, на который направлена деятельность испытуемого, а другой — функцию знаков, с помощью которых эта деятельность организуется.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Мы не станем описывать сейчас в подробностях применение этой методики к исследованию процесса образования понятий, так как она была разработана нашим сотрудником Л. С. Сахаровым. Мы ограничимся только общими указаниями относительно основных моментов, которые могут иметь принципиальное значение в связи со сказанным выше. В связи с тем, что перед данным исследованием стояла задача раскрыть роль слова и характер его функционального употребления в процессе образования понятия, весь эксперимент строился в известном смысле противоположным образом по сравнению с экспериментом Аха. У Аха начало опыта образует период заучивания, когда испытуемый, не получивший еще никакой задачи от экспериментатора, но получивший все необходимые для решения задачи средства (слова), заучивает, поднимая и разглядывая каждый предмет, названия выставленных перед ним объектов. Таким образом, задача не дана с самого начала, она вводится впоследствии, образуя повторный момент во всем течении эксперимента. Средства (слова), напротив, даны с самого начала, но даны в прямой ассоциативной связи со стимулами-объектами.",
+      "id": "VYG-19.12",
+      "indonesian": "Kami tidak akan menggambarkan sekarang secara terperinci penerapan metodika ini kepada penelitian proses pembentukan konsep, karena ia dikembangkan oleh rekan kerja kami L. S. Sakharov. Kami akan membatasi diri hanya pada petunjuk umum mengenai momen-momen pokok yang dapat mempunyai arti prinsipil berkaitan dengan apa yang dikatakan di atas. Berkaitan dengan kenyataan bahwa di hadapan penelitian ini berdiri tugas membuka peran kata dan sifat penggunaan fungsionalnya dalam proses pembentukan konsep, seluruh eksperimen dibangun dalam arti tertentu dengan cara berlawanan dibandingkan dengan eksperimen Ach. Pada Ach awal percobaan membentuk periode penghafalan, ketika subjek yang diuji, yang belum menerima tugas apa pun dari eksperimenter, tetapi sudah menerima semua sarana yang perlu untuk memecahkan tugas (kata-kata), menghafal, sambil mengangkat dan meneliti setiap benda, nama-nama objek yang diletakkan di hadapannya. Dengan demikian, tugas tidak diberikan sejak awal; ia dimasukkan kemudian, membentuk momen kedua dalam seluruh jalannya eksperimen. Sarana (kata-kata), sebaliknya, diberikan sejak awal, tetapi diberikan dalam kaitan asosiatif langsung dengan rangsangan-objek.",
+      "russian": "Мы не станем описывать сейчас в подробностях применение этой методики к исследованию процесса образования понятий, так как она была разработана нашим сотрудником Л. С. Сахаровым. Мы ограничимся только общими указаниями относительно основных моментов, которые могут иметь принципиальное значение в связи со сказанным выше. В связи с тем, что перед данным исследованием стояла задача раскрыть роль слова и характер его функционального употребления в процессе образования понятия, весь эксперимент строился в известном смысле противоположным образом по сравнению с экспериментом Аха. У Аха начало опыта образует период заучивания, когда испытуемый, не получивший еще никакой задачи от экспериментатора, но получивший все необходимые для решения задачи средства (слова), заучивает, поднимая и разглядывая каждый предмет, названия выставленных перед ним объектов. Таким образом, задача не дана с самого начала, она вводится впоследствии, образуя повторный момент во всем течении эксперимента. Средства (слова), напротив, даны с самого начала, но даны в прямой ассоциативной связи со стимулами-объектами.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В методике двойной стимуляции оба эти момента разрешены как раз обратным образом. Задача развернута полностью с первого же момента опыта перед испытуемым и остается в продолжение каждого этапа опыта одной и той же. Поступая так, мы исходили из того соображения, что постановка задачи, возникновение цели является необходимой предпосылкой для формирования процесса в целом, но средства вводятся постепенно, с каждой новой попыткой испытуемого решить задачу при недостаточности прежде данных слов. Период заучивания отсутствует вовсе. Превращая, таким образом, средства решения задачи, т.е. стимулы-знаки, или слова, в переменную величину, а задачу сделав постоянной величиной, мы получили возможность исследовать, как испытуемый применяет знаки в качестве средств направления своих интеллектуальных операций и как в зависимости от способа употребления слова, от его функционального применения протекает и развивается процесс образования понятия в целом.",
+      "id": "VYG-19.13",
+      "indonesian": "Dalam metodika stimulasi ganda kedua momen ini dipecahkan justru dengan cara terbalik. Tugas dibentangkan sepenuhnya sejak momen pertama percobaan di hadapan subjek yang diuji dan tetap selama setiap tahap percobaan sama. Dengan bertindak demikian, kami berangkat dari pertimbangan bahwa peletakan tugas, timbulnya tujuan, adalah prasyarat yang perlu untuk pembentukan proses secara keseluruhan, tetapi sarana dimasukkan berangsur, dengan setiap upaya baru subjek yang diuji memecahkan tugas ketika kata-kata yang diberikan sebelumnya tidak cukup. Periode penghafalan sama sekali tidak ada. Dengan mengubah, dengan demikian, sarana pemecahan tugas, yaitu rangsangan-tanda, atau kata, menjadi besaran yang berubah, dan menjadikan tugas besaran yang tetap, kami memperoleh kemungkinan meneliti bagaimana subjek yang diuji menerapkan tanda sebagai sarana pengarahan operasi intelektualnya dan bagaimana bergantung pada cara penggunaan kata, pada penerapan fungsionalnya, berjalan dan berkembang proses pembentukan konsep secara keseluruhan.",
+      "russian": "В методике двойной стимуляции оба эти момента разрешены как раз обратным образом. Задача развернута полностью с первого же момента опыта перед испытуемым и остается в продолжение каждого этапа опыта одной и той же. Поступая так, мы исходили из того соображения, что постановка задачи, возникновение цели является необходимой предпосылкой для формирования процесса в целом, но средства вводятся постепенно, с каждой новой попыткой испытуемого решить задачу при недостаточности прежде данных слов. Период заучивания отсутствует вовсе. Превращая, таким образом, средства решения задачи, т.е. стимулы-знаки, или слова, в переменную величину, а задачу сделав постоянной величиной, мы получили возможность исследовать, как испытуемый применяет знаки в качестве средств направления своих интеллектуальных операций и как в зависимости от способа употребления слова, от его функционального применения протекает и развивается процесс образования понятия в целом.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Чрезвычайно существенным и принципиально важным во всем исследовании представляется момент, о котором подробно нам придется говорить ниже и который состоит в том, что при такой организации эксперимента пирамида понятий оказывается опрокинутой на голову. Ход решения задачи в эксперименте соответствует реальному образованию понятий, который, как мы увидим, не строится механически, суммарно, подобно коллективной фотографии Ф. Гальтона, путем постепенного перехода от конкретного к абстрактному, но для которого движение сверху вниз, от общего к частному, от вершины пирамиды к ее основанию является столь же характерным, как и обратный процесс восхождения к вершинам абстрактного мышления.",
+      "id": "VYG-19.14",
+      "indonesian": "Sangat penting dan prinsipil dalam seluruh penelitian tampak momen yang tentangnya kami harus berbicara terperinci di bawah dan yang terletak pada kenyataan bahwa dengan organisasi eksperimen semacam itu piramida konsep ternyata terjungkir ke kepala. Jalan pemecahan tugas dalam eksperimen bersesuaian dengan pembentukan konsep nyata, yang, sebagaimana akan kita lihat, tidak dibangun secara mekanis, sumatif, seperti fotografi kolektif F. Galton, dengan jalan peralihan berangsur dari yang konkret kepada yang abstrak, melainkan yang baginya gerakan dari atas ke bawah, dari yang umum kepada yang khusus, dari puncak piramida kepada dasarnya, sama khasnya seperti proses terbalik pendakian kepada puncak-puncak berpikir abstrak.",
+      "russian": "Чрезвычайно существенным и принципиально важным во всем исследовании представляется момент, о котором подробно нам придется говорить ниже и который состоит в том, что при такой организации эксперимента пирамида понятий оказывается опрокинутой на голову. Ход решения задачи в эксперименте соответствует реальному образованию понятий, который, как мы увидим, не строится механически, суммарно, подобно коллективной фотографии Ф. Гальтона, путем постепенного перехода от конкретного к абстрактному, но для которого движение сверху вниз, от общего к частному, от вершины пирамиды к ее основанию является столь же характерным, как и обратный процесс восхождения к вершинам абстрактного мышления.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Наконец, существенно важным является функциональный момент, о котором говорил Ах: понятие взято не в его статическом и изолированном виде, а в живых процессах мышления, решения задачи, так что все исследование в целом распадается на ряд отдельных этапов, из которых каждый включает в себя понятие в действии, в том или ином его функциональном применении в процессах мышления. Вначале следует процесс выработки понятия, затем процесс перенесения выработанного понятия на новые объекты, затем пользование понятием в процессе свободного ассоциирования, наконец, применение понятия в образовании суждений и определение вновь выработанных понятий.",
+      "id": "VYG-19.15",
+      "indonesian": "Akhirnya, penting secara hakiki adalah momen fungsional yang dibicarakan Ach: konsep diambil bukan dalam bentuk statis dan terisolasinya, melainkan dalam proses-proses hidup berpikir, pemecahan tugas, sehingga seluruh penelitian secara keseluruhan terpecah menjadi serangkaian tahap tersendiri, yang masing-masing mencakup dalam dirinya konsep dalam tindakan, dalam penerapan fungsionalnya tertentu dalam proses berpikir. Mula-mula menyusul proses pengembangan konsep, kemudian proses pemindahan konsep yang dikembangkan kepada objek baru, kemudian penggunaan konsep dalam proses pengasosiasian bebas, akhirnya penerapan konsep dalam pembentukan penilaian dan pendefinisian konsep yang baru dikembangkan.",
+      "russian": "Наконец, существенно важным является функциональный момент, о котором говорил Ах: понятие взято не в его статическом и изолированном виде, а в живых процессах мышления, решения задачи, так что все исследование в целом распадается на ряд отдельных этапов, из которых каждый включает в себя понятие в действии, в том или ином его функциональном применении в процессах мышления. Вначале следует процесс выработки понятия, затем процесс перенесения выработанного понятия на новые объекты, затем пользование понятием в процессе свободного ассоциирования, наконец, применение понятия в образовании суждений и определение вновь выработанных понятий.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Весь процесс эксперимента протекал следующим образом: перед испытуемым на особой доске, разделенной на отдельные поля, выставлялись в пестром распорядке ряды фигур различного цвета, формы, высоты и размеров. Все эти фигуры изображены на рис. 1 в схематическом виде. Перед испытуемым открывается одна из этих фигур, на оборотной стороне которой испытуемый прочитывает бессмысленное слово.",
+      "id": "VYG-19.16",
+      "indonesian": "Seluruh proses eksperimen berjalan sebagai berikut: di hadapan subjek yang diuji pada papan khusus, yang terbagi menjadi bidang-bidang tersendiri, diletakkan dalam susunan yang beraneka deretan figur dengan warna, bentuk, tinggi, dan ukuran yang berbeda. Semua figur ini digambarkan pada gambar 1 dalam bentuk skematis. Di hadapan subjek yang diuji dibuka salah satu figur ini, yang pada sisi sebaliknya subjek yang diuji membaca kata yang tanpa arti.",
+      "russian": "Весь процесс эксперимента протекал следующим образом: перед испытуемым на особой доске, разделенной на отдельные поля, выставлялись в пестром распорядке ряды фигур различного цвета, формы, высоты и размеров. Все эти фигуры изображены на рис. 1 в схематическом виде. Перед испытуемым открывается одна из этих фигур, на оборотной стороне которой испытуемый прочитывает бессмысленное слово.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Испытуемому предлагается выставить на следующее поле доски все фигуры, на которых, по его предположению, написано то же самое слово. После каждой попытки испытуемого решить задачу экспериментатор, проверяя его, раскрывает новую фигуру, которая носит или тождественное название с уже открытой прежде, будучи отличной от нее в ряде признаков и сходной в ряде других, или обозначена другим знаком, снова походя на прежде открытую фигуру в одних отношениях и отличаясь от нее в других.",
+      "id": "VYG-19.17",
+      "indonesian": "Kepada subjek yang diuji diusulkan meletakkan pada bidang papan berikutnya semua figur yang padanya, menurut dugaannya, tertulis kata yang sama. Sesudah setiap upaya subjek yang diuji memecahkan tugas, eksperimenter, sambil memeriksanya, membuka figur baru, yang membawa entah nama yang identik dengan yang sudah dibuka sebelumnya, sambil berbeda darinya dalam serangkaian tanda dan mirip dalam serangkaian tanda lain, atau ditandai tanda lain, lagi menyerupai figur yang dibuka sebelumnya dalam hal-hal tertentu dan berbeda darinya dalam hal-hal lain.",
+      "russian": "Испытуемому предлагается выставить на следующее поле доски все фигуры, на которых, по его предположению, написано то же самое слово. После каждой попытки испытуемого решить задачу экспериментатор, проверяя его, раскрывает новую фигуру, которая носит или тождественное название с уже открытой прежде, будучи отличной от нее в ряде признаков и сходной в ряде других, или обозначена другим знаком, снова походя на прежде открытую фигуру в одних отношениях и отличаясь от нее в других.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Таким образом, после каждой новой попытки увеличивается количество раскрытых фигур, а вместе с тем и количество означающих их знаков, и экспериментатор приобретает возможность следить, как в зависимости от этого основного фактора изменяется характер решения задачи, остающейся на всех этапах опыта одной и той же. Одно и то же слово помещено на фигурах, относящихся к одному общему экспериментальному понятию, обозначаемому данным словом.",
+      "id": "VYG-19.18",
+      "indonesian": "Dengan demikian, sesudah setiap upaya baru bertambah jumlah figur yang dibuka, dan bersama dengan itu juga jumlah tanda yang menandainya, dan eksperimenter memperoleh kemungkinan mengikuti bagaimana bergantung pada faktor pokok ini berubah sifat pemecahan tugas, yang tetap sama pada semua tahap percobaan. Kata yang sama diletakkan pada figur-figur yang termasuk kepada satu konsep eksperimental umum yang ditandai kata tertentu itu.",
+      "russian": "Таким образом, после каждой новой попытки увеличивается количество раскрытых фигур, а вместе с тем и количество означающих их знаков, и экспериментатор приобретает возможность следить, как в зависимости от этого основного фактора изменяется характер решения задачи, остающейся на всех этапах опыта одной и той же. Одно и то же слово помещено на фигурах, относящихся к одному общему экспериментальному понятию, обозначаемому данным словом.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Рис. 1. Исследование образования понятий. Методика Л. С. Сахарова",
+      "id": "VYG-19.19",
+      "indonesian": "Gambar 1. Penelitian pembentukan konsep. Metodika L. S. Sakharov",
+      "russian": "Рис. 1. Исследование образования понятий. Методика Л. С. Сахарова",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "III",
+      "id": "VYG-19.20",
+      "indonesian": "III",
+      "russian": "III",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В нашей лаборатории Л.С.Сахаровым был начат, а нами - в сотрудничестве с Ю.В.Котеловой и Е.И.Пашковской продолжен и закончен ряд исследований процесса образования понятий. Эти исследования охватывают в общей сложности больше 300 лиц - детей, подростков и взрослых, а также лиц, страдающих патологическими нарушениями интеллектуальной и речевой деятельности.",
+      "id": "VYG-19.21",
+      "indonesian": "Di laboratorium kami oleh L. S. Sakharov dimulai, dan oleh kami — dalam kerja sama dengan Yu. V. Kotelova dan E. I. Pashkovskaya — dilanjutkan dan diselesaikan serangkaian penelitian proses pembentukan konsep. Penelitian-penelitian ini mencakup secara keseluruhan lebih dari 300 orang — anak, remaja, dan orang dewasa, dan juga orang yang menderita gangguan patologis kegiatan intelektual dan tuturan.",
+      "russian": "В нашей лаборатории Л.С.Сахаровым был начат, а нами - в сотрудничестве с Ю.В.Котеловой и Е.И.Пашковской продолжен и закончен ряд исследований процесса образования понятий. Эти исследования охватывают в общей сложности больше 300 лиц - детей, подростков и взрослых, а также лиц, страдающих патологическими нарушениями интеллектуальной и речевой деятельности.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Основной вывод, к которому приводят нас исследования, имеет непосредственное отношение к интересующей нас сейчас теме. Прослеживая генетический ход образования понятий на различных возрастных ступенях, сравнивая и оценивая этот процесс, протекающий в одинаковых условиях у ребенка, подростка и взрослого, мы имели возможность выяснить на основании экспериментального исследования основные закономерности, управляющие развитием этого процесса.",
+      "id": "VYG-19.22",
+      "indonesian": "Kesimpulan pokok yang kepadanya penelitian-penelitian membawa kita mempunyai hubungan langsung dengan tema yang menarik perhatian kita sekarang. Dengan menelusuri jalan genetis pembentukan konsep pada anak tangga usia yang berbeda, membandingkan dan menilai proses ini, yang berjalan dalam kondisi yang sama pada anak, remaja, dan orang dewasa, kami mempunyai kesempatan menjelaskan atas dasar penelitian eksperimental keteraturan-keteraturan pokok yang menguasai perkembangan proses ini.",
+      "russian": "Основной вывод, к которому приводят нас исследования, имеет непосредственное отношение к интересующей нас сейчас теме. Прослеживая генетический ход образования понятий на различных возрастных ступенях, сравнивая и оценивая этот процесс, протекающий в одинаковых условиях у ребенка, подростка и взрослого, мы имели возможность выяснить на основании экспериментального исследования основные закономерности, управляющие развитием этого процесса.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Основной вывод нашего исследования в генетическом разрезе может быть формулирован в виде общего закона, гласящего, что развитие процессов, приводящих впоследствии к образованию понятий, уходит своими корнями глубоко в детство, но только в переходном возрасте вызревают, складываются и развиваются те интеллектуальные функции, которые в своеобразном сочетании образуют психологическую основу процесса образования понятий. Только при превращении ребенка в подростка становится возможным решительный переход в область мышления в понятиях.",
+      "id": "VYG-19.23",
+      "indonesian": "Kesimpulan pokok penelitian kami dalam potongan genetis dapat dirumuskan dalam bentuk hukum umum, yang berbunyi bahwa perkembangan proses-proses yang kemudian membawa kepada pembentukan konsep berakar dalam ke masa kanak-kanak, tetapi hanya pada usia peralihan matang, terbentuk, dan berkembang fungsi-fungsi intelektual yang dalam gabungan khas membentuk dasar psikologis proses pembentukan konsep. Hanya dengan berubahnya anak menjadi remaja peralihan yang menentukan ke daerah berpikir dalam konsep menjadi mungkin.",
+      "russian": "Основной вывод нашего исследования в генетическом разрезе может быть формулирован в виде общего закона, гласящего, что развитие процессов, приводящих впоследствии к образованию понятий, уходит своими корнями глубоко в детство, но только в переходном возрасте вызревают, складываются и развиваются те интеллектуальные функции, которые в своеобразном сочетании образуют психологическую основу процесса образования понятий. Только при превращении ребенка в подростка становится возможным решительный переход в область мышления в понятиях.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "До этого возраста мы имеем своеобразные интеллектуальные образования, которые по внешнему виду являются сходными с истинным понятием и которые вследствие этого внешнего сходства при поверхностном исследовании могут быть приняты за симптомы, указывающие на наличие подлинных понятий уже в очень раннем возрасте. Эти интеллектуальные образования являются действительно эквивалентными в функциональном отношении вызревающим значительно позже настоящим понятиям.",
+      "id": "VYG-19.24",
+      "indonesian": "Sampai usia ini kita mempunyai bentukan intelektual khas, yang menurut penampilan lahiriah mirip dengan konsep sejati dan yang akibat kemiripan lahiriah ini dalam penelitian yang dangkal dapat dianggap gejala yang menunjukkan adanya konsep sejati sudah pada usia yang sangat dini. Bentukan intelektual ini sungguh ekuivalen dalam hal fungsional dengan konsep sesungguhnya yang matang jauh lebih terlambat.",
+      "russian": "До этого возраста мы имеем своеобразные интеллектуальные образования, которые по внешнему виду являются сходными с истинным понятием и которые вследствие этого внешнего сходства при поверхностном исследовании могут быть приняты за симптомы, указывающие на наличие подлинных понятий уже в очень раннем возрасте. Эти интеллектуальные образования являются действительно эквивалентными в функциональном отношении вызревающим значительно позже настоящим понятиям.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Это значит, что они выполняют сходную с понятиями функцию при решении сходных задач, но экспериментальный анализ показывает, что по своей психологической природе, по своему составу, по своему строению и по способу деятельности эти эквиваленты понятий так же точно относятся к этим последним, как зародыш относится к зрелому организму. Отождествлять то и другое - значит игнорировать длительный процесс развития, значит ставить знак равенства между его начальной и конечной стадией.",
+      "id": "VYG-19.25",
+      "indonesian": "Ini berarti bahwa mereka menjalankan fungsi yang mirip dengan konsep ketika memecahkan tugas yang mirip, tetapi analisis eksperimental menunjukkan bahwa menurut sifat psikologisnya, menurut susunannya, menurut bangunannya, dan menurut cara kegiatannya ekuivalen konsep ini sama tepatnya berhubungan dengan yang terakhir ini seperti janin berhubungan dengan organisme yang matang. Menyamakan yang satu dan yang lain berarti mengabaikan proses perkembangan yang lama, berarti meletakkan tanda sama dengan antara stadium awal dan akhirnya.",
+      "russian": "Это значит, что они выполняют сходную с понятиями функцию при решении сходных задач, но экспериментальный анализ показывает, что по своей психологической природе, по своему составу, по своему строению и по способу деятельности эти эквиваленты понятий так же точно относятся к этим последним, как зародыш относится к зрелому организму. Отождествлять то и другое - значит игнорировать длительный процесс развития, значит ставить знак равенства между его начальной и конечной стадией.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Не будет никаким преувеличением, если мы скажем, что отождествлять интеллектуальные операции, появляющиеся в переходном возрасте, с мышлением трехлетнего ребенка, как это делают многие психологи, столь же мало основательно, как отрицать, что второй школьный возраст является эпохой полового созревания на том только основании, что элементы будущей сексуальности, частичные составные части будущего влечения обнаруживают себя уже в грудном возрасте.",
+      "id": "VYG-19.26",
+      "indonesian": "Tidak akan menjadi pembesaran apa pun jika kita mengatakan bahwa menyamakan operasi intelektual yang muncul pada usia peralihan dengan berpikir anak berusia tiga tahun, sebagaimana dilakukan banyak psikolog, sama sedikit berdasarnya seperti menyangkal bahwa usia sekolah kedua adalah zaman kematangan seksual hanya atas dasar bahwa unsur-unsur seksualitas masa depan, bagian-bagian penyusun parsial dorongan masa depan, menampakkan diri sudah pada usia bayi.",
+      "russian": "Не будет никаким преувеличением, если мы скажем, что отождествлять интеллектуальные операции, появляющиеся в переходном возрасте, с мышлением трехлетнего ребенка, как это делают многие психологи, столь же мало основательно, как отрицать, что второй школьный возраст является эпохой полового созревания на том только основании, что элементы будущей сексуальности, частичные составные части будущего влечения обнаруживают себя уже в грудном возрасте.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В дальнейшем мы будем иметь возможность останавливаться более подробно на сравнении истинных понятий, возникающих в переходном возрасте, и эквивалентных им образований, встречаемых в области мышления дошкольника и школьника. Путем этого сравнения мы сумеем установить то действительно новое, что возникает в мышлении в переходном возрасте и что выдвигает образование понятий в центр психологических перемен, составляющих содержание кризиса созревания. Сейчас мы остановимся в самых общих чертах на выяснении психологической природы процесса образования понятий и на раскрытии того, почему только подросток приходит к овладению этим процессом.",
+      "id": "VYG-19.27",
+      "indonesian": "Selanjutnya kita akan mempunyai kesempatan berhenti lebih terperinci pada perbandingan konsep sejati yang timbul pada usia peralihan dan bentukan yang ekuivalen dengannya, yang dijumpai di daerah berpikir anak prasekolah dan anak sekolah. Dengan jalan perbandingan ini kita akan mampu menetapkan apa yang sungguh baru yang timbul dalam berpikir pada usia peralihan dan yang mengemukakan pembentukan konsep ke pusat perubahan psikologis yang merupakan isi krisis kematangan. Sekarang kita akan berhenti dalam garis-garis paling umum pada penjelasan sifat psikologis proses pembentukan konsep dan pada pembukaan mengapa hanya remaja sampai kepada penguasaan proses ini.",
+      "russian": "В дальнейшем мы будем иметь возможность останавливаться более подробно на сравнении истинных понятий, возникающих в переходном возрасте, и эквивалентных им образований, встречаемых в области мышления дошкольника и школьника. Путем этого сравнения мы сумеем установить то действительно новое, что возникает в мышлении в переходном возрасте и что выдвигает образование понятий в центр психологических перемен, составляющих содержание кризиса созревания. Сейчас мы остановимся в самых общих чертах на выяснении психологической природы процесса образования понятий и на раскрытии того, почему только подросток приходит к овладению этим процессом.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Экспериментальное исследование процесса образования понятий показало, что функциональное употребление слова или другого знака в качестве средства активного направления внимания, расчленения и выделения признаков, их абстрагирования и синтеза является основной и необходимой частью процесса в целом. Образование понятия или приобретение словом значения является результатом сложной активной деятельности (оперирование словом или знаком), в которой участвуют все основные интеллектуальные функции в своеобразном сочетании.",
+      "id": "VYG-19.28",
+      "indonesian": "Penelitian eksperimental proses pembentukan konsep menunjukkan bahwa penggunaan fungsional kata atau tanda lain sebagai sarana pengarahan aktif perhatian, penguraian dan pemisahan tanda-ciri, pengabstraksian dan sintesisnya, adalah bagian pokok dan perlu proses secara keseluruhan. Pembentukan konsep atau perolehan arti oleh kata adalah hasil kegiatan aktif yang rumit (pengoperasian kata atau tanda), yang di dalamnya ikut serta semua fungsi intelektual pokok dalam gabungan khas.",
+      "russian": "Экспериментальное исследование процесса образования понятий показало, что функциональное употребление слова или другого знака в качестве средства активного направления внимания, расчленения и выделения признаков, их абстрагирования и синтеза является основной и необходимой частью процесса в целом. Образование понятия или приобретение словом значения является результатом сложной активной деятельности (оперирование словом или знаком), в которой участвуют все основные интеллектуальные функции в своеобразном сочетании.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В таком виде мы могли бы формулировать основное положение, к которому приводит нас исследование. Оно показывает, что образование понятий является особым, своеобразным способом мышления и что ближайшим фактором, определяющий развитие этого нового способа мышления, является не ассоциация, как это полагают многие авторы, не внимание, как устанавливает Мюллер, не суждение и представление, взаимно сотрудничающие, как это вытекает из теории образования понятий К.Бюлера, не детерминирующая тенденция, как на то указывает Ах, - все эти моменты, все эти процессы участвуют в образовании понятий, но ни один из них не является определяющим и существенным моментом, который мог бы адекватно объяснить возникновение новой формы мышления, качественно своеобразной и несводимой к другим элементарным интеллектуальным операциям.",
+      "id": "VYG-19.29",
+      "indonesian": "Dalam bentuk semacam itu kita dapat merumuskan tesis pokok yang kepadanya penelitian membawa kita. Ia menunjukkan bahwa pembentukan konsep adalah cara berpikir khusus, khas, dan bahwa faktor terdekat yang menentukan perkembangan cara berpikir baru ini bukanlah asosiasi, sebagaimana dianggap banyak pengarang, bukan perhatian, sebagaimana ditetapkan Müller, bukan penilaian dan representasi yang saling bekerja sama, sebagaimana mengalir dari teori pembentukan konsep K. Bühler, bukan kecenderungan yang menentukan, sebagaimana ditunjukkan Ach — semua momen ini, semua proses ini ikut serta dalam pembentukan konsep, tetapi tidak satu pun di antaranya adalah momen yang menentukan dan penting yang dapat secara memadai menjelaskan timbulnya bentuk berpikir baru, yang secara kualitatif khas dan tidak tereduksi kepada operasi intelektual elementer lain.",
+      "russian": "В таком виде мы могли бы формулировать основное положение, к которому приводит нас исследование. Оно показывает, что образование понятий является особым, своеобразным способом мышления и что ближайшим фактором, определяющий развитие этого нового способа мышления, является не ассоциация, как это полагают многие авторы, не внимание, как устанавливает Мюллер, не суждение и представление, взаимно сотрудничающие, как это вытекает из теории образования понятий К.Бюлера, не детерминирующая тенденция, как на то указывает Ах, - все эти моменты, все эти процессы участвуют в образовании понятий, но ни один из них не является определяющим и существенным моментом, который мог бы адекватно объяснить возникновение новой формы мышления, качественно своеобразной и несводимой к другим элементарным интеллектуальным операциям.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Ни один из этих процессов не претерпевает в переходном возрасте сколько-нибудь заметного изменения, потому что, повторяем, ни одна из элементарных интеллектуальных функций не появляется впервые и не является действительно новым приобретением переходного возраста. В отношении элементарных функций совершенно справедливо приведенное выше мнение психологов, что в интеллекте подростка не проявляется ничего принципиально нового по сравнению с тем, что имеет место уже у ребенка, и что мы имеем продолжающееся равномерное развитие тех самых функций, которые определились и вызрели значительно раньше.",
+      "id": "VYG-19.30",
+      "indonesian": "Tidak satu pun proses ini mengalami pada usia peralihan perubahan yang sedikit pun nyata, karena, kami ulangi, tidak satu pun fungsi intelektual elementer muncul untuk pertama kali dan merupakan perolehan yang sungguh baru usia peralihan. Berkenaan dengan fungsi elementer sama sekali tepat pendapat para psikolog yang dikemukakan di atas, bahwa dalam intelek remaja tidak menampakkan diri apa pun yang secara prinsipil baru dibandingkan dengan apa yang sudah terjadi pada anak, dan bahwa kita mempunyai perkembangan merata yang berlanjut fungsi-fungsi yang sama yang sudah tertentu dan matang jauh lebih awal.",
+      "russian": "Ни один из этих процессов не претерпевает в переходном возрасте сколько-нибудь заметного изменения, потому что, повторяем, ни одна из элементарных интеллектуальных функций не появляется впервые и не является действительно новым приобретением переходного возраста. В отношении элементарных функций совершенно справедливо приведенное выше мнение психологов, что в интеллекте подростка не проявляется ничего принципиально нового по сравнению с тем, что имеет место уже у ребенка, и что мы имеем продолжающееся равномерное развитие тех самых функций, которые определились и вызрели значительно раньше.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Процесс образования понятий не сводим к ассоциациям, вниманию, представлению, суждению, детерминирующим тенденциям, хотя все эти функции являются непременными участниками того сложного синтеза, каким на деле является процесс образования понятий. Центральным для этого процесса, как показывает исследование, является функциональное употребление знака или слова в качестве средства, с помощью которого подросток подчиняет своей власти свои собственные психологические операции, с помощью которых он овладевает течением собственных психологических процессов и направляет их деятельность на разрешение стоящей перед ним задачи.",
+      "id": "VYG-19.31",
+      "indonesian": "Proses pembentukan konsep tidak tereduksi kepada asosiasi, perhatian, representasi, penilaian, kecenderungan yang menentukan, meskipun semua fungsi ini adalah peserta yang mutlak sintesis rumit yang sebenarnya merupakan proses pembentukan konsep. Sentral bagi proses ini, sebagaimana ditunjukkan penelitian, ialah penggunaan fungsional tanda atau kata sebagai sarana yang dengan bantuannya remaja menundukkan kepada kekuasaannya operasi psikologisnya sendiri, yang dengan bantuannya ia menguasai jalannya proses psikologisnya sendiri dan mengarahkan kegiatannya kepada pemecahan tugas yang dihadapinya.",
+      "russian": "Процесс образования понятий не сводим к ассоциациям, вниманию, представлению, суждению, детерминирующим тенденциям, хотя все эти функции являются непременными участниками того сложного синтеза, каким на деле является процесс образования понятий. Центральным для этого процесса, как показывает исследование, является функциональное употребление знака или слова в качестве средства, с помощью которого подросток подчиняет своей власти свои собственные психологические операции, с помощью которых он овладевает течением собственных психологических процессов и направляет их деятельность на разрешение стоящей перед ним задачи.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Все указываемые обычно элементарные психологические функции участвуют в процессе образования понятий, но они участвуют в совершенно ином виде в качестве процессов, не самостоятельно развивающихся сообразно логике собственных закономерностей, а процессов, опосредствованных с помощью знака или слова, процессов, направленных на решение известной задачи и приведенных в новое сочетание, новый синтез, внутри которого каждый из частичных процессов только и приобретает свое истинное функциональное значение.",
+      "id": "VYG-19.32",
+      "indonesian": "Semua fungsi psikologis elementer yang biasanya ditunjukkan ikut serta dalam proses pembentukan konsep, tetapi mereka ikut serta dalam bentuk yang sama sekali lain sebagai proses-proses yang tidak berkembang secara mandiri menurut logika keteraturannya sendiri, melainkan proses-proses yang diperantarai dengan bantuan tanda atau kata, proses-proses yang diarahkan kepada pemecahan tugas tertentu dan dibawa ke dalam gabungan baru, sintesis baru, yang di dalamnya setiap proses parsial baru memperoleh arti fungsional sejatinya.",
+      "russian": "Все указываемые обычно элементарные психологические функции участвуют в процессе образования понятий, но они участвуют в совершенно ином виде в качестве процессов, не самостоятельно развивающихся сообразно логике собственных закономерностей, а процессов, опосредствованных с помощью знака или слова, процессов, направленных на решение известной задачи и приведенных в новое сочетание, новый синтез, внутри которого каждый из частичных процессов только и приобретает свое истинное функциональное значение.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В применении к проблеме развития понятий это означает, что ни накопление ассоциаций, ни развитие объема и устойчивости внимания, ни накопление групп представлений, ни детерминирующие тенденции - ни один из этих процессов сам по себе, как бы далеко он ни зашел в своем развитии, не может привести к образованию понятий, а следовательно, ни один из этих процессов не может рассматриваться как генетический фактор, определяющий в основном и существенном развитие понятий. Понятие невозможно без слов, мышление в понятиях невозможно вне речевого мышления; новым, существенным, центральным моментом всего этого процесса, имеющим все основания рассматриваться как производящая причина созревания понятий, является специфическое употребление слова, функциональное применение знака в качестве средства образования понятий.",
+      "id": "VYG-19.33",
+      "indonesian": "Dalam penerapan kepada masalah perkembangan konsep hal ini berarti bahwa baik penumpukan asosiasi, maupun perkembangan volume dan kestabilan perhatian, maupun penumpukan kelompok representasi, maupun kecenderungan yang menentukan — tidak satu pun proses ini itu sendiri, betapa pun jauh ia melangkah dalam perkembangannya, dapat membawa kepada pembentukan konsep, dan karena itu tidak satu pun proses ini dapat dipandang sebagai faktor genetis yang menentukan pada pokok dan pentingnya perkembangan konsep. Konsep mustahil tanpa kata, berpikir dalam konsep mustahil di luar berpikir tuturan; momen baru, penting, sentral seluruh proses ini, yang mempunyai segala dasar dipandang sebagai sebab penghasil kematangan konsep, ialah penggunaan spesifik kata, penerapan fungsional tanda sebagai sarana pembentukan konsep.",
+      "russian": "В применении к проблеме развития понятий это означает, что ни накопление ассоциаций, ни развитие объема и устойчивости внимания, ни накопление групп представлений, ни детерминирующие тенденции - ни один из этих процессов сам по себе, как бы далеко он ни зашел в своем развитии, не может привести к образованию понятий, а следовательно, ни один из этих процессов не может рассматриваться как генетический фактор, определяющий в основном и существенном развитие понятий. Понятие невозможно без слов, мышление в понятиях невозможно вне речевого мышления; новым, существенным, центральным моментом всего этого процесса, имеющим все основания рассматриваться как производящая причина созревания понятий, является специфическое употребление слова, функциональное применение знака в качестве средства образования понятий.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Мы уже говорили, когда обсуждали выше методику наших исследований, что постановка задачи и возникновение потребности в образовании понятия не могут рассматриваться как причины этого процесса, ибо могут пустить в ход но не обеспечить осуществление процесса решения данной задачи. Ссылка на цель как на действующую силу, играющую решающую роль в процессе образования понятий, так же мало объясняет нам реальные каузально-динамические и генетические отношения и связи, составляющие основу этого сложного процесса, как объяснение полета пушечного ядра из конечной цели, в которую попадает это ядро.",
+      "id": "VYG-19.34",
+      "indonesian": "Kami sudah mengatakan, ketika membahas di atas metodika penelitian kami, bahwa peletakan tugas dan timbulnya kebutuhan akan pembentukan konsep tidak dapat dipandang sebagai sebab proses ini, sebab mereka dapat menjalankan tetapi tidak menjamin pelaksanaan proses pemecahan tugas tertentu. Rujukan kepada tujuan sebagai gaya yang bekerja, yang memainkan peran menentukan dalam proses pembentukan konsep, sama sedikitnya menjelaskan kepada kita hubungan dan kaitan kausal-dinamis dan genetis nyata yang merupakan dasar proses rumit ini, seperti penjelasan terbangnya peluru meriam dari tujuan akhir yang dikenai peluru ini.",
+      "russian": "Мы уже говорили, когда обсуждали выше методику наших исследований, что постановка задачи и возникновение потребности в образовании понятия не могут рассматриваться как причины этого процесса, ибо могут пустить в ход но не обеспечить осуществление процесса решения данной задачи. Ссылка на цель как на действующую силу, играющую решающую роль в процессе образования понятий, так же мало объясняет нам реальные каузально-динамические и генетические отношения и связи, составляющие основу этого сложного процесса, как объяснение полета пушечного ядра из конечной цели, в которую попадает это ядро.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Эта конечная цель, поскольку она учитывается наперед тем, кто наводит пушку, участвует, конечно, в общей совокупности моментов, определяющих реальную траекторию ядра. Так точно и характер задачи, цель, стоящая перед подростком и достигаемая им с помощью образования понятий, несомненно, является одним из функциональных моментов, без учета которых мы не сумеем полностью научно объяснить процесс образования понятия в целом. Именно с помощью выдвигаемых задач, с помощью возникающей и стимулируемой потребности, с помощью расставляемых перед подростком целей окружающая его социальная среда побуждает и вынуждает подростка сделать этот решительный шаг в развитии своего мышления.",
+      "id": "VYG-19.35",
+      "indonesian": "Tujuan akhir ini, sejauh ia diperhitungkan sebelumnya oleh orang yang mengarahkan meriam, ikut serta, tentu, dalam keseluruhan umum momen-momen yang menentukan lintasan nyata peluru. Sama tepatnya sifat tugas, tujuan yang dihadapi remaja dan dicapainya dengan bantuan pembentukan konsep, tidak diragukan adalah salah satu momen fungsional yang tanpa memperhitungkannya kita tidak akan mampu sepenuhnya secara ilmiah menjelaskan proses pembentukan konsep secara keseluruhan. Justru dengan bantuan tugas-tugas yang dikemukakan, dengan bantuan kebutuhan yang timbul dan dirangsang, dengan bantuan tujuan-tujuan yang diletakkan di hadapan remaja, lingkungan sosial di sekitarnya mendorong dan memaksa remaja membuat langkah menentukan ini dalam perkembangan berpikirnya.",
+      "russian": "Эта конечная цель, поскольку она учитывается наперед тем, кто наводит пушку, участвует, конечно, в общей совокупности моментов, определяющих реальную траекторию ядра. Так точно и характер задачи, цель, стоящая перед подростком и достигаемая им с помощью образования понятий, несомненно, является одним из функциональных моментов, без учета которых мы не сумеем полностью научно объяснить процесс образования понятия в целом. Именно с помощью выдвигаемых задач, с помощью возникающей и стимулируемой потребности, с помощью расставляемых перед подростком целей окружающая его социальная среда побуждает и вынуждает подростка сделать этот решительный шаг в развитии своего мышления.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "В отличие от созревания инстинктов и врожденных влечений побуждающая сила, определяющая начало процесса, пускающая в ход какой-либо созревающий механизм поведения и толкающая его вперед по пути дальнейшего развития, заложена не внутри, а вне подростка, и в этом смысле выдвигаемые социальной средой перед созревающим подростком задачи, связанные с врастанием его в культурную, профессиональную и общественную жизнь взрослых, является действительно крайне существенным функциональным моментом, указывающим снова и снова на взаимную обусловленность, на органическую связанность и внутреннее единство моментов содержания и формы в развитии мышления.",
+      "id": "VYG-19.36",
+      "indonesian": "Berbeda dengan kematangan insting dan dorongan bawaan, gaya pendorong yang menentukan awal proses, yang menjalankan mekanisme perilaku tertentu yang matang dan mendorongnya ke depan mengikuti jalan perkembangan lebih lanjut, terletakkan bukan di dalam, melainkan di luar remaja, dan dalam arti ini tugas-tugas yang dikemukakan lingkungan sosial di hadapan remaja yang matang, yang berkaitan dengan tumbuhnya ia ke dalam kehidupan kultural, profesional, dan kemasyarakatan orang dewasa, sungguh adalah momen fungsional yang sangat penting, yang menunjukkan lagi dan lagi keterentuan timbal balik, keterkaitan organik dan kesatuan batin momen isi dan bentuk dalam perkembangan berpikir.",
+      "russian": "В отличие от созревания инстинктов и врожденных влечений побуждающая сила, определяющая начало процесса, пускающая в ход какой-либо созревающий механизм поведения и толкающая его вперед по пути дальнейшего развития, заложена не внутри, а вне подростка, и в этом смысле выдвигаемые социальной средой перед созревающим подростком задачи, связанные с врастанием его в культурную, профессиональную и общественную жизнь взрослых, является действительно крайне существенным функциональным моментом, указывающим снова и снова на взаимную обусловленность, на органическую связанность и внутреннее единство моментов содержания и формы в развитии мышления.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Ниже, говоря о факторах культурного развития подростка в целом, мы должны будем остановиться на том давно установленном научным наблюдением факте, что там, где среда не создает соответствующих задач, не выдвигает новых требований, не побуждает и не стимулирует с помощью новых целей развитие интеллекта, там мышление подростка не развивает всех действительно заложенных в нем возможностей, не доходит до своих высших форм или достигает их с крайним запозданием. Поэтому было бы неправильно игнорировать вовсе или сколько-нибудь приуменьшать значение функционального момента жизненной задачи как одного из реальных и мощных факторов, питающих и направляющих весь процесс интеллектуального развития в переходном возрасте. Но столь же ошибочно и ложно было бы усматривать в этом функциональном моменте каузально-динамическое развитие, вскрытие самого механизма развития, генетический ключ к проблеме развития понятий.",
+      "id": "VYG-19.37",
+      "indonesian": "Di bawah, sambil berbicara tentang faktor-faktor perkembangan kultural remaja secara keseluruhan, kita harus berhenti pada fakta yang sudah lama ditetapkan pengamatan ilmiah, bahwa di sana, di mana lingkungan tidak menciptakan tugas yang bersesuaian, tidak mengemukakan tuntutan baru, tidak mendorong dan tidak merangsang dengan bantuan tujuan baru perkembangan intelek, di sana berpikir remaja tidak mengembangkan semua kemungkinan yang sungguh terletakkan di dalamnya, tidak sampai kepada bentuk-bentuk tertingginya atau mencapainya dengan keterlambatan yang sangat. Karena itu akan salah mengabaikan sama sekali atau sedikit pun mengecilkan arti momen fungsional tugas kehidupan sebagai salah satu faktor nyata dan kuat yang memberi makan dan mengarahkan seluruh proses perkembangan intelektual pada usia peralihan. Tetapi sama keliru dan salahnya akan melihat dalam momen fungsional ini perkembangan kausal-dinamis, pembukaan mekanisme perkembangan itu sendiri, kunci genetis masalah perkembangan konsep.",
+      "russian": "Ниже, говоря о факторах культурного развития подростка в целом, мы должны будем остановиться на том давно установленном научным наблюдением факте, что там, где среда не создает соответствующих задач, не выдвигает новых требований, не побуждает и не стимулирует с помощью новых целей развитие интеллекта, там мышление подростка не развивает всех действительно заложенных в нем возможностей, не доходит до своих высших форм или достигает их с крайним запозданием. Поэтому было бы неправильно игнорировать вовсе или сколько-нибудь приуменьшать значение функционального момента жизненной задачи как одного из реальных и мощных факторов, питающих и направляющих весь процесс интеллектуального развития в переходном возрасте. Но столь же ошибочно и ложно было бы усматривать в этом функциональном моменте каузально-динамическое развитие, вскрытие самого механизма развития, генетический ключ к проблеме развития понятий.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Перед исследователем стоит задача понять внутреннюю связанность обоих этих моментов и раскрыть образование понятий, генетически связанное с переходным возрастом, как функцию социально-культурного развития, охватывающего как содержание, так и способы мышления подростка. Новое сигнификативное употребление слова, т.е. употребление его в качестве средства образования понятий, - вот что является ближайшей психологической причиной того интеллектуального переворота, который совершается на рубеже детского и переходного возрастов.",
+      "id": "VYG-19.38",
+      "indonesian": "Di hadapan peneliti berdiri tugas memahami keterkaitan batin kedua momen ini dan membuka pembentukan konsep, yang berkaitan secara genetis dengan usia peralihan, sebagai fungsi perkembangan sosial-kultural, yang mencakup baik isi maupun cara berpikir remaja. Penggunaan signifikatif baru kata, yaitu penggunaannya sebagai sarana pembentukan konsep, — inilah yang merupakan sebab psikologis terdekat perombakan intelektual yang berlangsung di perbatasan usia anak dan usia peralihan.",
+      "russian": "Перед исследователем стоит задача понять внутреннюю связанность обоих этих моментов и раскрыть образование понятий, генетически связанное с переходным возрастом, как функцию социально-культурного развития, охватывающего как содержание, так и способы мышления подростка. Новое сигнификативное употребление слова, т.е. употребление его в качестве средства образования понятий, - вот что является ближайшей психологической причиной того интеллектуального переворота, который совершается на рубеже детского и переходного возрастов.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Если в этот период не появляется никакой новой, принципиально отличной от прежних, элементарной функции, отсюда было бы неправильно заключить, что с этими элементарными функциями не происходит никаких перемен. Они включаются в новую структуру, вступают в новый синтез, входят в качестве подчиненной инстанции в новое сложное целое, закономерности которого определяют и судьбу каждой его отдельной части. Процесс образования понятий предполагает в качестве своей основной и центральной части овладение течением собственных психологических процессов с помощью функционального употребления слова или знака. Это овладение процессами собственного поведения с помощью вспомогательных средств и развивается только в окончательном виде у подростка.",
+      "id": "VYG-19.39",
+      "indonesian": "Jika dalam periode ini tidak muncul fungsi elementer baru apa pun, yang secara prinsipil berbeda dari yang sebelumnya, dari sini akan salah menyimpulkan bahwa dengan fungsi-fungsi elementer ini tidak terjadi perubahan apa pun. Mereka dimasukkan ke dalam struktur baru, memasuki sintesis baru, masuk sebagai instansi bawahan ke dalam keseluruhan rumit baru, yang keteraturannya menentukan juga nasib setiap bagiannya yang tersendiri. Proses pembentukan konsep mengandaikan sebagai bagian pokok dan sentralnya penguasaan jalannya proses psikologis sendiri dengan bantuan penggunaan fungsional kata atau tanda. Penguasaan proses perilaku sendiri dengan bantuan sarana bantu ini berkembang hanya dalam bentuk akhirnya pada remaja.",
+      "russian": "Если в этот период не появляется никакой новой, принципиально отличной от прежних, элементарной функции, отсюда было бы неправильно заключить, что с этими элементарными функциями не происходит никаких перемен. Они включаются в новую структуру, вступают в новый синтез, входят в качестве подчиненной инстанции в новое сложное целое, закономерности которого определяют и судьбу каждой его отдельной части. Процесс образования понятий предполагает в качестве своей основной и центральной части овладение течением собственных психологических процессов с помощью функционального употребления слова или знака. Это овладение процессами собственного поведения с помощью вспомогательных средств и развивается только в окончательном виде у подростка.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Эксперимент показывает, что образование понятий не идентично с выработкой какого-либо, хотя бы и чрезвычайно сложного, навыка. Экспериментальное исследование образования понятий у взрослых, выяснение процесса их развития в детском возрасте и изучения их распада при патологических нарушениях интеллектуальной деятельности приводят нас к основному выводу, что гипотеза относительно тождества психологической природы высших интеллектуальных процессов с элементарными, чисто ассоциативными процессами образования связи или навыков, выдвинутая Торндайком, находится в резком противоречии с фактическими данными относительно состава, функциональной структуры и генезиса процесса образования понятий.",
+      "id": "VYG-19.40",
+      "indonesian": "Eksperimen menunjukkan bahwa pembentukan konsep tidak identik dengan pengembangan keterampilan apa pun, betapa pun luar biasa rumitnya. Penelitian eksperimental pembentukan konsep pada orang dewasa, penjelasan proses perkembangannya pada usia anak dan mempelajari keruntuhannya dalam gangguan patologis kegiatan intelektual membawa kita kepada kesimpulan pokok bahwa hipotesis mengenai kesamaan sifat psikologis proses intelektual yang lebih tinggi dengan proses elementer, murni asosiatif, pembentukan kaitan atau keterampilan, yang dikemukakan Thorndike, berada dalam pertentangan tajam dengan data faktual mengenai susunan, struktur fungsional, dan genesis proses pembentukan konsep.",
+      "russian": "Эксперимент показывает, что образование понятий не идентично с выработкой какого-либо, хотя бы и чрезвычайно сложного, навыка. Экспериментальное исследование образования понятий у взрослых, выяснение процесса их развития в детском возрасте и изучения их распада при патологических нарушениях интеллектуальной деятельности приводят нас к основному выводу, что гипотеза относительно тождества психологической природы высших интеллектуальных процессов с элементарными, чисто ассоциативными процессами образования связи или навыков, выдвинутая Торндайком, находится в резком противоречии с фактическими данными относительно состава, функциональной структуры и генезиса процесса образования понятий.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Эти исследования согласно показывают, что процесс образования понятий, как и всякая высшая форма интеллектуальной деятельности, не есть исключительно количественно усложненная низшая форма, что он отличается от чисто ассоциативной деятельности не количеством связей, а представляет собою новый принципиально отличный, качественно несводимый к любому количеству ассоциативных связей тип деятельности, основное отличие которого заключается в переходе от непосредственных интеллектуальных процессов к опосредствованным с помощью знаков операциям.",
+      "id": "VYG-19.41",
+      "indonesian": "Penelitian-penelitian ini secara sepakat menunjukkan bahwa proses pembentukan konsep, seperti setiap bentuk kegiatan intelektual yang lebih tinggi, bukanlah semata-mata bentuk yang lebih rendah yang dirumitkan secara kuantitatif, bahwa ia berbeda dari kegiatan murni asosiatif bukan dengan jumlah kaitan, melainkan merupakan tipe kegiatan baru yang secara prinsipil berbeda, yang secara kualitatif tidak tereduksi kepada jumlah kaitan asosiatif apa pun, yang perbedaan pokoknya terletak dalam peralihan dari proses intelektual langsung kepada operasi yang diperantarai dengan bantuan tanda.",
+      "russian": "Эти исследования согласно показывают, что процесс образования понятий, как и всякая высшая форма интеллектуальной деятельности, не есть исключительно количественно усложненная низшая форма, что он отличается от чисто ассоциативной деятельности не количеством связей, а представляет собою новый принципиально отличный, качественно несводимый к любому количеству ассоциативных связей тип деятельности, основное отличие которого заключается в переходе от непосредственных интеллектуальных процессов к опосредствованным с помощью знаков операциям.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Сигнификативная структура (связанная с активным употреблением знаков), являющаяся общим законом построения высших форм поведения, не идентична ассоциативной структуре элементарных процессов. Само по себе накопление ассоциативных связей никогда не приводит к появлению высшей формы интеллектуальной деятельности. С помощью количественного изменения связей нельзя объяснить действительного отличия высших форм мышления. Торндайк в своем учении о природе интеллекта утверждает, что «высшие формы интеллектуальных операций являются идентичными с чисто ассоциативной деятельностью или образованием связи и зависят от физиологических связей того же самого рода, но требуют их в значительно большем количестве».",
+      "id": "VYG-19.42",
+      "indonesian": "Struktur signifikatif (yang berkaitan dengan penggunaan aktif tanda), yang merupakan hukum umum pembangunan bentuk-bentuk perilaku yang lebih tinggi, tidak identik dengan struktur asosiatif proses elementer. Penumpukan kaitan asosiatif itu sendiri tidak pernah membawa kepada munculnya bentuk kegiatan intelektual yang lebih tinggi. Dengan bantuan perubahan kuantitatif kaitan orang tidak dapat menjelaskan perbedaan sesungguhnya bentuk-bentuk berpikir yang lebih tinggi. Thorndike dalam ajarannya tentang sifat intelek menyatakan bahwa “bentuk-bentuk operasi intelektual yang lebih tinggi identik dengan kegiatan murni asosiatif atau pembentukan kaitan dan bergantung pada kaitan fisiologis dari jenis yang sama, tetapi menuntutnya dalam jumlah yang jauh lebih besar”.",
+      "russian": "Сигнификативная структура (связанная с активным употреблением знаков), являющаяся общим законом построения высших форм поведения, не идентична ассоциативной структуре элементарных процессов. Само по себе накопление ассоциативных связей никогда не приводит к появлению высшей формы интеллектуальной деятельности. С помощью количественного изменения связей нельзя объяснить действительного отличия высших форм мышления. Торндайк в своем учении о природе интеллекта утверждает, что «высшие формы интеллектуальных операций являются идентичными с чисто ассоциативной деятельностью или образованием связи и зависят от физиологических связей того же самого рода, но требуют их в значительно большем количестве».",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "С этой точки зрения разница между интеллектом подростка и интеллектом ребенка сводится исключительно к количеству связей. Как говорит Торндайк, «лицо, интеллект которого является большим, - или высшим, или лучшим, чем у другого, отличается от этого последнего в последнем счете не тем, что обладает физиологическим процессом нового рода, но просто большим количеством связей самого обыкновенного сорта».",
+      "id": "VYG-19.43",
+      "indonesian": "Dari sudut pandang ini perbedaan antara intelek remaja dan intelek anak tereduksi semata-mata kepada jumlah kaitan. Sebagaimana kata Thorndike, “orang yang inteleknya lebih besar, atau lebih tinggi, atau lebih baik daripada orang lain, berbeda dari yang terakhir ini pada perhitungan terakhir bukan karena memiliki proses fisiologis dari jenis baru, melainkan semata-mata dengan jumlah kaitan yang lebih besar dari macam yang paling biasa”.",
+      "russian": "С этой точки зрения разница между интеллектом подростка и интеллектом ребенка сводится исключительно к количеству связей. Как говорит Торндайк, «лицо, интеллект которого является большим, - или высшим, или лучшим, чем у другого, отличается от этого последнего в последнем счете не тем, что обладает физиологическим процессом нового рода, но просто большим количеством связей самого обыкновенного сорта».",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Эта гипотеза не встречает, как уже сказано, подтверждения ни в экспериментальном анализе процесса образования понятий, ни в изучении их развития, ни в картине их распада. Положение Торндайка, гласящее, что: «как филогенез, так и онтогенез интеллекта, по-видимому, показывают, что отбор, анализ, абстракция, обобщение и размышление возникают как прямое следствие нарастания количества связей», - это положение не находит себе подтверждения в экспериментально организованном и прослеженном онтогенезе понятий ребенка и подростка. Это исследование онтогенеза понятий показывает, что развитие от низшего к высшему не идет путем количественного нарастания связей, но совершается путем качественных новообразований; в частности, речь, являющаяся одним из основных моментов в построении высших форм интеллектуальной деятельности, включается не ассоциативно - как параллельно протекающая функция, а функционально - как разумно используемое средство.",
+      "id": "VYG-19.44",
+      "indonesian": "Hipotesis ini tidak menjumpai, sebagaimana sudah dikatakan, pembenaran baik dalam analisis eksperimental proses pembentukan konsep, maupun dalam mempelajari perkembangannya, maupun dalam gambaran keruntuhannya. Tesis Thorndike, yang berbunyi bahwa: “baik filogenesis maupun ontogenesis intelek, tampaknya, menunjukkan bahwa pemilihan, analisis, abstraksi, generalisasi, dan perenungan timbul sebagai akibat langsung bertambahnya jumlah kaitan”, — tesis ini tidak menemukan pembenaran dalam ontogenesis konsep anak dan remaja yang diorganisasikan dan ditelusuri secara eksperimental. Penelitian ontogenesis konsep ini menunjukkan bahwa perkembangan dari yang lebih rendah kepada yang lebih tinggi tidak berjalan dengan jalan bertambahnya kaitan secara kuantitatif, melainkan berlangsung dengan jalan bentukan baru kualitatif; khususnya, tuturan, yang merupakan salah satu momen pokok dalam pembangunan bentuk-bentuk kegiatan intelektual yang lebih tinggi, dimasukkan bukan secara asosiatif — sebagai fungsi yang berjalan sejajar, melainkan secara fungsional — sebagai sarana yang digunakan secara masuk akal.",
+      "russian": "Эта гипотеза не встречает, как уже сказано, подтверждения ни в экспериментальном анализе процесса образования понятий, ни в изучении их развития, ни в картине их распада. Положение Торндайка, гласящее, что: «как филогенез, так и онтогенез интеллекта, по-видимому, показывают, что отбор, анализ, абстракция, обобщение и размышление возникают как прямое следствие нарастания количества связей», - это положение не находит себе подтверждения в экспериментально организованном и прослеженном онтогенезе понятий ребенка и подростка. Это исследование онтогенеза понятий показывает, что развитие от низшего к высшему не идет путем количественного нарастания связей, но совершается путем качественных новообразований; в частности, речь, являющаяся одним из основных моментов в построении высших форм интеллектуальной деятельности, включается не ассоциативно - как параллельно протекающая функция, а функционально - как разумно используемое средство.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    },
+    {
+      "english": "Сама речь не основана на чисто ассоциативных связях, а требует принципиально иного, именно характерного для высших интеллектуальных процессов, отношения между знаком и структурой интеллектуальной операции в целом. Филогенез интеллекта, сколько можно предполагать на основании изучения психологии примитивного человека и его мышления, также не обнаруживает, во всяком случае в исторической его части, ожидаемого Торндайком пути развития от низших к высшим формам через количественное увеличение ассоциаций. После известных исследований Келера, Иеркса и других нет оснований ожидать, что и биологическая эволюция интеллекта подтвердит идентичность мышления и ассоциации.",
+      "id": "VYG-19.45",
+      "indonesian": "Tuturan itu sendiri tidak didasarkan pada kaitan murni asosiatif, melainkan menuntut hubungan yang secara prinsipil lain, yang justru khas bagi proses intelektual yang lebih tinggi, antara tanda dan struktur operasi intelektual secara keseluruhan. Filogenesis intelek, sejauh orang dapat menduga atas dasar mempelajari psikologi manusia primitif dan berpikirnya, juga tidak memperlihatkan, bagaimanapun dalam bagian historisnya, jalan perkembangan yang diharapkan Thorndike dari bentuk yang lebih rendah kepada yang lebih tinggi melalui pertambahan kuantitatif asosiasi. Sesudah penelitian Köhler, Yerkes, dan lain-lain yang terkenal tidak ada alasan mengharapkan bahwa evolusi biologis intelek pun akan membenarkan kesamaan berpikir dan asosiasi.",
+      "russian": "Сама речь не основана на чисто ассоциативных связях, а требует принципиально иного, именно характерного для высших интеллектуальных процессов, отношения между знаком и структурой интеллектуальной операции в целом. Филогенез интеллекта, сколько можно предполагать на основании изучения психологии примитивного человека и его мышления, также не обнаруживает, во всяком случае в исторической его части, ожидаемого Торндайком пути развития от низших к высшим формам через количественное увеличение ассоциаций. После известных исследований Келера, Иеркса и других нет оснований ожидать, что и биологическая эволюция интеллекта подтвердит идентичность мышления и ассоциации.",
+      "section": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "VYG-19.01",
+    "last_paragraph_id": "VYG-19.45",
+    "paragraph_count": 45,
+    "sections": [
+      "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)"
+    ]
+  },
+  "reflection_questions": [
+    "Kata atau istilah apa yang pernah mengubah caramu mengerjakan tugas, bukan hanya namanya?",
+    "Sarana tambahan apa yang membuat strategimu berubah ketika tugasnya tetap sama?",
+    "Konsep apa yang dulu kamu pakai sebagai ekuivalen, lalu kemudian sungguh kamu kuasai?"
+  ],
+  "rights_status": "Lev Semyonovich Vygotsky wafat 1934 sehingga Myshlenie i rech (1934) bebas hak cipta di Indonesia sejak 2005 (hidup+70 berakhir 2004). Teks Rusia dimuat dari redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Sotsekgiz 1934; aparat edisi modern tidak disalin. Terjemahan Inggris Hanfmann–Vakar 1962 dan Kozulin 1986 masih dilindungi dan tidak disalin maupun dijadikan dasar; terjemahan Indonesia, padanan istilah, dan syarah adalah tulisan baru langsung dari bahasa Rusia.",
+  "slug": "myshlenie-i-rech-unit-19",
+  "sort_order": 19,
+  "source": {
+    "name": "Psychology OnLine.Net Bab 5 Bagian I dan III; Studopedia dan megalektsii sebagai pembanding Bagian II, teks Rusia redaksi edisi kelima terpulihkan",
+    "url": "https://www.psychology-online.net/articles/link.php?action=detail&id=359&format=print"
+  },
+  "source_name": "Psychology OnLine.Net Bab 5 Bagian I dan III; Studopedia dan megalektsii sebagai pembanding Bagian II, teks Rusia redaksi edisi kelima terpulihkan",
+  "source_url": "https://www.psychology-online.net/articles/link.php?action=detail&id=359&format=print",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Stimulasi ganda mengajarkan membedakan objek tugas dari tanda yang mengorganisasikannya.",
+      "Tugas tetap dan sarana berubah adalah desain cerdas untuk mengamati strategi belajar.",
+      "Piramida terbalik mengingatkan belajar bergerak dari umum ke khusus dan sebaliknya.",
+      "Hukum usia peralihan mencegah tuntutan konsep matang kepada anak terlalu dini.",
+      "Penggunaan kata sebagai sarana menunjukkan bahasa mengatur perhatian dan operasi sendiri.",
+      "Kritik Thorndike melatih menolak penjelasan kuantitatif untuk perubahan kualitatif.",
+      "Keterangan gambar tanpa gambarnya dinyatakan terbuka sebagai batas paket ini."
+    ],
+    "global_meaning": "Unit ini menyelesaikan kritik metode Ach dan mengajukan metodika fungsional stimulasi ganda Sakharov: tugas diberikan penuh sejak awal, sedangkan kata sebagai rangsangan-tanda dimasukkan berangsur, sehingga penggunaan tanda sebagai sarana dapat diteliti dan piramida konsep tampak bergerak dari umum ke khusus juga. Keterangan Gambar 1 dipertahankan, gambarnya tidak dimuat. Bagian III merumuskan hukum bahwa akar pembentukan konsep dalam di masa kanak-kanak tetapi fungsi intelektualnya baru matang pada usia peralihan; bentuk anak adalah ekuivalen fungsional. Sebab terdekat perombakan itu adalah penggunaan spesifik kata untuk menguasai proses psikis sendiri, yang didorong tugas sosial lingkungan. Pembentukan konsep bukan keterampilan asosiatif dan tidak tereduksi kepada jumlah kaitan Thorndike, melainkan peralihan kualitatif ke operasi yang diperantarai tanda. Desain stimulasi ganda juga menjaga konsep tetap dalam tindakan: sesudah dikembangkan, konsep dipindahkan ke objek baru, dipakai dalam asosiasi bebas, lalu dalam penilaian dan definisi. Tahap-tahap ini mencegah peneliti berhenti pada jawaban benar sesaat. Hukum usia peralihan harus dibaca bersama dorongan lingkungan sosial: tugas yang dikemukakan masyarakat memaksa remaja melangkah, tetapi mekanisme langkah itu adalah penggunaan kata sebagai sarana. Tanpa tugas, perkembangan dapat terlambat; tanpa sarana tanda, tugas saja tidak menghasilkan konsep. Kritik atas Thorndike menutup lingkaran argumen sejak Bab 4: baik intelek hewan, tuturan anak, maupun konsep remaja tidak dijelaskan oleh penumpukan kaitan. Yang menentukan adalah perubahan struktur dan fungsi, dari proses langsung menjadi operasi yang diperantarai tanda. Bagian berikutnya tentang tiga anak tangga akan menguraikan bentuk-bentuk ekuivalen itu satu demi satu.",
+    "misconceptions": "Kesalahpahaman pertama ialah menganggap stimulasi ganda sekadar dua rangsangan sekaligus; yang penting perbedaan fungsi objek dan tanda. Kedua, konsep remaja bukan anak dengan asosiasi lebih banyak. Ketiga, lingkungan sosial yang mendorong tugas tidak dengan sendirinya menjelaskan mekanisme pembentukan konsep. Keempat, Gambar 1 tidak dimuat dalam paket ini, hanya keterangannya, sehingga susunan figur tidak boleh diklaim terlihat.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "опосредствованными процессами",
+        "explanation": "Fungsi psikis yang lebih tinggi adalah proses yang diperantarai tanda. Dalam pembentukan konsep tandanya adalah kata, yang mula-mula sarana lalu simbol. Karena itu mempelajari penggunaan fungsional kata adalah kunci, bukan menghitung asosiasi antara bunyi dan benda."
+      },
+      {
+        "arabic_phrase": "функциональную методику двойной стимуляции",
+        "explanation": "Metodika stimulasi ganda memakai dua deretan rangsangan: objek yang dikerjakan dan tanda yang mengorganisasikan kegiatan. Tugas tetap sejak awal, sedangkan kata sebagai sarana dimasukkan berangsur. Dengan membalik susunan Ach, cara subjek memakai tanda dapat diamati ketika sarana berubah."
+      },
+      {
+        "arabic_phrase": "пирамида понятий оказывается опрокинутой на голову",
+        "explanation": "Piramida konsep terjungkir karena pembentukan nyata bergerak juga dari umum ke khusus, bukan hanya naik dari konkret ke abstrak. Gambaran ini menolak model penjumlahan mekanis seperti fotografi kolektif Galton. Konsep hidup dalam gerakan dua arah antara puncak dan dasar."
+      },
+      {
+        "arabic_phrase": "только в переходном возрасте вызревают",
+        "explanation": "Hukum genetis penelitian ini menyatakan akar pembentukan konsep dalam di masa kanak-kanak, tetapi fungsi intelektualnya baru matang pada usia peralihan. Bentuk sebelumnya adalah ekuivalen fungsional, seperti janin terhadap organisme matang. Menyamakan operasi remaja dengan berpikir anak tiga tahun mengabaikan perkembangan."
+      },
+      {
+        "arabic_phrase": "специфическое употребление слова",
+        "explanation": "Penggunaan spesifik kata sebagai sarana pembentukan konsep adalah sebab penghasil kematangan konsep. Asosiasi, perhatian, representasi, penilaian, dan kecenderungan menentukan ikut serta, tetapi tidak satu pun menjelaskan bentuk baru itu. Yang baru adalah penguasaan proses sendiri lewat tanda."
+      },
+      {
+        "arabic_phrase": "переходе от непосредственных интеллектуальных процессов к опосредствованным",
+        "explanation": "Perbedaan pokok bentuk intelektual yang lebih tinggi terletak pada peralihan dari proses langsung ke operasi yang diperantarai tanda, bukan jumlah kaitan. Kritik atas Thorndike ini menolak reduksi intelek remaja menjadi sekadar lebih banyak asosiasi daripada anak. Perkembangan berjalan lewat bentukan baru kualitatif."
+      }
+    ],
+    "references": [
+      "Lev Semyonovich Vygotsky, Myshlenie i rech (1934)",
+      "Leonid S. Sakharov, O metodakh issledovaniya ponyatiy (1930)",
+      "Edward L. Thorndike, Animal Intelligence (1911)"
+    ],
+    "youth_application": [
+      "Pakailah kata sebagai alat, bukan hanya label: ketika belajar, beri nama pada ciri yang kamu cari, ucapkan aturan sementara, lalu uji pada contoh baru dan perbaiki. Minta tugas yang tetap jelas, tetapi tambah sarana sedikit demi sedikit — petunjuk, contoh, istilah — sambil memperhatikan strategi apa yang berubah. Jika konsep belum matang, itu bukan kegagalan moral; bentuk ekuivalen yang kamu miliki adalah tahap perkembangan yang dapat dibangun menuju konsep sejati."
+    ]
+  },
+  "title_id": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)",
+  "title_original": "Глава пятая, §I–III (часть 5)",
+  "toc_label": "Unit 19 — Bab Lima, Bagian I–III: Stimulasi Ganda dan Hukum Perkembangan Konsep (Bagian 5)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Rusia dimuat verbatim per paragraf mulai «Как показывают исследования» akhir Bab 5 Bagian I, judul II, keterangan Gambar 1 sebagai blok teks, judul III, sampai paragraf terakhir Bagian III berakhir «идентичность мышления и ассоциации»; kelanjutan Bagian IV mulai «Наше исследование, если попытаться схематически» tidak dimuat dalam klaster ini. Gambar 1 sendiri tidak dimuat dan dinyatakan terbuka, hanya keterangannya dipertahankan. Sumber digital yang benar-benar dibuka: Psychology OnLine.Net, Studopedia, thelib.ru, dan megalektsii sebagai pembanding letak judul II, III, dan keterangan gambar. Varian antar-sumber dalam redaksi paragraf figur dan tanda baca dinyatakan terbuka untuk kolasi cetakan 1934. Redaksi edisi kelima terpulihkan sama dengan cetakan pertama Sotsekgiz 1934; terjemahan Inggris dilindungi tidak disalin. Field arabic_vocalized memuat Rusia, indonesian 1:1, transliteration istilah per blok.",
+    "Keterangan Gambar 1 metodika Sakharov: Keterangan dipertahankan sebagai blok teks; gambar figur itu sendiri tidak dimuat dalam paket dan dinyatakan terbuka untuk Ren. (status: hati-hati)",
+    "Data lebih dari 300 anak, remaja, dewasa, dan orang dengan gangguan patologis: Angka dan golongan subjek adalah laporan penelitian historis Vygotsky, Sakharov, Kotelova, dan Pashkovskaya; istilah patologis dibaca historis, bukan label masa kini. (status: hati-hati)",
+    "Kutipan Thorndike tentang bentuk operasi intelektual dan jumlah kaitan: Dimuat menurut Vygotsky untuk dikritik; kolasi teks Thorndike sumber primer cek terbuka. (status: hati-hati)"
+  ]
+}

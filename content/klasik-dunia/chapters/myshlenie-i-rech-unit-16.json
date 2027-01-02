@@ -1,0 +1,783 @@
+{
+  "author_name": "Lev Semyonovich Vygotsky",
+  "book_id": "myshlenie-i-rech",
+  "book_slug": "myshlenie-i-rech",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "division_note": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2): 60 blok Rusia/Indonesia sejajar 1:1 (VYG-16.01–VYG-16.60); bagian dari kitab tamat Unit 1–44 (1.381 blok, tujuh bab).",
+  "done_key": "pkt-myshlenie-i-rech-unit-16-done",
+  "glossary": [
+    {
+      "definition": "маловероятный = kecil kemungkinannya",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "Einsicht = penglihatan-penembusan; Г. Кафка = G. Kafka",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "психофизиологический процесс = proses psikofisiologis",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "Бюлер = Bühler; Боровский = Borovsky",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "аналогии = analogi",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "механизм интеллектуальной реакции = mekanisme reaksi intelektual",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "симультанно = secara simultan; область цели = daerah tujuan",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "слуховая имитативная тенденция = kecenderungan imitatif pendengaran",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "высокоразвитая речь = tuturan berkembang tinggi",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "Лернед = Learned; словарь = kamus",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "эмоциональные значения = arti emosional; условно-рефлекторная связь = kaitan refleks bersyarat",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "аффективное возбуждение = kegairahan afektif",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "эмоциональные состояния = keadaan emosional",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "психологический контакт = kontak psikologis; симптомокомплекс = kompleks gejala",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "К. Фриш = K. Frisch; язык пчел = bahasa lebah",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "филогенетическое развитие = perkembangan filogenetis",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "генетические корни = akar genetis",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "линии развития = garis perkembangan",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "постоянная величина = besaran tetap",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "антропоиды = antropoid; социальная функция = fungsi sosial",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "Hempelmann = Hempelmann; экспрессивная функция = fungsi ekspresif",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "тесная связь = kaitan erat",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "доречевая фаза = fase pratuturan; доинтеллектуальная фаза = fase praintelektual",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "II = bagian kedua",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "онтогенез = ontogenesis",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "доречевая стадия = stadium pratuturan",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "шимпанзеподобный возраст = usia mirip simpanse",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "Menschwerdung = menjadi-manusia; Werkzeugdenken = berpikir instrumental",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "крик = tangisan; лепет = celoteh",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "Ш. Бюлер = Ch. Bühler; Гетцер = Hetzer; Тудер-Гарт = Tudor-Hart",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "средства связи = sarana kaitan; предсоциальные реакции = reaksi prasosial",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "функции речи = fungsi tuturan",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "перекрещиваются = berpotongan",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "В. Штерн = W. Stern; каждая вещь имеет свое имя = setiap benda mempunyai namanya",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "переломный момент = momen peralihan",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "запас слов = persediaan kata",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "условные стимулы = rangsangan bersyarat; заместители = pengganti",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "Мейман = Meumann; символическая функция = fungsi simbolis",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "знак и значение = tanda dan arti; общее понятие = konsep umum",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "узел = simpul",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "К. Коффка = K. Koffka",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "Namengebung = penamaan; структурное действие = tindakan struktural",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "сигнификативная функция = fungsi signifikatif",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "выводы = kesimpulan",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "онтогенетическое развитие = perkembangan ontogenetis",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "доинтеллектуальная стадия = stadium praintelektual",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "линии = garis-garis",
+      "term": "Blok 47"
+    },
+    {
+      "definition": "пересекаются = berpotongan",
+      "term": "Blok 48"
+    },
+    {
+      "definition": "III = bagian ketiga",
+      "term": "Blok 49"
+    },
+    {
+      "definition": "внутренняя речь = tuturan batin; внешняя речь = tuturan lahir",
+      "term": "Blok 50"
+    },
+    {
+      "definition": "Уотсон = Watson; шепот = bisikan; скрытая речь = tuturan tersembunyi",
+      "term": "Blok 51"
+    },
+    {
+      "definition": "громкая речь = tuturan keras",
+      "term": "Blok 52"
+    },
+    {
+      "definition": "функциональное и структурное различие = perbedaan fungsional dan struktural",
+      "term": "Blok 53"
+    },
+    {
+      "definition": "мыслят вслух = berpikir dengan suara keras; короткие замыкания = hubungan singkat",
+      "term": "Blok 54"
+    },
+    {
+      "definition": "фенотипически = secara fenotipis; генотипически = secara genotipis",
+      "term": "Blok 55"
+    },
+    {
+      "definition": "речь шепотом = tuturan berbisik",
+      "term": "Blok 56"
+    },
+    {
+      "definition": "методическое указание = petunjuk metodis",
+      "term": "Blok 57"
+    },
+    {
+      "definition": "среднее звено = mata rantai tengah",
+      "term": "Blok 58"
+    },
+    {
+      "definition": "эгоцентрическая речь = tuturan egosentris; Пиаже = Piaget",
+      "term": "Blok 59"
+    },
+    {
+      "definition": "Деметр = Demeter; лабильный = labil",
+      "term": "Blok 60"
+    }
+  ],
+  "id": "myshlenie-i-rech-unit-16",
+  "id_number": 16,
+  "intro": "Unit 16 melanjutkan Bab 4 Bagian I dari kesimpulan kecilnya kemungkinan simpanse menguasai tuturan manusia, melalui kamus emosional Learned dan enam kesimpulan filogenesis, lalu Bagian II tentang ontogenesis sampai empat kesimpulan, dan membuka Bagian III tentang tuturan batin sampai pengamatan Demeter. Seam tengah Bagian III dinyatakan terbuka. Redaksi yang dipakai adalah redaksi edisi kelima yang terpulihkan, sama dengan cetakan pertama Sotsekgiz 1934; terjemahan Inggris yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan terjemahan Indonesia serta syarah di sini adalah tulisan baru dari teks Rusia. Pagar kritis: istilah primitif, orang tuli-bisu, bangsa primitif, manusia primitif, dan sebutan sejenis dalam unit ini adalah istilah psikologi dan antropologi 1920-an–1930-an, dipertahankan verbatim agar argumen zamannya terbaca apa adanya; istilah itu bukan diagnosis, ejekan, atau penilaian masa kini dan tidak boleh dipakai menilai orang sekarang. Eksperimen hewan dan anak yang dilaporkan adalah data historis zamannya, dibedakan dari etika dan temuan psikologi perkembangan modern.",
+  "kicker_label": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)",
+  "lessons_for_youth": [
+    "Uji penjelasan dengan menghilangkan hambatan yang diklaim menjadi sebabnya.",
+    "Kekayaan ekspresi belum sama dengan bahasa yang memakai tanda.",
+    "Bertanya nama benda adalah belajar aktif, bukan sekadar menghafal kata.",
+    "Perubahan volume suara tidak sama dengan perubahan fungsi berpikir.",
+    "Kontak sosial mendahului dan menopang perkembangan tuturan anak.",
+    "Ringkasan kesimpulan perlu diuji lagi pada bidang perkembangan berikutnya.",
+    "Baca eksperimen anak dan hewan masa lalu dengan standar etika masa kini."
+  ],
+  "meta_description": "Berpikir dan Tuturan (Myshlenie i rech) Lev Semyonovich Vygotsky — Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2). Terjemahan Indonesia baru langsung dari teks Rusia 1934 dengan syarah mendalam; kitab tamat Unit 1–44.",
+  "mode_key": "pkt-myshlenie-i-rech-mode",
+  "nav_label": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)",
+  "number": 16,
+  "original_language": {
+    "code": "ru",
+    "label": "Teks Rusia"
+  },
+  "page_slug": "myshlenie-i-rech-unit-16",
+  "paragraphs": [
+    {
+      "english": "Из этих двух положений с логической неизбежностью вытекает вывод, что предположение о возможности для шимпанзе овладеть употреблением человеческой речи является с психологической стороны в высшей степени маловероятным.",
+      "id": "VYG-16.01",
+      "indonesian": "Dari kedua tesis ini dengan keniscayaan logis mengalir kesimpulan bahwa dugaan tentang kemungkinan simpanse menguasai penggunaan tuturan manusia dari sisi psikologis sangat kecil kemungkinannya.",
+      "russian": "Из этих двух положений с логической неизбежностью вытекает вывод, что предположение о возможности для шимпанзе овладеть употреблением человеческой речи является с психологической стороны в высшей степени маловероятным.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Любопытно, что Келер для обозначения интеллектуальных операций шимпанзе вводит термин Einsicht (буквально: усматривание, в обычном значении: разум). Г. Кафка справедливо указывает, что под этим термином Келер разумеет прежде всего чисто оптическое усматривание в буквальном смысле слова (18, с. 130), а затем уже и усматривание отношений вообще, в противоположность слепому образу действия.",
+      "id": "VYG-16.02",
+      "indonesian": "Menarik bahwa Köhler untuk menandai operasi intelektual simpanse memperkenalkan istilah Einsicht (harfiah: penglihatan-penembusan, dalam arti biasa: akal). G. Kafka dengan tepat menunjukkan bahwa dengan istilah ini Köhler memaksudkan pertama-tama penglihatan-penembusan yang murni optis dalam arti kata harfiah (18, hlm. 130), dan sesudah itu barulah penglihatan-penembusan hubungan pada umumnya, berlawanan dengan cara bertindak yang buta.",
+      "russian": "Любопытно, что Келер для обозначения интеллектуальных операций шимпанзе вводит термин Einsicht (буквально: усматривание, в обычном значении: разум). Г. Кафка справедливо указывает, что под этим термином Келер разумеет прежде всего чисто оптическое усматривание в буквальном смысле слова (18, с. 130), а затем уже и усматривание отношений вообще, в противоположность слепому образу действия.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Правда, Келер никогда не дает ни определения этого термина, ни теории этого «усматривания». Верно и то, что благодаря отсутствию теории описываемого поведения термин этот приобретает в фактических описаниях двусмысленное значение: то им обозначается типическое своеобразие самой операции, производимой шимпанзе, структура его действий, то внутренний, подготовляющий эти действия и предшествующий им психофизиологический процесс, по отношению к которому действия шимпанзе являются просто выполнением внутреннего плана операции.",
+      "id": "VYG-16.03",
+      "indonesian": "Memang, Köhler tidak pernah memberikan baik definisi istilah ini maupun teori “penglihatan-penembusan” ini. Benar pula bahwa berkat ketiadaan teori perilaku yang digambarkan, istilah ini memperoleh dalam gambaran faktual arti yang mendua: kadang dengannya ditandai kekhasan tipikal operasi itu sendiri yang dilakukan simpanse, struktur tindakannya, kadang proses psikofisiologis internal yang menyiapkan tindakan-tindakan ini dan mendahuluinya, yang terhadapnya tindakan simpanse hanyalah pelaksanaan rencana internal operasi.",
+      "russian": "Правда, Келер никогда не дает ни определения этого термина, ни теории этого «усматривания». Верно и то, что благодаря отсутствию теории описываемого поведения термин этот приобретает в фактических описаниях двусмысленное значение: то им обозначается типическое своеобразие самой операции, производимой шимпанзе, структура его действий, то внутренний, подготовляющий эти действия и предшествующий им психофизиологический процесс, по отношению к которому действия шимпанзе являются просто выполнением внутреннего плана операции.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Бюлер особенно настаивает на внутреннем характере этого процесса (13, с. 33). Также и В. Боровский полагает, что если обезьяна «видимых проб не производит (рук не протягивает), то она «примеривается» какими-нибудь мускулами» (12, с. 184).",
+      "id": "VYG-16.04",
+      "indonesian": "Bühler terutama menekankan sifat internal proses ini (13, hlm. 33). Demikian pula V. Borovsky berpendapat bahwa jika kera “tidak melakukan percobaan yang terlihat (tidak mengulurkan tangan), maka ia ‘mencoba-coba’ dengan otot-otot tertentu” (12, hlm. 184).",
+      "russian": "Бюлер особенно настаивает на внутреннем характере этого процесса (13, с. 33). Также и В. Боровский полагает, что если обезьяна «видимых проб не производит (рук не протягивает), то она «примеривается» какими-нибудь мускулами» (12, с. 184).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Мы оставляем сейчас в стороне этот в высшей степени важный сам по себе вопрос. Нас не может сейчас занимать рассмотрение его во всем его объеме, да едва ли есть сейчас уже достаточные фактические данные для его решения; во всяком случае то, что высказывается по этому поводу, опирается скорее на общетеоретические рассуждения и на аналогии с выше и ниже стоящими формами поведения (методом проб и ошибок у животных и мышлением человека), чем на фактические экспериментальные данные.",
+      "id": "VYG-16.05",
+      "indonesian": "Kami meninggalkan sekarang di samping soal yang dengan sendirinya sangat penting ini. Peninjauannya dalam seluruh volumenya tidak dapat menyibukkan kami sekarang, dan hampir tidak ada sekarang data faktual yang cukup untuk memecahkannya; bagaimanapun, apa yang dikemukakan mengenai hal ini bersandar lebih pada pertimbangan teoretis umum dan pada analogi dengan bentuk-bentuk perilaku yang berdiri lebih tinggi dan lebih rendah (metode coba-coba dan kesalahan pada hewan dan berpikir manusia), daripada pada data eksperimental faktual.",
+      "russian": "Мы оставляем сейчас в стороне этот в высшей степени важный сам по себе вопрос. Нас не может сейчас занимать рассмотрение его во всем его объеме, да едва ли есть сейчас уже достаточные фактические данные для его решения; во всяком случае то, что высказывается по этому поводу, опирается скорее на общетеоретические рассуждения и на аналогии с выше и ниже стоящими формами поведения (методом проб и ошибок у животных и мышлением человека), чем на фактические экспериментальные данные.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Надо прямо признать, что эксперименты Келера (тем более других, менее объективно последовательных психологов) не позволяют ответить на этот вопрос сколько-нибудь определенным образом. Каков механизм интеллектуальной реакции — на это опыты Келера не дают никакого определенного, хотя бы и гипотетического ответа. Несомненно, однако, что, как бы ни представлять себе действие этого механизма и где бы ни локализовать «интеллект» — в самих действиях шимпанзе или в подготовительном внутреннем (психофизиологическом мозговом или мускульно-иннервационном) процессе, все равно положение об актуальной, а не следовой определяемости этой реакции остается в силе, ибо вне оптически-актуальной ситуации интеллект шимпанзе не функционирует. Сейчас нас интересует именно это и только это.",
+      "id": "VYG-16.06",
+      "indonesian": "Harus diakui terus terang bahwa eksperimen Köhler (lebih lagi psikolog lain yang kurang konsisten secara objektif) tidak memungkinkan menjawab pertanyaan ini dengan cara yang sedikit pun pasti. Bagaimanakah mekanisme reaksi intelektual — atas hal ini percobaan Köhler tidak memberikan jawaban pasti apa pun, bahkan hipotetis sekalipun. Tidak diragukan, bagaimanapun, bahwa bagaimanapun orang membayangkan kerja mekanisme ini dan di mana pun orang melokalisasikan “intelek” — dalam tindakan simpanse itu sendiri atau dalam proses internal persiapan (psikofisiologis otak atau otot-inervasi) — tesis tentang keterentuan aktual, bukan jejak, reaksi ini tetap berlaku, sebab di luar situasi optis-aktual intelek simpanse tidak berfungsi. Sekarang yang menarik perhatian kami justru ini dan hanya ini.",
+      "russian": "Надо прямо признать, что эксперименты Келера (тем более других, менее объективно последовательных психологов) не позволяют ответить на этот вопрос сколько-нибудь определенным образом. Каков механизм интеллектуальной реакции — на это опыты Келера не дают никакого определенного, хотя бы и гипотетического ответа. Несомненно, однако, что, как бы ни представлять себе действие этого механизма и где бы ни локализовать «интеллект» — в самих действиях шимпанзе или в подготовительном внутреннем (психофизиологическом мозговом или мускульно-иннервационном) процессе, все равно положение об актуальной, а не следовой определяемости этой реакции остается в силе, ибо вне оптически-актуальной ситуации интеллект шимпанзе не функционирует. Сейчас нас интересует именно это и только это.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "«Лучшее орудие, — говорит по этому поводу Келер, — легко теряет все свое значение для данной ситуации, если оно не может быть воспринято глазом симультанно или quasi-симультанно с областью цели» (10, с. 39). Под quasi-симультанным восприятием Келер имеет в виду те случаи, когда отдельные элементы, ситуации не воспринимаются глазом непосредственно и одновременно с целью, но либо воспринимаются в непосредственной временной близости с целью, либо уже неоднократно прежде пускались в ход в такой же ситуации, т.е. по своей психологической функции являются как бы симультанными.",
+      "id": "VYG-16.07",
+      "indonesian": "“Alat terbaik,” kata Köhler mengenai hal ini, “dengan mudah kehilangan seluruh artinya bagi situasi tertentu, jika ia tidak dapat dipersepsi mata secara simultan atau quasi-simultan dengan daerah tujuan” (10, hlm. 39). Dengan persepsi quasi-simultan Köhler memaksudkan kasus-kasus ketika unsur-unsur tersendiri situasi tidak dipersepsi mata secara langsung dan bersamaan dengan tujuan, tetapi entah dipersepsi dalam kedekatan waktu langsung dengan tujuan, atau sudah berkali-kali sebelumnya dipakai dalam situasi yang sama, yaitu menurut fungsi psikologisnya seolah-olah simultan.",
+      "russian": "«Лучшее орудие, — говорит по этому поводу Келер, — легко теряет все свое значение для данной ситуации, если оно не может быть воспринято глазом симультанно или quasi-симультанно с областью цели» (10, с. 39). Под quasi-симультанным восприятием Келер имеет в виду те случаи, когда отдельные элементы, ситуации не воспринимаются глазом непосредственно и одновременно с целью, но либо воспринимаются в непосредственной временной близости с целью, либо уже неоднократно прежде пускались в ход в такой же ситуации, т.е. по своей психологической функции являются как бы симультанными.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Итак, этот несколько затянувшийся анализ приводит нас, в отличие от Иеркса, вновь и вновь к совершенно противоположному выводу относительно возможности человекоподобной речи у шимпанзе: даже в том случае, если бы шимпанзе при своем интеллекте обладал слуховой имитативной тенденцией и способностью попугая, в высшей степени маловероятно предположение, что он овладел бы речью.",
+      "id": "VYG-16.08",
+      "indonesian": "Jadi, analisis yang agak berlarut ini membawa kami, berbeda dengan Yerkes, lagi dan lagi kepada kesimpulan yang sama sekali berlawanan mengenai kemungkinan tuturan mirip manusia pada simpanse: bahkan dalam kasus seandainya simpanse dengan inteleknya memiliki kecenderungan imitatif pendengaran dan kemampuan burung beo, dugaan bahwa ia akan menguasai tuturan sangat kecil kemungkinannya.",
+      "russian": "Итак, этот несколько затянувшийся анализ приводит нас, в отличие от Иеркса, вновь и вновь к совершенно противоположному выводу относительно возможности человекоподобной речи у шимпанзе: даже в том случае, если бы шимпанзе при своем интеллекте обладал слуховой имитативной тенденцией и способностью попугая, в высшей степени маловероятно предположение, что он овладел бы речью.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "И все же — и это самое важное во всей проблеме — у шимпанзе есть своя богатая и в некоторых других отношениях весьма человекоподобная речь, но эта относительно высокоразвитая речь не имеет еще непосредственно много общего с его тоже относительно высокоразвитым интеллектом.",
+      "id": "VYG-16.09",
+      "indonesian": "Namun demikian — dan ini yang terpenting dalam seluruh masalah — simpanse mempunyai tuturannya sendiri yang kaya dan dalam beberapa hal lain sangat mirip manusia, tetapi tuturan yang relatif berkembang tinggi ini belum mempunyai banyak kesamaan langsung dengan inteleknya yang juga relatif berkembang tinggi.",
+      "russian": "И все же — и это самое важное во всей проблеме — у шимпанзе есть своя богатая и в некоторых других отношениях весьма человекоподобная речь, но эта относительно высокоразвитая речь не имеет еще непосредственно много общего с его тоже относительно высокоразвитым интеллектом.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Лернед составила словарь языка шимпанзе из 32 элементов «речи», или «слов», которые не только близко напоминают элементы человеческой речи в фонетическом отношении, но которые имеют известное значение в том смысле, что они характерны для определенных ситуаций, как, например, ситуаций или объектов, которые вызывают желание или удовольствие, неудовольствие или злобу, стремление опасности или страх и т.д. (11, с. 54). Эти «слова» собраны и записаны во время ожидания пищи, во время еды, в присутствии человека, во время пребывания шимпанзе вдвоем.",
+      "id": "VYG-16.10",
+      "indonesian": "Learned menyusun kamus bahasa simpanse dari 32 unsur “tuturan”, atau “kata”, yang bukan hanya mirip dekat unsur tuturan manusia dalam hal fonetis, melainkan juga mempunyai arti tertentu dalam arti bahwa mereka khas bagi situasi tertentu, seperti misalnya situasi atau objek yang menimbulkan keinginan atau kesenangan, ketidaksenangan atau kemarahan, dorongan bahaya atau ketakutan, dan sebagainya (11, hlm. 54). “Kata-kata” ini dikumpulkan dan dicatat selama menunggu makanan, selama makan, di hadapan manusia, selama simpanse berada berdua.",
+      "russian": "Лернед составила словарь языка шимпанзе из 32 элементов «речи», или «слов», которые не только близко напоминают элементы человеческой речи в фонетическом отношении, но которые имеют известное значение в том смысле, что они характерны для определенных ситуаций, как, например, ситуаций или объектов, которые вызывают желание или удовольствие, неудовольствие или злобу, стремление опасности или страх и т.д. (11, с. 54). Эти «слова» собраны и записаны во время ожидания пищи, во время еды, в присутствии человека, во время пребывания шимпанзе вдвоем.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Легко заметить, что это — словарь эмоциональных значений. Это эмоционально-звуковые реакции, более или менее дифференцированные и более или менее вступившие в условно-рефлекторную связь с рядом стимулов, группирующихся вокруг еды, и т.п. Мы видим в сущности в этом словаре то же самое, что высказано Келером относительно речи шимпанзе вообще: это — эмоциональная речь.",
+      "id": "VYG-16.11",
+      "indonesian": "Mudah diperhatikan bahwa ini adalah kamus arti-arti emosional. Ini adalah reaksi emosional-bunyi, yang lebih atau kurang terdiferensiasi dan lebih atau kurang memasuki kaitan refleks bersyarat dengan serangkaian rangsangan yang berkelompok di sekitar makanan, dan sebagainya. Kita melihat pada hakikatnya dalam kamus ini hal yang sama seperti yang dikemukakan Köhler mengenai tuturan simpanse pada umumnya: ini adalah tuturan emosional.",
+      "russian": "Легко заметить, что это — словарь эмоциональных значений. Это эмоционально-звуковые реакции, более или менее дифференцированные и более или менее вступившие в условно-рефлекторную связь с рядом стимулов, группирующихся вокруг еды, и т.п. Мы видим в сущности в этом словаре то же самое, что высказано Келером относительно речи шимпанзе вообще: это — эмоциональная речь.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Нас сейчас может интересовать установление трех моментов в связи с этой характеристикой речи шимпанзе. Первый: связь речи с выразительными эмоциональными движениями, становящаяся особенно ясной в моменты сильного аффективного возбуждения шимпанзе, не представляет какой-либо специфической особенности человекоподобных обезьян. Напротив, это, скорее, чрезвычайно общая черта для животных, обладающих голосовым аппаратом. И эта же форма выразительных голосовых реакций, несомненно, лежит в основе возникновения и развития человеческой речи.",
+      "id": "VYG-16.12",
+      "indonesian": "Yang sekarang dapat menarik perhatian kami ialah penetapan tiga momen berkaitan dengan ciri tuturan simpanse ini. Pertama: kaitan tuturan dengan gerakan emosional ekspresif, yang menjadi terutama jelas pada momen kegairahan afektif simpanse yang kuat, tidak merupakan kekhasan spesifik apa pun kera antropoid. Sebaliknya, ini lebih merupakan ciri yang luar biasa umum bagi hewan yang memiliki aparatus suara. Dan bentuk reaksi suara ekspresif yang sama ini tidak diragukan terletak di dasar timbul dan berkembangnya tuturan manusia.",
+      "russian": "Нас сейчас может интересовать установление трех моментов в связи с этой характеристикой речи шимпанзе. Первый: связь речи с выразительными эмоциональными движениями, становящаяся особенно ясной в моменты сильного аффективного возбуждения шимпанзе, не представляет какой-либо специфической особенности человекоподобных обезьян. Напротив, это, скорее, чрезвычайно общая черта для животных, обладающих голосовым аппаратом. И эта же форма выразительных голосовых реакций, несомненно, лежит в основе возникновения и развития человеческой речи.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Второй: эмоциональные состояния, и особенно аффективные, представляют у шимпанзе сферу поведения, богатую речевыми проявлениями и крайне неблагоприятную для функционирования интеллектуальных реакций. Келер много раз отмечает, как эмоциональная и особенно аффективная реакция совершенно разрушают интеллектуальную операцию шимпанзе.",
+      "id": "VYG-16.13",
+      "indonesian": "Kedua: keadaan emosional, dan terutama afektif, merupakan pada simpanse bidang perilaku yang kaya manifestasi tuturan dan sangat tidak menguntungkan bagi berfungsinya reaksi intelektual. Köhler berkali-kali mencatat bagaimana reaksi emosional dan terutama afektif sama sekali menghancurkan operasi intelektual simpanse.",
+      "russian": "Второй: эмоциональные состояния, и особенно аффективные, представляют у шимпанзе сферу поведения, богатую речевыми проявлениями и крайне неблагоприятную для функционирования интеллектуальных реакций. Келер много раз отмечает, как эмоциональная и особенно аффективная реакция совершенно разрушают интеллектуальную операцию шимпанзе.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "И третий: эмоциональной стороной не исчерпывается функция речи у шимпанзе, и это также не представляет исключительного свойства речи человекоподобных обезьян, также роднит их речь с языком многих других животных видов и также составляет несомненный генетический корень соответствующей функции человеческой речи. Речь не только выразительно-эмоциональная реакция, но и средство психологического контакта с себе подобными. Как обезьяны, наблюдавшиеся Келером, так и шимпанзе Иеркса и Лернед с совершенной несомненностью обнаруживают эту функцию речи. Однако и эта функция связи или контакта нисколько не связана с интеллектуальной реакцией, т.е. с мышлением животного. Это — все та же эмоциональная реакция, составляющая явную и несомненную часть всего эмоционального симптомокомплекса в целом, но часть, выполняющая и с биологической точки зрения, и с точки зрения психологической иную функцию, чем прочие аффективные реакции. Менее всего эта реакция может напомнить намеренное, осмысленное сообщение чего-нибудь или такое же воздействие. По существу, это инстинктивная реакция или, во всяком случае, нечто чрезвычайно близкое к ней.",
+      "id": "VYG-16.14",
+      "indonesian": "Dan ketiga: fungsi tuturan pada simpanse tidak habis pada sisi emosional, dan ini juga tidak merupakan sifat eksklusif tuturan kera antropoid, juga mengerabatkan tuturan mereka dengan bahasa banyak spesies hewan lain dan juga merupakan akar genetis yang tidak diragukan fungsi tuturan manusia yang bersesuaian. Tuturan bukan hanya reaksi ekspresif-emosional, melainkan juga sarana kontak psikologis dengan sesamanya. Baik kera yang diamati Köhler maupun simpanse Yerkes dan Learned dengan kepastian sempurna memperlihatkan fungsi tuturan ini. Akan tetapi fungsi kaitan atau kontak ini pun sama sekali tidak berkaitan dengan reaksi intelektual, yaitu dengan berpikir hewan. Ini adalah reaksi emosional yang sama, yang merupakan bagian yang jelas dan tidak diragukan seluruh kompleks gejala emosional secara keseluruhan, tetapi bagian yang menjalankan, baik dari sudut pandang biologis maupun psikologis, fungsi lain daripada reaksi afektif lainnya. Paling kurang reaksi ini dapat mengingatkan pada penyampaian sesuatu yang disengaja dan bermakna atau pengaruh semacam itu. Pada hakikatnya ini adalah reaksi instingtif atau, bagaimanapun, sesuatu yang luar biasa dekat dengannya.",
+      "russian": "И третий: эмоциональной стороной не исчерпывается функция речи у шимпанзе, и это также не представляет исключительного свойства речи человекоподобных обезьян, также роднит их речь с языком многих других животных видов и также составляет несомненный генетический корень соответствующей функции человеческой речи. Речь не только выразительно-эмоциональная реакция, но и средство психологического контакта с себе подобными. Как обезьяны, наблюдавшиеся Келером, так и шимпанзе Иеркса и Лернед с совершенной несомненностью обнаруживают эту функцию речи. Однако и эта функция связи или контакта нисколько не связана с интеллектуальной реакцией, т.е. с мышлением животного. Это — все та же эмоциональная реакция, составляющая явную и несомненную часть всего эмоционального симптомокомплекса в целом, но часть, выполняющая и с биологической точки зрения, и с точки зрения психологической иную функцию, чем прочие аффективные реакции. Менее всего эта реакция может напомнить намеренное, осмысленное сообщение чего-нибудь или такое же воздействие. По существу, это инстинктивная реакция или, во всяком случае, нечто чрезвычайно близкое к ней.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Едва ли можно сомневаться в том, что эта функция речи принадлежит к числу биологически древнейших форм поведения и находится в генетическом родстве с оптическими и слуховыми сигналами, подаваемыми вожаками в животных сообществах. В последнее время К.Фриш в исследовании языка пчел описал чрезвычайно интересные и теоретически в высшей степени важные формы поведения, выполняющие функцию связи или контакта (19); при всем своеобразии этих форм и при несомненном инстинктивном их происхождении в них нельзя не признать родственное по природе поведение с речевой связью шимпанзе (ср. 10, с. 44). Едва ли после этого можно усомниться в совершенной независимости этой речевой связи от интеллекта.",
+      "id": "VYG-16.15",
+      "indonesian": "Hampir tidak dapat diragukan bahwa fungsi tuturan ini termasuk bilangan bentuk perilaku yang secara biologis paling kuno dan berada dalam kekerabatan genetis dengan sinyal optis dan pendengaran yang diberikan pemimpin dalam masyarakat hewan. Belakangan ini K. Frisch dalam penelitian bahasa lebah menggambarkan bentuk-bentuk perilaku yang luar biasa menarik dan secara teoretis sangat penting, yang menjalankan fungsi kaitan atau kontak (19); dengan segala kekhasan bentuk-bentuk ini dan dengan asal-usul instingtifnya yang tidak diragukan, di dalamnya tidak dapat tidak diakui perilaku yang sekerabat secara alami dengan kaitan tuturan simpanse (bandingkan 10, hlm. 44). Hampir tidak dapat sesudah itu orang meragukan kemandirian sempurna kaitan tuturan ini dari intelek.",
+      "russian": "Едва ли можно сомневаться в том, что эта функция речи принадлежит к числу биологически древнейших форм поведения и находится в генетическом родстве с оптическими и слуховыми сигналами, подаваемыми вожаками в животных сообществах. В последнее время К.Фриш в исследовании языка пчел описал чрезвычайно интересные и теоретически в высшей степени важные формы поведения, выполняющие функцию связи или контакта (19); при всем своеобразии этих форм и при несомненном инстинктивном их происхождении в них нельзя не признать родственное по природе поведение с речевой связью шимпанзе (ср. 10, с. 44). Едва ли после этого можно усомниться в совершенной независимости этой речевой связи от интеллекта.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Мы можем подвести некоторые итоги. Нас интересовало отношение между мышлением и речью в филогенетическом развитии той и другой функции. Для выяснения этого мы прибегли к анализу экспериментальных исследований и наблюдений над языком и интеллектом человекоподобных обезьян. Мы можем кратко формулировать основные выводы, к которым мы пришли и которые нужны нам для дальнейшего анализа проблемы.",
+      "id": "VYG-16.16",
+      "indonesian": "Kita dapat menarik beberapa kesimpulan. Yang menarik perhatian kita ialah hubungan antara berpikir dan tuturan dalam perkembangan filogenetis kedua fungsi itu. Untuk menjelaskan hal ini kita menggunakan analisis penelitian eksperimental dan pengamatan atas bahasa dan intelek kera antropoid. Kita dapat merumuskan secara singkat kesimpulan-kesimpulan pokok yang kita capai dan yang kita perlukan untuk analisis masalah lebih lanjut.",
+      "russian": "Мы можем подвести некоторые итоги. Нас интересовало отношение между мышлением и речью в филогенетическом развитии той и другой функции. Для выяснения этого мы прибегли к анализу экспериментальных исследований и наблюдений над языком и интеллектом человекоподобных обезьян. Мы можем кратко формулировать основные выводы, к которым мы пришли и которые нужны нам для дальнейшего анализа проблемы.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "1. Мышление и речь имеют различные генетические корни.",
+      "id": "VYG-16.17",
+      "indonesian": "1. Berpikir dan tuturan mempunyai akar genetis yang berbeda.",
+      "russian": "1. Мышление и речь имеют различные генетические корни.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "2. Развитие мышления и речи идет по различным линиям и независимо друг от друга.",
+      "id": "VYG-16.18",
+      "indonesian": "2. Perkembangan berpikir dan tuturan berjalan mengikuti garis-garis yang berbeda dan bebas satu sama lain.",
+      "russian": "2. Развитие мышления и речи идет по различным линиям и независимо друг от друга.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "3. Отношение между мышлением и речью не является сколько-нибудь постоянной величиной на всем протяжении филогенетического развития.",
+      "id": "VYG-16.19",
+      "indonesian": "3. Hubungan antara berpikir dan tuturan bukanlah besaran yang sedikit pun tetap sepanjang perkembangan filogenetis.",
+      "russian": "3. Отношение между мышлением и речью не является сколько-нибудь постоянной величиной на всем протяжении филогенетического развития.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "4. Антропоиды обнаруживают человекоподобный интеллект в одних отношениях (зачатки употребления орудий) и человекоподобную речь — совершенно в других (фонетика речи, эмоциональная и зачатки социальной функции речи).",
+      "id": "VYG-16.20",
+      "indonesian": "4. Antropoid memperlihatkan intelek mirip manusia dalam hal-hal tertentu (benih penggunaan alat) dan tuturan mirip manusia dalam hal-hal yang sama sekali lain (fonetika tuturan, fungsi emosional dan benih fungsi sosial tuturan).",
+      "russian": "4. Антропоиды обнаруживают человекоподобный интеллект в одних отношениях (зачатки употребления орудий) и человекоподобную речь — совершенно в других (фонетика речи, эмоциональная и зачатки социальной функции речи).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "[Catatan kaki 1:] Hempelmann признает только экспрессивную функцию языка животных, хотя не отрицает и того, что предупреждающие голосовые сигналы и т.п. выполняют объективно функцию сообщения (P. Hempelmann, Tierpsychologie vom Standpunkte des Biologen, 1926, S. 530).",
+      "id": "VYG-16.21",
+      "indonesian": "[Catatan kaki 1:] Hempelmann hanya mengakui fungsi ekspresif bahasa hewan, meskipun tidak menyangkal juga bahwa sinyal suara peringatan dan sebagainya secara objektif menjalankan fungsi penyampaian (P. Hempelmann, Tierpsychologie vom Standpunkte des Biologen, 1926, hlm. 530).",
+      "russian": "[Catatan kaki 1:] Hempelmann признает только экспрессивную функцию языка животных, хотя не отрицает и того, что предупреждающие голосовые сигналы и т.п. выполняют объективно функцию сообщения (P. Hempelmann, Tierpsychologie vom Standpunkte des Biologen, 1926, S. 530).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "5. Антропоиды не обнаруживают характерного для человека отношения — тесной связи между мышлением и речью. Одно и другое не является сколько-нибудь непосредственно связанным у шимпанзе.",
+      "id": "VYG-16.22",
+      "indonesian": "5. Antropoid tidak memperlihatkan hubungan yang khas bagi manusia, yaitu kaitan erat antara berpikir dan tuturan. Yang satu dan yang lain tidaklah sedikit pun berkaitan langsung pada simpanse.",
+      "russian": "5. Антропоиды не обнаруживают характерного для человека отношения — тесной связи между мышлением и речью. Одно и другое не является сколько-нибудь непосредственно связанным у шимпанзе.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "6. В филогенезе мышления и речи мы можем с несомненностью констатировать доречевую фазу в развитии интеллекта и до-интеллектуальную фазу в развитии речи.",
+      "id": "VYG-16.23",
+      "indonesian": "6. Dalam filogenesis berpikir dan tuturan kita dapat dengan kepastian menetapkan fase pratuturan dalam perkembangan intelek dan fase praintelektual dalam perkembangan tuturan.",
+      "russian": "6. В филогенезе мышления и речи мы можем с несомненностью констатировать доречевую фазу в развитии интеллекта и до-интеллектуальную фазу в развитии речи.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "II",
+      "id": "VYG-16.24",
+      "indonesian": "II",
+      "russian": "II",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "В онтогенезе отношение обеих линий развития — мышления и речи — гораздо более смутно и спутанно. Однако и здесь, совершенно оставляя в стороне всякий вопрос о параллельности онто- и филогенеза или об ином, более сложном отношении между ними, мы можем установить и различные генетические корни, и различные линии в развитии мышления и речи.",
+      "id": "VYG-16.25",
+      "indonesian": "Dalam ontogenesis hubungan kedua garis perkembangan — berpikir dan tuturan — jauh lebih kabur dan kusut. Akan tetapi di sini pun, dengan sama sekali mengesampingkan segala soal tentang kesejajaran onto- dan filogenesis atau tentang hubungan lain yang lebih rumit di antara keduanya, kita dapat menetapkan baik akar genetis yang berbeda maupun garis-garis yang berbeda dalam perkembangan berpikir dan tuturan.",
+      "russian": "В онтогенезе отношение обеих линий развития — мышления и речи — гораздо более смутно и спутанно. Однако и здесь, совершенно оставляя в стороне всякий вопрос о параллельности онто- и филогенеза или об ином, более сложном отношении между ними, мы можем установить и различные генетические корни, и различные линии в развитии мышления и речи.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Только в самое последнее время мы получили объективные, экспериментальные доказательства того, что мышление ребенка в своем развитии проходит доречевую стадию. На ребенка, не владеющего еще речью, были перенесены с соответствующими модификациями опыты Келера над шимпанзе. Келер сам неоднократно привлекал к эксперименту для сравнения ребенка. Бюлер систематически исследовал в этом отношении ребенка.",
+      "id": "VYG-16.26",
+      "indonesian": "Baru pada waktu yang paling belakangan ini kita memperoleh bukti objektif, eksperimental bahwa berpikir anak dalam perkembangannya melewati stadium pratuturan. Kepada anak yang belum menguasai tuturan dialihkan, dengan modifikasi yang bersesuaian, percobaan Köhler atas simpanse. Köhler sendiri berkali-kali melibatkan anak dalam eksperimen untuk perbandingan. Bühler secara sistematis meneliti anak dalam hal ini.",
+      "russian": "Только в самое последнее время мы получили объективные, экспериментальные доказательства того, что мышление ребенка в своем развитии проходит доречевую стадию. На ребенка, не владеющего еще речью, были перенесены с соответствующими модификациями опыты Келера над шимпанзе. Келер сам неоднократно привлекал к эксперименту для сравнения ребенка. Бюлер систематически исследовал в этом отношении ребенка.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "«Это были действия, — рассказывает он о своих опытах, — совершенно похожие на действия шимпанзе, и поэтому эту фазу детской жизни можно довольно удачно назвать шимпанзеподобным возрастом; у данного ребенка последний обнимал 10-й, 11-й и 12-й месяцы... В шимпанзеподобном возрасте ребенок делает свои первые изобретения, конечно, крайне примитивные, но в духовном смысле чрезвычайно важные» (13, с. 97).",
+      "id": "VYG-16.27",
+      "indonesian": "“Itu adalah tindakan-tindakan,” ia menceritakan tentang percobaannya, “yang sama sekali mirip tindakan simpanse, dan karena itu fase kehidupan anak ini dapat dengan cukup berhasil disebut usia mirip simpanse; pada anak tertentu itu yang terakhir ini mencakup bulan ke-10, ke-11, dan ke-12... Dalam usia mirip simpanse anak membuat penemuan-penemuan pertamanya, tentu sangat primitif, tetapi dalam arti rohani luar biasa penting” (13, hlm. 97).",
+      "russian": "«Это были действия, — рассказывает он о своих опытах, — совершенно похожие на действия шимпанзе, и поэтому эту фазу детской жизни можно довольно удачно назвать шимпанзеподобным возрастом; у данного ребенка последний обнимал 10-й, 11-й и 12-й месяцы... В шимпанзеподобном возрасте ребенок делает свои первые изобретения, конечно, крайне примитивные, но в духовном смысле чрезвычайно важные» (13, с. 97).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Что теоретически имеет наибольшее значение в этих опытах, — как в опытах над шимпанзе, — это независимость зачатков интеллектуальных реакций от речи. Отмечая это, Бюлер пишет: «Говорили, что в начале становления человека (Menschwerdung) стоит речь; может быть, но до него есть еще инструментальное мышление (Werkzeugdeken), т.е. понимание механических соединений и придумывание механических средств для механических конечных целей, или, можно сказать еще короче, еще до речи действие становится субъективно осмысленным, т.е. все равно что сознательно-целесообразным» (13, с. 100).",
+      "id": "VYG-16.28",
+      "indonesian": "Yang secara teoretis mempunyai arti terbesar dalam percobaan-percobaan ini — seperti dalam percobaan atas simpanse — ialah kemandirian benih reaksi intelektual dari tuturan. Sambil mencatat hal ini, Bühler menulis: “Dikatakan bahwa pada awal menjadi-manusia (Menschwerdung) berdirilah tuturan; mungkin, tetapi sebelumnya masih ada berpikir instrumental (Werkzeugdenken), yaitu pemahaman kaitan mekanis dan penemuan sarana mekanis untuk tujuan akhir mekanis, atau, dapat dikatakan lebih singkat lagi, bahkan sebelum tuturan tindakan menjadi bermakna secara subjektif, yaitu sama saja dengan sadar-bertujuan” (13, hlm. 100).",
+      "russian": "Что теоретически имеет наибольшее значение в этих опытах, — как в опытах над шимпанзе, — это независимость зачатков интеллектуальных реакций от речи. Отмечая это, Бюлер пишет: «Говорили, что в начале становления человека (Menschwerdung) стоит речь; может быть, но до него есть еще инструментальное мышление (Werkzeugdeken), т.е. понимание механических соединений и придумывание механических средств для механических конечных целей, или, можно сказать еще короче, еще до речи действие становится субъективно осмысленным, т.е. все равно что сознательно-целесообразным» (13, с. 100).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Доинтеллектуальные корни речи в развитии ребенка были установлены очень давно. Крик, лепет и даже первые слова ребенка являются совершенно явными стадиями в развитии речи, но стадиями доинтеллектуальными. Они не имеют ничего общего с развитием мышления.",
+      "id": "VYG-16.29",
+      "indonesian": "Akar praintelektual tuturan dalam perkembangan anak telah ditetapkan sejak lama. Tangisan, celoteh, dan bahkan kata-kata pertama anak adalah stadium yang sama sekali jelas dalam perkembangan tuturan, tetapi stadium praintelektual. Mereka tidak mempunyai kesamaan apa pun dengan perkembangan berpikir.",
+      "russian": "Доинтеллектуальные корни речи в развитии ребенка были установлены очень давно. Крик, лепет и даже первые слова ребенка являются совершенно явными стадиями в развитии речи, но стадиями доинтеллектуальными. Они не имеют ничего общего с развитием мышления.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Общепринятый взгляд рассматривал детскую речь на этой ступени ее развития как эмоциональную форму поведения по преимуществу. Новейшие исследования (Ш. Бюлер и др. — первых форм социального поведения ребенка и инвентаря его реакций в первый год — и ее сотрудниц Гетцер и Тудер-Гарт — ранних реакций ребенка на человеческий голос) показали, что в первый год жизни ребенка, т.е. именно на доинтеллектуальной ступени развития его речи, мы находим богатое развитие социальной функции речи.",
+      "id": "VYG-16.30",
+      "indonesian": "Pandangan yang diterima umum memandang tuturan anak pada anak tangga perkembangannya ini sebagai bentuk perilaku emosional terutama. Penelitian-penelitian terbaru (Ch. Bühler dan lain-lain — tentang bentuk-bentuk pertama perilaku sosial anak dan inventaris reaksinya pada tahun pertama — dan rekan-rekan kerjanya Hetzer dan Tudor-Hart — tentang reaksi awal anak terhadap suara manusia) menunjukkan bahwa pada tahun pertama kehidupan anak, yaitu justru pada anak tangga praintelektual perkembangan tuturannya, kita menemukan perkembangan yang kaya fungsi sosial tuturan.",
+      "russian": "Общепринятый взгляд рассматривал детскую речь на этой ступени ее развития как эмоциональную форму поведения по преимуществу. Новейшие исследования (Ш. Бюлер и др. — первых форм социального поведения ребенка и инвентаря его реакций в первый год — и ее сотрудниц Гетцер и Тудер-Гарт — ранних реакций ребенка на человеческий голос) показали, что в первый год жизни ребенка, т.е. именно на доинтеллектуальной ступени развития его речи, мы находим богатое развитие социальной функции речи.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Относительно сложный и богатый социальный контакт ребенка приводит к чрезвычайно раннему развитию «средств связи». С несомненностью удалось установить однозначные специфические реакции на человеческий голос у ребенка уже на третьей неделе жизни (предсоциальные реакции) и первую социальную реакцию на человеческий голос на втором месяце (20, с. 124). Равным образом смех, лепет, показывание, жесты в первые же месяцы жизни ребенка выступают в роли средств социального контакта.",
+      "id": "VYG-16.31",
+      "indonesian": "Kontak sosial anak yang relatif rumit dan kaya membawa kepada perkembangan yang luar biasa dini “sarana kaitan”. Dengan kepastian berhasil ditetapkan reaksi spesifik yang tak bermakna ganda terhadap suara manusia pada anak sudah pada minggu ketiga kehidupan (reaksi prasosial) dan reaksi sosial pertama terhadap suara manusia pada bulan kedua (20, hlm. 124). Demikian pula tawa, celoteh, penunjukan, gerak isyarat pada bulan-bulan pertama kehidupan anak tampil dalam peran sarana kontak sosial.",
+      "russian": "Относительно сложный и богатый социальный контакт ребенка приводит к чрезвычайно раннему развитию «средств связи». С несомненностью удалось установить однозначные специфические реакции на человеческий голос у ребенка уже на третьей неделе жизни (предсоциальные реакции) и первую социальную реакцию на человеческий голос на втором месяце (20, с. 124). Равным образом смех, лепет, показывание, жесты в первые же месяцы жизни ребенка выступают в роли средств социального контакта.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Мы находим, таким образом, у ребенка первого года жизни уже ясно выраженными те две функции речи, которые знакомы нам по филогенезу.",
+      "id": "VYG-16.32",
+      "indonesian": "Kita menemukan, dengan demikian, pada anak tahun pertama kehidupan sudah terungkap dengan jelas kedua fungsi tuturan yang kita kenal dari filogenesis.",
+      "russian": "Мы находим, таким образом, у ребенка первого года жизни уже ясно выраженными те две функции речи, которые знакомы нам по филогенезу.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Но самое важное, что мы знаем о развитии мышления и речи у ребенка, заключается в том, что в известный момент, приходящийся на ранний возраст (около двух лет), линии развития мышления и речи, которые шли до сих пор раздельно, перекрещиваются, совпадают в своем развитии и дают начало совершенно новой форме поведения, столь характерной для человека.",
+      "id": "VYG-16.33",
+      "indonesian": "Tetapi hal terpenting yang kita ketahui tentang perkembangan berpikir dan tuturan pada anak terletak pada kenyataan bahwa pada momen tertentu, yang jatuh pada usia dini (sekitar dua tahun), garis-garis perkembangan berpikir dan tuturan, yang sampai saat itu berjalan terpisah, berpotongan, berimpit dalam perkembangannya, dan memberi awal kepada bentuk perilaku yang sama sekali baru, yang begitu khas bagi manusia.",
+      "russian": "Но самое важное, что мы знаем о развитии мышления и речи у ребенка, заключается в том, что в известный момент, приходящийся на ранний возраст (около двух лет), линии развития мышления и речи, которые шли до сих пор раздельно, перекрещиваются, совпадают в своем развитии и дают начало совершенно новой форме поведения, столь характерной для человека.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "В. Штерн лучше и раньше других описал это важнейшее в психологическом развитии ребенка событие. Он показал, как у ребенка «пробуждается темное сознание значения языка и воля к его завоеванию». Ребенок в эту пору, — как говорит Штерн, — делает величайшее открытие в своей жизни. Он открывает, что «каждая вещь имеет свое имя» (21, с. 89).",
+      "id": "VYG-16.34",
+      "indonesian": "W. Stern lebih baik dan lebih awal daripada yang lain menggambarkan peristiwa terpenting dalam perkembangan psikologis anak ini. Ia menunjukkan bagaimana pada anak “terbangun kesadaran gelap akan arti bahasa dan kehendak untuk menaklukkannya”. Anak pada masa ini, sebagaimana kata Stern, membuat penemuan terbesar dalam hidupnya. Ia menemukan bahwa “setiap benda mempunyai namanya sendiri” (21, hlm. 89).",
+      "russian": "В. Штерн лучше и раньше других описал это важнейшее в психологическом развитии ребенка событие. Он показал, как у ребенка «пробуждается темное сознание значения языка и воля к его завоеванию». Ребенок в эту пору, — как говорит Штерн, — делает величайшее открытие в своей жизни. Он открывает, что «каждая вещь имеет свое имя» (21, с. 89).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Этот переломный момент, начиная с которого речь становится интеллектуальной, а мышление — речевым, характеризуется двумя совершенно несомненными и объективными признаками, по которым мы можем с достоверностью судить о том, произошел ли этот перелом в развитии речи или нет еще, а также — в случаях ненормального и задержанного развития речи — насколько этот момент сдвинулся во времени по сравнению с развитием нормального ребенка. Оба эти момента тесно связаны между собой.",
+      "id": "VYG-16.35",
+      "indonesian": "Momen peralihan ini, mulai dari mana tuturan menjadi intelektual dan berpikir menjadi tuturan, dicirikan oleh dua tanda yang sama sekali tidak diragukan dan objektif, yang dengannya kita dapat menilai dengan kepastian apakah peralihan dalam perkembangan tuturan ini sudah terjadi atau belum, dan juga — dalam kasus perkembangan tuturan yang tidak normal dan terlambat — sejauh mana momen ini bergeser dalam waktu dibandingkan dengan perkembangan anak normal. Kedua momen ini berkaitan erat satu sama lain.",
+      "russian": "Этот переломный момент, начиная с которого речь становится интеллектуальной, а мышление — речевым, характеризуется двумя совершенно несомненными и объективными признаками, по которым мы можем с достоверностью судить о том, произошел ли этот перелом в развитии речи или нет еще, а также — в случаях ненормального и задержанного развития речи — насколько этот момент сдвинулся во времени по сравнению с развитием нормального ребенка. Оба эти момента тесно связаны между собой.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Первый заключается в том, что ребенок, у которого произошел этот перелом, начинает активно расширять свой словарь, свой запас слов, спрашивая о каждой новой вещи, как это называется. Второй момент заключается в чрезвычайно быстром, скачкообразном увеличении запаса слов, возникающем на основе активного расширения словаря ребенка.",
+      "id": "VYG-16.36",
+      "indonesian": "Yang pertama terletak pada kenyataan bahwa anak, yang padanya peralihan ini terjadi, mulai aktif memperluas kosakatanya, persediaan katanya, dengan bertanya tentang setiap benda baru, apa namanya. Momen kedua terletak pada pertambahan persediaan kata yang luar biasa cepat, melompat, yang timbul atas dasar perluasan aktif kosakata anak.",
+      "russian": "Первый заключается в том, что ребенок, у которого произошел этот перелом, начинает активно расширять свой словарь, свой запас слов, спрашивая о каждой новой вещи, как это называется. Второй момент заключается в чрезвычайно быстром, скачкообразном увеличении запаса слов, возникающем на основе активного расширения словаря ребенка.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Как известно, животное может усвоить отдельные слова человеческой речи и применять их в соответствующих ситуациях. Ребенок до наступления этого периода также усваивает отдельные слова, которые являются для него условными стимулами или заместителями отдельных предметов, людей, действий, состояний, желаний. Однако в этой стадии ребенок знает столько слов, сколько ему дано окружающими его людьми.",
+      "id": "VYG-16.37",
+      "indonesian": "Seperti diketahui, hewan dapat menguasai kata-kata tersendiri tuturan manusia dan menerapkannya dalam situasi yang bersesuaian. Anak sebelum datangnya periode ini juga menguasai kata-kata tersendiri, yang baginya adalah rangsangan bersyarat atau pengganti benda, orang, tindakan, keadaan, keinginan tersendiri. Akan tetapi dalam stadium ini anak mengetahui kata sebanyak yang diberikan kepadanya oleh orang-orang di sekitarnya.",
+      "russian": "Как известно, животное может усвоить отдельные слова человеческой речи и применять их в соответствующих ситуациях. Ребенок до наступления этого периода также усваивает отдельные слова, которые являются для него условными стимулами или заместителями отдельных предметов, людей, действий, состояний, желаний. Однако в этой стадии ребенок знает столько слов, сколько ему дано окружающими его людьми.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Сейчас положение становится принципиально совершенно иным. Ребенок, видя новый предмет, спрашивает, как это называется. Ребенок сам нуждается в слове и активно стремится овладеть знаком, принадлежащим предмету, знаком, который служит для называния и сообщения. Если первая стадия в развитии детской речи, как справедливо показал Мейман, является по своему психологическому значению аффективно-волевой, то, начиная с этого момента, речь вступает в интеллектуальную фазу своего развития. Ребенок как бы открывает символическую функцию речи.",
+      "id": "VYG-16.38",
+      "indonesian": "Sekarang keadaannya menjadi secara prinsipil sama sekali lain. Anak, melihat benda baru, bertanya apa namanya. Anak sendiri membutuhkan kata dan aktif berusaha menguasai tanda yang dimiliki benda, tanda yang berfungsi untuk penamaan dan penyampaian. Jika stadium pertama dalam perkembangan tuturan anak, sebagaimana ditunjukkan Meumann dengan tepat, menurut arti psikologisnya adalah afektif-kehendak, maka mulai dari momen ini tuturan memasuki fase intelektual perkembangannya. Anak seolah-olah menemukan fungsi simbolis tuturan.",
+      "russian": "Сейчас положение становится принципиально совершенно иным. Ребенок, видя новый предмет, спрашивает, как это называется. Ребенок сам нуждается в слове и активно стремится овладеть знаком, принадлежащим предмету, знаком, который служит для называния и сообщения. Если первая стадия в развитии детской речи, как справедливо показал Мейман, является по своему психологическому значению аффективно-волевой, то, начиная с этого момента, речь вступает в интеллектуальную фазу своего развития. Ребенок как бы открывает символическую функцию речи.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "«Только что описанный процесс, — говорит Штерн, — можно уже вне всяких сомнений определить как мыслительную деятельность ребенка в собственном смысле слова; понимание отношения между знаком и значением, которое проявляется здесь у ребенка, есть нечто принципиально иное, чем простое пользование представлениями и их ассоциациями, а требование, чтобы каждому предмету какого бы то ни было рода принадлежало свое название, можно считать действительным, быть может, первым общим понятием ребенка» (21, с. 90).",
+      "id": "VYG-16.39",
+      "indonesian": "“Proses yang baru saja digambarkan,” kata Stern, “sudah dapat di luar segala keraguan ditentukan sebagai kegiatan berpikir anak dalam arti kata yang sebenarnya; pemahaman hubungan antara tanda dan arti, yang menampakkan diri di sini pada anak, adalah sesuatu yang secara prinsipil lain daripada penggunaan sederhana representasi dan asosiasinya, dan tuntutan agar setiap benda dari jenis apa pun memiliki namanya sendiri dapat dianggap konsep umum anak yang sesungguhnya, mungkin yang pertama” (21, hlm. 90).",
+      "russian": "«Только что описанный процесс, — говорит Штерн, — можно уже вне всяких сомнений определить как мыслительную деятельность ребенка в собственном смысле слова; понимание отношения между знаком и значением, которое проявляется здесь у ребенка, есть нечто принципиально иное, чем простое пользование представлениями и их ассоциациями, а требование, чтобы каждому предмету какого бы то ни было рода принадлежало свое название, можно считать действительным, быть может, первым общим понятием ребенка» (21, с. 90).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "На этом следует остановиться, ибо здесь в генетическом пункте пересечения мышления и речи впервые завязывается тот узел, который называется проблемой мышления и речи. Что же представляет собой этот момент, это «величайшее открытие в жизни ребенка», и верно ли толкование Штерна?",
+      "id": "VYG-16.40",
+      "indonesian": "Pada hal ini patut berhenti, sebab di sini pada titik genetis perpotongan berpikir dan tuturan untuk pertama kali terikat simpul yang disebut masalah berpikir dan tuturan. Apakah sebenarnya momen ini, “penemuan terbesar dalam kehidupan anak” ini, dan benarkah tafsiran Stern?",
+      "russian": "На этом следует остановиться, ибо здесь в генетическом пункте пересечения мышления и речи впервые завязывается тот узел, который называется проблемой мышления и речи. Что же представляет собой этот момент, это «величайшее открытие в жизни ребенка», и верно ли толкование Штерна?",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Бюлер сравнивает это открытие с изобретениями шимпанзе. «Можно толковать и поворачивать это обстоятельство как угодно, — говорит он, — но всегда в решающем пункте обнаружится психологическая параллель с изобретениями шимпанзе» (22, с. 55). Ту же мысль развивает и К. Коффка.",
+      "id": "VYG-16.41",
+      "indonesian": "Bühler membandingkan penemuan ini dengan penemuan-penemuan simpanse. “Keadaan ini dapat ditafsirkan dan diputar bagaimana pun,” katanya, “tetapi selalu pada titik yang menentukan akan terungkap paralel psikologis dengan penemuan-penemuan simpanse” (22, hlm. 55). Pikiran yang sama dikembangkan juga oleh K. Koffka.",
+      "russian": "Бюлер сравнивает это открытие с изобретениями шимпанзе. «Можно толковать и поворачивать это обстоятельство как угодно, — говорит он, — но всегда в решающем пункте обнаружится психологическая параллель с изобретениями шимпанзе» (22, с. 55). Ту же мысль развивает и К. Коффка.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "«Функция называния (Namengebung), — говорит он, — есть открытие, изобретение ребенка, обнаруживающее полную параллель с изобретениями шимпанзе. Мы видели, что эти последние являются структурным действием, следовательно, мы можем видеть и в названии структурное действие. Мы сказали бы, что слово входит в структуру вещи так, как палка — в ситуацию желания овладеть плодом» (23, с. 243).",
+      "id": "VYG-16.42",
+      "indonesian": "“Fungsi penamaan (Namengebung),” katanya, “adalah penemuan, ciptaan anak, yang memperlihatkan paralel penuh dengan penemuan-penemuan simpanse. Kita telah melihat bahwa yang terakhir ini adalah tindakan struktural; karena itu kita dapat melihat juga dalam penamaan tindakan struktural. Kami akan mengatakan bahwa kata masuk ke dalam struktur benda sebagaimana tongkat masuk ke dalam situasi keinginan menguasai buah” (23, hlm. 243).",
+      "russian": "«Функция называния (Namengebung), — говорит он, — есть открытие, изобретение ребенка, обнаруживающее полную параллель с изобретениями шимпанзе. Мы видели, что эти последние являются структурным действием, следовательно, мы можем видеть и в названии структурное действие. Мы сказали бы, что слово входит в структуру вещи так, как палка — в ситуацию желания овладеть плодом» (23, с. 243).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Так это или не так, насколько и до какой степени верна аналогия между открытием сигнификативной функции слова у ребенка и открытием «функционального значения» орудия в палке у шимпанзе, в чем обе эти операции различаются — обо всем этом мы будем говорить особо при выяснении функционального и структурного отношения между мышлением и речью. Здесь нам важно отметить только один принципиально важный момент: лишь на известной, относительно высокой стадии развития мышления и речи становится возможным «величайшее открытие в жизни ребенка». Для того чтобы «открыть» речь, надо мыслить.",
+      "id": "VYG-16.43",
+      "indonesian": "Benarkah itu atau tidak, sejauh mana dan sampai tingkat apa analogi antara penemuan fungsi signifikatif kata pada anak dan penemuan “arti fungsional” alat dalam tongkat pada simpanse itu benar, dalam hal apa kedua operasi ini berbeda — tentang semua ini kita akan berbicara khusus ketika menjelaskan hubungan fungsional dan struktural antara berpikir dan tuturan. Di sini bagi kami penting mencatat hanya satu momen yang penting secara prinsipil: hanya pada stadium perkembangan berpikir dan tuturan tertentu yang relatif tinggi “penemuan terbesar dalam kehidupan anak” menjadi mungkin. Untuk “menemukan” tuturan, orang harus berpikir.",
+      "russian": "Так это или не так, насколько и до какой степени верна аналогия между открытием сигнификативной функции слова у ребенка и открытием «функционального значения» орудия в палке у шимпанзе, в чем обе эти операции различаются — обо всем этом мы будем говорить особо при выяснении функционального и структурного отношения между мышлением и речью. Здесь нам важно отметить только один принципиально важный момент: лишь на известной, относительно высокой стадии развития мышления и речи становится возможным «величайшее открытие в жизни ребенка». Для того чтобы «открыть» речь, надо мыслить.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Мы можем кратко формулировать наши выводы:",
+      "id": "VYG-16.44",
+      "indonesian": "Kita dapat merumuskan kesimpulan-kesimpulan kami secara singkat:",
+      "russian": "Мы можем кратко формулировать наши выводы:",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "1. В онтогенетическом развитии мышления и речи мы также находим различные корни того и другого процесса.",
+      "id": "VYG-16.45",
+      "indonesian": "1. Dalam perkembangan ontogenetis berpikir dan tuturan kita juga menemukan akar yang berbeda kedua proses itu.",
+      "russian": "1. В онтогенетическом развитии мышления и речи мы также находим различные корни того и другого процесса.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "2. В развитии речи ребенка мы с несомненностью можем констатировать «доинтеллектуальную стадию», так же как и в развитии мышления — «доречевую стадию».",
+      "id": "VYG-16.46",
+      "indonesian": "2. Dalam perkembangan tuturan anak kita dengan kepastian dapat menetapkan “stadium praintelektual”, sama seperti dalam perkembangan berpikir “stadium pratuturan”.",
+      "russian": "2. В развитии речи ребенка мы с несомненностью можем констатировать «доинтеллектуальную стадию», так же как и в развитии мышления — «доречевую стадию».",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "3. До известного момента то и другое развитие идет по различным линиям, независимо одно от другого.",
+      "id": "VYG-16.47",
+      "indonesian": "3. Sampai momen tertentu kedua perkembangan berjalan mengikuti garis-garis yang berbeda, bebas satu dari yang lain.",
+      "russian": "3. До известного момента то и другое развитие идет по различным линиям, независимо одно от другого.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "4. В известном пункте обе линии пересекаются, после чего мышление становится речевым, а речь становится интеллектуальной.",
+      "id": "VYG-16.48",
+      "indonesian": "4. Pada titik tertentu kedua garis berpotongan, sesudah itu berpikir menjadi tuturan dan tuturan menjadi intelektual.",
+      "russian": "4. В известном пункте обе линии пересекаются, после чего мышление становится речевым, а речь становится интеллектуальной.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "III",
+      "id": "VYG-16.49",
+      "indonesian": "III",
+      "russian": "III",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Как ни решать сложный и все еще спорный теоретический вопрос об отношении мышления и речи, нельзя не признать решающего и исключительного значения процессов внутренней речи для развития мышления. Значение внутренней речи для всего нашего мышления так велико, что многие психологи даже отождествляют внутреннюю речь и мышление. С их точки зрения, мышление есть не что иное, как заторможенная, задержанная, беззвучная речь. Однако в психологии не выяснено ни то, каким образом происходит превращение внешней речи во внутреннюю, ни то, в каком примерно возрасте совершается это важнейшее изменение, как оно протекает, чем вызывается и какова вообще его генетическая характеристика.",
+      "id": "VYG-16.50",
+      "indonesian": "Bagaimanapun orang memecahkan soal teoretis yang rumit dan masih diperdebatkan tentang hubungan berpikir dan tuturan, orang tidak dapat tidak mengakui arti yang menentukan dan luar biasa proses-proses tuturan batin bagi perkembangan berpikir. Arti tuturan batin bagi seluruh berpikir kita begitu besar sehingga banyak psikolog bahkan menyamakan tuturan batin dan berpikir. Dari sudut pandang mereka, berpikir tidak lain adalah tuturan yang terhambat, tertahan, tanpa bunyi. Akan tetapi dalam psikologi belum dijelaskan baik bagaimana terjadinya perubahan tuturan lahir menjadi tuturan batin, maupun pada usia kira-kira berapa perubahan terpenting ini berlangsung, bagaimana ia berjalan, oleh apa ia ditimbulkan, dan bagaimana pada umumnya ciri genetisnya.",
+      "russian": "Как ни решать сложный и все еще спорный теоретический вопрос об отношении мышления и речи, нельзя не признать решающего и исключительного значения процессов внутренней речи для развития мышления. Значение внутренней речи для всего нашего мышления так велико, что многие психологи даже отождествляют внутреннюю речь и мышление. С их точки зрения, мышление есть не что иное, как заторможенная, задержанная, беззвучная речь. Однако в психологии не выяснено ни то, каким образом происходит превращение внешней речи во внутреннюю, ни то, в каком примерно возрасте совершается это важнейшее изменение, как оно протекает, чем вызывается и какова вообще его генетическая характеристика.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Уотсон, отождествляющий мышление с внутренней речью, со всей справедливостью констатирует, что мы не знаем, «на какой точке организации своей речи дети совершают переход от открытой речи к шепоту и потом к скрытой речи», так как этот вопрос «исследовался лишь случайно» (24, с. 293). Но нам представляется (в свете наших экспериментов и наблюдений, а также из того, что мы знаем о развитии речи ребенка вообще) самая постановка вопроса, применяемая Уотсоном, в корне неправильной.",
+      "id": "VYG-16.51",
+      "indonesian": "Watson, yang menyamakan berpikir dengan tuturan batin, dengan segala keadilan menetapkan bahwa kita tidak tahu “pada titik organisasi tuturannya yang mana anak-anak melakukan peralihan dari tuturan terbuka ke bisikan dan kemudian ke tuturan tersembunyi”, karena soal ini “hanya diteliti secara kebetulan” (24, hlm. 293). Tetapi bagi kami (dalam cahaya eksperimen dan pengamatan kami, dan juga dari apa yang kita ketahui tentang perkembangan tuturan anak pada umumnya) perumusan soal itu sendiri yang dipakai Watson tampak salah pada akarnya.",
+      "russian": "Уотсон, отождествляющий мышление с внутренней речью, со всей справедливостью констатирует, что мы не знаем, «на какой точке организации своей речи дети совершают переход от открытой речи к шепоту и потом к скрытой речи», так как этот вопрос «исследовался лишь случайно» (24, с. 293). Но нам представляется (в свете наших экспериментов и наблюдений, а также из того, что мы знаем о развитии речи ребенка вообще) самая постановка вопроса, применяемая Уотсоном, в корне неправильной.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Нет никаких веских оснований допускать, что развитие внутренней речи совершается чисто механическим путем, путем постепенного уменьшения звучности речи, что переход от внешней (открытой) к внутренней (скрытой) речи совершается через шепот, т.е. полутихую речь. Едва ли дело происходит так, что ребенок начинает постепенно говорить все тише и тише и в результате этого процесса приходит в конце концов к беззвучной речи. Другими словами, мы склонны отрицать, что в генезе детской речи имеется следующая последовательность этапов: громкая речь — шепот — внутренняя речь.",
+      "id": "VYG-16.52",
+      "indonesian": "Tidak ada alasan berbobot apa pun untuk menerima bahwa perkembangan tuturan batin berlangsung dengan jalan yang murni mekanis, dengan jalan berkurangnya keberbunyi tuturan secara berangsur, bahwa peralihan dari tuturan lahir (terbuka) ke tuturan batin (tersembunyi) berlangsung melalui bisikan, yaitu tuturan setengah pelan. Hampir tidak mungkin persoalannya terjadi sedemikian rupa sehingga anak mulai berangsur berbicara makin pelan dan makin pelan dan sebagai hasil proses ini akhirnya sampai kepada tuturan tanpa bunyi. Dengan kata lain, kami cenderung menyangkal bahwa dalam genesis tuturan anak terdapat urutan tahap berikut: tuturan keras — bisikan — tuturan batin.",
+      "russian": "Нет никаких веских оснований допускать, что развитие внутренней речи совершается чисто механическим путем, путем постепенного уменьшения звучности речи, что переход от внешней (открытой) к внутренней (скрытой) речи совершается через шепот, т.е. полутихую речь. Едва ли дело происходит так, что ребенок начинает постепенно говорить все тише и тише и в результате этого процесса приходит в конце концов к беззвучной речи. Другими словами, мы склонны отрицать, что в генезе детской речи имеется следующая последовательность этапов: громкая речь — шепот — внутренняя речь.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Не спасает дело и другое, фактически столь же мало обоснованное предположение Уотсона. «Может быть, — говорит он далее, — с самого начала все три вида подвигаются совместно» (24, с. 293). Нет никаких решительно объективных данных, которые говорили бы в пользу этого «может быть». Наоборот, признаваемое всеми, в том числе и Уотсоном, глубокое функциональное и структурное различие открытой и внутренней речи говорит против этого.",
+      "id": "VYG-16.53",
+      "indonesian": "Tidak menyelamatkan persoalan pula dugaan Watson yang lain, yang secara faktual sama sedikit berdasarnya. “Mungkin,” katanya lebih lanjut, “sejak awal ketiga jenis itu bergerak bersama” (24, hlm. 293). Sama sekali tidak ada data objektif yang berbicara mendukung “mungkin” ini. Sebaliknya, perbedaan fungsional dan struktural yang dalam antara tuturan terbuka dan tuturan batin, yang diakui semua orang, termasuk Watson, berbicara menentangnya.",
+      "russian": "Не спасает дело и другое, фактически столь же мало обоснованное предположение Уотсона. «Может быть, — говорит он далее, — с самого начала все три вида подвигаются совместно» (24, с. 293). Нет никаких решительно объективных данных, которые говорили бы в пользу этого «может быть». Наоборот, признаваемое всеми, в том числе и Уотсоном, глубокое функциональное и структурное различие открытой и внутренней речи говорит против этого.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "«Они действительно мыслят вслух», — говорит Уотсон о детях раннего возраста и видит с полным основанием причину в том, что «их среда не требует быстрого превращения речи, проявляющейся вовне, в скрытую» (24, с. 293). «Даже если бы мы могли развернуть все скрытые процессы и записать их на чувствительной пластинке, — развивается дальше та же мысль, — или на цилиндре фонографа, все же в них имелось бы так много сокращений, коротких замыканий и экономии, что они были бы неузнаваемы, если только не проследить их образования от исходного пункта, где они совершенны и социальны по характеру, до их конечной стадии, где они будут служить для индивидуальных, но не для социальных приспособлений» (24, с. 294).",
+      "id": "VYG-16.54",
+      "indonesian": "“Mereka sungguh berpikir dengan suara keras,” kata Watson tentang anak usia dini dan melihat dengan alasan penuh sebabnya pada kenyataan bahwa “lingkungan mereka tidak menuntut perubahan cepat tuturan yang menampakkan diri ke luar menjadi tuturan tersembunyi” (24, hlm. 293). “Bahkan seandainya kita dapat membentangkan semua proses tersembunyi dan merekamnya pada pelat yang peka,” pikiran yang sama dikembangkan lebih lanjut, “atau pada silinder fonograf, tetap di dalamnya akan terdapat begitu banyak singkatan, hubungan singkat, dan penghematan sehingga mereka tidak akan dikenali, kecuali jika orang menelusuri pembentukannya dari titik awal, tempat mereka sempurna dan sosial menurut sifatnya, sampai stadium akhirnya, tempat mereka akan berfungsi untuk penyesuaian individual, tetapi bukan sosial” (24, hlm. 294).",
+      "russian": "«Они действительно мыслят вслух», — говорит Уотсон о детях раннего возраста и видит с полным основанием причину в том, что «их среда не требует быстрого превращения речи, проявляющейся вовне, в скрытую» (24, с. 293). «Даже если бы мы могли развернуть все скрытые процессы и записать их на чувствительной пластинке, — развивается дальше та же мысль, — или на цилиндре фонографа, все же в них имелось бы так много сокращений, коротких замыканий и экономии, что они были бы неузнаваемы, если только не проследить их образования от исходного пункта, где они совершенны и социальны по характеру, до их конечной стадии, где они будут служить для индивидуальных, но не для социальных приспособлений» (24, с. 294).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Где же основания предполагать, что два процесса, столь различные функционально (социальные и индивидуальные приспособления) и структурно (изменение речевого процесса до неузнаваемости вследствие сокращений, коротких замыканий и экономии), как процессы внешней и внутренней речи, окажутся генетически параллельными, продвигающимися совместно, т.е. одновременными или связанными между собой последовательно через третий, переходный процесс (шепот), который чисто механически, формально, по внешнему количественному признаку, т.е. чисто фенотипически, занимает это среднее место между двумя другими процессами, но не является в функциональном и структурном отношении, т.е. генотипически, ни в какой степени переходным.",
+      "id": "VYG-16.55",
+      "indonesian": "Di manakah dasar untuk menduga bahwa dua proses yang begitu berbeda secara fungsional (penyesuaian sosial dan individual) dan struktural (perubahan proses tuturan sampai tidak dikenali akibat singkatan, hubungan singkat, dan penghematan), seperti proses tuturan lahir dan tuturan batin, akan ternyata sejajar secara genetis, bergerak bersama, yaitu bersamaan atau berkaitan satu sama lain secara berurutan melalui proses ketiga yang peralihan (bisikan), yang secara murni mekanis, formal, menurut ciri kuantitatif lahiriah, yaitu murni fenotipis, menempati tempat tengah ini di antara dua proses lain, tetapi dalam hal fungsional dan struktural, yaitu genotipis, tidak dalam tingkat apa pun bersifat peralihan.",
+      "russian": "Где же основания предполагать, что два процесса, столь различные функционально (социальные и индивидуальные приспособления) и структурно (изменение речевого процесса до неузнаваемости вследствие сокращений, коротких замыканий и экономии), как процессы внешней и внутренней речи, окажутся генетически параллельными, продвигающимися совместно, т.е. одновременными или связанными между собой последовательно через третий, переходный процесс (шепот), который чисто механически, формально, по внешнему количественному признаку, т.е. чисто фенотипически, занимает это среднее место между двумя другими процессами, но не является в функциональном и структурном отношении, т.е. генотипически, ни в какой степени переходным.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Это последнее утверждение мы имели возможность проверить экспериментально, изучая речь шепотом у детей раннего возраста. Наше исследование показало, что: 1) в структурном отношении речь шепотом не обнаруживает сколько-нибудь значительных изменений и уклонений от громкой речи, а главное — изменений, характерных по тенденции для внутренней речи; 2) в функциональном отношении речь шепотом также глубоко отличается от внутренней речи и не обнаруживает даже в тенденции сходных черт; 3) в генетическом отношении, наконец, речь шепотом может быть вызвана очень рано, но сама не развивается спонтанно сколько-нибудь заметным образом до самого школьного возраста. Единственное, что подтверждает тезис Уотсона, это тот факт, что уже в трехлетнем возрасте под давлением социальных требований ребенок переходит, правда с трудом и на короткое время, к речи с пониженным голосом и к шепоту.",
+      "id": "VYG-16.56",
+      "indonesian": "Pernyataan terakhir ini kami mempunyai kesempatan memeriksanya secara eksperimental, dengan mempelajari tuturan berbisik pada anak usia dini. Penelitian kami menunjukkan bahwa: 1) dalam hal struktural tuturan berbisik tidak memperlihatkan perubahan dan penyimpangan yang sedikit pun berarti dari tuturan keras, dan yang terutama perubahan yang menurut kecenderungannya khas bagi tuturan batin; 2) dalam hal fungsional tuturan berbisik juga berbeda dalam dari tuturan batin dan tidak memperlihatkan bahkan dalam kecenderungan ciri-ciri yang mirip; 3) dalam hal genetis, akhirnya, tuturan berbisik dapat ditimbulkan sangat dini, tetapi sendiri tidak berkembang secara spontan dengan cara yang sedikit pun nyata sampai usia sekolah itu sendiri. Satu-satunya yang membenarkan tesis Watson ialah fakta bahwa sudah pada usia tiga tahun di bawah tekanan tuntutan sosial anak beralih, memang dengan susah dan untuk waktu singkat, kepada tuturan dengan suara yang direndahkan dan kepada bisikan.",
+      "russian": "Это последнее утверждение мы имели возможность проверить экспериментально, изучая речь шепотом у детей раннего возраста. Наше исследование показало, что: 1) в структурном отношении речь шепотом не обнаруживает сколько-нибудь значительных изменений и уклонений от громкой речи, а главное — изменений, характерных по тенденции для внутренней речи; 2) в функциональном отношении речь шепотом также глубоко отличается от внутренней речи и не обнаруживает даже в тенденции сходных черт; 3) в генетическом отношении, наконец, речь шепотом может быть вызвана очень рано, но сама не развивается спонтанно сколько-нибудь заметным образом до самого школьного возраста. Единственное, что подтверждает тезис Уотсона, это тот факт, что уже в трехлетнем возрасте под давлением социальных требований ребенок переходит, правда с трудом и на короткое время, к речи с пониженным голосом и к шепоту.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Мы остановились на мнении Уотсона не только потому, что оно является чрезвычайно распространенным и типическим для той теории мышления и речи, представителем которой является этот автор, также и не потому, что оно позволяет со всею наглядностью противопоставить фенотипическому генотипическое рассмотрение вопроса, но главным образом по мотивам положительного порядка. В той постановке вопроса, которую принимает Уотсон, мы склонны видеть правильное методическое указание, каким путем следует идти для того, чтобы прийти к разрешению всей проблемы.",
+      "id": "VYG-16.57",
+      "indonesian": "Kami berhenti pada pendapat Watson bukan hanya karena ia luar biasa tersebar dan tipikal bagi teori berpikir dan tuturan yang diwakili pengarang ini, juga bukan karena ia memungkinkan dengan segala kejelasan mempertentangkan peninjauan genotipis soal itu dengan yang fenotipis, melainkan terutama karena motif-motif yang bersifat positif. Dalam perumusan soal yang diterima Watson kami cenderung melihat petunjuk metodis yang benar, jalan mana yang harus ditempuh untuk sampai kepada pemecahan seluruh masalah.",
+      "russian": "Мы остановились на мнении Уотсона не только потому, что оно является чрезвычайно распространенным и типическим для той теории мышления и речи, представителем которой является этот автор, также и не потому, что оно позволяет со всею наглядностью противопоставить фенотипическому генотипическое рассмотрение вопроса, но главным образом по мотивам положительного порядка. В той постановке вопроса, которую принимает Уотсон, мы склонны видеть правильное методическое указание, каким путем следует идти для того, чтобы прийти к разрешению всей проблемы.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Этот методический путь заключается в необходимости найти среднее звено, соединяющее процессы внешней и внутренней речи, звено, которое являлось бы переходным между одними и другими процессами. Мы стремились показать выше, что мнение Уотсона, будто этим средним соединяющим звеном является шепот, не встречает объективных подтверждений. Напротив, все, что мы знаем о шепоте ребенка, говорит не в пользу того предположения, будто шепот является переходным процессом между внешней и внутренней речью. Однако попытка найти это среднее, недостающее в большинстве психологических исследований звено является совершенно правильным указанием Уотсона.",
+      "id": "VYG-16.58",
+      "indonesian": "Jalan metodis ini terletak dalam keharusan menemukan mata rantai tengah yang menghubungkan proses tuturan lahir dan tuturan batin, mata rantai yang akan menjadi peralihan antara proses yang satu dan yang lain. Kami berusaha menunjukkan di atas bahwa pendapat Watson, seolah-olah mata rantai penghubung tengah ini adalah bisikan, tidak menjumpai pembenaran objektif. Sebaliknya, segala yang kita ketahui tentang bisikan anak tidak mendukung dugaan seolah-olah bisikan adalah proses peralihan antara tuturan lahir dan tuturan batin. Akan tetapi upaya menemukan mata rantai tengah ini, yang hilang dalam mayoritas penelitian psikologis, adalah petunjuk Watson yang sama sekali benar.",
+      "russian": "Этот методический путь заключается в необходимости найти среднее звено, соединяющее процессы внешней и внутренней речи, звено, которое являлось бы переходным между одними и другими процессами. Мы стремились показать выше, что мнение Уотсона, будто этим средним соединяющим звеном является шепот, не встречает объективных подтверждений. Напротив, все, что мы знаем о шепоте ребенка, говорит не в пользу того предположения, будто шепот является переходным процессом между внешней и внутренней речью. Однако попытка найти это среднее, недостающее в большинстве психологических исследований звено является совершенно правильным указанием Уотсона.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "Мы склонны видеть этот переходный процесс от внешней к внутренней речи в так называемой «эгоцентрической» детской речи, описанной швейцарским психологом Пиаже (см. главу вторую, стр. 44 и след.).",
+      "id": "VYG-16.59",
+      "indonesian": "Kami cenderung melihat proses peralihan dari tuturan lahir ke tuturan batin ini dalam apa yang disebut tuturan anak “egosentris”, yang digambarkan psikolog Swiss Piaget (lihat bab kedua, hlm. 44 dan berikutnya).",
+      "russian": "Мы склонны видеть этот переходный процесс от внешней к внутренней речи в так называемой «эгоцентрической» детской речи, описанной швейцарским психологом Пиаже (см. главу вторую, стр. 44 и след.).",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    },
+    {
+      "english": "В пользу этого говорят и наблюдения Деметра и других авторов над внутренней речью в школьном возрасте. Эти наблюдения показали, что тип внутренней речи школьника является еще в высшей степени лабильным, неустановившимся, это говорит, конечно, в пользу того, что перед нами еще генетически молодые, недостаточно оформившиеся и определившиеся процессы.",
+      "id": "VYG-16.60",
+      "indonesian": "Mendukung hal ini berbicara juga pengamatan Demeter dan pengarang lain atas tuturan batin pada usia sekolah. Pengamatan-pengamatan ini menunjukkan bahwa tipe tuturan batin anak sekolah masih sangat labil, belum mantap; ini tentu mendukung bahwa di hadapan kita masih ada proses-proses yang secara genetis muda, belum cukup terbentuk dan tertentu.",
+      "russian": "В пользу этого говорят и наблюдения Деметра и других авторов над внутренней речью в школьном возрасте. Эти наблюдения показали, что тип внутренней речи школьника является еще в высшей степени лабильным, неустановившимся, это говорит, конечно, в пользу того, что перед нами еще генетически молодые, недостаточно оформившиеся и определившиеся процессы.",
+      "section": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "VYG-16.01",
+    "last_paragraph_id": "VYG-16.60",
+    "paragraph_count": 60,
+    "sections": [
+      "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)"
+    ]
+  },
+  "reflection_questions": [
+    "Kapan pertanyaanmu sendiri, bukan perintah orang lain, yang membuatmu sungguh belajar kata atau konsep baru?",
+    "Apakah tuturan batinmu lebih sering merencanakan tindakan atau hanya mengulang suara?",
+    "Penjelasan alternatif apa yang dapat menguji klaim yang selama ini kamu terima begitu saja?"
+  ],
+  "rights_status": "Lev Semyonovich Vygotsky wafat 1934 sehingga Myshlenie i rech (1934) bebas hak cipta di Indonesia sejak 2005 (hidup+70 berakhir 2004). Teks Rusia dimuat dari redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Sotsekgiz 1934; aparat edisi modern tidak disalin. Terjemahan Inggris Hanfmann–Vakar 1962 dan Kozulin 1986 masih dilindungi dan tidak disalin maupun dijadikan dasar; terjemahan Indonesia, padanan istilah, dan syarah adalah tulisan baru langsung dari bahasa Rusia.",
+  "slug": "myshlenie-i-rech-unit-16",
+  "sort_order": 16,
+  "source": {
+    "name": "Studopedia, L. S. Vygotsky, Глава четвертая. Генетические корни мышления и речи; pembanding thelib.ru",
+    "url": "https://studopedia.ru/18_20336_glava-chetvertaya-geneticheskie-korni-mishleniya-i-rechi.html"
+  },
+  "source_name": "Studopedia, L. S. Vygotsky, Глава четвертая. Генетические корни мышления и речи; pembanding thelib.ru",
+  "source_url": "https://studopedia.ru/18_20336_glava-chetvertaya-geneticheskie-korni-mishleniya-i-rechi.html",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Uji gerak isyarat mengajarkan cara menguji penjelasan alternatif secara adil.",
+      "Kamus emosional simpanse melatih pembaca membedakan kekayaan ekspresi dari bahasa bertanda.",
+      "Enam kesimpulan filogenesis memberi peta ringkas yang dapat diuji pada perkembangan anak.",
+      "Momen anak bertanya nama benda menunjukkan belajar aktif yang digerakkan kebutuhan sendiri.",
+      "Penolakan urutan bisikan mengajarkan bahwa perubahan lahiriah belum tentu perubahan fungsi.",
+      "Kontak sosial bayi menunjukkan tuturan berkembang sebagai hubungan sebelum menjadi alat pikir.",
+      "Data anak dan hewan historis perlu dibaca dengan etika dan ilmu perkembangan masa kini."
+    ],
+    "global_meaning": "Unit ini menyelesaikan filogenesis dan beralih ke ontogenesis lalu tuturan batin. Uji gerak isyarat yang diusulkan Vygotsky menunjukkan persoalan simpanse bukan peniruan bunyi melainkan penggunaan tanda; tuturan simpanse yang kaya tetap emosional dan berfungsi kontak, bebas dari inteleknya, sehingga enam kesimpulan menegaskan akar dan garis yang berbeda. Pada anak pola yang sama tampak dalam stadium pratuturan dan praintelektual, sampai sekitar usia dua tahun kedua garis berpotongan ketika anak menemukan nama benda, aktif memperluas kosakata, dan tuturan menjadi intelektual. Bagian III lalu menolak penjelasan Watson bahwa tuturan batin lahir lewat bisikan yang makin pelan; bisikan tidak berubah fungsi maupun struktur ke arah tuturan batin, sehingga mata rantai peralihannya harus dicari di tempat lain. Perlu ditekankan bahwa kesimpulan filogenesis tidak dipindahkan begitu saja kepada anak; ia menjadi pertanyaan yang diuji lagi dalam ontogenesis. Hubungan onto- dan filogenesis sendiri dibiarkan terbuka, dan Vygotsky hanya memakai kesamaan pola akar yang berbeda serta perpotongannya. Sikap hati-hati ini penting agar pembaca tidak membaca perkembangan anak sebagai pengulangan sejarah spesies. Demikian pula, fungsi kontak sosial tuturan simpanse dan bayi menunjukkan garis tuturan mempunyai sejarah sosialnya sendiri sebelum menjadi intelektual. Dengan demikian, yang berubah pada perpotongan bukan sekadar jumlah kata, melainkan hubungan dua garis yang sebelumnya mandiri. Anak yang bertanya nama benda memperlihatkan perubahan hubungan itu secara objektif, walau tafsir batinnya masih diperdebatkan. Penolakan atas bisikan juga menunjukkan metode Vygotsky: mata rantai peralihan harus berubah fungsi dan struktur, bukan hanya tampak berada di tengah secara lahiriah. Karena itu tuturan egosentris menjadi calon yang jauh lebih kuat daripada bisikan.",
+    "misconceptions": "Kesalahpahaman pertama ialah menganggap kamus bunyi simpanse bukti bahasa manusiawi; Vygotsky menyebutnya kamus arti emosional. Kedua, penemuan nama benda tidak harus dibaca sebagai kesadaran simbolis penuh yang tiba-tiba, tafsir yang kelak ia kritik. Ketiga, tuturan batin bukan tuturan keras yang volumenya dikecilkan. Keempat, istilah tuli-bisu dan primitif adalah istilah historis dalam kutipan, bukan sebutan yang layak dipakai sekarang.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "средство психологического контакта с себе подобными",
+        "explanation": "Inti persoalan bukan bunyi, melainkan penggunaan tanda secara fungsional. Karena itu Vygotsky mengusulkan uji gerak isyarat: jika hambatannya hanya peniruan bunyi, simpanse seharusnya dapat memakai gerakan bersyarat seperti bahasa tanda. Ketiadaan isyarat penggunaan tanda membuat klaim Yerkes lemah. Tanda di sini berarti sarana yang menunjuk dan mengatur, bukan sekadar reaksi."
+      },
+      {
+        "arabic_phrase": "словарь эмоциональных значений",
+        "explanation": "Kamus 32 unsur Learned tampak seperti kata, tetapi isinya arti emosional yang terikat situasi makanan, keinginan, dan ketakutan. Kemiripan fonetis tidak mengubah fungsinya. Tuturan simpanse kaya sebagai ekspresi dan kontak sosial, namun tetap bebas dari inteleknya. Inilah contoh garis tuturan yang berkembang tanpa menjadi intelektual."
+      },
+      {
+        "arabic_phrase": "доречевую фазу в развитии интеллекта",
+        "explanation": "Kesimpulan keenam filogenesis merangkum dua fase yang berjalan sendiri: intelek pratuturan dan tuturan praintelektual. Rumusan ini menjadi pola yang kemudian dicari dalam ontogenesis anak. Ia juga mencegah pembaca menganggap perkembangan manusia sekadar kelanjutan lurus perkembangan hewan, sebab perpotongan kedua garis mengubah tipe perkembangan itu sendiri."
+      },
+      {
+        "arabic_phrase": "каждая вещь имеет свое имя",
+        "explanation": "Penemuan anak menurut Stern bahwa setiap benda mempunyai nama menandai perpotongan berpikir dan tuturan sekitar usia dua tahun. Anak mulai aktif bertanya nama dan kosakatanya melonjak. Vygotsky kelak menafsirkan momen ini lebih hati-hati, tetapi di sini ia menekankan tanda objektifnya: kebutuhan anak sendiri akan kata sebagai tanda penamaan."
+      },
+      {
+        "arabic_phrase": "Для того чтобы «открыть» речь, надо мыслить",
+        "explanation": "Kalimat ini membalik urutan sederhana bahwa bahasa lebih dulu lalu berpikir menyusul. Penemuan fungsi kata hanya mungkin pada tingkat berpikir dan tuturan yang sudah relatif tinggi. Jadi perpotongan bukan hadiah dari satu garis kepada garis lain, melainkan hasil kematangan keduanya yang kemudian saling mengubah."
+      },
+      {
+        "arabic_phrase": "громкая речь — шепот — внутренняя речь",
+        "explanation": "Urutan Watson ini ditolak sebagai penjelasan mekanis tuturan batin. Berkurangnya bunyi tidak menjelaskan perubahan fungsi dan struktur. Bisikan anak ternyata tidak menunjukkan kecenderungan menjadi tuturan batin. Yang dicari Vygotsky adalah mata rantai peralihan yang sungguh berubah fungsi, dan itu ia temukan pada tuturan egosentris."
+      }
+    ],
+    "references": [
+      "Lev Semyonovich Vygotsky, Myshlenie i rech (1934)",
+      "Karl Bühler, Die geistige Entwicklung des Kindes (1918)",
+      "William Stern, Psychologie der frühen Kindheit (1914)",
+      "John B. Watson, Behaviorism (1925)"
+    ],
+    "youth_application": [
+      "Perhatikan anak kecil yang mulai bertanya terus apa nama benda: itu bukan sekadar menambah kata, melainkan menemukan bahwa kata dapat dicari dan dipakai. Bagi pembaca muda, pelajarannya ialah bertanya secara aktif adalah tanda berpikir yang sedang berubah. Sebaliknya, berbicara makin pelan di kepala tidak otomatis berarti berpikir makin dalam; yang penting ialah apakah kata mulai dipakai untuk merencanakan, memeriksa, dan mengatur tindakan sendiri. Gunakan tuturan batin sebagai alat kerja, bukan sekadar gema suara."
+    ]
+  },
+  "title_id": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)",
+  "title_original": "Глава четвёртая, §I–III (часть 2)",
+  "toc_label": "Unit 16 — Bab Empat, Bagian I–III: Tuturan Simpanse, Perpotongan pada Anak, dan Tuturan Batin (Bagian 2)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Rusia dimuat verbatim per paragraf mulai «Из этих двух положений» sampai paragraf pengamatan Demeter tentang tuturan batin anak sekolah; seam tengah Bab 4 Bagian III dinyatakan terbuka, kelanjutan mulai «Мы должны сказать, что, видимо, эгоцентрическая речь» pada unit berikutnya. Catatan kaki Hempelmann dimuat sebagai blok tersendiri berlabel catatan kaki dan ditempatkan sesudah kesimpulan 4 sesuai letaknya di sumber digital. Normalisasi terbuka: «Werkzeugdeken» dibaca Werkzeugdenken. Sumber digital yang benar-benar dibuka: Studopedia dan thelib.ru sebagai pembanding. Redaksi edisi kelima terpulihkan sama dengan cetakan pertama 1934; terjemahan Inggris dilindungi tidak disalin. Field arabic_vocalized memuat Rusia, indonesian sejajar 1:1, transliteration istilah per blok. Kolasi visual cetakan 1934 cek terbuka.",
+    "Kutipan Yerkes dan Learned tentang reaksi suara dan kamus 32 unsur simpanse: Dimuat menurut penyampaian Vygotsky untuk dikritik; kolasi sumber primer Yerkes dan Learned cek terbuka. (status: hati-hati)",
+    "Kutipan Bühler, Stern, Meumann, dan Koffka tentang usia mirip simpanse dan penemuan nama: Penafsiran Stern disampaikan lalu kelak dipersoalkan Vygotsky sendiri; jangan dianggap kesimpulan akhir unit ini. (status: hati-hati)",
+    "Kutipan Watson tentang berpikir dengan suara keras dan tuturan tersembunyi (24, hlm. 293–294): Dimuat sebagai sasaran kritik; kolasi edisi Watson yang dirujuk Vygotsky cek terbuka. (status: hati-hati)"
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "author_name": "Lev Semyonovich Vygotsky",
+  "book_id": "myshlenie-i-rech",
+  "book_slug": "myshlenie-i-rech",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "division_note": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1): 47 blok Rusia/Indonesia sejajar 1:1 (VYG-15.01–VYG-15.47); bagian dari kitab tamat Unit 1–44 (1.381 blok, tujuh bab).",
+  "done_key": "pkt-myshlenie-i-rech-unit-15-done",
+  "glossary": [
+    {
+      "definition": "Глава четвертая = Bab Empat; генетические корни = akar-akar genetis; мышление = berpikir; речь = tuturan",
+      "term": "Blok 1"
+    },
+    {
+      "definition": "I = bagian pertama",
+      "term": "Blok 2"
+    },
+    {
+      "definition": "генетическое рассмотрение = peninjauan genetis; величина переменная = besaran yang berubah; кривые развития = kurva perkembangan",
+      "term": "Blok 3"
+    },
+    {
+      "definition": "филогенез = filogenesis; онтогенез = ontogenesis; инволюция = involusi; патологический = patologis",
+      "term": "Blok 4"
+    },
+    {
+      "definition": "психология животных = psikologi hewan; функция = fungsi; животное царство = dunia hewan",
+      "term": "Blok 5"
+    },
+    {
+      "definition": "Келер = Köhler; Р. Иеркс = R. Yerkes; человекоподобные обезьяны = kera antropoid",
+      "term": "Blok 6"
+    },
+    {
+      "definition": "зачатки интеллекта = benih intelek; орудия = alat; обходные пути = jalan memutar; доречевая фаза = fase pratuturan",
+      "term": "Blok 7"
+    },
+    {
+      "definition": "шимпанзе = simpanse; следовые стимулы = rangsangan jejak; представления = representasi; антропоид = antropoid",
+      "term": "Blok 8"
+    },
+    {
+      "definition": "человекоподобный интеллект = intelek mirip manusia; интеллектуальные операции = operasi intelektual",
+      "term": "Blok 9"
+    },
+    {
+      "definition": "критические возражения = keberatan kritis; теоретические воззрения = pandangan teoretis",
+      "term": "Blok 10"
+    },
+    {
+      "definition": "пробы и ошибки = coba-coba dan kesalahan; интеллектуальные реакции = reaksi intelektual",
+      "term": "Blok 11"
+    },
+    {
+      "definition": "Гартман = Hartmann; Бергсон = Bergson; élan vital = dorongan hidup; сверхчувственные агенты = agen adindra",
+      "term": "Blok 12"
+    },
+    {
+      "definition": "Торндайк = Thorndike; Вагнер = Wagner; Боровский = Borovsky; Бюлер = Bühler; навыки = keterampilan",
+      "term": "Blok 13"
+    },
+    {
+      "definition": "Werkzeugdenken = berpikir instrumental; понятия = konsep; клинические наблюдения = pengamatan klinis",
+      "term": "Blok 14"
+    },
+    {
+      "definition": "Гобхауз = Hobhouse; практическое суждение = penilaian praktis; идеация = ideasi",
+      "term": "Blok 15"
+    },
+    {
+      "definition": "Тенерифе = Tenerife; фонетические проявления = manifestasi fonetis; знак = tanda",
+      "term": "Blok 16"
+    },
+    {
+      "definition": "Делакруа = Delacroix; жесты и мимика = gerak isyarat dan mimik; функция знака = fungsi tanda",
+      "term": "Blok 17"
+    },
+    {
+      "definition": "общественное животное = hewan sosial; речевое общение = komunikasi tuturan; экспрессивные звуки = bunyi ekspresif",
+      "term": "Blok 18"
+    },
+    {
+      "definition": "побуждения = dorongan; хватательные движения = gerakan menggenggam",
+      "term": "Blok 19"
+    },
+    {
+      "definition": "Вундт = Wundt; указательные жесты = gerak isyarat menunjuk; Die Sprache = Bahasa",
+      "term": "Blok 20"
+    },
+    {
+      "definition": "словесная инструкция = instruksi verbal; come = makanlah; entra = masuklah",
+      "term": "Blok 21"
+    },
+    {
+      "definition": "графический знак = tanda grafis; цветная глина = tanah liat berwarna",
+      "term": "Blok 22"
+    },
+    {
+      "definition": "традиционные орудия = alat tradisional; изображающий язык = bahasa yang menggambarkan; названия = nama",
+      "term": "Blok 23"
+    },
+    {
+      "definition": "оранг = orangutan; высшая идеация = ideasi yang lebih tinggi",
+      "term": "Blok 24"
+    },
+    {
+      "definition": "аналогия = analogi; внешнее сходство = kemiripan lahiriah",
+      "term": "Blok 25"
+    },
+    {
+      "definition": "научная объективность = objektivitas ilmiah",
+      "term": "Blok 26"
+    },
+    {
+      "definition": "оптически-актуальная ситуация = situasi optis-aktual; оптическое поле = medan optis",
+      "term": "Blok 27"
+    },
+    {
+      "definition": "удлинение орудия = memperpanjang alat",
+      "term": "Blok 28"
+    },
+    {
+      "definition": "методическое условие = syarat metodis; принципиальная ограниченность = keterbatasan prinsipil",
+      "term": "Blok 29"
+    },
+    {
+      "definition": "логический вывод = kesimpulan logis",
+      "term": "Blok 30"
+    },
+    {
+      "definition": "идеационное поведение = perilaku ideasional; Иеркс = Yerkes",
+      "term": "Blok 31"
+    },
+    {
+      "definition": "голосовые реакции = reaksi suara; имитировать звуки = meniru bunyi; попугай = burung beo",
+      "term": "Blok 32"
+    },
+    {
+      "definition": "имитационная тенденция = kecenderungan meniru; голосовой механизм = mekanisme suara",
+      "term": "Blok 33"
+    },
+    {
+      "definition": "отрицательный результат = hasil negatif; привить речь = menanamkan tuturan",
+      "term": "Blok 34"
+    },
+    {
+      "definition": "зона трудности = zona kesulitan; умственная одаренность = keberbakatan mental",
+      "term": "Blok 35"
+    },
+    {
+      "definition": "начатки речи = benih tuturan",
+      "term": "Blok 36"
+    },
+    {
+      "definition": "Лернед = Learned; слуховая имитация = imitasi pendengaran",
+      "term": "Blok 37"
+    },
+    {
+      "definition": "основания = dasar-dasar",
+      "term": "Blok 38"
+    },
+    {
+      "definition": "глухонемые = orang tuli-bisu (istilah historis); Леви-Брюль = Lévy-Bruhl; язык знаков = bahasa tanda",
+      "term": "Blok 39"
+    },
+    {
+      "definition": "условный жест = gerak isyarat bersyarat; функциональное употребление знака = penggunaan fungsional tanda",
+      "term": "Blok 40"
+    },
+    {
+      "definition": "употребление знака = penggunaan tanda; обходные пути = jalan memutar",
+      "term": "Blok 41"
+    },
+    {
+      "definition": "идеация = ideasi",
+      "term": "Blok 42"
+    },
+    {
+      "definition": "задача = tugas",
+      "term": "Blok 43"
+    },
+    {
+      "definition": "онтогенетическое развитие = perkembangan ontogenetis",
+      "term": "Blok 44"
+    },
+    {
+      "definition": "следы стимулов = jejak rangsangan; наглядная ситуация = situasi visual",
+      "term": "Blok 45"
+    },
+    {
+      "definition": "зрительное поле = medan penglihatan",
+      "term": "Blok 46"
+    },
+    {
+      "definition": "наивная статика = statika naif; пробы и ошибки = coba-coba dan kesalahan",
+      "term": "Blok 47"
+    }
+  ],
+  "id": "myshlenie-i-rech-unit-15",
+  "id_number": 15,
+  "intro": "Unit 15 membuka Bab 4 Myshlenie i rech karya Lev Semyonovich Vygotsky, mulai judul bab dan Bagian I sampai paragraf dua tesis tentang penggunaan tuturan yang masuk akal dan struktur nonoptis. Seam tengah Bagian I dinyatakan terbuka; kelanjutannya mulai kesimpulan bahwa penguasaan tuturan manusia oleh simpanse sangat kecil kemungkinannya. Redaksi yang dipakai adalah redaksi edisi kelima yang terpulihkan, sama dengan cetakan pertama Sotsekgiz 1934; terjemahan Inggris yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan terjemahan Indonesia serta syarah di sini adalah tulisan baru dari teks Rusia. Pagar kritis: istilah primitif, orang tuli-bisu, bangsa primitif, manusia primitif, dan sebutan sejenis dalam unit ini adalah istilah psikologi dan antropologi 1920-an–1930-an, dipertahankan verbatim agar argumen zamannya terbaca apa adanya; istilah itu bukan diagnosis, ejekan, atau penilaian masa kini dan tidak boleh dipakai menilai orang sekarang. Eksperimen hewan dan anak yang dilaporkan adalah data historis zamannya, dibedakan dari etika dan temuan psikologi perkembangan modern.",
+  "kicker_label": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)",
+  "lessons_for_youth": [
+    "Bedakan kemiripan lahiriah perilaku dari fungsi psikologis yang sebenarnya.",
+    "Tanyakan syarat situasi apa yang membuat suatu kemampuan tampak berhasil.",
+    "Ekspresi perasaan belum sama dengan tanda yang menunjuk sesuatu secara objektif.",
+    "Berpikir dengan alat adalah kecerdasan nyata, walau tidak selalu verbal.",
+    "Jangan menyimpulkan kemampuan batin hanya dari analogi dengan manusia.",
+    "Kegagalan tugas dapat mencerminkan susunan tugas, bukan hanya subjeknya.",
+    "Baca istilah lama tentang hewan dan manusia sebagai bahasa zamannya."
+  ],
+  "meta_description": "Berpikir dan Tuturan (Myshlenie i rech) Lev Semyonovich Vygotsky — Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1). Terjemahan Indonesia baru langsung dari teks Rusia 1934 dengan syarah mendalam; kitab tamat Unit 1–44.",
+  "mode_key": "pkt-myshlenie-i-rech-mode",
+  "nav_label": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)",
+  "number": 15,
+  "original_language": {
+    "code": "ru",
+    "label": "Teks Rusia"
+  },
+  "page_slug": "myshlenie-i-rech-unit-15",
+  "paragraphs": [
+    {
+      "english": "Глава четвертая. Генетические корни мышления и речи",
+      "id": "VYG-15.01",
+      "indonesian": "Bab Empat. Akar-Akar Genetis Berpikir dan Tuturan",
+      "russian": "Глава четвертая. Генетические корни мышления и речи",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "I",
+      "id": "VYG-15.02",
+      "indonesian": "I",
+      "russian": "I",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Основной факт, с которым мы сталкиваемся при генетическом рассмотрении мышления и речи, состоит в том, что отношение между этими процессами является не постоянной, неизменной на всем протяжении развития величиной, а величиной переменной. Отношение между мышлением и речью изменяется в процессе развития и в своем количественном и в качественном значении. Иначе говоря, развитие речи и мышления совершается непараллельно и неравномерно. Кривые их развития многократно сходятся и расходятся, пересекаются, выравниваются в отдельные периоды и идут параллельно, даже сливаются в отдельных своих частях, затем снова разветвляются.",
+      "id": "VYG-15.03",
+      "indonesian": "Fakta pokok yang kita jumpai ketika meninjau berpikir dan tuturan secara genetis ialah bahwa hubungan antara kedua proses itu bukanlah besaran yang tetap dan tidak berubah sepanjang perkembangan, melainkan besaran yang berubah-ubah. Hubungan antara berpikir dan tuturan berubah dalam proses perkembangan, baik dalam arti kuantitatif maupun kualitatifnya. Dengan kata lain, perkembangan tuturan dan berpikir berlangsung tidak sejajar dan tidak merata. Kurva perkembangan keduanya berkali-kali bertemu dan berpisah, berpotongan, menjadi sejajar pada periode-periode tertentu dan berjalan beriringan, bahkan menyatu pada bagian-bagian tertentu, lalu bercabang lagi.",
+      "russian": "Основной факт, с которым мы сталкиваемся при генетическом рассмотрении мышления и речи, состоит в том, что отношение между этими процессами является не постоянной, неизменной на всем протяжении развития величиной, а величиной переменной. Отношение между мышлением и речью изменяется в процессе развития и в своем количественном и в качественном значении. Иначе говоря, развитие речи и мышления совершается непараллельно и неравномерно. Кривые их развития многократно сходятся и расходятся, пересекаются, выравниваются в отдельные периоды и идут параллельно, даже сливаются в отдельных своих частях, затем снова разветвляются.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Это верно как в отношении филогенеза, так и онтогенеза. Дальше мы попытаемся установить, что в процессах разложения, инволюции и патологического изменения отношение между мышлением и речью не является постоянным для всех случаев нарушения, задержки, обратного развития, патологического изменения интеллекта или речи, но принимает всякий раз специфическую форму, характерную именно для данного типа патологического процесса, для данной картины нарушений и задержек.",
+      "id": "VYG-15.04",
+      "indonesian": "Hal itu benar baik berkenaan dengan filogenesis maupun ontogenesis. Selanjutnya kita akan mencoba menetapkan bahwa dalam proses-proses penguraian, involusi, dan perubahan patologis, hubungan antara berpikir dan tuturan tidaklah tetap untuk semua kasus gangguan, keterlambatan, perkembangan terbalik, serta perubahan patologis intelek atau tuturan, melainkan setiap kali mengambil bentuk khusus yang khas justru bagi tipe proses patologis tertentu itu, bagi gambaran gangguan dan keterlambatan tertentu itu.",
+      "russian": "Это верно как в отношении филогенеза, так и онтогенеза. Дальше мы попытаемся установить, что в процессах разложения, инволюции и патологического изменения отношение между мышлением и речью не является постоянным для всех случаев нарушения, задержки, обратного развития, патологического изменения интеллекта или речи, но принимает всякий раз специфическую форму, характерную именно для данного типа патологического процесса, для данной картины нарушений и задержек.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Возвращаясь к развитию, следует сказать прежде всего, что мышление и речь имеют генетически совершенно различные корни. Этот факт можно считать прочно установленным целым рядом исследований в области психологии животных. Развитие той и другой функции не только имеет различные корни, но и идет на протяжении всего животного царства по различным линиям.",
+      "id": "VYG-15.05",
+      "indonesian": "Kembali kepada perkembangan, pertama-tama harus dikatakan bahwa berpikir dan tuturan mempunyai akar yang secara genetis sama sekali berbeda. Fakta ini dapat dianggap telah ditetapkan dengan kokoh oleh serangkaian utuh penelitian di bidang psikologi hewan. Perkembangan kedua fungsi itu bukan hanya mempunyai akar yang berbeda, melainkan juga berjalan sepanjang seluruh dunia hewan mengikuti garis-garis yang berbeda.",
+      "russian": "Возвращаясь к развитию, следует сказать прежде всего, что мышление и речь имеют генетически совершенно различные корни. Этот факт можно считать прочно установленным целым рядом исследований в области психологии животных. Развитие той и другой функции не только имеет различные корни, но и идет на протяжении всего животного царства по различным линиям.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Решающее значение для установления этого первостепенной важности факта имеют новейшие исследования интеллекта и речи человекоподобных обезьян, в особенности исследования Келера (10) и Р. Иеркса (11).",
+      "id": "VYG-15.06",
+      "indonesian": "Arti yang menentukan bagi penetapan fakta yang berkepentingan utama ini dimiliki oleh penelitian-penelitian terbaru tentang intelek dan tuturan kera antropoid, terutama penelitian Köhler (10) dan R. Yerkes (11).",
+      "russian": "Решающее значение для установления этого первостепенной важности факта имеют новейшие исследования интеллекта и речи человекоподобных обезьян, в особенности исследования Келера (10) и Р. Иеркса (11).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "В опытах Келера мы имеем совершенно ясное доказательство того, что зачатки интеллекта, т.е. мышления в собственном смысле слова, появляются у животных независимо от развития речи и вовсе не в связи с ее успехами. «Изобретения» обезьян, выражающиеся в изготовлении и употреблении орудий и в применении «обходных путей» при разрешении задач, составляют, совершенно несомненно, первичную фазу в развитии мышления, но фазу доречевую.",
+      "id": "VYG-15.07",
+      "indonesian": "Dalam percobaan-percobaan Köhler kita mempunyai bukti yang sama sekali jelas bahwa benih-benih intelek, yaitu berpikir dalam arti kata yang sebenarnya, muncul pada hewan secara bebas dari perkembangan tuturan dan sama sekali tidak berkaitan dengan keberhasilannya. “Penemuan-penemuan” kera, yang terwujud dalam pembuatan dan penggunaan alat serta dalam penerapan “jalan memutar” ketika memecahkan tugas, sama sekali tidak diragukan merupakan fase primer dalam perkembangan berpikir, tetapi fase pratuturan.",
+      "russian": "В опытах Келера мы имеем совершенно ясное доказательство того, что зачатки интеллекта, т.е. мышления в собственном смысле слова, появляются у животных независимо от развития речи и вовсе не в связи с ее успехами. «Изобретения» обезьян, выражающиеся в изготовлении и употреблении орудий и в применении «обходных путей» при разрешении задач, составляют, совершенно несомненно, первичную фазу в развитии мышления, но фазу доречевую.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Основным выводом из всех своих исследований сам Келер считает установление того факта, что шимпанзе обнаруживает зачатки интеллектуального поведения того же типа и рода, что и человек (10, с. 191). Отсутствие речи и ограниченность «следовых стимулов», так называемых «представлений», являются основными причинами того, что между антропоидом и самым наипримитивнейшим человеком существует величайшее различие. Келер говорит: «Отсутствие этого бесконечно ценного технического вспомогательного средства (языка) и принципиальная ограниченность важнейшего интеллектуального материала, так называемых «представлений», являются поэтому причинами того, что для шимпанзе невозможны даже малейшие начатки культурного развития» (10, с. 192).",
+      "id": "VYG-15.08",
+      "indonesian": "Köhler sendiri menganggap kesimpulan pokok dari semua penelitiannya ialah penetapan fakta bahwa simpanse memperlihatkan benih-benih perilaku intelektual dari tipe dan jenis yang sama seperti manusia (10, hlm. 191). Ketiadaan tuturan dan keterbatasan “rangsangan jejak”, yang disebut “representasi”, adalah sebab-sebab pokok mengapa antara antropoid dan manusia yang paling primitif sekalipun terdapat perbedaan yang sangat besar. Köhler berkata: “Ketiadaan sarana bantu teknis yang tak ternilai ini (bahasa) dan keterbatasan prinsipil bahan intelektual terpenting, yang disebut ‘representasi’, karena itu adalah sebab-sebab mengapa bagi simpanse bahkan benih terkecil perkembangan kultural pun tidak mungkin” (10, hlm. 192).",
+      "russian": "Основным выводом из всех своих исследований сам Келер считает установление того факта, что шимпанзе обнаруживает зачатки интеллектуального поведения того же типа и рода, что и человек (10, с. 191). Отсутствие речи и ограниченность «следовых стимулов», так называемых «представлений», являются основными причинами того, что между антропоидом и самым наипримитивнейшим человеком существует величайшее различие. Келер говорит: «Отсутствие этого бесконечно ценного технического вспомогательного средства (языка) и принципиальная ограниченность важнейшего интеллектуального материала, так называемых «представлений», являются поэтому причинами того, что для шимпанзе невозможны даже малейшие начатки культурного развития» (10, с. 192).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Наличие человекоподобного интеллекта при отсутствии сколько-нибудь человекоподобной в этом отношении речи и независимость интеллектуальных операций от его «речи» — так можно было бы сжато сформулировать основной вывод, который может быть сделан в отношении интересующей нас проблемы из исследований Келера.",
+      "id": "VYG-15.09",
+      "indonesian": "Adanya intelek yang mirip manusia bersamaan dengan ketiadaan tuturan yang dalam hal ini sedikit pun mirip manusia, serta kemandirian operasi-operasi intelektual dari “tuturannya” — demikianlah kesimpulan pokok yang dapat ditarik berkenaan dengan masalah yang menarik perhatian kita dari penelitian-penelitian Köhler dapat dirumuskan secara ringkas.",
+      "russian": "Наличие человекоподобного интеллекта при отсутствии сколько-нибудь человекоподобной в этом отношении речи и независимость интеллектуальных операций от его «речи» — так можно было бы сжато сформулировать основной вывод, который может быть сделан в отношении интересующей нас проблемы из исследований Келера.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Как известно, исследования Келера вызвали много критических возражений; литература этого вопроса уже сейчас чрезвычайно разрослась как по количеству критических работ, так и по разнообразию тех теоретических воззрений и принципиальных точек зрения, которые представлены в них. Между психологами различных направлений и школ нет единодушия по вопросу о том, какое теоретическое объяснение следует дать сообщенным Келером фактам.",
+      "id": "VYG-15.10",
+      "indonesian": "Seperti diketahui, penelitian-penelitian Köhler menimbulkan banyak keberatan kritis; literatur mengenai soal ini sekarang sudah luar biasa membesar, baik dalam jumlah karya kritis maupun dalam keragaman pandangan teoretis dan titik pandang prinsipil yang terwakili di dalamnya. Di antara para psikolog dari berbagai arah dan aliran tidak ada kesepakatan mengenai penjelasan teoretis apa yang harus diberikan kepada fakta-fakta yang disampaikan Köhler.",
+      "russian": "Как известно, исследования Келера вызвали много критических возражений; литература этого вопроса уже сейчас чрезвычайно разрослась как по количеству критических работ, так и по разнообразию тех теоретических воззрений и принципиальных точек зрения, которые представлены в них. Между психологами различных направлений и школ нет единодушия по вопросу о том, какое теоретическое объяснение следует дать сообщенным Келером фактам.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Сам Келер ограничивает свою задачу. Он не развивает никакой теории интеллектуального поведения (10, с. 134), ограничиваясь анализом фактических наблюдений и касаясь теоретических объяснений лишь постольку, поскольку это вызывается необходимостью показать специфическое своеобразие интеллектуальных реакций по сравнению с реакциями, возникающими путем случайных проб и ошибок, отбора удачных случаев и механического объединения отдельных движений.",
+      "id": "VYG-15.11",
+      "indonesian": "Köhler sendiri membatasi tugasnya. Ia tidak mengembangkan teori apa pun tentang perilaku intelektual (10, hlm. 134), membatasi diri pada analisis pengamatan faktual dan menyinggung penjelasan teoretis hanya sejauh hal itu dituntut oleh keperluan menunjukkan kekhasan khusus reaksi-reaksi intelektual dibandingkan dengan reaksi-reaksi yang timbul melalui coba-coba dan kesalahan yang kebetulan, pemilihan kasus-kasus yang berhasil, dan penggabungan mekanis gerakan-gerakan tersendiri.",
+      "russian": "Сам Келер ограничивает свою задачу. Он не развивает никакой теории интеллектуального поведения (10, с. 134), ограничиваясь анализом фактических наблюдений и касаясь теоретических объяснений лишь постольку, поскольку это вызывается необходимостью показать специфическое своеобразие интеллектуальных реакций по сравнению с реакциями, возникающими путем случайных проб и ошибок, отбора удачных случаев и механического объединения отдельных движений.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Отвергая теорию случайности при объяснении происхождения интеллектуальных реакций шимпанзе, Келер ограничивается этой чисто отрицательной теоретической позицией. Столь же решительно, но опять чисто негативным образом Келер отмежевывается от идеалистических биологических концепций Гартмана с его учением о бессознательном, Бергсона с его концепцией «жизненного порыва» (élan vital), неовиталистов и психовиталистов с их признанием «целестремительных сил» в живой материи. Все эти теории, открыто или скрыто прибегающие для объяснения к сверхчувственным агентам или к прямому чуду, лежат для него по ту сторону научного знания (10, с. 152—153). «Я должен подчеркнуть со всей настойчивостью, — говорит он, — что вовсе не существует альтернативы: случайность или сверхчувственные агенты (Agenten jenseits der Erfahrung)» (10, с. 153).",
+      "id": "VYG-15.12",
+      "indonesian": "Dengan menolak teori kebetulan dalam menjelaskan asal-usul reaksi intelektual simpanse, Köhler membatasi diri pada posisi teoretis yang murni negatif ini. Sama tegasnya, tetapi sekali lagi secara murni negatif, Köhler memisahkan diri dari konsep-konsep biologis idealistis Hartmann dengan ajarannya tentang yang tidak sadar, Bergson dengan konsepnya tentang “dorongan hidup” (élan vital), para neovitalis dan psikovitalis dengan pengakuan mereka atas “gaya-gaya yang mengarah pada tujuan” dalam materi hidup. Semua teori ini, yang secara terbuka atau tersembunyi berlindung untuk penjelasan pada agen-agen adindra atau pada mukjizat langsung, baginya terletak di seberang pengetahuan ilmiah (10, hlm. 152—153). “Saya harus menekankan dengan segala ketegasan,” katanya, “bahwa sama sekali tidak ada alternatif: kebetulan atau agen-agen adindra (Agenten jenseits der Erfahrung)” (10, hlm. 153).",
+      "russian": "Отвергая теорию случайности при объяснении происхождения интеллектуальных реакций шимпанзе, Келер ограничивается этой чисто отрицательной теоретической позицией. Столь же решительно, но опять чисто негативным образом Келер отмежевывается от идеалистических биологических концепций Гартмана с его учением о бессознательном, Бергсона с его концепцией «жизненного порыва» (élan vital), неовиталистов и психовиталистов с их признанием «целестремительных сил» в живой материи. Все эти теории, открыто или скрыто прибегающие для объяснения к сверхчувственным агентам или к прямому чуду, лежат для него по ту сторону научного знания (10, с. 152—153). «Я должен подчеркнуть со всей настойчивостью, — говорит он, — что вовсе не существует альтернативы: случайность или сверхчувственные агенты (Agenten jenseits der Erfahrung)» (10, с. 153).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Таким образом, ни в среде психологов различных направлений, ни даже у самого автора мы не находим сколько-нибудь законченной и научно убедительной теории интеллекта. Напротив, и последовательные сторонники биологической психологии (Торндайк, Вагнер, Боровский), и психологи-субъективисты (Бюлер, Линдворский, Иенш) каждый со своей точки зрения оспаривают основное положение Келера о несводимости интеллекта шимпанзе к хорошо изученному методу проб и ошибок, с одной стороны, и о родственности интеллекта шимпанзе и человека, о человекоподобности мышления антропоидов — с другой. Тем примечательнее то обстоятельство, что как психологи, не усматривающие в действиях шимпанзе ничего сверх того, что заключено уже в механизме инстинкта и «проб и ошибок», «ничего, кроме знакомого нам процесса образования навыков» (12, с. 179), так и психологи, боящиеся низвести корни интеллекта до степени хотя бы и высшего поведения обезьяны, одинаково признают, во-первых, фактическую сторону наблюдений Келера и, во-вторых, то, что для нас особенно важно, — независимость действий шимпанзе от речи.",
+      "id": "VYG-15.13",
+      "indonesian": "Dengan demikian, baik di kalangan psikolog dari berbagai arah maupun bahkan pada pengarangnya sendiri kita tidak menemukan teori intelek yang sedikit pun tuntas dan meyakinkan secara ilmiah. Sebaliknya, baik para pendukung konsisten psikologi biologis (Thorndike, Wagner, Borovsky) maupun para psikolog subjektivis (Bühler, Lindworsky, Jaensch), masing-masing dari titik pandangnya, membantah tesis pokok Köhler tentang tidak tereduksinya intelek simpanse kepada metode coba-coba dan kesalahan yang telah dipelajari dengan baik, di satu sisi, dan tentang kekerabatan intelek simpanse dan manusia, tentang kemiripan berpikir antropoid dengan manusia, di sisi lain. Makin patut diperhatikan keadaan bahwa baik para psikolog yang tidak melihat dalam tindakan simpanse apa pun melebihi yang sudah terkandung dalam mekanisme insting dan “coba-coba dan kesalahan”, “tidak ada apa-apa selain proses pembentukan keterampilan yang kita kenal” (12, hlm. 179), maupun para psikolog yang takut merendahkan akar intelek sampai tingkat perilaku kera betapa pun tingginya, sama-sama mengakui, pertama, sisi faktual pengamatan Köhler dan, kedua, hal yang bagi kita terutama penting, yaitu kemandirian tindakan simpanse dari tuturan.",
+      "russian": "Таким образом, ни в среде психологов различных направлений, ни даже у самого автора мы не находим сколько-нибудь законченной и научно убедительной теории интеллекта. Напротив, и последовательные сторонники биологической психологии (Торндайк, Вагнер, Боровский), и психологи-субъективисты (Бюлер, Линдворский, Иенш) каждый со своей точки зрения оспаривают основное положение Келера о несводимости интеллекта шимпанзе к хорошо изученному методу проб и ошибок, с одной стороны, и о родственности интеллекта шимпанзе и человека, о человекоподобности мышления антропоидов — с другой. Тем примечательнее то обстоятельство, что как психологи, не усматривающие в действиях шимпанзе ничего сверх того, что заключено уже в механизме инстинкта и «проб и ошибок», «ничего, кроме знакомого нам процесса образования навыков» (12, с. 179), так и психологи, боящиеся низвести корни интеллекта до степени хотя бы и высшего поведения обезьяны, одинаково признают, во-первых, фактическую сторону наблюдений Келера и, во-вторых, то, что для нас особенно важно, — независимость действий шимпанзе от речи.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Так, Бюлер со всей справедливостью говорит: «Действия шимпанзе совершенно независимы от речи, и в позднейшей жизни человека техническое, инструментальное мышление (Werkzeugdenken) гораздо менее связано с речью и понятиями, чем другие формы мышления» (13, с. 100). Дальше мы должны будем еще возвратиться к этому указанию Бюлера. Мы увидим, что действительно все, чем мы располагаем по этому вопросу из области экспериментальных исследований и клинических наблюдений, говорит за то, что в мышлении взрослого человека отношение интеллекта и речи не является постоянным и одинаковым для всех функций, для всех форм интеллектуальной и речевой деятельности.",
+      "id": "VYG-15.14",
+      "indonesian": "Demikianlah Bühler dengan segala keadilan berkata: “Tindakan simpanse sama sekali bebas dari tuturan, dan dalam kehidupan manusia kemudian berpikir teknis, instrumental (Werkzeugdenken) jauh kurang berkaitan dengan tuturan dan konsep daripada bentuk-bentuk berpikir lain” (13, hlm. 100). Selanjutnya kita masih harus kembali kepada petunjuk Bühler ini. Kita akan melihat bahwa memang segala yang kita miliki mengenai soal ini dari bidang penelitian eksperimental dan pengamatan klinis menunjukkan bahwa dalam berpikir manusia dewasa hubungan intelek dan tuturan tidaklah tetap dan sama untuk semua fungsi, untuk semua bentuk kegiatan intelektual dan tuturan.",
+      "russian": "Так, Бюлер со всей справедливостью говорит: «Действия шимпанзе совершенно независимы от речи, и в позднейшей жизни человека техническое, инструментальное мышление (Werkzeugdenken) гораздо менее связано с речью и понятиями, чем другие формы мышления» (13, с. 100). Дальше мы должны будем еще возвратиться к этому указанию Бюлера. Мы увидим, что действительно все, чем мы располагаем по этому вопросу из области экспериментальных исследований и клинических наблюдений, говорит за то, что в мышлении взрослого человека отношение интеллекта и речи не является постоянным и одинаковым для всех функций, для всех форм интеллектуальной и речевой деятельности.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "В.М. Боровский, оспаривая мнение Гобхауза, приписывающего животным «практическое суждение», мнение Иеркса, находящего у высших обезьян процессы «идеации», также задается вопросом: «Имеется ли у животных что-нибудь подобное речевым навыкам человека?.. Мне кажется, — отвечает он на этот вопрос, — всего правильнее будет сказать, что при современном уровне наших знаний нет достаточного повода приписывать речевые навыки ни обезьянам, ни каким-либо другим животным, кроме человека» (12, с. 189).",
+      "id": "VYG-15.15",
+      "indonesian": "V. M. Borovsky, sambil membantah pendapat Hobhouse yang mengatribusikan kepada hewan “penilaian praktis”, dan pendapat Yerkes yang menemukan pada kera tingkat tinggi proses-proses “ideasi”, juga mengajukan pertanyaan: “Adakah pada hewan sesuatu yang menyerupai keterampilan tuturan manusia?.. Menurut saya,” jawabnya atas pertanyaan itu, “yang paling tepat ialah mengatakan bahwa pada tingkat pengetahuan kita sekarang tidak ada alasan yang cukup untuk mengatribusikan keterampilan tuturan baik kepada kera maupun kepada hewan lain mana pun selain manusia” (12, hlm. 189).",
+      "russian": "В.М. Боровский, оспаривая мнение Гобхауза, приписывающего животным «практическое суждение», мнение Иеркса, находящего у высших обезьян процессы «идеации», также задается вопросом: «Имеется ли у животных что-нибудь подобное речевым навыкам человека?.. Мне кажется, — отвечает он на этот вопрос, — всего правильнее будет сказать, что при современном уровне наших знаний нет достаточного повода приписывать речевые навыки ни обезьянам, ни каким-либо другим животным, кроме человека» (12, с. 189).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Но дело решалось бы чрезвычайно просто, если бы у обезьян мы действительно не находили никаких зачатков речи, ничего, что находилось бы с ней в генетическом родстве. На самом же деле мы находим у шимпанзе, как показывают новые исследования, относительно высоко развитую «речь», в некоторых отношениях (раньше всего в фонетическом) и до некоторой степени человекоподобную. И самым замечательным является то, что речь шимпанзе и его интеллект функционируют независимо друг от друга. Келер пишет о «речи» шимпанзе, которых он наблюдал в течение многих лет на антропоидной станции на о. Тенерифе: «Их фонетические проявления без всякого исключения выражают только их стремления и субъективные состояния; следовательно, это — эмоциональные выражения, но никогда не знак чего-то «объективного»» (14, с.27).",
+      "id": "VYG-15.16",
+      "indonesian": "Tetapi persoalannya akan terpecahkan dengan sangat sederhana seandainya pada kera kita sungguh tidak menemukan benih tuturan apa pun, tidak ada apa-apa yang berada dalam kekerabatan genetis dengannya. Padahal pada kenyataannya kita menemukan pada simpanse, sebagaimana ditunjukkan penelitian-penelitian baru, “tuturan” yang relatif berkembang tinggi, dalam beberapa hal (terutama fonetis) dan sampai taraf tertentu mirip manusia. Dan yang paling mencolok ialah bahwa tuturan simpanse dan inteleknya berfungsi bebas satu sama lain. Köhler menulis tentang “tuturan” simpanse yang diamatinya selama bertahun-tahun di stasiun antropoid di pulau Tenerife: “Manifestasi fonetis mereka tanpa kecuali apa pun hanya mengungkapkan dorongan dan keadaan subjektif mereka; jadi itu adalah ungkapan emosional, tetapi tidak pernah tanda sesuatu yang ‘objektif’” (14, hlm. 27).",
+      "russian": "Но дело решалось бы чрезвычайно просто, если бы у обезьян мы действительно не находили никаких зачатков речи, ничего, что находилось бы с ней в генетическом родстве. На самом же деле мы находим у шимпанзе, как показывают новые исследования, относительно высоко развитую «речь», в некоторых отношениях (раньше всего в фонетическом) и до некоторой степени человекоподобную. И самым замечательным является то, что речь шимпанзе и его интеллект функционируют независимо друг от друга. Келер пишет о «речи» шимпанзе, которых он наблюдал в течение многих лет на антропоидной станции на о. Тенерифе: «Их фонетические проявления без всякого исключения выражают только их стремления и субъективные состояния; следовательно, это — эмоциональные выражения, но никогда не знак чего-то «объективного»» (14, с.27).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Однако в фонетике шимпанзе мы находим такое большое количество звуковых элементов, сходных с человеческой фонетикой, что можно с уверенностью предположить, что отсутствие «человекоподобного» языка у шимпанзе объясняется не периферическими причинами. Совершенно основательно Делакруа, считающий абсолютно правильным вывод Келера о языке шимпанзе, указывает на то, что жесты и мимика обезьян — уж, конечно, не по причинам периферическим — не обнаруживают ни малейшего следа того, чтобы они выражали (вернее означали) нечто объективное, т.е. выполняли функцию знака (15, с. 77).",
+      "id": "VYG-15.17",
+      "indonesian": "Akan tetapi dalam fonetika simpanse kita menemukan begitu banyak unsur bunyi yang mirip dengan fonetika manusia sehingga dapat diduga dengan pasti bahwa ketiadaan bahasa yang “mirip manusia” pada simpanse tidak dijelaskan oleh sebab-sebab periferal. Dengan sama sekali beralasan Delacroix, yang menganggap kesimpulan Köhler tentang bahasa simpanse mutlak benar, menunjukkan bahwa gerak isyarat dan mimik kera — tentu saja bukan karena sebab-sebab periferal — tidak memperlihatkan jejak sedikit pun bahwa mereka mengungkapkan (lebih tepat menandai) sesuatu yang objektif, yaitu menjalankan fungsi tanda (15, hlm. 77).",
+      "russian": "Однако в фонетике шимпанзе мы находим такое большое количество звуковых элементов, сходных с человеческой фонетикой, что можно с уверенностью предположить, что отсутствие «человекоподобного» языка у шимпанзе объясняется не периферическими причинами. Совершенно основательно Делакруа, считающий абсолютно правильным вывод Келера о языке шимпанзе, указывает на то, что жесты и мимика обезьян — уж, конечно, не по причинам периферическим — не обнаруживают ни малейшего следа того, чтобы они выражали (вернее означали) нечто объективное, т.е. выполняли функцию знака (15, с. 77).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Шимпанзе — в высшей степени общественное животное, его поведение можно по-настоящему понять только тогда, когда он находится вместе с другими животными. Келер описал чрезвычайно разнообразные формы «речевого общения» между шимпанзе. На первом месте должны быть поставлены эмоционально-выразительные движения, очень яркие и богатые у шимпанзе (мимика и жесты, звуковые реакции). Далее идут выразительные движения социальных эмоций (жесты при приветствии и т.п.). Но и «жесты их, — говорит Келер, — как и их экспрессивные звуки, никогда не обозначают и не описывают чего-либо объективного».",
+      "id": "VYG-15.18",
+      "indonesian": "Simpanse adalah hewan yang sangat sosial; perilakunya hanya dapat sungguh dipahami ketika ia berada bersama hewan lain. Köhler menggambarkan bentuk-bentuk “komunikasi tuturan” yang luar biasa beragam di antara simpanse. Di tempat pertama harus diletakkan gerakan-gerakan emosional-ekspresif, yang sangat cerah dan kaya pada simpanse (mimik dan gerak isyarat, reaksi bunyi). Berikutnya adalah gerakan ekspresif emosi sosial (gerak isyarat saat menyapa dan sebagainya). Tetapi “gerak isyarat mereka,” kata Köhler, “seperti juga bunyi ekspresif mereka, tidak pernah menandai dan tidak menggambarkan sesuatu yang objektif.”",
+      "russian": "Шимпанзе — в высшей степени общественное животное, его поведение можно по-настоящему понять только тогда, когда он находится вместе с другими животными. Келер описал чрезвычайно разнообразные формы «речевого общения» между шимпанзе. На первом месте должны быть поставлены эмоционально-выразительные движения, очень яркие и богатые у шимпанзе (мимика и жесты, звуковые реакции). Далее идут выразительные движения социальных эмоций (жесты при приветствии и т.п.). Но и «жесты их, — говорит Келер, — как и их экспрессивные звуки, никогда не обозначают и не описывают чего-либо объективного».",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Животные прекрасно понимают мимику и жесты друг друга. При помощи жестов они «выражают» не только свои эмоциональные состояния, говорит Келер, но и желания и побуждения, направленные на других обезьян или на другие предметы. Самый распространенный способ в таких случаях состоит в том, что шимпанзе начинает то движение или действие, которое он хочет произвести или к которому хочет побудить другое животное (подталкивание другого животного и начальные движения ходьбы, когда шимпанзе «зовет» его идти с собой; хватательные движения, когда обезьяна хочет у другого получить бананы, и т.д.). Все это жесты, непосредственно связанные с самим действием.",
+      "id": "VYG-15.19",
+      "indonesian": "Hewan memahami dengan sangat baik mimik dan gerak isyarat satu sama lain. Dengan bantuan gerak isyarat mereka “mengungkapkan” bukan hanya keadaan emosional mereka, kata Köhler, melainkan juga keinginan dan dorongan yang diarahkan kepada kera lain atau kepada benda-benda lain. Cara yang paling umum dalam kasus-kasus seperti itu ialah bahwa simpanse memulai gerakan atau tindakan yang ingin dilakukannya atau yang ingin didorongnya agar dilakukan hewan lain (mendorong hewan lain dan gerakan awal berjalan, ketika simpanse “memanggilnya” untuk ikut bersamanya; gerakan menggenggam, ketika kera ingin memperoleh pisang dari yang lain, dan sebagainya). Semua itu adalah gerak isyarat yang langsung berkaitan dengan tindakan itu sendiri.",
+      "russian": "Животные прекрасно понимают мимику и жесты друг друга. При помощи жестов они «выражают» не только свои эмоциональные состояния, говорит Келер, но и желания и побуждения, направленные на других обезьян или на другие предметы. Самый распространенный способ в таких случаях состоит в том, что шимпанзе начинает то движение или действие, которое он хочет произвести или к которому хочет побудить другое животное (подталкивание другого животного и начальные движения ходьбы, когда шимпанзе «зовет» его идти с собой; хватательные движения, когда обезьяна хочет у другого получить бананы, и т.д.). Все это жесты, непосредственно связанные с самим действием.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "В общем, эти наблюдения вполне подтверждают мысль Вундта, что указательные жесты, составляющие самую примитивную ступень в развитии человеческого языка, не встречаются еще у животных, у обезьян же этот жест находится на переходной ступени между хватательным и указательным движением («Die Sprache», l, 1900, с. 219). Во всяком случае, мы склонны видеть в этом переходном жесте весьма важный в генетическом отношении шаг от чисто эмоциональной речи к объективной.",
+      "id": "VYG-15.20",
+      "indonesian": "Secara umum, pengamatan-pengamatan ini sepenuhnya membenarkan gagasan Wundt bahwa gerak isyarat menunjuk, yang merupakan anak tangga paling primitif dalam perkembangan bahasa manusia, belum dijumpai pada hewan, sedangkan pada kera gerak isyarat ini berada pada anak tangga peralihan antara gerakan menggenggam dan gerakan menunjuk (“Die Sprache”, I, 1900, hlm. 219). Bagaimanapun, kami cenderung melihat dalam gerak isyarat peralihan ini langkah yang sangat penting secara genetis dari tuturan yang murni emosional menuju tuturan objektif.",
+      "russian": "В общем, эти наблюдения вполне подтверждают мысль Вундта, что указательные жесты, составляющие самую примитивную ступень в развитии человеческого языка, не встречаются еще у животных, у обезьян же этот жест находится на переходной ступени между хватательным и указательным движением («Die Sprache», l, 1900, с. 219). Во всяком случае, мы склонны видеть в этом переходном жесте весьма важный в генетическом отношении шаг от чисто эмоциональной речи к объективной.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Келер в другом месте указывает, как при помощи подобных жестов устанавливается в опыте примитивное объяснение, заменяющее словесную инструкцию («Die Methoden Der psycholog. Forchung an Affen», с 119). Этот жест стоит ближе к человеческой речи, чем прямое выполнение обезьянами словесных приказаний испанских сторожей, которое, в сущности, ничем не отличается от того же выполнения у собаки (come — ешь, entra — войди и т.п.).",
+      "id": "VYG-15.21",
+      "indonesian": "Köhler di tempat lain menunjukkan bagaimana dengan bantuan gerak isyarat semacam itu dalam percobaan terjalin penjelasan primitif yang menggantikan instruksi verbal (“Die Methoden der psycholog. Forschung an Affen”, hlm. 119). Gerak isyarat ini berdiri lebih dekat kepada tuturan manusia daripada pelaksanaan langsung oleh kera atas perintah verbal para penjaga Spanyol, yang pada hakikatnya tidak berbeda sama sekali dari pelaksanaan yang sama pada anjing (come — makanlah, entra — masuklah, dan sebagainya).",
+      "russian": "Келер в другом месте указывает, как при помощи подобных жестов устанавливается в опыте примитивное объяснение, заменяющее словесную инструкцию («Die Methoden Der psycholog. Forchung an Affen», с 119). Этот жест стоит ближе к человеческой речи, чем прямое выполнение обезьянами словесных приказаний испанских сторожей, которое, в сущности, ничем не отличается от того же выполнения у собаки (come — ешь, entra — войди и т.п.).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Шимпанзе, которых наблюдал Келер, играя, «рисовали» цветной глиной, пользуясь сперва губами и языком, как кистью, а после и настоящей кистью (10, с. 70), но никогда эти животные, которые всегда, как правило, переносили в игру приемы поведения (употребление орудий), выработанные ими в серьезных ситуациях (в экспериментах), и обратно, игровые приемы — в жизнь, — никогда они не обнаружили ни малейшего следа создания знака при рисовании. «Насколько мы знаем, — говорит Бюлер, — совершенно невероятно, чтобы шимпанзе когда-либо видели графический знак в пятне» (13, с. 320).",
+      "id": "VYG-15.22",
+      "indonesian": "Simpanse yang diamati Köhler, sambil bermain, “menggambar” dengan tanah liat berwarna, mula-mula memakai bibir dan lidah sebagai kuas, dan sesudah itu kuas sungguhan (10, hlm. 70), tetapi hewan-hewan ini, yang selalu, sebagai aturan, memindahkan ke dalam permainan cara-cara perilaku (penggunaan alat) yang mereka kembangkan dalam situasi serius (dalam eksperimen), dan sebaliknya cara-cara bermain ke dalam kehidupan, tidak pernah memperlihatkan jejak sedikit pun penciptaan tanda ketika menggambar. “Sejauh yang kami ketahui,” kata Bühler, “sama sekali tidak masuk akal bahwa simpanse pernah melihat tanda grafis dalam noda” (13, hlm. 320).",
+      "russian": "Шимпанзе, которых наблюдал Келер, играя, «рисовали» цветной глиной, пользуясь сперва губами и языком, как кистью, а после и настоящей кистью (10, с. 70), но никогда эти животные, которые всегда, как правило, переносили в игру приемы поведения (употребление орудий), выработанные ими в серьезных ситуациях (в экспериментах), и обратно, игровые приемы — в жизнь, — никогда они не обнаружили ни малейшего следа создания знака при рисовании. «Насколько мы знаем, — говорит Бюлер, — совершенно невероятно, чтобы шимпанзе когда-либо видели графический знак в пятне» (13, с. 320).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Это же обстоятельство, как говорит этот автор в другом месте, имеет общее значение для правильной оценки «человекоподобности» поведения шимпанзе. «Есть факты, предостерегающие от переоценки действий шимпанзе. Известно, что еще никогда ни один путешественник не принял горилл или шимпанзе за людей, что у них никто не находил традиционных орудий или методов, различных у разных народов и указывающих на передачу от поколения к поколению раз сделанных открытий. Никаких царапин на песчанике или глине, которые можно было бы принять за изображающий что-то рисунок или даже в игре нацарапанный орнамент. Никакого изображающего языка, т.е. звуков, равноценных названиям. Все это вместе должно иметь свои внутренние основания» (13, с. 42—43).",
+      "id": "VYG-15.23",
+      "indonesian": "Keadaan yang sama ini, sebagaimana dikatakan pengarang itu di tempat lain, mempunyai arti umum bagi penilaian yang tepat atas “kemiripan manusia” perilaku simpanse. “Ada fakta-fakta yang memperingatkan terhadap penilaian berlebihan atas tindakan simpanse. Diketahui bahwa belum pernah ada penjelajah yang mengira gorila atau simpanse sebagai manusia, bahwa pada mereka tidak seorang pun menemukan alat atau metode tradisional, yang berbeda pada bangsa yang berbeda dan menunjukkan pewarisan dari generasi ke generasi penemuan yang pernah dibuat. Tidak ada goresan pada batu pasir atau tanah liat yang dapat dianggap gambar yang menggambarkan sesuatu atau bahkan ornamen yang digoreskan dalam permainan. Tidak ada bahasa yang menggambarkan, yaitu bunyi-bunyi yang setara dengan nama. Semua ini bersama-sama harus mempunyai dasar internalnya sendiri” (13, hlm. 42—43).",
+      "russian": "Это же обстоятельство, как говорит этот автор в другом месте, имеет общее значение для правильной оценки «человекоподобности» поведения шимпанзе. «Есть факты, предостерегающие от переоценки действий шимпанзе. Известно, что еще никогда ни один путешественник не принял горилл или шимпанзе за людей, что у них никто не находил традиционных орудий или методов, различных у разных народов и указывающих на передачу от поколения к поколению раз сделанных открытий. Никаких царапин на песчанике или глине, которые можно было бы принять за изображающий что-то рисунок или даже в игре нацарапанный орнамент. Никакого изображающего языка, т.е. звуков, равноценных названиям. Все это вместе должно иметь свои внутренние основания» (13, с. 42—43).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Иеркс, кажется, единственный из новых исследователей человекоподобных обезьян, который видит причину отсутствия человекоподобного языка у шимпанзе не во «внутренних основаниях». Его исследования интеллекта оранга привели его, в общем, к результатам, очень сходным с данными Келера (16 и 10, с. 194). В толковании этих результатов он, однако, пошел гораздо дальше Келера. Он принимает, что у оранга можно констатировать «высшую идеацию», правда, не превосходящую мышление трехлетнего ребенка (16, с. 132).",
+      "id": "VYG-15.24",
+      "indonesian": "Yerkes tampaknya satu-satunya peneliti baru kera antropoid yang melihat sebab ketiadaan bahasa mirip manusia pada simpanse bukan pada “dasar-dasar internal”. Penelitian-penelitiannya tentang intelek orangutan membawanya, secara umum, kepada hasil-hasil yang sangat mirip dengan data Köhler (16 dan 10, hlm. 194). Dalam menafsirkan hasil-hasil ini ia, bagaimanapun, melangkah jauh lebih jauh daripada Köhler. Ia menerima bahwa pada orangutan dapat ditetapkan “ideasi yang lebih tinggi”, memang tidak melampaui berpikir anak berusia tiga tahun (16, hlm. 132).",
+      "russian": "Иеркс, кажется, единственный из новых исследователей человекоподобных обезьян, который видит причину отсутствия человекоподобного языка у шимпанзе не во «внутренних основаниях». Его исследования интеллекта оранга привели его, в общем, к результатам, очень сходным с данными Келера (16 и 10, с. 194). В толковании этих результатов он, однако, пошел гораздо дальше Келера. Он принимает, что у оранга можно констатировать «высшую идеацию», правда, не превосходящую мышление трехлетнего ребенка (16, с. 132).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Но критический анализ теории Иеркса легко вскрывает основной порок его мысли: нет никаких объективных доказательств того, что орангутанг решает стоящие перед ним задачи при помощи процессов «высшей идеации», т.е. представлений или следовых стимулов. В конечном счете аналогия, основанная на внешнем сходстве поведения оранга и человека, имеет для Иеркса решающее значение при определении «идеации» в поведении.",
+      "id": "VYG-15.25",
+      "indonesian": "Tetapi analisis kritis atas teori Yerkes dengan mudah membuka cacat pokok pikirannya: tidak ada bukti objektif apa pun bahwa orangutan memecahkan tugas-tugas yang dihadapinya dengan bantuan proses-proses “ideasi yang lebih tinggi”, yaitu representasi atau rangsangan jejak. Pada akhirnya analogi, yang didasarkan pada kemiripan lahiriah perilaku orangutan dan manusia, mempunyai arti yang menentukan bagi Yerkes dalam menentukan “ideasi” dalam perilaku.",
+      "russian": "Но критический анализ теории Иеркса легко вскрывает основной порок его мысли: нет никаких объективных доказательств того, что орангутанг решает стоящие перед ним задачи при помощи процессов «высшей идеации», т.е. представлений или следовых стимулов. В конечном счете аналогия, основанная на внешнем сходстве поведения оранга и человека, имеет для Иеркса решающее значение при определении «идеации» в поведении.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Но это, очевидно, недостаточно убедительная научная операция. Мы не хотим сказать, что она не может быть вообще применена при исследовании поведения животного высшего типа; Келер прекрасно показал, как можно в границах научной объективности пользоваться ею, и мы будем иметь случай в дальнейшем вернуться к этому. Но основывать на подобной аналогии весь вывод нет никаких научных данных.",
+      "id": "VYG-15.26",
+      "indonesian": "Tetapi itu, jelas, adalah operasi ilmiah yang tidak cukup meyakinkan. Kami tidak ingin mengatakan bahwa ia sama sekali tidak dapat diterapkan dalam meneliti perilaku hewan tipe yang lebih tinggi; Köhler telah menunjukkan dengan sangat baik bagaimana orang dapat menggunakannya dalam batas-batas objektivitas ilmiah, dan kita akan mempunyai kesempatan di kemudian hari untuk kembali kepada hal ini. Tetapi untuk mendasarkan seluruh kesimpulan pada analogi semacam itu tidak ada data ilmiah apa pun.",
+      "russian": "Но это, очевидно, недостаточно убедительная научная операция. Мы не хотим сказать, что она не может быть вообще применена при исследовании поведения животного высшего типа; Келер прекрасно показал, как можно в границах научной объективности пользоваться ею, и мы будем иметь случай в дальнейшем вернуться к этому. Но основывать на подобной аналогии весь вывод нет никаких научных данных.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Напротив, Келер с точностью экспериментального анализа показал, что именно влияние наличной оптически-актуальной ситуации является определяющим для поведения шимпанзе. Достаточно было (особенно в начале опытов) отнести палку, которую шимпанзе применяли в качестве орудия для доставания плода, лежащего за решеткой, чуть дальше — так, чтобы палка (орудие) и плод (цель) лежали не в одном оптическом поле, и решение задачи сильно затруднялось, а часто становилось вовсе невозможным.",
+      "id": "VYG-15.27",
+      "indonesian": "Sebaliknya, Köhler dengan ketepatan analisis eksperimental menunjukkan bahwa justru pengaruh situasi optis-aktual yang hadirlah yang menentukan bagi perilaku simpanse. Cukuplah (terutama pada awal percobaan) memindahkan tongkat, yang dipakai simpanse sebagai alat untuk mengambil buah yang terletak di balik jeruji, sedikit lebih jauh — sehingga tongkat (alat) dan buah (tujuan) tidak terletak dalam satu medan optis — dan pemecahan tugas sangat dipersulit, dan sering menjadi sama sekali mustahil.",
+      "russian": "Напротив, Келер с точностью экспериментального анализа показал, что именно влияние наличной оптически-актуальной ситуации является определяющим для поведения шимпанзе. Достаточно было (особенно в начале опытов) отнести палку, которую шимпанзе применяли в качестве орудия для доставания плода, лежащего за решеткой, чуть дальше — так, чтобы палка (орудие) и плод (цель) лежали не в одном оптическом поле, и решение задачи сильно затруднялось, а часто становилось вовсе невозможным.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Достаточно было двум палкам (которые шимпанзе вдвигал одну в отверстие другой, для того чтобы с помощью этого удлиненного орудия достать отдаленную цель) занять крестообразное положение в руках шимпанзе, наподобие X, и знакомая уже и много раз примененная операция удлинения орудия становилась невозможной для животного.",
+      "id": "VYG-15.28",
+      "indonesian": "Cukuplah dua tongkat (yang dimasukkan simpanse yang satu ke lubang yang lain, agar dengan bantuan alat yang diperpanjang ini mencapai tujuan yang jauh) mengambil posisi bersilang di tangan simpanse, menyerupai X, dan operasi memperpanjang alat yang sudah dikenal dan berkali-kali diterapkan itu menjadi mustahil bagi hewan itu.",
+      "russian": "Достаточно было двум палкам (которые шимпанзе вдвигал одну в отверстие другой, для того чтобы с помощью этого удлиненного орудия достать отдаленную цель) занять крестообразное положение в руках шимпанзе, наподобие X, и знакомая уже и много раз примененная операция удлинения орудия становилась невозможной для животного.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Можно было бы привести еще десятки экспериментальных данных, говорящих в пользу того же самого, но достаточно вспомнить: 1) что наличие оптически-актуальной и достаточно примитивной ситуации Келер считает общим, основным и непременным методическим условием всяких исследований интеллекта шимпанзе, условием, без которого интеллект шимпанзе вообще невозможно заставить функционировать, и 2) что именно принципиальная ограниченность «представлений» («идеации») является, по выводам Келера, основной и общей чертой, характеризующей интеллектуальное поведение шимпанзе, — достаточно вспомнить эти два положения для того, чтобы считать вывод Иеркса более чем сомнительным.",
+      "id": "VYG-15.29",
+      "indonesian": "Orang dapat mengemukakan puluhan lagi data eksperimental yang berbicara mendukung hal yang sama, tetapi cukuplah mengingat: 1) bahwa adanya situasi optis-aktual dan cukup primitif dianggap Köhler syarat metodis yang umum, pokok, dan mutlak bagi segala penelitian intelek simpanse, syarat yang tanpanya intelek simpanse sama sekali tidak mungkin dibuat berfungsi, dan 2) bahwa justru keterbatasan prinsipil “representasi” (“ideasi”) adalah, menurut kesimpulan Köhler, ciri pokok dan umum yang mencirikan perilaku intelektual simpanse — cukuplah mengingat kedua tesis ini untuk menganggap kesimpulan Yerkes lebih daripada meragukan.",
+      "russian": "Можно было бы привести еще десятки экспериментальных данных, говорящих в пользу того же самого, но достаточно вспомнить: 1) что наличие оптически-актуальной и достаточно примитивной ситуации Келер считает общим, основным и непременным методическим условием всяких исследований интеллекта шимпанзе, условием, без которого интеллект шимпанзе вообще невозможно заставить функционировать, и 2) что именно принципиальная ограниченность «представлений» («идеации») является, по выводам Келера, основной и общей чертой, характеризующей интеллектуальное поведение шимпанзе, — достаточно вспомнить эти два положения для того, чтобы считать вывод Иеркса более чем сомнительным.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Добавим: оба эти положения являются не общими соображениями или убеждениями, неизвестно как сложившимися, а единственным логическим выводом из всех экспериментов, проделанных Келером.",
+      "id": "VYG-15.30",
+      "indonesian": "Kami tambahkan: kedua tesis ini bukanlah pertimbangan umum atau keyakinan yang entah bagaimana terbentuknya, melainkan satu-satunya kesimpulan logis dari semua eksperimen yang dilakukan Köhler.",
+      "russian": "Добавим: оба эти положения являются не общими соображениями или убеждениями, неизвестно как сложившимися, а единственным логическим выводом из всех экспериментов, проделанных Келером.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "В связи с допущением «идеационного поведения» у человекоподобных обезьян стоят и новейшие исследования Иеркса над интеллектом и языком шимпанзе. В отношении интеллекта новые результаты скорее подтверждают то, что установлено прежними исследованиями самого автора и других психологов, чем расширяют, углубляют или, более точно, отграничивают эти данные. Но в отношении исследования речи эти эксперименты и наблюдения дают и новый фактический материал, и новую, чрезвычайно смелую попытку объяснить отсутствие «человекоподобной речи» у шимпанзе.",
+      "id": "VYG-15.31",
+      "indonesian": "Berkaitan dengan diterimanya “perilaku ideasional” pada kera antropoid berdirilah juga penelitian-penelitian terbaru Yerkes tentang intelek dan bahasa simpanse. Berkenaan dengan intelek, hasil-hasil baru lebih membenarkan apa yang telah ditetapkan oleh penelitian-penelitian terdahulu pengarang itu sendiri dan psikolog lain, daripada memperluas, memperdalam, atau, lebih tepatnya, membatasi data-data itu. Tetapi berkenaan dengan penelitian tuturan, eksperimen dan pengamatan ini memberikan baik bahan faktual baru maupun upaya baru yang luar biasa berani untuk menjelaskan ketiadaan “tuturan mirip manusia” pada simpanse.",
+      "russian": "В связи с допущением «идеационного поведения» у человекоподобных обезьян стоят и новейшие исследования Иеркса над интеллектом и языком шимпанзе. В отношении интеллекта новые результаты скорее подтверждают то, что установлено прежними исследованиями самого автора и других психологов, чем расширяют, углубляют или, более точно, отграничивают эти данные. Но в отношении исследования речи эти эксперименты и наблюдения дают и новый фактический материал, и новую, чрезвычайно смелую попытку объяснить отсутствие «человекоподобной речи» у шимпанзе.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "«Голосовые реакции, — говорит Иеркс, — весьма часты и разнообразны у молодых шимпанзе, но речь в человеческом смысле слова отсутствует» (11, с. 53). Их голосовой аппарат развит и функционирует не хуже человеческого, но у них отсутствует тенденция имитировать звуки. Их подражание ограничено почти исключительно областью зрительных стимулов; они подражают действиям, но не звукам. Они не способны сделать то, что с таким успехом делает попугай.",
+      "id": "VYG-15.32",
+      "indonesian": "“Reaksi-reaksi suara,” kata Yerkes, “sangat sering dan beragam pada simpanse muda, tetapi tuturan dalam arti kata manusia tidak ada” (11, hlm. 53). Aparatus suara mereka berkembang dan berfungsi tidak lebih buruk daripada manusia, tetapi pada mereka tidak ada kecenderungan meniru bunyi. Peniruan mereka terbatas hampir semata-mata pada bidang rangsangan penglihatan; mereka meniru tindakan, tetapi bukan bunyi. Mereka tidak mampu melakukan apa yang dengan begitu berhasil dilakukan burung beo.",
+      "russian": "«Голосовые реакции, — говорит Иеркс, — весьма часты и разнообразны у молодых шимпанзе, но речь в человеческом смысле слова отсутствует» (11, с. 53). Их голосовой аппарат развит и функционирует не хуже человеческого, но у них отсутствует тенденция имитировать звуки. Их подражание ограничено почти исключительно областью зрительных стимулов; они подражают действиям, но не звукам. Они не способны сделать то, что с таким успехом делает попугай.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "«Если бы имитационная тенденция попугая соединилась с интеллектом того качества, который свойствен шимпанзе, последний, несомненно, обладал бы речью, ибо он обладает голосовым механизмом, который можно сравнить с человеческим, а также тем типом и той степенью интеллекта, с помощью которого он был бы вполне способен действительно использовать звуки для целей речи» (11, с. 53).",
+      "id": "VYG-15.33",
+      "indonesian": "“Seandainya kecenderungan meniru burung beo bergabung dengan intelek dari kualitas yang khas bagi simpanse, yang terakhir ini tidak diragukan akan memiliki tuturan, sebab ia memiliki mekanisme suara yang dapat dibandingkan dengan manusia, dan juga tipe serta tingkat intelek yang dengannya ia akan sepenuhnya mampu sungguh menggunakan bunyi untuk tujuan tuturan” (11, hlm. 53).",
+      "russian": "«Если бы имитационная тенденция попугая соединилась с интеллектом того качества, который свойствен шимпанзе, последний, несомненно, обладал бы речью, ибо он обладает голосовым механизмом, который можно сравнить с человеческим, а также тем типом и той степенью интеллекта, с помощью которого он был бы вполне способен действительно использовать звуки для целей речи» (11, с. 53).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Иеркс экспериментально использовал четыре метода, для того чтобы обучить шимпанзе человеческому употреблению звуков, или, как он говорит сам, речи. Все эти эксперименты привели к отрицательному результату. Конечно, сами по себе отрицательные результаты никогда не могут иметь решающего значения для принципиальной проблемы: возможно или невозможно привить речь шимпанзе.",
+      "id": "VYG-15.34",
+      "indonesian": "Yerkes secara eksperimental menggunakan empat metode untuk melatih simpanse dalam penggunaan bunyi secara manusiawi, atau, sebagaimana ia sendiri katakan, tuturan. Semua eksperimen ini membawa hasil negatif. Tentu saja, hasil negatif itu sendiri tidak pernah dapat mempunyai arti yang menentukan bagi masalah prinsipil: mungkinkah atau tidak menanamkan tuturan pada simpanse.",
+      "russian": "Иеркс экспериментально использовал четыре метода, для того чтобы обучить шимпанзе человеческому употреблению звуков, или, как он говорит сам, речи. Все эти эксперименты привели к отрицательному результату. Конечно, сами по себе отрицательные результаты никогда не могут иметь решающего значения для принципиальной проблемы: возможно или невозможно привить речь шимпанзе.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Келер показал, что отрицательные результаты в смысле наличия интеллекта у шимпанзе, к которым приходили прежние экспериментаторы, обусловлены прежде всего неправильной постановкой опытов, незнанием «зоны трудности», в границах которой только и может проявиться интеллект шимпанзе, незнанием основного свойства этого интеллекта — его связи с оптически-актуальной ситуацией и т.д. Причина отрицательных результатов может лежать гораздо чаще в самом исследователе, чем в исследуемом явлении. Из того, что животное не решило данных задач при данных условиях, вовсе не следует, что оно вообще не способно решать никаких задач ни при каких условиях. «Исследования умственной одаренности, — остроумно замечает Келер по этому поводу, — испытывают с необходимостью, кроме испытуемого, еще и самого экспериментатора» (10, с. 191).",
+      "id": "VYG-15.35",
+      "indonesian": "Köhler menunjukkan bahwa hasil-hasil negatif dalam arti adanya intelek pada simpanse, yang dicapai para eksperimenter terdahulu, ditentukan terutama oleh penyusunan percobaan yang salah, ketidaktahuan tentang “zona kesulitan” yang hanya di dalam batas-batasnya intelek simpanse dapat menampakkan diri, ketidaktahuan tentang sifat pokok intelek ini, yaitu kaitannya dengan situasi optis-aktual, dan sebagainya. Sebab hasil negatif jauh lebih sering dapat terletak pada peneliti itu sendiri daripada pada gejala yang diteliti. Dari kenyataan bahwa hewan tidak memecahkan tugas-tugas tertentu dalam kondisi tertentu sama sekali tidak mengikuti bahwa ia pada umumnya tidak mampu memecahkan tugas apa pun dalam kondisi apa pun. “Penelitian keberbakatan mental,” Köhler berkomentar dengan cerdas mengenai hal ini, “dengan niscaya menguji, selain subjek yang diuji, juga eksperimenter itu sendiri” (10, hlm. 191).",
+      "russian": "Келер показал, что отрицательные результаты в смысле наличия интеллекта у шимпанзе, к которым приходили прежние экспериментаторы, обусловлены прежде всего неправильной постановкой опытов, незнанием «зоны трудности», в границах которой только и может проявиться интеллект шимпанзе, незнанием основного свойства этого интеллекта — его связи с оптически-актуальной ситуацией и т.д. Причина отрицательных результатов может лежать гораздо чаще в самом исследователе, чем в исследуемом явлении. Из того, что животное не решило данных задач при данных условиях, вовсе не следует, что оно вообще не способно решать никаких задач ни при каких условиях. «Исследования умственной одаренности, — остроумно замечает Келер по этому поводу, — испытывают с необходимостью, кроме испытуемого, еще и самого экспериментатора» (10, с. 191).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Однако, не придавая никакого принципиального значения отрицательным результатам опытов Иеркса самим по себе, мы имеем все основания поставить их в связь со всем тем, что нам известно из других источников о языке обезьян, а в связи с этим эти опыты еще с одной стороны показывают, что «человекоподобной» речи и даже начатков ее у шимпанзе нет и — можно предположить — не может быть (следует, конечно, отличать отсутствие речи от невозможности искусственно привить ее в экспериментально созданных для этого условиях).",
+      "id": "VYG-15.36",
+      "indonesian": "Akan tetapi, tanpa memberikan arti prinsipil apa pun kepada hasil negatif percobaan Yerkes itu sendiri, kita mempunyai segala alasan untuk menghubungkannya dengan semua yang kita ketahui dari sumber lain tentang bahasa kera, dan berkaitan dengan itu percobaan-percobaan ini dari satu sisi lagi menunjukkan bahwa tuturan yang “mirip manusia” dan bahkan benih-benihnya tidak ada pada simpanse dan — dapat diduga — tidak dapat ada (tentu harus dibedakan ketiadaan tuturan dari kemustahilan menanamkannya secara artifisial dalam kondisi yang diciptakan secara eksperimental untuk itu).",
+      "russian": "Однако, не придавая никакого принципиального значения отрицательным результатам опытов Иеркса самим по себе, мы имеем все основания поставить их в связь со всем тем, что нам известно из других источников о языке обезьян, а в связи с этим эти опыты еще с одной стороны показывают, что «человекоподобной» речи и даже начатков ее у шимпанзе нет и — можно предположить — не может быть (следует, конечно, отличать отсутствие речи от невозможности искусственно привить ее в экспериментально созданных для этого условиях).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Каковы же причины этого? Недоразвитие голосового аппарата, бедность фонетики, как показывают эксперименты и наблюдения сотрудницы Иеркса Лернед, исключаются. Иеркс видит причину в отсутствии или слабости слуховой имитации. Иеркс, конечно, прав в том, что отсутствие слухового подражания могло явиться ближайшей причиной неудачи его опытов, но едва ли прав в том, что видит в этом основную причину отсутствия речи. Все, что мы знаем об интеллекте шимпанзе, говорит не в пользу такого предположения, которое Иеркс высказывает со всей категоричностью как объективно установленное положение.",
+      "id": "VYG-15.37",
+      "indonesian": "Apakah sebab-sebabnya? Kurang berkembangnya aparatus suara dan kemiskinan fonetika, sebagaimana ditunjukkan eksperimen dan pengamatan rekan kerja Yerkes, Learned, disingkirkan. Yerkes melihat sebabnya dalam ketiadaan atau kelemahan imitasi pendengaran. Yerkes tentu benar bahwa ketiadaan peniruan pendengaran dapat menjadi sebab terdekat kegagalan percobaannya, tetapi hampir tidak benar bahwa ia melihat di dalamnya sebab pokok ketiadaan tuturan. Segala yang kita ketahui tentang intelek simpanse tidak mendukung dugaan semacam itu, yang dikemukakan Yerkes dengan segala kekategorisan sebagai tesis yang ditetapkan secara objektif.",
+      "russian": "Каковы же причины этого? Недоразвитие голосового аппарата, бедность фонетики, как показывают эксперименты и наблюдения сотрудницы Иеркса Лернед, исключаются. Иеркс видит причину в отсутствии или слабости слуховой имитации. Иеркс, конечно, прав в том, что отсутствие слухового подражания могло явиться ближайшей причиной неудачи его опытов, но едва ли прав в том, что видит в этом основную причину отсутствия речи. Все, что мы знаем об интеллекте шимпанзе, говорит не в пользу такого предположения, которое Иеркс высказывает со всей категоричностью как объективно установленное положение.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Где основания (объективные) для утверждения, что интеллект шимпанзе есть интеллект того типа и той степени, которые необходимы для создания человекоподобной речи? У Иеркса был превосходный экспериментальный способ проверить и доказать свое положение, способ, которым он почему-то не воспользовался и к которому мы прибегли бы с величайшей готовностью для экспериментального решения вопроса, если бы к тому представилась внешняя возможность.",
+      "id": "VYG-15.38",
+      "indonesian": "Di manakah dasar-dasar (objektif) untuk pernyataan bahwa intelek simpanse adalah intelek dari tipe dan tingkat yang diperlukan untuk menciptakan tuturan mirip manusia? Yerkes mempunyai cara eksperimental yang sangat baik untuk memeriksa dan membuktikan tesisnya, cara yang entah mengapa tidak digunakannya dan yang akan kami gunakan dengan kesediaan terbesar untuk memecahkan soal itu secara eksperimental, seandainya ada kemungkinan lahiriah untuk itu.",
+      "russian": "Где основания (объективные) для утверждения, что интеллект шимпанзе есть интеллект того типа и той степени, которые необходимы для создания человекоподобной речи? У Иеркса был превосходный экспериментальный способ проверить и доказать свое положение, способ, которым он почему-то не воспользовался и к которому мы прибегли бы с величайшей готовностью для экспериментального решения вопроса, если бы к тому представилась внешняя возможность.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Способ этот заключается в том, чтобы исключить влияния слухового подражания в эксперименте с обучением шимпанзе речи. Речь вовсе не встречается исключительно в звуковой форме. Глухонемые создали и пользуются зрительной речью, так же обучают глухонемых детей понимать нашу речь, считывая с губ (т.е. по движениям). В языке примитивных народов, как показывает Л. Леви-Брюль (17), речь жестов существует наряду со звуковой речью и играет существенную роль. Наконец, принципиально речь вовсе не необходимо связана с материалом (ср. письменную речь). Быть может, замечает и сам Иеркс, можно шимпанзе научить употреблять пальцы, как это делают глухонемые, т.е. научить их «языку знаков».",
+      "id": "VYG-15.39",
+      "indonesian": "Cara ini terletak dalam menyingkirkan pengaruh peniruan pendengaran dalam eksperimen melatih simpanse bertutur. Tuturan sama sekali tidak dijumpai semata-mata dalam bentuk bunyi. Orang tuli-bisu menciptakan dan menggunakan tuturan penglihatan; demikian pula anak-anak tuli-bisu diajar memahami tuturan kita dengan membaca bibir (yaitu dari gerakan). Dalam bahasa bangsa-bangsa primitif, sebagaimana ditunjukkan L. Lévy-Bruhl (17), tuturan gerak isyarat ada di samping tuturan bunyi dan memainkan peran penting. Akhirnya, secara prinsipil tuturan sama sekali tidak niscaya berkaitan dengan bahan (bandingkan tuturan tertulis). Mungkin, Yerkes sendiri berkomentar, simpanse dapat diajar menggunakan jari, sebagaimana dilakukan orang tuli-bisu, yaitu mengajar mereka “bahasa tanda”.",
+      "russian": "Способ этот заключается в том, чтобы исключить влияния слухового подражания в эксперименте с обучением шимпанзе речи. Речь вовсе не встречается исключительно в звуковой форме. Глухонемые создали и пользуются зрительной речью, так же обучают глухонемых детей понимать нашу речь, считывая с губ (т.е. по движениям). В языке примитивных народов, как показывает Л. Леви-Брюль (17), речь жестов существует наряду со звуковой речью и играет существенную роль. Наконец, принципиально речь вовсе не необходимо связана с материалом (ср. письменную речь). Быть может, замечает и сам Иеркс, можно шимпанзе научить употреблять пальцы, как это делают глухонемые, т.е. научить их «языку знаков».",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Если верно, что интеллект шимпанзе способен овладеть человеческой речью и что вся беда только в том, что он не обладает звуковой подражательностью попугая, он, несомненно, должен был овладеть в эксперименте условным жестом, который по своей психологической функции совершенно соответствовал бы условному звуку. Вместо звуков ва-ва или па-па, которые применял Иеркс, речевая реакция шимпанзе состояла бы в известных движениях руки, которые, скажем, в ручной азбуке глухонемых означают те же звуки, или в любых других движениях. Суть дела ведь заключается вовсе не в звуках, а в функциональном употреблении знака, соответствующего человеческой речи.",
+      "id": "VYG-15.40",
+      "indonesian": "Jika benar bahwa intelek simpanse mampu menguasai tuturan manusia dan bahwa seluruh celakanya hanya terletak pada kenyataan bahwa ia tidak memiliki kemampuan meniru bunyi burung beo, ia tidak diragukan harus menguasai dalam eksperimen gerak isyarat bersyarat yang menurut fungsi psikologisnya sama sekali bersesuaian dengan bunyi bersyarat. Sebagai pengganti bunyi va-va atau pa-pa yang dipakai Yerkes, reaksi tuturan simpanse akan terdiri atas gerakan-gerakan tangan tertentu yang, katakanlah, dalam abjad tangan orang tuli-bisu berarti bunyi yang sama, atau gerakan lain apa pun. Inti persoalannya sama sekali bukan pada bunyi, melainkan pada penggunaan fungsional tanda yang bersesuaian dengan tuturan manusia.",
+      "russian": "Если верно, что интеллект шимпанзе способен овладеть человеческой речью и что вся беда только в том, что он не обладает звуковой подражательностью попугая, он, несомненно, должен был овладеть в эксперименте условным жестом, который по своей психологической функции совершенно соответствовал бы условному звуку. Вместо звуков ва-ва или па-па, которые применял Иеркс, речевая реакция шимпанзе состояла бы в известных движениях руки, которые, скажем, в ручной азбуке глухонемых означают те же звуки, или в любых других движениях. Суть дела ведь заключается вовсе не в звуках, а в функциональном употреблении знака, соответствующего человеческой речи.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Такие эксперименты не были проделаны, и мы не можем с уверенностью предсказать, к чему бы они привели. Но все, что мы знаем о поведении шимпанзе, в том числе и из опытов Иеркса, не дает ни малейшего основания ожидать, что шимпанзе действительно овладеет речью в функциональном смысле. Мы полагаем так просто потому, что мы не знаем ни одного намека на употребление знака у шимпанзе. Единственное, что мы знаем об интеллекте шимпанзе с объективной достоверностью, это не наличие «идеации», а тот факт, что при известных условиях шимпанзе способен к употреблению и изготовлению простейших орудий и применению «обходных путей».",
+      "id": "VYG-15.41",
+      "indonesian": "Eksperimen semacam itu tidak dilakukan, dan kita tidak dapat meramalkan dengan pasti ke mana eksperimen itu akan membawa. Tetapi segala yang kita ketahui tentang perilaku simpanse, termasuk dari percobaan Yerkes, tidak memberikan alasan sedikit pun untuk mengharapkan bahwa simpanse sungguh akan menguasai tuturan dalam arti fungsional. Kami berpendapat demikian semata-mata karena kita tidak mengetahui satu isyarat pun tentang penggunaan tanda pada simpanse. Satu-satunya yang kita ketahui tentang intelek simpanse dengan kepastian objektif bukanlah adanya “ideasi”, melainkan fakta bahwa dalam kondisi tertentu simpanse mampu menggunakan dan membuat alat-alat paling sederhana serta menerapkan “jalan memutar”.",
+      "russian": "Такие эксперименты не были проделаны, и мы не можем с уверенностью предсказать, к чему бы они привели. Но все, что мы знаем о поведении шимпанзе, в том числе и из опытов Иеркса, не дает ни малейшего основания ожидать, что шимпанзе действительно овладеет речью в функциональном смысле. Мы полагаем так просто потому, что мы не знаем ни одного намека на употребление знака у шимпанзе. Единственное, что мы знаем об интеллекте шимпанзе с объективной достоверностью, это не наличие «идеации», а тот факт, что при известных условиях шимпанзе способен к употреблению и изготовлению простейших орудий и применению «обходных путей».",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Мы не хотим вовсе сказать этим, что наличие «идеации» является необходимым условием для возникновения речи. Это вопрос дальнейший. Но для Иеркса несомненно существует связь между допущением «идеации» как основной формы интеллектуальной деятельности антропоидов и утверждением о доступности человеческой речи для них. Связь эта столь очевидна и столь важна, что стоит рухнуть теории «идеации», т.е. стоит принять другую теорию интеллектуального поведения шимпанзе, как вместе с ней рушится и тезис о доступности шимпанзе человекоподобной речи.",
+      "id": "VYG-15.42",
+      "indonesian": "Kami sama sekali tidak ingin mengatakan dengan ini bahwa adanya “ideasi” adalah syarat yang perlu bagi timbulnya tuturan. Itu soal lebih lanjut. Tetapi bagi Yerkes tidak diragukan ada kaitan antara diterimanya “ideasi” sebagai bentuk pokok kegiatan intelektual antropoid dan pernyataan tentang terjangkaunya tuturan manusia bagi mereka. Kaitan ini begitu jelas dan begitu penting sehingga cukuplah teori “ideasi” runtuh, yaitu cukuplah diterima teori lain tentang perilaku intelektual simpanse, maka bersamanya runtuh pula tesis tentang terjangkaunya tuturan mirip manusia oleh simpanse.",
+      "russian": "Мы не хотим вовсе сказать этим, что наличие «идеации» является необходимым условием для возникновения речи. Это вопрос дальнейший. Но для Иеркса несомненно существует связь между допущением «идеации» как основной формы интеллектуальной деятельности антропоидов и утверждением о доступности человеческой речи для них. Связь эта столь очевидна и столь важна, что стоит рухнуть теории «идеации», т.е. стоит принять другую теорию интеллектуального поведения шимпанзе, как вместе с ней рушится и тезис о доступности шимпанзе человекоподобной речи.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "В самом деле, если именно «идеация» лежит в основе интеллектуальной деятельности шимпанзе, то почему нельзя допустить, что он так же человекоподобно «решит задачу», представляемую речью, знаком вообще, как он решает задачу с применением орудия (правда, и тогда это остается не больше чем предположением, а отнюдь не установленным фактом).",
+      "id": "VYG-15.43",
+      "indonesian": "Memang, jika justru “ideasi” terletak di dasar kegiatan intelektual simpanse, mengapa tidak dapat diterima bahwa ia akan sama mirip manusianya “memecahkan tugas” yang diwakili tuturan, tanda pada umumnya, sebagaimana ia memecahkan tugas dengan penerapan alat (memang, bahkan ketika itu hal tersebut tetap tidak lebih dari dugaan, dan sama sekali bukan fakta yang ditetapkan).",
+      "russian": "В самом деле, если именно «идеация» лежит в основе интеллектуальной деятельности шимпанзе, то почему нельзя допустить, что он так же человекоподобно «решит задачу», представляемую речью, знаком вообще, как он решает задачу с применением орудия (правда, и тогда это остается не больше чем предположением, а отнюдь не установленным фактом).",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Нам нет надобности критически проверять сейчас, насколько верна психологическая аналогия между задачей применения орудия и задачей осмысленного употребления речи. Мы будем иметь случай сделать это при рассмотрении онтогенетического развития речи. Сейчас совершенно достаточно напомнить то, что уже сказано нами об «идеации», для того чтобы вскрыть всю шаткость, всю безосновательность, всю фактическую беспочвенность теории речи шимпанзе, которую развивает Иеркс.",
+      "id": "VYG-15.44",
+      "indonesian": "Kita tidak perlu memeriksa secara kritis sekarang sejauh mana analogi psikologis antara tugas penerapan alat dan tugas penggunaan tuturan yang bermakna itu benar. Kita akan mempunyai kesempatan melakukan itu ketika meninjau perkembangan ontogenetis tuturan. Sekarang sama sekali cukuplah mengingatkan apa yang sudah kami katakan tentang “ideasi” untuk membuka seluruh kegoyahan, seluruh ketiadaan dasar, seluruh ketiadaan landasan faktual teori tuturan simpanse yang dikembangkan Yerkes.",
+      "russian": "Нам нет надобности критически проверять сейчас, насколько верна психологическая аналогия между задачей применения орудия и задачей осмысленного употребления речи. Мы будем иметь случай сделать это при рассмотрении онтогенетического развития речи. Сейчас совершенно достаточно напомнить то, что уже сказано нами об «идеации», для того чтобы вскрыть всю шаткость, всю безосновательность, всю фактическую беспочвенность теории речи шимпанзе, которую развивает Иеркс.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Вспомним действительно, что именно отсутствие «идеации», т.е. оперирования следами неактуальных, отсутствующих стимулов, является характерным для интеллекта шимпанзе. Наличие оптически-актуальной, легко обозримой, до конца наглядной ситуации является необходимым условием для того, чтобы обезьяна прибегла к верному употреблению орудия. Есть ли эти условия (мы намеренно говорим пока лишь об одном, и притом чисто психологическом условии, потому что имеем все время в виду экспериментальную ситуацию Иеркса) при той ситуации, в которой шимпанзе должен открыть функциональное употребление знака, употребление речи?",
+      "id": "VYG-15.45",
+      "indonesian": "Marilah sungguh mengingat bahwa justru ketiadaan “ideasi”, yaitu pengoperasian jejak rangsangan yang tidak aktual dan tidak hadir, adalah khas bagi intelek simpanse. Adanya situasi optis-aktual, yang mudah ditinjau, dan sampai akhir bersifat visual adalah syarat yang perlu agar kera menggunakan alat dengan benar. Adakah syarat-syarat ini (kami dengan sengaja untuk sementara hanya berbicara tentang satu syarat, dan itu pun murni psikologis, karena kami sepanjang waktu memaksudkan situasi eksperimental Yerkes) dalam situasi ketika simpanse harus menemukan penggunaan fungsional tanda, penggunaan tuturan?",
+      "russian": "Вспомним действительно, что именно отсутствие «идеации», т.е. оперирования следами неактуальных, отсутствующих стимулов, является характерным для интеллекта шимпанзе. Наличие оптически-актуальной, легко обозримой, до конца наглядной ситуации является необходимым условием для того, чтобы обезьяна прибегла к верному употреблению орудия. Есть ли эти условия (мы намеренно говорим пока лишь об одном, и притом чисто психологическом условии, потому что имеем все время в виду экспериментальную ситуацию Иеркса) при той ситуации, в которой шимпанзе должен открыть функциональное употребление знака, употребление речи?",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Не надо никакого специального анализа для того, чтобы дать на этот вопрос отрицательный ответ. Даже больше: употребление речи не может ни при какой ситуации стать функцией от оптической структуры зрительного поля. Оно требует интеллектуальной операции другого рода — не того типа и не той степени, которые установлены у шимпанзе. Ничто из того, что нам известно из поведения шимпанзе, не свидетельствует о наличии у него подобной операции; напротив, как показано выше, именно отсутствие этой операции принимается большинством исследователей за самую существенную черту отличия интеллекта шимпанзе от человеческого.",
+      "id": "VYG-15.46",
+      "indonesian": "Tidak diperlukan analisis khusus apa pun untuk memberikan jawaban negatif atas pertanyaan ini. Bahkan lebih: penggunaan tuturan tidak dapat dalam situasi apa pun menjadi fungsi dari struktur optis medan penglihatan. Ia menuntut operasi intelektual dari jenis lain — bukan tipe itu dan bukan tingkat itu yang ditetapkan pada simpanse. Tidak ada apa pun dari yang kita ketahui tentang perilaku simpanse yang menunjukkan adanya operasi semacam itu padanya; sebaliknya, sebagaimana ditunjukkan di atas, justru ketiadaan operasi inilah yang diterima mayoritas peneliti sebagai ciri paling penting perbedaan intelek simpanse dari manusia.",
+      "russian": "Не надо никакого специального анализа для того, чтобы дать на этот вопрос отрицательный ответ. Даже больше: употребление речи не может ни при какой ситуации стать функцией от оптической структуры зрительного поля. Оно требует интеллектуальной операции другого рода — не того типа и не той степени, которые установлены у шимпанзе. Ничто из того, что нам известно из поведения шимпанзе, не свидетельствует о наличии у него подобной операции; напротив, как показано выше, именно отсутствие этой операции принимается большинством исследователей за самую существенную черту отличия интеллекта шимпанзе от человеческого.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    },
+    {
+      "english": "Два положения могут считаться несомненными во всяком случае. Первое: разумное употребление речи есть интеллектуальная функция, ни при каких условиях не определяемая непосредственно оптической структурой. Второе: во всех задачах, которые затрагивали не оптически-актуальные структуры, а структуры другого рода (механические, например), шимпанзе переходили от интеллектуального типа поведения к чистому методу проб и ошибок. Так, такая простая с точки зрения человека операция, как задача поставить один ящик на другой и соблюсти при этом равновесие или снять кольцо с гвоздя, оказывается почти недоступной для «наивной статики» и механики шимпанзе (10, с. 106 и 177). Это же относится и ко всем вообще неоптическим структурам.",
+      "id": "VYG-15.47",
+      "indonesian": "Dua tesis dapat dianggap tidak diragukan dalam hal apa pun. Pertama: penggunaan tuturan yang masuk akal adalah fungsi intelektual yang dalam kondisi apa pun tidak ditentukan langsung oleh struktur optis. Kedua: dalam semua tugas yang menyentuh bukan struktur optis-aktual, melainkan struktur jenis lain (mekanis, misalnya), simpanse beralih dari tipe perilaku intelektual kepada metode murni coba-coba dan kesalahan. Demikianlah operasi yang begitu sederhana dari sudut pandang manusia, seperti tugas meletakkan satu kotak di atas kotak lain sambil menjaga keseimbangan atau melepaskan cincin dari paku, ternyata hampir tidak terjangkau bagi “statika naif” dan mekanika simpanse (10, hlm. 106 dan 177). Hal yang sama berlaku juga bagi semua struktur nonoptis pada umumnya.",
+      "russian": "Два положения могут считаться несомненными во всяком случае. Первое: разумное употребление речи есть интеллектуальная функция, ни при каких условиях не определяемая непосредственно оптической структурой. Второе: во всех задачах, которые затрагивали не оптически-актуальные структуры, а структуры другого рода (механические, например), шимпанзе переходили от интеллектуального типа поведения к чистому методу проб и ошибок. Так, такая простая с точки зрения человека операция, как задача поставить один ящик на другой и соблюсти при этом равновесие или снять кольцо с гвоздя, оказывается почти недоступной для «наивной статики» и механики шимпанзе (10, с. 106 и 177). Это же относится и ко всем вообще неоптическим структурам.",
+      "section": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Myshlenie i rech (Мышление и речь, 1934) karya Lev Semyonovich Vygotsky (1896–1934), kajian klasik psikologi perkembangan tentang hubungan berpikir dan tuturan. Diterjemahkan baru ke bahasa Indonesia langsung dari teks Rusia redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Moskow–Leningrad: Sotsekgiz, 1934 (teks digital terbuka Kartaslov, thelib.ru, plam.ru, Culture Dialogue, dan cermin edisi yang sama, dinyatakan per unit); terjemahan Inggris Hanfmann–Vakar 1962 dan revisi Kozulin 1986 yang masih dilindungi tidak disalin dan tidak dijadikan dasar, dan aparat edisi modern tidak disalin. TAMAT: Unit 1–44 (1.381 blok sejajar Rusia–Indonesia), yaitu Kata Pengantar dan tujuh bab utuh sampai kalimat penutup «Осмысленное слово есть микрокосм человеческого сознания» (kata yang bermakna adalah mikrokosmos kesadaran manusia); daftar literatur dan aparat sesudahnya tidak dimuat. Istilah psikologi 1920-an–1930-an seperti autistik, egosentrik, primitif, dikar, dan imbesil dipertahankan verbatim dan dibaca historis, bukan diagnosis atau ejekan masa kini; data eksperimen anak dan hewan masa itu dibedakan dari psikologi perkembangan modern. Kolasi visual cetakan pertama 1934 dan isi catatan kaki yang penandanya dipertahankan masih cek terbuka. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen. Lisensi terjemahan menunggu keputusan proyek. Penyunting: Rino.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "VYG-15.01",
+    "last_paragraph_id": "VYG-15.47",
+    "paragraph_count": 47,
+    "sections": [
+      "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)"
+    ]
+  },
+  "reflection_questions": [
+    "Kapan kamu mengira dua kemampuan pasti berasal dari akar yang sama, padahal keduanya berkembang sendiri-sendiri?",
+    "Dalam tugas apa kemampuanmu runtuh hanya karena alat dan tujuan tidak lagi terlihat bersama?",
+    "Bagaimana kamu membedakan ungkapan perasaan dari tanda yang sungguh menyampaikan sesuatu?"
+  ],
+  "rights_status": "Lev Semyonovich Vygotsky wafat 1934 sehingga Myshlenie i rech (1934) bebas hak cipta di Indonesia sejak 2005 (hidup+70 berakhir 2004). Teks Rusia dimuat dari redaksi edisi kelima terpulihkan yang mereproduksi cetakan pertama Sotsekgiz 1934; aparat edisi modern tidak disalin. Terjemahan Inggris Hanfmann–Vakar 1962 dan Kozulin 1986 masih dilindungi dan tidak disalin maupun dijadikan dasar; terjemahan Indonesia, padanan istilah, dan syarah adalah tulisan baru langsung dari bahasa Rusia.",
+  "slug": "myshlenie-i-rech-unit-15",
+  "sort_order": 15,
+  "source": {
+    "name": "Studopedia, L. S. Vygotsky, Глава четвертая. Генетические корни мышления и речи, teks Rusia redaksi edisi kelima terpulihkan sama dengan cetakan pertama 1934; pembanding thelib.ru",
+    "url": "https://studopedia.ru/18_20336_glava-chetvertaya-geneticheskie-korni-mishleniya-i-rechi.html"
+  },
+  "source_name": "Studopedia, L. S. Vygotsky, Глава четвертая. Генетические корни мышления и речи, teks Rusia redaksi edisi kelima terpulihkan sama dengan cetakan pertama 1934; pembanding thelib.ru",
+  "source_url": "https://studopedia.ru/18_20336_glava-chetvertaya-geneticheskie-korni-mishleniya-i-rechi.html",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Pembaca belajar membedakan akar asal dua fungsi dari hubungan akhirnya pada manusia dewasa.",
+      "Contoh tongkat dan buah melatih kepekaan pada syarat situasi yang membuat suatu kemampuan tampak atau runtuh.",
+      "Unit ini menunjukkan cara membaca klaim besar tentang hewan dengan menuntut bukti objektif, bukan analogi lahiriah.",
+      "Perbedaan ekspresi emosional dan tanda objektif membantu memahami mengapa bunyi belum tentu bahasa.",
+      "Kritik atas Yerkes mengajarkan bahwa kegagalan eksperimen dapat berasal dari peneliti dan susunan tugasnya.",
+      "Berpikir teknis yang relatif mandiri dari kata mengingatkan bahwa tidak semua kecerdasan berbentuk verbal.",
+      "Istilah historis tentang bangsa dan manusia primitif harus dibaca sebagai bahasa zaman itu, bukan penilaian masa kini."
+    ],
+    "global_meaning": "Unit ini membuka Bab 4 dengan tesis bahwa hubungan berpikir dan tuturan adalah besaran yang berubah sepanjang perkembangan, bukan tetapan. Dalam filogenesis keduanya berakar berbeda: penelitian Köhler atas simpanse menunjukkan benih intelek dalam pembuatan dan penggunaan alat serta jalan memutar, yang berlangsung bebas dari tuturan, sedangkan tuturan simpanse bersifat emosional dan belum menjadi tanda objektif. Para pengkritik Köhler dari arah berlawanan pun mengakui kemandirian tindakan simpanse dari tuturan. Yerkes melangkah lebih jauh dengan mengandaikan ideasi yang lebih tinggi pada orangutan, tetapi Vygotsky menilai analogi lahiriah itu tanpa bukti objektif, sebab intelek simpanse terikat pada situasi optis-aktual dan representasinya sangat terbatas. Unit berhenti pada dua tesis bahwa tuturan yang masuk akal tidak ditentukan struktur optis dan bahwa tugas nonoptis mengembalikan simpanse kepada coba-coba.",
+    "misconceptions": "Kesalahpahaman pertama ialah mengira Vygotsky menyamakan simpanse dengan manusia; ia justru menekankan perbedaan besar karena ketiadaan bahasa dan keterbatasan representasi. Kedua, tuturan emosional simpanse bukan bahasa dalam arti tanda objektif, walau kaya dan sosial. Ketiga, istilah primitif dan tuli-bisu adalah bahasa ilmiah zamannya, dipertahankan verbatim dan bukan ejekan masa kini. Keempat, eksperimen hewan masa itu adalah data historis; standar etika dan tafsir psikologi hewan modern dapat berbeda dan perlu dibaca terpisah.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "имеют генетически совершенно различные корни",
+        "explanation": "Tesis pembuka unit ini menolak anggapan bahwa berpikir dan tuturan sejak awal adalah satu fungsi yang sama. Keduanya mempunyai akar asal yang berbeda, sehingga hubungan eratnya pada manusia dewasa harus dijelaskan sebagai hasil perkembangan, bukan sebagai keadaan bawaan yang tetap. Perbedaan akar inilah yang membuat kurva keduanya dapat bertemu, berpisah, dan berubah bentuk sepanjang filogenesis maupun ontogenesis."
+      },
+      {
+        "arabic_phrase": "фазу доречевую",
+        "explanation": "Penemuan alat oleh simpanse disebut fase berpikir yang pratuturan. Artinya, ada pemecahan masalah yang sungguh intelektual sebelum dan tanpa bahasa. Vygotsky tidak menyamakan intelek kera dengan intelek manusia; ia hanya menunjukkan garis berpikir dapat berjalan sendiri. Dengan itu, bahasa bukan syarat mutlak bagi setiap operasi intelektual, walau kelak mengubah berpikir secara mendalam."
+      },
+      {
+        "arabic_phrase": "независимость интеллектуальных операций от его «речи»",
+        "explanation": "Ringkasan atas Köhler ini memuat dua sisi sekaligus: simpanse memiliki intelek mirip manusia dalam penggunaan alat, tetapi operasi itu bebas dari tuturannya. Tanda kutip pada kata tuturan penting, sebab bunyi dan gerak simpanse belum tentu tuturan dalam arti tanda objektif. Kemandirian dua garis inilah bukti pokok akar yang berbeda."
+      },
+      {
+        "arabic_phrase": "совершенно независимы от речи",
+        "explanation": "Kutipan Bühler memperkuat kesimpulan dari kubu yang justru membantah Köhler dalam hal lain. Bahkan berpikir teknis manusia dewasa disebut kurang berkaitan dengan tuturan dan konsep dibanding bentuk berpikir lain. Jadi hubungan berpikir dan tuturan tidak seragam untuk semua fungsi; ada daerah praktis yang relatif mandiri, dan ada daerah berpikir tuturan yang menyatu."
+      },
+      {
+        "arabic_phrase": "никогда не знак чего-то «объективного»",
+        "explanation": "Bunyi simpanse mengungkapkan dorongan dan keadaan subjektif, tetapi menurut Köhler tidak pernah menjadi tanda sesuatu yang objektif. Di sinilah batasnya: ekspresi belum sama dengan penandaan. Gerak yang meniru tindakan juga masih terikat pada tindakan itu sendiri. Fungsi tanda, yang kelak menjadi pusat teori Vygotsky, belum tampak pada kera."
+      },
+      {
+        "arabic_phrase": "оптически-актуальной ситуации",
+        "explanation": "Intelek simpanse bergantung pada situasi optis yang hadir dan dapat ditinjau sekaligus. Tongkat yang dipindah keluar medan penglihatan bersama buah, atau dua tongkat yang bersilang seperti X, membuat operasi yang sudah dikenal runtuh. Keterbatasan representasi atas rangsangan yang tidak hadir menjelaskan mengapa ideasi Yerkes diragukan dan mengapa tanda yang lepas dari situasi belum terjangkau."
+      }
+    ],
+    "references": [
+      "Lev Semyonovich Vygotsky, Myshlenie i rech (1934)",
+      "Wolfgang Köhler, Intelligenzprüfungen an Menschenaffen (1921)",
+      "Robert M. Yerkes, Almost Human (1925)"
+    ],
+    "youth_application": [
+      "Bagi pembaca muda, unit ini berguna ketika melihat video hewan yang tampak berbicara atau memecahkan masalah seperti manusia. Tanyakan apa yang sungguh ditunjukkan: apakah hewan memakai tanda untuk sesuatu yang tidak hadir, atau hanya bereaksi pada situasi yang terlihat dan dorongan saat itu? Cara bertanya yang sama berguna untuk kecerdasan buatan dan klaim viral: pisahkan kemiripan lahiriah dari fungsi yang sebenarnya, periksa syarat tugasnya, dan jangan menyimpulkan lebih jauh daripada buktinya. Berpikir praktis dengan alat juga patut dihargai sebagai kecerdasan, bukan hanya kemampuan berkata-kata."
+    ]
+  },
+  "title_id": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)",
+  "title_original": "Глава четвёртая. Генетические корни мышления и речи, §I (часть 1)",
+  "toc_label": "Unit 15 — Bab Empat, Bagian I: Akar Genetis yang Berbeda, Köhler dan Yerkes (Bagian 1)",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Teks Rusia dimuat verbatim per paragraf mulai judul Bab 4 dan I sampai paragraf berakhir «неоптическим структурам»; seam tengah Bab 4 Bagian I dinyatakan terbuka, kelanjutan mulai «Из этих двух положений» pada unit berikutnya. Sumber digital yang benar-benar dibuka: Studopedia untuk Bab 4 dan thelib.ru sebagai pembanding paragraf yang sama. Normalisasi terbuka: tanda hubung akhir baris sumber digabung, «йlan vital» dibaca élan vital, «Forchung» dibaca Forschung, dan «l, 1900» dibaca I, 1900. Redaksi edisi kelima yang terpulihkan sama dengan cetakan pertama Sotsekgiz 1934; terjemahan Inggris yang masih dilindungi tidak disalin dan tidak dijadikan dasar. Field warisan arabic_vocalized memuat teks Rusia asli, bukan Arab; indonesian terjemahan Indonesia baru sejajar 1:1, transliteration padanan istilah dan nama per blok. Kolasi visual cetakan pertama 1934 cek terbuka Ren.",
+    "Kutipan Köhler tentang ketiadaan bahasa dan keterbatasan representasi (10, hlm. 191–192): Dimuat sebagai kutipan Köhler menurut Vygotsky; penomoran rujukan mengikuti teks Rusia, kolasi edisi Köhler yang dipakai Vygotsky cek terbuka. (status: hati-hati)",
+    "Kutipan Bühler, Borovsky, Delacroix, dan Wundt tentang kemandirian tindakan simpanse dari tuturan: Seluruhnya kutipan yang dipilih Vygotsky dalam polemiknya; jangan dianggap ringkasan utuh pandangan pengarang-pengarang itu tanpa kolasi sumber primer. (status: hati-hati)",
+    "Klaim Yerkes tentang ideasi orangutan dan tuturan simpanse: Disampaikan untuk dikritik Vygotsky; penilaian atasnya adalah penilaian Vygotsky atas data zamannya, bukan vonis akhir psikologi hewan modern. (status: hati-hati)"
+  ]
+}
