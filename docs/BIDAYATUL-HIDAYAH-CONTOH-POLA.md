@@ -45,7 +45,7 @@ Kitab terdiri atas muqaddimah dan tiga qism:
 seperti adab salat dan adab lisan dipecah per kelompok bahasan bila perlu).
 Perkiraan total **±35–45 unit** termasuk muqaddimah. Ritme usulan **5 unit
 per paket** (bab-babnya padat doa dan rincian fikih), atau 10 per paket bila
-ara memilih lebih cepat. Pemecahan unit adalah keputusan editorial proyek dan
+Rino memilih lebih cepat. Pemecahan unit adalah keputusan editorial proyek dan
 dinyatakan terbuka; judul bab mengikuti judul penulis dalam edisi acuan.
 `section_label` usulan **"Bab"** dengan `unit_numbering: "section"`, ID
 `BID-00` muqaddimah, `BID-01` dst., slug katalog yang sudah ada

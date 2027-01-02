@@ -7,9 +7,9 @@
 - **Muqaddimah Daftar 1**: prosa Arab dari https://shamsrumi.com/molana/poem/masnavi/first-book/introduction yang menyatakan berdasar naskah Konya 677 H (katib Muhammad bin Abdullah al-Qunawi); terjemahan Persia di halaman itu (Kazim Bargnisi) tidak disalin. Pujian panjang Husamuddin diringkas terbuka dengan [...] di unit muqaddimah.
 - **Hak**: matn Rumi (wafat 672 H) domain publik. Edisi kritis Nicholson (The Mathnawi of Jalalu'ddin Rumi, 1925–1940) hanya rujukan bibliografis; terjemahan Inggrisnya dan terjemahan Indonesia beredar tidak disalin. Terjemahan dan syarah tulisan baru proyek. Label persis "Draf AI disunting Ren, belum ditinjau ahli independen." Lisensi terjemahan dan syarah menunggu keputusan proyek.
 
-## Skala dan opsi kelanjutan (keputusan ara)
+## Skala dan opsi kelanjutan (keputusan Rino)
 Enam daftar, sekitar 25.632 bait menurut edisi Nicholson (Daftar 1: 4.003; 2: 3.810; 3: 4.810; 4: 3.855; 5: 4.238; 6: 4.916; hitungan edisi lain berbeda, sebagian naskah memuat bait tambahan). Pada ritme contoh pola sekitar 18 bait per unit: Daftar 1 saja sekitar 222 unit (sekitar 23 paket isi 10), seluruh kitab sekitar 1.424 unit (sekitar 143 paket) — proyek sangat besar, lebih besar dari Al-Fisal.
-Opsi: (a) **Daftar 1 saja bertahap** 10 unit per paket sampai tamat Daftar 1, lalu nilai ulang — rekomendasi bila ara ingin urutan utuh; (b) **pilihan kisah tematik** sekitar 50–80 unit dari kisah-kisah terkenal keenam daftar, dinyatakan terbuka bukan kitab utuh — rekomendasi bila ara ingin bacaan selesai dalam waktu wajar; (c) utuh enam daftar bertahap jangka panjang. Ara yang memilih; contoh pola ini tidak mengunci salah satunya.
+Opsi: (a) **Daftar 1 saja bertahap** 10 unit per paket sampai tamat Daftar 1, lalu nilai ulang — rekomendasi bila Rino ingin urutan utuh; (b) **pilihan kisah tematik** sekitar 50–80 unit dari kisah-kisah terkenal keenam daftar, dinyatakan terbuka bukan kitab utuh — rekomendasi bila Rino ingin bacaan selesai dalam waktu wajar; (c) utuh enam daftar bertahap jangka panjang. Ara yang memilih; contoh pola ini tidak mengunci salah satunya.
 
 ## Unit contoh pola (5)
 Pemecahan unit keputusan editorial proyek; batas mengikuti bagian Ganjoor.

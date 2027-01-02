@@ -80,7 +80,7 @@ staging tidak diubah, tidak ada push.
    frasa (seperti HIK-04/05), agar pola transliterasi seragam.
 6. HIK-02: kalimat spekulatif soal varian penyalinan diganti pernyataan
    jujur "tidak dicatat varian lafaz lain pada acuan yang dibuka".
-7. Metadata buku: "menunggu keputusan ara" → "menunggu keputusan proyek"
+7. Metadata buku: "menunggu keputusan Rino" → "menunggu keputusan proyek"
    (deskripsi tampil ke pembaca).
 
 ## Uji integrasi (salinan staging di /tmp, staging asli tidak disentuh)
