@@ -1,0 +1,628 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 83 — Umegae: Dupa untuk Mogi Putri Akashi: 81 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-83.01–GNJ-83.81); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-83-done",
+  "glossary": [
+    {
+      "definition": "Upacara memasang mo, kain panjang perempuan dewasa, tanda kedewasaan putri bangsawan.",
+      "term": "mogi"
+    },
+    {
+      "definition": "Upacara kedewasaan laki-laki bangsawan, termasuk Putra Mahkota.",
+      "term": "genpuku"
+    },
+    {
+      "definition": "Putri kekaisaran yang melayani kuil Kamo; mantan Saiin adalah Asagao.",
+      "term": "Saiin"
+    },
+    {
+      "definition": "Jenis dupa campuran beraroma tenang yang dibuat mantan Saiin.",
+      "term": "kurobo"
+    },
+    {
+      "definition": "Permaisuri utama; dalam unit ini putri Genji dan Murasaki.",
+      "term": "chugu"
+    },
+    {
+      "definition": "Aksara suku kata Jepang yang banyak dipakai perempuan istana untuk sastra dan surat.",
+      "term": "kana"
+    }
+  ],
+  "id": "tale-of-genji-unit-83",
+  "id_number": 83,
+  "intro": "Unit ini menutup Bab 31 Makibashira dan membuka Bab 32 Umegae dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari Jepang klasik dan bukan dari Waley; tanka kepala bab adalah karya Yosano Akiko, ditandai (Akiko), bukan matan Murasaki. Omi no Kimi menggoda Gen Chujo secara terang-terangan, lalu Genji menyiapkan mogi putri Akashi berusia sebelas tahun, mengadu dupa para istri dan mantan Saiin, mengadakan musik malam plum, dan menunda masuknya putri ke istana Putra Mahkota. Hubungan istana Heian, poligami dan selir, paksaan serta ketimpangan kuasa seksual, anak yang diambil dan dibesarkan untuk dinikahi, hubungan Genji-Fujitsubo, kematian dan duka dibaca kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan; pandangan tentang karma, roh pendendam, dan status kelahiran adalah pandangan tokoh dan zamannya.",
+  "kicker_label": "Unit 83 — Umegae: Dupa untuk Mogi Putri Akashi",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 83 — Umegae: Dupa untuk Mogi Putri Akashi. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 83 — Umegae: Dupa untuk Mogi Putri Akashi",
+  "number": 83,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-83",
+  "paragraphs": [
+    {
+      "english": "と言って源中将のきれいであることをほめて騒ぐ声が外の男の座へもよく聞こえるのであった。女房たちが困って苦しんでいる時、高く声を張り上げて、近江の君が、",
+      "id": "GNJ-83.01",
+      "indonesian": "berkata demikian, suara memuji ketampanan Gen Chujo dan kegaduhan terdengar jelas sampai tempat duduk laki-laki di luar. Ketika para dayang kebingungan dan menderita, Omi no Kimi mengangkat suara tinggi dan berkata,",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "「おきつ船よるべ浪路にただよはば棹さしよらん泊まりをしへよ",
+      "id": "GNJ-83.02",
+      "indonesian": "\"Perahu lepas pantai, jika terombang-ambing di jalan gelombang tanpa sandaran, tunjukkan pelabuhan tempat aku mendorong galah dan mendekat",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "『たななし小舟漕ぎかへり』（同じ人にや恋ひやわたらん）いけないわね」",
+      "id": "GNJ-83.03",
+      "indonesian": "'Perahu kecil tanpa dasar kukayuh kembali' (akankah aku terus mencintai orang yang sama) tidak boleh ya.\"",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "と言った。源中将は異様なことであると思った。女御の所には洗練された女房たちがそろっているはずで、こうした露骨な戯れを言いかける人はないわけであると思って、考えてみるとそれは噂に聞いた令嬢であった。",
+      "id": "GNJ-83.04",
+      "indonesian": "demikian katanya. Gen Chujo menganggap ini hal aneh. Di tempat Nyogo seharusnya berkumpul dayang yang halus, dan tidak ada orang yang melontarkan gurauan terang-terangan seperti ini; ketika dipikirkan, itu adalah putri yang didengar dalam desas-desus.",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "よるべなみ風の騒がす船人も思はぬ方に磯づたひせず",
+      "id": "GNJ-83.05",
+      "indonesian": "Tanpa sandaran, orang perahu yang digaduhkan angin gelombang pun tidak menyusuri pantai ke arah yang tidak dipikirkannya.",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "と源中将に言われた。",
+      "id": "GNJ-83.06",
+      "indonesian": "demikian dikatakan Gen Chujo kepadanya.",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "「そんなことをしては恥知らずです」",
+      "id": "GNJ-83.07",
+      "indonesian": "\"Melakukan hal seperti itu tidak tahu malu.\"",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "とも。",
+      "id": "GNJ-83.08",
+      "indonesian": "juga katanya.",
+      "section": "31 Makibashira (31 真木柱)"
+    },
+    {
+      "english": "天地に春新しく来たりけり光源氏の",
+      "id": "GNJ-83.09",
+      "indonesian": "Di langit dan bumi musim semi datang baru, untuk putri Hikaru Genji",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "みむすめのため （晶子）",
+      "id": "GNJ-83.10",
+      "indonesian": "demikian untuk putri beliau (Akiko).",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "源氏が十一歳の姫君の裳着の式をあげるために設けていたことは並み並みの仕度でなかった。東宮も同じ二月に御元服があることになっていたが、姫君の東宮へはいることもまた続いて行なわれて行くことらしい。一月の末のことで、公私とも閑暇な季節に、源氏は薫香の調合を思い立った。大弐から贈られてあった原料の香木類を出させてみたが、これよりも以前に渡って来た物のほうがあるいはよいかもしれぬという疑問が生じて、二条の院の倉をあけさせて、支那から来た物を皆六条院へ持って来させたのであったが、源氏はそれらと新しい物とを比較してみた。",
+      "id": "GNJ-83.11",
+      "indonesian": "Persiapan yang dilakukan Genji untuk mengadakan upacara mogi putri berusia sebelas tahun bukanlah persiapan biasa. Putra Mahkota juga akan menjalani genpuku pada bulan kedua yang sama, dan masuknya sang putri ke tempat Putra Mahkota tampaknya juga akan dilakukan menyusul. Pada akhir bulan pertama, musim ketika urusan publik dan pribadi lengang, Genji teringat mencampur dupa. Ia menyuruh mengeluarkan bahan kayu wangi yang dikirim Daini, tetapi timbul keraguan barangkali barang yang datang sebelum ini lebih baik, sehingga ia menyuruh membuka gudang Nijo-in dan membawa semua barang dari Tiongkok ke Rokujo-in, lalu membandingkan barang itu dengan yang baru.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「織物などもやはり古い物のほうに芸術的なものが多い」",
+      "id": "GNJ-83.12",
+      "indonesian": "\"Kain tenun dan sebagainya pun yang lama lebih banyak yang artistik.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "といって、式場用の物の覆、敷き物、褥などの端を付けさせるものなどに、故院の御代の初めに朝鮮人が献げた綾とか、緋金錦とかいう織物で、近代の物よりもすぐれた味わいを持った切れ地のそれぞれの使い場所を決めたりした。今度大弐のほうから来た綾や薄物は他へ分けて贈った。香の原料に昔のと今のとを両方取り混ぜて六条院内の夫人たちと、源氏の尊敬する女友だちに送って、二種類ずつの薫香を作られたいと告げた。裳着の式日の贈り物、高官たちへの纏頭の衣服類の製作を手分けして各夫人の所でしているかたわらで、またそれぞれ撰び出した香の原料の鉄臼でひかれる音も立って忙しい気のされるころであった。源氏は南の町の寝殿へ、夫人の所から離れてこもりながら、どうして習得したのか承和の帝の秘法といわれる二つの合わせ方で熱心に薫香を作っていた。夫人は東の対のうちの離れへ人を避ける設備をして、そこで八条の式部卿の宮の秘伝の法で香を作っていた。こうして夫婦の中にも、秘密をうかがわれまいと苦心する香の優劣を勝負にしようと言っていた。姫君の親である人たちらしくない競争である。どの夫人の所にもこの調合の室に侍している女房は選ばれた少数の者であった。",
+      "id": "GNJ-83.13",
+      "indonesian": "berkata demikian, untuk penutup barang tempat upacara, alas, kasur dan sebagainya yang ujungnya disambung, ia menentukan tempat pemakaian masing-masing potongan kain seperti aya yang dipersembahkan orang Korea pada awal masa mendiang Kaisar dan hikinnishiki, yang memiliki rasa lebih unggul daripada barang modern. Aya dan kain tipis yang kali ini datang dari Daini dibagi dan dihadiahkan ke tempat lain. Bahan dupa lama dan sekarang dicampur, dikirim kepada para istri di Rokujo-in dan sahabat perempuan yang dihormati Genji, dan diberitahukan agar masing-masing membuat dua jenis dupa. Di samping pembuatan hadiah hari upacara mogi dan pakaian untuk hadiah para pejabat tinggi dibagi di tempat tiap istri, terdengar pula bunyi bahan dupa pilihan masing-masing digiling dengan lesung besi, masa yang terasa sibuk. Genji, sambil mengurung diri terpisah dari tempat istri di shinden kota selatan, dengan tekun membuat dupa dengan dua cara campuran yang disebut metode rahasia Kaisar Jowa, entah bagaimana ia mempelajarinya. Sang istri membuat perlengkapan menghindari orang di bangunan terpisah dalam bangunan timur, dan di sana membuat dupa dengan metode rahasia Pangeran Shikibukyo dari Hachijo. Demikian di antara suami istri pun mereka berkata akan mempertandingkan keunggulan dupa dengan berusaha agar rahasia tidak diintip. Persaingan yang tidak seperti orang tua sang putri. Di tempat istri mana pun dayang yang melayani di ruang pencampuran ini adalah sedikit orang terpilih.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "式用の小道具を精巧をきわめて製作させた中でも、特に香合の箱の形、壺、火入れの作り方に源氏は意匠を凝らさせていたが、その壺へ諸所でできた中のすぐれた薫香を、試みた上で入れようと思っているのであった。",
+      "id": "GNJ-83.14",
+      "indonesian": "Di antara perabot kecil upacara yang dibuat sangat halus, terutama bentuk kotak dupa, guci, dan cara membuat tempat api, Genji menyuruh mencurahkan desain, dan ke guci itu ia bermaksud memasukkan dupa unggul di antara yang dibuat di berbagai tempat setelah dicoba.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "二月の十日であった。雨が少し降って、前の庭の紅梅が色も香もすぐれた名木ぶりを発揮している時に、兵部卿の宮が訪問しておいでになった。裳着の式が今日明日のことになっているために、心づかいをしている源氏に見舞いをお述べになった。昔からことに仲のよい御兄弟であったから、いろいろな御相談をしながら花を愛していた時に、前斎院からといって、半分ほど花の散った梅の枝に付けた手紙がこの席へ持って来られた。宮は源氏と前斎院との間に以前あった噂も知っておいでになったので、",
+      "id": "GNJ-83.15",
+      "indonesian": "Tanggal sepuluh bulan kedua. Ketika hujan sedikit turun dan plum merah di taman depan memperlihatkan sifat pohon terkenal dengan warna dan wangi unggul, Pangeran Hyobukyo datang berkunjung. Karena upacara mogi menjadi urusan hari ini atau besok, beliau menyampaikan kunjungan simpati kepada Genji yang sedang memperhatikan. Karena sejak dahulu mereka saudara yang sangat akrab, ketika sambil berbagai berkonsultasi menyayangi bunga, surat yang dilekatkan pada ranting plum yang bunganya setengah gugur, dikatakan dari mantan Saiin, dibawa ke tempat ini. Pangeran mengetahui desas-desus yang dahulu ada antara Genji dan mantan Saiin, sehingga",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「どんなおたよりがあちらから来たのでしょう」",
+      "id": "GNJ-83.16",
+      "indonesian": "\"Kabar apa yang datang dari sana?\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "とお言いになって、好奇心を起こしておいでになるふうの見えるのを、源氏はただ、",
+      "id": "GNJ-83.17",
+      "indonesian": "berkata demikian dan tampak ingin tahu; Genji hanya berkata,",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「失礼なお願いを私がしましたのを、すぐにその香を作ってくだすったのです」",
+      "id": "GNJ-83.18",
+      "indonesian": "\"Permintaan lancang yang saya ajukan, beliau segera membuatkan dupa itu untuk saya.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "こう言って、お手紙は隠してしまった。沈の木の箱に瑠璃の脚付きの鉢を二つ置いて、薫香はやや大きく粒に丸めて入れてあった。贈り物としての飾りは紺瑠璃のほうには五葉の枝、白い瑠璃のほうには梅の花を添えて、結んである糸も皆優美であった。",
+      "id": "GNJ-83.19",
+      "indonesian": "berkata demikian, ia menyembunyikan suratnya. Di kotak kayu tenggelam diletakkan dua mangkuk berkaki lapis lazuli, dan dupa dimasukkan digulung menjadi butiran agak besar. Hiasan sebagai hadiah, pada lapis lazuli biru tua disertakan ranting pinus lima jarum, pada lapis lazuli putih bunga plum, dan benang yang mengikat semuanya anggun.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「艶にできていますね」",
+      "id": "GNJ-83.20",
+      "indonesian": "\"Dibuat dengan memikat ya.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と宮は言って、ながめておいでになったが、",
+      "id": "GNJ-83.21",
+      "indonesian": "Pangeran berkata dan memandang, tetapi",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "花の香は散りにし袖にとまらねどうつらん袖に浅くしまめや",
+      "id": "GNJ-83.22",
+      "indonesian": "Wangi bunga tidak tinggal pada lengan yang telah gugur, tetapi pada lengan yang akan berpindah, mungkinkah meresap dangkal?",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "という歌が小さく書かれてあるのにお目がついて、わざとらしくお読み上げになった。宰相の中将が来た使いを捜させ饗応した。紅梅襲の支那の切れ地でできた細長を添えた女の装束が纏頭に授けられた。返事も紅梅の色の紙に書いて、前の庭の紅梅を切って枝に付けた。",
+      "id": "GNJ-83.23",
+      "indonesian": "sajak yang tertulis kecil terlihat oleh beliau dan dengan sengaja dibacakan keras. Utusan yang datang disuruh dicari Saisho no Chujo dan dijamu. Busana perempuan disertai hosonaga dari kain Tiongkok motif tumpuk plum merah diberikan sebagai hadiah. Jawaban juga ditulis pada kertas warna plum merah dan dilekatkan pada ranting plum merah taman depan yang dipotong.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「何だか内容の知りたくなるお手紙ですが、なぜそんなに秘密になさるのだろう」",
+      "id": "GNJ-83.24",
+      "indonesian": "\"Surat yang membuat ingin tahu isinya, mengapa Anda merahasiakannya begitu?\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と言って、宮は見たがっておいでになる。",
+      "id": "GNJ-83.25",
+      "indonesian": "berkata demikian, Pangeran ingin melihat.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「何があるものですか、そんなふうによけいな想像をなさるから困るのです」",
+      "id": "GNJ-83.26",
+      "indonesian": "\"Apa yang ada? Karena Anda membayangkan hal tak perlu seperti itu saya kesulitan.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と言って、斎院へ今書いた歌をまた紙にしたためて宮へお見せした。",
+      "id": "GNJ-83.27",
+      "indonesian": "berkata demikian, sajak yang baru ditulis kepada Saiin ditulis lagi pada kertas dan diperlihatkan kepada Pangeran.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "花の枝にいとど心をしむるかな人のとがむる香をばつつめど",
+      "id": "GNJ-83.28",
+      "indonesian": "Pada ranting bunga hati makin meresap; meski menyembunyikan wangi yang dicela orang.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "というのであるらしい。",
+      "id": "GNJ-83.29",
+      "indonesian": "demikian tampaknya bunyinya.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「少し物好きなようですが、一人娘の成年式だからやむをえないと自分では定めまして、こうした騒ぎをしているのですが、ほめたことではありませんから、ほかの方を頼むことはやめまして、中宮を御所から退出していただいて腰結いをお願いしようと思っています。一家の方になっていらっしゃっても、晴れがましい気のする人格を持っておられますから、並み並みの儀式にしておいてはもったいない気がするのです」",
+      "id": "GNJ-83.30",
+      "indonesian": "\"Sedikit seperti kegemaran aneh, tetapi karena upacara dewasa putri satu-satunya tidak dapat dihindari, saya sendiri menetapkan dan membuat kegaduhan seperti ini; karena bukan hal yang patut dipuji, saya berhenti meminta orang lain, dan bermaksud meminta Chugu keluar dari istana dan menjadi pengikat pinggang. Sekalipun beliau telah menjadi keluarga sendiri, beliau memiliki kepribadian yang terasa agung, sehingga menjadikan upacara biasa terasa sayang.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "などと源氏は言っていた。",
+      "id": "GNJ-83.31",
+      "indonesian": "dan sebagainya Genji berkata.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「そうですね。あやかる人は選ばねばなりませんね。それにはこの上もない方ですよ」",
+      "id": "GNJ-83.32",
+      "indonesian": "\"Benar. Orang yang memberi keberuntungan harus dipilih. Untuk itu beliau tiada banding.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と宮は源氏の計らいの当を得ていることをお言いになった。前斎院から香の届けられたことと、宮のおいでになったのを機会にして、夫人らの調製した薫香も取り寄せる使いが出された。",
+      "id": "GNJ-83.33",
+      "indonesian": "Pangeran mengatakan pengaturan Genji tepat. Berkesempatan dupa dikirim dari mantan Saiin dan Pangeran datang, utusan dikeluarkan untuk mengambil dupa yang dibuat para istri.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「湿りけのある今日の空気が香の試験に適していると思いますから」",
+      "id": "GNJ-83.34",
+      "indonesian": "\"Saya pikir udara lembap hari ini cocok untuk menguji dupa.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と言いやられたのである。夫人たちからは、いろいろに作られた香が、いろいろに飾られて来た。",
+      "id": "GNJ-83.35",
+      "indonesian": "demikian disampaikan. Dari para istri, dupa yang dibuat berbagai cara datang dihias berbagai cara.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「これを審判してください。あなたのほかに頼む人はない」",
+      "id": "GNJ-83.36",
+      "indonesian": "\"Nilailah ini. Selain Anda tidak ada orang yang dapat diminta.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "こう源氏は言って、火入れなどを取り寄せて香をたき試みた。",
+      "id": "GNJ-83.37",
+      "indonesian": "demikian Genji berkata, menyuruh mengambil tempat api dan sebagainya, lalu membakar dan mencoba dupa.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「知る人（君ならでたれにか見せむ梅の花色をも香をも知る人ぞ知る）でもないのですがね」",
+      "id": "GNJ-83.38",
+      "indonesian": "\"Saya bukan orang yang tahu (selain Anda kepada siapa kuperlihatkan bunga plum; orang yang tahu warna dan wanginya adalah yang tahu), ya.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と宮は謙遜しておいでになったが、においの繊細なよさ悪さを嗅ぎ分けて、微瑕も許さないふうに詮索され、等級をおつけになろうとするのであった。源氏の二種の香はこの時になってはじめて取り寄せられた。右近衛府の溝川のあたりにうずめるということに代えて、西の渡殿の下から流れて出る園の川の汀にうずめてあったのを、惟光宰相の子の兵衛尉が掘って持って来たのである。それを宰相中将が受け取って座へ運んで来た。",
+      "id": "GNJ-83.39",
+      "indonesian": "Pangeran merendah, tetapi mencium membedakan baik buruk kehalusan bau, menyelidiki seolah tidak mengizinkan cacat kecil, dan hendak memberi peringkat. Dua jenis dupa Genji baru diambil pada saat ini. Sebagai pengganti mengubur di sekitar parit Ukon'efu, dupa itu dikubur di tepi sungai taman yang mengalir keluar dari bawah watadono barat, dan Hyoe no Jo anak Saisho Koremitsu menggali dan membawanya. Itu diterima Saisho no Chujo dan dibawa ke tempat duduk.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「苦しい審判者になったものですよ。第一けむい」",
+      "id": "GNJ-83.40",
+      "indonesian": "\"Saya menjadi penilai yang menderita. Pertama-tama berasap.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と宮は苦しそうに言っておいでになった。同じ法が広く伝えられていても、個人個人の趣味がそれに加わってでき上がった薫香のよさ悪さを比較して嗅ぐことは興味の多いものであった。どれが第一の物とも決められない中にも斎院のお作りになった黒方香は心憎い静かな趣がすぐれていた。侍従香では源氏の製作がすぐれて艶で優美であると宮はお言いになった。紫の女王のは三種あった中で、梅花香ははなやかで若々しく、その上珍しく冴えた気の添っているものであった。",
+      "id": "GNJ-83.41",
+      "indonesian": "Pangeran berkata tampak menderita. Sekalipun metode yang sama tersebar luas, membandingkan dan mencium baik buruk dupa yang selesai dengan tambahan selera tiap individu adalah hal yang banyak menarik. Di antara yang tidak dapat ditentukan mana nomor satu, dupa kurobo buatan Saiin unggul dalam rasa tenang yang menyentuh hati. Dalam dupa jiju, buatan Genji unggul memikat dan anggun, kata Pangeran. Milik Ratu Ungu ada tiga jenis; di antaranya dupa baika cerah dan muda, lagi pula disertai rasa jernih yang langka.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「このごろの微風に焚き混ぜる物としてはこれに越したにおいはないでしょう」",
+      "id": "GNJ-83.42",
+      "indonesian": "\"Sebagai bahan yang dibakar bercampur angin sepoi akhir-akhir ini, tidak ada bau melebihi ini.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と宮はおほめになる。花散里夫人は皆の競争している中へはいることなどは無理であると、こんなことにまで遺憾なく内気さを見せて、荷葉香を一種だけ作って来た。変わった気分のするなつかしいにおいがそれからは嗅がれた。冬の夫人である明石の君は、四季を代表する香は決まったものになっているのであるから、冬だけを卑下させておくのもよろしくないと思って、薫衣香の製法の中にも、すぐれた物とされている以前の朱雀院の法を原則にして公忠朝臣が精製したといわれる百歩の処方などを参考として作った物は、製作に払われた苦心の効果の十分に表われた、優美な香を豊かに持たせたものであると、どれにも同情のある批評を宮があそばされるのを、",
+      "id": "GNJ-83.43",
+      "indonesian": "Pangeran memuji. Istri Hanachirusato, karena masuk ke tengah semua yang bersaing mustahil baginya, memperlihatkan sifat pemalu tanpa penyesalan sampai hal seperti ini, hanya membuat satu jenis dupa kayo dan datang. Bau akrab yang terasa berbeda tercium darinya. Istri musim dingin, Akashi no Kimi, berpikir karena dupa mewakili empat musim sudah ditentukan, tidak baik membiarkan hanya musim dingin direndahkan, sehingga dalam metode dupa kun'e pun berdasarkan metode Suzakuin dahulu yang dianggap unggul, merujuk resep hyakubu yang dikatakan dimurnikan Kimitada Ason dan sebagainya, barang yang dibuat adalah yang hasil usaha pembuatan tampak cukup, memiliki wangi anggun berlimpah; ketika Pangeran memberi kritik bersimpati kepada semuanya,",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「八方美人の審判者だ」",
+      "id": "GNJ-83.44",
+      "indonesian": "\"Penilai yang menyenangkan semua pihak.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と言って源氏は笑っていた。月が出てきたので酒が座に運ばれて、宮と源氏は昔の話を始めておいでになった。うるんだ月の光の艶な夜に、雨ののちの風が少し吹いて、花の香があたりを囲んでいた。だれも皆艶な気持ちに酔っていった。侍所のほうでは明日ある音楽の合奏のために、下ならしに楽器を出して、たくさん集まっていた殿上役人などが鳴らしてみたり、おもしろい笛の音をたてたりしていた。内大臣の子の頭中将や弁の少将なども伺候の挨拶だけをしに来て帰ろうとしたのを、源氏はとめて、そして楽器を侍にこちらへ運ばせた。頭中将は和琴の役を命ぜられて、はなやかに掻き立てて合奏はおもしろいものになった。源宰相中将は横笛を受け持った。春の調子が空までも通るほどに吹き立てた。弁の少将が拍子を取って、美しい声で梅が枝を歌い出した。この人は子供の時韻塞に父と来て高砂を歌った公子である。宮も源氏も時々歌を助けて、たいそうな音楽ではないが、おもしろい音楽の夜ではあった。酒杯がさされた時に、宮は、",
+      "id": "GNJ-83.45",
+      "indonesian": "berkata demikian Genji tertawa. Karena bulan keluar, sake dibawa ke tempat duduk, dan Pangeran serta Genji mulai bercerita masa lalu. Pada malam memikat cahaya bulan yang basah, angin sesudah hujan sedikit bertiup dan wangi bunga mengelilingi sekitar. Semua orang mabuk perasaan memikat. Di pihak tempat pelayanan, untuk konser musik besok, alat dikeluarkan untuk latihan awal, dan banyak pejabat istana yang berkumpul memainkannya atau membunyikan seruling menarik. To no Chujo anak Naidaijin dan Ben no Shosho pun datang hanya untuk salam menghadap dan hendak pulang, tetapi Genji menahan mereka dan menyuruh pelayan membawa alat ke sini. To no Chujo diperintah peran wagon, memetik cerah dan konser menjadi menarik. Gen Saisho Chujo memegang seruling melintang. Ia meniup nada musim semi sampai menembus langit. Ben no Shosho mengambil irama dan mulai menyanyikan Umegae dengan suara indah. Orang ini adalah pangeran yang ketika anak datang bersama ayah ke lomba rima dan menyanyikan Takasago. Pangeran dan Genji pun kadang membantu nyanyian; bukan musik besar, tetapi malam musik yang menarik. Ketika cawan sake disodorkan, Pangeran berkata kepada Genji,",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「うぐひすの声にやいとどあくがれん心しめつる花のあたりに",
+      "id": "GNJ-83.46",
+      "indonesian": "\"Oleh suara burung uguisu hati makin melayang, di sekitar bunga tempat hati meresap",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "千年もいたくなってます」",
+      "id": "GNJ-83.47",
+      "indonesian": "Saya menjadi ingin tinggal seribu tahun.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と源氏へお言いになった。",
+      "id": "GNJ-83.48",
+      "indonesian": "demikian beliau berkata kepada Genji.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "色も香もうつるばかりにこの春は花咲く宿をかれずもあらなん",
+      "id": "GNJ-83.49",
+      "indonesian": "Warna dan wangi seolah berpindah, musim semi ini semoga tidak meninggalkan rumah tempat bunga mekar.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と源氏は歌ってから、杯を頭の中将へさした。中将は杯を受けたあとで宰相の中将へ杯をまわした。",
+      "id": "GNJ-83.50",
+      "indonesian": "sesudah Genji menyanyi, ia menyodorkan cawan kepada To no Chujo. Sesudah menerima cawan, Chujo memutar cawan kepada Saisho no Chujo.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "うぐひすのねぐらの枝も靡くまでなほ吹き通せ夜半の笛竹",
+      "id": "GNJ-83.51",
+      "indonesian": "Sampai ranting tempat tidur burung uguisu melengkung, tiup terus seruling bambu tengah malam.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と頭の中将は歌ったのである。",
+      "id": "GNJ-83.52",
+      "indonesian": "demikian To no Chujo menyanyi.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「心ありて風のよぐめる花の木にとりあへぬまで吹きやよるべき",
+      "id": "GNJ-83.53",
+      "indonesian": "\"Dengan perhatian, pada pohon bunga yang digoyang angin, mungkinkah meniup mendekat sampai tidak sempat",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "少しひどいでしょうね」",
+      "id": "GNJ-83.54",
+      "indonesian": "Sedikit keterlaluan ya.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と宰相中将が言うと皆笑った。弁の少将が、",
+      "id": "GNJ-83.55",
+      "indonesian": "Ketika Saisho no Chujo berkata, semua tertawa. Ben no Shosho berkata,",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "かすみだに月と花とを隔てずばねぐらの鳥もほころびなまし",
+      "id": "GNJ-83.56",
+      "indonesian": "Jika kabut saja tidak memisahkan bulan dan bunga, burung di tempat tidur pun akan mengembang.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と言った。長居のしたくなる所であるとお言いになったとおりに、宮は明け方になってお帰りになるのであった。源氏は贈り物に、自身のために作られてあった直衣一領と、手の触れない薫香二壺を宮のお車へ載せさせた。",
+      "id": "GNJ-83.57",
+      "indonesian": "Seperti dikatakan tempat yang membuat ingin tinggal lama, Pangeran pulang menjelang fajar. Genji sebagai hadiah menyuruh memuat ke kereta Pangeran satu set noshi yang dibuat untuk dirinya dan dua guci dupa yang belum tersentuh tangan.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "花の香をえならぬ袖に移してもことあやまりと妹や咎めん",
+      "id": "GNJ-83.58",
+      "indonesian": "Meski memindahkan wangi bunga ke lengan tiada banding, akankah istri mencela sebagai kesalahan?",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "宮がこうお歌いになったと聞いて、",
+      "id": "GNJ-83.59",
+      "indonesian": "Mendengar Pangeran menyanyi demikian,",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「何と言いわけをしようと御心配なのだね」",
+      "id": "GNJ-83.60",
+      "indonesian": "\"Anda cemas bagaimana harus beralasan ya.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と源氏は笑った。お車はもう走り出そうとしていたのであったが、使いを追いつかせて、",
+      "id": "GNJ-83.61",
+      "indonesian": "Genji tertawa. Kereta sudah hendak berjalan, tetapi ia menyuruh utusan menyusul dan menyampaikan,",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「めづらしとふるさと人も待ちぞ見ん花の錦を着て帰る君",
+      "id": "GNJ-83.62",
+      "indonesian": "Orang kampung lama pun menanti melihat dengan heran, Anda yang pulang memakai brokat bunga.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "この上ないことだと御満足なさるでしょう」",
+      "id": "GNJ-83.63",
+      "indonesian": "\"Anda akan puas bahwa ini tiada banding.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と源氏がお伝えさせると宮は苦笑をあそばされた。頭中将や弁の少将などにも目だつほどの纏頭でなく、細長とか小袿とかを源氏は贈ったのであった。",
+      "id": "GNJ-83.64",
+      "indonesian": "Ketika Genji menyampaikan demikian, Pangeran tersenyum pahit. Kepada To no Chujo dan Ben no Shosho pun Genji memberi hosonaga atau kouchiki, bukan hadiah yang mencolok.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "裳着の式を行なう西の町へ源氏夫婦と姫君は午後八時に行った。中宮のおいでになる御殿の西の離れに式の設けがされてあって、姫君のお髪上げ役の（正装の場合には前髪を少しくくるのである）内侍などもこちらへ来たのである。紫夫人もこのついでに中宮へお目にかかった。中宮付き、夫人付き、姫君付きの盛装した女房のすわっているのが数も知れぬほどに見えた。裳を付ける式は十二時に始まったのである。ほのかな灯の光で御覧になったのであるが、姫君を美しく中宮は思召した。",
+      "id": "GNJ-83.65",
+      "indonesian": "Ke kota barat tempat upacara mogi dilakukan, Genji suami istri dan sang putri pergi pukul delapan malam. Di bangunan terpisah barat istana tempat Chugu berada disiapkan upacara, dan Naishi dan sebagainya yang bertugas mengangkat rambut sang putri (pada busana resmi rambut depan sedikit digulung) pun datang ke sini. Istri Ungu pada kesempatan ini juga bertemu Chugu. Dayang berbusana resmi pengiring Chugu, istri, dan putri yang duduk tampak tak terhitung jumlahnya. Upacara memasang mo dimulai pukul dua belas. Dilihat dalam cahaya lampu samar, Chugu menganggap sang putri cantik.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「お愛しくださいますことを頼みにいたしまして、失礼な姿も御前へ出させましたのです。尊貴なあなた様がかようなお世話をくださいますことなどは例もないことであろうと感激に堪えません」",
+      "id": "GNJ-83.66",
+      "indonesian": "\"Mengandalkan kasih sayang Anda, saya mengeluarkan sosok lancang ke hadapan Anda. Bahwa Anda yang mulia memberi perhatian seperti ini tentu tiada contoh, dan saya tidak tahan terharu.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と源氏は申し上げていた。",
+      "id": "GNJ-83.67",
+      "indonesian": "demikian Genji menyampaikan.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「経験の少ない私が何もわからずにいたしておりますことに、そんな御挨拶をしてくださいましてはかえって困ります」",
+      "id": "GNJ-83.68",
+      "indonesian": "\"Kepada hal yang saya lakukan tanpa tahu apa-apa karena pengalaman sedikit, jika Anda memberi salam seperti itu justru saya kesulitan.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と御謙遜して仰せられる中宮の御様子は若々しくて愛嬌に富んでおいでになるのを見て、この美しい人たちは皆自身の一家族であるという幸福を源氏は感じた。明石が蔭にいてこの晴れの式も見ることのできないことを悲しむふうであったのを哀れに思って、こちらへ呼ぼうかとも源氏は思ったのであるが、やはり外聞をはばかって実行はしなかった。こうした式についての記事は名文で書かれていてもうるさいものであるのを、自分などがだらしなく書いていっては、かえってきれいなりっぱなことをこわしてしまう結果になるのを恐れて、細かにはしるさない。",
+      "id": "GNJ-83.69",
+      "indonesian": "Melihat wujud Chugu yang merendah demikian muda dan kaya pesona, Genji merasa bahagia bahwa orang-orang cantik ini semuanya satu keluarganya sendiri. Ia merasa kasihan Akashi berada dalam bayangan dan tampak bersedih tidak dapat melihat upacara meriah ini, dan berpikir hendak memanggilnya ke sini, tetapi tetap mengkhawatirkan pendengaran luar dan tidak melaksanakannya. Artikel tentang upacara semacam ini sekalipun ditulis dengan kalimat indah adalah mengganggu; takut jika orang seperti dirinya menulis sembarangan justru merusak hal yang bersih dan agung, ia tidak menulis rinci.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "東宮の御元服は二十幾日にあった。もうりっぱな大人のようでいらせられたから、だれも令嬢たちを後宮へ入れたい志望を持ったが、源氏がある自信を持って、姫君を東宮へ奉ろうとしているのを知っては、強大な競争者のあるこの宮仕えはかえって娘を不幸にすることではなかろうかと、左大臣、左大将などもまた躊躇していることを源氏は聞いて、",
+      "id": "GNJ-83.70",
+      "indonesian": "Genpuku Putra Mahkota ada pada tanggal dua puluh sekian. Karena beliau sudah tampak seperti orang dewasa agung, semua orang memiliki keinginan memasukkan putri ke istana belakang, tetapi mengetahui Genji dengan keyakinan tertentu hendak mempersembahkan sang putri kepada Putra Mahkota, Genji mendengar Sadaijin, Sadaisho dan sebagainya pun ragu bahwa pelayanan istana dengan pesaing kuat ini justru akan membuat putri tidak bahagia, maka",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「それではお上へ済まないことになる。宮仕えは多数のうちで、ただ少しの御愛寵の差を競うのに意義があるのだ。貴族がたのりっぱな姫君がお出にならないではこちらも張り合いのないことになる」",
+      "id": "GNJ-83.71",
+      "indonesian": "\"Jika demikian akan tidak enak kepada Kaisar. Pelayanan istana bermakna bersaing hanya perbedaan sedikit kasih sayang di antara banyak orang. Jika putri agung para bangsawan tidak keluar, pihak kami pun tidak ada lawan tanding.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と言って、姫君の宮仕えの時期を延ばした。たとえ娘を出すにしてもあとのことにしようとしていた人たちはそれを聞いて、最初に左大臣が三女を東宮へ入れた。麗景殿と呼ばれることになった。",
+      "id": "GNJ-83.72",
+      "indonesian": "berkata demikian, ia menunda waktu pelayanan istana sang putri. Orang-orang yang sekalipun mengeluarkan putri bermaksud menjadikannya urusan belakangan mendengar itu, dan pertama-tama Sadaijin memasukkan putri ketiga ke tempat Putra Mahkota. Ia disebut Reikeiden.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "源氏のほうは昔の宿直所の桐壺の室内装飾などを直させることなどで時日が延びているのを、東宮は待ち遠しく思召す御様子であったから、四月に参ることに定めた。姫君の手道具類なども、もとからあるのにまた新しく作り添えて、源氏自身が型を考えたり、図案をこしらえたりしては専門家の名人を集めて、美術的な製作を命じていた。草紙の箱というような物に入れる草紙で、いずれは製本もさせて書物になるようなものを源氏は選んでいた。故人で、書道のほうの大家と言われている人たちの書いた物も源氏のところにはたくさんあった。",
+      "id": "GNJ-83.73",
+      "indonesian": "Pihak Genji, karena waktu tertunda oleh menyuruh memperbaiki dekorasi interior Kiritsubo yang dahulu tempat jaga malam dan sebagainya, dan Putra Mahkota tampak tidak sabar menanti, ditetapkan berangkat pada bulan keempat. Perabot tangan sang putri pun, pada yang sudah ada ditambah dibuat baru, Genji sendiri memikirkan bentuk dan membuat desain, mengumpulkan maestro ahli dan memerintahkan pembuatan artistik. Genji memilih kertas latihan yang dimasukkan ke benda seperti kotak kertas latihan, yang kelak dijilid menjadi buku. Barang tulisan orang mendiang yang disebut maestro kaligrafi pun banyak ada di tempat Genji.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「すべてのことは昔より悪くなっていく末世ではあっても、仮名の字だけは、どこまでおもしろくなっていくかと思われるほど、近ごろのほうがよくなった。昔の仮名は正確ではあるが、融通がきかないで、変化の妙がなく単調だ。巧妙な仮名を書く人は近代になってふえたが、私も仮名を習うのに熱心だったころ、無難な仮名字を手本にいろいろ集めたものだが、中宮の母君の御息所が何ともなしに書かれた一行か二行の字が手にはいって、最上の仮名字はこれだと心酔してしまったものです。それがもとになって浮き名を立てることになり、私との関係をにがい経験だったように思って、くやしがったままで亡くなられたが、必ずしもそうではなかったのだ。今は中宮をお援けしていることで、聡明な人だったから、あの世ででも私の誠意を認めておいでになることだろう。中宮のお字はきれいなようだけれど才気が少ない」",
+      "id": "GNJ-83.74",
+      "indonesian": "\"Sekalipun zaman akhir segala hal memburuk dari dahulu, hanya huruf kana akhir-akhir ini menjadi lebih baik sampai terpikir sejauh mana akan menarik. Kana dahulu tepat tetapi tidak luwes, tidak ada keajaiban perubahan dan monoton. Orang yang menulis kana mahir bertambah pada zaman modern; saya pun ketika tekun belajar kana mengumpulkan berbagai huruf kana aman sebagai contoh, tetapi satu dua baris huruf yang ditulis Miyasudokoro ibu Chugu begitu saja masuk ke tangan, dan saya terpesona bahwa huruf kana terbaik adalah ini. Itu menjadi awal nama buruk tersebar, dan beliau wafat sambil menyesal menganggap hubungan dengan saya pengalaman pahit, tetapi belum tentu demikian. Sekarang karena saya membantu Chugu, beliau orang cerdas, sehingga di dunia sana pun tentu mengakui ketulusan saya. Huruf Chugu tampak cantik tetapi sedikit bakat.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と源氏は夫人にささやいていた。",
+      "id": "GNJ-83.75",
+      "indonesian": "demikian Genji berbisik kepada istri.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「入道の中宮様は最上の貴婦人らしい品のある字をお書きになったが、弱い所があって、はなやかな気分はない。院の尚侍は現代の最もすぐれた書き手だが、奔放すぎて癖が出てくる。しかし、ともかくも院の尚侍と前斎院と、あなたをこの草紙の書き手に擬していますよ」",
+      "id": "GNJ-83.76",
+      "indonesian": "\"Chugu yang menjadi pendeta menulis huruf berkelas seperti nyonya terbaik, tetapi ada bagian lemah dan tidak ada suasana cerah. Naishi no Kami istana adalah penulis paling unggul zaman sekarang, tetapi terlalu bebas dan kebiasaan keluar. Namun bagaimanapun saya menganggap Naishi no Kami istana, mantan Saiin, dan Anda sebagai penulis kertas latihan ini.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "源氏から認められたことで、夫人は、",
+      "id": "GNJ-83.77",
+      "indonesian": "Karena diakui Genji, sang istri berkata,",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「そんな方たちといっしょになすっては恥ずかしくてなりませんよ」",
+      "id": "GNJ-83.78",
+      "indonesian": "\"Jika disamakan dengan orang-orang itu, saya malu sekali.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "と言っていた。",
+      "id": "GNJ-83.79",
+      "indonesian": "demikian ia berkata.",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "「謙遜をしすぎますよ。柔らかな調子のとてもいい所がある。漢字は上手に書けますが、仮名には時々力の抜けた字の混じる欠点はありますね」",
+      "id": "GNJ-83.80",
+      "indonesian": "\"Anda terlalu merendah. Ada bagian nada lembut yang sangat baik. Huruf kanji dapat ditulis pandai, tetapi pada kana kadang ada kekurangan huruf yang tenaganya lepas bercampur ya.\"",
+      "section": "32 Umegae (32 梅が枝)"
+    },
+    {
+      "english": "などとも源氏は言っていて、書かない無地の草紙もまた何帳か新しく綴じさせた。表紙や紐などを細かく精選したことは言うまでもない。",
+      "id": "GNJ-83.81",
+      "indonesian": "dan sebagainya Genji berkata, dan kertas latihan polos yang tidak ditulis pun menyuruh menjilid baru beberapa jilid. Sampul dan tali dipilih rinci, tidak perlu dikatakan.",
+      "section": "32 Umegae (32 梅が枝)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-83.01",
+    "last_paragraph_id": "GNJ-83.81",
+    "paragraph_count": 81,
+    "sections": [
+      "31 Makibashira (31 真木柱)",
+      "32 Umegae (32 梅が枝)"
+    ]
+  },
+  "reflection_questions": [
+    "Mengapa Omi no Kimi ditegur tidak tahu malu, sedangkan godaan sajak laki-laki dianggap wajar?",
+    "Apa yang diperlihatkan persaingan dupa tentang hubungan Genji, Murasaki, dan para istri lain?",
+    "Mengapa Akashi tidak dipanggil ke upacara putrinya, dan apa arti keputusan Genji itu?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-83",
+  "sort_order": 83,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Membedakan tanka kepala bab karya Yosano Akiko dari matan Murasaki Shikibu.",
+      "Memahami mogi sebagai penanda kedewasaan dan kesiapan perkawinan politik putri bangsawan.",
+      "Melihat dupa, kain, dan kaligrafi sebagai bahasa status dan selera di istana Heian.",
+      "Menilai keberanian Omi no Kimi dalam aturan gender yang menuntut perempuan sangat tidak langsung.",
+      "Memperhatikan tersisihnya Akashi sebagai ibu kandung dari upacara putrinya sendiri.",
+      "Memahami persaingan istana belakang sebagai persaingan keluarga, bukan sekadar cinta pribadi.",
+      "Menghargai kerja dayang dan perajin di balik keindahan upacara bangsawan."
+    ],
+    "global_meaning": "Unit ini berpindah dari kegaduhan Omi no Kimi yang secara terang-terangan menggoda Gen Chujo dengan sajak perahu, sampai ia ditegur tidak tahu malu, ke persiapan besar Genji untuk upacara mogi putri Akashi yang berusia sebelas tahun. Tanka kepala Bab Umegae karya Yosano Akiko membuka suasana musim semi baru bagi putri Hikaru Genji. Genji membandingkan kain dan kayu wangi lama dari Tiongkok dengan kiriman baru Daini, membagi bahan dupa kepada para istri dan sahabat perempuan, dan bersama Murasaki diam-diam bersaing membuat dupa dengan metode rahasia masing-masing, seolah orang tua yang terlalu bersemangat. Pangeran Hyobukyo datang pada hari plum merah, menggoda Genji tentang surat mantan Saiin yang disembunyikan, lalu menjadi penilai dupa: kurobo Saiin tenang, jiju Genji anggun, baika Murasaki cerah muda, kayo Hanachirusato pemalu dan akrab, sedangkan dupa Akashi kaya dan elegan. Malam berlanjut dengan musik, sake, sajak burung uguisu, bulan dan bunga, sampai Pangeran pulang menjelang fajar membawa noshi dan dupa. Upacara mogi sendiri hanya digambarkan singkat: Chugu mengikatkan mo tengah malam, Genji bahagia melihat keluarganya, tetapi Akashi ibu kandung tetap dalam bayangan dan tidak dipanggil karena takut omongan luar. Sesudah genpuku Putra Mahkota, Genji menunda memasukkan putrinya agar bangsawan lain berani bersaing, lalu menyiapkan perabot dan kertas latihan, sambil membicarakan kaligrafi kana perempuan-perempuan dalam hidupnya dengan penilaian yang sekaligus kagum dan merendahkan. Kemegahan persiapan mogi juga perlu dibaca sebagai investasi politik keluarga: dupa, kain Korea dan Tiongkok, kotak berlapis lazuli, musik, dan kaligrafi semuanya menyiapkan putri Akashi memasuki persaingan istana belakang. Namun unit ini tidak hanya memamerkan kemewahan; ia memperlihatkan kerja sama dan persaingan para istri, rasa malu Hanachirusato, ketekunan Akashi, serta kehangatan Genji dan Murasaki. Keindahan dan ketimpangan berjalan bersamaan, dan pembaca diminta memegang keduanya sekaligus tanpa menghapus salah satu.",
+    "misconceptions": "Kesalahpahaman yang perlu dihindari ialah menganggap persiapan mogi hanya pesta ulang tahun yang indah. Upacara itu menandai putri sebelas tahun siap masuk istana Putra Mahkota dan bersaing dalam poligami istana; keindahan dupa dan musik tidak menghapus ketimpangan kuasa dan tersisihnya ibu kandungnya.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "おきつ船よるべ浪路にただよはば棹さしよらん泊まりをしへよ",
+        "explanation": "Sajak Omi no Kimi memakai citra perahu tanpa sandaran untuk meminta Gen Chujo menunjukkan pelabuhan. Dalam budaya istana, perempuan bangsawan diharapkan menyampaikan perasaan secara tidak langsung dan sangat halus; keberanian Omi no Kimi terasa lucu sekaligus memalukan bagi keluarga. Adegan ini memperlihatkan aturan gender yang menghukum keterusterangan perempuan, sementara laki-laki bebas menggoda dengan sajak. Teguran kepada Omi no Kimi juga melindungi reputasi Nyogo dan keluarga Naidaijin dari aib di hadapan pejabat istana.",
+        "heading": "Sajak Omi no Kimi memakai citra perahu tanpa sandaran untuk meminta Gen Chujo menunjukkan pelabuhan."
+      },
+      {
+        "arabic_phrase": "天地に春新しく来たりけり光源氏の",
+        "explanation": "Tanka kepala bab ini adalah karya Yosano Akiko sebagai penerjemah modern, ditandai namanya, bukan matan Murasaki Shikibu. Ia merangkum musim semi baru untuk putri Genji dan memberi bingkai liris sebelum narasi persiapan mogi. Membedakan suara penerjemah dari pengarang asal penting agar pembaca tidak menganggap semua sajak dalam unit berasal dari abad kesebelas. Bingkai Yosano membantu pembaca modern memasuki bab, tetapi harus dibedakan dari suara narator abad kesebelas.",
+        "heading": "Tanka kepala bab ini adalah karya Yosano Akiko sebagai penerjemah modern, ditandai namanya, bukan matan…"
+      },
+      {
+        "arabic_phrase": "夫婦の中にも、秘密をうかがわれまいと苦心する香の優劣を勝負にしよう",
+        "explanation": "Genji dan Murasaki bersaing membuat dupa sambil menjaga rahasia metode masing-masing. Persaingan suami istri ini hangat dan main-main, tetapi juga menunjukkan betapa besar sumber daya, waktu, dan tenaga dayang yang dikerahkan untuk upacara seorang putri. Keindahan dupa tidak lahir sendiri; ia ditopang kerja banyak perempuan yang dipilih dan disembunyikan di ruang pencampuran. Ruang pencampuran yang tertutup memperlihatkan keahlian perempuan sekaligus kerahasiaan yang dituntut dari mereka.",
+        "heading": "Genji dan Murasaki bersaing membuat dupa sambil menjaga rahasia metode masing-masing."
+      },
+      {
+        "arabic_phrase": "花の香は散りにし袖にとまらねどうつらん袖に浅くしまめや",
+        "explanation": "Sajak mantan Saiin tentang wangi bunga yang tidak tinggal pada lengan lama tetapi meresap pada lengan baru dibaca keras oleh Pangeran untuk menggoda Genji. Wangi menjadi bahasa tidak langsung tentang hubungan lama, kecemburuan, dan perpindahan kasih. Genji menyembunyikan surat itu, memperlihatkan reputasi laki-laki pun dijaga melalui pengendalian bukti dan omongan. Surat yang disembunyikan Genji menunjukkan hubungan lama tetap hidup dalam ingatan dan kecemburuan para pihak.",
+        "heading": "Sajak mantan Saiin tentang wangi bunga yang tidak tinggal pada lengan lama tetapi meresap pada lengan baru…"
+      },
+      {
+        "arabic_phrase": "明石が蔭にいてこの晴れの式も見ることのできないこと",
+        "explanation": "Akashi, ibu kandung sang putri, berada dalam bayangan dan tidak dapat melihat upacara mogi anaknya. Genji merasa kasihan dan sempat ingin memanggilnya, tetapi mengurungkan karena takut pendengaran luar. Momen singkat ini adalah kritik sosial yang kuat: status rendah ibu membuat ia tersisih dari perayaan anak yang justru menaikkan martabat keluarga Genji. Ketidakhadiran Akashi bukan kecelakaan, melainkan akibat langsung hierarki istri dan status kelahiran di Rokujo-in.",
+        "heading": "Akashi, ibu kandung sang putri, berada dalam bayangan dan tidak dapat melihat upacara mogi anaknya."
+      },
+      {
+        "arabic_phrase": "宮仕えは多数のうちで、ただ少しの御愛寵の差を競うのに意義があるのだ",
+        "explanation": "Genji berkata pelayanan istana bermakna karena banyak perempuan bersaing memperebutkan perbedaan kecil kasih sayang Putra Mahkota. Kalimat itu terdengar seperti strategi politik yang cerdik, tetapi memperlihatkan perempuan dijadikan bidak persaingan keluarga. Menunda putrinya bukan membebaskannya dari sistem, melainkan mengatur waktu agar kemenangan keluarga lebih gemilang. Strategi Genji berhasil membuat keluarga lain berani masuk, tetapi putrinya tetap disiapkan sebagai pemenang utama.",
+        "heading": "Genji berkata pelayanan istana bermakna karena banyak perempuan bersaing memperebutkan perbedaan kecil…"
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Ivan Morris, The World of the Shining Prince (1964).",
+      "Haruo Shirane, The Bridge of Dreams: A Poetics of The Tale of Genji (1987)."
+    ],
+    "youth_application": [
+      "Pembaca muda dapat belajar bahwa perayaan besar sering menyembunyikan orang yang bekerja dan berkorban di belakang layar. Menghargai ibu, guru, dan pekerja yang tidak tampil, serta tidak menjadikan orang lain alat persaingan status, adalah pelajaran yang tetap relevan di sekolah dan keluarga. Di sekolah dan keluarga, pelajaran ini berarti memberi kredit kepada orang yang bekerja di belakang layar, tidak meremehkan ibu atau pengasuh karena status, dan tidak menjadikan teman sebagai alat memenangkan gengsi kelompok. Keindahan hasil bersama lebih bermakna bila semua yang berkontribusi diakui dengan adil."
+    ]
+  },
+  "title_id": "Unit 83 — Umegae: Dupa untuk Mogi Putri Akashi",
+  "title_original": "Genji Monogatari — Unit 83",
+  "toc_label": "Unit 83 — Umegae: Dupa untuk Mogi Putri Akashi",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan Indonesia baru dari Jepang modern Yosano Akiko, bukan langsung dari Jepang klasik abad ke-11 dan bukan dari terjemahan Inggris Waley, Seidensticker, atau Tyler. Nama ditulis tanpa makron sesuai kunci proyek; sajak waka diterjemahkan maknanya dengan citraan dipertahankan. Belum dilakukan kolasi cetakan fisik. Tanka kepala Bab Umegae karya Yosano Akiko dibedakan dari matan Murasaki."
+  ]
+}

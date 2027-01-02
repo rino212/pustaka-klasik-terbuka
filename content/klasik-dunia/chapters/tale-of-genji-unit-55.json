@@ -1,0 +1,490 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 55 — Usugumo dan Asagao: Godaan kepada Akikonomu dan Kunjungan ke Momozono: 58 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-55.01–GNJ-55.58); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-55-done",
+  "glossary": [
+    {
+      "definition": "Putri Rokujo, mantan Saigu yang menjadi nyogo Reizei dan dirawat Genji sebagai ayah angkat.",
+      "term": "Akikonomu"
+    },
+    {
+      "definition": "Dayang saksi rahasia kelahiran Reizei yang ditanya Genji tentang penyampaian rahasia.",
+      "term": "Omyobu"
+    },
+    {
+      "definition": "Putri mantan Saiin yang mengundurkan diri karena berkabung dan pindah ke Momozono.",
+      "term": "Asagao"
+    },
+    {
+      "definition": "Bibi tua Asagao yang tinggal bersamanya di Momozono dan bercerita kepada Genji.",
+      "term": "Putri Kelima"
+    },
+    {
+      "definition": "Selir kekaisaran berkedudukan tinggi; Akikonomu memegang kedudukan ini.",
+      "term": "nyogo"
+    },
+    {
+      "definition": "Pembacaan nama Buddha Amida yang menjadi dalih Genji mengunjungi Oi.",
+      "term": "nenbutsu"
+    }
+  ],
+  "id": "tale-of-genji-unit-55",
+  "id_number": 55,
+  "intro": "Unit ini menutup bab Usugumo dan membuka bab Asagao. Terjemahan Indonesia ini dibuat baru dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari bahasa Jepang klasik abad ke-11 dan bukan dari terjemahan Inggris mana pun; tanka kepala Asagao adalah karya Yosano Akiko, ditandai (Akiko), bukan matan Murasaki. Pagar isi: godaan Genji kepada Akikonomu yang ia rawat sebagai ayah angkat, poligami dan selir, ketimpangan kuasa, anak dan rahasia kelahiran, kematian dan duka dibaca kritis sebagai dunia istana Heian abad ke-11, bukan ajaran proyek, bukan romantisasi, dan bukan panduan. Pandangan tentang kehidupan sebelumnya dan dosa adalah pandangan tokoh dan zamannya.",
+  "kicker_label": "Unit 55 — Usugumo dan Asagao: Godaan kepada Akikonomu dan Kunjungan ke Momozono",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 55 — Usugumo dan Asagao: Godaan kepada Akikonomu dan Kunjungan ke Momozono. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 55 — Usugumo dan Asagao: Godaan kepada Akikonomu dan Kunjungan ke Momozono",
+  "number": 55,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-55",
+  "paragraphs": [
+    {
+      "english": "と平生の源氏らしく御辞退するだけで、御心を解したふうのなかったことを帝は残念に思召した。太政大臣に任命されることも今しばらくのちのことにしたいと辞退した源氏は、位階だけが一級進められて、牛車で禁門を通過する御許可だけを得た。帝はそれも御不満足なことに思召して、親王になることをしきりにお勧めあそばされたが、そうして帝の御後見をする政治家がいなくなる、中納言が今度大納言になって右大将を兼任することになったが、この人がもう一段昇進したあとであったなら、親王になって閑散な位置へ退くのもよいと源氏は思っていた。源氏はこんなふうな態度を帝がおとりあそばすことになったことで苦しんでいた。故中宮のためにもおかわいそうなことで、また陛下には御煩悶をおさせする結果になっている秘密奏上をだれがしたかと怪しく思った。命婦は御匣殿がほかへ移ったあとの御殿に部屋をいただいて住んでいたから、源氏はそのほうへ訪ねて行った。",
+      "id": "GNJ-55.01",
+      "indonesian": "Genji hanya menolak seperti biasanya dan tidak memperlihatkan bahwa hatinya telah memahami maksud itu, sehingga Kaisar merasa menyesal. Genji yang menolak pengangkatan sebagai Daijo Daijin dan ingin menjadikannya urusan sedikit kemudian, hanya pangkatnya dinaikkan satu tingkat dan hanya memperoleh izin melewati gerbang terlarang dengan kereta sapi. Kaisar menganggap itu pun tidak memuaskan dan berulang kali menganjurkannya menjadi Pangeran Kekaisaran, tetapi jika demikian tidak ada politikus yang menjadi wali Kaisar; Chunagon kali ini menjadi Dainagon dan merangkap Udaisho, dan Genji berpikir setelah orang ini naik satu tingkat lagi, barulah baik menjadi Pangeran Kekaisaran dan mundur ke kedudukan yang santai. Genji menderita karena Kaisar mengambil sikap seperti ini. Ia merasa kasihan kepada mendiang chugu dan curiga siapa yang menyampaikan rahasia yang mengakibatkan Kaisar gelisah. Karena Myobu menerima kamar dan tinggal di istana setelah Mikushigedono pindah ke tempat lain, Genji pergi mengunjunginya ke sana.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「あのことをもし何かの機会に少しでも陛下のお耳へお入れになったのですか」",
+      "id": "GNJ-55.02",
+      "indonesian": "“Apakah hal itu, jika ada kesempatan, sedikit pun pernah Anda masukkan ke telinga Kaisar?”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "と源氏は言ったが、",
+      "id": "GNJ-55.03",
+      "indonesian": "Demikian Genji berkata, tetapi Myobu menjawab,",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「私がどういたしまして。宮様は陛下が秘密をお悟りになることを非常に恐れておいでになりましたが、また一面では陛下へ絶対にお知らせしないことで陛下が御仏の咎をお受けになりはせぬかと御煩悶をあそばしたようでございました」",
+      "id": "GNJ-55.04",
+      "indonesian": "“Mana mungkin saya melakukannya. Sang Putri sangat takut Kaisar menyadari rahasia itu, tetapi di sisi lain tampaknya beliau juga gelisah apakah dengan sama sekali tidak memberitahu Kaisar, Kaisar akan menerima teguran Buddha.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "命婦はこう答えていた。こんな話にも故宮の御感情のこまやかさが忍ばれて源氏は恋しく思った。",
+      "id": "GNJ-55.05",
+      "indonesian": "Myobu menjawab demikian. Bahkan dalam pembicaraan seperti ini, kelembutan perasaan mendiang Putri terkenang dan Genji merasa rindu.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "斎宮の女御は予想されたように源氏の後援があるために後宮のすばらしい地位を得ていた。すべての点に源氏の理想にする貴女らしさの備わった人であったから、源氏はたいせつにかしずいていた。この秋女御は御所から二条の院へ退出した。中央の寝殿を女御の住居に決めて、輝くほどの装飾をして源氏は迎えたのであった。もう院への御遠慮も薄らいで、万事を養父の心で世話をしているのである。秋の雨が静かに降って植え込みの草の花の濡れ乱れた庭をながめて女院のことがまた悲しく思い出された源氏は、湿ったふうで女御の御殿へ行った。濃い鈍色の直衣を着て、病死者などの多いために政治の局にあたる者は謹慎をしなければならないというのに託して、実は女院のために源氏は続いて精進をしているのであったから、手に掛けた数珠を見せぬように袖に隠した様子などが艶であった。御簾の中へ源氏ははいって行った。几帳だけを隔てて王女御はお逢いになった。",
+      "id": "GNJ-55.06",
+      "indonesian": "Nyogo mantan Saigu, seperti yang diperkirakan, karena dukungan Genji memperoleh kedudukan luar biasa di istana belakang. Karena dalam segala hal ia orang yang dilengkapi keanggunan perempuan bangsawan yang menjadi ideal Genji, Genji melayaninya dengan penuh perhatian. Musim gugur ini nyogo keluar dari istana ke Nijo no In. Genji menetapkan shinden tengah sebagai tempat tinggal nyogo, menghiasnya hingga berkilau, dan menyambutnya. Rasa sungkan kepada mendiang Kaisar pun telah menipis, dan ia merawat segala hal dengan hati ayah angkat. Hujan musim gugur turun tenang dan memandang taman tempat bunga rumput tanaman basah dan kacau, Genji kembali teringat sang Nyoin dengan sedih, lalu pergi ke istana nyogo dengan sikap lembap. Ia mengenakan noshi abu-abu pekat, dan dengan dalih bahwa orang yang menangani urusan pemerintahan harus menahan diri karena banyak yang mati karena penyakit, sebenarnya Genji terus melakukan pantang untuk sang Nyoin, sehingga caranya menyembunyikan tasbih yang digantung di tangan ke dalam lengan baju agar tidak terlihat pun anggun. Genji masuk ke dalam tirai bambu. Hanya dipisahkan tirai lipat, Onyogo menemuinya.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「庭の草花は残らず咲きましたよ。今年のような恐ろしい年でも、秋を忘れずに咲くのが哀れです」",
+      "id": "GNJ-55.07",
+      "indonesian": "“Bunga rumput di taman semuanya telah mekar. Bahkan pada tahun menakutkan seperti tahun ini, bahwa mereka mekar tanpa melupakan musim gugur terasa menyedihkan.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "こう言いながら柱によりかかっている源氏は美しかった。御息所のことを言い出して、野の宮に行ってなかなか逢ってもらえなかった秋のことも話した。故人を切に恋しく思うふうが源氏に見えた。宮も「いにしへの昔のことをいとどしくかくれば袖ぞ露けかりける」というように、少しお泣きになる様子が非常に可憐で、みじろぎの音も類のない柔らかさに聞こえた。艶な人であるに相違ない、今日までまだよく顔を見ることのできないことが残念であると、ふと源氏の胸が騒いだ。困った癖である。",
+      "id": "GNJ-55.08",
+      "indonesian": "Genji yang bersandar pada tiang sambil berkata demikian tampak indah. Ia mengemukakan tentang Miyasudokoro dan menceritakan musim gugur ketika pergi ke Nomiya dan tidak mudah dapat menemuinya. Terlihat pada Genji sikap sangat merindukan orang yang telah wafat. Sang Putri pun, seperti sajak “Ketika hal-hal masa lampau yang dahulu semakin disembunyikan, lengan baju menjadi basah oleh embun,” memperlihatkan sikap sedikit menangis yang sangat menyedihkan, dan bunyi gerakannya terdengar dengan kelembutan yang tiada bandingnya. Ia pasti orang yang anggun; bahwa sampai hari ini belum dapat melihat wajahnya dengan baik terasa disayangkan, tiba-tiba dada Genji berdebar. Itu kebiasaan yang merepotkan.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「私は過去の青年時代に、みずから求めて物思いの多い日を送りました。恋愛するのは苦しいものなのですよ。悪い結果を見ることもたくさんありましたが、とうとう終いまで自分の誠意がわかってもらえなかった二つのことがあるのですが、その一つはあなたのお母様のことです。お恨ませしたままお別れしてしまって、このことで未来までの煩いになることを私はしてしまったかと悲しんでいましたが、こうしてあなたにお尽くしすることのできることで私はみずから慰んでいるもののなおそれでもおかくれになったあなたのお母様のことを考えますと、私の心はいつも暗くなります」",
+      "id": "GNJ-55.09",
+      "indonesian": "“Pada masa muda dahulu, saya dengan sengaja mencari dan menjalani hari-hari yang penuh kegelisahan. Mencintai itu menyakitkan. Banyak pula saya melihat hasil buruk, tetapi ada dua hal yang sampai akhir ketulusan saya tidak dipahami, dan salah satunya adalah tentang ibu Anda. Saya berpisah sambil membuatnya kesal, dan bersedih apakah dengan hal ini saya telah melakukan sesuatu yang menjadi kegelisahan sampai masa depan, tetapi dengan dapat mengabdi kepada Anda seperti ini saya menghibur diri sendiri; meski demikian, ketika memikirkan ibu Anda yang telah wafat, hati saya selalu menjadi gelap.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "もう一つのほうの話はしなかった。",
+      "id": "GNJ-55.10",
+      "indonesian": "Ia tidak menceritakan hal yang satunya lagi.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「私の何もかもが途中で挫折してしまったころ、心苦しくてなりませんでしたことがどうやら少しずつよくなっていくようです。今東の院に住んでおります妻は、寄るべの少ない点で絶えず私の気がかりになったものですが、それも安心のできるようになりました。善良な女で、私と双方でよく理解し合っていますから朗らかなものです。私がまた世の中へ帰って朝政に与るような喜びは私にたいしたこととは思われないで、そうした恋愛問題のほうがたいせつに思われる私なのですから、どんな抑制を心に加えてあなたの御後見だけに満足していることか、それをご存じになっていますか、御同情でもしていただかなければかいがありません」",
+      "id": "GNJ-55.11",
+      "indonesian": "“Ketika segala sesuatu saya runtuh di tengah jalan, hal yang sangat menyakitkan hati tampaknya sedikit demi sedikit membaik. Istri yang sekarang tinggal di Higashi no In, karena sedikit tempat bergantung, selalu menjadi kekhawatiran saya, tetapi itu pun menjadi dapat menenangkan. Karena ia perempuan baik dan kami saling memahami dengan baik, keadaannya cerah. Kegembiraan bahwa saya kembali ke masyarakat dan ikut pemerintahan tidak terasa begitu penting bagi saya, dan masalah cinta seperti itu lebih penting bagi saya, sehingga betapa saya memberi pengekangan pada hati dan puas hanya menjadi wali Anda, apakah Anda mengetahuinya? Jika tidak mendapat simpati Anda, tidak ada gunanya.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "と源氏は言った。面倒な話になって、宮は何ともお返辞をあそばさないのを見て、",
+      "id": "GNJ-55.12",
+      "indonesian": "Demikian Genji berkata. Melihat pembicaraan menjadi merepotkan dan sang Putri tidak menjawab apa-apa, Genji berkata,",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「そうですね、そんなことを言って私が悪い」",
+      "id": "GNJ-55.13",
+      "indonesian": "“Benar, saya yang salah mengatakan hal seperti itu.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "と話をほかへ源氏は移した。",
+      "id": "GNJ-55.14",
+      "indonesian": "Genji mengalihkan pembicaraan ke hal lain.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「今の私の望みは閑散な身になって風流三昧に暮らしうることと、のちの世の勤めも十分にすることのほかはありませんが、この世の思い出になることを一つでも残すことのできないのはさすがに残念に思われます。ただ二人の子供がございますが、老い先ははるかで待ち遠しいものです。失礼ですがあなたの手でこの家の名誉をお上げくだすって、私の亡くなりましたのちも私の子供らを護っておやりください」",
+      "id": "GNJ-55.15",
+      "indonesian": "“Harapan saya sekarang tidak ada selain menjadi orang yang santai dan hidup tenggelam dalam keindahan, serta melakukan pengabdian kehidupan mendatang dengan cukup, tetapi bahwa tidak dapat meninggalkan satu pun hal yang menjadi kenangan dunia ini memang terasa disayangkan. Saya hanya mempunyai dua anak, dan masa tua mereka masih jauh sehingga lama dinanti. Maaf, tetapi dengan tangan Anda angkatlah kehormatan rumah ini, dan setelah saya wafat lindungilah anak-anak saya.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "などと言った。宮のお返事はおおようで、しかも一言をたいした努力でお言いになるほどのものであるが、源氏の心はまったくそれに惹きつけられてしまって、日の暮れるまでとどまっていた。",
+      "id": "GNJ-55.16",
+      "indonesian": "Demikian antara lain ia berkata. Jawaban sang Putri bersifat umum, lagi pula hanya satu kata yang diucapkan dengan usaha besar, tetapi hati Genji sepenuhnya tertarik padanya dan ia tinggal sampai matahari terbenam.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「人聞きのよい人生の望みなどはたいして持ちませんが、四季時々の美しい自然を生かせるようなことで、私は満足を得たいと思っています。春の花の咲く林、秋の野のながめを昔からいろいろに優劣が論ぜられていますが、道理だと思って、どちらかに加担のできるほどのことはまだだれにも言われておりません。支那では春の花の錦が最上のものに言われておりますし、日本の歌では秋の哀れが大事に取り扱われています。どちらもその時その時に感情が変わっていって、どれが最もよいとは私らに決められないのです。狭い邸の中ででも、あるいは春の花の木をもっぱら集めて植えたり、秋草の花を多く作らせて、野に鳴く虫を放しておいたりする庭をこしらえてあなたがたにお見せしたく思いますが、あなたはどちらがお好きですか、春と秋と」",
+      "id": "GNJ-55.17",
+      "indonesian": "“Saya tidak begitu memiliki harapan hidup yang terdengar baik bagi orang, tetapi dengan hal yang dapat menghidupkan alam indah empat musim pada waktunya, saya ingin memperoleh kepuasan. Hutan tempat bunga musim semi mekar dan pemandangan padang musim gugur sejak dahulu diperdebatkan keunggulan dan kekurangannya dalam berbagai cara, tetapi belum ada orang yang mengatakan hal yang dapat membuat kita berpihak pada salah satu karena menganggapnya masuk akal. Di Tiongkok brokat bunga musim semi dikatakan yang tertinggi, dan dalam sajak Jepang kesedihan musim gugur diperlakukan dengan penting. Keduanya, perasaan berubah pada setiap waktunya, dan mana yang paling baik tidak dapat kita putuskan. Bahkan di dalam kediaman sempit, saya ingin membuat taman dengan mengumpulkan dan menanam khusus pohon bunga musim semi, atau membuat banyak bunga rumput musim gugur dan melepaskan serangga yang berbunyi di padang, lalu memperlihatkannya kepada Anda sekalian; Anda menyukai yang mana, musim semi atau musim gugur?”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "源氏にこうお言われになった宮は、返辞のしにくいことであるとはお思いになったが、何も言わないことはよろしくないとお考えになって、",
+      "id": "GNJ-55.18",
+      "indonesian": "Sang Putri yang dikatakan demikian oleh Genji menganggapnya hal yang sulit dijawab, tetapi berpikir tidak baik tidak mengatakan apa-apa, lalu berkata,",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「私などはまして何もわかりはいたしませんで、いつも皆よろしいように思われますけれど、そのうちでも怪しいと申します夕べ（いつとても恋しからずはあらねども秋の夕べは怪しかりけり）は私のためにも亡くなりました母の思い出される時になっておりまして、特別な気がいたします」",
+      "id": "GNJ-55.19",
+      "indonesian": "“Saya apalagi sama sekali tidak mengerti, dan selalu merasa semuanya baik, tetapi di antaranya petang yang dikatakan misterius — “Kapan pun bukan berarti tidak dirindukan, tetapi petang musim gugur terasa misterius” — bagi saya pun menjadi waktu teringat ibu yang telah wafat, dan terasa istimewa.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "お言葉尻のしどけなくなってしまう様子などの可憐さに、源氏は思わず規を越した言葉を口に出した。",
+      "id": "GNJ-55.20",
+      "indonesian": "Karena menyedihkannya cara ujung kata-katanya menjadi tidak rapi dan sebagainya, Genji tanpa sadar mengeluarkan kata-kata yang melampaui batas.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「君もさは哀れをかはせ人知れずわが身にしむる秋の夕風",
+      "id": "GNJ-55.21",
+      "indonesian": "“Engkau pun bertukarlah kesedihan denganku tanpa diketahui orang; angin petang musim gugur yang meresap ke tubuhku.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "忍びきれないおりおりがあるのです」",
+      "id": "GNJ-55.22",
+      "indonesian": "Ada saat-saat yang tak dapat kutahan.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "宮のお返辞のあるわけもない。腑に落ちないとお思いになるふうである。いったんおさえたものが外へあふれ出たあとは、その勢いで恋も恨みも源氏の口をついて出てきた。それ以上にも事を進ませる可能性はあったが、宮があまりにもあきれてお思いになる様子の見えるのも道理に思われたし、自身の心もけしからぬことであると思い返されもして源氏はただ歎息をしていた。艶な姿ももう宮のお目にはうとましいものにばかり見えた。柔らかにみじろぎをして少しずつあとへ引っ込んでお行きになるのを知って、",
+      "id": "GNJ-55.23",
+      "indonesian": "Tentu tidak ada jawaban sang Putri. Ia tampak menganggapnya tidak masuk akal. Setelah hal yang sekali ditahan meluap keluar, dengan dorongan itu cinta dan kekesalan pun keluar dari mulut Genji. Ada kemungkinan melangkah lebih jauh dari itu, tetapi karena terlihat sang Putri sangat terkejut dan itu terasa wajar, dan hatinya sendiri pun teringat bahwa ini hal yang tidak pantas, Genji hanya menghela napas. Sosok anggunnya pun kini hanya tampak menjengkelkan di mata sang Putri. Mengetahui ia bergerak lembut dan sedikit demi sedikit mundur ke belakang, Genji berkata,",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「そんなに私が不愉快なものに思われますか、高尚な貴女はそんなにしてお見せになるものではありませんよ。ではもうあんなお話はよしましょうね。これから私をお憎みになってはいけませんよ」",
+      "id": "GNJ-55.24",
+      "indonesian": "“Apakah saya terasa begitu tidak menyenangkan bagi Anda? Perempuan bangsawan yang luhur tidak memperlihatkan diri seperti itu. Baiklah, mari kita hentikan pembicaraan seperti tadi. Mulai sekarang jangan membenci saya.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "と言って源氏は立ち去った。しめやかな源氏の衣服の香の座敷に残っていることすらを宮は情けなくお思いになった。女房たちが出て来て格子などを閉めたあとで、",
+      "id": "GNJ-55.25",
+      "indonesian": "Sambil berkata demikian Genji pergi. Bahkan bau harum pakaian Genji yang lembap tertinggal di ruangan pun sang Putri anggap menyedihkan. Setelah para dayang keluar dan menutup kisi dan sebagainya, mereka berkata,",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「このお敷き物の移り香の結構ですこと、どうしてあの方はこんなにすべてのよいものを備えておいでになるのでしょう。柳の枝に桜を咲かせたというのはあの方ね。どんな前生をお持ちになる方でしょう」",
+      "id": "GNJ-55.26",
+      "indonesian": "“Betapa indahnya bau yang berpindah ke alas duduk ini; mengapa beliau dilengkapi semua hal baik seperti ini? Yang dikatakan membuat sakura mekar di ranting willow adalah beliau. Kehidupan sebelumnya seperti apa yang beliau miliki?”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "などと言い合っていた。",
+      "id": "GNJ-55.27",
+      "indonesian": "Demikian antara lain mereka saling berkata.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "西の対に帰った源氏はすぐにも寝室へはいらずに物思わしいふうで庭をながめながら、端の座敷にからだを横たえていた。燈籠を少し遠くへ掛けさせ、女房たちをそばに置いて話をさせなどしているのであった。思ってはならぬ人が恋しくなって、悲しみに胸のふさがるような癖がまだ自分には残っているのでないかと、源氏は自身のことながらも思われた。これはまったく似合わしからぬ恋である、おそろしい罪であることはこれ以上であるかもしれぬが若き日の過失は、思慮の足らないためと神仏もお許しになったのであろう、今もまたその罪を犯してはならないと、源氏はみずから思われてきたことによって、年が行けば分別ができるものであるとも悟った。",
+      "id": "GNJ-55.28",
+      "indonesian": "Genji yang kembali ke sayap barat tidak segera masuk kamar tidur, melainkan dengan sikap gelisah memandang taman sambil membaringkan tubuh di ruangan tepi. Ia menyuruh menggantung lentera sedikit jauh, menempatkan para dayang di sisinya dan menyuruh mereka berbicara. Apakah kebiasaan merindukan orang yang tidak boleh dipikirkan dan dada terasa sesak oleh kesedihan masih tersisa pada dirinya, Genji merasa demikian meski mengenai dirinya sendiri. Ini cinta yang sama sekali tidak pantas, dosa menakutkan mungkin lebih dari ini, tetapi kesalahan masa muda, karena kurang pertimbangan, tentu telah diampuni dewa dan Buddha; sekarang ia tidak boleh lagi melakukan dosa itu, demikian Genji berpikir sendiri, dan menyadari bahwa ketika usia bertambah orang menjadi dapat membedakan.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "王女御は身にしむ秋というものを理解したふうにお返辞をされたことすらお悔やみになった。恥ずかしく苦しくて、無気味で病気のようになっておいでになるのを、源氏は素知らぬふうで平生以上に親らしく世話などやいていた。",
+      "id": "GNJ-55.29",
+      "indonesian": "Onyogo bahkan menyesali telah menjawab seolah memahami musim gugur yang meresap ke tubuh. Ia merasa malu, sakit, menyeramkan, dan seperti sakit; Genji berpura-pura tidak tahu dan merawatnya dengan akrab melebihi biasanya.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "源氏は夫人に、",
+      "id": "GNJ-55.30",
+      "indonesian": "Genji berkata kepada sang nyonya,",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「女御の秋がよいとお言いになるのにも同情されるし、あなたの春が好きなことにも私は喜びを感じる。季節季節の草木だけででも気に入った享楽をあなたがたにさせたい。いろいろの仕事を多く持っていてはそんなことも望みどおりにはできないから、早く出家が遂げたいものの、あなたの寂しくなることが思われてそれも実現難になりますよ」",
+      "id": "GNJ-55.31",
+      "indonesian": "“Bahwa nyogo mengatakan musim gugur baik pun saya simpati, dan bahwa kamu menyukai musim semi pun saya merasa gembira. Hanya dengan rumput dan pohon setiap musim pun saya ingin membuat kalian menikmati kesenangan yang disukai. Jika memiliki banyak pekerjaan, hal seperti itu tidak dapat dilakukan sesuai harapan, sehingga saya ingin segera mewujudkan menjadi biksu, tetapi memikirkan kamu akan kesepian membuat itu pun sulit terwujud.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "などと語っていた。",
+      "id": "GNJ-55.32",
+      "indonesian": "Demikian antara lain ia bercerita.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "大井の山荘の人もどうしているかと絶えず源氏は思いやっているが、ますます窮屈な位置に押し上げられてしまった今では、通って行くことが困難にばかりなった。悲観的に人生を見るようになった明石を、源氏はそうした寂しい思いをするのも心がらである、自分の勧めに従って町へ出て来ればよいのであるが、他の夫人たちといっしょに住むのがいやだと思うような思い上がりすぎたところがあるからであると見ながらも、また哀れで、例の嵯峨の御堂の不断の念仏に託して山荘を訪ねた。住み馴れるにしたがってますます凄い気のする山荘に待つ恋人などというものは、この源氏ほどの深い愛情を持たない相手をも引きつける力があるであろうと思われる。ましてたまさかに逢えたことで、恨めしい因縁のさすがに浅くないことも思って歎く女はどう取り扱っていいかと、源氏は力限りの愛撫を試みて慰めるばかりであった。木の繁った中からさす篝の光が流れの蛍と同じように見える庭もおもしろかった。",
+      "id": "GNJ-55.33",
+      "indonesian": "Genji terus memikirkan bagaimana keadaan orang di vila gunung Oi, tetapi sekarang ketika ia semakin didorong ke kedudukan yang sempit, pergi menemuinya hanya menjadi sulit. Akashi yang memandang hidup secara pesimistis, Genji melihatnya sambil berpikir bahwa merasa sepi seperti itu pun karena watak hatinya; jika mengikuti anjurannya dan keluar ke kota tentu baik, tetapi karena ada sisi terlalu angkuh yang menganggap tidak mau tinggal bersama nyonya-nyonya lain, namun ia juga merasa iba dan mengunjungi vila gunung dengan dalih nenbutsu terus-menerus di Mido Saga seperti biasa. Kekasih yang menanti di vila gunung yang semakin terasa menyeramkan seiring terbiasa tinggal di sana, tampaknya memiliki kekuatan menarik bahkan lawan yang tidak memiliki cinta sedalam Genji ini. Apalagi karena dapat bertemu sesekali, memikirkan ikatan menyebalkan itu memang tidak dangkal dan mengeluh, sang perempuan entah bagaimana harus diperlakukan; Genji hanya mencoba membelai sekuat tenaga dan menghiburnya. Taman tempat cahaya api unggun yang bersinar dari tengah pepohonan lebat tampak sama seperti kunang-kunang di aliran pun menarik.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「過去に寂しい生活の経験をしていなかったら、私もこの山荘で逢うことが心細くばかり思われることだろう」",
+      "id": "GNJ-55.34",
+      "indonesian": "“Jika dahulu tidak mengalami kehidupan sepi, saya pun tentu hanya merasa cemas bertemu di vila gunung ini.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "と源氏が言うと、",
+      "id": "GNJ-55.35",
+      "indonesian": "Ketika Genji berkata demikian, Akashi berkata,",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「いさりせしかげ忘られぬ篝火は身のうき船や慕ひ来にけん",
+      "id": "GNJ-55.36",
+      "indonesian": "“Api unggun yang bayangannya ketika menangkap ikan tidak terlupakan, apakah ia datang merindukan perahu tubuhku yang melayang tak menentu?",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "あちらの景色によく似ております。不幸な者につきもののような灯影でございます」",
+      "id": "GNJ-55.37",
+      "indonesian": "Pemandangannya sangat mirip dengan tempat sana. Ini bayangan lampu seperti yang menyertai orang malang.”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "と明石が言った。",
+      "id": "GNJ-55.38",
+      "indonesian": "Demikian Akashi berkata.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "「浅からぬ下の思ひを知らねばやなほ篝火の影は騒げる",
+      "id": "GNJ-55.39",
+      "indonesian": "“Apakah karena tidak mengetahui perasaan mendalam yang tidak dangkal, bayangan api unggun masih berguncang?",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "だれが私の人生観を悲しいものにさせたのだろう」",
+      "id": "GNJ-55.40",
+      "indonesian": "Siapa yang membuat pandangan hidupku menjadi menyedihkan?”",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "と源氏のほうからも恨みを言った。少し閑暇のできたころであったから、御堂の仏勤めにも没頭することができて、二、三日源氏が山荘にとどまっていることで女は少し慰められたはずである。",
+      "id": "GNJ-55.41",
+      "indonesian": "Dari pihak Genji pun ia menyampaikan kekesalan. Karena itu masa ketika sedikit waktu luang muncul, ia dapat tenggelam dalam pengabdian Buddha di Mido, dan karena Genji tinggal di vila gunung dua atau tiga hari, sang perempuan tentu sedikit terhibur.",
+      "section": "19 Usugumo (19 薄雲)"
+    },
+    {
+      "english": "みづからはあるかなきかのあさがほと",
+      "id": "GNJ-55.42",
+      "indonesian": "Diriku sendiri ada atau tidak ada seperti bunga asagao,",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "言ひなす人の忘られぬかな （晶子）",
+      "id": "GNJ-55.43",
+      "indonesian": "orang yang mengatakannya demikian tidak dapat kulupakan. (Akiko)",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "斎院は父宮の喪のために職をお辞しになった。源氏は例のように古い恋も忘れることのできぬ癖で、始終手紙を送っているのであったが、斎院御在職時代に迷惑をされた噂の相手である人に、女王は打ち解けた返事をお書きになることもなかった。九月になって旧邸の桃園の宮へお移りになったのを聞いて、そこには御叔母の女五の宮が同居しておいでになったから、そのお見舞いに託して源氏は訪問して行った。故院がこの御同胞がたを懇切にお扱いになったことによって、今もそうした方々と源氏には親しい交際が残っているのである。同じ御殿の西と東に分かれて、老内親王と若い前斎院とは住んでおいでになった。式部卿の宮がお薨れになって何ほどの時がたっているのでもないが、もう宮のうちには荒れた色が漂っていて、しんみりとした空気があった。女五の宮が御対面あそばして源氏にいろいろなお話があった。老女らしい御様子で咳が多くお言葉に混じるのである。姉君ではあるが太政大臣の未亡人の宮はもっと若く、美しいところを今もお持ちになるが、これはまったく老人らしくて、女性に遠い気のするほどこちこちしたものごしでおありになるのも不思議である。",
+      "id": "GNJ-55.44",
+      "indonesian": "Saiin mengundurkan diri dari jabatan karena berkabung atas ayahnya. Genji, dengan kebiasaan seperti biasa tidak dapat melupakan cinta lama, terus mengirim surat, tetapi kepada orang yang pada masa Saiin menjabat menjadi lawan gosip yang merepotkan, sang ratu tidak pernah menulis balasan yang akrab. Mendengar pada bulan kesembilan ia pindah ke kediaman lama Istana Momozono, dan di sana bibinya, Putri Kelima, tinggal bersama, Genji berkunjung dengan dalih menjenguknya. Karena mendiang Kaisar memperlakukan saudara-saudara ini dengan ramah, sampai sekarang hubungan akrab seperti itu masih tersisa antara orang-orang tersebut dan Genji. Terbagi di barat dan timur istana yang sama, putri kekaisaran tua dan mantan Saiin muda tinggal. Belum banyak waktu berlalu sejak Pangeran Shikibukyo wafat, tetapi di dalam istana sudah melayang warna kehancuran dan ada suasana yang mendalam. Putri Kelima bertemu dan bercerita berbagai hal kepada Genji. Dengan sikap seperti perempuan tua, banyak batuk bercampur dalam kata-katanya. Meski kakaknya, putri janda Daijo Daijin, lebih muda dan masih memiliki sisi indah sekarang, orang ini benar-benar seperti orang tua dan gerak-geriknya kaku hingga terasa jauh dari perempuan, yang juga aneh.",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「院の陛下がお崩れになってからは、心細いものに私はなって、年のせいからも泣かれる日が多いところへ、またこの宮が私を置いて行っておしまいになったので、もうあるかないかに生きているにすぎない私を訪ねてくだすったことで、私は不幸だと思ったことももう忘れてしまいそうですよ」",
+      "id": "GNJ-55.45",
+      "indonesian": "“Sejak Kaisar mendiang wafat, saya menjadi orang yang cemas, dan ketika banyak hari menangis karena usia, putri ini pun meninggalkan saya dan pergi, sehingga bahwa Anda mengunjungi saya yang hanya hidup ada atau tidak ada, saya rasa saya akan melupakan bahwa saya pernah menganggap diri malang.”",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "と宮はお言いになった。ずいぶん老人めいておしまいになったと思いながらも源氏は畏まって申し上げた。",
+      "id": "GNJ-55.46",
+      "indonesian": "Demikian sang Putri berkata. Sambil berpikir ia telah menjadi sangat tua, Genji dengan hormat menyampaikan,",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「院がお崩れになりまして以来、すべてのことが同じこの世のことと思われませんような変わり方で、思いがけぬ所罰も受けまして、遠国に漂泊えておりましたが、たまたま帰京が許されることになりますと、また雑務に追われてばかりおりますようなことで、長い前からお伺いいたして故院のお話を承りもし、お聞きもいただきたいと存じながら果たしえませんことで悶々としておりました」",
+      "id": "GNJ-55.47",
+      "indonesian": "“Sejak Kaisar wafat, segala hal berubah seolah tidak terasa dunia yang sama ini, saya menerima hukuman tak terduga dan mengembara di negeri jauh, tetapi ketika kebetulan diizinkan kembali ke ibu kota, saya hanya dikejar urusan macam-macam, sehingga sejak lama saya ingin mengunjungi, mendengar cerita mendiang Kaisar dan juga didengarkan, tetapi tidak dapat mewujudkannya dan merasa gelisah.”",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「あなたの不幸だったころの世の中はまあどうだったろう。昔の御代もそうした時代も同じようにながめていねばならぬことで私は長生きがいやでしたが、またあなたがお栄えになる日を見ることができたために、私の考えはまた違ってきましたよ。あの中途で死んでいたらと思うのでね、長生きがよくなったのですよ」",
+      "id": "GNJ-55.48",
+      "indonesian": "“Bagaimana gerangan dunia ketika Anda malang dahulu. Masa pemerintahan dahulu dan masa seperti itu pun harus dipandang sama, sehingga saya benci hidup lama, tetapi karena dapat melihat hari Anda berjaya lagi, pikiran saya berubah. Saya berpikir jika mati di tengah itu, hidup lama menjadi baik.”",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "ぶるぶるとお声が震う。また続けて、",
+      "id": "GNJ-55.49",
+      "indonesian": "Suaranya bergetar gemetar. Lalu melanjutkan,",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「ますますきれいですね。子供でいらっしった時にはじめてあなたを見て、こんな人も生まれてくるものだろうかとびっくりしましたね。それからもお目にかかるたびにあなたのきれいなのに驚いてばかりいましたよ。今の陛下があなたによく似ていらっしゃるという話ですが、そのとおりには行かないでしょう、やはりいくぶん劣っていらっしゃるだろうと私は想像申し上げますよ」",
+      "id": "GNJ-55.50",
+      "indonesian": "“Semakin cantik, ya. Ketika pertama kali melihat Anda saat masih anak-anak, saya terkejut apakah orang seperti ini dapat lahir. Setelah itu pun setiap bertemu saya hanya terkejut oleh kecantikan Anda. Konon Kaisar sekarang sangat mirip Anda, tetapi tidak akan sampai seperti itu; saya membayangkan beliau tetap sedikit lebih rendah.”",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "長々と宮は語られるのであるが、面と向かって美貌をほめる人もないものであると源氏はおかしく思った。",
+      "id": "GNJ-55.51",
+      "indonesian": "Sang Putri bercerita panjang lebar, tetapi Genji menganggap lucu bahwa tidak ada orang yang memuji kecantikan secara berhadapan langsung.",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「さすらい人になっておりましたころから非常に私も衰えてしまいました。陛下の御美貌は古今無比とお見上げ申しております。あなた様の御想像は誤っておりますよ」",
+      "id": "GNJ-55.52",
+      "indonesian": "“Sejak menjadi pengembara, saya pun sangat menurun. Kecantikan Kaisar saya pandang tiada bandingnya sepanjang masa. Bayangan Anda keliru.”",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "と源氏は言った。",
+      "id": "GNJ-55.53",
+      "indonesian": "Demikian Genji berkata.",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「では時々陛下を拝んでおればいっそう長生きをする私になりますね。私は今日でもう人生のいやなことも皆忘れてしまいましたよ」",
+      "id": "GNJ-55.54",
+      "indonesian": "“Kalau begitu, jika sesekali memandang Kaisar, saya akan menjadi orang yang hidup lebih lama lagi. Hari ini saya sudah melupakan semua hal menyebalkan dalam hidup.”",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "こんなお話のあとでも五の宮はお泣きになるのである。",
+      "id": "GNJ-55.55",
+      "indonesian": "Bahkan setelah pembicaraan seperti ini, Putri Kelima menangis.",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「お姉様の三の宮がおうらやましい。あなたのお子さんを孫にしておられる御縁で始終あなたにお逢いしておられるのだからね。ここのお亡くなりになった宮様もその思召しだけがあって、実現できなかったことで歎息をあそばしたことがよくあるのです」",
+      "id": "GNJ-55.56",
+      "indonesian": "“Saya iri kepada kakak saya Putri Ketiga. Karena hubungan menjadikan anak Anda cucu, beliau selalu dapat bertemu Anda. Putri yang wafat di sini pun hanya memiliki keinginan itu dan sering menghela napas karena tidak dapat terwujud.”",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "というお話だけには源氏も耳のとまる気がした。",
+      "id": "GNJ-55.57",
+      "indonesian": "Hanya pembicaraan ini membuat telinga Genji terasa berhenti.",
+      "section": "20 Asagao (20 朝顔)"
+    },
+    {
+      "english": "「そうなっておりましたら私はすばらしい幸福な人間だったでしょう。宮様がたは私に御愛情が足りなかったとより思われません」",
+      "id": "GNJ-55.58",
+      "indonesian": "“Jika menjadi demikian, saya tentu manusia yang sangat bahagia. Saya hanya merasa para Putri kurang memiliki cinta kepada saya.”",
+      "section": "20 Asagao (20 朝顔)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-55.01",
+    "last_paragraph_id": "GNJ-55.58",
+    "paragraph_count": 58,
+    "sections": [
+      "19 Usugumo (19 薄雲)",
+      "20 Asagao (20 朝顔)"
+    ]
+  },
+  "reflection_questions": [
+    "Mengapa pengakuan Genji kepada Akikonomu melanggar peran ayah angkat yang ia klaim sendiri?",
+    "Bagaimana komentar narator tentang kebiasaan merepotkan mengubah penilaian kita terhadap duka Genji?",
+    "Apa yang diungkapkan Putri Kelima tentang masa lalu Genji dan Asagao?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-55",
+  "sort_order": 55,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Memahami ketidaksimetrisan pengetahuan tentang rahasia Reizei antara Kaisar, Genji, dan Omyobu.",
+      "Menilai godaan kepada Akikonomu dari peran ayah angkat dan kedudukan nyogo yang dilanggar Genji.",
+      "Melihat pola Genji mengubah duka atas Fujitsubo dan Rokujo menjadi keinginan baru.",
+      "Membaca perdebatan musim semi dan musim gugur sebagai jalan masuk pengakuan yang tidak pantas.",
+      "Mengamati Akashi yang tetap menanti di Oi meski Genji semakin sulit mengunjunginya.",
+      "Mengenali pembukaan Asagao melalui berkabung, kepindahan ke Momozono, dan kenangan perkawinan yang gagal.",
+      "Melatih kepekaan terhadap komentar narator yang menilai kebiasaan Genji secara ironis."
+    ],
+    "global_meaning": "Unit ini dimulai setelah Genji menolak menjadi Daijo Daijin dan Pangeran Kekaisaran, hanya menerima kenaikan pangkat dan izin kereta sapi melewati gerbang terlarang. Ia curiga siapa yang menyampaikan rahasia kelahiran Reizei dan bertanya kepada Omyobu, yang menyangkal serta menceritakan kegelisahan Fujitsubo antara takut rahasia diketahui dan takut Reizei menerima teguran Buddha jika tidak diberitahu. Kemudian Akikonomu, nyogo mantan Saigu, keluar ke Nijo no In dan dirawat Genji sebagai ayah angkat. Dalam hujan musim gugur Genji mengunjunginya, mengenang ibunya Rokujo, mengaku ada dua ketulusan yang tidak dipahami sampai akhir, dan meminta Akikonomu melindungi anak-anaknya kelak. Pembicaraan musim semi dan musim gugur berubah menjadi pengakuan cinta yang melampaui batas; Akikonomu terkejut, mundur, dan Genji meminta tidak dibenci lalu pergi. Ia menyadari cinta itu tidak pantas dan dosa masa muda tidak boleh diulang, sedangkan Akikonomu menyesal menjawab tentang musim gugur dan merasa seperti sakit. Genji kemudian bercerita kepada Murasaki tentang taman musim, keinginan menjadi biksu, dan mengunjungi Akashi di Oi dengan dalih nenbutsu, bertukar sajak api unggun. Bab Asagao dibuka tanka Akiko, lalu Saiin Asagao mengundurkan diri karena berkabung dan pindah ke Momozono. Genji berkunjung dengan dalih menjenguk Putri Kelima, yang memuji kecantikannya, membandingkan Reizei, dan menyebut keinginan mendiang ayah Asagao menikahkannya dengan Genji. Perhatikan juga cara musim dan taman dipakai Genji untuk mendekati perempuan yang seharusnya ia lindungi. Pertanyaan musim semi atau musim gugur tampak seperti percakapan keindahan, tetapi jawaban Akikonomu tentang petang musim gugur dan ingatan ibunya segera diubah Genji menjadi sajak ajakan rahasia. Di Oi, api unggun dan kunang-kunang memberi bahasa bagi Akashi untuk menyebut dirinya perahu melayang dan orang malang, sedangkan Genji membalas dengan kekesalan tentang perasaannya yang tidak diketahui. Kedua adegan menunjukkan sajak dapat membuka perasaan, tetapi juga dapat dipakai menekan pihak yang lebih lemah. Kunjungan ke Momozono kemudian memperlihatkan istana yang menua, Putri Kelima yang memuji kecantikan, dan kenangan perkawinan Asagao yang gagal. Rangkaian ini menyiapkan pengejaran lama yang hidup kembali justru ketika Genji mengaku ingin santai dan menjadi biksu.",
+    "misconceptions": "Kesalahpahaman yang perlu dihindari ialah menganggap adegan Akikonomu sekadar puisi musim yang romantis. Teks menegaskan Genji ayah angkat, Akikonomu nyogo Kaisar, ia terkejut dan mundur, lalu merasa malu seperti sakit. Sebaliknya, Genji tidak melangkah lebih jauh dan mengakui dosanya, sehingga penilaian harus berlapis. Kunjungan ke Asagao juga bukan awal bersih; ia membawa gosip lama dan keinginan perkawinan ayahnya.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "秘密奏上をだれがしたかと怪しく思った",
+        "explanation": "Genji curiga siapa yang menyampaikan rahasia kepada Kaisar. Frasa ini menunjukkan ia menyadari perubahan sikap Reizei bukan sekadar penghormatan, melainkan akibat pengetahuan baru. Ia bertanya kepada Omyobu karena perempuan itu saksi lama. Ketegangan unit lahir dari ketidaksimetrisan pengetahuan: Reizei dan pembaca tahu rahasia telah terungkap, sedangkan Genji hanya dapat menebak dan merasa bersalah kepada Fujitsubo.",
+        "heading": "Genji curiga siapa yang menyampaikan rahasia kepada Kaisar."
+      },
+      {
+        "arabic_phrase": "万事を養父の心で世話をしている",
+        "explanation": "Genji merawat Akikonomu dengan hati ayah angkat. Penegasan ini penting sebelum godaan terjadi, karena hubungan mereka dibangun atas perlindungan setelah kematian Rokujo dan dukungan kedudukan nyogo. Ketika Genji kemudian menyatakan cinta, ia melanggar peran pelindung yang ia klaim sendiri. Pembaca harus membaca adegan ini kritis sebagai penyalahgunaan kedekatan dan kuasa, bukan rayuan romantis biasa.",
+        "heading": "Genji merawat Akikonomu dengan hati ayah angkat."
+      },
+      {
+        "arabic_phrase": "困った癖である",
+        "explanation": "Narator menyebut debaran Genji terhadap Akikonomu sebagai kebiasaan yang merepotkan. Komentar singkat ini menilai pola lama Genji yang tidak dapat melupakan perempuan dan mengubah duka menjadi keinginan. Ia baru saja berduka untuk Fujitsubo dan mengenang Rokujo, tetapi pesona anak Rokujo membangkitkan kebiasaan itu. Frasa ini membantu pembaca tidak menerima pengakuan Genji sebagai ketulusan murni tanpa kritik.",
+        "heading": "Narator menyebut debaran Genji terhadap Akikonomu sebagai kebiasaan yang merepotkan."
+      },
+      {
+        "arabic_phrase": "君もさは哀れをかはせ人知れず",
+        "explanation": "Sajak Genji meminta Akikonomu bertukar kesedihan tanpa diketahui orang, dengan angin petang musim gugur meresap ke tubuhnya. Bahasa sajak yang indah menyembunyikan ajakan rahasia yang melampaui batas ayah angkat dan nyogo Kaisar. Akikonomu tidak menjawab dan menganggapnya tidak masuk akal, sehingga keindahan puisi tidak menghapus ketidaknyamanan serta ketimpangan kuasa dalam adegan tersebut.",
+        "heading": "Sajak Genji meminta Akikonomu bertukar kesedihan tanpa diketahui orang, dengan angin petang musim gugur…"
+      },
+      {
+        "arabic_phrase": "これはまったく似合わしからぬ恋である",
+        "explanation": "Genji sendiri mengakui ini cinta yang sama sekali tidak pantas dan dosa yang menakutkan. Ia membedakan kesalahan masa muda yang mungkin diampuni karena kurang pertimbangan dengan pengulangan sekarang setelah usia bertambah. Pengakuan ini menunjukkan kesadaran moralnya, tetapi juga pola Genji yang memahami batas setelah melanggarnya dengan kata-kata. Akikonomu tetap menanggung rasa malu dan sakit akibat pengakuan itu.",
+        "heading": "Genji sendiri mengakui ini cinta yang sama sekali tidak pantas dan dosa yang menakutkan."
+      },
+      {
+        "arabic_phrase": "あるかないかに生きているにすぎない私",
+        "explanation": "Putri Kelima menggambarkan dirinya hanya hidup ada atau tidak ada setelah kematian Kaisar dan Pangeran Shikibukyo. Frasa ini memberi nada Asagao: orang tua yang tersisa, istana yang mulai rusak, dan kunjungan Genji yang menghidupkan kembali kenangan. Pujian kecantikan dan cerita perkawinan yang gagal terwujud menunjukkan masa lalu terus menentukan hubungan Genji dengan Asagao.",
+        "heading": "Putri Kelima menggambarkan dirinya hanya hidup ada atau tidak ada setelah kematian Kaisar dan Pangeran…"
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Haruo Shirane, The Bridge of Dreams: A Poetics of The Tale of Genji (1987).",
+      "Donald Keene, Seeds in the Heart (1993)."
+    ],
+    "youth_application": [
+      "Pembaca muda perlu mengenali bahwa orang yang berperan sebagai pelindung, guru, atau figur ayah tidak boleh memakai kedekatan itu untuk rayuan rahasia. Jika pengakuan membuat pihak yang lebih lemah terkejut, mundur, malu, atau merasa sakit, itu tanda batas dilanggar, bukan bukti cinta besar. Unit ini juga mengajarkan meminta maaf tidak cukup jika pola yang sama terus diulang; perubahan harus terlihat dalam perilaku dan penghormatan terhadap penolakan."
+    ]
+  },
+  "title_id": "Unit 55 — Usugumo dan Asagao: Godaan kepada Akikonomu dan Kunjungan ke Momozono",
+  "title_original": "Genji Monogatari — Unit 55",
+  "toc_label": "Unit 55 — Usugumo dan Asagao: Godaan kepada Akikonomu dan Kunjungan ke Momozono",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan baru dari Jepang modern Yosano Akiko (Aozora Bunko), bukan dari Jepang klasik dan bukan dari Waley, Seidensticker, atau Tyler. Nama ditulis tanpa makron sesuai SPEC. Tanka kepala Asagao adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Kolasi cetakan fisik belum dilakukan;"
+  ]
+}

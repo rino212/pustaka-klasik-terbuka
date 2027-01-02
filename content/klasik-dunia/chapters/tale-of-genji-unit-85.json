@@ -1,0 +1,591 @@
+{
+  "author_name": "Murasaki Shikibu",
+  "book_id": "tale-of-genji",
+  "book_slug": "tale-of-genji",
+  "collection": "Klasik Dunia",
+  "colophon": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "division_note": "Unit 85 — Fuji no Uraba: Perjamuan Wisteria dan Perkawinan Yugiri: 75 blok Jepang Yosano/Indonesia sejajar 1:1 (GNJ-85.01–GNJ-85.75); pembagian 187 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang.",
+  "done_key": "pkt-tale-of-genji-unit-85-done",
+  "glossary": [
+    {
+      "definition": "Bunga ungu menjalar yang mekar akhir musim semi; lambang bab ini.",
+      "term": "wisteria"
+    },
+    {
+      "definition": "Lagu istana kuno yang dinyanyikan Ben no Shosho dalam perjamuan.",
+      "term": "saibara"
+    },
+    {
+      "definition": "Saibara tentang pagar alang-alang yang liriknya disinggung Yugiri dan Kumoinokari.",
+      "term": "Ashigaki"
+    },
+    {
+      "definition": "Kuil di utara ibu kota tempat Murasaki berdoa untuk putri Akashi.",
+      "term": "Kamigamo"
+    },
+    {
+      "definition": "Festival Kamo tempat kereta Miyasudokoro Rokujo dahulu didorong rusak.",
+      "term": "festival Aoi"
+    },
+    {
+      "definition": "Ibu Chugu, perempuan bangsawan yang direndahkan dan menjadi roh pendendam.",
+      "term": "Miyasudokoro Rokujo"
+    }
+  ],
+  "id": "tale-of-genji-unit-85",
+  "id_number": 85,
+  "intro": "Unit ini melanjutkan Bab 33 Fuji no Uraba dari terjemahan Jepang modern Yosano Akiko, bukan langsung dari Jepang klasik dan bukan dari Waley. Naidaijin meminta maaf kepada Yugiri, mengundangnya ke perjamuan wisteria, dan akhirnya mengizinkan perkawinan dengan Kumoinokari; Genji menasihati putranya, lalu persiapan masuk istana putri Akashi dan kunjungan festival mengingatkan Genji pada Miyasudokoro Rokujo. Hubungan istana Heian, poligami dan selir, paksaan serta ketimpangan kuasa seksual, anak yang diambil dan dibesarkan untuk dinikahi, hubungan Genji-Fujitsubo, kematian dan duka dibaca kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan; pandangan tentang karma, roh pendendam, dan status kelahiran adalah pandangan tokoh dan zamannya.",
+  "kicker_label": "Unit 85 — Fuji no Uraba: Perjamuan Wisteria dan Perkawinan Yugiri",
+  "lessons_for_youth": [],
+  "meta_description": "Hikayat Genji Murasaki Shikibu — Unit 85 — Fuji no Uraba: Perjamuan Wisteria dan Perkawinan Yugiri. Terjemahan Indonesia baru dari Jepang modern Yosano Akiko dengan syarah mendalam; teks tamat cakupan Unit 1–187, belum tamat mutu.",
+  "mode_key": "pkt-tale-of-genji-mode",
+  "nav_label": "Unit 85 — Fuji no Uraba: Perjamuan Wisteria dan Perkawinan Yugiri",
+  "number": 85,
+  "original_language": {
+    "code": "ja",
+    "label": "Teks Jepang"
+  },
+  "page_slug": "tale-of-genji-unit-85",
+  "paragraphs": [
+    {
+      "english": "などと退散して行く人たちの言い合っている声も聞きながらなお庭のほうばかりがながめられた。好機会であるとも大臣は思ったのか、源中将の袖を引き寄せて、",
+      "id": "GNJ-85.01",
+      "indonesian": "dan sebagainya, sambil mendengar suara orang-orang yang bubar saling berkata, taman saja terus dipandang. Apakah Menteri menganggap ini kesempatan baik, ia menarik lengan Gen Chujo mendekat dan berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「どうしてあなたはそんなに私を憎んでいるのですか。今日の御法会の仏様の縁故で私の罪はもう許してくれたまえ。老人になってどんなに肉身が恋しいかしれない私に、あまり厳罰をあなたが加え過ぎるのも恨めしいことです」",
+      "id": "GNJ-85.02",
+      "indonesian": "\"Mengapa Anda begitu membenci saya? Oleh hubungan Buddha upacara hari ini, maafkanlah dosa saya sekarang. Kepada saya yang menjadi tua dan tidak tahu betapa merindukan kerabat, Anda memberi hukuman terlalu keras pun adalah hal yang kesal.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "などと言うと、中将は畏まって、",
+      "id": "GNJ-85.03",
+      "indonesian": "dan sebagainya ketika dikatakan, Chujo dengan hormat berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「お亡れになりました方の御遺志も、あなたを御信頼申して、庇護されてまいるようにということであったように心得ておりましたが、私をお許しくださいません御様子を拝見するものですから御遠慮しておりました」",
+      "id": "GNJ-85.04",
+      "indonesian": "\"Saya memahami wasiat orang yang wafat pun adalah agar mempercayai dan melindungi Anda, tetapi karena melihat wujud Anda tidak memaafkan saya, saya menahan diri.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言っていた。天侯が悪くなって雨風の中をこの人たちはそれぞれ急ぎ立てられるように家へ帰った。宰相中将は大臣がどうして平生と違った言葉を自分にかけたのであろうと、無関心でいる時のない恋人の家のことであるから、何でもないことも耳にとまって、いろいろな想像を描いていた。",
+      "id": "GNJ-85.05",
+      "indonesian": "demikian ia berkata. Cuaca memburuk dan dalam hujan angin orang-orang ini masing-masing pulang ke rumah seolah didesak. Saisho no Chujo memikirkan mengapa Menteri mengucapkan kata berbeda dari biasanya kepada dirinya; karena urusan rumah kekasih yang tidak ada waktu acuh, hal bukan apa-apa pun berhenti di telinga dan ia melukis berbagai bayangan.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "長い年月の間純情をもって雲井の雁を思っていた宰相中将の心が通じたのか、内大臣は昔のその人とは思われないほど謙遜な娘の親の心になって宰相中将を招くのにわざとらしくない機会を、しかも最もふさわしいような機会のあるのを願っていたが、四月の初めに庭の藤の花が美しく咲いて、すぐれた紫の花房のなびき合うながめを、もてはやしもせずに過ごしてしまうのが残念になって、音楽の遊びを家でした時に、藤の花が夕方になっていっそう鮮明に美しく見えるからといって、長男の頭中将を使いにして源中将を迎えにやった。",
+      "id": "GNJ-85.06",
+      "indonesian": "Apakah hati Saisho no Chujo yang selama tahun panjang dengan cinta murni memikirkan Kumoinokari tersampaikan, Naidaijin menjadi hati orang tua putri yang rendah hati sampai tidak terasa orang dahulu itu, dan mengharapkan ada kesempatan mengundang Saisho no Chujo yang tidak dibuat-buat, lagi pula paling sesuai; pada awal bulan keempat bunga wisteria taman mekar indah, dan menjadi sayang melewatkan pemandangan tandan bunga ungu unggul saling melengkung tanpa memujanya, ketika mengadakan permainan musik di rumah, dengan alasan bunga wisteria menjelang sore terlihat makin jelas indah, ia menjadikan putra sulung To no Chujo utusan dan mengirim menjemput Gen Chujo.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「極楽寺の花蔭ではお話もゆっくりとする間のありませんでしたことが遺憾でなりませんでした。それでもしお閑暇があるようでしたらおいでくださいませんか」",
+      "id": "GNJ-85.07",
+      "indonesian": "\"Di bawah naungan bunga Gokurakuji tidak ada waktu berbicara santai, itu sangat saya sesalkan. Karena itu jika ada waktu lengang, maukah Anda datang?\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "というのが大臣の伝えさせた言葉である。手紙には、",
+      "id": "GNJ-85.08",
+      "indonesian": "itulah kata yang disampaikan Menteri. Pada surat tertulis,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "わが宿の藤の色濃き黄昏にたづねやはこぬ春の名残を",
+      "id": "GNJ-85.09",
+      "indonesian": "Pada senja warna wisteria rumahku pekat, akankah kau datang mengunjungi sisa musim semi?",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "とあった。歌われてあるとおりにすぐれた藤の花の枝にそれは付けてあった。使いを受けた中将は心のときめくのを覚えた。そして恐縮の意を返事した。",
+      "id": "GNJ-85.10",
+      "indonesian": "demikian bunyinya. Seperti disajakkan, surat dilekatkan pada ranting bunga wisteria unggul. Chujo yang menerima utusan merasakan hati berdebar. Lalu ia membalas maksud sungkan.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "なかなかに折りやまどはん藤の花たそがれ時のたどたどしくば",
+      "id": "GNJ-85.11",
+      "indonesian": "Sebaliknya akankah tersesat memetik bunga wisteria, jika pada waktu senja ragu-ragu?",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "というのである。",
+      "id": "GNJ-85.12",
+      "indonesian": "demikian bunyinya.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「気おくれがして歌になりませんよ。直してください」",
+      "id": "GNJ-85.13",
+      "indonesian": "\"Saya minder dan tidak menjadi sajak. Perbaikilah.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と宰相中将は従兄に言った。",
+      "id": "GNJ-85.14",
+      "indonesian": "Saisho no Chujo berkata kepada sepupunya.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「お供して行きましょう」",
+      "id": "GNJ-85.15",
+      "indonesian": "\"Saya akan mengantar pergi.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「窮屈な随身はいやですよ」",
+      "id": "GNJ-85.16",
+      "indonesian": "\"Pengiring yang kaku tidak saya suka.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言って、源中将は従兄を帰した。中将は父の源氏の居間へ行って、頭中将が使いに来たことを言って内大臣の歌を見せた。",
+      "id": "GNJ-85.17",
+      "indonesian": "berkata demikian, Gen Chujo memulangkan sepupunya. Chujo pergi ke ruang ayahnya Genji, mengatakan To no Chujo datang sebagai utusan dan memperlihatkan sajak Naidaijin.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「ほかの意味があってお招きになるのかもしれない。そんなふうな態度に出てくればおもしろくなかった旧恨というものも消されるだろう。どうだね」",
+      "id": "GNJ-85.18",
+      "indonesian": "\"Barangkali ada maksud lain beliau mengundang. Jika keluar dengan sikap seperti itu, dendam lama yang tidak menyenangkan pun akan terhapus. Bagaimana?\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と源氏は言った。婿の親として源氏はこんなに自尊心が強かった。",
+      "id": "GNJ-85.19",
+      "indonesian": "demikian Genji berkata. Sebagai orang tua menantu, Genji sekuat ini harga dirinya.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「そんな意味でもないでしょう。対の前の藤が例年よりもみごとに咲いていますからこのごろの閑暇なころに音楽の合奏でもしようとされるのでしょう」",
+      "id": "GNJ-85.20",
+      "indonesian": "\"Barangkali bukan maksud seperti itu. Wisteria di depan bangunan lebih megah mekar daripada tahun biasa, sehingga pada masa lengang akhir-akhir ini beliau hendak mengadakan konser musik.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と宰相中将は父に言うのであった。",
+      "id": "GNJ-85.21",
+      "indonesian": "demikian Saisho no Chujo berkata kepada ayah.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「特使がつかわされたのだから早く行くがよい」",
+      "id": "GNJ-85.22",
+      "indonesian": "\"Karena utusan khusus dikirim, pergilah segera.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と源氏は許した。中将はああは言っていても、心のうちは期待されることと、一種の不安とが一つになって苦しかった。",
+      "id": "GNJ-85.23",
+      "indonesian": "demikian Genji mengizinkan. Chujo sekalipun berkata begitu, dalam hati hal yang diharapkan dan semacam kecemasan menjadi satu dan menyakitkan.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「その直衣の色はあまり濃くて安っぽいよ。非参議級とかまだそれにならない若い人などに二藍というものは似合うものだよ。きれいにして行くがよい」",
+      "id": "GNJ-85.24",
+      "indonesian": "\"Warna noshi itu terlalu pekat dan murahan. Untuk orang kelas non-sangi atau pemuda yang belum menjadi itu, futaai cocok. Pergilah dengan cantik.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と源氏は自身用に作らせてあったよい直衣に、その下へ着る小袖類もつけて中将の供をして来ていた侍童に持たせてやった。中将は自身の居間のほうで念の入った化粧をしてから黄昏時も過ぎて、待つほうで気のもまれる時刻に内大臣家へ行った。公達が中将をはじめとして七、八人出て来て宰相中将を座に招じた。皆きれいな公子たちであるが、その中にも源中将は最もすぐれた美貌を持っていた。気高い貴人らしいところがことに目にたった。内大臣は若い甥のために座敷の中の差図などをこまごまとしていた。大臣は夫人や若い女房などに、",
+      "id": "GNJ-85.25",
+      "indonesian": "demikian Genji menyuruh pelayan anak yang mengantar Chujo membawa noshi baik yang dibuat untuk dirinya, disertai kosode dan sebagainya yang dipakai di bawahnya. Chujo di ruangnya sendiri berdandan teliti, lalu senja pun lewat, pada waktu pihak menunggu cemas, pergi ke rumah Naidaijin. Para bangsawan mulai dari Chujo tujuh delapan orang keluar dan mengundang Saisho no Chujo ke tempat duduk. Semua pangeran cantik, tetapi di antaranya Gen Chujo memiliki kecantikan paling unggul. Bagian mulia seperti bangsawan terutama menonjol di mata. Naidaijin untuk keponakan muda mengatur rinci di dalam ruang tamu. Menteri kepada istri dan dayang muda berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「のぞいてごらん。ますますきれいになった人だよ。とりなしが静かで、堂々として鮮明な美しさは源氏の大臣以上だろう。お父様のほうはただただ艶で、愛嬌があって、見ている者のほうも自然に笑顔が作られるようで、人生の苦というようなものを忘れ去ることのできる力があった。公務を執ることなどはそうまじめにできなかったものだ。しかもこれが道理だと思われたものだ。この人のほうは学問が十分にできているし、性質がしっかりとしていてりっぱな官吏だと世間から認められているらしいよ」",
+      "id": "GNJ-85.26",
+      "indonesian": "\"Intip lihatlah. Orang yang makin cantik. Perlakuan tenang, keindahan gagah dan jelas barangkali melebihi Menteri Genji. Pihak ayahnya hanya memikat, ada pesona, dan orang yang melihat pun secara alami dibuat tersenyum, memiliki kekuatan melupakan hal seperti penderitaan hidup. Melaksanakan tugas publik dan sebagainya tidak dapat begitu serius. Lagi pula ini dianggap masuk akal. Orang ini belajar cukup, sifatnya kokoh, dan tampaknya diakui masyarakat sebagai pejabat agung.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "などと言っていたが、身なりを正しく直して宰相中将に面会した。まじめな話は挨拶に続いて少ししただけであとは藤の宴に移った。",
+      "id": "GNJ-85.27",
+      "indonesian": "dan sebagainya ia berkata, lalu membetulkan penampilan dengan benar dan bertemu Saisho no Chujo. Pembicaraan serius hanya sedikit menyusul salam, sesudah itu berpindah ke perjamuan wisteria.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「春の花というものは、どの花だって咲いた最初に目ざましい気のしないものはないが、長くは人を楽しませずにどんどんと散ってしまうのが恨めしい気のするころに、藤の花だけが一歩遅れて、夏にまたがって咲くという点でいいものだと心が惹かれて、私はこの花を愛するのですよ。色だって人の深い愛情を象徴しているようでいいものだから」",
+      "id": "GNJ-85.28",
+      "indonesian": "\"Bunga musim semi, bunga apa pun pada awal mekar tidak ada yang tidak terasa mencolok, tetapi pada masa terasa kesal karena tidak lama menyenangkan orang dan terus gugur, hanya bunga wisteria terlambat selangkah dan mekar melintasi musim panas, dalam hal itu baik dan hati tertarik, saya mencintai bunga ini. Warnanya pun seperti melambangkan cinta dalam manusia dan baik.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言って微笑している大臣の顔も品がよくてきれいであった。月が出ても藤の色を明らかに見せるほどの明りは持たないのであるが、ともかくも藤を愛する宴として酒杯が取りかわされ、音楽の遊びをした。しばらくして大臣は酔った振りになって宰相中将に酒をしいようとした。源中将は酔いつぶされまいとして、それを辞し続けていた。",
+      "id": "GNJ-85.29",
+      "indonesian": "berkata demikian, wajah Menteri yang tersenyum pun berkelas dan cantik. Sekalipun bulan keluar, tidak memiliki cahaya cukup memperlihatkan warna wisteria dengan jelas, tetapi bagaimanapun sebagai perjamuan mencintai wisteria cawan sake dipertukarkan dan permainan musik dilakukan. Sesudah sebentar Menteri berpura-pura mabuk dan hendak memaksa sake kepada Saisho no Chujo. Gen Chujo agar tidak dibuat mabuk tumbang terus menolaknya.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「あなたは末世に過ぎた学才のある人物でいながら、年のいった者を憐んでくれないのは恨めしい。書物にもあるでしょう、家の礼というものが。甥は伯父を愛して敬うべきものですよ。孔子の教えには最もよく通じていられるはずなのだが、私を悩まし抜かれたとそう恨みが言いたい」",
+      "id": "GNJ-85.30",
+      "indonesian": "\"Anda orang berbakat belajar melebihi zaman akhir, tetapi tidak mengasihani orang tua adalah kesal. Di buku pun ada, etiket keluarga. Keponakan harus mencintai dan menghormati paman. Anda tentu paling memahami ajaran Konfusius, tetapi saya ingin mengatakan kesal telah disiksa Anda.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "などと言って、それは酒に酔って感傷的になっているのか源中将を少しばかり困らせた。",
+      "id": "GNJ-85.31",
+      "indonesian": "dan sebagainya ia berkata; apakah mabuk sake dan menjadi sentimental, ia sedikit menyusahkan Gen Chujo.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「伯父様を決して粗略には思っておりません。御恩のあるお祖父様の代わりと思いますだけでも、私の一身を伯父様の犠牲にしてもいいと信じているのですが、どんなことがお気に入らなかったのでしょう。もともと頭がよくないのでございますから、自身でも気づかずに失礼をしていたのでございましょう」",
+      "id": "GNJ-85.32",
+      "indonesian": "\"Saya sama sekali tidak menganggap Paman kasar. Hanya memikirkan sebagai pengganti Kakek yang berbudi pun, saya percaya boleh mengorbankan diri saya untuk Paman, tetapi hal apa yang tidak berkenan? Karena pada dasarnya kepala saya tidak baik, tanpa sadar sendiri saya melakukan kelancangan.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "とうやうやしく源中将は言うのであった。よいころを見て大臣は機嫌よくはしゃぎ出して「藤のうら葉の」（春日さす藤のうら葉のうちとけて君し思はばわれも頼まん）と歌った。命ぜられて頭中将が色の濃い、ことに房の長い藤を折って来て源中将の杯の台に置き添えた。源中将は杯を取ったが、酒の注がれる迷惑を顔に現わしている時、大臣は、",
+      "id": "GNJ-85.33",
+      "indonesian": "dengan hormat Gen Chujo berkata. Melihat waktu baik, Menteri dengan suasana hati baik mulai bergembira dan menyanyikan 'Daun belakang wisteria' (daun belakang wisteria yang disinari matahari musim semi, terbuka; jika kau memikirkanku, aku pun akan mengandalkan). Diperintah, To no Chujo memetik wisteria warna pekat, terutama tandan panjang, datang dan meletakkan menyertai alas cawan Gen Chujo. Gen Chujo mengambil cawan, tetapi ketika memperlihatkan di wajah kesulitan sake dituang, Menteri menyanyi,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "紫にかごとはかけん藤の花まつより過ぎてうれたけれども",
+      "id": "GNJ-85.34",
+      "indonesian": "Pada ungu akan kugantungkan keluhan, bunga wisteria, meski kesal karena lewat dari menunggu.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と歌った。杯を持ちながら頭を下げて謝意を表した源中将はよい形であった。",
+      "id": "GNJ-85.35",
+      "indonesian": "Gen Chujo yang sambil memegang cawan menundukkan kepala dan memperlihatkan terima kasih adalah bentuk baik.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "いく返り露けき春をすぐしきて花の紐とく折に逢ふらん",
+      "id": "GNJ-85.36",
+      "indonesian": "Berapa kali melewati musim semi berembun, akankah bertemu saat tali bunga terurai?",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と歌った源中将は杯を頭中将にさした。",
+      "id": "GNJ-85.37",
+      "indonesian": "Gen Chujo yang menyanyi demikian menyodorkan cawan kepada To no Chujo.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "たをやめの袖にまがへる藤の花見る人からや色もまさらん",
+      "id": "GNJ-85.38",
+      "indonesian": "Bunga wisteria yang menyerupai lengan perempuan lembut, dari orang yang melihatkah warnanya bertambah?",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "頭中将の歌である。二男以下にもその型で杯がまわされ「みさかな」の歌がそれぞれ出たわけであるが、酔っている人たちの作ったものであったから、以上の三首よりよいというものもなかった。七日の夕月夜の中に池がほの白く浮かんで見えた。大臣の言葉のように、春の花が皆散ったあとで若葉もありなしの木の梢の寂しいこのごろに、横が長く出た松の、たいして大木でないのへ咲きかかった藤の花は非常に美しかった。例の美音の弁の少将がなつかしい声で催馬楽の「葦垣」を歌うのであった。",
+      "id": "GNJ-85.39",
+      "indonesian": "Sajak To no Chujo. Kepada putra kedua dan seterusnya pun cawan diputar dengan pola itu dan sajak 'misakana' masing-masing keluar, tetapi karena buatan orang mabuk, tidak ada yang lebih baik dari tiga sajak di atas. Dalam malam bulan sore tanggal tujuh, kolam terlihat mengambang putih samar. Seperti kata Menteri, sesudah bunga musim semi semua gugur, pada masa sepi ujung pohon yang daun mudanya ada tidak ada akhir-akhir ini, bunga wisteria yang mekar menjalar pada pinus yang cabang menyamping panjang keluar, bukan pohon sangat besar, sangat indah. Ben no Shosho bersuara indah yang biasa menyanyikan saibara 'Ashigaki' dengan suara akrab.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「すばらしいね」",
+      "id": "GNJ-85.40",
+      "indonesian": "\"Luar biasa ya.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と大臣は戯談を言って、「年経にけるこの家の」と上手に声を添えた。おもしろい夕月夜の藤の宴に宰相中将の憂愁は余す所なく解消された。夜がふけてから源中将は酔いに悩むふうを作って、",
+      "id": "GNJ-85.41",
+      "indonesian": "Menteri bergurau dan dengan pandai menambahkan suara 'rumah ini yang bertahun-tahun'. Dalam perjamuan wisteria malam bulan sore yang menarik, kesedihan Saisho no Chujo terhapus tanpa sisa. Sesudah malam larut, Gen Chujo membuat sikap menderita mabuk dan berkata kepada To no Chujo,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「あまり酔って苦しくてなりません。無事に帰りうる自信も持てませんからあなたの寝室を拝借できませんか」",
+      "id": "GNJ-85.42",
+      "indonesian": "\"Saya terlalu mabuk dan menderita sekali. Karena tidak memiliki keyakinan dapat pulang selamat, bolehkah meminjam kamar tidur Anda?\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と頭中将に言っていた。大臣は、",
+      "id": "GNJ-85.43",
+      "indonesian": "demikian ia berkata. Menteri berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「ねえ朝臣、寝床をどこかで借りなさい。老人は酔っぱらってしまって失礼だからもう引き込むよ」",
+      "id": "GNJ-85.44",
+      "indonesian": "\"Hei Ason, pinjamlah tempat tidur di suatu tempat. Orang tua mabuk dan lancang, jadi sekarang mundur.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言い捨てて居間のほうへ行ってしまった。頭中将が、",
+      "id": "GNJ-85.45",
+      "indonesian": "berkata meninggalkan, ia pergi ke ruangnya. To no Chujo berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「花の蔭の旅寝ですね。どうですか、あとで迷惑になる案内役ではないかしら」",
+      "id": "GNJ-85.46",
+      "indonesian": "\"Tidur perjalanan di bawah naungan bunga ya. Bagaimana, apakah saya pemandu yang kelak menjadi kesulitan?\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「寄りかかって松と同じ精神で咲く藤なのですから、これは軽薄な花なものですか。とにかくそんな縁起でもない言葉は使わないでおきましょう」",
+      "id": "GNJ-85.47",
+      "indonesian": "\"Karena wisteria mekar dengan semangat sama dengan pinus tempat bersandar, apakah ini bunga ringan? Bagaimanapun jangan memakai kata tidak baik pertanda seperti itu.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言って、中将の先導をなお求める宰相中将であった。頭中将は負けたような気がしないでもなかったが、源中将はりっぱな公子であったから、ぜひ妹との結婚を成立させたいとはこの人の念願だったことであって、満足を感じながら従弟を妹の所へ導いた。宰相中将はこうした立場を与えられるに至った夢のような運命の変わりようにも自己の優越を感じた。雲井の雁はすっかり恥ずかしがっているのであったが、別れた時に比べてさらに美しい貴女になっていた。",
+      "id": "GNJ-85.48",
+      "indonesian": "berkata demikian, Saisho no Chujo tetap meminta pimpinan Chujo. To no Chujo tidak merasa kalah, tetapi karena Gen Chujo pangeran agung, mewujudkan perkawinan dengan adiknya adalah harapan orang ini, dan sambil merasa puas ia memandu sepupu ke tempat adik. Saisho no Chujo merasakan keunggulan diri juga pada perubahan nasib seperti mimpi sampai diberi kedudukan seperti ini. Kumoinokari benar-benar malu, tetapi dibandingkan ketika berpisah menjadi nyonya cantik lebih indah.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「みじめな失恋者で終わらなければならなかった私が、こうして許しを受けてあなたの良人になり得たのは、あなたに対する熱誠がしからしめたのですよ。だのにあなたは無関心に冷ややかにしておいでになる」",
+      "id": "GNJ-85.49",
+      "indonesian": "\"Saya yang harus berakhir sebagai pecinta gagal menyedihkan, dapat menerima izin seperti ini dan menjadi suami Anda adalah karena ketulusan membara kepada Anda yang menyebabkannya. Namun Anda acuh dan dingin.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と男は恨んだ。",
+      "id": "GNJ-85.50",
+      "indonesian": "laki-laki itu kesal.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「少将の歌われた『葦垣』の歌詞を聞きましたか。ひどい人だ。『河口の』（河口の関のあら垣や守れどもいでてわが寝ぬや忍び忍びに）と私は返しに謡いたかった」",
+      "id": "GNJ-85.51",
+      "indonesian": "\"Apakah Anda mendengar lirik 'Ashigaki' yang dinyanyikan Shosho? Orang kejam. 'Di muara sungai' (pagar kasar pos muara sungai, meski dijaga, keluar dan aku tidak tidur, diam-diam) saya ingin menyanyikan sebagai balasan.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "女はあらわな言葉に羞恥を感じて、",
+      "id": "GNJ-85.52",
+      "indonesian": "Perempuan merasa malu pada kata terang-terangan dan berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「浅き名を言ひ流しける河口はいかがもらしし関のあら垣",
+      "id": "GNJ-85.53",
+      "indonesian": "Nama dangkal yang disebarkan, muara sungai, bagaimana bocornya pagar kasar pos?",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "いけないことでしたわ」",
+      "id": "GNJ-85.54",
+      "indonesian": "\"Itu hal yang tidak boleh.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言う様子が娘らしい。男は少し笑って、",
+      "id": "GNJ-85.55",
+      "indonesian": "wujud berkata seperti putri. Laki-laki sedikit tertawa dan berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「もりにけるきくだの関の河口の浅きにのみはおはせざらなん",
+      "id": "GNJ-85.56",
+      "indonesian": "Yang bocor, muara sungai pos Kikuda, semoga tidak hanya dangkal.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "長い年月に堆積した苦悩と、今夜の酒の酔いで私はもう何もわからなくなった」",
+      "id": "GNJ-85.57",
+      "indonesian": "\"Oleh penderitaan bertumpuk tahun panjang dan mabuk sake malam ini saya sudah tidak memahami apa pun.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と酔いに託して帳台の内の人になった。宰相中将は夜の明けるのも気がつかない長寝をしていた。女房たちが気をもんでいるのを見て、大臣は、",
+      "id": "GNJ-85.58",
+      "indonesian": "berlindung pada mabuk, ia menjadi orang di dalam kelambu. Saisho no Chujo tidur panjang tanpa menyadari fajar. Melihat para dayang cemas, Menteri berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「得意になった朝寝だね」",
+      "id": "GNJ-85.59",
+      "indonesian": "\"Tidur pagi yang sombong ya.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言っていた。そしてすっかり明るくなってから源中将は帰って行った。この中将の寝起き姿を見た人は美しく思ったことであろう。",
+      "id": "GNJ-85.60",
+      "indonesian": "demikian ia berkata. Lalu sesudah benar-benar terang Gen Chujo pulang. Orang yang melihat sosok bangun tidur Chujo ini tentu menganggap cantik.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "第一夜の翌朝の手紙も以前の続きで忍んで送られたのであるが、はばかる必要のない日になって、かえって雲井の雁が返事の書けないふうであるのを、蓮葉な女房たちは肱を突き合って笑っている所へ大臣が出て来て手紙を読んでみた。雲井の雁はますます羞恥に堪えられなくなった。",
+      "id": "GNJ-85.61",
+      "indonesian": "Surat pagi sesudah malam pertama pun dikirim diam-diam sebagai lanjutan sebelumnya, tetapi menjadi hari tidak perlu segan, sebaliknya Kumoinokari tampak tidak dapat menulis jawaban; ke tempat dayang genit saling menyikut dan tertawa, Menteri keluar dan membaca surat. Kumoinokari makin tidak tahan malu.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "やはり昔と同じように冷ややかなあなたに逢っていよいよ自分が哀れな者に思われるのですが、おさえられぬ恋からまたこの手紙を書くのです。",
+      "id": "GNJ-85.62",
+      "indonesian": "Meski bertemu Anda yang tetap dingin seperti dahulu dan makin merasa diri menyedihkan, dari cinta tak tertahankan saya menulis surat ini lagi.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "咎むなよ忍びにしぼる手もたゆみ今日あらはるる袖のしづくを",
+      "id": "GNJ-85.63",
+      "indonesian": "Jangan mencela, tangan yang memeras diam-diam pun lelah, tetesan lengan yang hari ini tampak.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "などと手紙はなれなれしく書いてあった。大臣は笑顔をして、",
+      "id": "GNJ-85.64",
+      "indonesian": "dan sebagainya surat tertulis akrab. Menteri tersenyum dan berkata,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「字が非常に上手になったね」",
+      "id": "GNJ-85.65",
+      "indonesian": "\"Huruf menjadi sangat pandai ya.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "などと言っていることも昔とはたいした変わりようである。返事の歌を詠みにくそうにしている娘を見て、",
+      "id": "GNJ-85.66",
+      "indonesian": "dan sebagainya ia berkata, juga perubahan besar dari dahulu. Melihat putri tampak sulit menyajakkan sajak jawaban,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「どうしたというものだ。見苦しい」",
+      "id": "GNJ-85.67",
+      "indonesian": "\"Apa-apaan. Tidak pantas dilihat.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と言って、雲井の雁が父をはばかる気持ちも察して大臣は去ってしまった。手紙の使いは派手な纏頭を得た。そして頭中将が饗応の役を勤めたのであった。始終隠して手紙を届けに来た人は、はじめて真人間として扱われる気がした。これは右近の丞で宰相中将の手もとに使っている男であった。",
+      "id": "GNJ-85.68",
+      "indonesian": "berkata demikian, Menteri yang juga menduga perasaan Kumoinokari segan kepada ayah pergi. Utusan surat memperoleh hadiah mencolok. Lalu To no Chujo bertugas menjamu. Orang yang selalu menyembunyikan dan datang mengantar surat merasa pertama kali diperlakukan sebagai manusia sejati. Ini Ukon no Jo, laki-laki yang bekerja di tangan Saisho no Chujo.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "源氏も内大臣邸であった前夜のことを知った。宰相中将が平生よりも輝いた顔をして出て来たのを見て、",
+      "id": "GNJ-85.69",
+      "indonesian": "Genji pun mengetahui hal malam sebelumnya di rumah Naidaijin. Melihat Saisho no Chujo keluar dengan wajah lebih bersinar dari biasanya,",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「今朝はどうしたか、もう手紙は書いたか。聡明な人も恋愛では締まりのないことをするようにもなるものだが、最初の関係を尊重して、しかもあくせくとあせりもせず自然に解決される時を待っていた点で、平凡人でないことを認めるよ。内大臣があまりに強硬な態度をとり過ぎて、ついにはすっかり負けて出たということで世間は何かと評をするだろう。しかしあまり優越感を持ち過ぎて慢心的に放縦なほうへ転向することのないようにしなくてはならない。今度の態度は寛大であっても、大臣の性格は、生一本でなくて気むずかしい点があるのだからね」",
+      "id": "GNJ-85.70",
+      "indonesian": "\"Pagi ini bagaimana, sudah menulis surat? Orang cerdas pun dalam percintaan menjadi melakukan hal tidak rapi, tetapi dalam hal menghormati hubungan pertama, lagi pula tanpa gelisah terburu-buru menunggu waktu terselesaikan alami, saya mengakui bukan orang biasa. Masyarakat akan menilai berbagai hal bahwa Naidaijin mengambil sikap terlalu keras dan akhirnya benar-benar kalah keluar. Namun jangan sampai memiliki rasa unggul terlalu banyak dan berubah sombong ke arah bebas. Sekalipun sikap kali ini lapang, watak Menteri tidak lurus satu dan ada bagian sulit, ya.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "などとまた源氏は教訓した。円満な結果を得て、宰相中将につりあいのよい妻のできたことで源氏は満足しているのである。宰相中将は子のようにも見えなかった。少し年上の兄というほどに源氏は見えるのである。別々に見る時は同じ顔を写し取ったように思われる中将と源氏の並んでいるのを見ると、二人の美貌には異なった特色があった。源氏は薄色の直衣の下に、白い支那風に見える地紋のつやつやと出た小袖を着ていて、今も以前に変わらず艶に美しい。宰相中将は少し父よりは濃い直衣に、下は丁字染めのこげるほどにも薫物の香を染ませた物や、白やを重ねて着ているのが、顔をことさら引き立てているように見えた。今日は御所からもたらされて灌仏が六条院でもあることになっていたが、導師の来るのが遅くなって、日が暮れてから各夫人付きの童女たちが見物のために南の町へ送られてきて、それぞれ変わった布施が夫人たちから出されたりした。御所の灌仏の作法と同じようにすべてのことが行なわれた。殿上役人である公達もおおぜい参会していたが、そうした人たちもかえって六条院でする作法のほうを晴れがましく考えられて、気おくれが出るふうであった。宰相中将は落ち着いてもいられなかった。化粧をよくして身なりを引き繕って新婦の所へ出かけるのであった。情人として扱われてはいないが、少しの関係は持っている若い女房などで恨めしく思っているのもあった。",
+      "id": "GNJ-85.71",
+      "indonesian": "dan sebagainya Genji lagi mengajar. Memperoleh hasil harmonis dan istri sepadan untuk Saisho no Chujo, Genji puas. Saisho no Chujo tidak terlihat seperti anak. Genji terlihat hanya seperti kakak sedikit lebih tua. Ketika melihat terpisah terasa seperti menyalin wajah sama, melihat Chujo dan Genji berjajar, kecantikan berdua memiliki ciri berbeda. Genji di bawah noshi warna pucat memakai kosode pola dasar terlihat gaya Tiongkok putih mengkilap, dan sekarang pun tidak berubah dari dahulu memikat indah. Saisho no Chujo noshi sedikit lebih pekat dari ayah, di bawahnya barang yang diwarnai wangi dupa sampai hangus pewarna cengkeh atau putih ditumpuk memakai, terlihat terutama menonjolkan wajah. Hari ini dari istana dibawa dan upacara memandikan Buddha di Rokujo-in pun akan ada, tetapi guru datang terlambat, sesudah hari gelap gadis pengiring tiap istri dikirim ke kota selatan untuk menonton, dan masing-masing persembahan berbeda dikeluarkan dari para istri. Seperti cara memandikan Buddha istana semua hal dilakukan. Para bangsawan pejabat istana pun banyak menghadiri, tetapi orang seperti itu justru menganggap cara di Rokujo-in agung dan tampak minder. Saisho no Chujo tidak dapat tenang. Ia berdandan baik, membetulkan penampilan, dan berangkat ke tempat pengantin baru. Sekalipun tidak diperlakukan sebagai kekasih, ada dayang muda yang memiliki sedikit hubungan dan merasa kesal.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "苦難を積んで護って来た年月が背景になっている若夫婦の間には水が洩るほどの間隙もないのである。内大臣も婿にしていよいよ宰相中将の美点が明瞭に見えて非常に大事がった。負けたほうは自分であると意識することで大臣の自尊心は傷つけられたのであるが、中将の娘に対する誠実さは、今までだれとの結婚談にも耳をかさず独身で通して来た点でも認められると思うことで、不満の償われることは十分であった。女御よりもかえって雲井の雁のほうが幸福ではなやかな女性と見えるのを夫人や、そのほうの女房たちは不快がったのであるが、そんなことなどは何でもない。雲井の雁の実母である按察使大納言の夫人も、娘がよい婿を得たことで喜んだ。",
+      "id": "GNJ-85.72",
+      "indonesian": "Di antara pasangan muda yang latar belakangnya tahun-tahun menjaga menumpuk kesulitan, tidak ada celah sebesar air bocor. Naidaijin pun menjadikan menantu dan keunggulan Saisho no Chujo terlihat makin jelas, sangat menyayanginya. Harga diri Menteri terluka oleh kesadaran pihak kalah adalah dirinya, tetapi ketulusan Chujo kepada putri, dalam hal tidak mendengar pembicaraan perkawinan dengan siapa pun sampai sekarang dan menembus bujangan pun dapat diakui, sehingga kompensasi ketidakpuasan cukup. Bahwa Kumoinokari justru terlihat perempuan bahagia dan cerah daripada Nyogo, istri dan dayang pihak itu tidak senang, tetapi hal seperti itu bukan apa-apa. Ibu kandung Kumoinokari, istri Azechi Dainagon pun, gembira putri memperoleh menantu baik.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "源氏の姫君の太子の宮へはいることはこの二十日過ぎと日が決定した。姫君のために紫夫人は上賀茂の社へ参詣するのであったが、いつものように院内の夫人を誘ってみた。花散里、明石などである。その人たちは紫夫人といっしょに出かけることはかえって自身の貧弱さを紫夫人に比べて人に見せるものであると思ってだれも参加しなかったから、たいして目に立つような参詣ぶりではなかったが、車が二十台ほどで、前駆も人数を多くはせずに人を精選してあった。それは祭りの日であったから、参詣したあとで一行は見物桟敷にはいって勅使の行列を見た。六条院の他の夫人たちのほうからも女房だけを車に乗せて祭り見物に出してあった。その車が皆桟敷の前に立て並べられたのである。あれはだれのほう、それは何夫人のほうの車と遠目にも知れるほど華奢が尽くされてあった。源氏は中宮の母君である、六条の御息所の見物車が左大臣家の人々のために押しこわされた時の葵祭りを思い出して夫人に語っていた。",
+      "id": "GNJ-85.73",
+      "indonesian": "Hari masuk putri Genji ke istana Putra Mahkota ditentukan sesudah tanggal dua puluh ini. Untuk sang putri, Istri Ungu berkunjung ke kuil Kamigamo, dan seperti biasa mengundang istri dalam istana. Hanachirusato, Akashi dan sebagainya. Orang itu menganggap pergi bersama Istri Ungu justru memperlihatkan kepada orang kemiskinan diri dibandingkan Istri Ungu, dan tidak ada yang ikut, sehingga kunjungan tidak begitu mencolok, tetapi kereta sekitar dua puluh, pengawal depan pun jumlah tidak banyak dan orang dipilih. Karena itu hari festival, sesudah berkunjung rombongan masuk tribun penonton dan melihat arak-arakan utusan kekaisaran. Dari istri lain Rokujo-in pun hanya dayang dinaikkan kereta dan dikeluarkan menonton festival. Kereta itu semua dijejerkan di depan tribun. Itu pihak siapa, itu kereta pihak istri apa, dari jauh pun diketahui kemewahan dihabiskan. Genji mengingat festival Aoi ketika kereta penonton Miyasudokoro Rokujo, ibu Chugu, didorong rusak oleh orang keluarga Sadaijin, dan menceritakan kepada istri.",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "「権勢をたのんでそうしたことをするのはいやなことだね。相手を見くびった人も、人の恨みにたたられたようになって亡くなってしまったのですよ」",
+      "id": "GNJ-85.74",
+      "indonesian": "\"Mengandalkan kekuasaan dan melakukan hal seperti itu tidak menyenangkan ya. Orang yang meremehkan lawan pun menjadi seperti dikutuk kebencian orang dan wafat.\"",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    },
+    {
+      "english": "と源氏はその点を曖昧に言って、",
+      "id": "GNJ-85.75",
+      "indonesian": "demikian Genji mengatakan hal itu secara samar, dan",
+      "section": "33 Fuji no Uraba (33 藤のうら葉)"
+    }
+  ],
+  "project_intro": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Hikayat Genji (Genji Monogatari, awal abad ke-11) karya Murasaki Shikibu, hikayat istana Heian tentang Hikaru Genji, keturunannya, dan perempuan-perempuan di sekitarnya. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Jepang modern Yosano Akiko (1878–1942) melalui Aozora Bunko (kartu 5016–5071 menurut paket produsen, dasar cetak Kadokawa Zen'yaku Genji Monogatari) — terjemahan-dari-terjemahan, BUKAN langsung dari bahasa Jepang klasik abad ke-11 dan BUKAN dari terjemahan Inggris Arthur Waley (wafat 1966, belum bebas), Seidensticker, atau Tyler; label teks pendamping karena itu Teks Jepang, bukan Teks Inggris. Tanka di kepala tiap bab adalah karya Yosano Akiko sendiri, ditandai （晶子）, dibedakan dari matan Murasaki. Yang dimuat TAMAT cakupan teks Yosano: Unit 1–187/9898 blok, 54 bab tradisional dalam penomoran berkas 56 (Wakana Atas/Bawah dan Yugiri I/II terpisah; Kumogakure hanya tanka Akiko tanpa matan, dinyatakan terbuka) sampai akhir terbuka Yume no Ukihashi. Pagar pembaca: hubungan istana Heian, poligami dan selir, perselingkuhan, paksaan serta ketimpangan kuasa seksual, anak yang diambil atau dibesarkan untuk dinikahi, usia dan persetujuan menurut zaman, hubungan Genji–Fujitsubo, keinginan dan percobaan bunuh diri (antara lain Ukifune), roh pendendam dan karma — semuanya dibaca historis-kritis sebagai dunia istana abad ke-11, bukan ajaran proyek, bukan romantisasi, bukan panduan, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen dan BELUM TAMAT MUTU — terjemahan Indonesia draf mesin yang harfiah, wajib audit bahasa blok demi blok sebelum label tamat mutu; Unit 187 diterjemahkan ulang Ren dan geseran blok Unit 136, 148, 163, 178 diluruskan, kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+  "quality": {
+    "independent_human_editor_review": false,
+    "label": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+    "note": "Belum melalui editor manusia independen; belum tamat mutu."
+  },
+  "quality_status": "Draf AI disunting Ren, belum ditinjau ahli independen.",
+  "range": {
+    "first_paragraph_id": "GNJ-85.01",
+    "last_paragraph_id": "GNJ-85.75",
+    "paragraph_count": 75,
+    "sections": [
+      "33 Fuji no Uraba (33 藤のうら葉)"
+    ]
+  },
+  "reflection_questions": [
+    "Bagaimana Naidaijin mengalah kepada Yugiri tanpa mengucapkan penyerahan secara langsung?",
+    "Apa arti wisteria yang mekar terlambat bagi cinta Yugiri dan Kumoinokari?",
+    "Mengapa ingatan festival Aoi muncul di tengah persiapan masuk istana putri Akashi?"
+  ],
+  "rights_status": "Murasaki Shikibu wafat sekitar 1014–1025; penerjemah Jepang modern Yosano Akiko (1878–1942) wafat 29 Mei 1942, sehingga karya asli maupun terjemahan Jepang modernnya bebas hak cipta di Indonesia menurut batas hidup+70 (lapisan Yosano bebas sejak 2013). Teks dasar Aozora Bunko, terjemahan Yosano Akiko dengan dasar cetak Kadokawa Zen'yaku Genji Monogatari menurut paket produsen; terjemahan Inggris Waley/Seidensticker/Tyler dan terjemahan modern lain tidak disalin. Tanka kepala bab adalah karya Yosano Akiko dan dibedakan dari matan Murasaki. Terjemahan Indonesia dan syarah adalah tulisan baru proyek dari teks Jepang modern Yosano, dinyatakan terbuka sebagai terjemahan-dari-terjemahan, bukan langsung dari Jepang klasik; kolasi cetakan fisik Kadokawa dan teks Jepang klasik belum dilakukan.",
+  "slug": "tale-of-genji-unit-85",
+  "sort_order": 85,
+  "source": {
+    "name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+    "url": ""
+  },
+  "source_name": "Aozora Bunko, Genji Monogatari terjemahan Jepang modern Yosano Akiko (kartu 5016–5071 menurut paket produsen; dasar cetak Kadokawa Zen'yaku Genji Monogatari)",
+  "source_url": "",
+  "status": "Dapat dibaca",
+  "syarah": {
+    "benefits": [
+      "Mengenali permintaan maaf yang memberi jalan rekonsiliasi tanpa mempermalukan pihak lain.",
+      "Memahami wisteria terlambat sebagai lambang cinta yang bertahan melewati penantian panjang.",
+      "Melihat sajak dan perjamuan sebagai cara bangsawan mengalah sambil menjaga etiket.",
+      "Memperhatikan rasa malu Kumoinokari dan beban reputasi yang ditanggung perempuan.",
+      "Menghargai utusan dan pekerja kecil di balik hubungan serta upacara bangsawan.",
+      "Menilai kemenangan Yugiri tanpa sombong, seperti dinasihatkan Genji.",
+      "Mengingat kekerasan status dalam festival dan akibat kebencian yang tidak diselesaikan."
+    ],
+    "global_meaning": "Unit ini adalah penyelesaian panjang cinta Yugiri dan Kumoinokari. Di Gokurakuji, Naidaijin menarik lengan Yugiri dan meminta dosanya dimaafkan oleh hubungan Buddha upacara peringatan Omiya, mengaku tua dan merindukan kerabat, serta kesal karena dihukum terlalu keras oleh keponakannya. Yugiri menjawab hormat bahwa wasiat nenek adalah mempercayai dan melindungi pamannya, tetapi ia menahan diri karena tidak dimaafkan. Awal bulan keempat, Naidaijin mengundang Yugiri melihat wisteria yang mekar terlambat dan melintasi musim panas, warna ungu yang ia sebut lambang cinta dalam. Genji memberi putranya noshi yang lebih baik dan mengingatkan harga diri keluarga, sedangkan Yugiri datang dengan harapan dan kecemasan. Naidaijin memuji Yugiri di hadapan istri dan dayang sebagai lebih gagah dan jelas daripada Genji, lebih terpelajar dan kokoh sebagai pejabat, lalu dalam perjamuan berpura-pura mabuk, menuntut hormat keponakan kepada paman menurut Konfusius, dan menyanyikan sajak daun belakang wisteria yang mengundang kepercayaan. Pertukaran cawan dan sajak bunga, musik saibara Ashigaki, dan bulan sore tanggal tujuh menghapus kesedihan Yugiri. Ia berpura-pura mabuk, meminta kamar To no Chujo, dan dipandu kepada Kumoinokari; pertemuan mereka diwarnai sajak pagar pos muara sungai tentang nama dangkal yang bocor, rasa malu, dan pengakuan penderitaan bertahun-tahun. Pagi sesudah malam pertama, surat Yugiri dibaca Naidaijin yang kini memuji hurufnya, utusan lama akhirnya diperlakukan sebagai manusia sejati, dan Genji menasihati Yugiri agar tidak sombong karena menang. Pasangan muda itu digambarkan tanpa celah, Naidaijin menyayangi menantu meski harga dirinya terluka, dan ibu kandung Kumoinokari ikut gembira. Unit ditutup persiapan putri Akashi masuk istana, kunjungan Murasaki ke Kamigamo tanpa istri lain yang takut dibandingkan, dan ingatan Genji pada kereta Miyasudokoro Rokujo yang dirusak keluarga Sadaijin pada festival Aoi. Penyelesaian cinta Yugiri dan Kumoinokari terasa melegakan karena hampir semua pihak akhirnya mengakui kesalahan atau menahan gengsi: Naidaijin meminta maaf, Yugiri menjawab hormat, To no Chujo memandu sepupunya, dan Genji mengingatkan agar kemenangan tidak menjadi kesombongan. Namun kelegaan itu tetap berada dalam sistem yang sama, tempat ayah menentukan perkawinan, reputasi perempuan mudah rusak, dan utusan kecil baru dihargai setelah hubungan sah. Perjamuan wisteria indah justru karena penantian panjang itu menyakitkan.",
+    "misconceptions": "Kesalahpahaman yang perlu dihindari ialah membaca perkawinan Yugiri dan Kumoinokari sebagai bukti kesabaran selalu berbuah manis. Mereka beruntung karena Naidaijin akhirnya mengalah; banyak perempuan istana lain tidak memperoleh pilihan atau akhir bahagia, dan sistem yang memisahkan mereka tetap tidak adil.",
+    "phrase_sections": [
+      {
+        "arabic_phrase": "今日の御法会の仏様の縁故で私の罪はもう許してくれたまえ",
+        "explanation": "Naidaijin meminta Yugiri memaafkan dosanya oleh hubungan Buddha upacara peringatan. Permintaan maaf ini tulus sekaligus strategis: ia memakai suasana religius dan usia tua untuk melunakkan keponakan yang selama ini ia tolak. Rekonsiliasi keluarga sering memerlukan bahasa yang memberi pihak berkuasa jalan mundur tanpa kehilangan seluruh kehormatan. Bahasa religius memberi Naidaijin cara mengalah yang tetap menjaga martabatnya sebagai tetua keluarga.",
+        "heading": "Naidaijin meminta Yugiri memaafkan dosanya oleh hubungan Buddha upacara peringatan."
+      },
+      {
+        "arabic_phrase": "藤の花だけが一歩遅れて、夏にまたがって咲くという点でいいものだ",
+        "explanation": "Naidaijin memuji wisteria yang mekar terlambat selangkah dan melintasi musim panas. Bunga itu menjadi lambang cinta Yugiri dan Kumoinokari yang tertunda bertahun-tahun tetapi tetap mekar, serta warna ungu yang ia sebut cinta dalam. Judul bab dan perjamuan ini mengubah penantian menyakitkan menjadi keindahan yang akhirnya diakui keluarga. Wisteria yang terlambat juga mengingatkan bahwa keindahan dapat lahir dari waktu yang tidak sesuai rencana manusia.",
+        "heading": "Naidaijin memuji wisteria yang mekar terlambat selangkah dan melintasi musim panas."
+      },
+      {
+        "arabic_phrase": "春日さす藤のうら葉のうちとけて君し思はばわれも頼まん",
+        "explanation": "Sajak daun belakang wisteria yang dinyanyikan Naidaijin berarti jika Yugiri memikirkannya dengan terbuka, ia pun akan mengandalkan Yugiri. Ini undangan kepercayaan dari paman yang dahulu keras menolak. Sajak memungkinkan Naidaijin mengalah tanpa mengucapkan penyerahan secara kasar, menjaga etiket sambil membuka pintu perkawinan. Sajak memungkinkan pengakuan kepercayaan tanpa kata menyerah yang akan mempermalukan Naidaijin di hadapan keluarga.",
+        "heading": "Sajak daun belakang wisteria yang dinyanyikan Naidaijin berarti jika Yugiri memikirkannya dengan terbuka,…"
+      },
+      {
+        "arabic_phrase": "浅き名を言ひ流しける河口はいかがもらしし関のあら垣",
+        "explanation": "Sajak Kumoinokari tentang nama dangkal yang disebarkan dan pagar kasar pos yang bocor memperlihatkan rasa malunya karena hubungan mereka telah menjadi omongan. Ia bukan hanya malu bertemu kekasih, tetapi sadar reputasi perempuan mudah rusak oleh desas-desus. Yugiri menjawab dengan meyakinkan bahwa perasaan mereka tidak dangkal. Rasa malu Kumoinokari menunjukkan beban reputasi tidak dibagi rata antara laki-laki dan perempuan.",
+        "heading": "Sajak Kumoinokari tentang nama dangkal yang disebarkan dan pagar kasar pos yang bocor memperlihatkan rasa…"
+      },
+      {
+        "arabic_phrase": "始終隠して手紙を届けに来た人は、はじめて真人間として扱われる気がした",
+        "explanation": "Utusan yang selalu menyembunyikan surat Yugiri akhirnya merasa diperlakukan sebagai manusia sejati ketika perkawinan diakui. Kalimat singkat ini menyorot orang kecil di balik romansa bangsawan: kurir menanggung risiko dan kerahasiaan bertahun-tahun, tetapi baru dihormati dan diberi hadiah ketika hubungan majikannya sah. Penghargaan kepada utusan memperlihatkan romansa bangsawan ditopang kerja orang yang jarang disebut namanya.",
+        "heading": "Utusan yang selalu menyembunyikan surat Yugiri akhirnya merasa diperlakukan sebagai manusia sejati ketika…"
+      },
+      {
+        "arabic_phrase": "権勢をたのんでそうしたことをするのはいやなことだね",
+        "explanation": "Genji mengecam orang yang mengandalkan kekuasaan untuk merusak kereta Miyasudokoro Rokujo pada festival Aoi. Ingatan itu menghubungkan kemewahan kereta para istri Rokujo-in dengan kekerasan status masa lalu. Genji mengatakannya samar, tetapi pembaca tahu kebencian dan roh pendendam perempuan yang direndahkan kemudian menghantui keluarganya. Ingatan festival Aoi menjadi peringatan bahwa kemegahan keluarga dapat melukai dan menimbulkan dendam panjang.",
+        "heading": "Genji mengecam orang yang mengandalkan kekuasaan untuk merusak kereta Miyasudokoro Rokujo pada festival Aoi."
+      }
+    ],
+    "references": [
+      "Murasaki Shikibu, Genji Monogatari (1008).",
+      "Yosano Akiko, Shinshin'yaku Genji Monogatari (1939).",
+      "Norma Field, The Splendor of Longing in the Tale of Genji (1987)."
+    ],
+    "youth_application": [
+      "Pembaca muda dapat belajar bahwa meminta maaf dan mengalah tidak selalu berarti kalah; kadang itu membuka kembali hubungan keluarga yang lama retak. Namun persetujuan dan rasa malu pihak perempuan harus tetap dihormati, dan orang kecil yang membantu tidak boleh baru dihargai setelah urusan besar selesai. Dalam keluarga, meminta maaf lebih awal dapat mencegah penantian dan luka bertahun-tahun. Keberanian mengakui kesalahan, mendengarkan pihak yang dirugikan, dan mengubah keputusan yang tidak adil adalah tanda kekuatan, bukan kelemahan, terutama bagi orang yang memegang kuasa lebih besar."
+    ]
+  },
+  "title_id": "Unit 85 — Fuji no Uraba: Perjamuan Wisteria dan Perkawinan Yugiri",
+  "title_original": "Genji Monogatari — Unit 85",
+  "toc_label": "Unit 85 — Fuji no Uraba: Perjamuan Wisteria dan Perkawinan Yugiri",
+  "translation_license": "Menunggu keputusan proyek",
+  "translator_notes": [
+    "Terjemahan Indonesia baru dari Jepang modern Yosano Akiko, bukan langsung dari Jepang klasik abad ke-11 dan bukan dari terjemahan Inggris Waley, Seidensticker, atau Tyler. Nama ditulis tanpa makron sesuai kunci proyek; sajak waka diterjemahkan maknanya dengan citraan dipertahankan. Belum dilakukan kolasi cetakan fisik. Sajak wisteria, Ashigaki, dan pagar pos diterjemahkan maknanya; rujukan festival Aoi dipertahankan."
+  ]
+}
