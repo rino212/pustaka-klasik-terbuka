@@ -4684,6 +4684,22 @@ const books = [
     "uploadOrder": 437,
     "readUrl": "baca/don-quixote.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "didactica-magna",
+    "title": "Didaktik Besar",
+    "original": "Didactica Magna (1657); The Great Didactic, terjemahan M. W. Keatinge (1896)",
+    "author": "Jan Amos Comenius",
+    "collection": "Klasik Dunia",
+    "category": "Pendidikan",
+    "status": "Tamat teks Comenius — 33 unit/1311 blok dapat dibaca (Salam kepada Pembaca, Surat Persembahan, Kegunaan Seni Mengajar, Bab I–XXXIII sampai doa penutup); pengantar/catatan/lampiran Keatinge tidak dimuat; terjemahan baru dari Inggris Keatinge 1896 via Wikisource, bukan langsung dari Latin 1657, kolasi cetakan fisik cek terbuka",
+    "minutes": 533,
+    "color": "linear-gradient(150deg,#7a5c2e,#2e2110)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Didaktik Besar (Didactica Magna, ditulis 1633–1638, terbit Latin 1657) karya Jan Amos Comenius (1592–1670), usul seni mengajar segala hal kepada semua orang dengan pasti, menyenangkan, dan tuntas — fondasi didaktik modern dan gagasan pendidikan universal. Diterjemahkan baru ke bahasa Indonesia dari terjemahan Inggris M. W. Keatinge, The Great Didactic (Adam and Charles Black, 1896) melalui Wikisource — terjemahan-dari-terjemahan, BUKAN langsung dari teks Latin 1657, dan hal itu dinyatakan terbuka agar pembaca menilai jaraknya dari teks asli; label teks pendamping karena itu Teks Inggris, bukan Teks Latin. Pengantar Keatinge, catatan, dan lampiran edisi 1896 tidak dimuat. Yang dimuat TAMAT teks Comenius: Unit 1–33/1311 blok, Salam kepada Pembaca, Surat Persembahan, Kegunaan Seni Mengajar, dan Bab I–XXXIII sampai doa penutup Bab XXXIII. Pagar pembaca: pandangan agama, disiplin, dan hukuman badan abad ke-17, termasuk penolakan Comenius terhadap penulis pagan di sekolah Kristen, dibaca historis-kritis sebagai dokumen zamannya, bukan ajaran proyek, bukan panduan disiplin atau hukuman masa kini, dan bukan vonis atas orang masa kini. Penyunting: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; kolasi cetakan fisik Latin 1657 dan Inggris 1896 belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 438,
+    "readUrl": "baca/didactica-magna.html",
+    "readLabel": "Baca"
   }
 ];
 
