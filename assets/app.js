@@ -4495,6 +4495,38 @@ const books = [
     "uploadOrder": 425,
     "readUrl": "baca/kitab-para-pemimpin.html",
     "readLabel": "Baca"
+  },
+  {
+    "slug": "the-federalist-papers",
+    "title": "Makalah-Makalah Federalis",
+    "original": "The Federalist Papers (1787–1788)",
+    "author": "Hamilton, Jay & Madison",
+    "collection": "Klasik Dunia",
+    "category": "Filsafat Politik",
+    "status": "Selesai — 76 unit/1830 blok dapat dibaca utuh (85 esai, No. 1–85); terjemahan baru dari Inggris asli Gutenberg #1404, kolasi cetakan 1788 cek terbuka",
+    "minutes": 3200,
+    "color": "linear-gradient(150deg,#1e3a5f,#0b1a2e)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Makalah-Makalah Federalis (The Federalist Papers), 85 esai Alexander Hamilton, John Jay, dan James Madison dengan nama samaran bersama Publius pada 1787–1788 untuk membela ratifikasi Konstitusi Amerika Serikat, diterjemahkan baru ke bahasa Indonesia langsung dari teks Inggris asli Project Gutenberg #1404. Seluruh 85 esai terbit utuh dalam 76 unit/1830 blok sejajar Inggris–Indonesia, dari No. 1 sampai No. 85, catatan kaki penulis dipertahankan sebagai baris. Pembagian 76 unit adalah pola pengerjaan proyek, bukan pembagian resmi pengarang; atribusi esai yang diperselisihkan (No. 49–58 dan 62–63) dinyatakan hati-hati. Pandangan zaman penulis soal perbudakan, penduduk asli Amerika, dan hak pilih dibaca historis-kritis sebagai dokumen abad ke-18, bukan ajaran proyek. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; kolasi cetakan fisik 1788 belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 426,
+    "readUrl": "baca/the-federalist-papers.html",
+    "readLabel": "Baca"
+  },
+  {
+    "slug": "notes-on-the-state-of-virginia",
+    "title": "Catatan tentang Negara Bagian Virginia",
+    "original": "Notes on the State of Virginia (1787)",
+    "author": "Jefferson",
+    "collection": "Klasik Dunia",
+    "category": "Sejarah",
+    "status": "Selesai — 31 unit/2712 blok dapat dibaca utuh (Advertisement, Query I–XXIII, Appendix, pidato inaugurasi 1801); terjemahan baru dari Inggris asli edisi Boston 1829, kolasi cetakan cek terbuka",
+    "minutes": 1800,
+    "color": "linear-gradient(150deg,#5f3a1e,#2e1a0b)",
+    "description": "Selamat datang di Pustaka Klasik Terbuka. Buku ini adalah Catatan tentang Negara Bagian Virginia (Notes on the State of Virginia) karya Thomas Jefferson (1743–1826), diterjemahkan baru ke bahasa Indonesia langsung dari teks Inggris asli edisi Boston Wells and Lilly 1829 via Internet Archive notesonstateofvi00jeff. Edisi ini terbit utuh dalam 31 unit/2712 blok sejajar Inggris–Indonesia: Advertisement 1787, Query I–XXIII, Appendix (termasuk rancangan konstitusi Virginia 1783 dan lampiran Logan), dan pidato inaugurasi 4 Maret 1801 yang dimuat edisi ini; peta tidak direproduksi dan tata letak kolom tabel tidak direproduksi. Tabel burung Query VI dan tabel iklim Query VII yang rusak dalam OCR edisi 1829 dipulihkan dari edisi Philadelphia 1788 (Prichard and Hall) dalam Documenting the American South, UNC-Chapel Hill, dinyatakan pada catatan penerjemah Unit 9–10. Pandangan Jefferson soal perbudakan, ras, penduduk asli Amerika, dan agama adalah pandangan zamannya yang dibaca kritis-historis, bukan ajaran proyek dan bukan kebenaran ilmiah masa kini; istilah rasial zamannya dipertahankan dalam terjemahan agar pembaca melihatnya apa adanya, lalu dikritik dalam syarah. Penyuntingan proyek: Rino. Label kualitas: Draf AI disunting Ren, belum ditinjau ahli independen; kolasi cetakan fisik 1829/1787 belum dilakukan, lisensi terjemahan menunggu keputusan proyek.",
+    "updatedAt": "2027-01-02",
+    "uploadOrder": 427,
+    "readUrl": "baca/notes-on-the-state-of-virginia.html",
+    "readLabel": "Baca"
   }
 ];
 
